@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-kpi-software-market-outlook-highlights-0ggyf/" target="_blank">Singapore KPI Software Market Outlook Highlights</a></p>

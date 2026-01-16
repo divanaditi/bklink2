@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-backhaul-radio-links-market-size-2026-supply-zglqf/" target="_blank">Microwave Backhaul Radio Links Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

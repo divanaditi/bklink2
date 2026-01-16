@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cargo-drone-industry-40-adoption-analysis-market-strategy-reports-fqeye/" target="_blank">Cargo Drone Industry 4.0 Adoption Analysis</a></p>

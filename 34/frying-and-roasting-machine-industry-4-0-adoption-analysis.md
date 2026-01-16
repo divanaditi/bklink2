@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frying-roasting-machine-industry-40-adoption-analysis-lexers-global-u66ve/" target="_blank">Frying And Roasting Machine Industry 4.0 Adoption Analysis</a></p>

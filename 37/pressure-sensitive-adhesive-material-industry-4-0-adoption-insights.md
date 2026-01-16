@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pressure-sensitive-adhesive-material-industry-40-adoption-garqf/" target="_blank">Pressure Sensitive Adhesive Material Industry 4.0 Adoption Insights</a></p>

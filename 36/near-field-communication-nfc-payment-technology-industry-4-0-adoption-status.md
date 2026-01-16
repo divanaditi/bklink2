@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/near-field-communication-nfc-payment-technology-bssof/" target="_blank">Near Field Communication (nfc) Payment Technology Industry 4.0 Adoption Status</a></p>

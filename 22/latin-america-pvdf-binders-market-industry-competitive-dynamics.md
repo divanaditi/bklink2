@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pvdf-binders-market-industry-competitive-iddvf/" target="_blank">Latin America PVDF Binders Market Industry Competitive Dynamics</a></p>

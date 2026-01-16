@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-concrete-slatted-floor-market-environmental-cost-sc8if/" target="_blank">Canada Concrete Slatted Floor Market Environmental Cost Structure</a></p>

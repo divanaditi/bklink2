@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patient-engagement-solutions-software-industry-2drpf/" target="_blank">Patient Engagement Solutions Software Industry 4.0 Adoption</a></p>

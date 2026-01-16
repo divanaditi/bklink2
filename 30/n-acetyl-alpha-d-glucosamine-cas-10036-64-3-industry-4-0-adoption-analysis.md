@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-acetyl-alpha-d-glucosamine-cas-10036-64-3-industry-eddbf/" target="_blank">N-acetyl-alpha-d-glucosamine Cas 10036-64-3 Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-polychloride-industry-40-adoption-landscape-l2x6f/" target="_blank">Aluminum Polychloride Industry 4.0 Adoption Landscape</a></p>

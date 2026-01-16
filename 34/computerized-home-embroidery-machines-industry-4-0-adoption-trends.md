@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computerized-home-embroidery-machines-industry-40-adoption-1ktle/" target="_blank">Computerized Home Embroidery Machines Industry 4.0 Adoption Trends</a></p>

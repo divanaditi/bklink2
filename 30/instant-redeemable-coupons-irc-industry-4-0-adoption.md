@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/instant-redeemable-coupons-irc-industry-40-adoption-lexers-global-wctae/" target="_blank">Instant Redeemable Coupons (irc) Industry 4.0 Adoption</a></p>

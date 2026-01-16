@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-marine-epoxy-resin-market-ai-adoption-ylsye/" target="_blank">Latin America Marine Epoxy Resin Market AI Adoption Outlook</a></p>

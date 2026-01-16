@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-hydrating-beauty-instruments-industry-40-adoption-s9pwe/" target="_blank">Nano Hydrating Beauty Instruments Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/safety-glasses-professional-industry-40-adoption-x8vxf/" target="_blank">Safety Glasses Professional Industry 4.0 Adoption</a></p>

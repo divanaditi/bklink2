@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-poultry-feed-enzymes-industry-40-adoption-mkjof/" target="_blank">Plant Based Poultry Feed Enzymes Industry 4.0 Adoption Benchmark</a></p>

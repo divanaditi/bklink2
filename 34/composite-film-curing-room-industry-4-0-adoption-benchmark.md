@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-film-curing-room-industry-40-adoption-nsjhe/" target="_blank">Composite Film Curing Room Industry 4.0 Adoption Benchmark</a></p>

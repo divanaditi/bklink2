@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/obstetrics-ob-software-industry-40-adoption-optionu-analytics-4bcpf/" target="_blank">Obstetrics (ob) Software Industry 4.0 Adoption</a></p>

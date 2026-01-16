@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-data-centres-industry-40-adoption-landscape-gcssf/" target="_blank">Micro Data Centres Industry 4.0 Adoption Landscape</a></p>

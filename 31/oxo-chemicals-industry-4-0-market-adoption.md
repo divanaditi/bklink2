@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oxo-chemicals-industry-40-market-adoption-axixo-holdings-reports-b3pmf/" target="_blank">Oxo Chemicals Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/child-potty-seats-industry-40-adoption-outlook-lexiqh-solutions-cibte/" target="_blank">Child Potty Seats Industry 4.0 Adoption Outlook</a></p>

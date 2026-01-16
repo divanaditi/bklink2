@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/face-moisturizers-industry-40-adoption-status-crimson-tidal-labs-8mf0f/" target="_blank">Face Moisturizers Industry 4.0 Adoption Status</a></p>

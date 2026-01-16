@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-foot-care-market-automation-adoption-trends-lexers-labs-ag8ie/" target="_blank">Singapore Foot Care Market Automation Adoption Trends</a></p>

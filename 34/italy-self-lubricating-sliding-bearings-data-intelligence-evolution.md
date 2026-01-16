@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-self-lubricating-sliding-bearings-data-intelligence-sdzse/" target="_blank">Italy Self-lubricating Sliding Bearings Data Intelligence Evolution</a></p>

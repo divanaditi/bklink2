@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-protein-pet-food-industry-40-market-adoption-6j7fe/" target="_blank">High Protein Pet Food Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nicotinamide-phosphoribosyl-transferase-market-om1of/" target="_blank">Nicotinamide Phosphoribosyl Transferase Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

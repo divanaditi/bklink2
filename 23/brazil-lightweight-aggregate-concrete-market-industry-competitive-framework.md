@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lightweight-aggregate-concrete-market-industry-igwxf/" target="_blank">Brazil Lightweight Aggregate Concrete Market Industry Competitive Framework</a></p>

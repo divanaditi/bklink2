@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/overhead-ground-wire-industry-40-adoption-benchmark-uhgte/" target="_blank">Overhead Ground Wire Industry 4.0 Adoption Benchmark</a></p>

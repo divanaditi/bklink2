@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fips-industry-40-adoption-landscape-lexexg-group-8rz5e/" target="_blank">Fips Industry 4.0 Adoption Landscape</a></p>

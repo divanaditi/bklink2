@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pediatric-stretcher-trolleys-industry-40-adoption-krghf/" target="_blank">Pediatric Stretcher Trolleys Industry 4.0 Adoption Status</a></p>

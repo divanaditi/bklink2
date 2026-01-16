@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-quantum-dots-qd-market-environmental-innovation-r0kdf/" target="_blank">Italy Quantum Dots (qd) Market Environmental Innovation Pathways</a></p>

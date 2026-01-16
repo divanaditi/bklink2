@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absorbent-glass-mat-agm-car-batteries-industry-40-adoption-iaycf/" target="_blank">Absorbent Glass Mat (agm) Car Batteries Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-x-ray-digitizer-industry-40-adoption-snapshot-dz0vc/" target="_blank">Medical X-ray Digitizer Industry 4.0 Adoption Snapshot</a></p>

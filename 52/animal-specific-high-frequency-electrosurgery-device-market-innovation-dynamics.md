@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-specific-high-frequency-electrosurgery-device-zempe/" target="_blank">Animal-specific High-frequency Electrosurgery Device Market Innovation Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-yttrium-aluminium-garnet-nvkkf/" target="_blank">Middle East and Africa Yttrium Aluminium Garnet Market Readiness Summary</a></p>

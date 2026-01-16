@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-residential-three-phase-gas-smart-meter-roe6f/" target="_blank">https://www.linkedin.com/pulse/latin-america-residential-three-phase-gas-smart-meter-roe6f/</a></p>

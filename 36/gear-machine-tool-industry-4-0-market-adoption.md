@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gear-machine-tool-industry-40-market-adoption-fybxf/" target="_blank">Gear Machine Tool Industry 4.0 Market Adoption</a></p>

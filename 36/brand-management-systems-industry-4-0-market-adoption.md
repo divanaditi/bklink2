@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brand-management-systems-industry-40-market-jayjf/" target="_blank">Brand Management Systems Industry 4.0 Market Adoption</a></p>

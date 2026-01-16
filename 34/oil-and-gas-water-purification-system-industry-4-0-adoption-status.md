@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-water-purification-system-industry-40-adoption-status-s2lye/" target="_blank">Oil And Gas Water Purification System Industry 4.0 Adoption Status</a></p>

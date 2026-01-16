@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dip-crystal-resonator-market-innovation-dynamics-icosf/" target="_blank">Dip Crystal Resonator Market Innovation Dynamics</a></p>

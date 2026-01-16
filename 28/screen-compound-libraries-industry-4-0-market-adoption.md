@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screen-compound-libraries-industry-40-market-axmuf/" target="_blank">Screen Compound Libraries Industry 4.0 Market Adoption</a></p>

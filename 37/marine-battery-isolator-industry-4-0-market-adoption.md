@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-battery-isolator-industry-40-market-bkdfc/" target="_blank">Marine Battery Isolator Industry 4.0 Market Adoption</a></p>

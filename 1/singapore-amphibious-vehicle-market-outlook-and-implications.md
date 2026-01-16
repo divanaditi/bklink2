@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-amphibious-vehicle-market-outlook-glp6f/" target="_blank">Singapore Amphibious Vehicle Market Outlook and Implications</a></p>

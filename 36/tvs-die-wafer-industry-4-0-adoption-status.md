@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tvs-die-wafer-industry-40-adoption-status-odwce/" target="_blank">Tvs Die & Wafer Industry 4.0 Adoption Status</a></p>

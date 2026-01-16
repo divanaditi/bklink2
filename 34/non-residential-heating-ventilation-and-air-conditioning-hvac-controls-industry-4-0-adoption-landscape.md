@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-residential-heating-ventilation-air-conditioning-hvac-4aice/" target="_blank">Non-residential Heating, Ventilation, And Air Conditioning (hvac) Controls Industry 4.0 Adoption Landscape</a></p>

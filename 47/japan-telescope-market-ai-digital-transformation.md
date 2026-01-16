@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-telescope-market-ai-digital-transformation-uvwyf/" target="_blank">Japan Telescope Market AI Digital Transformation</a></p>

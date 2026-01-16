@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semiconductor-assembly-equipment-pnyof/" target="_blank">Latin America Semiconductor Assembly Equipment Market Overview and Implications</a></p>

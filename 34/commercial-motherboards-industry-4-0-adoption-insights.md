@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-motherboards-industry-40-adoption-insights-sftge/" target="_blank">Commercial Motherboards Industry 4.0 Adoption Insights</a></p>

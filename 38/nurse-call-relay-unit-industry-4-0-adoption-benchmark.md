@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nurse-call-relay-unit-industry-40-adoption-benchmark-lfr4f/" target="_blank">Nurse Call Relay Unit Industry 4.0 Adoption Benchmark</a></p>

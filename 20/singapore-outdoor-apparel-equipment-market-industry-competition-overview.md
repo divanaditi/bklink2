@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-outdoor-apparel-equipment-market-vnn4f/" target="_blank">Singapore Outdoor Apparel & Equipment Market Industry Competition Overview</a></p>

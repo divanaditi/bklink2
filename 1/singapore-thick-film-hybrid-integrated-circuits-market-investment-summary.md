@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thick-film-hybrid-integrated-circuits-market-mroef/" target="_blank">Singapore Thick Film Hybrid Integrated Circuits Market Investment Summary</a></p>

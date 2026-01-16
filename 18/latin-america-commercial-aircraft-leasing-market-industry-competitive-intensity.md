@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-aircraft-leasing-market-xkcfe/" target="_blank">Latin America Commercial Aircraft Leasing Market Industry Competitive Intensity</a></p>

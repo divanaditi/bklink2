@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-cooled-cutting-torch-industry-40-adoption-outlook-6yjof/" target="_blank">Air-cooled Cutting Torch Industry 4.0 Adoption Outlook</a></p>

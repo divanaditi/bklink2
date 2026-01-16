@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/warp-knitting-fabric-industry-40-adoption-outlook-sxvjf/" target="_blank">Warp Knitting Fabric Industry 4.0 Adoption Outlook</a></p>

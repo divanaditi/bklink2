@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pc-connectors-industry-40-adoption-outlook-sustainaview-research-wyy7e/" target="_blank">Pc Connectors Industry 4.0 Adoption Outlook</a></p>

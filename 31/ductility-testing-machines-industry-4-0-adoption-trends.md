@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ductility-testing-machines-industry-40-352te/" target="_blank">Ductility Testing Machines Industry 4.0 Adoption Trends</a></p>

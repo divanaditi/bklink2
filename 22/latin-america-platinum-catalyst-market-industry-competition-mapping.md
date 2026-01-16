@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-platinum-catalyst-market-industry-brxlf/" target="_blank">Latin America Platinum Catalyst Market Industry Competition Mapping</a></p>

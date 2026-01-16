@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-automation-industry-40-adoption-iopsf/" target="_blank">Agricultural Automation Industry 4.0 Adoption Outlook</a></p>

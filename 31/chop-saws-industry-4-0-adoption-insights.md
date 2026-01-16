@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chop-saws-industry-40-adoption-insights-lexiqi-systems-stbwe/" target="_blank">Chop Saws Industry 4.0 Adoption Insights</a></p>

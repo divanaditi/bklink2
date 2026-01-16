@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-speech-text-tool-industry-40-adoption-trends-8cewf/" target="_blank">Ai Speech To Text Tool Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-brus-market-innovation-adoption-trends-axert-axent-labs-2rpbf/" target="_blank">Carbon Brus Market Innovation Adoption Trends</a></p>

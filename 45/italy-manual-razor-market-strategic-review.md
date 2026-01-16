@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-manual-razor-market-strategic-review-cobalt-canyon-labs-mwglf/" target="_blank">Italy Manual Razor Market Strategic Review</a></p>

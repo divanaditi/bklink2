@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-holiday-home-market-revenue-brands-cagr-2026-2033-sl1me/" target="_blank">Europe Holiday Home Market Market Revenue, Brands & CAGR 2026-2033</a></p>

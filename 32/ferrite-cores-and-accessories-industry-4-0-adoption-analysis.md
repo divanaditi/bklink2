@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrite-cores-accessories-industry-40-adoption-d84gf/" target="_blank">Ferrite Cores And Accessories Industry 4.0 Adoption Analysis</a></p>

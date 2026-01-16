@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/broken-tool-detection-system-market-innovation-sbpce/" target="_blank">Broken Tool Detection System Market Innovation Performance Outlook</a></p>

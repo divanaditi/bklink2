@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-vertical-saas-market-sustainability-maturity-yedrf/" target="_blank">Spain Vertical Saas Market Sustainability Maturity Assessment</a></p>

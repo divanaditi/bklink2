@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-heavy-hydraulic-equipment-industry-40-adoption-j1eqf/" target="_blank">Mobile Heavy Hydraulic Equipment Industry 4.0 Adoption Analysis</a></p>

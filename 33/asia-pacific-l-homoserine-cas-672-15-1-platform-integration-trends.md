@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-l-homoserine-cas-672-15-1-platform-nl1qf/" target="_blank">Asia Pacific L-homoserine Cas 672-15-1 Platform Integration Trends</a></p>

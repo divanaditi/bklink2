@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adhesive-activated-yarn-client-expectations-8i5sf/" target="_blank">Brazil Adhesive Activated Yarn Client Expectations Shift</a></p>

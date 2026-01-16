@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breakout-board-industry-40-adoption-snapshot-yuchf/" target="_blank">Breakout Board Industry 4.0 Adoption Snapshot</a></p>

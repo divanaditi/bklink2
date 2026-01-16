@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photodiode-optocouplers-industry-40-adoption-trends-1sdqf/" target="_blank">Photodiode Optocouplers Industry 4.0 Adoption Trends</a></p>

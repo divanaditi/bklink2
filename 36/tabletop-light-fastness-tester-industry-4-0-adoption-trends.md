@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tabletop-light-fastness-tester-industry-40-adoption-eps1f/" target="_blank">Tabletop Light Fastness Tester Industry 4.0 Adoption Trends</a></p>

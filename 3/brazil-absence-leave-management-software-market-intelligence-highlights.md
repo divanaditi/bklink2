@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-absence-leave-management-software-market-intelligence-tdh2f/" target="_blank">Brazil Absence & Leave Management Software Market Intelligence Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/black-board-industry-40-market-adoption-pixel-peaks-p2zpf/" target="_blank">Black Board Industry 4.0 Market Adoption</a></p>

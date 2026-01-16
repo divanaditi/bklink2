@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomimetic-aircraft-report-market-innovation-regulatory-6yzvf/" target="_blank">Biomimetic Aircraft Report On Market Innovation Regulatory Impact</a></p>

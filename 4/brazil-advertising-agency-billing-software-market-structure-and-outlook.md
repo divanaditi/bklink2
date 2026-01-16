@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-advertising-agency-billing-software-market-structure-rvzef/" target="_blank">Brazil Advertising Agency Billing Software Market Structure and Outlook</a></p>

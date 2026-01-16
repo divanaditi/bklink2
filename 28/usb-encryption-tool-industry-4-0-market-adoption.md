@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usb-encryption-tool-industry-40-market-adoption-the-data-discovery-6mc1f/" target="_blank">Usb Encryption Tool Industry 4.0 Market Adoption</a></p>

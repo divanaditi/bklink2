@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-tissue-fixation-devices-industry-40-adoption-benchmark-gkkkf/" target="_blank">Soft Tissue Fixation Devices Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-managed-print-service-digital-dnt4f/" target="_blank">Brazil Managed Print Service in the Digital Workplace Market Dynamics Overview</a></p>

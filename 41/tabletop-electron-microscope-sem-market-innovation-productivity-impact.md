@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tabletop-electron-microscope-sem-market-innovation-xznyf/" target="_blank">Tabletop Electron Microscope (sem) Market Innovation Productivity Impact</a></p>

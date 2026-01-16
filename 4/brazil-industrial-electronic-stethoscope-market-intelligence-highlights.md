@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-electronic-stethoscope-market-x6e5f/" target="_blank">Brazil Industrial Electronic Stethoscope Market Intelligence Highlights</a></p>

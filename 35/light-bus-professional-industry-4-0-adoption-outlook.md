@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-bus-professional-industry-40-adoption-outlook-bcruf/" target="_blank">Light Bus Professional Industry 4.0 Adoption Outlook</a></p>

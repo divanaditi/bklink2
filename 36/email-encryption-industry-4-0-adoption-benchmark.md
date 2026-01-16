@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/email-encryption-industry-40-adoption-benchmark-hgb2f/" target="_blank">Email Encryption Industry 4.0 Adoption Benchmark</a></p>

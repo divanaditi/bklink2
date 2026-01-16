@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrolyzed-infant-formula-industry-40-adoption-oghqe/" target="_blank">Hydrolyzed Infant Formula Industry 4.0 Adoption Insights</a></p>

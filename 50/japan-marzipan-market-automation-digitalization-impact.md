@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-marzipan-market-automation-digitalization-impact-diice/" target="_blank">Japan Marzipan Market Automation Digitalization Impact</a></p>

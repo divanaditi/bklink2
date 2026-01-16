@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-reality-treadmill-industry-40-adoption-landscape-w5hrf/" target="_blank">Virtual Reality Treadmill Industry 4.0 Adoption Landscape</a></p>

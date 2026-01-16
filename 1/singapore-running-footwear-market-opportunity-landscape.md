@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-running-footwear-market-opportunity-r7rkf/" target="_blank">Singapore Running Footwear Market Opportunity Landscape</a></p>

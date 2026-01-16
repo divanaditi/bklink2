@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-core-materials-market-segments-revenue-beeqf/" target="_blank">Europe Core Materials Market Market Segments, Revenue & CAGR 2026-2033</a></p>

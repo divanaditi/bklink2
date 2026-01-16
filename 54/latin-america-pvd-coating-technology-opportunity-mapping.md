@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pvd-coating-technology-opportunity-mapping-lboof/" target="_blank">Latin America Pvd Coating Technology Opportunity Mapping</a></p>

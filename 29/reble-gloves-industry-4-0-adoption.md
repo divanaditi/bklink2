@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reble-gloves-industry-40-adoption-trailblaze-marketing-trends-cnurf/" target="_blank">Reble Gloves Industry 4.0 Adoption</a></p>

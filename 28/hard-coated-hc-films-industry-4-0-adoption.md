@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-coated-hc-films-industry-40-adoption-dataecho-insights-market-qlglf/" target="_blank">Hard Coated (hc) Films Industry 4.0 Adoption</a></p>

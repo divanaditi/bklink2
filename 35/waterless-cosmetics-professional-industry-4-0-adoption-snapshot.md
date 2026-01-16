@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waterless-cosmetics-professional-industry-40-adoption-wte2e/" target="_blank">Waterless Cosmetics Professional Industry 4.0 Adoption Snapshot</a></p>

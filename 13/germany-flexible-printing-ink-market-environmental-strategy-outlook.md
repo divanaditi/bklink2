@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-flexible-printing-ink-market-environmental-strategy-x0s1e/" target="_blank">Germany Flexible Printing Ink Market Environmental Strategy Outlook</a></p>

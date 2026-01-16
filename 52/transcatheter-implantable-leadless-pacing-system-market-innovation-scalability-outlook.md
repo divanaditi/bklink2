@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transcatheter-implantable-leadless-pacing-system-market-wmo7e/" target="_blank">Transcatheter Implantable Leadless Pacing System Market Innovation Scalability Outlook</a></p>

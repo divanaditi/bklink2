@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insurance-reinsurance-brokerage-industry-40-adoption-f9iqf/" target="_blank">Insurance Reinsurance And Insurance Brokerage Industry 4.0 Adoption Snapshot</a></p>

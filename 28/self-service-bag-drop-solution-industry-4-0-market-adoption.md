@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-service-bag-drop-solution-industry-40-nlbrf/" target="_blank">Self-service Bag Drop Solution Industry 4.0 Market Adoption</a></p>

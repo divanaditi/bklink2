@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sms-firewall-industry-40-adoption-analysis-marketing-minds-unite-t3ktf/" target="_blank">Sms Firewall Industry 4.0 Adoption Analysis</a></p>

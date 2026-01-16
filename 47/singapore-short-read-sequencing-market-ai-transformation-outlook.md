@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-short-read-sequencing-market-ai-mktce/" target="_blank">Singapore Short-read Sequencing Market AI Transformation Outlook</a></p>

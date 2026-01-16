@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/africa-plant-protein-ingredients-market-size-2026-ib6qe/" target="_blank">Africa Plant Protein Ingredients Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-frac-sand-market-scope-summary-market-disruption-reports-kqnjf/" target="_blank">Singapore Frac Sand Market Scope and Summary</a></p>

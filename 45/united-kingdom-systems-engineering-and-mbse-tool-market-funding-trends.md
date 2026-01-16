@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-systems-engineering-mbse-tool-market-ehftf/" target="_blank">United Kingdom Systems Engineering And Mbse Tool Market Funding Trends</a></p>

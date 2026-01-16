@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wheel-center-caps-industry-40-adoption-analysis-full-funnel-experts-b2the/" target="_blank">Wheel Center Caps Industry 4.0 Adoption Analysis</a></p>

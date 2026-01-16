@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crank-arm-elevator-market-innovation-trajectory-tnyye/" target="_blank">Crank Arm Elevator Market Innovation Trajectory</a></p>

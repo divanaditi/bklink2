@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-survey-grade-gnss-receiver-market-7dgof/" target="_blank">Middle East and Africa Survey Grade GNSS Receiver Market Highlights and Insights</a></p>

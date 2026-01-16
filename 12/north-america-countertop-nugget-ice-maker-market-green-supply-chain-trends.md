@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-countertop-nugget-ice-maker-market-fpz2f/" target="_blank">North America Countertop Nugget Ice Maker Market Green Supply Chain Trends</a></p>

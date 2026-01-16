@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-grid-cabinet-industry-40-adoption-analysis-efynf/" target="_blank">Photovoltaic Grid Cabinet Industry 4.0 Adoption Analysis</a></p>

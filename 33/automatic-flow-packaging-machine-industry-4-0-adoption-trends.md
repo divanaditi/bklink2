@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-flow-packaging-machine-industry-40-adoption-hawkf/" target="_blank">Automatic Flow Packaging Machine Industry 4.0 Adoption Trends</a></p>

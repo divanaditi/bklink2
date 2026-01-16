@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/short-cut-yarn-industry-40-adoption-snapshot-186kf/" target="_blank">Short Cut Yarn Industry 4.0 Adoption Snapshot</a></p>

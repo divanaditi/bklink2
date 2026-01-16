@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-wear-resistant-welding-wire-7mwyf/" target="_blank">High Temperature Wear-resistant Welding Wire Industry 4.0 Adoption</a></p>

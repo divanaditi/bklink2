@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-document-processing-industry-40-adoption-nz26f/" target="_blank">Intelligent Document Processing Industry 4.0 Adoption Insights</a></p>

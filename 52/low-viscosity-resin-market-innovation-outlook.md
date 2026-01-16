@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-viscosity-resin-market-innovation-outlook-lexiqn-truer-labs-lctae/" target="_blank">Low-viscosity Resin Market Innovation Outlook</a></p>

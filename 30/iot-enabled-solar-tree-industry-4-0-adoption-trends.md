@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-enabled-solar-tree-industry-40-adoption-trends-researchpivot-eya5f/" target="_blank">Iot Enabled Solar Tree Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-knife-gate-valve-market-strategic-power-sbwzf/" target="_blank">Brazil Electric Knife Gate Valve Market Strategic Market Power</a></p>

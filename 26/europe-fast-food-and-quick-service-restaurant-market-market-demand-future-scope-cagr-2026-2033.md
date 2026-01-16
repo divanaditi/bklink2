@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-fast-food-quick-service-restaurant-market-x2sye/" target="_blank">Europe Fast Food and Quick Service Restaurant Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

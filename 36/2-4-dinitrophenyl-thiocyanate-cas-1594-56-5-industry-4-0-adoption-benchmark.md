@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/24-dinitrophenyl-thiocyanate-cas-1594-56-5-industry-awjxf/" target="_blank">2,4-dinitrophenyl Thiocyanate Cas 1594-56-5 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waterproof-fabrics-industry-40-market-adoption-peakevolvedgehub-4p3fe/" target="_blank">Waterproof Fabrics Industry 4.0 Market Adoption</a></p>

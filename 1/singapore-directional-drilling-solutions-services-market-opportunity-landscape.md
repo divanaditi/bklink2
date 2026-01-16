@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-directional-drilling-solutions-services-rutvf/" target="_blank">Singapore Directional Drilling Solutions & Services Market Opportunity Landscape</a></p>

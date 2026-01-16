@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-heavy-metal-detection-equipment-market-af6be/" target="_blank">Latin America Heavy Metal Detection Equipment Market AI Transformation Outlook</a></p>

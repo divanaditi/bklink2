@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rope-manure-scraper-industry-40-adoption-landscape-tdtlf/" target="_blank">Rope Manure Scraper Industry 4.0 Adoption Landscape</a></p>

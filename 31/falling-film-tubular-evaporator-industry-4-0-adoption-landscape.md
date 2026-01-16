@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/falling-film-tubular-evaporator-industry-40-adoption-landscape-y1p3f/" target="_blank">Falling Film Tubular Evaporator Industry 4.0 Adoption Landscape</a></p>

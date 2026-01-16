@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-photo-colposcopes-market-competitive-d5ike/" target="_blank">Australia Photo Colposcopes Market Competitive Intensity Evaluation</a></p>

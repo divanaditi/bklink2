@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/standalone-automatic-checkweigher-industry-40-adoption-wmqpf/" target="_blank">Standalone Automatic Checkweigher Industry 4.0 Adoption Insights</a></p>

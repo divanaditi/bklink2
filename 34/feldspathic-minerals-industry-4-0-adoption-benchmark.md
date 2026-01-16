@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/feldspathic-minerals-industry-40-adoption-benchmark-lexexp-systems-rjj7e/" target="_blank">Feldspathic Minerals Industry 4.0 Adoption Benchmark</a></p>

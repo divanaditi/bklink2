@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-bottom-balm-industry-40-adoption-status-synthmarket-analysis-qmfzf/" target="_blank">Baby Bottom Balm Industry 4.0 Adoption Status</a></p>

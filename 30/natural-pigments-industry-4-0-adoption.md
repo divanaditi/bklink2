@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-pigments-industry-40-adoption-creative-unconventional-gobxf/" target="_blank">Natural Pigments Industry 4.0 Adoption</a></p>

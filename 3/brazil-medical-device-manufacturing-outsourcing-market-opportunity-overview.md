@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-device-manufacturing-outsourcing-market-wx1kf/" target="_blank">Brazil Medical Device Manufacturing Outsourcing Market Opportunity Overview</a></p>

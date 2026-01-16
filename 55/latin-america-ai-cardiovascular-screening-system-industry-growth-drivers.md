@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-cardiovascular-screening-system-vxfgf/" target="_blank">Latin America Ai Cardiovascular Screening System Industry Growth Drivers</a></p>

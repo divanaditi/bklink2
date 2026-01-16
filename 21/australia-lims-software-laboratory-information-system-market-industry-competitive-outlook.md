@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lims-software-laboratory-information-p98ze/" target="_blank">Australia LIMS Software & Laboratory Information System Market Industry Competitive Outlook</a></p>

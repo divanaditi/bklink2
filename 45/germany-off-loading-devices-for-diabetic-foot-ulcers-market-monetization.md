@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-off-loading-devices-diabetic-foot-avd1f/" target="_blank">Germany Off-loading Devices For Diabetic Foot Ulcers Market Monetization</a></p>

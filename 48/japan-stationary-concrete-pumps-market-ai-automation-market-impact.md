@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-stationary-concrete-pumps-market-ai-automation-s9ruf/" target="_blank">Japan Stationary Concrete Pumps Market AI & Automation Market Impact</a></p>

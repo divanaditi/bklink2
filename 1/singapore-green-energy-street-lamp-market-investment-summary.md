@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-green-energy-street-lamp-market-investment-llwpf/" target="_blank">Singapore Green Energy Street Lamp Market Investment Summary</a></p>

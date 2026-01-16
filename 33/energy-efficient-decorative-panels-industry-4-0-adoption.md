@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-efficient-decorative-panels-industry-khukc/" target="_blank">Energy-efficient Decorative Panels Industry 4.0 Adoption</a></p>

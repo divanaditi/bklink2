@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-insulated-busbars-industry-40-adoption-status-wm5xf/" target="_blank">Flexible Insulated Busbars Industry 4.0 Adoption Status</a></p>

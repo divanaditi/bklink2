@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-commercial-dishwashers-industry-lzbfe/" target="_blank">Household And Commercial Dishwashers Industry 4.0 Adoption Snapshot</a></p>

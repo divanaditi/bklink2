@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-articulated-robot-palletizing-strategic-de5mf/" target="_blank">Australia Articulated Robot For Palletizing Strategic Alignment Factors</a></p>

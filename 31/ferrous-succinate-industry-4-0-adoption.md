@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrous-succinate-industry-40-adoption-lexert-stratent-systems-sp5ff/" target="_blank">Ferrous Succinate Industry 4.0 Adoption</a></p>

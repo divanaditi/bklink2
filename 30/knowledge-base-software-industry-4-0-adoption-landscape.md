@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/knowledge-base-software-industry-40-adoption-landscape-u4mje/" target="_blank">Knowledge Base Software Industry 4.0 Adoption Landscape</a></p>

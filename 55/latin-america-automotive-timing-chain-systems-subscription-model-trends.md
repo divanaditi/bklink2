@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-timing-chain-systems-ujphf/" target="_blank">Latin America Automotive Timing Chain Systems Subscription Model Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-anthracite-market-automation-long-term-trends-4gloe/" target="_blank">Japan Anthracite Market Automation Long-Term Trends</a></p>

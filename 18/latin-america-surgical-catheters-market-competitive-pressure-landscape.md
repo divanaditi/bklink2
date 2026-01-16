@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-surgical-catheters-market-competitive-yr36e/" target="_blank">Latin America Surgical Catheters Market Competitive Pressure Landscape</a></p>

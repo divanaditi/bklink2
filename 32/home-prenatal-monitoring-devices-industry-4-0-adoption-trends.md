@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-prenatal-monitoring-devices-industry-40-azzwf/" target="_blank">Home Prenatal Monitoring Devices Industry 4.0 Adoption Trends</a></p>

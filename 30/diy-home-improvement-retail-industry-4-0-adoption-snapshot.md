@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diy-home-improvement-retail-industry-40-adoption-f1btf/" target="_blank">Diy Home Improvement Retail Industry 4.0 Adoption Snapshot</a></p>

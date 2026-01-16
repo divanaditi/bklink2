@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-heat-shrinkable-packaging-market-mgjme/" target="_blank">France Heat Shrinkable Packaging Market Sustainability Differentiation</a></p>

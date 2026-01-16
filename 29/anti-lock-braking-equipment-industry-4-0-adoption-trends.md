@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-lock-braking-equipment-industry-40-adoption-trends-datanestle-bokff/" target="_blank">Anti-lock Braking Equipment Industry 4.0 Adoption Trends</a></p>

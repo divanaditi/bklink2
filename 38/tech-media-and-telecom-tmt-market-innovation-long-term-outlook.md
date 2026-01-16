@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tech-media-telecom-tmt-market-innovation-long-term-outlook-nfacf/" target="_blank">Tech, Media And Telecom (tmt) Market Innovation Long-Term Outlook</a></p>

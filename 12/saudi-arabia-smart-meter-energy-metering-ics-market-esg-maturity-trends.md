@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-smart-meter-energy-metering-ics-market-0ynjf/" target="_blank">Saudi Arabia Smart Meter Energy Metering Ics Market ESG Maturity Trends</a></p>

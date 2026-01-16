@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mobile-game-app-localization-services-1ixef/" target="_blank">Singapore Mobile Game App Localization Services Market Environmental Footprint Outlook</a></p>

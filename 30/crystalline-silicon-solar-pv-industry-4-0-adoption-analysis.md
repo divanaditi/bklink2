@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crystalline-silicon-solar-pv-industry-40-adoption-omrwf/" target="_blank">Crystalline Silicon Solar Pv Industry 4.0 Adoption Analysis</a></p>

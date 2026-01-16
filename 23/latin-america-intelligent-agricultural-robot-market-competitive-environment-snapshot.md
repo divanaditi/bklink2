@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-agricultural-robot-market-1ycqf/" target="_blank">Latin America Intelligent Agricultural Robot Market Competitive Environment Snapshot</a></p>

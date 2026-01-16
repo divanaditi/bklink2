@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/service-management-solution-industry-40-adoption-gkrse/" target="_blank">It Service Management Solution Industry 4.0 Adoption</a></p>

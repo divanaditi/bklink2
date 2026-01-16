@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/door-hardware-market-size-2026-leaders-tech-risk-2033-bridge-market-3jb6f/" target="_blank">Door Hardware Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

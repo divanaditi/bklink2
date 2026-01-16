@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-stearate-cas-112-61-8-industry-40-adoption-rzbdf/" target="_blank">Methyl Stearate Cas 112-61-8 Industry 4.0 Adoption Snapshot</a></p>

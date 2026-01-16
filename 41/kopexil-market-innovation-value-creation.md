@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kopexil-market-innovation-value-creation-the-consumer-mindset-lb9ff/" target="_blank">Kopexil Market Innovation Value Creation</a></p>

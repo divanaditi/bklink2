@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-heated-tobacco-products-htps-professional-s8k3f/" target="_blank">Brazil Heated Tobacco Products (htps) Professional Market Forecast</a></p>

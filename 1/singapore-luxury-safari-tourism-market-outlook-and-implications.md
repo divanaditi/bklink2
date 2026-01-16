@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-luxury-safari-tourism-market-outlook-implications-scijf/" target="_blank">Singapore Luxury Safari Tourism Market Outlook and Implications</a></p>

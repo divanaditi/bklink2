@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/very-high-frequency-data-exchange-system-market-innovation-r9gie/" target="_blank">Very High Frequency Data Exchange System Market Innovation Fundamentals</a></p>

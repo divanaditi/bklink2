@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bahrain-ict-market-size-2026-roi-tech-demand-2033-lexexq-holdings-tae9e/" target="_blank">Bahrain ICT Market Market Size 2026 | ROI, Tech & Demand 2033</a></p>

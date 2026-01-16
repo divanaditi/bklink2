@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tufted-carpet-rug-market-growth-implications-95uef/" target="_blank">Latin America Tufted Carpet and Rug Market Growth and Implications</a></p>

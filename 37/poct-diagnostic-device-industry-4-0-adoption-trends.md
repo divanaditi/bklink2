@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poct-diagnostic-device-industry-40-adoption-ztjjf/" target="_blank">Poct Diagnostic Device Industry 4.0 Adoption Trends</a></p>

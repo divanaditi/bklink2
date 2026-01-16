@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-diabetes-management-market-automation-ubh8e/" target="_blank">Singapore Smart Diabetes Management Market Automation Market Evolution</a></p>

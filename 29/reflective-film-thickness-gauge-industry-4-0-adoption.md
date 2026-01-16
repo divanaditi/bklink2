@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reflective-film-thickness-gauge-industry-40-pppcf/" target="_blank">Reflective Film Thickness Gauge Industry 4.0 Adoption</a></p>

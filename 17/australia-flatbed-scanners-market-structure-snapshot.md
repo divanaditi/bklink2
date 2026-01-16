@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-flatbed-scanners-market-structure-snapshot-89llf/" target="_blank">Australia Flatbed Scanners Market Structure Snapshot</a></p>

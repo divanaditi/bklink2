@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-petroleum-resins-market-green-xvvjf/" target="_blank">Asia Pacific Petroleum Resins Market Green Operations Landscape</a></p>

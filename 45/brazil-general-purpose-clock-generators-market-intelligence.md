@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-general-purpose-clock-generators-market-intelligence-hh0xf/" target="_blank">Brazil General Purpose Clock Generators Market Intelligence</a></p>

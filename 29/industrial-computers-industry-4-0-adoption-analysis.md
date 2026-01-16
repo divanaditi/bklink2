@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-computers-industry-40-adoption-analysis-vitwf/" target="_blank">Industrial Computers Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recon-software-market-3ucre/" target="_blank">Latin America Recon Software Market Industry Competition Overview</a></p>

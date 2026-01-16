@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-roof-assembly-industry-40-adoption-analysis-l6m3e/" target="_blank">Car Roof Assembly Industry 4.0 Adoption Analysis</a></p>

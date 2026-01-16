@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-backup-recovery-software-market-innovation-opportunity-g4vnf/" target="_blank">Cloud Backup & Recovery Software Market Innovation Opportunity Landscape</a></p>

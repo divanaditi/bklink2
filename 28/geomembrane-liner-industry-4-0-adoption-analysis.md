@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/geomembrane-liner-industry-40-adoption-analysis-ricff/" target="_blank">Geomembrane Liner Industry 4.0 Adoption Analysis</a></p>

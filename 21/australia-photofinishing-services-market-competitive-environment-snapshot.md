@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-photofinishing-services-market-competitive-g0sie/" target="_blank">Australia Photofinishing Services Market Competitive Environment Snapshot</a></p>

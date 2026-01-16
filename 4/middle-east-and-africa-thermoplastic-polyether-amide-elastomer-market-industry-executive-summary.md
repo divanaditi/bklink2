@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermoplastic-polyether-fhctf/" target="_blank">Middle East and Africa Thermoplastic Polyether Amide Elastomer Market Industry Executive Summary</a></p>

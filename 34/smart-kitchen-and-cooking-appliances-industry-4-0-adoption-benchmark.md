@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-kitchen-cooking-appliances-industry-x74of/" target="_blank">Smart Kitchen And Cooking Appliances Industry 4.0 Adoption Benchmark</a></p>

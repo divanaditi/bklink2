@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hd4096-high-definition-technology-market-myz6e/" target="_blank">Hd4096 High Definition Technology Market Innovation Capability Assessment</a></p>

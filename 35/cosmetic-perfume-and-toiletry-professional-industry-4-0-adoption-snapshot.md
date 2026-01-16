@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-perfume-toiletry-professional-industry-qw6fe/" target="_blank">Cosmetic, Perfume And Toiletry Professional Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-portable-soil-field-testing-equipment-market-xhbkf/" target="_blank">South Korea Portable Soil Field Testing Equipment Market Competitive Positioning</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ribbon-cable-assemblies-market-innovation-opportunity-v1hue/" target="_blank">Ribbon Cable Assemblies Market Innovation Opportunity Landscape</a></p>

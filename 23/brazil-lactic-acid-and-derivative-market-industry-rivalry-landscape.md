@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lactic-acid-derivative-market-industry-rivalry-1w96f/" target="_blank">Brazil Lactic Acid and Derivative Market Industry Rivalry Landscape</a></p>

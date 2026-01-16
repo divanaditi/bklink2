@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-in-person-community-management-software-xnnqf/" target="_blank">Brazil In-Person Community Management Software Market Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-mining-surveying-equipment-market-decarbonization-2aasf/" target="_blank">China Mining Surveying Equipment Market Decarbonization Pathways</a></p>

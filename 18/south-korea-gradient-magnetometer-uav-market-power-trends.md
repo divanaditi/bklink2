@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gradient-magnetometer-uav-vjmzf/" target="_blank">South Korea Gradient Magnetometer UAV Market Power Trends</a></p>

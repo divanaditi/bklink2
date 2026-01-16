@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/timer-market-innovation-forces-analysis-axert-axent-labs-o1qof/" target="_blank">Timer Market Innovation Forces Analysis</a></p>

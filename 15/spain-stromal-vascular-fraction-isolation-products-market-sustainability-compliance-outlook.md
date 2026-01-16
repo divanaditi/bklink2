@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-stromal-vascular-fraction-isolation-rtkbf/" target="_blank">Spain Stromal Vascular Fraction Isolation Products Market Sustainability Compliance Outlook</a></p>

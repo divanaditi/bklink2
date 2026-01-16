@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switch-gate-industry-40-adoption-primetrend-research-blpje/" target="_blank">Switch Gate Industry 4.0 Adoption</a></p>

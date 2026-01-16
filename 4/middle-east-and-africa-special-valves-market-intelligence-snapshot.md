@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-special-valves-market-vet2f/" target="_blank">Middle East and Africa Special Valves Market Intelligence Snapshot</a></p>

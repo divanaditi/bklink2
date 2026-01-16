@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearables-detect-infection-market-innovation-operational-yw9je/" target="_blank">Wearables For Detect Infection Market Innovation Operational Impact</a></p>

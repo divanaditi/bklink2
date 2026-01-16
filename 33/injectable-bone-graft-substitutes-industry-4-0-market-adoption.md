@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/injectable-bone-graft-substitutes-industry-40-market-wysuf/" target="_blank">Injectable Bone Graft Substitutes Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-park-model-rv-market-ai-long-term-outlook-ke2ge/" target="_blank">Malaysia Park Model RV Market AI Long-Term Outlook</a></p>

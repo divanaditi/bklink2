@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ballistic-laser-rangefinder-4qzwf/" target="_blank">Middle East and Africa Ballistic Laser Rangefinder Market Environmental Efficiency Dynamics</a></p>

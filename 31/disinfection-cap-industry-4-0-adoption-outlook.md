@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disinfection-cap-industry-40-adoption-outlook-lexexg-group-lsoue/" target="_blank">Disinfection Cap Industry 4.0 Adoption Outlook</a></p>

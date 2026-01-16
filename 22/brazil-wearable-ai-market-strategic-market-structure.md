@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wearable-ai-market-strategic-structure-0lnuf/" target="_blank">Brazil Wearable AI Market Strategic Market Structure</a></p>

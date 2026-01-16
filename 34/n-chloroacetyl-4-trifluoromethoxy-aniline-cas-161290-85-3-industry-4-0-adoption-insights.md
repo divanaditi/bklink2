@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-chloroacetyl-4-trifluoromethoxyaniline-cas-161290-85-3-vwczf/" target="_blank">N-(chloroacetyl)-4-(trifluoromethoxy)aniline Cas 161290-85-3 Industry 4.0 Adoption Insights</a></p>

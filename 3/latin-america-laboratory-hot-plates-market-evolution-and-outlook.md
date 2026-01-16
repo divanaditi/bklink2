@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-laboratory-hot-plates-market-evolution-outlook-hqnaf/" target="_blank">Latin America Laboratory Hot Plates Market Evolution and Outlook</a></p>

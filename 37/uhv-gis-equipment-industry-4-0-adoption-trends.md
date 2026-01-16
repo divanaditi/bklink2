@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uhv-gis-equipment-industry-40-adoption-trends-pulviq-analytics-alu1f/" target="_blank">Uhv Gis Equipment Industry 4.0 Adoption Trends</a></p>

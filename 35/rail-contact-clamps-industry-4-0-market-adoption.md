@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rail-contact-clamps-industry-40-market-adoption-xneke/" target="_blank">Rail Contact Clamps Industry 4.0 Market Adoption</a></p>

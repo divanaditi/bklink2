@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-fabric-industry-40-adoption-snapshot-jchrf/" target="_blank">Hybrid Fabric Industry 4.0 Adoption Snapshot</a></p>

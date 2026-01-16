@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fintech-market-size-2026-leaders-z5vge/" target="_blank">Singapore Fintech Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

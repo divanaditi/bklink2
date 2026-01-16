@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-hose-reel-industry-40-adoption-benchmark-qzjsf/" target="_blank">Electric Hose Reel Industry 4.0 Adoption Benchmark</a></p>

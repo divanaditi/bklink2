@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lip-care-products-industry-40-market-adoption-growths-genius-u5g7e/" target="_blank">Lip Care Products Industry 4.0 Market Adoption</a></p>

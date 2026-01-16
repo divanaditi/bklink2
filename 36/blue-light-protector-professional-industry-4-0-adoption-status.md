@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blue-light-protector-professional-industry-40-adoption-55s4e/" target="_blank">Blue Light Protector Professional Industry 4.0 Adoption Status</a></p>

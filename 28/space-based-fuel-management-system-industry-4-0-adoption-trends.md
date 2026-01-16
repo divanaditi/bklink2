@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/space-based-fuel-management-system-industry-40-adoption-gkqbf/" target="_blank">Space-based Fuel Management System Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-utility-vehicle-rental-service-europe-8sbkf/" target="_blank">Latin America Utility Vehicle Rental Service Europe Market Dynamics</a></p>

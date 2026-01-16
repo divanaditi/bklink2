@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lasers-cosmetic-surgery-market-power-lkjre/" target="_blank">Australia Lasers for Cosmetic Surgery Market Power Trends</a></p>

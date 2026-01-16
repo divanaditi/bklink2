@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-microscope-measurement-xz8ve/" target="_blank">United Kingdom Microscope Measurement Software Market Climate Transition Trends</a></p>

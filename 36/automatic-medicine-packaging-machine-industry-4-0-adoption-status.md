@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-medicine-packaging-machine-industry-dq8of/" target="_blank">Automatic Medicine Packaging Machine Industry 4.0 Adoption Status</a></p>

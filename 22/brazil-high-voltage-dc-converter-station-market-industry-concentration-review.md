@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-voltage-dc-converter-station-market-industry-dkcrf/" target="_blank">Brazil High Voltage DC Converter Station Market Industry Concentration Review</a></p>

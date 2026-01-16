@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nbn-antibody-industry-40-adoption-status-i9bqf/" target="_blank">Nbn Antibody Industry 4.0 Adoption Status</a></p>

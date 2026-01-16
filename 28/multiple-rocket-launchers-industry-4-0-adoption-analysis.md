@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multiple-rocket-launchers-industry-40-adoption-urgxf/" target="_blank">Multiple Rocket Launchers Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-acid-catalysts-paint-market-competitive-vb4df/" target="_blank">South Korea Acid Catalysts for Paint Market Competitive Pressure Analysis</a></p>

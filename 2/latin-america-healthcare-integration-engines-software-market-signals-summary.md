@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-integration-engines-software-nh1vf/" target="_blank">Latin America Healthcare Integration Engines Software Market Signals Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chrome-moly-pipes-industry-40-adoption-insights-lexiqh-nexal-group-eljre/" target="_blank">Chrome Moly Pipes Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scandium-foil-sheet-market-innovation-drivers-lexiqj-solutions-jfcie/" target="_blank">Scandium Foil Scandium Sheet Market Innovation Drivers</a></p>

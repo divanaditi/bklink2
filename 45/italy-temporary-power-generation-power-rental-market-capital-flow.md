@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-temporary-power-generationpower-rental-btkgf/" target="_blank">Italy Temporary Power Generation/power Rental Market Capital Flow</a></p>

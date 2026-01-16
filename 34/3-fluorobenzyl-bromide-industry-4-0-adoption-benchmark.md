@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-fluorobenzyl-bromide-industry-40-adoption-benchmark-evkgf/" target="_blank">3-fluorobenzyl Bromide Industry 4.0 Adoption Benchmark</a></p>

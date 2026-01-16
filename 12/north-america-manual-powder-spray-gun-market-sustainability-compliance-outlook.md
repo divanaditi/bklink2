@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-manual-powder-spray-gun-market-sustainability-0u08f/" target="_blank">North America Manual Powder Spray Gun Market Sustainability Compliance Outlook</a></p>

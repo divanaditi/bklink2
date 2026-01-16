@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-use-ophthalmic-surgical-knives-industry-40-ljucf/" target="_blank">Single Use Ophthalmic Surgical Knives Industry 4.0 Adoption Trends</a></p>

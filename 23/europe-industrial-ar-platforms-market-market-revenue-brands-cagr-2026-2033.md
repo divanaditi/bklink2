@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-ar-platforms-market-revenue-brands-pv2nf/" target="_blank">Europe Industrial AR Platforms Market Market Revenue, Brands & CAGR 2026-2033</a></p>

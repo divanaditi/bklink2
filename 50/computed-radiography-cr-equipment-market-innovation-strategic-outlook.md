@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computed-radiography-cr-equipment-market-innovation-strategic-dg9fe/" target="_blank">Computed Radiography (cr) Equipment Market Innovation Strategic Outlook</a></p>

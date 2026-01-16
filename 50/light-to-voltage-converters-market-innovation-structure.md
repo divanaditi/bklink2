@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-voltage-converters-market-innovation-structure-lexexs-systems-2bxge/" target="_blank">Light To Voltage Converters Market Innovation Structure</a></p>

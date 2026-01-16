@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-confectionery-market-size-2026-supply-risk-cqoif/" target="_blank">Functional Confectionery Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

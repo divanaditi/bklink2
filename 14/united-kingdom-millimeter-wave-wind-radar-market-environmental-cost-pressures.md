@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-millimeter-wave-wind-radar-market-bfcee/" target="_blank">United Kingdom Millimeter Wave Wind Radar Market Environmental Cost Pressures</a></p>

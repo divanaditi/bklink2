@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beauty-olive-oil-industry-40-adoption-landscape-lq0zf/" target="_blank">Beauty Olive Oil Industry 4.0 Adoption Landscape</a></p>

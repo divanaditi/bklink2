@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tile-beautifying-agent-industry-40-adoption-benchmark-a47xf/" target="_blank">Tile Beautifying Agent Industry 4.0 Adoption Benchmark</a></p>

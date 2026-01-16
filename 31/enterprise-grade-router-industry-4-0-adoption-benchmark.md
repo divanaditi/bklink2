@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-grade-router-industry-40-adoption-benchmark-evoinsights-qjorf/" target="_blank">Enterprise-grade Router Industry 4.0 Adoption Benchmark</a></p>

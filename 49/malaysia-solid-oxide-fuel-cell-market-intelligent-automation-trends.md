@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-solid-oxide-fuel-cell-market-intelligent-automation-kttne/" target="_blank">Malaysia Solid Oxide Fuel Cell Market Intelligent Automation Trends</a></p>

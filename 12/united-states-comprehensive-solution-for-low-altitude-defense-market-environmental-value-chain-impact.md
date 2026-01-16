@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-comprehensive-solution-low-altitude-umjbf/" target="_blank">United States Comprehensive Solution For Low-altitude Defense Market Environmental Value Chain Impact</a></p>

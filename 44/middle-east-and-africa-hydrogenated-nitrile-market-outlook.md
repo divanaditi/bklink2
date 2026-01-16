@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-hydrogenated-nitrile-ybk5f/" target="_blank">Middle East and Africa Hydrogenated Nitrile Market Outlook</a></p>

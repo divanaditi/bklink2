@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-chips-market-innovation-technology-adoption-clevergauge-f9cif/" target="_blank">Iot Chips Market Innovation Technology Adoption</a></p>

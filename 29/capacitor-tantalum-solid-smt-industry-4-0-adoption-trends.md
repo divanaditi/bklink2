@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitor-tantalum-solid-smt-industry-40-adoption-trends-ujlff/" target="_blank">Capacitor Tantalum Solid Smt Industry 4.0 Adoption Trends</a></p>

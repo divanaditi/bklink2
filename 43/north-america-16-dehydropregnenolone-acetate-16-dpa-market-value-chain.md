@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-16-dehydropregnenolone-acetate-16-dpa-q8qaf/" target="_blank">North America 16-dehydropregnenolone Acetate (16-dpa) Market Value Chain</a></p>

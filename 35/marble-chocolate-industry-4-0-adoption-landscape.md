@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marble-chocolate-industry-40-adoption-landscape-knowledge-ideas-2souf/" target="_blank">Marble Chocolate Industry 4.0 Adoption Landscape</a></p>

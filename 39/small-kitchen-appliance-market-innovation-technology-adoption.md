@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-kitchen-appliance-market-innovation-technology-f5tze/" target="_blank">Small Kitchen Appliance Market Innovation Technology Adoption</a></p>

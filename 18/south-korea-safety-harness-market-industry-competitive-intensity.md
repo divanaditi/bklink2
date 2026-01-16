@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-safety-harness-market-industry-competitive-k5xff/" target="_blank">South Korea Safety Harness Market Industry Competitive Intensity</a></p>

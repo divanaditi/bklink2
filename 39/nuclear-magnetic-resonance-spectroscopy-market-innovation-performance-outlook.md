@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nuclear-magnetic-resonance-spectroscopy-5b3ie/" target="_blank">Nuclear Magnetic Resonance Spectroscopy Market Innovation Performance Outlook</a></p>

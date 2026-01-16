@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interactive-voice-response-ivr-systems-professional-vhwyf/" target="_blank">Interactive Voice Response (ivr) Systems Professional Industry 4.0 Adoption Outlook</a></p>

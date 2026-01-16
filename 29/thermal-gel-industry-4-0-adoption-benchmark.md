@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-gel-industry-40-adoption-benchmark-equityvista-research-v3cmf/" target="_blank">Thermal Gel Industry 4.0 Adoption Benchmark</a></p>

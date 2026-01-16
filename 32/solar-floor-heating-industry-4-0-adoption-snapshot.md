@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-floor-heating-industry-40-adoption-snapshot-mdclf/" target="_blank">Solar Floor Heating Industry 4.0 Adoption Snapshot</a></p>

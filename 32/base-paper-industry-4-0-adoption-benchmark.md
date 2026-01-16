@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/base-paper-industry-40-adoption-benchmark-prismedge-market-insights-u3ilf/" target="_blank">Base Paper Industry 4.0 Adoption Benchmark</a></p>

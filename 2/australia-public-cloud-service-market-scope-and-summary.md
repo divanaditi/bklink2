@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-public-cloud-service-market-scope-summary-6thnf/" target="_blank">Australia Public Cloud Service Market Scope and Summary</a></p>

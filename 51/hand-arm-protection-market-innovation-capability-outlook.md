@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-arm-protection-market-innovation-capability-jbpdf/" target="_blank">Hand & Arm Protection Market Innovation Capability Outlook</a></p>

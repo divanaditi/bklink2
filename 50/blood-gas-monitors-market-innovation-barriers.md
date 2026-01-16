@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-gas-monitors-market-innovation-yvwne/" target="_blank">Blood Gas Monitors Market Innovation Barriers</a></p>

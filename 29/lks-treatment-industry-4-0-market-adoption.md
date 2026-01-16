@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lks-treatment-industry-40-market-adoption-ect6f/" target="_blank">Lks Treatment Industry 4.0 Market Adoption</a></p>

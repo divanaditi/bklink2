@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-uniforms-industry-40-adoption-benchmark-x1sxf/" target="_blank">Hotel Uniforms Industry 4.0 Adoption Benchmark</a></p>

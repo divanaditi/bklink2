@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-structural-systems-industry-40-adoption-cynpf/" target="_blank">Pneumatic Structural Systems Industry 4.0 Adoption Status</a></p>

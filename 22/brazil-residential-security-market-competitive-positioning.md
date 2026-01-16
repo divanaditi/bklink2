@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-residential-security-market-competitive-gipyf/" target="_blank">Brazil Residential Security Market Competitive Positioning</a></p>

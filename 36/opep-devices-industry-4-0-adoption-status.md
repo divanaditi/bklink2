@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/opep-devices-industry-40-adoption-status-global-data-compass-nujoe/" target="_blank">Opep Devices Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-automatic-hospital-doors-market-hxycf/" target="_blank">United States Automatic Hospital Doors Market Innovation</a></p>

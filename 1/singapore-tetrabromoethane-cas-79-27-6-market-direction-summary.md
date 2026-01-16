@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tetrabromoethane-cas-79-27-6-market-tsv9f/" target="_blank">Singapore Tetrabromoethane (CAS 79-27-6) Market Direction Summary</a></p>

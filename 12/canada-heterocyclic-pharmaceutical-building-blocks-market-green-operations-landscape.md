@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-heterocyclic-pharmaceutical-building-blocks-market-bsp4f/" target="_blank">Canada Heterocyclic Pharmaceutical Building Blocks Market Green Operations Landscape</a></p>

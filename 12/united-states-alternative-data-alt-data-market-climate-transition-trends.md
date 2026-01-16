@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-alternative-data-alt-data-market-climate-b558f/" target="_blank">United States Alternative Data (alt-data) Market Climate Transition Trends</a></p>

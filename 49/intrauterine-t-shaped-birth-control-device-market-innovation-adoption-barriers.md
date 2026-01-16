@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intrauterine-t-shaped-birth-control-device-market-innovation-mxasf/" target="_blank">Intrauterine T-shaped Birth Control Device Market Innovation Adoption Barriers</a></p>

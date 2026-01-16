@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-cheque-scanning-system-industry-40-adoption-pjtmf/" target="_blank">Mobile Cheque Scanning System Industry 4.0 Adoption Analysis</a></p>

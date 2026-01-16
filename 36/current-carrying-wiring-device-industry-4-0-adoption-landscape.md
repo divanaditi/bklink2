@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/current-carrying-wiring-device-industry-40-adoption-fxryf/" target="_blank">Current-carrying Wiring Device Industry 4.0 Adoption Landscape</a></p>

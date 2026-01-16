@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-vehicle-lightweight-components-industry-hbdff/" target="_blank">New Energy Vehicle Lightweight Components Industry 4.0 Adoption Trends</a></p>

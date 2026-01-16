@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-spending-food-delivery-market-competitive-xb2se/" target="_blank">Latin America IT Spending in Food Delivery Market Competitive Evolution</a></p>

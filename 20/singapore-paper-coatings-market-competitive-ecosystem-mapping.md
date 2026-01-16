@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-paper-coatings-market-competitive-f5osf/" target="_blank">Singapore Paper Coatings Market Competitive Ecosystem Mapping</a></p>

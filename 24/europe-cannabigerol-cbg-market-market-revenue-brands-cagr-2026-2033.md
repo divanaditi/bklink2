@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cannabigerol-cbg-market-revenue-brands-cagr-o9v8f/" target="_blank">Europe Cannabigerol (CBG) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

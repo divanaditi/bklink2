@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/25-dimethylresorcinol-cas-488-87-9-industry-40-9nuqf/" target="_blank">2,5-dimethylresorcinol Cas 488-87-9 Industry 4.0 Adoption Trends</a></p>

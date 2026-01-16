@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/central-dust-collectors-industry-40-adoption-so68f/" target="_blank">Central Dust Collectors Industry 4.0 Adoption Snapshot</a></p>

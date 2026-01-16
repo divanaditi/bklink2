@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-soldier-systems-market-outlook-key-insights-zu6qf/" target="_blank">Brazil Soldier Systems Market Outlook and Key Insights</a></p>

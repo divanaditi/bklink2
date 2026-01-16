@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-software-defined-radios-market-ai-automation-evoinsights-2xeye/" target="_blank">Singapore Software Defined Radios Market AI & Automation</a></p>

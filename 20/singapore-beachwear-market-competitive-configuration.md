@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-beachwear-market-competitive-configuration-oi3bf/" target="_blank">Singapore Beachwear Market Competitive Configuration</a></p>

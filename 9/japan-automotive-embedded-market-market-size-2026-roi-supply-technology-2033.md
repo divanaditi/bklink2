@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-embedded-market-size-2026-roi-supply-pxe3f/" target="_blank">Japan Automotive Embedded Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

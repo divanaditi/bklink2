@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-rubber-roof-shingle-workforce-transformation-lexexh-holdings-k0f5e/" target="_blank">Italy Rubber Roof Shingle Workforce Transformation</a></p>

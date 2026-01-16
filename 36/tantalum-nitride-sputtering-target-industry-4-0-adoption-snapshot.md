@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tantalum-nitride-sputtering-target-industry-40-adoption-h9dhf/" target="_blank">Tantalum Nitride Sputtering Target Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-polyphthalamide-ppa-resins-industry-overview-quantalx-group-vdntf/" target="_blank">Brazil Polyphthalamide (ppa) Resins Industry Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-control-box-industry-40-adoption-landscape-ao78f/" target="_blank">Fire Control Box Industry 4.0 Adoption Landscape</a></p>

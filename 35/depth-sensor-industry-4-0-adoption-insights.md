@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/depth-sensor-industry-40-adoption-insights-emerging-markets-insight-kdhue/" target="_blank">Depth Sensor Industry 4.0 Adoption Insights</a></p>

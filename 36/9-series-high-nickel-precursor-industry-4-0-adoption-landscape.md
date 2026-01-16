@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/9-series-high-nickel-precursor-industry-40-s2uff/" target="_blank">9 Series High Nickel Precursor Industry 4.0 Adoption Landscape</a></p>

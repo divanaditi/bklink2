@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eye-smudge-brush-industry-40-adoption-insightful-analyst-market-curxe/" target="_blank">Eye Smudge Brush Industry 4.0 Adoption</a></p>

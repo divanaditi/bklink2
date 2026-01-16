@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malachite-extract-industry-40-adoption-insights-e2hlf/" target="_blank">Malachite Extract Industry 4.0 Adoption Insights</a></p>

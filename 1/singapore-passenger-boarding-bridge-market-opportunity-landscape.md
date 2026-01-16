@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passenger-boarding-bridge-market-9vhtf/" target="_blank">Singapore Passenger Boarding Bridge Market Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-galvanized-plate-market-climate-accountability-trends-inpme/" target="_blank">Germany Galvanized Plate Market Climate Accountability Trends</a></p>

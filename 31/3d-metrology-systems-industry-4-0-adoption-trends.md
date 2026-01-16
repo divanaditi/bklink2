@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-metrology-systems-industry-40-adoption-trends-vcupe/" target="_blank">3d Metrology Systems Industry 4.0 Adoption Trends</a></p>

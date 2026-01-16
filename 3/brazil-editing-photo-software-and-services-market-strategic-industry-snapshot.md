@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-editing-photo-software-services-market-r7gaf/" target="_blank">Brazil Editing Photo Software and Services Market Strategic Industry Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/game-table-industry-40-adoption-electrointel-research-eeuwf/" target="_blank">Game Table Industry 4.0 Adoption</a></p>

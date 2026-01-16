@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pigment-violet-1-cas-1326-03-0-industry-40-adoption-j9bjf/" target="_blank">Pigment Violet 1 Cas 1326-03-0 Industry 4.0 Adoption</a></p>

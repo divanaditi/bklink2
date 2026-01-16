@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vision-sensor-industry-40-adoption-analysis-optiorag-holdings-typwf/" target="_blank">Vision Sensor Industry 4.0 Adoption Analysis</a></p>

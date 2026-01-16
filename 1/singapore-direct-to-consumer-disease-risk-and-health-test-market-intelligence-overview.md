@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-direct-to-consumer-disease-risk-health-test-swttf/" target="_blank">Singapore Direct-to-consumer Disease Risk and Health Test Market Intelligence Overview</a></p>

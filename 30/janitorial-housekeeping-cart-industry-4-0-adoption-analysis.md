@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/janitorial-housekeeping-cart-industry-40-6chxe/" target="_blank">Janitorial Housekeeping Cart Industry 4.0 Adoption Analysis</a></p>

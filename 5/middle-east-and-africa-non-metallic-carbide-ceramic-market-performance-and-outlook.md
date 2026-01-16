@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-metallic-carbide-0amkf/" target="_blank">Middle East and Africa Non-Metallic carbide ceramic Market Performance and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-freight-charter-market-analysis-axale-partners-26stf/" target="_blank">Saudi Arabia Freight Charter Market Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-equipment-mining-market-strategic-takeaways-hltff/" target="_blank">Latin America Equipment for Mining Market Strategic Takeaways</a></p>

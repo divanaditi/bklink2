@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-contract-development-manufacturing-organization-x7x3e/" target="_blank">Europe Contract Development & Manufacturing Organization (cdmo|cmo) Market Environmental Strategy Mapping</a></p>

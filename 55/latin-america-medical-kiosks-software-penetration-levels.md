@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-kiosks-software-penetration-141hf/" target="_blank">Latin America Medical Kiosks Software Penetration Levels</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-scaffold-tower-industry-40-adoption-trends-axjlf/" target="_blank">Mobile Scaffold Tower Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-garage-lifting-equipment-market-industry-of6xf/" target="_blank">Brazil Garage Lifting Equipment Market Industry Rivalry Landscape</a></p>

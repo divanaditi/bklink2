@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-left-handed-outswing-commercial-entry-door-market-fbvsf/" target="_blank">Brazil Left handed Outswing Commercial Entry Door Market Competitive Balance Analysis</a></p>

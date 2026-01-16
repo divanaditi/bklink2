@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sanitary-storage-tank-market-innovation-acceleration-trends-jrejf/" target="_blank">Sanitary Storage Tank Market Innovation Acceleration Trends</a></p>

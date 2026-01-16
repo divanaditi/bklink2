@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-entrance-guard-controller-market-w51cf/" target="_blank">Middle East and Africa Entrance Guard Controller Market Opportunities</a></p>

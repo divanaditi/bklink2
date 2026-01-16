@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-die-bonding-adhesive-industry-40-adoption-trends-z9knf/" target="_blank">Led Die Bonding Adhesive Industry 4.0 Adoption Trends</a></p>

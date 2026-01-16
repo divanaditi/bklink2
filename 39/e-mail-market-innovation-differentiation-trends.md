@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-mail-market-innovation-differentiation-trends-xk4me/" target="_blank">E-mail Market Innovation Differentiation Trends</a></p>

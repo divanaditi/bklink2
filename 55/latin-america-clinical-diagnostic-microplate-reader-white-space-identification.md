@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clinical-diagnostic-microplate-reader-4m32f/" target="_blank">Latin America Clinical Diagnostic Microplate Reader White-Space Identification</a></p>

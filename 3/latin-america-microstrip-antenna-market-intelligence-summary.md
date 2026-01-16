@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-microstrip-antenna-market-intelligence-gxknf/" target="_blank">Latin America Microstrip Antenna Market Intelligence Summary</a></p>

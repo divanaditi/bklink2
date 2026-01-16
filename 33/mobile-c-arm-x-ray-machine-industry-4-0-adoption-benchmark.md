@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile%C3%A2-c-arm%C3%A2-x-ray%C3%A2-machine-industry-40-adoption-kh8yf/" target="_blank">Mobileâ c-armâ x-rayâ machine Industry 4.0 Adoption Benchmark</a></p>

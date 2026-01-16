@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-telecom-energy-management-q2u0e/" target="_blank">Latin America Telecom Energy Management System Market Industry Competitive Dynamics</a></p>

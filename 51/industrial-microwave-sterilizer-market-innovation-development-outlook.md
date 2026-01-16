@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-microwave-sterilizer-market-innovation-f0fyf/" target="_blank">Industrial Microwave Sterilizer Market Innovation Development Outlook</a></p>

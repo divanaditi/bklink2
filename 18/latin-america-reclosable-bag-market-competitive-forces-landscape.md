@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-reclosable-bag-market-competitive-forces-kfuze/" target="_blank">Latin America Reclosable Bag Market Competitive Forces Landscape</a></p>

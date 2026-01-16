@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-refined-paraffin-wax-industry-40-adoption-snapshot-1f60e/" target="_blank">Semi Refined Paraffin Wax Industry 4.0 Adoption Snapshot</a></p>

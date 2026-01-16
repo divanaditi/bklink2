@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-frequency-relays-market-power-trends-trendvistae-d7z6f/" target="_blank">Singapore High Frequency Relays Market Power Trends</a></p>

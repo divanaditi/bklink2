@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/file-folder-professional-industry-40-adoption-insights-cj9ef/" target="_blank">File Folder Professional Industry 4.0 Adoption Insights</a></p>

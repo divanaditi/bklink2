@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adme-toxicology-testing-market-size-2026-brands-0w52f/" target="_blank">ADME Toxicology Testing Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

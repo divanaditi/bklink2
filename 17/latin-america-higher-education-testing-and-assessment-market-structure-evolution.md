@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-higher-education-testing-assessment-market-oosae/" target="_blank">Latin America Higher Education Testing and Assessment Market Structure Evolution</a></p>

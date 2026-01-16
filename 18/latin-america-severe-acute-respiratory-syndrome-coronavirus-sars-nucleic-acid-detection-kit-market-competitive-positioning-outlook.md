@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-severe-acute-respiratory-syndrome-zcmme/" target="_blank">Latin America Severe Acute Respiratory Syndrome Coronavirus SARS Nucleic Acid Detection Kit Market Competitive Positioning Outlook</a></p>

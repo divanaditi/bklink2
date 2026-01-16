@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-resin-capsules-market-competitive-landscape-5ndnf/" target="_blank">Latin America Resin Capsules Market Competitive Landscape Snapshot</a></p>

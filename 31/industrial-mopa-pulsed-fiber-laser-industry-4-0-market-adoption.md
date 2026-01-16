@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-mopa-pulsed-fiber-laser-industry-40-market-zfyde/" target="_blank">Industrial Mopa Pulsed Fiber Laser Industry 4.0 Market Adoption</a></p>

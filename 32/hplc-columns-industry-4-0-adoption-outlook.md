@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hplc-columns-industry-40-adoption-outlook-sphere-innovations-market-84ghf/" target="_blank">Hplc Columns Industry 4.0 Adoption Outlook</a></p>

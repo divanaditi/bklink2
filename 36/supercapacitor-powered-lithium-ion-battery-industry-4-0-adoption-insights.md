@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supercapacitor-powered-lithium-ion-battery-industry-sjb8e/" target="_blank">Supercapacitor Powered Lithium-ion Battery Industry 4.0 Adoption Insights</a></p>

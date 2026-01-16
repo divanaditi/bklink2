@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-news-apps-industry-40-adoption-insights-eaxvf/" target="_blank">Mobile News Apps Industry 4.0 Adoption Insights</a></p>

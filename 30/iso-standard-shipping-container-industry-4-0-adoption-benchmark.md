@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iso-standard-shipping-container-industry-40-adoption-sytne/" target="_blank">Iso Standard Shipping Container Industry 4.0 Adoption Benchmark</a></p>

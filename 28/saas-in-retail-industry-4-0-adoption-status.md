@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saas-retail-industry-40-adoption-status-marketvertexdeepdivehub-htepf/" target="_blank">Saas In Retail Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-private-healthcare-market-power-structure-8qx3f/" target="_blank">Singapore Private Healthcare Market Power Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pastries-industry-40-adoption-landscape-h9jlf/" target="_blank">Pastries Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-insurance-policy-software-market-strategic-dzxne/" target="_blank">Latin America Insurance Policy Software Market Strategic Market Structure</a></p>

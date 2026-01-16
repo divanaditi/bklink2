@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uk-hospital-supplies-market-size-2026-brands-regions-tdo5e/" target="_blank">UK Hospital Supplies Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

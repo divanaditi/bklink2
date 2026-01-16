@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-office-multifunction-devices-4pqef/" target="_blank">Middle East and Africa Office Multifunction Devices Market Growth Drivers Summary</a></p>

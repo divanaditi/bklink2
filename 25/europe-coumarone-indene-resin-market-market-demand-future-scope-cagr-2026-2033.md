@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-coumarone-indene-resin-market-demand-szakf/" target="_blank">Europe Coumarone Indene Resin Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

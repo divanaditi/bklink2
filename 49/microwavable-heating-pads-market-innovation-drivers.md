@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwavable-heating-pads-market-innovation-drivers-fol6f/" target="_blank">Microwavable Heating Pads Market Innovation Drivers</a></p>

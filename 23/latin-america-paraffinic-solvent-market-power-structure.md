@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-paraffinic-solvent-market-power-e1gpf/" target="_blank">Latin America Paraffinic Solvent Market Power Structure</a></p>

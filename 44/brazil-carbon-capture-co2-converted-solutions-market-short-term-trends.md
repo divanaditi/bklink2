@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-carbon-capture-co2-converted-solutions-zzz3f/" target="_blank">Brazil Carbon Capture Co2 Converted Solutions Market Short-Term Trends</a></p>

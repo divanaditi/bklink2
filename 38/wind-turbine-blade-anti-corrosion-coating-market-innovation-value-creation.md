@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-turbine-blade-anti-corrosion-coating-market-innovation-prg0f/" target="_blank">Wind Turbine Blade Anti-corrosion Coating Market Innovation Value Creation</a></p>

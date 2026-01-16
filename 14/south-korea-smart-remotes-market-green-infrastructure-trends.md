@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-smart-remotes-market-green-infrastructure-ettlf/" target="_blank">South Korea Smart Remotes Market Green Infrastructure Trends</a></p>

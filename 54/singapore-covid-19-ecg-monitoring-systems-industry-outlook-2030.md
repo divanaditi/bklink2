@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-ecg-monitoring-systems-industry-ssfpf/" target="_blank">Singapore Covid-19 Ecg Monitoring Systems Industry Outlook 2030+</a></p>

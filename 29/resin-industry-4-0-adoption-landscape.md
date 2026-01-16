@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-industry-40-adoption-landscape-deeptrend-labs-um7qf/" target="_blank">Resin Industry 4.0 Adoption Landscape</a></p>

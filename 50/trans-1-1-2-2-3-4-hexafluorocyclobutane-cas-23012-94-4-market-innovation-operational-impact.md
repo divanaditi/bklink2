@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-112234-hexafluorocyclobutane-7liwe/" target="_blank">Trans-1,1,2,2,3,4-hexafluorocyclobutane Cas 23012-94-4 Market Innovation Operational Impact</a></p>

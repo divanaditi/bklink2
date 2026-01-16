@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-session-initiation-protocol-sip-trunking-snp5e/" target="_blank">Australia Session Initiation Protocol (SIP) Trunking Services Market Power Structure</a></p>

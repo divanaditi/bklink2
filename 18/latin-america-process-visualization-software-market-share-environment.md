@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-process-visualization-software-hqa5e/" target="_blank">Latin America Process Visualization Software Market Share Environment</a></p>

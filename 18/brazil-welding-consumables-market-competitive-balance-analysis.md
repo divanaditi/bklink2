@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-welding-consumables-market-competitive-balance-analysis-wxqne/" target="_blank">Brazil Welding Consumables Market Competitive Balance Analysis</a></p>

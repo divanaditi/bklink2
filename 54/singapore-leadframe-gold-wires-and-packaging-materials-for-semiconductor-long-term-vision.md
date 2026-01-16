@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-leadframe-gold-wires-packaging-3p0lc/" target="_blank">Singapore Leadframe Gold Wires And Packaging Materials For Semiconductor Long-Term Vision</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-variable-frequency-drive-market-competitive-ecosystem-dkvtf/" target="_blank">Singapore Variable-frequency Drive Market Competitive Ecosystem Review</a></p>

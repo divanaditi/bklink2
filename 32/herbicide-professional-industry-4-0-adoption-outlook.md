@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/herbicide-professional-industry-40-adoption-outlook-84ihf/" target="_blank">Herbicide Professional Industry 4.0 Adoption Outlook</a></p>

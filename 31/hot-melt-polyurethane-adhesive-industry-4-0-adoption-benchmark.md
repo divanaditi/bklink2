@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-melt-polyurethane-adhesive-industry-vrqee/" target="_blank">Hot Melt Polyurethane Adhesive Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barium-titanate-sputtering-targets-7q5hf/" target="_blank">Barium Titanate Sputtering Targets Industry 4.0 Adoption Landscape</a></p>

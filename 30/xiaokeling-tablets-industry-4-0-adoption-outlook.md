@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xiaokeling-tablets-industry-40-adoption-outlook-ywkzf/" target="_blank">Xiaokeling Tablets Industry 4.0 Adoption Outlook</a></p>

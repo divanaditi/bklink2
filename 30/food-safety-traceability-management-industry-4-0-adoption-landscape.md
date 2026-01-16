@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-safety-traceability-management-industry-40-vyeyf/" target="_blank">Food Safety Traceability Management Industry 4.0 Adoption Landscape</a></p>

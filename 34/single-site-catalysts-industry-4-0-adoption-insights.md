@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-site-catalysts-industry-40-adoption-fwtnf/" target="_blank">Single-site Catalysts Industry 4.0 Adoption Insights</a></p>

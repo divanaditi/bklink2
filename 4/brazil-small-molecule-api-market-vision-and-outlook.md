@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-small-molecule-api-market-vision-outlook-o0ief/" target="_blank">Brazil Small Molecule API Market Vision and Outlook</a></p>

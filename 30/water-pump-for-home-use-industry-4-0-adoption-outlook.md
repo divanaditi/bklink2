@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-pump-home-use-industry-40-adoption-outlook-pniaf/" target="_blank">Water Pump For Home Use Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cannabis-delivery-service-industry-40-adoption-ai-glow-capture-c4i6e/" target="_blank">Cannabis Delivery Service Industry 4.0 Adoption</a></p>

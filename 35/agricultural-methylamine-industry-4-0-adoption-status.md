@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-methylamine-industry-40-adoption-status-fxcjf/" target="_blank">Agricultural Methylamine Industry 4.0 Adoption Status</a></p>

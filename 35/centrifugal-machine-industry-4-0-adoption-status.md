@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/centrifugal-machine-industry-40-adoption-status-ddlne/" target="_blank">Centrifugal Machine Industry 4.0 Adoption Status</a></p>

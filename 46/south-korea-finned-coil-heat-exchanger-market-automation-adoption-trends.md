@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-finned-coil-heat-exchanger-klnee/" target="_blank">South Korea Finned Coil Heat Exchanger Market Automation Adoption Trends</a></p>

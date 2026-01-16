@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-infrared-anti-sniper-detection-software-market-z26rf/" target="_blank">Italy Infrared Anti-sniper Detection Software Market C-Suite Brief</a></p>

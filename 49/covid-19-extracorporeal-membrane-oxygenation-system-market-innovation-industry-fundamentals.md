@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-extracorporeal-membrane-oxygenation-n9jbf/" target="_blank">Covid-19 Extracorporeal Membrane Oxygenation System Market Innovation Industry Fundamentals</a></p>

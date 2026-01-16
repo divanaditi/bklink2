@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-acrylic-resins-inks-market-power-structure-g6kpf/" target="_blank">South Korea Acrylic Resins for Inks Market Power Structure</a></p>

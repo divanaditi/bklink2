@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-air-cooled-condenser-market-segments-xnnsf/" target="_blank">Europe Air Cooled Condenser Market Market Segments, Revenue & CAGR 2026-2033</a></p>

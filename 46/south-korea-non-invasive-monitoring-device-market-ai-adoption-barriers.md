@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-non-invasive-monitoring-device-market-1vbne/" target="_blank">South Korea Non-Invasive Monitoring Device Market AI Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mobile-power-plant-market-demand-future-scope-cagr-h3xde/" target="_blank">Europe Mobile Power Plant Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

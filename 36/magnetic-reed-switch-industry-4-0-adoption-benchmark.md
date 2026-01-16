@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-reed-switch-industry-40-adoption-blqzf/" target="_blank">Magnetic Reed Switch Industry 4.0 Adoption Benchmark</a></p>

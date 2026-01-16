@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-nanofiltration-membrane-industry-40-market-adoption-6wlcf/" target="_blank">Industrial Nanofiltration Membrane Industry 4.0 Market Adoption</a></p>

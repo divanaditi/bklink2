@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antimicrobial-coating-film-market-technology-innovation-vxkdf/" target="_blank">Antimicrobial Coating Film Market Technology Innovation Landscape</a></p>

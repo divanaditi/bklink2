@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-flybridge-50-100-feet-industry-40-adoption-dmv2f/" target="_blank">Motor Flybridge (50-100 Feet) Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-lake-system-industry-40-adoption-landscape-ad9me/" target="_blank">Data Lake System Industry 4.0 Adoption Landscape</a></p>

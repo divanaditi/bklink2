@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-brain-fingerprinting-technology-market-industry-nszpe/" target="_blank">Latin America Brain Fingerprinting Technology Market Industry Structure Analysis</a></p>

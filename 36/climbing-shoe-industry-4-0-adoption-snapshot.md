@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/climbing-shoe-industry-40-adoption-snapshot-elevana-market-vision-ydsmf/" target="_blank">Climbing Shoe Industry 4.0 Adoption Snapshot</a></p>

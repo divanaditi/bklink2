@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-banknote-sorter-industry-40-adoption-epnlf/" target="_blank">Automatic Banknote Sorter Industry 4.0 Adoption Outlook</a></p>

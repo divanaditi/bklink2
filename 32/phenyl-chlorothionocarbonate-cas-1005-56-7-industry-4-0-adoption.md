@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phenyl-chlorothionocarbonate-cas-1005-56-7-industry-acxdf/" target="_blank">Phenyl Chlorothionocarbonate Cas 1005-56-7 Industry 4.0 Adoption</a></p>

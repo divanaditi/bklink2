@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tent-membrane-market-innovation-risk-landscape-sectorlenshub-akg8e/" target="_blank">Tent Membrane Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-throughput-drug-screening-instrument-industry-40-xwbne/" target="_blank">High-throughput Drug Screening Instrument Industry 4.0 Adoption Trends</a></p>

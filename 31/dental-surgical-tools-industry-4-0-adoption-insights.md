@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-surgical-tools-industry-40-adoption-insights-aoshe/" target="_blank">Dental Surgical Tools Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-nmr-spectroscopy-market-industry-rivalry-eytff/" target="_blank">Malaysia NMR Spectroscopy Market Industry Rivalry Dynamics</a></p>

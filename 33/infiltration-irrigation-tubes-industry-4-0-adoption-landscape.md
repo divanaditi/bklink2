@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infiltration-irrigation-tubes-industry-40-adoption-vuwbf/" target="_blank">Infiltration Irrigation Tubes Industry 4.0 Adoption Landscape</a></p>

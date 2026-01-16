@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-aircraft-communication-market-evolution-wvsif/" target="_blank">Australia Aircraft Communication Market Evolution Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydroxyethyl-cellulosehec-industry-40-adoption-jcgxe/" target="_blank">Hydroxyethyl Cellulose(hec) Industry 4.0 Adoption Insights</a></p>

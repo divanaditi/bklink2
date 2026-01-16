@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mantle-cell-lymphoma-0jkwe/" target="_blank">Latin America Mantle Cell Lymphoma Therapeutics Market Competitive Pressure Landscape</a></p>

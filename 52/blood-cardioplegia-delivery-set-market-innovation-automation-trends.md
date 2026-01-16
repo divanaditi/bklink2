@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-cardioplegia-delivery-set-market-innovation-automation-gjmfe/" target="_blank">Blood Cardioplegia Delivery Set Market Innovation Automation Trends</a></p>

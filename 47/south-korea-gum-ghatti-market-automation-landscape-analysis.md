@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gum-ghatti-market-automation-landscape-q6tue/" target="_blank">South Korea Gum Ghatti Market Automation Landscape Analysis</a></p>

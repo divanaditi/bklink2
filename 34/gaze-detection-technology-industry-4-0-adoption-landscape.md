@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gaze-detection-technology-industry-40-adoption-landscape-y8v1e/" target="_blank">Gaze Detection Technology Industry 4.0 Adoption Landscape</a></p>

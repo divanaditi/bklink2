@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jet-pump-industry-40-adoption-landscape-gofef/" target="_blank">Jet Pump Industry 4.0 Adoption Landscape</a></p>

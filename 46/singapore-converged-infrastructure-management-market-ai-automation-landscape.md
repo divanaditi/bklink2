@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-converged-infrastructure-management-market-ai-automation-5kbme/" target="_blank">Singapore Converged Infrastructure Management Market AI & Automation Landscape</a></p>

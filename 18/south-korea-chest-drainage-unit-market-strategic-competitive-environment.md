@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-chest-drainage-unit-market-strategic-cjyyf/" target="_blank">South Korea Chest Drainage Unit Market Strategic Competitive Environment</a></p>

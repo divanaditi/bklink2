@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nicotine-sublingual-tablet-industry-40-hlhof/" target="_blank">Nicotine Sublingual Tablet Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-cutting-tool-market-innovation-intensity-rvpie/" target="_blank">Metal Cutting Tool Market Innovation Intensity Analysis</a></p>

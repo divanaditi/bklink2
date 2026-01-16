@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-message-queue-software-market-industry-xkymf/" target="_blank">South Korea Message Queue Software Market Industry Competitive Outlook</a></p>

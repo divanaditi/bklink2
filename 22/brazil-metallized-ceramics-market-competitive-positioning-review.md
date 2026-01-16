@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metallized-ceramics-market-competitive-8g1uf/" target="_blank">Brazil Metallized Ceramics Market Competitive Positioning Review</a></p>

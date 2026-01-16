@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pack-box-industry-40-adoption-insights-pulseaxismarketcrux-nhj0f/" target="_blank">Pack Box Industry 4.0 Adoption Insights</a></p>

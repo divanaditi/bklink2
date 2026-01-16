@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plastic-houseware-product-market-yb03f/" target="_blank">Latin America Plastic Houseware Product Market Industry Competitive Configuration</a></p>

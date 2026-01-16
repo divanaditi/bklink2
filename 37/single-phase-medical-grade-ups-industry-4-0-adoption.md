@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-phase-medical-grade-ups-industry-40-adoption-rzazf/" target="_blank">Single Phase Medical Grade Ups Industry 4.0 Adoption</a></p>

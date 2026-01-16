@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-manoeuvring-thrusters-market-trends-summary-zatpf/" target="_blank">Middle East and Africa Manoeuvring Thrusters Market Trends Summary</a></p>

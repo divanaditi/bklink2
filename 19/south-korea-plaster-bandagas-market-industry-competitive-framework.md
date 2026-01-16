@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-plaster-bandagas-market-industry-competitive-nngof/" target="_blank">South Korea Plaster Bandagas Market Industry Competitive Framework</a></p>

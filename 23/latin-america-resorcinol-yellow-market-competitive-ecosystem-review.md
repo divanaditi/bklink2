@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-resorcinol-yellow-market-competitive-rvsvf/" target="_blank">Latin America Resorcinol Yellow Market Competitive Ecosystem Review</a></p>

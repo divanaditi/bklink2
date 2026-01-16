@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermoplastic-polyolefin-tpo-roofing-industry-cicyf/" target="_blank">Thermoplastic Polyolefin (tpo) Roofing Industry 4.0 Adoption Insights</a></p>

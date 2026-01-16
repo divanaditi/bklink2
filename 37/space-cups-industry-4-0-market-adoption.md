@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/space-cups-industry-40-market-adoption-mobility-revolution-report-jwhvf/" target="_blank">Space Cups Industry 4.0 Market Adoption</a></p>

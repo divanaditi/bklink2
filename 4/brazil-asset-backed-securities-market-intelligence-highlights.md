@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-asset-backed-securities-market-intelligence-lcugf/" target="_blank">Brazil Asset-backed Securities Market Intelligence Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hastelloy-c276-industry-40-adoption-benchmark-jnixe/" target="_blank">Hastelloy C276 Industry 4.0 Adoption Benchmark</a></p>

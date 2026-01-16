@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-digital-kitchen-scale-market-long-term-cywbf/" target="_blank">Canada Digital Kitchen Scale Market Long-Term Outlook</a></p>

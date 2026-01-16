@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-computer-chips-market-green-transition-dynamics-0n22e/" target="_blank">Europe Computer Chips Market Green Transition Dynamics</a></p>

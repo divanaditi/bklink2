@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/igbt-discretes-market-innovation-investment-trends-qydke/" target="_blank">Igbt Discretes Market Innovation Investment Trends</a></p>

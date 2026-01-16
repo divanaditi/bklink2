@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-banking-as-a-service-baas-market-revenue-3zxae/" target="_blank">Europe Banking As-A-Service (BaaS) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

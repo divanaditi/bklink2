@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shopify-designer-services-market-industry-l52ce/" target="_blank">Latin America Shopify Designer Services Market Industry Competitive Framework</a></p>

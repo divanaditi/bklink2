@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-stainless-beam-seating-market-rjoif/" target="_blank">Middle East and Africa Stainless Beam Seating Market ESG Maturity Trends</a></p>

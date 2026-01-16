@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-thick-film-material-industry-40-adoption-hhw4f/" target="_blank">Electronic Thick Film Material Industry 4.0 Adoption Outlook</a></p>

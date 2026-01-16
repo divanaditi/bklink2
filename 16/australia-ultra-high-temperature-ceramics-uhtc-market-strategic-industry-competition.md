@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ultra-high-temperature-ceramics-hdjwf/" target="_blank">Australia Ultra High Temperature Ceramics (UHTC) Market Strategic Industry Competition</a></p>

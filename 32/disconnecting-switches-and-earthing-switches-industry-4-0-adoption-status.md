@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disconnecting-switches-earthing-industry-40-adoption-y78jf/" target="_blank">Disconnecting Switches And Earthing Switches Industry 4.0 Adoption Status</a></p>

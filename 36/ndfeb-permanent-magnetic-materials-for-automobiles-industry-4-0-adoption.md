@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ndfeb-permanent-magnetic-materials-automobiles-industry-irrkf/" target="_blank">Ndfeb Permanent Magnetic Materials For Automobiles Industry 4.0 Adoption</a></p>

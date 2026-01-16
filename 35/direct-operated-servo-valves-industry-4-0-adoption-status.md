@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-operated-servo-valves-industry-40-adoption-status-8ie9e/" target="_blank">Direct-operated Servo Valves Industry 4.0 Adoption Status</a></p>

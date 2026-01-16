@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-lubricants-functional-fluids-industry-40-b8lee/" target="_blank">Synthetic Lubricants & Functional Fluids Industry 4.0 Adoption Snapshot</a></p>

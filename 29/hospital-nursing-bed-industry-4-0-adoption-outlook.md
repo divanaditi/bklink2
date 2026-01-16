@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-nursing-bed-industry-40-adoption-eekbf/" target="_blank">Hospital Nursing Bed Industry 4.0 Adoption Outlook</a></p>

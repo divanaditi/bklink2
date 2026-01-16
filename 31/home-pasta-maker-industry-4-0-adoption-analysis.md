@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-pasta-maker-industry-40-adoption-analysis-economic-insight-lab-c3aue/" target="_blank">Home Pasta Maker Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pick-and-place-robots-industry-40-adoption-landscape-qgafe/" target="_blank">Pick-and-place Robots Industry 4.0 Adoption Landscape</a></p>

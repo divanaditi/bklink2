@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-module-power-supply-market-performance-xccjf/" target="_blank">Australia Module Power Supply Market Performance and Outlook</a></p>

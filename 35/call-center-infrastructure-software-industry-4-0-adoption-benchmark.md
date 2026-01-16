@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/call-center-infrastructure-software-industry-xgq8e/" target="_blank">Call Center Infrastructure Software Industry 4.0 Adoption Benchmark</a></p>

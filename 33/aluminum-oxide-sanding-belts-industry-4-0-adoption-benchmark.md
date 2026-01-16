@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-oxide-sanding-belts-industry-40-adoption-txtzf/" target="_blank">Aluminum Oxide Sanding Belts Industry 4.0 Adoption Benchmark</a></p>

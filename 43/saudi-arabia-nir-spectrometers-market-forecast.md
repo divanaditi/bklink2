@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-nir-spectrometers-market-forecast-fp2ff/" target="_blank">Saudi Arabia Nir Spectrometers Market Forecast</a></p>

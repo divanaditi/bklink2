@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-internet-everything-ioe-market-competitive-ejgqe/" target="_blank">Australia Internet of Everything IoE Market Competitive Advantage Mapping</a></p>

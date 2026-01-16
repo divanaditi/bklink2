@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-medical-perfusion-system-market-innovation-competitive-fxmpe/" target="_blank">Covid-19 Medical Perfusion System Market Innovation Competitive Pressure</a></p>

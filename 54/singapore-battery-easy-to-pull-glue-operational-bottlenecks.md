@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-battery-easy-to-pull-glue-operational-nrzdc/" target="_blank">Singapore Battery Easy-to-pull Glue Operational Bottlenecks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jk-flip-flop-industry-40-adoption-status-qazye/" target="_blank">Jk Flip-flop Industry 4.0 Adoption Status</a></p>

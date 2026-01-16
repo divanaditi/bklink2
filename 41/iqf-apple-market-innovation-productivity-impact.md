@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iqf-apple-market-innovation-productivity-impact-53vwf/" target="_blank">Iqf Apple Market Innovation Productivity Impact</a></p>

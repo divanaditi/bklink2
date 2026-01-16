@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-industrial-grade-femtosecond-lasers-market-automation-vneuf/" target="_blank">Japan Industrial Grade Femtosecond Lasers Market Automation Trends</a></p>

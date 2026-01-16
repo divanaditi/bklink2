@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/front-loading-washer-extractors-above-100-bhnke/" target="_blank">Front-loading Washer-extractors (above 100 Kg) Market Innovation Assessment Overview</a></p>

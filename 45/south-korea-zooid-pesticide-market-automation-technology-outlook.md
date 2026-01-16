@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-zooid-pesticide-market-automation-technology-prdnf/" target="_blank">South Korea Zooid Pesticide Market Automation Technology Outlook</a></p>

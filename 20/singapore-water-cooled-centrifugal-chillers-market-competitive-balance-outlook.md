@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-water-cooled-centrifugal-chillers-market-competitive-6fkjf/" target="_blank">Singapore Water-Cooled Centrifugal Chillers Market Competitive Balance Outlook</a></p>

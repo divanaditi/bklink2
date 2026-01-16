@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-4-fluorophenylimidazole-cas-21441-24-7-industry-dmutf/" target="_blank">1-(4-fluorophenyl)imidazole Cas 21441-24-7 Industry 4.0 Adoption Status</a></p>

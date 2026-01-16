@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-power-sockets-market-competitive-cragf/" target="_blank">Australia Smart Power Sockets Market Competitive Positioning</a></p>

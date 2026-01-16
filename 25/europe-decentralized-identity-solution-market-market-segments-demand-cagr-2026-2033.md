@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-decentralized-identity-solution-market-08faf/" target="_blank">Europe Decentralized Identity Solution Market Market Segments, Demand & CAGR 2026-2033</a></p>

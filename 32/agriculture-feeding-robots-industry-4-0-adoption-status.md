@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agriculture-feeding-robots-industry-40-adoption-status-isyrf/" target="_blank">Agriculture Feeding Robots Industry 4.0 Adoption Status</a></p>

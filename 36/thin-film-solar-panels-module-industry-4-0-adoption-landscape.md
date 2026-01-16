@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-film-solar-panels-module-industry-40-adoption-landscape-5muuf/" target="_blank">Thin Film Solar Panels Module Industry 4.0 Adoption Landscape</a></p>

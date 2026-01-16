@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-marine-chartplotter-market-evolution-5fedf/" target="_blank">Middle East and Africa Marine Chartplotter Market Evolution and Outlook</a></p>

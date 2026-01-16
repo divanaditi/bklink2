@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/galvanostat-instrument-industry-40-adoption-dk0be/" target="_blank">Galvanostat Instrument Industry 4.0 Adoption Snapshot</a></p>

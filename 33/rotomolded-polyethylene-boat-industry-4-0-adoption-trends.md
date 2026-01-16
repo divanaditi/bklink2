@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotomolded-polyethylene-boat-industry-40-adoption-trends-trevalytix-3el6f/" target="_blank">Rotomolded Polyethylene Boat Industry 4.0 Adoption Trends</a></p>

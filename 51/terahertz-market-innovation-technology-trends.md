@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terahertz-market-innovation-technology-trends-neuromarketsagehub-wpy4f/" target="_blank">Terahertz Market Innovation Technology Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-leather-gloves-professional-market-environmental-s7cbf/" target="_blank">Saudi Arabia Leather Gloves Professional Market Environmental Footprint Reduction</a></p>

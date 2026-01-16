@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-injury-law-software-industry-40-adoption-b9wif/" target="_blank">Personal Injury Law Software Industry 4.0 Adoption Analysis</a></p>

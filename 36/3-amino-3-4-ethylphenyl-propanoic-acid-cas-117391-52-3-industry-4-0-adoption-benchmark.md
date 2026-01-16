@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-amino-3-4-ethylphenylpropanoic-acid-cas-117391-52-3-tikff/" target="_blank">3-amino-3-(4-ethylphenyl)propanoic Acid Cas 117391-52-3 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stable-isotope-labeled-chemicals-industry-40-adoption-snapshot-atxvf/" target="_blank">Stable Isotope Labeled Chemicals Industry 4.0 Adoption Snapshot</a></p>

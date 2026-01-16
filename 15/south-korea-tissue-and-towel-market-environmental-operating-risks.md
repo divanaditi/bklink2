@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-tissue-towel-market-environmental-operating-3ak7f/" target="_blank">South Korea Tissue And Towel Market Environmental Operating Risks</a></p>

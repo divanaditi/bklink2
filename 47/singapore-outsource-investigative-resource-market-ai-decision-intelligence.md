@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-outsource-investigative-resource-market-ai-yygqe/" target="_blank">Singapore Outsource Investigative Resource Market AI Decision Intelligence</a></p>

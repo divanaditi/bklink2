@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-vaccine-carrier-cold-boxes-market-segments-revenue-y4cdf/" target="_blank">Europe Vaccine Carrier And Cold Boxes Market Market Segments, Revenue & CAGR 2026-2033</a></p>

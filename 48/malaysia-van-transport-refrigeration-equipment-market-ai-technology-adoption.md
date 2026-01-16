@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-van-transport-refrigeration-equipment-market-zejie/" target="_blank">Malaysia Van Transport Refrigeration Equipment Market AI Technology Adoption</a></p>

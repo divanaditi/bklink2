@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mro-distribution-industry-40-adoption-landscape-datasense-ideas-owbwf/" target="_blank">Mro Distribution Industry 4.0 Adoption Landscape</a></p>

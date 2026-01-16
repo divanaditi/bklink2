@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oled-organic-layer-materials-industry-40-adoption-insights-sxgwf/" target="_blank">Oled Organic Layer Materials Industry 4.0 Adoption Insights</a></p>

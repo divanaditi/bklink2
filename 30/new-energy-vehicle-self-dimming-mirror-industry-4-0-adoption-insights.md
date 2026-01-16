@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-vehicle-self-dimming-mirror-industry-40-nwjwe/" target="_blank">New Energy Vehicle Self-dimming Mirror Industry 4.0 Adoption Insights</a></p>

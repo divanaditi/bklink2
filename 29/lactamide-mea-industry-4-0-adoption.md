@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lactamide-mea-industry-40-adoption-nexono-zentyn-global-sxo6f/" target="_blank">Lactamide Mea Industry 4.0 Adoption</a></p>

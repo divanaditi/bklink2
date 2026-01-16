@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-fiber-biocomposite-industry-40-adoption-t5svf/" target="_blank">Natural Fiber Biocomposite Industry 4.0 Adoption Analysis</a></p>

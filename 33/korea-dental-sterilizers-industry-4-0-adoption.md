@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-dental-sterilizers-industry-40-adoption-uircf/" target="_blank">Korea Dental Sterilizers Industry 4.0 Adoption</a></p>

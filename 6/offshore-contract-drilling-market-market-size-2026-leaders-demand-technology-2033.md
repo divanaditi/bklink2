@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-contract-drilling-market-size-2026-xhwlf/" target="_blank">Offshore Contract Drilling Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

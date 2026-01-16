@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crawler-carriers-market-segments-demand-ckccf/" target="_blank">Europe Crawler Carriers Market Market Segments, Demand & CAGR 2026-2033</a></p>

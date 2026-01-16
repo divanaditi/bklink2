@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xlpe-cable-material-industry-40-adoption-outlook-sye2f/" target="_blank">Xlpe Cable Material Industry 4.0 Adoption Outlook</a></p>

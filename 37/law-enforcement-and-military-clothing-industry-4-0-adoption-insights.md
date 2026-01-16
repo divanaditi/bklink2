@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/law-enforcement-military-clothing-industry-40-adoption-insights-agtcc/" target="_blank">Law Enforcement And Military Clothing Industry 4.0 Adoption Insights</a></p>

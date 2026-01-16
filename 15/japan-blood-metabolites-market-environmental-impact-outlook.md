@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-blood-metabolites-market-environmental-8lqrf/" target="_blank">Japan Blood Metabolites Market Environmental Impact Outlook</a></p>

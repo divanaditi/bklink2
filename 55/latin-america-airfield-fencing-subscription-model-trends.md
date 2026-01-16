@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-airfield-fencing-subscription-model-3jdwf/" target="_blank">Latin America Airfield Fencing Subscription Model Trends</a></p>

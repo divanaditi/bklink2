@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-facility-ironer-industry-40-adoption-ypnhf/" target="_blank">Healthcare Facility Ironer Industry 4.0 Adoption Trends</a></p>

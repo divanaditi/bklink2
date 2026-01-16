@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/friction-stir-welding-machine-market-ev5re/" target="_blank">Friction Stir Welding Machine Market Innovation Ecosystem Analysis</a></p>

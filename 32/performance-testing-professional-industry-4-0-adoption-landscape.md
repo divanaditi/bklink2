@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/performance-testing-professional-industry-40-adoption-lgpjf/" target="_blank">Performance Testing Professional Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-e-photovoltaic-glass-industry-40-adoption-trends-fjp1c/" target="_blank">Low-e Photovoltaic Glass Industry 4.0 Adoption Trends</a></p>

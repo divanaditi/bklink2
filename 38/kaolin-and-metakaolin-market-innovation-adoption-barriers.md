@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kaolin-metakaolin-market-innovation-adoption-4jzsf/" target="_blank">Kaolin And Metakaolin Market Innovation Adoption Barriers</a></p>

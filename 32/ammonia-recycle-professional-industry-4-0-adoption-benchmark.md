@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ammonia-recycle-professional-industry-40-adoption-4tp8f/" target="_blank">Ammonia Recycle Professional Industry 4.0 Adoption Benchmark</a></p>

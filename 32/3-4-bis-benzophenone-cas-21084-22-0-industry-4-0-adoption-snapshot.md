@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-4-bis-benzophenone-cas-21084-22-0-industry-y5fuf/" target="_blank">3 4'-bis Benzophenone Cas 21084-22-0 Industry 4.0 Adoption Snapshot</a></p>

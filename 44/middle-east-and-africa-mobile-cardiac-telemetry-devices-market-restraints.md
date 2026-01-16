@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-mobile-cardiac-telemetry-2zmdf/" target="_blank">Middle East and Africa Mobile Cardiac Telemetry Devices Market Restraints</a></p>

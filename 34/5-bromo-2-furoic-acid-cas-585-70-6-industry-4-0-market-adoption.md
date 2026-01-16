@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-bromo-2-furoic-acid-cas-585-70-6-industry-40-market-adoption-c4ouf/" target="_blank">5 Bromo 2 Furoic Acid (cas 585 70 6) Industry 4.0 Market Adoption</a></p>

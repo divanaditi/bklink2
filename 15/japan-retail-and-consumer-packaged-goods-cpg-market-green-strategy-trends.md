@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-retail-consumer-packaged-goods-cpg-market-kjbkf/" target="_blank">Japan Retail And Consumer Packaged Goods (cpg) Market Green Strategy Trends</a></p>

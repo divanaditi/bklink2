@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrostatic-chuck-esc-industry-40-adoption-trends-eckrf/" target="_blank">https://www.linkedin.com/pulse/electrostatic-chuck-esc-industry-40-adoption-trends-eckrf/</a></p>

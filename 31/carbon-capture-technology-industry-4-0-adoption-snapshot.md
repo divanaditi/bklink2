@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-capture-technology-industry-40-adoption-xfxme/" target="_blank">Carbon Capture Technology Industry 4.0 Adoption Snapshot</a></p>

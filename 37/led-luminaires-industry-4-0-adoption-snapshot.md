@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-luminaires-industry-40-adoption-snapshot-7c8qc/" target="_blank">Led Luminaires Industry 4.0 Adoption Snapshot</a></p>

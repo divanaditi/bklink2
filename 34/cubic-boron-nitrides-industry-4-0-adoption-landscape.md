@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cubic-boron-nitrides-industry-40-adoption-landscape-lexexk-network-x6uee/" target="_blank">Cubic Boron Nitrides Industry 4.0 Adoption Landscape</a></p>

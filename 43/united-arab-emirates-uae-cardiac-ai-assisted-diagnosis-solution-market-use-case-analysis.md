@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-cardiac-ai-assisted-diagnosis-solution-prz5f/" target="_blank">United Arab Emirates (UAE) Cardiac Ai-assisted Diagnosis Solution Market Use-Case Analysis</a></p>

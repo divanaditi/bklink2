@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-innovation-service-ai-automation-integration-trade-forecast-ctn8f/" target="_blank">Spain Innovation Is Service AI and Automation Integration</a></p>

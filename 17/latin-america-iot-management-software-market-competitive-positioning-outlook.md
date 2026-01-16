@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-iot-management-software-market-competitive-eg5qe/" target="_blank">Latin America IoT Management Software Market Competitive Positioning Outlook</a></p>

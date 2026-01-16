@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-logistics-management-information-lrz2e/" target="_blank">Europe Logistics Management Information System Market Market Segments, Revenue & CAGR 2026-2033</a></p>

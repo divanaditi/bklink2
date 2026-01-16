@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-e-prescribing-systems-industry-40-market-ofypf/" target="_blank">Korea E-prescribing Systems Industry 4.0 Market Adoption</a></p>

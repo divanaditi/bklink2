@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-outdoor-spotlight-market-executive-ctjzf/" target="_blank">Middle East and Africa Outdoor Spotlight Market Executive Market Outlook</a></p>

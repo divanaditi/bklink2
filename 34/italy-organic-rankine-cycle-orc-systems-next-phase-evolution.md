@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-organic-rankine-cycle-orc-systems-next-phase-evolution-6ljbe/" target="_blank">Italy Organic Rankine Cycle (orc) Systems Next-Phase Evolution</a></p>

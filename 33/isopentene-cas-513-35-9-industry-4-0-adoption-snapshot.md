@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isopentene-cas-513-35-9-industry-40-adoption-6ftof/" target="_blank">Isopentene (cas 513-35-9) Industry 4.0 Adoption Snapshot</a></p>

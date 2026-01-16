@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/edible-crickets-industry-40-market-ns2rf/" target="_blank">Edible Crickets Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mica-insulation-products-industry-40-adoption-benchmark-s4kof/" target="_blank">Mica Insulation Products Industry 4.0 Adoption Benchmark</a></p>

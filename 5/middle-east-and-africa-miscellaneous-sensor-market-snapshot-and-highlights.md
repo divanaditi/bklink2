@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-miscellaneous-sensor-market-snapshot-jgutf/" target="_blank">Middle East and Africa Miscellaneous Sensor Market Snapshot and Highlights</a></p>

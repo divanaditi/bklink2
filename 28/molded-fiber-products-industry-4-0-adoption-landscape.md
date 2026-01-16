@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molded-fiber-products-industry-40-adoption-0bgkf/" target="_blank">Molded Fiber Products Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-building-finishing-contractors-market-ai-adoption-d7tbe/" target="_blank">South Korea Building Finishing Contractors Market AI Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/class-7-truck-market-size-2026-supply-tech-assessment-wnl9e/" target="_blank">Class 7 Truck Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

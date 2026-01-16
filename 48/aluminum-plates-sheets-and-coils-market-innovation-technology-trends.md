@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-plates-sheets-coils-market-innovation-vtd2f/" target="_blank">Aluminum Plates, Sheets And Coils Market Innovation Technology Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latent-tuberculosis-infection-screening-test-uquif/" target="_blank">Latent Tuberculosis Infection Screening Test Industry 4.0 Adoption Insights</a></p>

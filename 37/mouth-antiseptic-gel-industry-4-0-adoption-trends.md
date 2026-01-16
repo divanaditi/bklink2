@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mouth-antiseptic-gel-industry-40-adoption-ygh1f/" target="_blank">Mouth Antiseptic Gel Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shrinkage-reducing-admixture-industry-40-market-adoption-7p4yf/" target="_blank">Shrinkage-reducing Admixture Industry 4.0 Market Adoption</a></p>

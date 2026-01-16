@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-tricycle-industry-40-adoption-analysis-radiant-summit-labs-i5z1f/" target="_blank">Electric Tricycle Industry 4.0 Adoption Analysis</a></p>

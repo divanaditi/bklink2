@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pharma-logistics-market-go-to-market-strategy-emaif/" target="_blank">France Pharma Logistics Market Go-To-Market Strategy</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-property-insurance-oil-gas-sector-market-yt13f/" target="_blank">Singapore Property Insurance in the Oil and Gas Sector Market Development Overview</a></p>

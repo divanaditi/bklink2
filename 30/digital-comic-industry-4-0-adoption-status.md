@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-comic-industry-40-adoption-status-thinkwave-analytics-0dohf/" target="_blank">Digital Comic Industry 4.0 Adoption Status</a></p>

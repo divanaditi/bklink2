@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-racing-telematics-industry-40-adoption-insights-972if/" target="_blank">Motor Racing Telematics Industry 4.0 Adoption Insights</a></p>

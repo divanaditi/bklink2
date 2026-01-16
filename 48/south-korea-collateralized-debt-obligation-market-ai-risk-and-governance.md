@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-collateralized-debt-obligation-zceuf/" target="_blank">South Korea Collateralized Debt Obligation Market AI Risk and Governance</a></p>

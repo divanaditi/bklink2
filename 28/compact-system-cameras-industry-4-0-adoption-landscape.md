@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-system-cameras-industry-40-adoption-landscape-2ywpf/" target="_blank">Compact System Cameras Industry 4.0 Adoption Landscape</a></p>

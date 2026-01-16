@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-condition-monitoring-sensor-industry-40-adoption-sfehe/" target="_blank">Industrial Condition Monitoring Sensor Industry 4.0 Adoption</a></p>

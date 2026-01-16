@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-woven-wheels-industry-40-adoption-benchmark-hld7c/" target="_blank">Non-woven Wheels Industry 4.0 Adoption Benchmark</a></p>

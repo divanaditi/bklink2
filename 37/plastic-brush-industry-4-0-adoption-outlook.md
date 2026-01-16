@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-brush-industry-40-adoption-outlook-intellicadataminds-c7m8f/" target="_blank">Plastic Brush Industry 4.0 Adoption Outlook</a></p>

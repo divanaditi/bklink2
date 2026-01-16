@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-chip-on-flex-cof-sme-adoption-landscape-knowledge-ideas-hub-ihafe/" target="_blank">Italy Chip-on-flex (cof) SME Adoption Landscape</a></p>

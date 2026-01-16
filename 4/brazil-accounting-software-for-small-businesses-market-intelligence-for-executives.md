@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-accounting-software-small-businesses-market-xz0xf/" target="_blank">Brazil Accounting Software for Small Businesses Market Intelligence for Executives</a></p>

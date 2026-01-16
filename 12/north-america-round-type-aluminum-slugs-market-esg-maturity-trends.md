@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-round-type-aluminum-slugs-market-umhhf/" target="_blank">North America Round Type Aluminum Slugs Market ESG Maturity Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-reprocessed-medical-devices-market-innovation-pgkfe/" target="_blank">Covid-19 Reprocessed Medical Devices Market Innovation Structural Impact</a></p>

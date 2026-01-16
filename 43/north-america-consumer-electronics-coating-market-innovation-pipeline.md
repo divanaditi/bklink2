@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-consumer-electronics-coating-market-kttvf/" target="_blank">North America Consumer Electronics Coating Market Innovation Pipeline</a></p>

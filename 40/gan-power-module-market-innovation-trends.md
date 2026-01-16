@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gan-power-module-market-innovation-trends-zkjkf/" target="_blank">Gan Power Module Market Innovation Trends</a></p>

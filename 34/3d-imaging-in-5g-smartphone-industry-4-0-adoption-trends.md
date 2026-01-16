@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-imaging-5g-smartphone-industry-40-adoption-slqbf/" target="_blank">3d Imaging In 5g Smartphone Industry 4.0 Adoption Trends</a></p>

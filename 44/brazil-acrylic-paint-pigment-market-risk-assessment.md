@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-acrylic-paint-pigment-market-risk-assessment-xcqff/" target="_blank">Brazil Acrylic Paint Pigment Market Risk Assessment</a></p>

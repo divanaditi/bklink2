@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-underwater-lighting-industry-40-adoption-6yvuf/" target="_blank">World Underwater Lighting Industry 4.0 Adoption Trends</a></p>

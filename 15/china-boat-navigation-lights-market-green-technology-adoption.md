@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-boat-navigation-lights-market-green-gnqjf/" target="_blank">China Boat Navigation Lights Market Green Technology Adoption</a></p>

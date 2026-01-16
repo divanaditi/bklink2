@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-mechanical-ventilation-heat-recovery-n6ube/" target="_blank">Italy Mechanical Ventilation Heat Recovery Partnership Ecosystem</a></p>

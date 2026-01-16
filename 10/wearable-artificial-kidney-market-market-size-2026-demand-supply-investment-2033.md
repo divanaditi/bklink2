@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearable-artificial-kidney-market-size-2026-tio0f/" target="_blank">Wearable Artificial Kidney Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-contract-research-organizations-market-investment-3u04f/" target="_blank">Brazil Contract Research Organizations Market Investment Summary</a></p>

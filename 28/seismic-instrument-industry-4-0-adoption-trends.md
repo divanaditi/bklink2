@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seismic-instrument-industry-40-adoption-trends-researchifyscope-rjrsf/" target="_blank">Seismic Instrument Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-green-mining-market-segments-revenue-cagr-2026-2033-p3vmf/" target="_blank">Europe Green Mining Market Market Segments, Revenue & CAGR 2026-2033</a></p>

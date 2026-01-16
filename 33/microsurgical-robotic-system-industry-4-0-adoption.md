@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microsurgical-robotic-system-industry-40-adoption-t0fff/" target="_blank">Microsurgical Robotic System Industry 4.0 Adoption</a></p>

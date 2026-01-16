@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cereal-coatings-industry-40-adoption-trends-axixl-global-reports-zd6re/" target="_blank">Cereal Coatings Industry 4.0 Adoption Trends</a></p>

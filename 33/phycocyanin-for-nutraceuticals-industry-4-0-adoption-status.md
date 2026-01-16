@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phycocyanin-nutraceuticals-industry-40-adoption-status-wuc8f/" target="_blank">Phycocyanin For Nutraceuticals Industry 4.0 Adoption Status</a></p>

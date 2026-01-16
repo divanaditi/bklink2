@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beverage-two-stage-homogenizers-500-1000-lph-450-600-trq8f/" target="_blank">Beverage Two-stage Homogenizers (500-1000 Lph, 450-600 Bar) Market Innovation Trajectory</a></p>

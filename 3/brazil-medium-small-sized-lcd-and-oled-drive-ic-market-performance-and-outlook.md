@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medium-small-sized-lcd-oled-drive-ic-market-performance-c2igf/" target="_blank">Brazil Medium-Small Sized LCD and OLED Drive IC Market Performance and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-copper-floor-drain-market-readiness-summary-fo4qf/" target="_blank">Latin America Copper Floor Drain Market Readiness Summary</a></p>

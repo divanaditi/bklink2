@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/qpcr-instrumentation-market-innovation-strategic-outlook-fllae/" target="_blank">Qpcr Instrumentation Market Innovation Strategic Outlook</a></p>

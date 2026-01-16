@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-light-guide-plate-market-readiness-pxvwf/" target="_blank">Saudi Arabia Light Guide Plate Market Readiness Summary</a></p>

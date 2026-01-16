@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-price-optimisation-software-market-hqa9e/" target="_blank">Latin America Price Optimisation Software Market Industry Competitive Maturity</a></p>

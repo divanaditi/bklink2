@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-vehicle-to-everything-v2x-chip-market-innovation-d5uwf/" target="_blank">Automotive Vehicle-to-everything (v2x) Chip Market Innovation Growth Evaluation</a></p>

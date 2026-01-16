@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/printable-heat-shrink-tubing-industry-40-adoption-insights-lgpuf/" target="_blank">Printable Heat Shrink Tubing Industry 4.0 Adoption Insights</a></p>

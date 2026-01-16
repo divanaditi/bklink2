@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-passenger-boarding-bridge-market-power-vself/" target="_blank">South Korea Passenger Boarding Bridge Market Power Landscape</a></p>

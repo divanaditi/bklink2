@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nand-flash-memory-dram-industry-40-adoption-mo7ve/" target="_blank">Nand Flash Memory And Dram Industry 4.0 Adoption Landscape</a></p>

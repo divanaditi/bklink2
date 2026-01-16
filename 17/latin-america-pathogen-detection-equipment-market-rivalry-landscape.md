@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pathogen-detection-equipment-market-rivalry-1wf9e/" target="_blank">Latin America Pathogen Detection Equipment Market Rivalry Landscape</a></p>

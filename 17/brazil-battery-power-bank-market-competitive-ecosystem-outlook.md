@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-battery-power-bank-market-competitive-ecosystem-bcvce/" target="_blank">Brazil Battery Power Bank Market Competitive Ecosystem Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cremation-urns-industry-40-adoption-outlook-growths-genius-varce/" target="_blank">Cremation Urns Industry 4.0 Adoption Outlook</a></p>

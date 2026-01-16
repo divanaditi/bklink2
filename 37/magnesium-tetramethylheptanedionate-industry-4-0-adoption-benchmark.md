@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnesium-tetramethylheptanedionate-industry-fxmhc/" target="_blank">Magnesium Tetramethylheptanedionate Industry 4.0 Adoption Benchmark</a></p>

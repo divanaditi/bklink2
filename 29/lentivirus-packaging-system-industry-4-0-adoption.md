@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lentivirus-packaging-system-industry-40-adoption-olyaf/" target="_blank">Lentivirus Packaging System Industry 4.0 Adoption</a></p>

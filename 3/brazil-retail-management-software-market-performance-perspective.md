@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-retail-management-software-market-performance-ihrrf/" target="_blank">Brazil Retail Management Software Market Performance Perspective</a></p>

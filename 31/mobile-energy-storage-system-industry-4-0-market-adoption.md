@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-energy-storage-system-industry-40-market-adoption-j84ke/" target="_blank">Mobile Energy Storage System Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arterial-compressor-industry-40-adoption-insights-kiv9f/" target="_blank">Arterial Compressor Industry 4.0 Adoption Insights</a></p>

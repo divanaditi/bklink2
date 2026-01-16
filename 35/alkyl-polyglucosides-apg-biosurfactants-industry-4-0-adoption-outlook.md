@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alkyl-polyglucosides-apg-biosurfactants-industry-40-adoption-kjdxe/" target="_blank">Alkyl Polyglucosides (apg) Biosurfactants Industry 4.0 Adoption Outlook</a></p>

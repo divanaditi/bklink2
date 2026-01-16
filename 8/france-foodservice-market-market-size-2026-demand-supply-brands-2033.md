@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-foodservice-market-size-2026-demand-supply-brands-y4cye/" target="_blank">France Foodservice Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

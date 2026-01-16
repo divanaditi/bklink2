@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-information-market-innovation-capability-8qxqf/" target="_blank">Medical Information Market Innovation Capability Assessment</a></p>

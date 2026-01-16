@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ink-rheology-modifiers-industry-40-adoption-analysis-lexert-labs-0w9xe/" target="_blank">Ink Rheology Modifiers Industry 4.0 Adoption Analysis</a></p>

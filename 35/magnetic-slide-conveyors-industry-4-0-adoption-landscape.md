@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-slide-conveyors-industry-40-adoption-89jre/" target="_blank">Magnetic Slide Conveyors Industry 4.0 Adoption Landscape</a></p>

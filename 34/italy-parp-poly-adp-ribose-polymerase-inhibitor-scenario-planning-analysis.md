@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-parp-poly-adp-ribose-polymerase-inhibitor-6rhke/" target="_blank">Italy Parp (poly Adp-ribose Polymerase) Inhibitor Scenario Planning Analysis</a></p>

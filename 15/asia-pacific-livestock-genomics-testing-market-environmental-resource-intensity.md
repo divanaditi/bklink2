@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-livestock-genomics-testing-bjv2f/" target="_blank">Asia Pacific Livestock Genomics Testing Market Environmental Resource Intensity</a></p>

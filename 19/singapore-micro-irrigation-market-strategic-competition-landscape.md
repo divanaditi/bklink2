@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-micro-irrigation-market-strategic-competition-hq08f/" target="_blank">Singapore Micro Irrigation Market Strategic Competition Landscape</a></p>

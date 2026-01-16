@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-electrosurgical-pencil-industry-40-i1sxf/" target="_blank">Surgical Electrosurgical Pencil Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gxp-regulation-testing-industry-40-uitif/" target="_blank">Gxp Regulation Testing Industry 4.0 Adoption Insights</a></p>

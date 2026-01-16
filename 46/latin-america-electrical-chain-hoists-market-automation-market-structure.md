@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electrical-chain-hoists-market-automation-s8iof/" target="_blank">Latin America Electrical Chain Hoists Market Automation Market Structure</a></p>

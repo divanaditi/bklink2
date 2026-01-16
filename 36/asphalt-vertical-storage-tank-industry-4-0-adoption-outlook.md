@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asphalt-vertical-storage-tank-industry-40-adoption-outlook-83xrf/" target="_blank">Asphalt Vertical Storage Tank Industry 4.0 Adoption Outlook</a></p>

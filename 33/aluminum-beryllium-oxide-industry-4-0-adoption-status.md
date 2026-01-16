@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-beryllium-oxide-industry-40-adoption-status-cemtf/" target="_blank">Aluminum Beryllium Oxide Industry 4.0 Adoption Status</a></p>

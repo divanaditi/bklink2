@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/av-over-ip-industry-40-adoption-status-worldwide-consumer-trend-pjz1f/" target="_blank">Av-over-ip Industry 4.0 Adoption Status</a></p>

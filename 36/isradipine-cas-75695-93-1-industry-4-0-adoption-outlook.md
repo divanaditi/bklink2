@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isradipine-cas-75695-93-1-industry-40-adoption-pluvf/" target="_blank">Isradipine Cas 75695-93-1 Industry 4.0 Adoption Outlook</a></p>

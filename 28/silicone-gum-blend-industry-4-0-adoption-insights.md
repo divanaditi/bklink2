@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-gum-blend-industry-40-adoption-insights-vvwtf/" target="_blank">Silicone Gum Blend Industry 4.0 Adoption Insights</a></p>

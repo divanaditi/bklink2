@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bone-densitometry-system-market-fmx4f/" target="_blank">South Korea Bone Densitometry System Market Competitive Structure Outlook</a></p>

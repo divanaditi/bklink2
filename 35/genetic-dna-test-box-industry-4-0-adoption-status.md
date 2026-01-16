@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genetic-dna-test-box-industry-40-adoption-status-gridwise-research-ic0ee/" target="_blank">Genetic Dna Test Box Industry 4.0 Adoption Status</a></p>

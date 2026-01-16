@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-modified-rosin-inks-market-competitive-ry3yf/" target="_blank">South Korea Modified Rosin for Inks Market Competitive Environment Assessment</a></p>

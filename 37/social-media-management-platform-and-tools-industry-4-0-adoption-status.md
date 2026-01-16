@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/social-media-management-platform-tools-industry-40-adoption-sm4gf/" target="_blank">Social Media Management Platform And Tools Industry 4.0 Adoption Status</a></p>

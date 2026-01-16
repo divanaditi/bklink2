@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-water-pump-system-industry-40-adoption-jel7f/" target="_blank">Solar Water Pump System Industry 4.0 Adoption Landscape</a></p>

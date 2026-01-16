@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bopp-tapes-market-intelligence-highlights-ubp7f/" target="_blank">Latin America BOPP Tapes Market Intelligence Highlights</a></p>

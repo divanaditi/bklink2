@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smart-fiber-market-digital-4gpif/" target="_blank">Middle East and Africa Smart Fiber Market Digital Transformation</a></p>

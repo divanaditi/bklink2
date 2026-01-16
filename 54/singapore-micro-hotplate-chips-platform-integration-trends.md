@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-micro-hotplate-chips-platform-integration-yornc/" target="_blank">Singapore Micro-hotplate Chips Platform Integration Trends</a></p>

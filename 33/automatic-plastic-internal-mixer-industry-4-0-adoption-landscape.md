@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-plastic-internal-mixer-industry-40-adoption-cww5c/" target="_blank">Automatic Plastic-internal Mixer Industry 4.0 Adoption Landscape</a></p>

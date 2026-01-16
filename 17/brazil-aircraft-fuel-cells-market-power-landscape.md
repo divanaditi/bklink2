@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aircraft-fuel-cells-market-power-landscape-jgx5e/" target="_blank">Brazil Aircraft Fuel Cells Market Power Landscape</a></p>

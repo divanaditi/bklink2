@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-well-completion-equipment-market-environmental-1spbe/" target="_blank">France Korea Well Completion Equipment Market Environmental Operating Risks</a></p>

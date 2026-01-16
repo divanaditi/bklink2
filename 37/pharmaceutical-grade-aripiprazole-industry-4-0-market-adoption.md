@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-grade-aripiprazole-industry-40-market-uxlbf/" target="_blank">Pharmaceutical Grade Aripiprazole Industry 4.0 Market Adoption</a></p>

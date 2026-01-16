@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-process-analytical-technologies-8bopf/" target="_blank">Singapore Process Analytical Technologies For Pharmaceuticals Tool Modernization Landscape</a></p>

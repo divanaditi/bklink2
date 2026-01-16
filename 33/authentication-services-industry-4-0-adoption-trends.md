@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/authentication-services-industry-40-adoption-trends-axusg-solutions-euzxf/" target="_blank">Authentication Services Industry 4.0 Adoption Trends</a></p>

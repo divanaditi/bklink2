@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-paper-drying-system-validation-accuracy-controls-svvvf/" target="_blank">Italy Paper Drying System Validation and Accuracy Controls</a></p>

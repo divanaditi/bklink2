@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-touch-based-human-machine-interface-qxnmf/" target="_blank">Middle East and Africa Touch Based Human Machine Interface Market Structure Overview</a></p>

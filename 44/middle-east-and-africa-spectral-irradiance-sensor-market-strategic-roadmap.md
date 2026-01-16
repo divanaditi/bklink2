@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-spectral-irradiance-sensor-market-bjsxf/" target="_blank">Middle East and Africa Spectral Irradiance Sensor Market Strategic Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-climate-risk-management-market-segments-demand-ak6ie/" target="_blank">Europe Climate Risk Management Market Market Segments, Demand & CAGR 2026-2033</a></p>

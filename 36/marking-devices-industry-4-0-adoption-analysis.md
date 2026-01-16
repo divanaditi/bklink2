@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marking-devices-industry-40-adoption-analysis-wlcrf/" target="_blank">Marking Devices Industry 4.0 Adoption Analysis</a></p>

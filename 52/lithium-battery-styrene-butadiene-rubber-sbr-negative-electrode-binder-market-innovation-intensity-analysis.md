@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-battery-styrene-butadiene-rubber-sbr-negative-gfl8e/" target="_blank">Lithium Battery Styrene-butadiene Rubber (sbr) Negative Electrode Binder Market Innovation Intensity Analysis</a></p>

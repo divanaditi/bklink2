@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/movie-projectors-industry-40-adoption-trends-lexexu-solutions-r4s2e/" target="_blank">Movie Projectors Industry 4.0 Adoption Trends</a></p>

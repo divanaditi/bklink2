@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-m-commerce-payments-market-competitive-mzu4e/" target="_blank">Latin America M-Commerce Payments Market Competitive Maturity Assessment</a></p>

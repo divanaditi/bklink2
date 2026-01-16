@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-propeller-pumps-market-performance-perspective-c5jjf/" target="_blank">Middle East and Africa Propeller Pumps Market Performance Perspective</a></p>

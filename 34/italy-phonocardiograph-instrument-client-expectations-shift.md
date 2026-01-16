@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-phonocardiograph-instrument-client-expectations-mbrwe/" target="_blank">Italy Phonocardiograph Instrument Client Expectations Shift</a></p>

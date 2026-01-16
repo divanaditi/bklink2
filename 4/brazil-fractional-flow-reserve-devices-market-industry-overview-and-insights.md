@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fractional-flow-reserve-devices-market-industry-vhgaf/" target="_blank">Brazil Fractional Flow Reserve Devices Market Industry Overview and Insights</a></p>

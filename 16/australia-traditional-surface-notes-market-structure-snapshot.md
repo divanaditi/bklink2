@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-traditional-surface-notes-market-structure-s3jjf/" target="_blank">Australia Traditional Surface Notes Market Structure Snapshot</a></p>

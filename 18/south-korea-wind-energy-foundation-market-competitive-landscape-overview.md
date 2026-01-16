@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wind-energy-foundation-market-bxh1f/" target="_blank">South Korea Wind Energy Foundation Market Competitive Landscape Overview</a></p>

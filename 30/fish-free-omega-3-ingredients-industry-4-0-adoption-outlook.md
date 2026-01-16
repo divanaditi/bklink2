@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fish-free-omega-3-ingredients-industry-40-adoption-kvc6e/" target="_blank">Fish-free Omega-3 Ingredients Industry 4.0 Adoption Outlook</a></p>

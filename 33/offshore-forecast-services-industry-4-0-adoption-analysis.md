@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-forecast-services-industry-40-adoption-analysis-dumlf/" target="_blank">Offshore Forecast Services Industry 4.0 Adoption Analysis</a></p>

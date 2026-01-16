@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-continuous-renal-replacement-therapy-crrt-nikgf/" target="_blank">Europe Continuous Renal Replacement Therapy (CRRT) Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

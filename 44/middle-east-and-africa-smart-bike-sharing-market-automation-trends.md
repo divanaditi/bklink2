@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smart-bike-sharing-market-jyuff/" target="_blank">Middle East and Africa Smart Bike Sharing Market Automation Trends</a></p>

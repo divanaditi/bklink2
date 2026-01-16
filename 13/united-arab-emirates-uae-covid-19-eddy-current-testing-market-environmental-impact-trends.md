@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-eddy-fhvcf/" target="_blank">United Arab Emirates (UAE) Covid-19 Eddy Current Testing Market Environmental Impact Trends</a></p>

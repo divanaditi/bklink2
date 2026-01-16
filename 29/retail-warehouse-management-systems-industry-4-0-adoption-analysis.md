@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-warehouse-management-systems-industry-40-adoption-rwpaf/" target="_blank">Retail Warehouse Management Systems Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-standard-parts-tool-making-a0zcf/" target="_blank">Middle East and Africa Standard Parts for Tool Making Market Performance Signals</a></p>

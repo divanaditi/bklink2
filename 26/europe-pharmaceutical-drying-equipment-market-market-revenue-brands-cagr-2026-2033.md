@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-pharmaceutical-drying-equipment-market-iklve/" target="_blank">Europe Pharmaceutical Drying Equipment Market Market Revenue, Brands & CAGR 2026-2033</a></p>

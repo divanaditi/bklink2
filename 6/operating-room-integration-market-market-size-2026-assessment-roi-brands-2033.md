@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/operating-room-integration-market-size-2026-gvulf/" target="_blank">Operating Room Integration Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

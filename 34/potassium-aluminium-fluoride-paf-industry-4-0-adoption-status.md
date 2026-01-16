@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-aluminium-fluoridepaf-industry-40-adoption-status-vfsee/" target="_blank">Potassium Aluminium Fluoride(paf) Industry 4.0 Adoption Status</a></p>

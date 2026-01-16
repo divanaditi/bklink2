@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-embedded-software-development-qdk0f/" target="_blank">Latin America Embedded Software Development Services Industry Value Chain</a></p>

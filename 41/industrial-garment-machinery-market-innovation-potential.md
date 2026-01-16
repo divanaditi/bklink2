@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-garment-machinery-market-innovation-sx0vf/" target="_blank">Industrial Garment Machinery Market Innovation Potential</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-surface-drilling-rigs-market-industry-fwiwe/" target="_blank">Brazil Surface Drilling Rigs Market Industry Rivalry Analysis</a></p>

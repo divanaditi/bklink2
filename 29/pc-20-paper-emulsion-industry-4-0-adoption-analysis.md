@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pc-20-paper-emulsion-industry-40-adoption-analysis-8xuhf/" target="_blank">Pc-20 Paper Emulsion Industry 4.0 Adoption Analysis</a></p>

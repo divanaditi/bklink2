@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aerospace-segment-market-environmental-k3wuf/" target="_blank">Brazil Aerospace Segment Market Environmental Value Creation</a></p>

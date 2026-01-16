@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adaptive-case-management-acm-industry-40-adoption-gdnof/" target="_blank">Adaptive Case Management (acm) Industry 4.0 Adoption Analysis</a></p>

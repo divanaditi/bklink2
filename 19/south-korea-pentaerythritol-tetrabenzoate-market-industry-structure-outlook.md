@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pentaerythritol-tetrabenzoate-ndl2f/" target="_blank">South Korea Pentaerythritol Tetrabenzoate Market Industry Structure Outlook</a></p>

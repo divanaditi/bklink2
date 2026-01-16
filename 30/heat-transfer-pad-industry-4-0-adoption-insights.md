@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-transfer-pad-industry-40-adoption-insights-peakevolvedgehub-qwgae/" target="_blank">Heat Transfer Pad Industry 4.0 Adoption Insights</a></p>

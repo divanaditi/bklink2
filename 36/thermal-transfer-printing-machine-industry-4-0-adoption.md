@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-transfer-printing-machine-industry-whs5f/" target="_blank">Thermal Transfer Printing Machine Industry 4.0 Adoption</a></p>

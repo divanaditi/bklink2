@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/milk-cooling-systems-industry-40-adoption-outlook-qlmyf/" target="_blank">Milk Cooling Systems Industry 4.0 Adoption Outlook</a></p>

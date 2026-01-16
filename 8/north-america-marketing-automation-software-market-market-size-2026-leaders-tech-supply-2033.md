@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-marketing-automation-software-market-size-dq3cf/" target="_blank">North America Marketing Automation Software Market Market Size 2026 | Leaders, Tech & Supply 2033</a></p>

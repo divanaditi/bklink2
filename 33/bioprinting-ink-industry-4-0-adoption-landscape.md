@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bioprinting-ink-industry-40-adoption-gfwcf/" target="_blank">Bioprinting Ink Industry 4.0 Adoption Landscape</a></p>

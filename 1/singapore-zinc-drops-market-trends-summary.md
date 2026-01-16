@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-zinc-drops-market-trends-summary-fd3lf/" target="_blank">Singapore Zinc Drops Market Trends Summary</a></p>

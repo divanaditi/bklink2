@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemorrhagic-neurointerventional-device-industry-40-zsyge/" target="_blank">Hemorrhagic Neurointerventional Device Industry 4.0 Adoption Outlook</a></p>

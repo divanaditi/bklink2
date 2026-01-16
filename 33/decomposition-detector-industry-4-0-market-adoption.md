@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/decomposition-detector-industry-40-market-uottf/" target="_blank">Decomposition Detector Industry 4.0 Market Adoption</a></p>

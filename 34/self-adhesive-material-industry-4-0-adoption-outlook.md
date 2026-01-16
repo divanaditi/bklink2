@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-adhesive-material-industry-40-adoption-outlook-lexexp-dynamics-ql9oe/" target="_blank">Self-adhesive Material Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-air-cooled-induction-heating-system-7e4rf/" target="_blank">North America Air-cooled Induction Heating System Market Sustainability Risk Exposure</a></p>

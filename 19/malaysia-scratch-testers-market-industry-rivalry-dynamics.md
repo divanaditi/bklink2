@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-scratch-testers-market-industry-rivalry-dynamics-doxjf/" target="_blank">Malaysia Scratch Testers Market Industry Rivalry Dynamics</a></p>

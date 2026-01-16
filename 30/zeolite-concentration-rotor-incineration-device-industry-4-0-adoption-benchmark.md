@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zeolite-concentration-rotor-incineration-device-2qsxf/" target="_blank">Zeolite Concentration Rotor Incineration Device Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-enterprise-resource-planning-schools-market-na9be/" target="_blank">South Korea Enterprise Resource Planning for Schools Market Automation Integration Risks</a></p>

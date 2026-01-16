@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/controlled-environment-rooms-industry-40-adoption-pee8e/" target="_blank">Controlled Environment Rooms Industry 4.0 Adoption Outlook</a></p>

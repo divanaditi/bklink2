@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-impact-testing-machine-market-startup-landscape-t6bgf/" target="_blank">Europe Impact Testing Machine Market Startup Landscape</a></p>

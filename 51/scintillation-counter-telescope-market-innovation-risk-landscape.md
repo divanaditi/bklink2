@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scintillation-counter-telescope-market-innovation-risk-qd9jf/" target="_blank">Scintillation Counter Telescope Market Innovation Risk Landscape</a></p>

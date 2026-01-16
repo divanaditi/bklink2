@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epoxyglass-industry-40-market-adoption-lexiqf-truex-labs-oanme/" target="_blank">Epoxyglass Industry 4.0 Market Adoption</a></p>

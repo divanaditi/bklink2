@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recombinant-novel-coronavirus-vaccine-inhalation-hpfrf/" target="_blank">Recombinant Novel Coronavirus Vaccine For Inhalation Industry 4.0 Adoption Snapshot</a></p>

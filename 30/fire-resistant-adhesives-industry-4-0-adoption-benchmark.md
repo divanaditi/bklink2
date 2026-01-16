@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-resistant-adhesives-industry-40-adoption-benchmark-hqvxe/" target="_blank">Fire-resistant Adhesives Industry 4.0 Adoption Benchmark</a></p>

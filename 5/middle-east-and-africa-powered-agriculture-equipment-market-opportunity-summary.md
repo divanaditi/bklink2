@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-powered-agriculture-equipment-stxbf/" target="_blank">Middle East and Africa Powered Agriculture Equipment Market Opportunity Summary</a></p>

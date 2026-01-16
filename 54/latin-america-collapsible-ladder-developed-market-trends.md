@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-collapsible-ladder-developed-market-gmvcf/" target="_blank">Latin America Collapsible Ladder Developed Market Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-applicant-tracking-solutions-market-structure-cqnqe/" target="_blank">Latin America Applicant Tracking Solutions Market Structure Assessment</a></p>

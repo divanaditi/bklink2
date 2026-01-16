@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-cordless-microdrill-industry-40-market-edt6c/" target="_blank">Medical Cordless Microdrill Industry 4.0 Market Adoption</a></p>

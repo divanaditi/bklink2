@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ic-cardsmart-card-market-size-2026-investment-tech-regions-8pdwf/" target="_blank">IC Card/Smart Card Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

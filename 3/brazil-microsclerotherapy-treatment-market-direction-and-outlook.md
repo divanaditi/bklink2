@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-microsclerotherapy-treatment-market-direction-outlook-ympvf/" target="_blank">Brazil Microsclerotherapy Treatment Market Direction and Outlook</a></p>

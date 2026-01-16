@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanomechanical-tester-industry-40-adoption-status-azglf/" target="_blank">Nanomechanical Tester Industry 4.0 Adoption Status</a></p>

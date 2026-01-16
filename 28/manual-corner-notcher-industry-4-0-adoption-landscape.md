@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-corner-notcher-industry-40-adoption-landscape-0glaf/" target="_blank">Manual Corner Notcher Industry 4.0 Adoption Landscape</a></p>

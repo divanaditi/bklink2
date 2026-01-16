@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screwdriver-bits-industry-40-adoption-benchmark-lexexd-systems-iet1e/" target="_blank">Screwdriver Bits Industry 4.0 Adoption Benchmark</a></p>

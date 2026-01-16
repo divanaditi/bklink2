@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-oral-antiplatelets-market-wdjgf/" target="_blank">United Arab Emirates (UAE) Oral Antiplatelets Market Green Value Chain Trends</a></p>

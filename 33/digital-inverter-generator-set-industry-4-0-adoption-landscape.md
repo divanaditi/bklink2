@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-inverter-generator-set-industry-40-adoption-dsy5f/" target="_blank">Digital Inverter Generator Set Industry 4.0 Adoption Landscape</a></p>

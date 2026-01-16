@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-kresoxim-methyl-market-competitive-advantage-dxjce/" target="_blank">Singapore Kresoxim Methyl Market Competitive Advantage Mapping</a></p>

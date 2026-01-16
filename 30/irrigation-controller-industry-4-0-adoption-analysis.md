@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/irrigation-controller-industry-40-adoption-analysis-rzhkf/" target="_blank">Irrigation Controller Industry 4.0 Adoption Analysis</a></p>

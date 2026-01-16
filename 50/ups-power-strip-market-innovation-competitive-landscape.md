@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ups-power-strip-market-innovation-competitive-pthpe/" target="_blank">Ups Power Strip Market Innovation Competitive Landscape</a></p>

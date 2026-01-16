@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spindle-drink-mixer-industry-40-adoption-status-connection-hub-khvqf/" target="_blank">Spindle Drink Mixer Industry 4.0 Adoption Status</a></p>

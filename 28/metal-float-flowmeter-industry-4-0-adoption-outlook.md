@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-float-flowmeter-industry-40-adoption-1l7qf/" target="_blank">Metal Float Flowmeter Industry 4.0 Adoption Outlook</a></p>

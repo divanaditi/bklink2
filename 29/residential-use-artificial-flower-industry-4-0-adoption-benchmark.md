@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-use-artificial-flower-industry-t2uff/" target="_blank">Residential Use Artificial Flower Industry 4.0 Adoption Benchmark</a></p>

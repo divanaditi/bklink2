@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plain-fabric-market-industry-rivalry-lxadf/" target="_blank">Latin America Plain Fabric Market Industry Rivalry Landscape</a></p>

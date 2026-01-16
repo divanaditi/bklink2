@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gan-hemt-epitaxial-wafer-market-segments-revenue-u0uaf/" target="_blank">Europe GaN HEMT Epitaxial Wafer Market Market Segments, Revenue & CAGR 2026-2033</a></p>

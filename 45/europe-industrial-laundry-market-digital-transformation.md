@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-laundry-market-digital-transformation-67faf/" target="_blank">Europe Industrial Laundry Market Digital Transformation</a></p>

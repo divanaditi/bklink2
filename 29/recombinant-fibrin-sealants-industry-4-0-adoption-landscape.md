@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recombinant-fibrin-sealants-industry-40-adoption-qae6f/" target="_blank">Recombinant Fibrin Sealants Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-methyl-furfural-cas-620-02-0-industry-llfrf/" target="_blank">5-methyl Furfural Cas 620-02-0 Industry 4.0 Adoption Benchmark</a></p>

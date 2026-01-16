@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-passenger-vehicle-alternator-market-kdrkf/" target="_blank">Latin America Passenger Vehicle Alternator Market Position and Outlook</a></p>

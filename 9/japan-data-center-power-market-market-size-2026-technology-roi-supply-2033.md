@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-data-center-power-market-size-2026-technology-5nsue/" target="_blank">Japan Data Center Power Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

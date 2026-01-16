@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tsa-locks-industry-40-adoption-outlook-business-trend-radar-izgpf/" target="_blank">Tsa Locks Industry 4.0 Adoption Outlook</a></p>

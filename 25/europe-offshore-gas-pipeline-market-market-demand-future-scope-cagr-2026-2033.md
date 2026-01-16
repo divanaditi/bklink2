@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-offshore-gas-pipeline-market-demand-future-pbetf/" target="_blank">Europe Offshore Gas Pipeline Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

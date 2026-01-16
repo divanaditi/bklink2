@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-lane-speed-radar-industry-40-adoption-status-digitaldynamoshq-eadvf/" target="_blank">Multi-lane Speed Radar Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beryllium-aluminum-silicate-industry-40-adoption-x9vaf/" target="_blank">Beryllium Aluminum Silicate Industry 4.0 Adoption Insights</a></p>

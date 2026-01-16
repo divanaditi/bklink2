@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-probe-thermometer-industry-40-adoption-landscape-xyd6e/" target="_blank">Food Probe Thermometer Industry 4.0 Adoption Landscape</a></p>

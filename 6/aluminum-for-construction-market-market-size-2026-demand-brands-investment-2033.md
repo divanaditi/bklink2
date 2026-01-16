@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-construction-market-size-2026-demand-bju0f/" target="_blank">Aluminum For Construction Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-power-rental-contracts-agreements-market-environmental-vpixf/" target="_blank">China Power Rental Contracts And Agreements Market Environmental Impact Evolution</a></p>

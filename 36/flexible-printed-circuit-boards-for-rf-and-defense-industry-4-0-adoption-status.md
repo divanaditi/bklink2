@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-printed-circuit-boards-rf-defense-fndnf/" target="_blank">Flexible Printed Circuit Boards For Rf And Defense Industry 4.0 Adoption Status</a></p>

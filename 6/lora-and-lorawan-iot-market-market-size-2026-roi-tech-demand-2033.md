@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lora-lorawan-iot-market-size-2026-roi-tech-demand-2033-6sfyf/" target="_blank">LoRa And LoRaWAN IoT Market Market Size 2026 | ROI, Tech & Demand 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-heavy-duty-pumps-market-competitive-y8s5f/" target="_blank">Brazil Heavy Duty Pumps Market Competitive Advantage Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gear-driven-industrial-spindles-market-industry-gq99f/" target="_blank">Brazil Gear Driven Industrial Spindles Market Industry Concentration Review</a></p>

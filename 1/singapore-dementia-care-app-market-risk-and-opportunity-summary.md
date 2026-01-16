@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dementia-care-app-market-risk-d5l7f/" target="_blank">Singapore Dementia Care APP Market Risk and Opportunity Summary</a></p>

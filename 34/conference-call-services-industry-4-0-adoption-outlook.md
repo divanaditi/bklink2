@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conference-call-services-industry-40-adoption-outlook-qzgre/" target="_blank">Conference Call Services Industry 4.0 Adoption Outlook</a></p>

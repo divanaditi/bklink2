@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/msm-photodetector-industry-40-adoption-status-linkedinmarketingpros-plydf/" target="_blank">Msm Photodetector Industry 4.0 Adoption Status</a></p>

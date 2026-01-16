@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-anticorrosive-paint-market-innovation-xjh7f/" target="_blank">High Temperature Anticorrosive Paint Market Innovation Productivity Impact</a></p>

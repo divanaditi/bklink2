@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-aluminum-butterfly-valves-market-landscape-1a2rf/" target="_blank">Singapore Aluminum Butterfly Valves Market Landscape Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tar-market-industry-competition-abjrf/" target="_blank">Singapore Tar Market Industry Competition Structure</a></p>

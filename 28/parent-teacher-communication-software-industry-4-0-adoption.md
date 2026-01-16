@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parent-teacher-communication-software-industry-40-adoption-bhupf/" target="_blank">Parent-teacher Communication Software Industry 4.0 Adoption</a></p>

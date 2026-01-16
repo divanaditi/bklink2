@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barrier-systems-market-innovation-acceleration-ugtkf/" target="_blank">Barrier Systems Market Innovation Acceleration</a></p>

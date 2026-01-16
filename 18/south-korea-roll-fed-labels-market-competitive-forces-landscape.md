@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-roll-fed-labels-market-competitive-y3wuf/" target="_blank">South Korea Roll-fed Labels Market Competitive Forces Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-held-electric-mixer-industry-40-g2nje/" target="_blank">Hand-held Electric Mixer Industry 4.0 Adoption Trends</a></p>

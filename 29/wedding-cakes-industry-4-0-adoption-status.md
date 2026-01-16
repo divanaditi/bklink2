@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wedding-cakes-industry-40-adoption-status-quantyns-dynamics-sxetf/" target="_blank">Wedding Cakes Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-account-baseding-software-market-signals-summary-mly6f/" target="_blank">Brazil Account-Baseding Software Market Signals Summary</a></p>

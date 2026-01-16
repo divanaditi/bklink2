@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-disc-golf-market-signals-overview-nexentk-synus-holdings-3yy7f/" target="_blank">Australia Disc Golf Market Signals Overview</a></p>

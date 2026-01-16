@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acerola-cherry-wine-industry-40-adoption-rbnmf/" target="_blank">Acerola Cherry Wine Industry 4.0 Adoption Insights</a></p>

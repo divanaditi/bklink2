@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electronic-manufacturing-service-ems-professional-dqg3f/" target="_blank">Brazil Electronic Manufacturing Service (ems) Professional Market Sustainability Cost Structures</a></p>

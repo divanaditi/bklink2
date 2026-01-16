@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-cmp-slurry-industry-40-adoption-snapshot-qrcmf/" target="_blank">Nano Cmp Slurry Industry 4.0 Adoption Snapshot</a></p>

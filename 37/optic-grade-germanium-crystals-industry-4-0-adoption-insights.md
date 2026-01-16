@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optic-grade-germanium-crystals-industry-40-adoption-rdmof/" target="_blank">Optic Grade Germanium Crystals Industry 4.0 Adoption Insights</a></p>

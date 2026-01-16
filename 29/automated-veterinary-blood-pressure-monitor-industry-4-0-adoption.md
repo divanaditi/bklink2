@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-veterinary-blood-pressure-monitor-industry-hfauf/" target="_blank">Automated Veterinary Blood Pressure Monitor Industry 4.0 Adoption</a></p>

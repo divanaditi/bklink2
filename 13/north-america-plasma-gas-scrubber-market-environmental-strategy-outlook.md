@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-plasma-gas-scrubber-market-environmental-53rjf/" target="_blank">North America Plasma Gas Scrubber Market Environmental Strategy Outlook</a></p>

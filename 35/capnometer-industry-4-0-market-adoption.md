@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capnometer-industry-40-market-adoption-tov1e/" target="_blank">Capnometer Industry 4.0 Market Adoption</a></p>

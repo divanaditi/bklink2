@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/application-security-testing-market-size-2026-wi5tf/" target="_blank">Application Security Testing Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

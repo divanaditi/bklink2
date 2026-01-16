@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-radiation-treatment-planning-h10he/" target="_blank">Latin America Radiation Treatment Planning Solutions Market Competitive Maturity Assessment</a></p>

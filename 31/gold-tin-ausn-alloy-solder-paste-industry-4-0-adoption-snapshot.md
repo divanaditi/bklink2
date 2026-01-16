@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gold-tin-ausn-alloy-solder-paste-industry-40-adoption-yqfhe/" target="_blank">Gold-tin (ausn) Alloy Solder Paste Industry 4.0 Adoption Snapshot</a></p>

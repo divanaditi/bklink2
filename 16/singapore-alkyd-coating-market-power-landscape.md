@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-alkyd-coating-market-power-landscape-bluemap-insights-wkzdf/" target="_blank">Singapore Alkyd Coating Market Power Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glued-laminated-timbers-cross-industry-40-adoption-outlook-ayk4e/" target="_blank">Glued Laminated Timbers And Cross Laminated Timbers Industry 4.0 Adoption Outlook</a></p>

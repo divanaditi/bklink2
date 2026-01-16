@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-reference-laboratories-market-innovation-0nvie/" target="_blank">Clinical Reference Laboratories Market Innovation Opportunities</a></p>

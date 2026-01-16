@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-speed-textile-digital-printing-s5xbf/" target="_blank">Singapore High Speed Textile Digital Printing Machine Market Industry Competitive Outlook</a></p>

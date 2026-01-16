@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-process-automation-software-professional-m0qxf/" target="_blank">Business Process Automation Software Professional Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clinical-trial-supply-chain-management-ymwvf/" target="_blank">Latin America Clinical Trial Supply Chain Management Margin Pressure Assessment</a></p>

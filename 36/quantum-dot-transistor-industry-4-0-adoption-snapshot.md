@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quantum-dot-transistor-industry-40-adoption-snapshot-mhvvf/" target="_blank">Quantum Dot Transistor Industry 4.0 Adoption Snapshot</a></p>

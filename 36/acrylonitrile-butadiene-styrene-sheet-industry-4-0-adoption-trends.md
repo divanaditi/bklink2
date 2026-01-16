@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylonitrile-butadiene-styrene-sheet-industry-vo2nf/" target="_blank">Acrylonitrile Butadiene Styrene Sheet Industry 4.0 Adoption Trends</a></p>

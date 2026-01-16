@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/livestock-fencings-industry-40-adoption-status-sachin-chavan-u6omc/" target="_blank">Livestock Fencings Industry 4.0 Adoption Status</a></p>

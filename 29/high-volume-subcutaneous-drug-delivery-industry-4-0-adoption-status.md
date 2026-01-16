@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-volume-subcutaneous-drug-delivery-industry-5mllf/" target="_blank">High Volume Subcutaneous Drug Delivery Industry 4.0 Adoption Status</a></p>

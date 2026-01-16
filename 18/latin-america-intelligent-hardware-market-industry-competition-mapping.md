@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-hardware-market-industry-competition-nw5ge/" target="_blank">Latin America Intelligent Hardware Market Industry Competition Mapping</a></p>

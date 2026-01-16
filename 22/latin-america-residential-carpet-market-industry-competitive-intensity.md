@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-residential-carpet-market-industry-competitive-mhmbf/" target="_blank">Latin America Residential Carpet Market Industry Competitive Intensity</a></p>

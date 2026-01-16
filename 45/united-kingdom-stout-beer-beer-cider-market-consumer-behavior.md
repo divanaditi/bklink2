@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-stout-beer-cider-market-consumer-behavior-mrq7f/" target="_blank">United Kingdom Stout Beer (beer & Cider) Market Consumer Behavior</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lake-management-industry-40-adoption-insights-wmd8f/" target="_blank">Lake Management Industry 4.0 Adoption Insights</a></p>

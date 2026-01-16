@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lightweight-vehicles-industry-40-adoption-qpqre/" target="_blank">Lightweight Vehicles Industry 4.0 Adoption Status</a></p>

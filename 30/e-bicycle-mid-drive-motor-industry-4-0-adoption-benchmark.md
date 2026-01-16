@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-bicycle-mid-drive-motor-industry-40-adoption-benchmark-1n9be/" target="_blank">E-bicycle Mid-drive Motor Industry 4.0 Adoption Benchmark</a></p>

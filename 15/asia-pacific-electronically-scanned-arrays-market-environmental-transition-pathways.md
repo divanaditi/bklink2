@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-electronically-scanned-arrays-a336f/" target="_blank">Asia Pacific Electronically Scanned Arrays Market Environmental Transition Pathways</a></p>

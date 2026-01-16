@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-assistive-technology-visually-impaired-k0dif/" target="_blank">South Korea Assistive Technology For Visually Impaired Market Environmental Sustainability Outlook</a></p>

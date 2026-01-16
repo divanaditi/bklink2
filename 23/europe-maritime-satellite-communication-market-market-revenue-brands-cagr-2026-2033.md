@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-maritime-satellite-communication-market-revenue-lycbf/" target="_blank">Europe Maritime Satellite Communication Market Market Revenue, Brands & CAGR 2026-2033</a></p>

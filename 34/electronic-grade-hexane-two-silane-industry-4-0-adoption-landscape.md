@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-grade-hexane-two-silane-industry-40-adoption-lrxtf/" target="_blank">Electronic Grade Hexane Two Silane Industry 4.0 Adoption Landscape</a></p>

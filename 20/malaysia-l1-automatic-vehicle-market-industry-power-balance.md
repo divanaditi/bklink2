@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-l1-automatic-vehicle-market-industry-power-3x5af/" target="_blank">Malaysia L1 Automatic Vehicle Market Industry Power Balance</a></p>

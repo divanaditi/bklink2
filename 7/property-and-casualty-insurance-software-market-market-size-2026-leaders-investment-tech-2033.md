@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/property-casualty-insurance-software-market-size-2026-e5izf/" target="_blank">Property and Casualty Insurance Software Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

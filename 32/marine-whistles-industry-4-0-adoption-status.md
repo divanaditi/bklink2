@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-whistles-industry-40-adoption-status-horizon-insights-market-1gdif/" target="_blank">Marine Whistles Industry 4.0 Adoption Status</a></p>

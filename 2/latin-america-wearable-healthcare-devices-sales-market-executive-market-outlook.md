@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wearable-healthcare-devices-sales-market-cvm8f/" target="_blank">Latin America Wearable Healthcare Devices Sales Market Executive Market Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-induction-brazing-machine-csvke/" target="_blank">High Frequency Induction Brazing Machine Industry 4.0 Adoption Outlook</a></p>

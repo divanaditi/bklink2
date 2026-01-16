@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-embedded-system-automotive-subscription-vu4mc/" target="_blank">Singapore Embedded System For Automotive Subscription Model Trends</a></p>

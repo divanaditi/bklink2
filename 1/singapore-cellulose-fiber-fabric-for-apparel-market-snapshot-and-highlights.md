@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cellulose-fiber-fabric-apparel-market-snapshot-varvf/" target="_blank">Singapore Cellulose Fiber Fabric for Apparel Market Snapshot and Highlights</a></p>

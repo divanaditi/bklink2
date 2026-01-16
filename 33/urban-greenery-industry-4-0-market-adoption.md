@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urban-greenery-industry-40-market-adoption-s4z9f/" target="_blank">Urban Greenery Industry 4.0 Market Adoption</a></p>

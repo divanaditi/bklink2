@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-home-inspection-software-market-momentum-summary-iwgqf/" target="_blank">Brazil Home Inspection Software Market Momentum Summary</a></p>

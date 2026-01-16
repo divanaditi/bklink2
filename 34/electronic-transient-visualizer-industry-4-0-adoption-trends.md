@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-transient-visualizer-industry-40-adoption-peucf/" target="_blank">Electronic Transient Visualizer Industry 4.0 Adoption Trends</a></p>

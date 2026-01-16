@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-active-ir-sensors-emerging-market-expansion-p5jof/" target="_blank">Italy Active Ir Sensors Emerging Market Expansion</a></p>

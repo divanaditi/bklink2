@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopharma-buffers-industry-40-market-adoption-5a3uf/" target="_blank">Biopharma Buffers Industry 4.0 Market Adoption</a></p>

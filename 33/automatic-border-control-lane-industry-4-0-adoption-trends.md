@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-border-control-lane-industry-40-adoption-buxvf/" target="_blank">Automatic Border Control Lane Industry 4.0 Adoption Trends</a></p>

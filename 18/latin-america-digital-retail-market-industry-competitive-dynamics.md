@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-retail-market-industry-competitive-s71ze/" target="_blank">Latin America Digital Retail Market Industry Competitive Dynamics</a></p>

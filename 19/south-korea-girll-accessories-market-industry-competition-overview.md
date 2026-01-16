@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-girll-accessories-market-industry-competition-pgmdf/" target="_blank">South Korea Girll Accessories Market Industry Competition Overview</a></p>

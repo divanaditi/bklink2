@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pressure-sensitive-inks-market-nj5kf/" target="_blank">Middle East and Africa Pressure Sensitive Inks Market Intelligence Summary</a></p>

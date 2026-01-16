@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3d-imaging-tablet-market-rivalry-landscape-lexert-partners-izp3e/" target="_blank">Brazil 3D Imaging in Tablet Market Rivalry Landscape</a></p>

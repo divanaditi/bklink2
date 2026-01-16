@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contact-lubricants-industry-40-adoption-landscape-alphawave-market-dxoxe/" target="_blank">Contact Lubricants Industry 4.0 Adoption Landscape</a></p>

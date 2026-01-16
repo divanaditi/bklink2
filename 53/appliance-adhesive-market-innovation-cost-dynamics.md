@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/appliance-adhesive-market-innovation-cost-dynamics-pyxxf/" target="_blank">Appliance Adhesive Market Innovation Cost Dynamics</a></p>

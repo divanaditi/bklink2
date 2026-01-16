@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanical-absolute-encoders-industry-40-adoption-benchmark-zoabe/" target="_blank">Mechanical Absolute Encoders Industry 4.0 Adoption Benchmark</a></p>

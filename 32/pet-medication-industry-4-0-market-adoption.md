@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-medication-industry-40-market-adoption-nexapulse-media-hub-8e1hf/" target="_blank">Pet Medication Industry 4.0 Market Adoption</a></p>

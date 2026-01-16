@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smart-plugs-market-sustainability-smartpath-edtech-f9g3f/" target="_blank">United Kingdom Smart Plugs Market Sustainability</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-machine-vision-battery-inspection-industry-lzsdf/" target="_blank">3d Machine Vision For Battery Inspection Industry 4.0 Adoption Landscape</a></p>

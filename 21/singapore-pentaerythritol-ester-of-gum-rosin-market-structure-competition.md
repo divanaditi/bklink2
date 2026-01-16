@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pentaerythritol-ester-gum-rosin-market-dmfge/" target="_blank">Singapore Pentaerythritol Ester of Gum Rosin Market Structure & Competition</a></p>

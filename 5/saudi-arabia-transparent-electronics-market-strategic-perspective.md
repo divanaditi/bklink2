@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-transparent-electronics-market-fbjhf/" target="_blank">Saudi Arabia Transparent Electronics Market Strategic Perspective</a></p>

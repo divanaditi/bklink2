@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-angiography-imaging-systems-market-segments-mipme/" target="_blank">Europe Angiography Imaging Systems Market Market Segments, Revenue & CAGR 2026-2033</a></p>

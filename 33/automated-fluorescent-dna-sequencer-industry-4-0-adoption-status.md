@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-fluorescent-dna-sequencer-industry-jyrdf/" target="_blank">Automated Fluorescent Dna Sequencer Industry 4.0 Adoption Status</a></p>

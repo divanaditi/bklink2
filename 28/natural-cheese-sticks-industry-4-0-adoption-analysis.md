@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-cheese-sticks-industry-40-adoption-analysis-sgh7f/" target="_blank">Natural Cheese Sticks Industry 4.0 Adoption Analysis</a></p>

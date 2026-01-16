@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/locking-compression-plates-industry-40-bwcxf/" target="_blank">Locking Compression Plates Industry 4.0 Adoption Outlook</a></p>

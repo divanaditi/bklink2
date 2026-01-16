@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/assistive-technologies-visually-impairment-igpvf/" target="_blank">Assistive Technologies For Visually Impairment Market Innovation Acceleration</a></p>

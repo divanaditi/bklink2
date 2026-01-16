@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-liquid-analytical-instrument-market-ai-adoption-pmcje/" target="_blank">South Korea Liquid Analytical Instrument Market AI Adoption Outlook</a></p>

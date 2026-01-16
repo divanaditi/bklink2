@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rotary-heads-market-industry-power-p8rjf/" target="_blank">Latin America Rotary Heads Market Industry Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-thermal-fluid-industry-40-adoption-insights-esg-market-impact-iexpf/" target="_blank">Solar Thermal Fluid Industry 4.0 Adoption Insights</a></p>

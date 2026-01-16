@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metallocene-linear-low-density-polyethylene-wk8ee/" target="_blank">Metallocene Linear Low-density Polyethylene Market Innovation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcr-laboratory-workstations-industry-40-adoption-oqujf/" target="_blank">Pcr Laboratory Workstations Industry 4.0 Adoption Snapshot</a></p>

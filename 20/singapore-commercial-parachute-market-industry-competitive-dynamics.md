@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-parachute-market-industry-competitive-uh8zf/" target="_blank">Singapore Commercial Parachute Market Industry Competitive Dynamics</a></p>

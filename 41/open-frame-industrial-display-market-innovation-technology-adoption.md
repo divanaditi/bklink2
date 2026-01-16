@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-frame-industrial-display-market-innovation-0luqf/" target="_blank">Open Frame Industrial Display Market Innovation Technology Adoption</a></p>

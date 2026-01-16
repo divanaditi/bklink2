@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/containerized-renewable-energy-system-market-innovation-amycf/" target="_blank">Containerized Renewable Energy System Market Innovation Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-inkjet-bricks-market-revenue-squcf/" target="_blank">Europe Inkjet Bricks Market Market Revenue, Brands & CAGR 2026-2033</a></p>

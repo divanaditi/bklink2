@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-impact-driver-market-ai-operational-j2qce/" target="_blank">Latin America Impact Driver Market AI Operational Excellence</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rapid-tests-industry-40-adoption-insights-verometrics-pro-wetof/" target="_blank">Rapid Tests Industry 4.0 Adoption Insights</a></p>

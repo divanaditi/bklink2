@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-structure-anchor-bolt-industry-40-adoption-landscape-vvrxf/" target="_blank">Steel Structure Anchor Bolt Industry 4.0 Adoption Landscape</a></p>

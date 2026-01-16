@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-charging-protection-chip-industry-40-ygs9e/" target="_blank">Battery Charging Protection Chip Industry 4.0 Adoption</a></p>

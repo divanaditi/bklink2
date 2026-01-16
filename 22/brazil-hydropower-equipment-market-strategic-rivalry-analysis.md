@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hydropower-equipment-market-strategic-dehjf/" target="_blank">Brazil Hydropower Equipment Market Strategic Rivalry Analysis</a></p>

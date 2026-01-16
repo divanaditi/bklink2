@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sim-racing-equipment-industry-40-adoption-analysis-8d8qf/" target="_blank">Sim Racing Equipment Industry 4.0 Adoption Analysis</a></p>

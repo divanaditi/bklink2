@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oat-peptides-industry-40-adoption-status-optialh-holdings-3vahf/" target="_blank">Oat Peptides Industry 4.0 Adoption Status</a></p>

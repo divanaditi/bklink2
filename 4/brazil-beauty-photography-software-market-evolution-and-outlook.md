@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-beauty-photography-software-market-evolution-75b3f/" target="_blank">Brazil Beauty Photography Software Market Evolution and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-aircraft-parts-manufacturer-otnte/" target="_blank">Latin America Commercial Aircraft Parts Manufacturer Approval (PMA) Market Power Landscape</a></p>

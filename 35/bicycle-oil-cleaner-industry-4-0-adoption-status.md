@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bicycle-oil-cleaner-industry-40-adoption-ecqpf/" target="_blank">Bicycle Oil Cleaner Industry 4.0 Adoption Status</a></p>

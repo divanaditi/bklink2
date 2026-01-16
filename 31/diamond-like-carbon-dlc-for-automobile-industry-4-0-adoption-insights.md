@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diamond-like-carbon-dlc-automobile-industry-40-adoption-vsgke/" target="_blank">Diamond-like Carbon (dlc) For Automobile Industry 4.0 Adoption Insights</a></p>

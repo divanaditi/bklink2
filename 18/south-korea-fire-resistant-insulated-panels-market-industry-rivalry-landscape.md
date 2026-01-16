@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fire-resistant-insulated-panels-market-industry-7ljdf/" target="_blank">South Korea Fire Resistant Insulated Panels Market Industry Rivalry Landscape</a></p>

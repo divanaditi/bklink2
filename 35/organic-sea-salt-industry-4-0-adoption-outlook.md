@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-sea-salt-industry-40-adoption-outlook-bzvve/" target="_blank">Organic Sea Salt Industry 4.0 Adoption Outlook</a></p>

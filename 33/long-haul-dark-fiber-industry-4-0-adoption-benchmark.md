@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-haul-dark-fiber-industry-40-adoption-benchmark-jzoef/" target="_blank">Long-haul Dark Fiber Industry 4.0 Adoption Benchmark</a></p>

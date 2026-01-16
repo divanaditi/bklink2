@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-monitoring-blood-glucose-market-innovation-dynamics-bek9f/" target="_blank">Self-monitoring Of Blood Glucose Market Innovation Dynamics</a></p>

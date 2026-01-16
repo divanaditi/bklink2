@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vegetable-sourced-squalene-market-strategic-d6arf/" target="_blank">Latin America Vegetable-sourced Squalene Market Strategic Market Summary</a></p>

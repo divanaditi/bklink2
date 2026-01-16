@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-curing-unit-industry-40-market-adoption-influencer-iq-sdmqc/" target="_blank">Light-curing Unit Industry 4.0 Market Adoption</a></p>

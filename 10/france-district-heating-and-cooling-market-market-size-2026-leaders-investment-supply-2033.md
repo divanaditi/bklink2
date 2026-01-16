@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-district-heating-cooling-market-size-2026-leaders-investment-jrltf/" target="_blank">France District Heating and Cooling Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

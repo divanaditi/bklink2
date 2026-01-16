@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ulpa-filter-fan-unit-technology-adoption-kylrf/" target="_blank">Australia Ulpa Filter Fan Unit Technology Adoption Analysis</a></p>

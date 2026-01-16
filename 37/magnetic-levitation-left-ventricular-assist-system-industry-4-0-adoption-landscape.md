@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-levitation-left-ventricular-assist-d3wwc/" target="_blank">Magnetic Levitation Left Ventricular Assist System Industry 4.0 Adoption Landscape</a></p>

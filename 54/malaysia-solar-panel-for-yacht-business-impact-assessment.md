@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-solar-panel-yacht-business-impact-assessment-9zjec/" target="_blank">Malaysia Solar Panel For Yacht Business Impact Assessment</a></p>

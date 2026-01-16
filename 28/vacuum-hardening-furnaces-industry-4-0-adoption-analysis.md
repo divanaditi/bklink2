@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-hardening-furnaces-industry-40-adoption-analysis-yvy8f/" target="_blank">Vacuum Hardening Furnaces Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-fragrances-cosmetics-industry-40-4n6rf/" target="_blank">Synthetic Fragrances For Cosmetics Industry 4.0 Adoption Benchmark</a></p>

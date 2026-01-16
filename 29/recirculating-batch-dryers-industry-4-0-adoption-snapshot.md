@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recirculating-batch-dryers-industry-40-adoption-snapshot-dfy4f/" target="_blank">Recirculating Batch Dryers Industry 4.0 Adoption Snapshot</a></p>

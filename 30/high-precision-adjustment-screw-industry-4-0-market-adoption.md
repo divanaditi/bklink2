@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-precision-adjustment-screw-industry-40-market-s8x7e/" target="_blank">High-precision Adjustment Screw Industry 4.0 Market Adoption</a></p>

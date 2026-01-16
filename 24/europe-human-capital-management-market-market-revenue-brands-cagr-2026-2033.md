@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-human-capital-management-market-revenue-brands-oooff/" target="_blank">Europe Human Capital Management Market Market Revenue, Brands & CAGR 2026-2033</a></p>

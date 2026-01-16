@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ezetimibe-simvastatin-market-outlook-decision-9xh2f/" target="_blank">Brazil Ezetimibe and Simvastatin Market Outlook for Decision Makers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpha-chloro-2-nitroacetanilide-cas-10147-70-3-industry-givpf/" target="_blank">Alpha-chloro-2-nitroacetanilide Cas 10147-70-3 Industry 4.0 Adoption</a></p>

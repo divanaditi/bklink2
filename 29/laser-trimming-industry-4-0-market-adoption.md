@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-trimming-industry-40-market-adoption-nimbus-circuit-dynamics-sq6jf/" target="_blank">Laser Trimming Industry 4.0 Market Adoption</a></p>

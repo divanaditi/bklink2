@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precipitated-silica-matting-agent-industry-40-adoption-cul4f/" target="_blank">Precipitated Silica Matting Agent Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pur-adhesive-electronics-market-strategy-overview-zjljf/" target="_blank">Latin America PUR Adhesive in Electronics Market Strategy Overview</a></p>

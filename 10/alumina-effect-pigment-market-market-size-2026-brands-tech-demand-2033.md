@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alumina-effect-pigment-market-size-2026-brands-jq8mf/" target="_blank">Alumina Effect Pigment Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

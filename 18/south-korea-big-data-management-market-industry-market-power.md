@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-big-data-management-market-industry-mj8zf/" target="_blank">South Korea Big Data Management Market Industry Market Power</a></p>

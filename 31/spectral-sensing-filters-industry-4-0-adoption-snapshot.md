@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spectral-sensing-filters-industry-40-adoption-snapshot-x0l9e/" target="_blank">Spectral Sensing Filters Industry 4.0 Adoption Snapshot</a></p>

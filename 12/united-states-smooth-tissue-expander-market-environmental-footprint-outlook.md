@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-smooth-tissue-expander-market-environmental-4ufyf/" target="_blank">United States Smooth Tissue Expander Market Environmental Footprint Outlook</a></p>

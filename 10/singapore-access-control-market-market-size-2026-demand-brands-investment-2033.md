@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-access-control-market-size-2026-demand-gsckf/" target="_blank">Singapore Access Control Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

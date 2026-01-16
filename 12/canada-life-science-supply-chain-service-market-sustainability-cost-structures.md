@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-life-science-supply-chain-service-market-tqjif/" target="_blank">Canada Life Science Supply Chain Service Market Sustainability Cost Structures</a></p>

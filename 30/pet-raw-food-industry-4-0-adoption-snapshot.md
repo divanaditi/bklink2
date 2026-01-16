@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-raw-food-industry-40-adoption-snapshot-consumer-patterns-9fwxe/" target="_blank">Pet Raw Food Industry 4.0 Adoption Snapshot</a></p>

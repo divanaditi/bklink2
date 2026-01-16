@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-conductive-anodic-filament-caf-testing-service-sx0kf/" target="_blank">Brazil Conductive Anodic Filament (caf) Testing Service Operational Bottlenecks</a></p>

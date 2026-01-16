@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hla-typing-transplant-market-segments-jgjyf/" target="_blank">Europe HLA Typing For Transplant Market Market Segments, Revenue & CAGR 2026-2033</a></p>

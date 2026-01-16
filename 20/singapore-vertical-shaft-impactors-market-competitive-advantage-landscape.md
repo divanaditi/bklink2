@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vertical-shaft-impactors-market-competitive-vo6kf/" target="_blank">Singapore Vertical Shaft Impactors Market Competitive Advantage Landscape</a></p>

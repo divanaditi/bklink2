@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-surface-treatmentheat-treatment-oku0f/" target="_blank">Japan Automotive Surface Treatment/Heat Treatment Market AI Market Challenges</a></p>

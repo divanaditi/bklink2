@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-smart-electricity-meters-market-competitive-506jf/" target="_blank">South Korea Smart Electricity Meters Market Competitive Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleeve-case-industry-40-adoption-insights-optionc-partners-zhnvf/" target="_blank">Sleeve Case Industry 4.0 Adoption Insights</a></p>

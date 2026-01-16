@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-service-delivery-platform-sdp-market-jkebf/" target="_blank">Brazil Service Delivery Platform (SDP) Market Implications Overview</a></p>

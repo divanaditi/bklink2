@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-wool-bulk-insulation-industry-40-bu80e/" target="_blank">Mineral Wool Bulk Insulation Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-geographic-information-systems-industry-market-nw1wf/" target="_blank">Italy Geographic Information Systems Industry Market Dynamics</a></p>

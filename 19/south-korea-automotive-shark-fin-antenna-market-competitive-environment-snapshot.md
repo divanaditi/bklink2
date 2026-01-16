@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-shark-fin-antenna-market-competitive-bjoxf/" target="_blank">South Korea Automotive Shark Fin Antenna Market Competitive Environment Snapshot</a></p>

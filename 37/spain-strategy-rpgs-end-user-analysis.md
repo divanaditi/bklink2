@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-strategy-rpgs-end-user-analysis-infinity-consulting-insight-7tavf/" target="_blank">Spain Strategy Rpgs End-User Analysis</a></p>

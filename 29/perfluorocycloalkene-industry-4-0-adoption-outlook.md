@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfluorocycloalkene-industry-40-adoption-outlook-tylif/" target="_blank">Perfluorocycloalkene Industry 4.0 Adoption Outlook</a></p>

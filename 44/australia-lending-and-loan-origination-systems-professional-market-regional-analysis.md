@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lending-loan-origination-systems-professional-rtjbf/" target="_blank">Australia Lending And Loan Origination Systems Professional Market Regional Analysis</a></p>

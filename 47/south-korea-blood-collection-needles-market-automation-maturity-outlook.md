@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-blood-collection-needles-market-automation-23doe/" target="_blank">South Korea Blood Collection Needles Market Automation Maturity Outlook</a></p>

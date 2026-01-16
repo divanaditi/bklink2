@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fourth-party-logistics-xkoze/" target="_blank">Latin America Fourth Party Logistics Market Industry Power Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-rubber-medical-gloves-market-environmental-2rygf/" target="_blank">China Rubber Medical Gloves Market Environmental Resource Intensity</a></p>

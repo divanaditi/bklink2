@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scope-ring-industry-40-market-adoption-lexora-analytics-tvgof/" target="_blank">Scope Ring Industry 4.0 Market Adoption</a></p>

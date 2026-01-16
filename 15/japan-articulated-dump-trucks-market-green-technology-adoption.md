@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-articulated-dump-trucks-market-green-krjzf/" target="_blank">Japan Articulated Dump Trucks Market Green Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-plate-mill-market-strategic-roadmap-flux-marketing-insight-p6xtf/" target="_blank">France Plate Mill Market Strategic Roadmap</a></p>

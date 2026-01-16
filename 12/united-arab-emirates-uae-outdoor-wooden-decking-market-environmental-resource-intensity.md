@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-outdoor-wooden-decking-jiqqf/" target="_blank">United Arab Emirates (UAE) Outdoor Wooden Decking Market Environmental Resource Intensity</a></p>

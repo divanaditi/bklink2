@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gypsum-concrete-market-strategic-industry-nxgif/" target="_blank">Brazil Gypsum Concrete Market Strategic Industry Rivalry</a></p>

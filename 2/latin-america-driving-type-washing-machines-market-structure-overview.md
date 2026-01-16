@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-driving-type-washing-machines-market-w5zmf/" target="_blank">Latin America Driving Type Washing Machines Market Structure Overview</a></p>

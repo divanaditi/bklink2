@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-dependent-surveillance-broadcast-ads-b-system-hsbof/" target="_blank">Automatic Dependent Surveillance-broadcast (ads-b) System Industry 4.0 Adoption Benchmark</a></p>

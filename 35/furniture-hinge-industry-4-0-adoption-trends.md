@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/furniture-hinge-industry-40-adoption-trends-go-to-market-x-insights-xysof/" target="_blank">Furniture Hinge Industry 4.0 Adoption Trends</a></p>

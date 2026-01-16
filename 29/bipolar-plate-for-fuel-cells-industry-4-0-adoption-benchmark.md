@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bipolar-plate-fuel-cells-industry-40-adoption-benchmark-tc4wf/" target="_blank">Bipolar Plate For Fuel Cells Industry 4.0 Adoption Benchmark</a></p>

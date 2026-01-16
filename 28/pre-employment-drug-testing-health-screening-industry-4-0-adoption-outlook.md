@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pre-employment-drug-testing-health-screening-industry-4s9sf/" target="_blank">Pre-employment Drug Testing & Health Screening Industry 4.0 Adoption Outlook</a></p>

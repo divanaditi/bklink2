@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/variable-speed-limit-signs-industry-40-adoption-landscape-orxrf/" target="_blank">Variable Speed Limit Signs Industry 4.0 Adoption Landscape</a></p>

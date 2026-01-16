@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/container-adhesive-market-technology-innovation-landscape-7itjf/" target="_blank">Container Adhesive Market Technology Innovation Landscape</a></p>

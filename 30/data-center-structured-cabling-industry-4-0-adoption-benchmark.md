@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-center-structured-cabling-industry-40-t5znf/" target="_blank">Data Center Structured Cabling Industry 4.0 Adoption Benchmark</a></p>

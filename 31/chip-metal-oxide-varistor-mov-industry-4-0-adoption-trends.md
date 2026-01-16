@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chip-metal-oxide-varistor-mov-industry-40-adoption-doofe/" target="_blank">Chip Metal Oxide Varistor (mov) Industry 4.0 Adoption Trends</a></p>

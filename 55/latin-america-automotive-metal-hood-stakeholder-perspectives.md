@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-metal-hood-yiwvf/" target="_blank">Latin America Automotive Metal Hood Stakeholder Perspectives</a></p>

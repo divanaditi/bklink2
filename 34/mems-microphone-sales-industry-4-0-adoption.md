@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mems-microphone-sales-industry-40-adoption-lexiqf-dynamics-t91ye/" target="_blank">Mems Microphone Sales Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-transformation-banking-financial-cbbae/" target="_blank">Latin America Digital transformation in Banking, Financial Services, and Insurance Market Competitive Advantage Review</a></p>

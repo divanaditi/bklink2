@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-polyurethane-film-medical-market-kkwpf/" target="_blank">Middle East and Africa Polyurethane Film For Medical Market Policy Impact</a></p>

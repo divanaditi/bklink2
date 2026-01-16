@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optically-variable-devices-holograms-industry-w5qqf/" target="_blank">Optically Variable Devices (holograms) Industry 4.0 Adoption Insights</a></p>

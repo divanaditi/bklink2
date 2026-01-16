@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleep-pods-industry-40-adoption-datanavigatorinsightcraft-fgdyf/" target="_blank">Sleep Pods Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-low-frequency-towed-array-sonar-industry-dkcpf/" target="_blank">Australia Low Frequency Towed Array Sonar Industry Challenges Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beta-eudesmol-industry-40-adoption-status-insight-bot-market-yojqf/" target="_blank">Beta-eudesmol Industry 4.0 Adoption Status</a></p>

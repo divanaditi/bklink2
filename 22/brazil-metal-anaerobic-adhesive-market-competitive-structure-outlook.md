@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metal-anaerobic-adhesive-market-competitive-stf6f/" target="_blank">Brazil Metal Anaerobic Adhesive Market Competitive Structure Outlook</a></p>

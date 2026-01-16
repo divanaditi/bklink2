@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garment-printers-market-supply-chain-resilience-johgf/" target="_blank">Garment Printers Market Supply Chain Resilience</a></p>

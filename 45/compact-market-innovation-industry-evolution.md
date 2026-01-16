@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-market-innovation-industry-evolution-epxdf/" target="_blank">Compact Market Innovation Industry Evolution</a></p>

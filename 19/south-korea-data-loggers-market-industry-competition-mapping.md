@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-data-loggers-market-industry-competition-75xlf/" target="_blank">South Korea Data Loggers Market Industry Competition Mapping</a></p>

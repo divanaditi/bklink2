@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dna-skincare-market-climate-transition-analysis-qyu5f/" target="_blank">Singapore Dna Skincare Market Climate Transition Analysis</a></p>

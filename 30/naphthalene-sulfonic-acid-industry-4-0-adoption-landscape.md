@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naphthalene-sulfonic-acid-industry-40-adoption-landscape-uebwf/" target="_blank">Naphthalene Sulfonic Acid Industry 4.0 Adoption Landscape</a></p>

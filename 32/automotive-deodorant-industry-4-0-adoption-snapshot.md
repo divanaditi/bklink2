@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-deodorant-industry-40-adoption-snapshot-buksf/" target="_blank">Automotive Deodorant Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-hard-cap-cover-market-innovation-environment-4fzef/" target="_blank">Truck Hard Cap Cover Market Innovation Environment Analysis</a></p>

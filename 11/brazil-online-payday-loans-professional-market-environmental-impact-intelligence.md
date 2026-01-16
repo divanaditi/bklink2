@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-payday-loans-professional-market-pwysf/" target="_blank">Brazil Online Payday Loans Professional Market Environmental Impact Intelligence</a></p>

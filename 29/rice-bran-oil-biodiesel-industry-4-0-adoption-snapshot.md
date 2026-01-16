@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rice-bran-oil-biodiesel-industry-40-adoption-snapshot-p2llf/" target="_blank">Rice Bran Oil Biodiesel Industry 4.0 Adoption Snapshot</a></p>

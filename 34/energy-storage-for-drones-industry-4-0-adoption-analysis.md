@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-drones-industry-40-adoption-analysis-lexexs-systems-hdgpe/" target="_blank">Energy Storage For Drones Industry 4.0 Adoption Analysis</a></p>

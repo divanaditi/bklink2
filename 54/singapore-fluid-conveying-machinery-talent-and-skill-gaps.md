@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fluid-conveying-machinery-talent-skill-igv1c/" target="_blank">Singapore Fluid Conveying Machinery Talent and Skill Gaps</a></p>

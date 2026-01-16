@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-surface-pumps-industry-40-adoption-analysis-hqibf/" target="_blank">Horizontal Surface Pumps Industry 4.0 Adoption Analysis</a></p>

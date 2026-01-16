@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kappa-carrageenan-cas-11114-20-8-6lm7e/" target="_blank">Latin America Kappa-Carrageenan (Cas 11114-20-8) Market Automation Technology Impact</a></p>

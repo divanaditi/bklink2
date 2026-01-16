@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-d-fructose-16-diphosphate-trisodium-salt-ugnxf/" target="_blank">Australia D-fructose-1,6-diphosphate Trisodium Salt Octahydrate Cas 81028-91-3 Market Green Technology Adoption</a></p>

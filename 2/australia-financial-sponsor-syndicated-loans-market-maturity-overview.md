@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-financial-sponsorsyndicated-loans-market-lb5kf/" target="_blank">Australia Financial Sponsor/Syndicated Loans Market Maturity Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-brown-corundum-market-challenges-pqb9f/" target="_blank">Europe Korea Brown Corundum Market Challenges</a></p>

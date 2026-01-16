@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-credit-card-service-market-positioning-ut2cf/" target="_blank">United Arab Emirates (UAE) Credit Card Service Market Positioning</a></p>

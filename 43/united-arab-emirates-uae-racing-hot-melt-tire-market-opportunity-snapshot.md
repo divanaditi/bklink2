@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-racing-hot-melt-tire-market-gf80f/" target="_blank">United Arab Emirates (UAE) Racing Hot Melt Tire Market Opportunity Snapshot</a></p>

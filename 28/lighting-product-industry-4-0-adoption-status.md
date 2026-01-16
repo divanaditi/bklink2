@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lighting-product-industry-40-adoption-status-insightxcel-research-tjgyf/" target="_blank">Lighting Product Industry 4.0 Adoption Status</a></p>

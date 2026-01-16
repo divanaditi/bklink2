@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vr-tracker-industry-40-adoption-analysis-retail-vista-research-qfknf/" target="_blank">Vr Tracker Industry 4.0 Adoption Analysis</a></p>

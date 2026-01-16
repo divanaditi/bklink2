@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-environment-detection-sensor-industry-40-adoption-udbge/" target="_blank">Indoor Environment Detection Sensor Industry 4.0 Adoption Benchmark</a></p>

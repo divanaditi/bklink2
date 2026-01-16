@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-towed-buoys-market-competitive-structure-dynamics-6pgwf/" target="_blank">Singapore Towed Buoys Market Competitive Structure Dynamics</a></p>

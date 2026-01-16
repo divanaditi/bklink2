@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-chitosanase-market-industry-competitive-avg7f/" target="_blank">Singapore Chitosanase Market Industry Competitive Landscape</a></p>

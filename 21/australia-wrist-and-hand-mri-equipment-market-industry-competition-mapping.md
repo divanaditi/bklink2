@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-wrist-hand-mri-equipment-market-industry-p40de/" target="_blank">Australia Wrist and Hand MRI Equipment Market Industry Competition Mapping</a></p>

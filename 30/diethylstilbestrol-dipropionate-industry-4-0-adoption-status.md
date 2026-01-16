@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethylstilbestrol-dipropionate-industry-40-adoption-wyjof/" target="_blank">Diethylstilbestrol Dipropionate Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-protective-face-shields-42gae/" target="_blank">Disposable Protective Face Shields Industry 4.0 Adoption Outlook</a></p>

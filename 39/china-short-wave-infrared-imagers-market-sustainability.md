@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-short-wave-infrared-imagers-market-sustainability-idjie/" target="_blank">China Short-wave Infrared Imagers Market Sustainability</a></p>

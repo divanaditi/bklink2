@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-ion-battery-material-recycling-industry-kfz4c/" target="_blank">Lithium Ion Battery And Material Recycling Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-chlorobenzylamine-cas-4152-90-3-industry-40-adoption-krmtf/" target="_blank">3-chlorobenzylamine (cas 4152-90-3) Industry 4.0 Adoption Status</a></p>

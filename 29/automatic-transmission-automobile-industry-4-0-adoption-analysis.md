@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-transmission-automobile-industry-isbzf/" target="_blank">Automatic Transmission Automobile Industry 4.0 Adoption Analysis</a></p>

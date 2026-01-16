@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tunnel-liner-market-carbon-footprint-uw9jf/" target="_blank">Singapore Tunnel Liner Market Carbon Footprint Outlook</a></p>

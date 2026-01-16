@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-masks-industry-40-adoption-snapshot-stratalens-d1u6f/" target="_blank">Surgical Masks Industry 4.0 Adoption Snapshot</a></p>

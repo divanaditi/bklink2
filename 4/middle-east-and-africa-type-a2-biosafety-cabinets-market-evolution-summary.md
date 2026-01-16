@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-type-a2-biosafety-cabinets-market-wuvhf/" target="_blank">Middle East and Africa Type A2 Biosafety Cabinets Market Evolution Summary</a></p>

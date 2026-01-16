@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agr-silicone-rubber-wire-industry-40-adoption-benchmark-2elmf/" target="_blank">Agr Silicone Rubber Wire Industry 4.0 Adoption Benchmark</a></p>

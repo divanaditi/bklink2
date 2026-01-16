@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fleece-backed-veneer-market-sustainability-transformation-ee59e/" target="_blank">Germany Fleece Backed Veneer Market Sustainability Transformation Outlook</a></p>

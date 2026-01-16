@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-2-chloro-333-trifluoropropene-cas-2730-62-3-mc3zf/" target="_blank">Singapore 2-Chloro-3,3,3-trifluoropropene (CAS 2730-62-3) Market Outlook for Decision Makers</a></p>

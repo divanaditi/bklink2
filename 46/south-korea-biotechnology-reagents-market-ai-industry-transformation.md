@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-biotechnology-reagents-market-ai-industry-transformation-6su4e/" target="_blank">South Korea Biotechnology Reagents Market AI Industry Transformation</a></p>

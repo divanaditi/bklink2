@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polyamide-imide-resin-market-competitive-dynamics-724vf/" target="_blank">Australia Polyamide Imide Resin Market Competitive Dynamics Outlook</a></p>

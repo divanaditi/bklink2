@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-elevator-lighting-market-risk-dlzdf/" target="_blank">Middle East and Africa Elevator Lighting Market Risk Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motorized-pulley-industry-40-adoption-silver-cedar-lantern-works-xh5ce/" target="_blank">Motorized Pulley Industry 4.0 Adoption</a></p>

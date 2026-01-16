@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-camper-industry-40-adoption-landscape-lexerw-zenton-holdings-jehve/" target="_blank">Hybrid Camper Industry 4.0 Adoption Landscape</a></p>

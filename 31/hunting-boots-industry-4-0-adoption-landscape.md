@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hunting-boots-industry-40-adoption-landscape-swppe/" target="_blank">Hunting Boots Industry 4.0 Adoption Landscape</a></p>

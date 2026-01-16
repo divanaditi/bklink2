@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tunnel-ovens-market-intelligence-8nxff/" target="_blank">Middle East and Africa Tunnel Ovens Market Intelligence Summary</a></p>

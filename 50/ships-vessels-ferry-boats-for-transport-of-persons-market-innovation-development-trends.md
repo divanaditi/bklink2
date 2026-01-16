@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ships-vessels-ferry-boats-transport-persons-ucu4e/" target="_blank">Ships, Vessels, Ferry-boats For Transport Of Persons Market Innovation Development Trends</a></p>

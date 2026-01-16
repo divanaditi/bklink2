@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gan-car-charging-pile-market-innovation-forecast-1xele/" target="_blank">Gan Car Charging Pile Market Innovation Forecast</a></p>

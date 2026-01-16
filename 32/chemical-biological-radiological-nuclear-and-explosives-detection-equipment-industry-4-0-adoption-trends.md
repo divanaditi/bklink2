@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-biological-radiological-nuclear-explosives-lz4cf/" target="_blank">Chemical Biological Radiological Nuclear And Explosives Detection Equipment Industry 4.0 Adoption Trends</a></p>

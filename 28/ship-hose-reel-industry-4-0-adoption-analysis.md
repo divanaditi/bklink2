@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ship-hose-reel-industry-40-adoption-analysis-knj9f/" target="_blank">Ship Hose Reel Industry 4.0 Adoption Analysis</a></p>

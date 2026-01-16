@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-nuclear-magnetic-resonance-spectroscopy-competitive-u520f/" target="_blank">Spain Nuclear Magnetic Resonance Spectroscopy Competitive Pressure Analysis</a></p>

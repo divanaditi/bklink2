@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automobile-fuel-meter-industry-40-adoption-snapshot-lexexh-holdings-emfmf/" target="_blank">Automobile Fuel Meter Industry 4.0 Adoption Snapshot</a></p>

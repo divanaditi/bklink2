@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-clinical-biomarker-detection-market-carbon-e6fkf/" target="_blank">Singapore Clinical Biomarker Detection Market Carbon Footprint Outlook</a></p>

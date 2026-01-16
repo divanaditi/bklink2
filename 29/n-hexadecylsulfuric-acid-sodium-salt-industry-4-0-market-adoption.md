@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-hexadecylsulfuric-acid-sodium-salt-industry-hxydf/" target="_blank">N-hexadecylsulfuric Acid Sodium Salt Industry 4.0 Market Adoption</a></p>

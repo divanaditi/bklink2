@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-small-satellite-market-segments-revenue-cagr-krgff/" target="_blank">Europe Small Satellite Market Market Segments, Revenue & CAGR 2026-2033</a></p>

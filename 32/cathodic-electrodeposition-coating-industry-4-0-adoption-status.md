@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cathodic-electrodeposition-coating-industry-40-adoption-jbtcf/" target="_blank">Cathodic Electrodeposition Coating Industry 4.0 Adoption Status</a></p>

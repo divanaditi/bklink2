@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-stationary-gas-generator-market-industry-competitive-p4ivf/" target="_blank">Malaysia Stationary Gas Generator Market Industry Competitive Dynamics</a></p>

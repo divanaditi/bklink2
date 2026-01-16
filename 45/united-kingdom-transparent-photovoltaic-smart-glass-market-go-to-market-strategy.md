@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-transparent-photovoltaic-smart-glass-j1bff/" target="_blank">United Kingdom Transparent Photovoltaic Smart Glass Market Go-To-Market Strategy</a></p>

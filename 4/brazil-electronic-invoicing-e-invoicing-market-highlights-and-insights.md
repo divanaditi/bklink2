@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electronic-invoicing-e-invoicing-market-to7lf/" target="_blank">Brazil Electronic Invoicing (e-Invoicing) Market Highlights and Insights</a></p>

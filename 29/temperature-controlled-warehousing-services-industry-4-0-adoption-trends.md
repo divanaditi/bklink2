@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temperature-controlled-warehousing-services-industry-l8xmf/" target="_blank">Temperature Controlled Warehousing Services Industry 4.0 Adoption Trends</a></p>

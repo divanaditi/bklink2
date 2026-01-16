@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gauchers-disease-industry-40-market-ix1we/" target="_blank">Gaucher's Disease Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-aesthetic-devices-market-industry-xhgge/" target="_blank">Latin America Medical Aesthetic Devices Market Industry Competition Structure</a></p>

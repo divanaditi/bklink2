@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rail-transit-air-conditioner-industry-40-adoption-pzo4f/" target="_blank">Rail Transit Air-conditioner Industry 4.0 Adoption Status</a></p>

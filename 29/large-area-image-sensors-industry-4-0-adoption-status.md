@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-area-image-sensors-industry-40-adoption-status-l831f/" target="_blank">Large-area Image Sensors Industry 4.0 Adoption Status</a></p>

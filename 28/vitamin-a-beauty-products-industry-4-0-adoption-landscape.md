@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitamin-beauty-products-industry-40-adoption-landscape-eh0nf/" target="_blank">Vitamin A Beauty Products Industry 4.0 Adoption Landscape</a></p>

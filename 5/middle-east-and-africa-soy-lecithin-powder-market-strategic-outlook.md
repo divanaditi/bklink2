@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-soy-lecithin-powder-z1btf/" target="_blank">Middle East and Africa Soy Lecithin Powder Market Strategic Outlook</a></p>

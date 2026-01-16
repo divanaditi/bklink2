@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bariatric-stretchers-market-strategic-y6hbf/" target="_blank">South Korea Bariatric Stretchers Market Strategic Rivalry Outlook</a></p>

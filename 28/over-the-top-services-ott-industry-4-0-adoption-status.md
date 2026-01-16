@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/over-the-top-services-ott-industry-40-adoption-status-z8o6f/" target="_blank">Over-the-top Services (ott) Industry 4.0 Adoption Status</a></p>

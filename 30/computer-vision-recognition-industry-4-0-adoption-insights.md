@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computer-vision-recognition-industry-40-adoption-insights-k6phe/" target="_blank">Computer Vision Recognition Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-multifunction-fax-machines-market-automation-dpmee/" target="_blank">Australia Multifunction Fax Machines Market Automation Adoption Trends</a></p>

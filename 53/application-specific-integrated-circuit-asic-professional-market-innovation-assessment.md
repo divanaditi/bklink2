@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/application-specific-integrated-circuit-asic-professional-jajrf/" target="_blank">Application-specific Integrated Circuit (asic) Professional Market Innovation Assessment</a></p>

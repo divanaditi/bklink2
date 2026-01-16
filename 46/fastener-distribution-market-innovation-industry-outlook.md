@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fastener-distribution-market-innovation-industry-outlook-ds8sf/" target="_blank">Fastener Distribution Market Innovation Industry Outlook</a></p>

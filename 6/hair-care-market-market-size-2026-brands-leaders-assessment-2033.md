@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-care-market-size-2026-brands-leaders-assessment-opy9f/" target="_blank">Hair Care Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temporary-power-generationpower-rental-market-innovation-jllqf/" target="_blank">Temporary Power Generation/power Rental Market Innovation Forces Analysis</a></p>

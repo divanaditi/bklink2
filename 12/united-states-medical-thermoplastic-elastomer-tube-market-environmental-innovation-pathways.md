@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-medical-thermoplastic-elastomer-tube-abepf/" target="_blank">United States Medical Thermoplastic Elastomer Tube Market Environmental Innovation Pathways</a></p>

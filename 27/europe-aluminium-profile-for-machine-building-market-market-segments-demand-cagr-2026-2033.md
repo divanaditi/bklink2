@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aluminium-profile-machine-building-am5jf/" target="_blank">Europe Aluminium Profile for Machine Building Market Market Segments, Demand & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-range-precision-static-level-industry-40-zef9f/" target="_blank">Small Range Precision Static Level Industry 4.0 Adoption Landscape</a></p>

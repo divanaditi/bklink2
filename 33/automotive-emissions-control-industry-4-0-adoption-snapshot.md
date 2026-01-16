@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-emissions-control-industry-40-adoption-snapshot-nkqoc/" target="_blank">Automotive Emissions Control Industry 4.0 Adoption Snapshot</a></p>

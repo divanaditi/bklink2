@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ski-carrier-market-innovation-scalability-outlook-e5a7f/" target="_blank">Ski Carrier Market Innovation Scalability Outlook</a></p>

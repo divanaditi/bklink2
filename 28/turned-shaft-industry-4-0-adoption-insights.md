@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turned-shaft-industry-40-adoption-insights-auto-industry-disruption-wcx9f/" target="_blank">Turned Shaft Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pipe-tube-benders-industry-40-adoption-dataforgemarketlens-bbwzf/" target="_blank">Pipe & Tube Benders Industry 4.0 Adoption</a></p>

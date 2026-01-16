@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-track-trace-solutions-market-kf21f/" target="_blank">Pharmaceutical Track And Trace Solutions Market Innovation Investment Outlook</a></p>

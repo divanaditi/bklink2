@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermal-transfer-material-market-industry-qhkyf/" target="_blank">Latin America Thermal Transfer Material Market Industry Rivalry Analysis</a></p>

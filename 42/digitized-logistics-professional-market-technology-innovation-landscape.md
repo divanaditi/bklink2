@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digitized-logistics-professional-market-technology-awm1f/" target="_blank">Digitized Logistics Professional Market Technology Innovation Landscape</a></p>

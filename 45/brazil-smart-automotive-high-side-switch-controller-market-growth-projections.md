@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-automotive-high-side-switch-controller-mdvmf/" target="_blank">Brazil Smart Automotive High-side Switch Controller Market Growth Projections</a></p>

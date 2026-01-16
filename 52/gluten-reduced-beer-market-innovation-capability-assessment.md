@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gluten-reduced-beer-market-innovation-capability-assessment-e26re/" target="_blank">Gluten-reduced Beer Market Innovation Capability Assessment</a></p>

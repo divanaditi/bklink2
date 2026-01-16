@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-connected-truck-telematics-market-ati2f/" target="_blank">Canada Connected Truck Telematics Market Consumption</a></p>

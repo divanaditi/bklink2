@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-vehicle-charchargepoint-market-qtgaf/" target="_blank">Brazil Electric Vehicle Charchargepoint Market Industry Outlook</a></p>

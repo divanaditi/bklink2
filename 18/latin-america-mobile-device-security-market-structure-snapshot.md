@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mobile-device-security-market-structure-snapshot-fwh9e/" target="_blank">Latin America Mobile Device Security Market Structure Snapshot</a></p>

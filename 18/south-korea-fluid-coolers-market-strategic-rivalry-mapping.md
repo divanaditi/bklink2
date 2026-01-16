@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fluid-coolers-market-strategic-rivalry-mapping-3rx5f/" target="_blank">South Korea Fluid Coolers Market Strategic Rivalry Mapping</a></p>

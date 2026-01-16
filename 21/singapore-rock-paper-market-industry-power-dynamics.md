@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rock-paper-market-industry-power-bb4de/" target="_blank">Singapore Rock Paper Market Industry Power Dynamics</a></p>

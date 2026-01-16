@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-hyaluronic-acid-market-innovation-assessment-96jqe/" target="_blank">Plant-based Hyaluronic Acid Market Innovation Assessment</a></p>

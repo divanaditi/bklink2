@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-copper-core-fire-resistant-cable-market-financial-cz7xf/" target="_blank">Canada Copper Core Fire-resistant Cable Market Financial Overview</a></p>

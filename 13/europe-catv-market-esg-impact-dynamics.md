@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-catv-market-esg-impact-dynamics-marketscope360-ghxce/" target="_blank">Europe Catv Market ESG Impact Dynamics</a></p>

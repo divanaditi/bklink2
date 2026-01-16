@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-manifold-integrated-turbocharger-mbvkf/" target="_blank">South Korea Manifold-integrated Turbocharger Market Opportunity Snapshot</a></p>

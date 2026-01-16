@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copper-pipes-tubes-industry-40-adoption-trends-techtrek-insights-facce/" target="_blank">Copper Pipes & Tubes Industry 4.0 Adoption Trends</a></p>

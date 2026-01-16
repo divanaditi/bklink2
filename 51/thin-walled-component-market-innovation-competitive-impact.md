@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-walled-component-market-innovation-competitive-5m3ff/" target="_blank">Thin-walled Component Market Innovation Competitive Impact</a></p>

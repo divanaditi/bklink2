@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grooved-couplings-industry-40-adoption-insights-lexexo-analytics-qmlpe/" target="_blank">Grooved Couplings Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-b2c-recurring-billing-software-professional-fmi8f/" target="_blank">Brazil B2c Recurring Billing Software Professional Market Environmental Transition Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-3-bromopropoxytetrahydro-2h-pyran-cas-33821-94-2-zjykf/" target="_blank">2-(3-bromopropoxy)tetrahydro-2h-pyran Cas 33821-94-2 Industry 4.0 Adoption</a></p>

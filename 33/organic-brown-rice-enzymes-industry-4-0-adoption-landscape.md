@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-brown-rice-enzymes-industry-40-6yfrf/" target="_blank">Organic Brown Rice Enzymes Industry 4.0 Adoption Landscape</a></p>

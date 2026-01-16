@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-portable-ultrasound-machine-market-industry-competitive-wtwpf/" target="_blank">Singapore Portable Ultrasound Machine Market Industry Competitive Dynamics</a></p>

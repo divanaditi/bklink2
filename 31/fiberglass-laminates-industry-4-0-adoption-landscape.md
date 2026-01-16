@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiberglass-laminates-industry-40-adoption-landscape-pj57e/" target="_blank">Fiberglass Laminates Industry 4.0 Adoption Landscape</a></p>

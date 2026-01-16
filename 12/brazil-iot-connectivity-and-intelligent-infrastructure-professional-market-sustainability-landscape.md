@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-iot-connectivity-intelligent-infrastructure-p5ilf/" target="_blank">Brazil Iot, Connectivity And Intelligent Infrastructure Professional Market Sustainability Landscape</a></p>

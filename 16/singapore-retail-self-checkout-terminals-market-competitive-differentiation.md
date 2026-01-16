@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-retail-self-checkout-terminals-market-x9csf/" target="_blank">Singapore Retail Self-checkout Terminals Market Competitive Differentiation</a></p>

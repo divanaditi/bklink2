@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quantum-random-number-generator-rng-industry-40-adoption-vlqrf/" target="_blank">Quantum Random Number Generator (rng) Industry 4.0 Adoption Insights</a></p>

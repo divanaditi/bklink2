@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-extracts-industry-40-adoption-optiiql-axon-global-tnhzf/" target="_blank">Natural Extracts Industry 4.0 Adoption</a></p>

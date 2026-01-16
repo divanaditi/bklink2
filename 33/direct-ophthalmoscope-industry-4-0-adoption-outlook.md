@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-ophthalmoscope-industry-40-adoption-ruvof/" target="_blank">Direct Ophthalmoscope Industry 4.0 Adoption Outlook</a></p>

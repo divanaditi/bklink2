@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-burner-industry-40-adoption-landscape-lexert-global-m6uee/" target="_blank">Double Burner Industry 4.0 Adoption Landscape</a></p>

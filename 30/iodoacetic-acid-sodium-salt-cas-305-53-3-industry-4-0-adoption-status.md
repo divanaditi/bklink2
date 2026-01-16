@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iodoacetic-acid-sodium-salt-cas-305-53-3-industry-40-adoption-bjtnf/" target="_blank">Iodoacetic Acid Sodium Salt Cas 305-53-3 Industry 4.0 Adoption Status</a></p>

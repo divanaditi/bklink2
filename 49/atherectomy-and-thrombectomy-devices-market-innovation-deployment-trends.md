@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atherectomy-thrombectomy-devices-market-innovation-q8dqf/" target="_blank">Atherectomy And Thrombectomy Devices Market Innovation Deployment Trends</a></p>

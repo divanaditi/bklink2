@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-laser-market-strategic-landscape-i3azf/" target="_blank">Latin America Laser Market Strategic Landscape</a></p>

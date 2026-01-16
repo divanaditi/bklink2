@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-garlic-market-industry-competitive-configuration-mcnqf/" target="_blank">Australia Garlic Market Industry Competitive Configuration</a></p>

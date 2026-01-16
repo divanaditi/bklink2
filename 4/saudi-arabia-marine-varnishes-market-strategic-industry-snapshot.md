@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-marine-varnishes-market-strategic-ddakf/" target="_blank">Saudi Arabia Marine Varnishes Market Strategic Industry Snapshot</a></p>

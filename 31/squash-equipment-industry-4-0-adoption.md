@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/squash-equipment-industry-40-adoption-consumer-trend-watch-cbmde/" target="_blank">Squash Equipment Industry 4.0 Adoption</a></p>

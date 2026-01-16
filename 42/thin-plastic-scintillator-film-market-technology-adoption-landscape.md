@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-plastic-scintillator-film-market-technology-rhwxf/" target="_blank">Thin Plastic Scintillator Film Market Technology Adoption Landscape</a></p>

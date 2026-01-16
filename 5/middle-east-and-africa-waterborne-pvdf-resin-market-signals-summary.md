@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-waterborne-pvdf-resin-market-ltfpf/" target="_blank">Middle East and Africa Waterborne PVDF Resin Market Signals Summary</a></p>

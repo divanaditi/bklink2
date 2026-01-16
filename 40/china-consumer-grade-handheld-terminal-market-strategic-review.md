@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-consumer-grade-handheld-terminal-huhne/" target="_blank">China Consumer-grade Handheld Terminal Market Strategic Review</a></p>

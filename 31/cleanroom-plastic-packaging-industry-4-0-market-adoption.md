@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cleanroom-plastic-packaging-industry-40-market-adoption-xrs3e/" target="_blank">Cleanroom Plastic Packaging Industry 4.0 Market Adoption</a></p>

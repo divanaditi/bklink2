@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fetal-neonatal-care-equipment-market-technology-innovation-bbzgf/" target="_blank">Fetal Neonatal Care Equipment Market Technology Innovation Landscape</a></p>

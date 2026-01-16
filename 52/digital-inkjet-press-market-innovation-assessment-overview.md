@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-inkjet-press-market-innovation-uxlze/" target="_blank">Digital Inkjet Press Market Innovation Assessment Overview</a></p>

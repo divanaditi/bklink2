@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/demolition-machines-industry-40-market-adoption-lexiqk-lexal-global-rvgge/" target="_blank">Demolition Machines Industry 4.0 Market Adoption</a></p>

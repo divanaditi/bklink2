@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thermal-camera-market-competitive-pleqe/" target="_blank">Brazil Thermal Camera Market Competitive Forces Analysis</a></p>

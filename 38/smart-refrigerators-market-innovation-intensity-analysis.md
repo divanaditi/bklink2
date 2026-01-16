@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-refrigerators-market-innovation-intensity-7lsgf/" target="_blank">Smart Refrigerators Market Innovation Intensity Analysis</a></p>

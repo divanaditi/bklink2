@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cold-pressed-oil-professional-industry-40-adoption-i9rff/" target="_blank">Cold Pressed Oil Professional Industry 4.0 Adoption Trends</a></p>

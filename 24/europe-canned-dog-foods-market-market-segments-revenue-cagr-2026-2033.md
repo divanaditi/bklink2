@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-canned-dog-foods-market-segments-revenue-cagr-9bsgf/" target="_blank">Europe Canned Dog Foods Market Market Segments, Revenue & CAGR 2026-2033</a></p>

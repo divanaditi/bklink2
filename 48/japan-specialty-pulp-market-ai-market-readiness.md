@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-specialty-pulp-market-ai-readiness-quantexh-holdings-zhj2f/" target="_blank">Japan Specialty Pulp Market AI Market Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calcium-silicate-cas-1344-95-2-industry-40-adoption-5oswf/" target="_blank">Calcium Silicate (cas 1344-95-2) Industry 4.0 Adoption Trends</a></p>

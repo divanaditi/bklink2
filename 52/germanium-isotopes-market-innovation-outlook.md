@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germanium-isotopes-market-innovation-outlook-keg9e/" target="_blank">Germanium Isotopes Market Innovation Outlook</a></p>

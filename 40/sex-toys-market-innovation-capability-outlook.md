@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sex-toys-market-innovation-capability-outlook-lexiqp-labs-nso7e/" target="_blank">Sex Toys Market Innovation Capability Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/knitting-weaving-market-innovation-trends-the-research-gazettepoint-n5yxf/" target="_blank">Knitting And Weaving Market Innovation Trends</a></p>

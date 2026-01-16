@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-value-based-reimbursement-7fdgf/" target="_blank">Asia Pacific Value-based Reimbursement Software Market Environmental Transition Pathways</a></p>

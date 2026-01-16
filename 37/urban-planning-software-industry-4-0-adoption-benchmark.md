@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urban-planning-software-industry-40-adoption-benchmark-wifrf/" target="_blank">Urban Planning Software Industry 4.0 Adoption Benchmark</a></p>

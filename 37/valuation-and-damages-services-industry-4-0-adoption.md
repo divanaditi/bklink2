@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/valuation-damages-services-industry-40-adoption-optionu-analytics-kqfdf/" target="_blank">Valuation And Damages Services Industry 4.0 Adoption</a></p>

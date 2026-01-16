@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-malic-acid-market-innovation-structural-impact-yws0f/" target="_blank">Korea Malic Acid Market Innovation Structural Impact</a></p>

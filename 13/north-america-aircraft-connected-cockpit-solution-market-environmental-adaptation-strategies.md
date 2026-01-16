@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-aircraft-connected-cockpit-5yxuf/" target="_blank">North America Aircraft Connected Cockpit Solution Market Environmental Adaptation Strategies</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antenna-rf-evaluation-boards-industry-40-adoption-xgvhe/" target="_blank">Antenna Of Rf Evaluation Boards Industry 4.0 Adoption Insights</a></p>

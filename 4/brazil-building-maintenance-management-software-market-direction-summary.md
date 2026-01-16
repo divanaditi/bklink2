@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-building-maintenance-management-cwhxf/" target="_blank">Brazil Building Maintenance Management Software Market Direction Summary</a></p>

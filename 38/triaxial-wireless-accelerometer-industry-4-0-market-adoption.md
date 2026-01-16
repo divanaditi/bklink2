@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/triaxial-wireless-accelerometer-industry-40-market-8weyf/" target="_blank">Triaxial Wireless Accelerometer Industry 4.0 Market Adoption</a></p>

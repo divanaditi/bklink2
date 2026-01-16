@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inbound-medical-tourism-industry-40-adoption-analysis-t2h8f/" target="_blank">Inbound Medical Tourism Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crystalline-silicon-solar-pv-market-innovation-vnopf/" target="_blank">Crystalline Silicon Solar Pv Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-advanced-distribution-automation-ada-market-strategic-hkxme/" target="_blank">Brazil Advanced Distribution Automation (ADA) Market Strategic Competition Outlook</a></p>

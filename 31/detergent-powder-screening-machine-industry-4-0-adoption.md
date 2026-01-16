@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/detergent-powder-screening-machine-industry-40-igoce/" target="_blank">Detergent Powder Screening Machine Industry 4.0 Adoption</a></p>

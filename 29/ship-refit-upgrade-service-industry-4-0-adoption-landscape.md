@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ship-refit-upgrade-service-industry-40-adoption-stxhf/" target="_blank">Ship Refit Upgrade Service Industry 4.0 Adoption Landscape</a></p>

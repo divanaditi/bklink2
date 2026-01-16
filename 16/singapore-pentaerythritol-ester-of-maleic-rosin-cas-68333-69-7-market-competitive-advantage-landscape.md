@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pentaerythritol-ester-maleic-rosin-cas-68333-69-7-wskaf/" target="_blank">Singapore Pentaerythritol Ester of Maleic Rosin (CAS 68333-69-7) Market Competitive Advantage Landscape</a></p>

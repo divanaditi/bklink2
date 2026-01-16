@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-public-transport-smart-card-market-ai-capital-fnlbe/" target="_blank">Malaysia Public Transport Smart Card Market AI Capital Deployment</a></p>

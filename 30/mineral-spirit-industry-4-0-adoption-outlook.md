@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-spirit-industry-40-adoption-outlook-stratalens-l4rxf/" target="_blank">Mineral Spirit Industry 4.0 Adoption Outlook</a></p>

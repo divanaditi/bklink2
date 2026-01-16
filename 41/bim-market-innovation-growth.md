@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bim-market-innovation-growth-high-impact-market-research-group-umnnf/" target="_blank">Bim Market Innovation Growth</a></p>

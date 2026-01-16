@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-display-system-industry-40-adoption-status-lexexv-partners-pxble/" target="_blank">Digital Display System Industry 4.0 Adoption Status</a></p>

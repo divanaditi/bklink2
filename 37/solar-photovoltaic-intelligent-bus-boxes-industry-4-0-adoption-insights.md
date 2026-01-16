@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-photovoltaic-intelligent-bus-boxes-industry-yoq1f/" target="_blank">Solar Photovoltaic Intelligent Bus Boxes Industry 4.0 Adoption Insights</a></p>

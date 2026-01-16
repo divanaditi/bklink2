@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-resistant-mascara-industry-40-adoption-trends-0cq8e/" target="_blank">Water Resistant Mascara Industry 4.0 Adoption Trends</a></p>

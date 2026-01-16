@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-packaging-materials-industry-40-slc1e/" target="_blank">Pet Packaging Materials Industry 4.0 Adoption Trends</a></p>

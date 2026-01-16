@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-metal-casings-professional-industry-40-adoption-sb5pf/" target="_blank">Electronic Metal Casings Professional Industry 4.0 Adoption Benchmark</a></p>

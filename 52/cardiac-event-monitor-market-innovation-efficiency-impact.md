@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiac-event-monitor-market-innovation-wofpe/" target="_blank">Cardiac Event Monitor Market Innovation Efficiency Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-one-authentication-machine-industry-40-adoption-4mbpf/" target="_blank">All In One Authentication Machine Industry 4.0 Adoption Outlook</a></p>

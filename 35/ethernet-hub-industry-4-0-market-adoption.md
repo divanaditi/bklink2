@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethernet-hub-industry-40-market-adoption-insightful-analyst-market-wa9we/" target="_blank">Ethernet Hub Industry 4.0 Market Adoption</a></p>

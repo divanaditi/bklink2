@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-red-beet-juice-concentrate-market-trajectory-k9tdf/" target="_blank">Australia Red Beet Juice Concentrate Market Trajectory and Insights</a></p>

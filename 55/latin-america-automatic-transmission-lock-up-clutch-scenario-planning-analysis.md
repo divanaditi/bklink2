@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automatic-transmission-lock-up-clutch-dee8f/" target="_blank">Latin America Automatic Transmission Lock-up Clutch Scenario Planning Analysis</a></p>

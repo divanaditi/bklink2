@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airplane-refrigerator-industry-40-adoption-analysis-knowledge-ideas-aqjxf/" target="_blank">Airplane Refrigerator Industry 4.0 Adoption Analysis</a></p>

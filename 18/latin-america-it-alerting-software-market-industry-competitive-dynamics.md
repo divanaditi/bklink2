@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-alerting-software-market-industry-competitive-kajze/" target="_blank">Latin America IT Alerting Software Market Industry Competitive Dynamics</a></p>

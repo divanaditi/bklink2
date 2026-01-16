@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beam-propagation-analyser-industry-40-tpoaf/" target="_blank">Beam Propagation Analyser Industry 4.0 Adoption Outlook</a></p>

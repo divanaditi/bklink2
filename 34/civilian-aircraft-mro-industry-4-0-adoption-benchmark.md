@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/civilian-aircraft-mro-industry-40-adoption-benchmark-r4ite/" target="_blank">Civilian Aircraft Mro Industry 4.0 Adoption Benchmark</a></p>

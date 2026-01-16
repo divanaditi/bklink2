@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-virtual-assistant-professional-bjtvf/" target="_blank">Australia Virtual Assistant Professional Market Industry Outlook</a></p>

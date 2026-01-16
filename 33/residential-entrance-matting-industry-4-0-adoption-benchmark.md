@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-entrance-matting-industry-40-adoption-gz6tf/" target="_blank">Residential Entrance Matting Industry 4.0 Adoption Benchmark</a></p>

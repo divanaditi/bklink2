@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insurance-agency-management-software-industry-wa25f/" target="_blank">Insurance Agency Management Software Industry 4.0 Market Adoption</a></p>

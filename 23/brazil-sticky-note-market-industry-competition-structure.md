@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sticky-note-market-industry-competition-fup9f/" target="_blank">Brazil Sticky Note Market Industry Competition Structure</a></p>

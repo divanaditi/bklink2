@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alcohol-derivative-market-innovation-trajectory-outlook-ug0qe/" target="_blank">Alcohol Derivative Market Innovation Trajectory Outlook</a></p>

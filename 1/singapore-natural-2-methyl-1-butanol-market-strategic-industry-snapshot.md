@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-natural-2-methyl-1-butanol-market-strategic-6gvif/" target="_blank">Singapore Natural 2-Methyl-1-butanol Market Strategic Industry Snapshot</a></p>

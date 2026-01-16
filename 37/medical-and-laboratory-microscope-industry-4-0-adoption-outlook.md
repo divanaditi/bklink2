@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-laboratory-microscope-industry-40-adoption-otojc/" target="_blank">Medical And Laboratory Microscope Industry 4.0 Adoption Outlook</a></p>

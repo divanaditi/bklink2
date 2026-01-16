@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-shipping-risk-management-software-market-lsecf/" target="_blank">Brazil Shipping Risk Management Software Market Trajectory Overview</a></p>

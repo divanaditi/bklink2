@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ev-liquid-cooling-charger-5osjf/" target="_blank">Latin America Ev Liquid Cooling Charger Module Platform Integration Trends</a></p>

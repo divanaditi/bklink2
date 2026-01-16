@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rose-essential-oil-extract-industry-40-adoption-landscape-wk8oe/" target="_blank">Rose Essential Oil Extract Industry 4.0 Adoption Landscape</a></p>

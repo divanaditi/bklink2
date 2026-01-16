@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deferrization-demanganization-filtration-equipment-ije8e/" target="_blank">Deferrization And Demanganization Filtration Equipment Industry 4.0 Adoption Status</a></p>

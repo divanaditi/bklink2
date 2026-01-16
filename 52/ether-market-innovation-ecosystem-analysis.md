@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ether-market-innovation-ecosystem-analysis-lexert-global-iidne/" target="_blank">Ether Market Innovation Ecosystem Analysis</a></p>

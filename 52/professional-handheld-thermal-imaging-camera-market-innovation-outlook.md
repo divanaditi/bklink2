@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/professional-handheld-thermal-imaging-camera-market-36kqe/" target="_blank">Professional Handheld Thermal Imaging Camera Market Innovation Outlook</a></p>

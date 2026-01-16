@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-2-6-naphthalene-dicarboxylic-acid-cas-1141-38-4-939if/" target="_blank">Australia 2, 6-naphthalene Dicarboxylic Acid (cas 1141-38-4) Industry 2019 Market Climate Accountability Trends</a></p>

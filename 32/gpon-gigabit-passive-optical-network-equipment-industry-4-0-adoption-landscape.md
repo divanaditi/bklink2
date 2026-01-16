@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gpon-gigabit-passive-optical-network-equipment-bnzof/" target="_blank">Gpon (gigabit Passive Optical Network) Equipment Industry 4.0 Adoption Landscape</a></p>

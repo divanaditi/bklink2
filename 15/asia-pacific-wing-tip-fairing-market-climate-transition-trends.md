@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-wing-tip-fairing-market-climate-wesff/" target="_blank">Asia Pacific Wing-tip Fairing Market Climate Transition Trends</a></p>

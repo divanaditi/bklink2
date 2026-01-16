@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rapid-coagulation-testing-industry-40-adoption-e61mf/" target="_blank">Rapid Coagulation Testing Industry 4.0 Adoption Analysis</a></p>

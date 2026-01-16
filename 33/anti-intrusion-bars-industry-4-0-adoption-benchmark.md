@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-intrusion-bars-industry-40-adoption-benchmark-4aclf/" target="_blank">Anti-intrusion Bars Industry 4.0 Adoption Benchmark</a></p>

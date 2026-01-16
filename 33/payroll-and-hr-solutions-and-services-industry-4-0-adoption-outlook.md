@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/payroll-hr-solutions-services-industry-40-adoption-outlook-n9o7f/" target="_blank">Payroll And Hr Solutions And Services Industry 4.0 Adoption Outlook</a></p>

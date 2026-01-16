@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/web-guiding-industry-40-market-adoption-quantyns-viroal-analytics-dfrmf/" target="_blank">Web Guiding Industry 4.0 Market Adoption</a></p>

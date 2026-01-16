@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aluminium-flat-products-market-segments-qk8lf/" target="_blank">Europe Aluminium Flat Products Market Market Segments, Demand & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vaginosis-rapid-testing-market-zzdkf/" target="_blank">Singapore Vaginosis Rapid Testing Market AI Deployment Trends</a></p>

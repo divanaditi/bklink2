@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-pulp-file-industry-40-adoption-g24bf/" target="_blank">Dental Pulp File Industry 4.0 Adoption Snapshot</a></p>

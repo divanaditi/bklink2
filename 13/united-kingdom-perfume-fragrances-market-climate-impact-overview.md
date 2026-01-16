@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-perfume-fragrances-market-climate-0nh3e/" target="_blank">United Kingdom Perfume & Fragrances Market Climate Impact Overview</a></p>

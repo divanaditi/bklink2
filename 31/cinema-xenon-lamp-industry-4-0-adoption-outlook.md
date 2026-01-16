@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cinema-xenon-lamp-industry-40-adoption-outlook-lexiqh-group-0grle/" target="_blank">Cinema Xenon Lamp Industry 4.0 Adoption Outlook</a></p>

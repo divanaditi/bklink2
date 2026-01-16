@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardio-machines-industry-40-adoption-z1m0e/" target="_blank">Cardio Machines Industry 4.0 Adoption Status</a></p>

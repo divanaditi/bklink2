@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-professionals-training-professional-industry-fleff/" target="_blank">Healthcare Professionals Training Professional Industry 4.0 Adoption Trends</a></p>

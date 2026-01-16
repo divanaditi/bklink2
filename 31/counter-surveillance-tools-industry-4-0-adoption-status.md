@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/counter-surveillance-tools-industry-40-adoption-status-doc2e/" target="_blank">Counter Surveillance Tools Industry 4.0 Adoption Status</a></p>

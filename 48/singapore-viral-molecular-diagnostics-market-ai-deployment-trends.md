@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-viral-molecular-diagnostics-market-ai-deployment-fglqf/" target="_blank">Singapore Viral Molecular Diagnostics Market AI Deployment Trends</a></p>

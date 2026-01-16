@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-development-kit-industry-40-of38f/" target="_blank">Automotive Development Kit Industry 4.0 Adoption Insights</a></p>

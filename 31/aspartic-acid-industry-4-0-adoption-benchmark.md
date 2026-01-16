@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aspartic-acid-industry-40-adoption-benchmark-solarscope-analytics-fbx8e/" target="_blank">Aspartic Acid Industry 4.0 Adoption Benchmark</a></p>

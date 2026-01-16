@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-e-listed-alcohol-market-sustainability-compliance-akqce/" target="_blank">Germany E Listed Alcohol Market Sustainability Compliance Outlook</a></p>

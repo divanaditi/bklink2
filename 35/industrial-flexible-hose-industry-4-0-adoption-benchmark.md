@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-flexible-hose-industry-40-adoption-benchmark-c6wge/" target="_blank">Industrial Flexible Hose Industry 4.0 Adoption Benchmark</a></p>

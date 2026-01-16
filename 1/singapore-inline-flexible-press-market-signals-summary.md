@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-inline-flexible-press-market-signals-summary-7cnlf/" target="_blank">Singapore Inline Flexible Press Market Signals Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-layer-ceramic-electrostatic-chuck-market-tx7nf/" target="_blank">Multi-layer Ceramic Electrostatic Chuck Market Innovation Deployment Trends</a></p>

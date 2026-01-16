@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-press-forging-machine-market-strategic-hisyf/" target="_blank">Singapore Press Forging Machine Market Strategic Competition Outlook</a></p>

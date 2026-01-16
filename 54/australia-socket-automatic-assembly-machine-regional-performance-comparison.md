@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-socket-automatic-assembly-machine-zfc5f/" target="_blank">Australia Socket Automatic Assembly Machine Regional Performance Comparison</a></p>

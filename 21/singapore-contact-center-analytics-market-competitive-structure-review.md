@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-contact-center-analytics-market-competitive-structure-gnmre/" target="_blank">Singapore Contact Center Analytics Market Competitive Structure Review</a></p>

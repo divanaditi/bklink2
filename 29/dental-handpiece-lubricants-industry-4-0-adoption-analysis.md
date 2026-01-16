@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-handpiece-lubricants-industry-40-adoption-bghwf/" target="_blank">Dental Handpiece Lubricants Industry 4.0 Adoption Analysis</a></p>

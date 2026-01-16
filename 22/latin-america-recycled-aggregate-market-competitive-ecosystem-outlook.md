@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recycled-aggregate-market-competitive-xbfpf/" target="_blank">Latin America Recycled Aggregate Market Competitive Ecosystem Outlook</a></p>

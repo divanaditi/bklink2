@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/overmold-cables-connectors-industry-40-e3rsf/" target="_blank">Overmold Cables & Connectors Industry 4.0 Adoption Insights</a></p>

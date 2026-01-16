@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interactive-projectors-industry-40-adoption-trends-trade-forecast-s21af/" target="_blank">Interactive Projectors Industry 4.0 Adoption Trends</a></p>

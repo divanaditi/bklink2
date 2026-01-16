@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-surgical-navigation-system-market-innovation-295vf/" target="_blank">Integrated Surgical Navigation System Market Innovation Forces</a></p>

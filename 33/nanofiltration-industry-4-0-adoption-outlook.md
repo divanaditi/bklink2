@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanofiltration-industry-40-adoption-etvnf/" target="_blank">Nanofiltration Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hot-press-furnace-market-outlook-highlights-bqfkf/" target="_blank">Latin America Hot Press Furnace Market Outlook Highlights</a></p>

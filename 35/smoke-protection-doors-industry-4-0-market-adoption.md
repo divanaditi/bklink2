@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smoke-protection-doors-industry-40-market-adoption-t40df/" target="_blank">Smoke Protection Doors Industry 4.0 Market Adoption</a></p>

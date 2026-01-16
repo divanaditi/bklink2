@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-contactless-ticketing-ics-market-green-compliance-4vf6f/" target="_blank">Brazil Contactless Ticketing Ics Market Green Compliance Dynamics</a></p>

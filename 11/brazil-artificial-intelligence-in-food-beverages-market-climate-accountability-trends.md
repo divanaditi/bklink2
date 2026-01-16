@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-artificial-intelligence-food-beverages-market-4aiqf/" target="_blank">Brazil Artificial Intelligence In Food & Beverages Market Climate Accountability Trends</a></p>

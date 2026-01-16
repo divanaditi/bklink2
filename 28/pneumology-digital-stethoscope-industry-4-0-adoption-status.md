@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumology-digital-stethoscope-industry-40-adoption-scurf/" target="_blank">Pneumology Digital Stethoscope Industry 4.0 Adoption Status</a></p>

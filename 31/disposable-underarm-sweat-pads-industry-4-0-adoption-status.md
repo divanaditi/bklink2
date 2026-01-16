@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-underarm-sweat-pads-industry-40-adoption-status-m1nne/" target="_blank">Disposable Underarm Sweat Pads Industry 4.0 Adoption Status</a></p>

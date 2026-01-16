@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-mobile-emergency-towers-talent-skill-gaps-analomiq-x4bcf/" target="_blank">Spain Mobile Emergency Towers Talent and Skill Gaps</a></p>

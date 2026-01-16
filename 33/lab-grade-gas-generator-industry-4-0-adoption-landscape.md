@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lab-grade-gas-generator-industry-40-adoption-landscape-tp4ff/" target="_blank">Lab Grade Gas Generator Industry 4.0 Adoption Landscape</a></p>

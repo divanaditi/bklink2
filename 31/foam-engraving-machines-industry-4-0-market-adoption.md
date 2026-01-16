@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foam-engraving-machines-industry-40-market-adoption-jdzbe/" target="_blank">Foam Engraving Machines Industry 4.0 Market Adoption</a></p>

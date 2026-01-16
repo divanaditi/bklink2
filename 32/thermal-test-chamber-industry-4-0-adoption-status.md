@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-test-chamber-industry-40-adoption-status-wtmhf/" target="_blank">Thermal Test Chamber Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pex-pipe-market-industry-overview-insights-ien5f/" target="_blank">Singapore PEX Pipe Market Industry Overview and Insights</a></p>

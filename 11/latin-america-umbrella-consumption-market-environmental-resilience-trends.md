@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-umbrella-consumption-market-environmental-duflf/" target="_blank">Latin America Umbrella Consumption Market Environmental Resilience Trends</a></p>

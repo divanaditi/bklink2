@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/through-hole-zener-diodes-industry-40-adoption-insights-uu2mf/" target="_blank">Through Hole Zener Diodes Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-semiconductor-refrigeration-piece-mdfwf/" target="_blank">Industrial-grade Semiconductor Refrigeration Piece Market Innovation Acceleration Trends</a></p>

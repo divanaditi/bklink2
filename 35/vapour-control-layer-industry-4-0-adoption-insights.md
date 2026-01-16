@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vapour-control-layer-industry-40-adoption-insights-tl5oe/" target="_blank">Vapour Control Layer Industry 4.0 Adoption Insights</a></p>

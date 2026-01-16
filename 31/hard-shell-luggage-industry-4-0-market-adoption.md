@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-shell-luggage-industry-40-market-adoption-lexerx-partners-j56ve/" target="_blank">Hard-shell Luggage Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ammonium-zirconium-carbonate-industry-3ftpf/" target="_blank">Ammonium Zirconium Carbonate Industry 4.0 Adoption Snapshot</a></p>

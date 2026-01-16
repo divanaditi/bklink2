@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/domestic-boiler-industry-40-adoption-status-ksqof/" target="_blank">Domestic Boiler Industry 4.0 Adoption Status</a></p>

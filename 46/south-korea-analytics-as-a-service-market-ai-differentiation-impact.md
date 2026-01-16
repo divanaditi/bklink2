@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-analytics-service-market-ai-differentiation-vzyfe/" target="_blank">South Korea Analytics as a Service Market AI Differentiation Impact</a></p>

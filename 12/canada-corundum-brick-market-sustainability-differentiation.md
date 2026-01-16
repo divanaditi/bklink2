@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-corundum-brick-market-sustainability-xepcf/" target="_blank">Canada Corundum Brick Market Sustainability Differentiation</a></p>

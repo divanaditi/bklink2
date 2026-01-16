@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minerals-comprising-beryllium-industry-40-adoption-insights-jvh0c/" target="_blank">Minerals Comprising Beryllium Industry 4.0 Adoption Insights</a></p>

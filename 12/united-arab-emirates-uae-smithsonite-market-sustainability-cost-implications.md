@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-smithsonite-market-yfs9f/" target="_blank">United Arab Emirates (UAE) Smithsonite Market Sustainability Cost Implications</a></p>

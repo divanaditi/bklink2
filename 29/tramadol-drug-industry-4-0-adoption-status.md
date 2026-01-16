@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tramadol-drug-industry-40-adoption-status-viscora-research-mo86f/" target="_blank">Tramadol Drug Industry 4.0 Adoption Status</a></p>

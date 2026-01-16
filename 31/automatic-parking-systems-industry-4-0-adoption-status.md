@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-parking-systems-industry-40-adoption-8spqf/" target="_blank">Automatic Parking Systems Industry 4.0 Adoption Status</a></p>

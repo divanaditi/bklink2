@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharma-grade-apremilast-industry-40-adoption-status-4emcf/" target="_blank">Pharma Grade Apremilast Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-heart-valve-repair-market-green-operations-9bxme/" target="_blank">France Heart Valve Repair Market Green Operations Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-video-content-analytics-vca-software-market-signals-zwuff/" target="_blank">Brazil Video Content Analytics (VCA) Software Market Signals Overview</a></p>

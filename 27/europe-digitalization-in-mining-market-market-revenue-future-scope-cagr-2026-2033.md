@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digitalization-mining-market-revenue-future-scope-3dz6f/" target="_blank">Europe Digitalization in Mining Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

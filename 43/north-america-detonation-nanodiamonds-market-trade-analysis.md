@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-detonation-nanodiamonds-market-trade-66e4f/" target="_blank">North America Detonation Nanodiamonds Market Trade Analysis</a></p>

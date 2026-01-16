@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-motor-single-axis-actuator-market-innovation-fempf/" target="_blank">Linear Motor Single Axis Actuator Market Innovation Structure</a></p>

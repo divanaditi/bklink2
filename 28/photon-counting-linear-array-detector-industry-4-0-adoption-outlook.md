@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photon-counting-linear-array-detector-industry-40-oolzf/" target="_blank">Photon Counting Linear Array Detector Industry 4.0 Adoption Outlook</a></p>

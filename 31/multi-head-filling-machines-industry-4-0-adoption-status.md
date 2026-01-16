@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-head-filling-machines-industry-40-adoption-yiple/" target="_blank">Multi Head Filling Machines Industry 4.0 Adoption Status</a></p>

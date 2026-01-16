@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-dicing-services-industry-40-adoption-vvtkf/" target="_blank">Wafer Dicing Services Industry 4.0 Adoption Landscape</a></p>

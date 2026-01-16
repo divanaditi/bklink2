@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-microporous-gel-ion-exchange-resin-fnvrf/" target="_blank">South Korea Microporous (Gel) Ion Exchange Resin Market Competitive Landscape Snapshot</a></p>

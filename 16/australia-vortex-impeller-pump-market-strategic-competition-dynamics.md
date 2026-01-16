@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vortex-impeller-pump-market-strategic-a2eaf/" target="_blank">Australia Vortex Impeller Pump Market Strategic Competition Dynamics</a></p>

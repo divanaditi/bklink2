@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gq-watch-market-innovation-technology-impact-dataforgemarketlens-vooff/" target="_blank">Gq Watch Market Innovation Technology Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-network-as-a-service-professional-market-o10lf/" target="_blank">Brazil Network-as-a-service Professional Market Environmental Sustainability Outlook</a></p>

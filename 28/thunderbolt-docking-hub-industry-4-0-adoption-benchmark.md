@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thunderbolt-docking-hub-industry-40-adoption-benchmark-i1huf/" target="_blank">Thunderbolt Docking Hub Industry 4.0 Adoption Benchmark</a></p>

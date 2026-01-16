@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tencel-fiber-fabric-industry-40-adoption-outlook-ekrqf/" target="_blank">Tencel Fiber Fabric Industry 4.0 Adoption Outlook</a></p>

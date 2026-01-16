@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-lanreotide-market-ai-technology-adoption-bpsbf/" target="_blank">Singapore Lanreotide Market AI Technology Adoption</a></p>

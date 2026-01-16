@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aesthetic-devices-market-size-2026-investment-6enze/" target="_blank">South Korea Aesthetic Devices Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

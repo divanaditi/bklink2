@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copper-based-sputtering-target-industry-40-adoption-x8g0e/" target="_blank">Copper Based Sputtering Target Industry 4.0 Adoption Trends</a></p>

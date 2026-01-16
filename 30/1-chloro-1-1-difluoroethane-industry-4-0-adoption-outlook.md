@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-chloro-11-difluoroethane-industry-40-adoption-outlook-udpgf/" target="_blank">1-chloro-1,1-difluoroethane Industry 4.0 Adoption Outlook</a></p>

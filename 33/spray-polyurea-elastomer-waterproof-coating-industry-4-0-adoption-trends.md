@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-polyurea-elastomer-waterproof-coating-industry-40-8eojf/" target="_blank">Spray Polyurea Elastomer Waterproof Coating Industry 4.0 Adoption Trends</a></p>

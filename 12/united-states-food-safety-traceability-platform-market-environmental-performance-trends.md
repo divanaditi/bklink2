@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-food-safety-traceability-platform-market-ipvmf/" target="_blank">United States Food Safety Traceability Platform Market Environmental Performance Trends</a></p>

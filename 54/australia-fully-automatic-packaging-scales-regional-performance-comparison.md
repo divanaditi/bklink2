@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-fully-automatic-packaging-scales-regional-performance-e2crf/" target="_blank">Australia Fully Automatic Packaging Scales Regional Performance Comparison</a></p>

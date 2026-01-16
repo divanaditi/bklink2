@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-heart-failure-poc-loc-devices-industry-overview-yf8ve/" target="_blank">Italy Heart Failure Poc And Loc Devices Industry Overview</a></p>

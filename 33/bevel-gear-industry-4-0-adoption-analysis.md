@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bevel-gear-industry-40-adoption-analysis-finsight-market-analysis-y4kbf/" target="_blank">Bevel Gear Industry 4.0 Adoption Analysis</a></p>

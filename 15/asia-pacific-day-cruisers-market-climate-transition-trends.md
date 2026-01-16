@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-day-cruisers-market-climate-transition-sb9zf/" target="_blank">Asia Pacific Day-cruisers Market Climate Transition Trends</a></p>

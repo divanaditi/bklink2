@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-spectrophotometer-market-outlook-irhtf/" target="_blank">Latin America Portable Spectrophotometer Market Outlook Highlights</a></p>

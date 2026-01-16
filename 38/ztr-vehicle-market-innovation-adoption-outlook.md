@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ztr-vehicle-market-innovation-adoption-outlook-kkxyf/" target="_blank">Ztr Vehicle Market Innovation Adoption Outlook</a></p>

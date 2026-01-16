@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-threat-management-software-market-momentum-cidyf/" target="_blank">Singapore Threat Management Software Market Momentum Summary</a></p>

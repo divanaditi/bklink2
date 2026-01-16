@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-blood-collection-systems-market-strategic-eebmf/" target="_blank">South Korea Blood Collection Systems Market Strategic Rivalry Landscape</a></p>

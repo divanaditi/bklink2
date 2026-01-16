@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-optical-transport-equipment-market-industry-5vpnf/" target="_blank">Singapore Optical Transport Equipment Market Industry Rivalry Dynamics</a></p>

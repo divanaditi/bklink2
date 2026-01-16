@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/total-internal-reflection-tir-prism-industry-rmfue/" target="_blank">Total Internal Reflection (tir) Prism Industry 4.0 Adoption Outlook</a></p>

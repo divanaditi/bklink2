@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/caprylylglycine-cas-14246-53-8-market-innovation-ozk9f/" target="_blank">Caprylylglycine Cas 14246-53-8 Market Innovation Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-positive-displacement-air-compressor-gp3gf/" target="_blank">Middle East and Africa Portable Positive Displacement Air Compressor Market Demand Summary</a></p>

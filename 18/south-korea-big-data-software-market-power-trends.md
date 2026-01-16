@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-big-data-software-market-power-trends-sixpf/" target="_blank">South Korea Big Data Software Market Power Trends</a></p>

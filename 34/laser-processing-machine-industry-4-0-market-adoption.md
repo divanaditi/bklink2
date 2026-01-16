@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-processing-machine-industry-40-market-adoption-a2wze/" target="_blank">Laser Processing Machine Industry 4.0 Market Adoption</a></p>

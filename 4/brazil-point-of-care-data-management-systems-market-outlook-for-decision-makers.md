@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-point-of-care-data-management-systems-market-fyyaf/" target="_blank">Brazil Point-of-Care Data Management Systems Market Outlook for Decision Makers</a></p>

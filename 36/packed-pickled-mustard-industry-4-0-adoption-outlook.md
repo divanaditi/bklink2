@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packed-pickled-mustard-industry-40-adoption-outlook-haitf/" target="_blank">Packed Pickled Mustard Industry 4.0 Adoption Outlook</a></p>

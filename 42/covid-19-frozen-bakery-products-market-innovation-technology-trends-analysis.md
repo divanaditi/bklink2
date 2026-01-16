@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-frozen-bakery-products-market-innovation-technology-w6wtf/" target="_blank">Covid-19 Frozen Bakery Products Market Innovation Technology Trends Analysis</a></p>

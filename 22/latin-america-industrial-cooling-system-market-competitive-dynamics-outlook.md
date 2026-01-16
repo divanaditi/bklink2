@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-cooling-system-market-vyzsf/" target="_blank">Latin America Industrial Cooling System Market Competitive Dynamics Outlook</a></p>

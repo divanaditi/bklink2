@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-disinfection-industry-40-adoption-outlook-jawtf/" target="_blank">Skin Disinfection Industry 4.0 Adoption Outlook</a></p>

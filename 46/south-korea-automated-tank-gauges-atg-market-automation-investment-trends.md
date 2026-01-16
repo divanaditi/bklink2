@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automated-tank-gauges-atg-market-nkswf/" target="_blank">South Korea Automated Tank Gauges (ATG) Market Automation Investment Trends</a></p>

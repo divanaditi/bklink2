@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-microbiology-bacterial-culture-industrial-qqzze/" target="_blank">South Korea Microbiology & Bacterial Culture for Industrial Testing Market AI Capital Deployment</a></p>

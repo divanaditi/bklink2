@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platform-electronic-laboratory-balance-industry-40-adoption-qjgoe/" target="_blank">Platform Electronic Laboratory Balance Industry 4.0 Adoption</a></p>

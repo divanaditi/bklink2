@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-grade-14-pentandiol-14-pdo-cloud-infrastructure-nxqjf/" target="_blank">Brazil Industrial Grade 1,4-pentandiol (1,4-pdo) Cloud Infrastructure Adoption</a></p>

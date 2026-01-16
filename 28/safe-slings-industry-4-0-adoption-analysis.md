@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/safe-slings-industry-40-adoption-analysis-trendivisiontrendsculptor-5r8nf/" target="_blank">Safe Slings Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-caravans-rv-market-long-term-outlook-wzpwf/" target="_blank">Canada Caravans (rv) Market Long-Term Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-kettlebell-market-segments-revenue-cagr-2026-2033-plfif/" target="_blank">Europe Kettlebell Market Market Segments, Revenue & CAGR 2026-2033</a></p>

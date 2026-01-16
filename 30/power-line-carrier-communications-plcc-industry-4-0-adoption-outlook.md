@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-line-carrier-communications-plcc-industry-40-adoption-okrbe/" target="_blank">Power Line Carrier Communications (plcc) Industry 4.0 Adoption Outlook</a></p>

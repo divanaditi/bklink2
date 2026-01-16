@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agile-readiness-assessment-industry-40-adoption-benchmark-2yq5f/" target="_blank">Agile Readiness Assessment Industry 4.0 Adoption Benchmark</a></p>

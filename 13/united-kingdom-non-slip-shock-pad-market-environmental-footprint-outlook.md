@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-non-slip-shock-pad-market-environmental-kjn9e/" target="_blank">United Kingdom Non-slip Shock Pad Market Environmental Footprint Outlook</a></p>

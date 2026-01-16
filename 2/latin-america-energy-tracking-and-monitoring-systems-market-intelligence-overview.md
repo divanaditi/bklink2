@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-energy-tracking-monitoring-systems-ht3qf/" target="_blank">Latin America Energy Tracking and Monitoring Systems Market Intelligence Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-fungus-detection-kit-industry-40-adoption-benchmark-cj1nf/" target="_blank">Food Fungus Detection Kit Industry 4.0 Adoption Benchmark</a></p>

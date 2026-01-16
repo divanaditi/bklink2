@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-polyurethane-enamelled-wire-market-environmental-tpxqe/" target="_blank">France Korea Polyurethane Enamelled Wire Market Environmental Cost Pressures</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-electric-light-commercial-vehicle-market-revenue-nvrbe/" target="_blank">Europe Electric Light Commercial Vehicle Market Market Revenue, Brands & CAGR 2026-2033</a></p>

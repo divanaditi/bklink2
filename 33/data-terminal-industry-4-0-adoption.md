@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-terminal-industry-40-adoption-vivid-velocity-l9p0f/" target="_blank">Data Terminal Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-laser-lipo-machine-platform-innovation-od8rf/" target="_blank">Latin America Medical Laser Lipo Machine Platform Innovation Trends</a></p>

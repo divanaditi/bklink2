@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-time-billing-software-market-strategic-wmsce/" target="_blank">Latin America Time and Billing Software Market Strategic Market Power</a></p>

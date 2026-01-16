@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-standard-radiography-film-x-ray-printer-iz5af/" target="_blank">Brazil Standard Radiography Film X-Ray Film Printer Market Industry Executive Summary</a></p>

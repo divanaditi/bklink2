@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-uav-subsystem-opportunity-mapping-vszve/" target="_blank">Italy Uav Subsystem Opportunity Mapping</a></p>

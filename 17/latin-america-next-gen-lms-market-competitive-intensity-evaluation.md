@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-next-gen-lms-market-competitive-intensity-y1nwe/" target="_blank">Latin America Next Gen LMS Market Competitive Intensity Evaluation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-trifluoromethylbenzene-14-diamine-cas-364-13-6-r2f7f/" target="_blank">2-(trifluoromethyl)benzene-1,4-diamine Cas 364-13-6 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oats-milk-industry-40-adoption-status-buyermind-research-bbv3f/" target="_blank">Oats Milk Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ambulifts-market-innovation-opportunity-outlook-market-radars-zsfwe/" target="_blank">Ambulifts Market Innovation Opportunity Outlook</a></p>

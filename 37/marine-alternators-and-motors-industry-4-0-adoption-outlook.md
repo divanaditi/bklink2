@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-alternators-motors-industry-40-adoption-orcef/" target="_blank">Marine Alternators And Motors Industry 4.0 Adoption Outlook</a></p>

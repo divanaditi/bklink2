@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-trencher-market-environmental-resource-intensity-rcf0e/" target="_blank">France Korea Trencher Market Environmental Resource Intensity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-reagent-grade-chapso-pricing-strategy-e2igf/" target="_blank">Brazil Reagent Grade Chapso Pricing Strategy Analysis</a></p>

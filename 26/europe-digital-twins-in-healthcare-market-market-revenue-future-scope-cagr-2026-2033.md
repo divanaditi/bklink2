@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-twins-healthcare-market-revenue-future-7wkde/" target="_blank">Europe Digital Twins in Healthcare Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

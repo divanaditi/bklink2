@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cancel-any-reason-travel-insurance-market-qau3f/" target="_blank">Europe Cancel For Any Reason Travel Insurance Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-industrial-equipment-rental-market-innovation-barriers-xuylf/" target="_blank">Non-industrial Equipment Rental Market Innovation Barriers</a></p>

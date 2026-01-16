@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-led-lighting-driver-industry-40-adoption-outlook-dqzzf/" target="_blank">Residential Led Lighting Driver Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/load-cell-signal-conditioner-industry-40-z64gc/" target="_blank">Load Cell Signal Conditioner Industry 4.0 Adoption Analysis</a></p>

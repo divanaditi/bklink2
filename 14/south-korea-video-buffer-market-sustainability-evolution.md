@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-video-buffer-market-sustainability-evolution-2lhff/" target="_blank">South Korea Video Buffer Market Sustainability Evolution</a></p>

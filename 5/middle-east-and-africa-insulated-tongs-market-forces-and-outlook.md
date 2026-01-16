@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-insulated-tongs-qxewf/" target="_blank">Middle East and Africa Insulated Tongs Market Forces and Outlook</a></p>

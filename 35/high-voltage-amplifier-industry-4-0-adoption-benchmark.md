@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-amplifier-industry-40-adoption-benchmark-trend-ai-lab-ep5he/" target="_blank">High Voltage Amplifier Industry 4.0 Adoption Benchmark</a></p>

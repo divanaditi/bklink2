@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switched-reluctance-drive-market-innovation-f1sye/" target="_blank">Switched Reluctance Drive Market Innovation Value Creation</a></p>

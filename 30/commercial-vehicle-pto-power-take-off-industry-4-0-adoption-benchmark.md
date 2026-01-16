@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-pto-power-take-off-gshce/" target="_blank">Commercial Vehicle Pto (power Take Off) Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flight-data-monitoring-analysis-industry-40-adoption-slfpf/" target="_blank">Flight Data Monitoring And Analysis Industry 4.0 Adoption Insights</a></p>

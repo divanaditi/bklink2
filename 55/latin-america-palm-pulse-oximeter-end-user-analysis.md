@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-palm-pulse-oximeter-end-user-analysis-quantixr-group-sb3uf/" target="_blank">Latin America Palm Pulse Oximeter End-User Analysis</a></p>

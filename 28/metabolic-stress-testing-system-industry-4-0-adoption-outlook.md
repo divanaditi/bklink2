@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metabolic-stress-testing-system-industry-40-adoption-yr8vf/" target="_blank">Metabolic Stress Testing System Industry 4.0 Adoption Outlook</a></p>

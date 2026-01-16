@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-carbide-ceramic-mirrors-industry-40-g6kuf/" target="_blank">Silicon Carbide Ceramic Mirrors Industry 4.0 Adoption Landscape</a></p>

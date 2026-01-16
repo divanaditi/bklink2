@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-forward-looking-radar-industry-0bqpe/" target="_blank">Automotive Forward Looking Radar Industry 4.0 Adoption Insights</a></p>

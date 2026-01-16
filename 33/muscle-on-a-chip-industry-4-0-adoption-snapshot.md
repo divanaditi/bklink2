@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/muscle-on-a-chip-industry-40-adoption-snapshot-solar-ember-nexus-eihef/" target="_blank">Muscle-on-a-chip Industry 4.0 Adoption Snapshot</a></p>

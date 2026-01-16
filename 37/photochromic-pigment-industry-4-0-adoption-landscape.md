@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photochromic-pigment-industry-40-adoption-landscape-fvvdf/" target="_blank">Photochromic Pigment Industry 4.0 Adoption Landscape</a></p>

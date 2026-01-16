@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sanitary-food-beverage-packaging-industry-40-market-gz1bf/" target="_blank">Sanitary Food And Beverage Packaging Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/krill-powder-industry-40-adoption-datasage-market-leqze/" target="_blank">Krill Powder Industry 4.0 Adoption</a></p>

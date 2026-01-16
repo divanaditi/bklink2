@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flo-coater-market-innovation-adoption-barriers-financeflux-insights-yn4rf/" target="_blank">Flo-coater Market Innovation Adoption Barriers</a></p>

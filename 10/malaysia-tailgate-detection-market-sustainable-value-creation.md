@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-tailgate-detection-market-sustainable-gxwnf/" target="_blank">Malaysia Tailgate Detection Market Sustainable Value Creation</a></p>

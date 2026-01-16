@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/round-cooling-tower-market-innovation-adoption-barriers-surveytrail-bd70e/" target="_blank">Round Cooling Tower Market Innovation Adoption Barriers</a></p>

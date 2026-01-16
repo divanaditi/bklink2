@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-dip-galvanized-steel-coil-industry-40-adoption-status-hs45e/" target="_blank">Hot-dip Galvanized Steel Coil Industry 4.0 Adoption Status</a></p>

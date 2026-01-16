@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/denim-fabric-industry-40-adoption-outlook-factfinders-analytics-u7x3f/" target="_blank">Denim Fabric Industry 4.0 Adoption Outlook</a></p>

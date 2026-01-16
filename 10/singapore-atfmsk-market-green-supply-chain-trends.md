@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-atfmsk-market-green-supply-chain-trends-upj4f/" target="_blank">Singapore Atfmsk Market Green Supply Chain Trends</a></p>

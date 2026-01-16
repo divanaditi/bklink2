@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-parts-washer-industry-40-adoption-status-um6if/" target="_blank">Vacuum Parts Washer Industry 4.0 Adoption Status</a></p>

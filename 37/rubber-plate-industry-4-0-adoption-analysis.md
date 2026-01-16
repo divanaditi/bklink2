@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-plate-industry-40-adoption-analysis-elevate-ad-insight-jlupf/" target="_blank">Rubber Plate Industry 4.0 Adoption Analysis</a></p>

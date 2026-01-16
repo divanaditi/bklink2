@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/berry-shaker-technologies-industry-gfpqf/" target="_blank">Berry Shaker Technologies Industry 4.0 Adoption Landscape</a></p>

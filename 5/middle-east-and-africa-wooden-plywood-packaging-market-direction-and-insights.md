@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wooden-plywood-packaging-16d0f/" target="_blank">Middle East and Africa Wooden Plywood Packaging Market Direction and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soccer-goalie-clothing-industry-40-adoption-landscape-axusi-network-tppvf/" target="_blank">Soccer Goalie Clothing Industry 4.0 Adoption Landscape</a></p>

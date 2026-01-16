@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quick-change-systems-industry-40-adoption-outlook-ppkof/" target="_blank">Quick-change Systems Industry 4.0 Adoption Outlook</a></p>

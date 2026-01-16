@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bluetooth-headset-soc-chip-margin-pressure-olk2c/" target="_blank">Singapore Bluetooth Headset Soc Chip Margin Pressure Assessment</a></p>

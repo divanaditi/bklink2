@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-solder-wire-industry-40-adoption-outlook-xzgrf/" target="_blank">Environmental Solder Wire Industry 4.0 Adoption Outlook</a></p>

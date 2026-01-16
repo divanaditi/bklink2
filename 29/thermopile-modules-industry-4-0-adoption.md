@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermopile-modules-industry-40-adoption-synergy-works-strategy-qkclf/" target="_blank">Thermopile Modules Industry 4.0 Adoption</a></p>

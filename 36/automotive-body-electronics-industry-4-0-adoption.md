@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-body-electronics-industry-xgjdf/" target="_blank">Automotive Body Electronics Industry 4.0 Adoption</a></p>

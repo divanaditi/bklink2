@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hf-rectifier-market-opportunities-signalscope-research-zzoef/" target="_blank">Europe Hf Rectifier Market Opportunities</a></p>

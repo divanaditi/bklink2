@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-masts-industry-40-adoption-outlook-xquff/" target="_blank">Vertical Masts Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/employment-organization-geo-industry-40-adoption-lexiqc-labs-mksze/" target="_blank">Employment Organization (geo) Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hotel-distribution-channel-software-oxyie/" target="_blank">Latin America Hotel Distribution Channel Software Market Industry Competitive Balance</a></p>

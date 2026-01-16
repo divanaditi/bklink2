@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portfolio-management-software-market-industry-xlwie/" target="_blank">Latin America Portfolio Management Software Market Industry Market Competition</a></p>

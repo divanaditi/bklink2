@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbon-steel-tubing-market-outlook-tfj7f/" target="_blank">Latin America Carbon Steel Tubing Market Outlook Summary</a></p>

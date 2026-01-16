@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-recruitment-automation-software-market-ejdfe/" target="_blank">Singapore Recruitment Automation Software Market Automation Landscape Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fea-cfd-simulation-analysis-softwares-market-tcm6e/" target="_blank">Singapore FEA & CFD Simulation and Analysis Softwares Market AI Risk and Governance</a></p>

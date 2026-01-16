@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/technical-illustration-software-industry-40-5q3ff/" target="_blank">Technical Illustration Software Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaged-meat-industry-40-adoption-insights-boosters-trendcity-m1t7f/" target="_blank">Packaged Meat Industry 4.0 Adoption Insights</a></p>

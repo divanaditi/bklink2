@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hfo-1234ze-refrigerant-industry-40-adoption-insights-bjxve/" target="_blank">Hfo-1234ze Refrigerant Industry 4.0 Adoption Insights</a></p>

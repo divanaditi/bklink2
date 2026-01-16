@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-r-3-amino-4-34-dichlorophenylbutanoic-un1ef/" target="_blank">Latin America (r)-3-amino-4-(3,4-dichlorophenyl)butanoic Acid Hydrochloride Cas 269396-55-6 Market Resource Efficiency Trends</a></p>

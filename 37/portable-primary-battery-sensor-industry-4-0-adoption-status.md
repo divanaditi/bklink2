@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-primary-battery-sensor-industry-40-adoption-tsctf/" target="_blank">Portable Primary Battery Sensor Industry 4.0 Adoption Status</a></p>

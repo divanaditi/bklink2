@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-inflight-catering-market-revenue-brands-cagr-2026-2033-fbczf/" target="_blank">Europe Inflight Catering Market Market Revenue, Brands & CAGR 2026-2033</a></p>

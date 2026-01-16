@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cylindrical-lithium-titanate-battery-talent-hgrtc/" target="_blank">Malaysia Cylindrical Lithium Titanate Battery Talent and Skill Gaps</a></p>

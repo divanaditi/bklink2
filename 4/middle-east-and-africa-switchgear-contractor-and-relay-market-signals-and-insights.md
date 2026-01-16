@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-switchgear-contractor-hlu0f/" target="_blank">Middle East and Africa Switchgear Contractor and Relay Market Signals and Insights</a></p>

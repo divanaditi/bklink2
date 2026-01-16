@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coagulation-monitors-market-innovation-myd4f/" target="_blank">Coagulation Monitors Market Innovation Cost Optimization</a></p>

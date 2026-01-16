@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-heaters-market-innovation-long-term-outlook-srtcf/" target="_blank">Water Heaters Market Innovation Long-Term Outlook</a></p>

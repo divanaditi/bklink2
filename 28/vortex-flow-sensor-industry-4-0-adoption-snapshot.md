@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vortex-flow-sensor-industry-40-adoption-snapshot-xypnf/" target="_blank">Vortex Flow Sensor Industry 4.0 Adoption Snapshot</a></p>

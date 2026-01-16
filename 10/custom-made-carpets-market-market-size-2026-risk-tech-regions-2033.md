@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/custom-made-carpets-market-size-2026-risk-tech-wygrf/" target="_blank">Custom-made Carpets Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

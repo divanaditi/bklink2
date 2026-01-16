@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endoscopic-submucosal-dissection-market-size-i13se/" target="_blank">Endoscopic Submucosal Dissection Market Market Size 2026 | Regions, Demand & Leaders 2033</a></p>

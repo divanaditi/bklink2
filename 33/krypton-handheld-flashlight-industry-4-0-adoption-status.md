@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/krypton-handheld-flashlight-industry-40-adoption-9o4vf/" target="_blank">Krypton Handheld Flashlight Industry 4.0 Adoption Status</a></p>

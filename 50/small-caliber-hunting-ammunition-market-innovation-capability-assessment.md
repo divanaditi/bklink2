@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-caliber-hunting-ammunition-market-innovation-glvle/" target="_blank">Small Caliber Hunting Ammunition Market Innovation Capability Assessment</a></p>

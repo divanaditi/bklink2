@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-hydraulic-breaker-platform-integration-trends-surveytrail-fcjie/" target="_blank">Italy Hydraulic Breaker Platform Integration Trends</a></p>

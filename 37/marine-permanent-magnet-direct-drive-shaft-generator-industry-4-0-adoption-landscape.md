@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-permanent-magnet-direct-drive-shaft-generator-7fqrc/" target="_blank">Marine Permanent Magnet Direct Drive Shaft Generator Industry 4.0 Adoption Landscape</a></p>

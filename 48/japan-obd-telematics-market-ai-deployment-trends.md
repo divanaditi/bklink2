@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-obd-telematics-market-ai-deployment-trends-echo-lantern-labs-gbknf/" target="_blank">Japan OBD Telematics Market AI Deployment Trends</a></p>

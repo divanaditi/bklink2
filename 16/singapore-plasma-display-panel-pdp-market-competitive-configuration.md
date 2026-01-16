@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-plasma-display-panel-pdp-market-competitive-dzicf/" target="_blank">Singapore Plasma Display Panel (PDP) Market Competitive Configuration</a></p>

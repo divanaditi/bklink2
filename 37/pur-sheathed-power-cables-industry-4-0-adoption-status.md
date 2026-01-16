@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pur-sheathed-power-cables-industry-40-adoption-shwxf/" target="_blank">Pur-sheathed Power Cables Industry 4.0 Adoption Status</a></p>

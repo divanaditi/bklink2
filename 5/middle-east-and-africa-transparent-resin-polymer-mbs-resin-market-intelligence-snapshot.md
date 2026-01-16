@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-transparent-resin-polymer-mbs-juz5f/" target="_blank">Middle East and Africa Transparent Resin Polymer MBS resin Market Intelligence Snapshot</a></p>

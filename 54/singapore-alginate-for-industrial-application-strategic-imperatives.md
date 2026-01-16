@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-alginate-industrial-application-strategic-imperatives-dixnc/" target="_blank">Singapore Alginate For Industrial Application Strategic Imperatives</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-image-processing-software-market-lmjpe/" target="_blank">Australia Image Processing Software Market Control Dynamics</a></p>

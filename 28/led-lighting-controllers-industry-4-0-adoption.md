@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-lighting-controllers-industry-40-adoption-ypxaf/" target="_blank">Led Lighting Controllers Industry 4.0 Adoption</a></p>

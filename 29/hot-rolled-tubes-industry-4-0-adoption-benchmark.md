@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-rolled-tubes-industry-40-adoption-benchmark-quanterr-dynamics-pjldf/" target="_blank">Hot-rolled Tubes Industry 4.0 Adoption Benchmark</a></p>

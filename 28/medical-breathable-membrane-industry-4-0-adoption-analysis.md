@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-breathable-membrane-industry-40-adoption-analysis-sx07f/" target="_blank">Medical Breathable Membrane Industry 4.0 Adoption Analysis</a></p>

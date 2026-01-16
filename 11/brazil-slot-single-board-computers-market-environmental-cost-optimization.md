@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-slot-single-board-computers-market-6uylf/" target="_blank">Brazil Slot Single Board Computers Market Environmental Cost Optimization</a></p>

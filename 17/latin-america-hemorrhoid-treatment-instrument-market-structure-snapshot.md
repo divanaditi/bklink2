@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hemorrhoid-treatment-instrument-market-nagle/" target="_blank">Latin America Hemorrhoid Treatment Instrument Market Structure Snapshot</a></p>

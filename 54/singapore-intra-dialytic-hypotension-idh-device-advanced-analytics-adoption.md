@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intra-dialytic-hypotension-idh-device-advanced-yrajf/" target="_blank">Singapore Intra Dialytic Hypotension Idh Device Advanced Analytics Adoption</a></p>

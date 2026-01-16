@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-lng-gasification-station-market-disruption-optialj-group-pdcof/" target="_blank">Europe Lng Gasification Station Market Disruption</a></p>

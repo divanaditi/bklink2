@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-extremities-market-competitive-configuration-nal4e/" target="_blank">Latin America Extremities Market Competitive Configuration</a></p>

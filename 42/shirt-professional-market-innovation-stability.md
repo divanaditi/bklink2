@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shirt-professional-market-innovation-stability-ofosf/" target="_blank">Shirt Professional Market Innovation Stability</a></p>

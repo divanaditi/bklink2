@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-3-axis-vertical-machining-vp8wc/" target="_blank">Singapore Covid-19 3-axis Vertical Machining Centers Technology Adoption Analysis</a></p>

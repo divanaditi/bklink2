@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garden-trolly-market-innovation-growth-framework-ap7ff/" target="_blank">Garden Trolly Market Innovation Growth Framework</a></p>

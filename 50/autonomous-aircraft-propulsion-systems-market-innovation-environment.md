@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-aircraft-propulsion-systems-39vue/" target="_blank">Autonomous Aircraft Propulsion Systems Market Innovation Environment</a></p>

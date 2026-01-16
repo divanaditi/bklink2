@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tripod-head-market-environmental-innovation-pathways-bmwdf/" target="_blank">Spain Tripod Head Market Environmental Innovation Pathways</a></p>

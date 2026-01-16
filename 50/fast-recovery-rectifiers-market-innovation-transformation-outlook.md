@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-recovery-rectifiers-market-innovation-transformation-ebeie/" target="_blank">Fast Recovery Rectifiers Market Innovation Transformation Outlook</a></p>

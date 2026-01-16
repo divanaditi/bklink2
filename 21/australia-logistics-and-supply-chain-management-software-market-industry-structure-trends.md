@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-logistics-supply-chain-management-jzn0e/" target="_blank">Australia Logistics and Supply Chain Management Software Market Industry Structure Trends</a></p>

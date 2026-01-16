@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-fiber-dopes-industry-40-adoption-outlook-vivid-velocity-zugsf/" target="_blank">Optical Fiber Dopes Industry 4.0 Adoption Outlook</a></p>

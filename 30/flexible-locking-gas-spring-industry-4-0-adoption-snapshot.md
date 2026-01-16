@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-locking-gas-spring-industry-40-adoption-snapshot-4mudf/" target="_blank">Flexible Locking Gas Spring Industry 4.0 Adoption Snapshot</a></p>

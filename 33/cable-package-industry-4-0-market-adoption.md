@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-package-industry-40-market-adoption-researchpivot-hqzkf/" target="_blank">Cable Package Industry 4.0 Market Adoption</a></p>

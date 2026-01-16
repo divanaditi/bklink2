@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-technical-support-outsourcing-market-structure-scelf/" target="_blank">Singapore Technical Support Outsourcing Market Structure Overview</a></p>

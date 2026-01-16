@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-event-management-market-opportunity-snapshot-web-wave-trends-xqf0f/" target="_blank">Mexico Event Management Market Opportunity Snapshot</a></p>

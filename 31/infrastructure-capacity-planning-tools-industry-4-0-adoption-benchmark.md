@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrastructure-capacity-planning-tools-industry-40-woebe/" target="_blank">Infrastructure Capacity Planning Tools Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snowmelter-industry-40-adoption-landscape-datenerforschung-gmbh-b8g7f/" target="_blank">Snowmelter Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commodity-trading-transaction-risk-sdjre/" target="_blank">Latin America Commodity Trading, Transaction, and Risk Management (CTRM) Software Market Strategic Competition Dynamics</a></p>

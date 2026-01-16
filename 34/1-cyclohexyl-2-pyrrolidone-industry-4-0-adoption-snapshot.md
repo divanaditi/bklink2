@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-cyclohexyl-2-pyrrolidone-industry-40-adoption-snapshot-lphdf/" target="_blank">1-cyclohexyl-2-pyrrolidone Industry 4.0 Adoption Snapshot</a></p>

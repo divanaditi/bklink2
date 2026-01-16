@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-laser-systems-industry-40-adoption-trends-fdcif/" target="_blank">Dental Laser Systems Industry 4.0 Adoption Trends</a></p>

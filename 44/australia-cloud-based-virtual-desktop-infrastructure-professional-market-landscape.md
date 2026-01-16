@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-based-virtual-desktop-infrastructure-o3f2f/" target="_blank">Australia Cloud-based Virtual Desktop Infrastructure Professional Market Landscape</a></p>

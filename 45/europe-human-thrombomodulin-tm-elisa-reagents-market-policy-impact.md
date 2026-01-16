@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-human-thrombomodulin-tm-elisa-reagents-jcbbf/" target="_blank">Europe Human Thrombomodulin (tm) Elisa Reagents Market Policy Impact</a></p>

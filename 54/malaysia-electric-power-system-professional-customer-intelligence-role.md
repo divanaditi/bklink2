@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-electric-power-system-professional-customer-tewfc/" target="_blank">Malaysia Electric Power System Professional Customer Intelligence Role</a></p>

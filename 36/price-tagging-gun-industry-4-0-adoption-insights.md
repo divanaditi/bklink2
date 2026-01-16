@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/price-tagging-gun-industry-40-adoption-insights-axusb-nexora-global-iszkf/" target="_blank">Price Tagging Gun Industry 4.0 Adoption Insights</a></p>

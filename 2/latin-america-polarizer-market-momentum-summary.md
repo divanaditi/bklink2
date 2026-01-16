@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polarizer-market-momentum-summary-huyaf/" target="_blank">Latin America Polarizer Market Momentum Summary</a></p>

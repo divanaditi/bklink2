@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fiber-x-fttx-equipment-market-industry-competitive-v7chf/" target="_blank">Brazil Fiber To The x FTTx Equipment Market Industry Competitive Dynamics</a></p>

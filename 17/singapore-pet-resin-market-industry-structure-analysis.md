@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pet-resin-market-industry-structure-analysis-zgyuf/" target="_blank">Singapore PET Resin Market Industry Structure Analysis</a></p>

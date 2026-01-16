@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-key-management-software-pricing-strategy-hy4uf/" target="_blank">Latin America Key Management Software Pricing Strategy Analysis</a></p>

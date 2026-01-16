@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-apac-beer-market-size-2026-supply-risk-brands-p4wbe/" target="_blank">Asia Pacific (APAC) Beer Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

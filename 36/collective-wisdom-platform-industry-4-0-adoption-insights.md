@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collective-wisdom-platform-industry-40-adoption-insights-a5bif/" target="_blank">Collective Wisdom Platform Industry 4.0 Adoption Insights</a></p>

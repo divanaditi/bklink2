@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colombia-cold-chain-logistics-market-size-2026-demand-supply-zlcke/" target="_blank">Colombia Cold Chain Logistics Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

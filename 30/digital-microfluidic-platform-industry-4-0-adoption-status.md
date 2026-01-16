@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-microfluidic-platform-industry-40-qg4rf/" target="_blank">Digital Microfluidic Platform Industry 4.0 Adoption Status</a></p>

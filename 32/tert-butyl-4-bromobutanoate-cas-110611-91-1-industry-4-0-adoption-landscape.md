@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tert-butyl-4-bromobutanoate-cas-110611-91-1-industry-srtlf/" target="_blank">Tert-butyl 4-bromobutanoate Cas 110611-91-1 Industry 4.0 Adoption Landscape</a></p>

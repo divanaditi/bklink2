@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-liquidcoolingrapidcharger-future-readiness-nzwnf/" target="_blank">Latin America Liquid?cooling?rapid?charger Future Readiness Index</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-photomos-optically-isolated-relays-market-rgnqf/" target="_blank">Singapore PhotoMOS Optically-isolated Relays Market Industry Competition Overview</a></p>

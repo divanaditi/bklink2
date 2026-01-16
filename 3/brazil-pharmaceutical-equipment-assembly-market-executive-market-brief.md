@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pharmaceutical-equipment-assembly-market-executive-hp1qf/" target="_blank">Brazil Pharmaceutical Equipment Assembly Market Executive Market Brief</a></p>

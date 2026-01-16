@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-negative-pressure-wound-therapy-npwt-devices-ypnkf/" target="_blank">South Korea Negative Pressure Wound Therapy (Npwt) Devices Market Strategic Industry Rivalry</a></p>

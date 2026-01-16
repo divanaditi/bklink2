@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vessel-degaussing-system-market-vdref/" target="_blank">Middle East and Africa Vessel Degaussing System Market Forces and Outlook</a></p>

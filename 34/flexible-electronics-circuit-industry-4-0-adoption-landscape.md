@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-electronics-circuit-industry-40-xl63e/" target="_blank">Flexible Electronics & Circuit Industry 4.0 Adoption Landscape</a></p>

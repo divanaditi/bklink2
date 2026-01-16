@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-grease-industry-40-adoption-trends-dbzoe/" target="_blank">Food Grade Grease Industry 4.0 Adoption Trends</a></p>

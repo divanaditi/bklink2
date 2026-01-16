@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-translator-market-funding-sl4jf/" target="_blank">Latin America Intelligent Translator Market Funding Trends</a></p>

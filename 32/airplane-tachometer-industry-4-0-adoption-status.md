@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airplane-tachometer-industry-40-adoption-status-beacon-research-lab-qe7if/" target="_blank">Airplane Tachometer Industry 4.0 Adoption Status</a></p>

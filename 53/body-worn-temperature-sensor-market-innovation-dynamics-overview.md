@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/body-worn-temperature-sensor-market-innovation-cyivf/" target="_blank">Body-worn Temperature Sensor Market Innovation Dynamics Overview</a></p>

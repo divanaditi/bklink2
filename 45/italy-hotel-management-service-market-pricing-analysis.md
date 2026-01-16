@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-hotel-management-service-market-pricing-zwadf/" target="_blank">Italy Hotel Management Service Market Pricing Analysis</a></p>

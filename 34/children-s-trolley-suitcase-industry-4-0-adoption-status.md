@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/childrens-trolley-suitcase-industry-40-adoption-status-tmike/" target="_blank">Children's Trolley Suitcase Industry 4.0 Adoption Status</a></p>

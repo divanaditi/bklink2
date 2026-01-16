@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-automatic-plating-equipment-industry-gw1rf/" target="_blank">Semi-automatic Plating Equipment Industry 4.0 Adoption Benchmark</a></p>

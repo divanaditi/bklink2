@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tv-apps-develop-services-market-strategic-snapshot-bs1wf/" target="_blank">Brazil TV Apps Develop Services Market Strategic Market Snapshot</a></p>

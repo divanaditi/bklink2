@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-slip-skipping-rope-mat-s1e3f/" target="_blank">Middle East and Africa Non-slip Skipping Rope Mat Market Green Infrastructure Trends</a></p>

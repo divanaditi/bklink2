@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-data-preparation-software-market-ai-transformation-sv5we/" target="_blank">Singapore Data Preparation Software Market AI Transformation Outlook</a></p>

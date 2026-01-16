@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-weight-loss-solutions-enterprise-demand-patterns-pqy1f/" target="_blank">Singapore Weight Loss Solutions Enterprise Demand Patterns</a></p>

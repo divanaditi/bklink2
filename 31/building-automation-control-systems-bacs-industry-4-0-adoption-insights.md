@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-automation-control-systems-bacs-industry-pwoye/" target="_blank">Building Automation & Control Systems (bacs) Industry 4.0 Adoption Insights</a></p>

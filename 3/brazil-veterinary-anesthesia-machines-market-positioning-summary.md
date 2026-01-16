@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-veterinary-anesthesia-machines-market-positioning-0gvjf/" target="_blank">Brazil Veterinary Anesthesia Machines Market Positioning Summary</a></p>

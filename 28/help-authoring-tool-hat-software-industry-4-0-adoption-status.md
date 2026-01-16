@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/help-authoring-tool-hat-software-industry-40-alv9f/" target="_blank">Help Authoring Tool (hat) Software Industry 4.0 Adoption Status</a></p>

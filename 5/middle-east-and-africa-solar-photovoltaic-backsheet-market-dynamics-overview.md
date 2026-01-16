@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-solar-photovoltaic-backsheet-market-jqhlf/" target="_blank">Middle East and Africa Solar Photovoltaic Backsheet Market Dynamics Overview</a></p>

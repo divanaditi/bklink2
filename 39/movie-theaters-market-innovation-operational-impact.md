@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/movie-theaters-market-innovation-operational-4iyxf/" target="_blank">Movie Theaters Market Innovation Operational Impact</a></p>

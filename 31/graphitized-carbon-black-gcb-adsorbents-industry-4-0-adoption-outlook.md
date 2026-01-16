@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphitized-carbon-black-gcb-adsorbents-industry-40-adoption-n8d7e/" target="_blank">Graphitized Carbon Black (gcb) Adsorbents Industry 4.0 Adoption Outlook</a></p>

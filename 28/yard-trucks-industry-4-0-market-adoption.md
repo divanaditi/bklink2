@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/yard-trucks-industry-40-market-adoption-technology-research-trend-ojylf/" target="_blank">Yard Trucks Industry 4.0 Market Adoption</a></p>

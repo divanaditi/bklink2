@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snap-in-type-electrolytic-capacitor-industry-ct0jf/" target="_blank">Snap-in Type Electrolytic Capacitor Industry 4.0 Adoption Snapshot</a></p>

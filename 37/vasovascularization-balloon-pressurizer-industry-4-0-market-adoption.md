@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vasovascularization-balloon-pressurizer-industry-40-market-qvnbf/" target="_blank">Vasovascularization Balloon Pressurizer Industry 4.0 Market Adoption</a></p>

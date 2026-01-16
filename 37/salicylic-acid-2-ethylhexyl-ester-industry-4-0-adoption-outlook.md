@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/salicylic-acid-2-ethylhexyl-ester-industry-40-kbgef/" target="_blank">Salicylic Acid 2-ethylhexyl Ester Industry 4.0 Adoption Outlook</a></p>

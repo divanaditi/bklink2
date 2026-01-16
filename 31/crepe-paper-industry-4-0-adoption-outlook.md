@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crepe-paper-industry-40-adoption-outlook-ry4ne/" target="_blank">Crepe Paper Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-programmable-automation-controller-pac-professional-rowaf/" target="_blank">Brazil Programmable Automation Controller (pac) Professional Market Sustainability Dynamics</a></p>

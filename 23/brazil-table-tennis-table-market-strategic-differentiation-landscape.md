@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-table-tennis-market-strategic-differentiation-7ysif/" target="_blank">Brazil Table Tennis Table Market Strategic Differentiation Landscape</a></p>

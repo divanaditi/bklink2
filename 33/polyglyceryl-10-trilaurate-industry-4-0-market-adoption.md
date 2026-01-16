@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyglyceryl-10-trilaurate-industry-40-market-adoption-ek79f/" target="_blank">Polyglyceryl-10 Trilaurate Industry 4.0 Market Adoption</a></p>

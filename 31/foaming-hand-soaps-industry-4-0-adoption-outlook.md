@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foaming-hand-soaps-industry-40-adoption-outlook-g4bse/" target="_blank">Foaming Hand Soaps Industry 4.0 Adoption Outlook</a></p>

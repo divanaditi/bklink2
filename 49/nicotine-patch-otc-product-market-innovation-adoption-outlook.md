@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nicotine-patch-otc-product-market-innovation-cnoyf/" target="_blank">Nicotine Patch Otc Product Market Innovation Adoption Outlook</a></p>

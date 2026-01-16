@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/visual-inspection-technology-market-innovation-yvlqf/" target="_blank">Visual Inspection Technology Market Innovation Intensity Analysis</a></p>

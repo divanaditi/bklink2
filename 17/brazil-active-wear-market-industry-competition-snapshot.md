@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-active-wear-market-industry-competition-snapshot-gqfce/" target="_blank">Brazil Active Wear Market Industry Competition Snapshot</a></p>

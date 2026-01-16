@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dog-antibody-industry-40-adoption-analysis-lexexu-axal-group-nyime/" target="_blank">Dog Antibody Industry 4.0 Adoption Analysis</a></p>

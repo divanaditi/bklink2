@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-swing-door-operators-market-ngdzf/" target="_blank">Middle East and Africa Swing Door Operators Market Landscape Summary</a></p>

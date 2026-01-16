@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-1234-tetralin-sme-adoption-landscape-s1ief/" target="_blank">Brazil 1,2,3,4-tetralin SME Adoption Landscape</a></p>

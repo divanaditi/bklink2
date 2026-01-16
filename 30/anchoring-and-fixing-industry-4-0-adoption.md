@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anchoring-fixing-industry-40-adoption-innovagrowth-solutions-qhswf/" target="_blank">Anchoring And Fixing Industry 4.0 Adoption</a></p>

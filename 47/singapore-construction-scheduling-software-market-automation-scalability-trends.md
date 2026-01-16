@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-construction-scheduling-software-market-automation-psdne/" target="_blank">Singapore Construction Scheduling Software Market Automation Scalability Trends</a></p>

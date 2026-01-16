@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-non-contact-temperature-measurement-instruments-s6euf/" target="_blank">China Non-contact Temperature Measurement Instruments Market ESG Performance Trends</a></p>

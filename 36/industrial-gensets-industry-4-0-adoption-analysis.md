@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-gensets-industry-40-adoption-analysis-h1u6f/" target="_blank">Industrial Gensets Industry 4.0 Adoption Analysis</a></p>

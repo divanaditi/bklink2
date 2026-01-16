@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mining-machine-iron-ore-market-innovation-fcxdf/" target="_blank">Brazil Mining Machine For Iron Ore Market Innovation</a></p>

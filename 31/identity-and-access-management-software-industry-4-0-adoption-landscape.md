@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/identity-access-management-software-industry-40-adoption-3vk6e/" target="_blank">Identity And Access Management Software Industry 4.0 Adoption Landscape</a></p>

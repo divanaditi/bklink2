@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-managed-services-market-power-trends-securescene-vision-3j9ze/" target="_blank">Australia Managed Services Market Power Trends</a></p>

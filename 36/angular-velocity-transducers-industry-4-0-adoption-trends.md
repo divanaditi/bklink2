@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/angular-velocity-transducers-industry-40-adoption-nzzmf/" target="_blank">Angular Velocity Transducers Industry 4.0 Adoption Trends</a></p>

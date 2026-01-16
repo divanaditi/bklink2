@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-megawatt-level-large-scale-photovoltaic-integrated-jkmbc/" target="_blank">Malaysia Megawatt-level Large-scale Photovoltaic Integrated Machine Platform Integration Trends</a></p>

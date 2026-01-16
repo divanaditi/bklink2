@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threaded-resistance-thermometer-market-innovation-zejqf/" target="_blank">Threaded Resistance Thermometer Market Innovation Potential</a></p>

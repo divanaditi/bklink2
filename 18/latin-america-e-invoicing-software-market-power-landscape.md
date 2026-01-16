@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-e-invoicing-software-market-power-landscape-togse/" target="_blank">Latin America E-invoicing Software Market Power Landscape</a></p>

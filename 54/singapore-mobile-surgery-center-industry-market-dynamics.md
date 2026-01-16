@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mobile-surgery-center-industry-market-noqvc/" target="_blank">Singapore Mobile Surgery Center Industry Market Dynamics</a></p>

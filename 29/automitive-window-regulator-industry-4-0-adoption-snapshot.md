@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automitive-window-regulator-industry-40-adoption-6i96f/" target="_blank">Automitive Window Regulator Industry 4.0 Adoption Snapshot</a></p>

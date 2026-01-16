@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-cyanophenylboronic-acid-cas-138642-62-3-industry-h7chf/" target="_blank">2-cyanophenylboronic Acid Cas 138642-62-3 Industry 4.0 Adoption Analysis</a></p>

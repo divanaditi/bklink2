@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-forged-stamped-goods-market-competitive-configuration-5qjif/" target="_blank">Brazil Forged And Stamped Goods Market Competitive Configuration</a></p>

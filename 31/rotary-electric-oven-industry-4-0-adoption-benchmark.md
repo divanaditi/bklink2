@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-electric-oven-industry-40-adoption-benchmark-jyewe/" target="_blank">Rotary Electric Oven Industry 4.0 Adoption Benchmark</a></p>

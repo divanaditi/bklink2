@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-nonalcoholic-fatty-liver-disease-market-industry-gwlwf/" target="_blank">Malaysia Nonalcoholic Fatty Liver Disease Market Industry Market Dynamics</a></p>

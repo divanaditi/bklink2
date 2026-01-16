@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cmos-image-sensor-professional-industry-emi9f/" target="_blank">Cmos Image Sensor Professional Industry 4.0 Adoption Snapshot</a></p>

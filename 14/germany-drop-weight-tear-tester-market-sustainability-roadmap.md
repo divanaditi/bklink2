@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-drop-weight-tear-tester-market-sustainability-j63ke/" target="_blank">Germany Drop Weight Tear Tester Market Sustainability Roadmap</a></p>

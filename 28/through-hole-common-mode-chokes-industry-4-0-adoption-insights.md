@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/through-hole-common-mode-chokes-industry-40-adoption-kvzxf/" target="_blank">Through Hole Common Mode Chokes Industry 4.0 Adoption Insights</a></p>

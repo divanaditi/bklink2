@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-air-rifle-market-segments-revenue-cagr-5gmkf/" target="_blank">Europe Air Rifle Market Market Segments, Revenue & CAGR 2026-2033</a></p>

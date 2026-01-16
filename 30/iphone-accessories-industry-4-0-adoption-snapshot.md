@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iphone-accessories-industry-40-adoption-snapshot-yzkjf/" target="_blank">Iphone Accessories Industry 4.0 Adoption Snapshot</a></p>

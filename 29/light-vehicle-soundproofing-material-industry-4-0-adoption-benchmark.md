@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-vehicle-soundproofing-material-industry-reaqf/" target="_blank">Light Vehicle Soundproofing Material Industry 4.0 Adoption Benchmark</a></p>

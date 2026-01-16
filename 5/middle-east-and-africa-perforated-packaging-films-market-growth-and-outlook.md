@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-perforated-packaging-films-market-kj4lf/" target="_blank">Middle East and Africa Perforated Packaging Films Market Growth and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-radiography-flat-panel-detector-market-ttche/" target="_blank">Veterinary Radiography Flat Panel Detector Market Innovation Automation Trends</a></p>

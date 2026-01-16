@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-mining-simulation-software-market-ai-differentiation-fl8fe/" target="_blank">Malaysia Mining Simulation Software Market AI Differentiation Impact</a></p>

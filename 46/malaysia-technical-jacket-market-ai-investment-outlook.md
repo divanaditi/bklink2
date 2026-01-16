@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-technical-jacket-market-ai-investment-ask7f/" target="_blank">Malaysia Technical Jacket Market AI Investment Outlook</a></p>

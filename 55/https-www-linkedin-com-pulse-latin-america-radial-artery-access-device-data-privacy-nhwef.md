@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-radial-artery-access-device-data-privacy-nhwef/" target="_blank">https://www.linkedin.com/pulse/latin-america-radial-artery-access-device-data-privacy-nhwef/</a></p>

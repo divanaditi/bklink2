@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drop-hole-car-industry-40-adoption-benchmark-brandvibe-digital-x-rqnef/" target="_blank">Drop Hole Car Industry 4.0 Adoption Benchmark</a></p>

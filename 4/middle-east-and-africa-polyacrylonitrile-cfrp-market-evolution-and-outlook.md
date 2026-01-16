@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-polyacrylonitrile-cfrp-market-jb8pf/" target="_blank">Middle East and Africa Polyacrylonitrile CFRP Market Evolution and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-marine-power-wave-tidal-market-implications-p8y6f/" target="_blank">Brazil Marine Power (Wave and Tidal) Market Implications Overview</a></p>

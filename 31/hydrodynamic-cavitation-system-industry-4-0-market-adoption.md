@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrodynamic-cavitation-system-industry-40-market-adoption-hfhue/" target="_blank">Hydrodynamic Cavitation System Industry 4.0 Market Adoption</a></p>

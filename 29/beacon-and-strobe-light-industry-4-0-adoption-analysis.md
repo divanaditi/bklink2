@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beacon-strobe-light-industry-40-adoption-analysis-optiynh-global-rgsmf/" target="_blank">Beacon And Strobe Light Industry 4.0 Adoption Analysis</a></p>

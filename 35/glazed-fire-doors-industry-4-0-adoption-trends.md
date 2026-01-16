@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glazed-fire-doors-industry-40-adoption-trends-digitals-dynamos-vv1ve/" target="_blank">Glazed Fire Doors Industry 4.0 Adoption Trends</a></p>

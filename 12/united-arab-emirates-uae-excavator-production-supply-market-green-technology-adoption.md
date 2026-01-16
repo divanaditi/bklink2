@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-excavator-production-wjrnf/" target="_blank">United Arab Emirates (UAE) Excavator Production Supply Market Green Technology Adoption</a></p>

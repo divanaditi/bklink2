@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-gravity-fall-metal-detector-system-market-competitive-medlf/" target="_blank">Singapore Gravity Fall Metal Detector System Market Competitive Structure Review</a></p>

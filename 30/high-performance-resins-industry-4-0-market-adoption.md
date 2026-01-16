@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-resins-industry-40-market-adoption-ov4we/" target="_blank">High Performance Resins Industry 4.0 Market Adoption</a></p>

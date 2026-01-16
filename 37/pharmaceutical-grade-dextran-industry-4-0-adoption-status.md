@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-grade-dextran-industry-40-adoption-varpf/" target="_blank">Pharmaceutical Grade Dextran Industry 4.0 Adoption Status</a></p>

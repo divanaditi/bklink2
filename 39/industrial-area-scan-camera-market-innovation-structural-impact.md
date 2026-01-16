@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-area-scan-camera-market-innovation-structural-lyh0e/" target="_blank">Industrial Area Scan Camera Market Innovation Structural Impact</a></p>

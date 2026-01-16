@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-used-electric-counterbalanced-forklift-lxi2f/" target="_blank">Spain Used Electric Counterbalanced Forklift Truck Market Environmental Pressure Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-laboratory-swabs-market-structure-bya8f/" target="_blank">Latin America Laboratory Swabs Market Structure & Competition</a></p>

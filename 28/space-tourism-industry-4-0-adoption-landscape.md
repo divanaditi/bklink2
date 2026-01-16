@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/space-tourism-industry-40-adoption-landscape-insightsync-market-53rof/" target="_blank">Space Tourism Industry 4.0 Adoption Landscape</a></p>

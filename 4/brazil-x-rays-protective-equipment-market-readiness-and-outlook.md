@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-x-rays-protective-equipment-market-readiness-webif/" target="_blank">Brazil X-Rays Protective Equipment Market Readiness and Outlook</a></p>

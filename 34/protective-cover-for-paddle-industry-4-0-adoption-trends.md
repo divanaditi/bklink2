@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/protective-cover-paddle-industry-40-adoption-trends-quantixr-group-nubac/" target="_blank">Protective Cover For Paddle Industry 4.0 Adoption Trends</a></p>

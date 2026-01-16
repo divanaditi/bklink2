@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-oil-free-gas-compressor-industry-40-nh87f/" target="_blank">Stationary Oil-free Gas Compressor Industry 4.0 Adoption Status</a></p>

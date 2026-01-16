@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-wi-fi-6-router-industry-40-market-adoption-vg0qe/" target="_blank">Commercial Wi-fi 6 Router Industry 4.0 Market Adoption</a></p>

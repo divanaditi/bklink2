@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blended-prepared-flour-mixes-industry-40-adoption-rhlvf/" target="_blank">Blended & Prepared Flour, Flour Mixes Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-hydroxy-3-methoxy-benzyl-alcohol-industry-40-adoption-slref/" target="_blank">4-hydroxy-3-methoxy Benzyl Alcohol Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-secondhand-trading-platform-industry-40-adoption-e0n7f/" target="_blank">Online Secondhand Trading Platform Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reagent-grade-ammonium-l-tartrate-industry-40-adoption-th5hf/" target="_blank">Reagent Grade Ammonium L-tartrate Industry 4.0 Adoption Outlook</a></p>

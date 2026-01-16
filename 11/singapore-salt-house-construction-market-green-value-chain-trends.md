@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-salt-house-construction-market-green-value-bbk2f/" target="_blank">Singapore Salt House Construction Market Green Value Chain Trends</a></p>

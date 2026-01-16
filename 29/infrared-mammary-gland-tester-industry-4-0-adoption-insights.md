@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-mammary-gland-tester-industry-40-adoption-cwpkf/" target="_blank">Infrared Mammary Gland Tester Industry 4.0 Adoption Insights</a></p>

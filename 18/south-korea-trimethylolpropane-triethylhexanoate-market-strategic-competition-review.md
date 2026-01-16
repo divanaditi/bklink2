@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-trimethylolpropane-triethylhexanoate-market-4fruf/" target="_blank">South Korea Trimethylolpropane Triethylhexanoate Market Strategic Competition Review</a></p>

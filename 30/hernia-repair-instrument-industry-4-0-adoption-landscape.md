@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hernia-repair-instrument-industry-40-adoption-landscape-j7wqe/" target="_blank">Hernia Repair Instrument Industry 4.0 Adoption Landscape</a></p>

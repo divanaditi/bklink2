@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/music-production-app-phone-industry-40-adoption-szgjf/" target="_blank">Music Production App For Phone Industry 4.0 Adoption Status</a></p>

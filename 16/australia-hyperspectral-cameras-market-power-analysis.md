@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hyperspectral-cameras-market-ppayf/" target="_blank">Australia Hyperspectral Cameras Market Power Analysis</a></p>

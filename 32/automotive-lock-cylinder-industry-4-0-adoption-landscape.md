@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-lock-cylinder-industry-40-adoption-landscape-ttphf/" target="_blank">Automotive Lock Cylinder Industry 4.0 Adoption Landscape</a></p>

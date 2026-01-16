@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-automotive-coatings-market-strategic-direction-h8ppf/" target="_blank">Brazil Automotive Coatings Market Strategic Market Direction</a></p>

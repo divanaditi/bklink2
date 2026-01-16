@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automated-side-load-garbage-trucks-thnpf/" target="_blank">Australia Automated Side Load Garbage Trucks Market Strategic Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paprika-extract-market-innovation-performance-outlook-hsire/" target="_blank">Paprika Extract Market Innovation Performance Outlook</a></p>

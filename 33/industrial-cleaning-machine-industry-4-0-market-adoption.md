@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-cleaning-machine-industry-40-market-adoption-defpf/" target="_blank">Industrial Cleaning Machine Industry 4.0 Market Adoption</a></p>

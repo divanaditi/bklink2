@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-decision-management-system-market-segments-zompe/" target="_blank">Europe Decision Management System Market Market Segments, Revenue & CAGR 2026-2033</a></p>

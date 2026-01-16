@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semi-slick-quality-assurance-practices-rjzdf/" target="_blank">Latin America Semi Slick Quality Assurance Practices</a></p>

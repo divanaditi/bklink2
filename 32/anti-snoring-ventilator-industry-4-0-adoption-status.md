@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-snoring-ventilator-industry-40-adoption-status-bsphf/" target="_blank">Anti-snoring Ventilator Industry 4.0 Adoption Status</a></p>

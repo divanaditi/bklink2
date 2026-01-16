@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-extension-tube-infusion-validation-m0ygf/" target="_blank">Latin America Extension Tube For Infusion Validation and Accuracy Controls</a></p>

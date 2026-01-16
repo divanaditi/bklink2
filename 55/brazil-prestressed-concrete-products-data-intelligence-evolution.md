@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-prestressed-concrete-products-data-intelligence-catbf/" target="_blank">Brazil Prestressed Concrete Products Data Intelligence Evolution</a></p>

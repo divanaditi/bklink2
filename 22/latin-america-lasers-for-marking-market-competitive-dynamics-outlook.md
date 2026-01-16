@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lasers-marking-market-competitive-rfpof/" target="_blank">Latin America Lasers for Marking Market Competitive Dynamics Outlook</a></p>

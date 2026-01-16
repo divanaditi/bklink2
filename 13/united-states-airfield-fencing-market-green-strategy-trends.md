@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-airfield-fencing-market-green-strategy-trends-ua8qf/" target="_blank">United States Airfield Fencing Market Green Strategy Trends</a></p>

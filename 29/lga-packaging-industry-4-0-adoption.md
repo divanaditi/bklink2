@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lga-packaging-industry-40-adoption-nexerd-zentyn-network-6u1kf/" target="_blank">Lga Packaging Industry 4.0 Adoption</a></p>

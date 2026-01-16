@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ratchet-handles-market-w5zmf/" target="_blank">Middle East and Africa Ratchet Handles Market Position and Outlook</a></p>

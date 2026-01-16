@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-modular-construction-market-segments-revenue-hb0fe/" target="_blank">Europe Modular Construction Market Market Segments, Revenue & CAGR 2026-2033</a></p>

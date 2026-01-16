@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/underground-truck-industry-40-adoption-outlook-trendspire-research-dnh0f/" target="_blank">Underground Truck Industry 4.0 Adoption Outlook</a></p>

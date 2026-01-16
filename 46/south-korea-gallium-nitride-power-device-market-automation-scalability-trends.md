@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gallium-nitride-power-device-market-automation-wkgqf/" target="_blank">South Korea Gallium Nitride Power Device Market Automation Scalability Trends</a></p>

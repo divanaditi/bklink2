@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-handheld-diagnostic-devices-key-industry-40-evppf/" target="_blank">Medical Handheld Diagnostic Devices Key Industry 4.0 Adoption Snapshot</a></p>

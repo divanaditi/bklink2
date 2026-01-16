@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-vial-filling-machine-industry-40-adoption-icnsf/" target="_blank">Pharmaceutical Vial Filling Machine Industry 4.0 Adoption Outlook</a></p>

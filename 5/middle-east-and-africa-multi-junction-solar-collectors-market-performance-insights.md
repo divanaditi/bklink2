@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-multi-junction-solar-collectors-sh06f/" target="_blank">Middle East and Africa Multi Junction Solar Collectors Market Performance Insights</a></p>

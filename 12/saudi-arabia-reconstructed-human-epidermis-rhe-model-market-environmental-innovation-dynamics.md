@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-reconstructed-human-epidermis-rhe-1jh5f/" target="_blank">Saudi Arabia Reconstructed Human Epidermis (rhe) Model Market Environmental Innovation Dynamics</a></p>

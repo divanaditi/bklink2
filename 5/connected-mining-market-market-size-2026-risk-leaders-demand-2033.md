@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connected-mining-market-size-2026-risk-leaders-utoif/" target="_blank">Connected Mining Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

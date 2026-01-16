@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freeze-dried-vegetable-market-innovation-automation-fgblf/" target="_blank">Freeze Dried Vegetable Market Innovation Automation Trends</a></p>

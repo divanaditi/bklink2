@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-finance-market-structure-ynpkf/" target="_blank">South Korea Automotive Finance Market Structure Insights</a></p>

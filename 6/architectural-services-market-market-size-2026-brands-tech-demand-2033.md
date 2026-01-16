@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/architectural-services-market-size-2026-brands-tech-ny1ff/" target="_blank">Architectural Services Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

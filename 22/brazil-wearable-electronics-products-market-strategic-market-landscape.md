@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wearable-electronics-products-market-wvjnf/" target="_blank">Brazil Wearable Electronics Products Market Strategic Market Landscape</a></p>

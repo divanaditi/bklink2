@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-tricycle-professional-industry-40-mqluf/" target="_blank">Electric Tricycle Professional Industry 4.0 Adoption Status</a></p>

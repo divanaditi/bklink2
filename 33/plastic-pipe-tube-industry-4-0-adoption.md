@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-pipe-tube-industry-40-adoption-market-dominators-research-mlhjf/" target="_blank">Plastic Pipe (tube) Industry 4.0 Adoption</a></p>

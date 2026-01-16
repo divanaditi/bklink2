@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-apparel-plotter-funding-capital-trends-brand-echo-research-uzzcf/" target="_blank">Spain Apparel Plotter Funding and Capital Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-frosting-icing-market-ai-adoption-barriers-veixe/" target="_blank">Japan Frosting & Icing Market AI Adoption Barriers</a></p>

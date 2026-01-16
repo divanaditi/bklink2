@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-bioprocess-integrity-testing-systems-myrzf/" target="_blank">Australia Bioprocess Integrity Testing Systems Market Executive Industry Perspective</a></p>

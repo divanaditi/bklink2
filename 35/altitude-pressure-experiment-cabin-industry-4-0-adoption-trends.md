@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/altitude-pressure-experiment-cabin-industry-40-adoption-uw9uf/" target="_blank">Altitude Pressure Experiment Cabin Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-faulted-circuit-indicator-fci-market-growth-l9jef/" target="_blank">Singapore Faulted Circuit Indicator (FCI) Market Growth and Implications</a></p>

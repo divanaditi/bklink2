@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-electric-fence-market-structure-qz1ff/" target="_blank">South Korea Electric Fence Market Structure Evolution</a></p>

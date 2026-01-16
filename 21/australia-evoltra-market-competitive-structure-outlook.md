@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-evoltra-market-competitive-structure-outlook-5wnoe/" target="_blank">Australia Evoltra Market Competitive Structure Outlook</a></p>

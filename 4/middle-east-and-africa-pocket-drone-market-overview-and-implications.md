@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pocket-drone-market-overview-implications-6p5nf/" target="_blank">Middle East and Africa Pocket Drone Market Overview and Implications</a></p>

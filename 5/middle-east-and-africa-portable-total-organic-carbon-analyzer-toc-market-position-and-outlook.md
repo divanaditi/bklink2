@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-total-organic-carbon-gadof/" target="_blank">Middle East and Africa Portable Total Organic Carbon Analyzer (TOC) Market Position and Outlook</a></p>

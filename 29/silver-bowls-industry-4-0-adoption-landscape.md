@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silver-bowls-industry-40-adoption-landscape-obsidian-frontier-labs-5xdif/" target="_blank">Silver Bowls Industry 4.0 Adoption Landscape</a></p>

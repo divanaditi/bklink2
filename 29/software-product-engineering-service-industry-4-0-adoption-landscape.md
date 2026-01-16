@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-product-engineering-service-industry-lutyf/" target="_blank">Software Product Engineering Service Industry 4.0 Adoption Landscape</a></p>

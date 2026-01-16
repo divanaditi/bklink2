@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-home-interior-design-industry-transformation-ahixf/" target="_blank">Latin America Home Interior Design Industry Transformation Path</a></p>

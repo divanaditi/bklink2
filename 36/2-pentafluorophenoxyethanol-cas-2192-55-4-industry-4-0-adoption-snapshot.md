@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-pentafluorophenoxyethanol-cas-2192-55-4-industry-w8czf/" target="_blank">2-pentafluorophenoxyethanol Cas 2192-55-4 Industry 4.0 Adoption Snapshot</a></p>

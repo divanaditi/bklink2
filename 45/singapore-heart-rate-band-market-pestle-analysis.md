@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-heart-rate-band-market-pestle-analysis-udzxf/" target="_blank">Singapore Heart Rate Band Market PESTLE Analysis</a></p>

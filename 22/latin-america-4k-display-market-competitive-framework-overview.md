@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-4k-display-market-competitive-framework-zxyve/" target="_blank">Latin America 4K Display Market Competitive Framework Overview</a></p>

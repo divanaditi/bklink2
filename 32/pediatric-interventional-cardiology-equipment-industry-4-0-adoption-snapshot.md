@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pediatric-interventional-cardiology-equipment-industry-ow84f/" target="_blank">Pediatric Interventional Cardiology Equipment Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-temperature-impact-analgesiometer-market-innovation-xcfbe/" target="_blank">Low Temperature Impact Analgesiometer Market Innovation Strategy Outlook</a></p>

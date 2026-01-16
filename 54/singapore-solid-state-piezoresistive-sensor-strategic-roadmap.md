@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solid-state-piezoresistive-sensor-strategic-sii1c/" target="_blank">Singapore Solid State Piezoresistive Sensor Strategic Roadmap</a></p>

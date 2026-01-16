@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biochemical-reagent-industry-40-adoption-insights-lexerz-group-1tv2e/" target="_blank">Biochemical Reagent Industry 4.0 Adoption Insights</a></p>

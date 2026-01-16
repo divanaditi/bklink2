@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-machine-tool-coolant-system-market-segments-ncvme/" target="_blank">Europe Machine Tool Coolant System Market Market Segments, Revenue & CAGR 2026-2033</a></p>

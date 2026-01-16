@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-human-resources-procurement-decision-a6t8f/" target="_blank">Latin America Ai In Human Resources Procurement Decision Trends</a></p>

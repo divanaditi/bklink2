@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floor-standing-water-bath-industry-40-adoption-insights-1lspf/" target="_blank">Floor-standing Water Bath Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barcode-reader-market-innovation-assessment-overview-innovametrics-zercf/" target="_blank">Barcode Reader Market Innovation Assessment Overview</a></p>

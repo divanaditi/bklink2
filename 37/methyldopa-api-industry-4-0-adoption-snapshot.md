@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyldopa-api-industry-40-adoption-snapshot-horizonshift-insights-hjcxc/" target="_blank">Methyldopa Api Industry 4.0 Adoption Snapshot</a></p>

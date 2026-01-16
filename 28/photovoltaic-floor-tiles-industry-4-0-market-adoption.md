@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-floor-tiles-industry-40-market-adoption-i6zpf/" target="_blank">Photovoltaic Floor Tiles Industry 4.0 Market Adoption</a></p>

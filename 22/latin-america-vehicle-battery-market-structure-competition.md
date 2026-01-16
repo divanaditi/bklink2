@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vehicle-battery-market-structure-competition-y66lf/" target="_blank">Latin America Vehicle Battery Market Structure & Competition</a></p>

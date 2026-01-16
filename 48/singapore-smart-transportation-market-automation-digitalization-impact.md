@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-transportation-market-automation-jy8re/" target="_blank">Singapore Smart Transportation Market Automation Digitalization Impact</a></p>

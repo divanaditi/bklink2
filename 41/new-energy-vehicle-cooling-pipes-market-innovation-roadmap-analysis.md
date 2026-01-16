@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-vehicle-cooling-pipes-market-innovation-h1eqf/" target="_blank">New Energy Vehicle Cooling Pipes Market Innovation Roadmap Analysis</a></p>

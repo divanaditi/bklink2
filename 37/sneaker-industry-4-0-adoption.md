@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sneaker-industry-40-adoption-intelleflashpoint-wozkf/" target="_blank">Sneaker Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bldc-motor-controllers-industry-40-egbyf/" target="_blank">https://www.linkedin.com/pulse/bldc-motor-controllers-industry-40-egbyf/</a></p>

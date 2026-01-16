@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cycling-computer-industry-40-adoption-landscape-chalkboard-data-cztwe/" target="_blank">Cycling Computer Industry 4.0 Adoption Landscape</a></p>

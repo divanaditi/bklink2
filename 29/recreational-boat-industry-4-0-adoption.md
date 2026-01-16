@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recreational-boat-industry-40-adoption-zppyf/" target="_blank">Recreational Boat Industry 4.0 Adoption</a></p>

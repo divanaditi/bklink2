@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-burning-fireplace-industry-40-adoption-tsxzf/" target="_blank">Wood-burning Fireplace Industry 4.0 Adoption</a></p>

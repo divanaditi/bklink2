@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-big-data-analytics-software-market-opportunity-n9umf/" target="_blank">Singapore Big Data Analytics Software Market Opportunity and Risks</a></p>

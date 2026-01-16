@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/art-insurance-professional-industry-40-adoption-outlook-jvxbf/" target="_blank">Art Insurance Professional Industry 4.0 Adoption Outlook</a></p>

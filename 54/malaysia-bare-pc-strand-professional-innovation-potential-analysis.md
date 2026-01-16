@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-bare-pc-strand-professional-innovation-ynqsc/" target="_blank">Malaysia Bare Pc Strand Professional Innovation Potential Analysis</a></p>

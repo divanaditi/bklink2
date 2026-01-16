@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tws-earphone-industry-40-adoption-analysis-market-trends-explorer-bhxkf/" target="_blank">Tws Earphone Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/premium-cotton-industry-40-adoption-snapshot-trendvistapulse-xwrqf/" target="_blank">Premium Cotton Industry 4.0 Adoption Snapshot</a></p>

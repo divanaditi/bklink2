@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-antiseptic-hydroalcoholic-gel-market-is0ve/" target="_blank">Latin America Antiseptic Hydroalcoholic Gel Market Industry Rivalry Landscape</a></p>

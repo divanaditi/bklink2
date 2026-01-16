@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-rental-management-system-market-competitive-positioning-gisge/" target="_blank">Australia Rental Management System Market Competitive Positioning Dynamics</a></p>

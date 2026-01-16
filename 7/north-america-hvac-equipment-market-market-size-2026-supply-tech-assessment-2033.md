@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-hvac-equipment-market-size-2026-supply-pnppf/" target="_blank">North America HVAC Equipment Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

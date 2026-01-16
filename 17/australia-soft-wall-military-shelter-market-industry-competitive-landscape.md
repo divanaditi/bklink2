@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-soft-wall-military-shelter-market-industry-01avf/" target="_blank">Australia Soft Wall Military Shelter Market Industry Competitive Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threaded-nail-market-innovation-long-term-outlook-lp3of/" target="_blank">Threaded Nail Market Innovation Long-Term Outlook</a></p>

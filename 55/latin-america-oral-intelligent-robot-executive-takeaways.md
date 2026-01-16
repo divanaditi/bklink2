@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oral-intelligent-robot-executive-itzlf/" target="_blank">Latin America Oral Intelligent Robot Executive Takeaways</a></p>

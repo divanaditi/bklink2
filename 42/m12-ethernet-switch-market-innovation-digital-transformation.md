@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/m12-ethernet-switch-market-innovation-digital-transformation-1e7vf/" target="_blank">M12 Ethernet Switch Market Innovation Digital Transformation</a></p>

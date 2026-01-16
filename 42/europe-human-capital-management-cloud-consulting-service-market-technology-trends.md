@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-human-capital-management-cloud-consulting-2fibf/" target="_blank">Europe Human Capital Management Cloud Consulting Service Market Technology Trends</a></p>

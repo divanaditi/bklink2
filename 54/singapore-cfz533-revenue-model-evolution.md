@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cfz533-revenue-model-evolution-q4hsf/" target="_blank">Singapore Cfz533 Revenue Model Evolution</a></p>

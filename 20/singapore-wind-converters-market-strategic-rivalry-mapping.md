@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-converters-market-strategic-1dorf/" target="_blank">Singapore Wind converters Market Strategic Rivalry Mapping</a></p>

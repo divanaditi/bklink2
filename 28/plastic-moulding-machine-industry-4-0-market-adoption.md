@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-moulding-machine-industry-40-market-zuo7f/" target="_blank">Plastic Moulding Machine Industry 4.0 Market Adoption</a></p>

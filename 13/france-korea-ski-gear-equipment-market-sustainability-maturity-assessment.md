@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-ski-gear-equipment-market-sustainability-qmgve/" target="_blank">France Korea Ski Gear & Equipment Market Sustainability Maturity Assessment</a></p>

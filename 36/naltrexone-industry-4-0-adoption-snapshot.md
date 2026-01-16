@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naltrexone-industry-40-adoption-snapshot-yz2oe/" target="_blank">Naltrexone Industry 4.0 Adoption Snapshot</a></p>

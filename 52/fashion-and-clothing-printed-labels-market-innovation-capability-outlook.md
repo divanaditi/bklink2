@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fashion-clothing-printed-labels-market-innovation-ojenf/" target="_blank">Fashion And Clothing Printed Labels Market Innovation Capability Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-heat-strengthened-glass-market-industry-4z7qf/" target="_blank">Brazil Heat Strengthened Glass Market Industry Competitive Maturity</a></p>

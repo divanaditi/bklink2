@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polybutylene-terephthalate-pbt-plastic-zkd0f/" target="_blank">Latin America Polybutylene Terephthalate (PBT) Plastic Market Landscape Overview</a></p>

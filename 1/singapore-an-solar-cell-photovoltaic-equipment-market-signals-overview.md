@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solar-cell-photovoltaic-equipment-market-9fspf/" target="_blank">Singapore An Solar Cell (Photovoltaic) Equipment Market Signals Overview</a></p>

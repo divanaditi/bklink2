@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-flexible-cigs-solar-module-market-long-term-3dr1f/" target="_blank">South Korea Flexible Cigs Solar Module Market Long-Term Outlook</a></p>

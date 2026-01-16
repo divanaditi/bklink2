@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-fitness-equipment-weight-loss-market-automation-x3ppe/" target="_blank">Japan Fitness Equipment for Weight Loss Market Automation Competitive Dynamics</a></p>

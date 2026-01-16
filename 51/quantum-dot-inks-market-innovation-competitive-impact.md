@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quantum-dot-inks-market-innovation-competitive-p6qtf/" target="_blank">Quantum Dot Inks Market Innovation Competitive Impact</a></p>

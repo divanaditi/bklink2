@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-cannabis-vaporizers-industry-40-adoption-qysrf/" target="_blank">Medical Cannabis Vaporizers Industry 4.0 Adoption Insights</a></p>

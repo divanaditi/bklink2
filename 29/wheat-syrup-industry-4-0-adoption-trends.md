@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wheat-syrup-industry-40-adoption-trends-quantynz-network-tyycf/" target="_blank">Wheat Syrup Industry 4.0 Adoption Trends</a></p>

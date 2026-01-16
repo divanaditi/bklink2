@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-group-typing-tool-industry-40-adoption-7i9kf/" target="_blank">Blood Group Typing Tool Industry 4.0 Adoption Status</a></p>

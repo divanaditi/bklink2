@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-yacht-charter-service-market-innovation-cost-otzmf/" target="_blank">Electric Yacht Charter Service Market Innovation Cost Dynamics</a></p>

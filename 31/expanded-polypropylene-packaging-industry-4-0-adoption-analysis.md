@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expanded-polypropylene-packaging-industry-40-adoption-tzn5e/" target="_blank">Expanded Polypropylene Packaging Industry 4.0 Adoption Analysis</a></p>

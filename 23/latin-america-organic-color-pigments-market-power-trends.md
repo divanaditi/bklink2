@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-organic-color-pigments-market-power-azjdf/" target="_blank">Latin America Organic Color Pigments Market Power Trends</a></p>

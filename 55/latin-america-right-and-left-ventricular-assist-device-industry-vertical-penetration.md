@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-right-left-ventricular-assist-device-cy5df/" target="_blank">Latin America Right And Left Ventricular Assist Device Industry Vertical Penetration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-panels-industry-40-adoption-ws9ce/" target="_blank">Building Panels Industry 4.0 Adoption Landscape</a></p>

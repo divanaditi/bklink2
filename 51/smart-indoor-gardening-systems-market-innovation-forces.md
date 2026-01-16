@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-indoor-gardening-systems-market-innovation-oahrf/" target="_blank">Smart Indoor Gardening Systems Market Innovation Forces</a></p>

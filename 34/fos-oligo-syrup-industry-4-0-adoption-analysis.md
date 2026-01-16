@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fos-oligo-syrup-industry-40-adoption-analysis-lexerz-group-znpze/" target="_blank">Fos-oligo Syrup Industry 4.0 Adoption Analysis</a></p>

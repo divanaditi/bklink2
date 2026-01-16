@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/class-d-audio-amplifier-ic-industry-40-adoption-snapshot-xjg9e/" target="_blank">Class D Audio Amplifier Ic Industry 4.0 Adoption Snapshot</a></p>

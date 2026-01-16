@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-almagate-market-signals-overview-mindscale-insights-08lkf/" target="_blank">Brazil Almagate Market Signals Overview</a></p>

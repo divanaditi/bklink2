@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvp-market-innovation-technology-roadmap-sparklogic-research-lnf1f/" target="_blank">Pvp Market Innovation Technology Roadmap</a></p>

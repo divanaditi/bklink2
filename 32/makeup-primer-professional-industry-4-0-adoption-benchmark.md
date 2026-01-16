@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/makeup-primer-professional-industry-40-adoption-rv1gf/" target="_blank">Makeup Primer Professional Industry 4.0 Adoption Benchmark</a></p>

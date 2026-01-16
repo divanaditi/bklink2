@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-magnetic-handling-system-market-innovation-fiiaf/" target="_blank">Industrial Magnetic Handling System Market Innovation Drivers</a></p>

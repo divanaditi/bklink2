@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sticky-tape-market-strategic-rivalry-mnkrf/" target="_blank">Latin America Sticky Tape Market Strategic Rivalry Mapping</a></p>

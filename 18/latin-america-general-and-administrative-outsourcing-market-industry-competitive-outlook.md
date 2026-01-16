@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-general-administrative-outsourcing-kzt9e/" target="_blank">Latin America General and Administrative Outsourcing Market Industry Competitive Outlook</a></p>

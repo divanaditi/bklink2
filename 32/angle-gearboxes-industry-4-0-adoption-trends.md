@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/angle-gearboxes-industry-40-adoption-trends-propulse-research-3quxf/" target="_blank">Angle Gearboxes Industry 4.0 Adoption Trends</a></p>

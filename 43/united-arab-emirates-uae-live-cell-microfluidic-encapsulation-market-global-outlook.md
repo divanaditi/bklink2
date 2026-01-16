@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-live-cell-microfluidic-bw7wf/" target="_blank">United Arab Emirates (UAE) Live Cell Microfluidic Encapsulation Market Global Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brake-booster-pressure-sensor-industry-40-market-gskbf/" target="_blank">Brake Booster Pressure Sensor Industry 4.0 Market Adoption</a></p>

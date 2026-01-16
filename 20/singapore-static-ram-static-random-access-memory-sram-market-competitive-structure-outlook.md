@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-static-ram-random-access-memory-sram-market-competitive-fx25f/" target="_blank">Singapore static ram static random access memory sram Market Competitive Structure Outlook</a></p>

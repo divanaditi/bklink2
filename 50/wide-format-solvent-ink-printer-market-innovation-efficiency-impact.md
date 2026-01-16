@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wide-format-solvent-ink-printer-market-innovation-bllte/" target="_blank">Wide Format Solvent Ink Printer Market Innovation Efficiency Impact</a></p>

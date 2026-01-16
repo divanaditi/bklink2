@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/axial-bone-densitometer-industry-40-adoption-insights-hqsbf/" target="_blank">Axial Bone Densitometer Industry 4.0 Adoption Insights</a></p>

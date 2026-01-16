@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/near-infrared-nir-edge-emitting-laser-diode-cjtaf/" target="_blank">Near Infrared (nir) Edge-emitting Laser Diode Industry 4.0 Adoption Outlook</a></p>

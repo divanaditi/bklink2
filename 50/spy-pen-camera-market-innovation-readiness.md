@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spy-pen-camera-market-innovation-readiness-market-wide-strategies-ngwaf/" target="_blank">Spy Pen Camera Market Innovation Readiness</a></p>

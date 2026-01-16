@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-performance-tuning-industry-iodlf/" target="_blank">Automotive Performance Tuning Industry 4.0 Adoption Landscape</a></p>

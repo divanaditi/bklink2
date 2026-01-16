@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polyester-synthetic-paper-market-intelligence-fy3yf/" target="_blank">Latin America Polyester Synthetic Paper Market Intelligence Summary</a></p>

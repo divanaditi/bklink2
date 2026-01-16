@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-lactate-esters-market-innovation-f6xrf/" target="_blank">High Purity Lactate Esters Market Innovation Readiness</a></p>

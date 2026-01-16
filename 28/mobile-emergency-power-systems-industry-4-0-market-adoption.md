@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-emergency-power-systems-industry-40-market-adoption-mavmf/" target="_blank">Mobile Emergency Power Systems Industry 4.0 Market Adoption</a></p>

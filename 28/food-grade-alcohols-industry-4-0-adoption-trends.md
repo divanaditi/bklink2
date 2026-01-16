@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-alcohols-industry-40-adoption-trends-live-updates-2024-zhn0f/" target="_blank">Food Grade Alcohols Industry 4.0 Adoption Trends</a></p>

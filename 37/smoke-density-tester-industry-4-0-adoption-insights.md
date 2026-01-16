@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smoke-density-tester-industry-40-adoption-insights-whltf/" target="_blank">Smoke Density Tester Industry 4.0 Adoption Insights</a></p>

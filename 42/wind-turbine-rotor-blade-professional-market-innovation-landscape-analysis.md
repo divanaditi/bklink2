@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-turbine-rotor-blade-professional-market-innovation-xmfpf/" target="_blank">Wind Turbine Rotor Blade Professional Market Innovation Landscape Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-bread-improver-industry-40-market-adoption-vxw5c/" target="_blank">Liquid Bread Improver Industry 4.0 Market Adoption</a></p>

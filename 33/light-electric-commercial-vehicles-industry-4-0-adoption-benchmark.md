@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-electric-commercial-vehicles-fpxdf/" target="_blank">Light Electric Commercial Vehicles Industry 4.0 Adoption Benchmark</a></p>

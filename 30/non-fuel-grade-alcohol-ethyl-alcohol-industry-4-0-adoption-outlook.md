@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-fuel-grade-alcohol-ethyl-industry-40-adoption-outlook-nbxxf/" target="_blank">Non-fuel Grade Alcohol (ethyl Alcohol) Industry 4.0 Adoption Outlook</a></p>

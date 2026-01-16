@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noise-control-building-materials-industry-40-adoption-0swbf/" target="_blank">Noise Control Building Materials Industry 4.0 Adoption Insights</a></p>

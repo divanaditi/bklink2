@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-caulking-guns-market-strategic-competitive-environment-s9hqf/" target="_blank">Singapore Caulking Guns Market Strategic Competitive Environment</a></p>

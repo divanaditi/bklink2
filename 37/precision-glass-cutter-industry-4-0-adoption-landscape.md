@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-glass-cutter-industry-40-adoption-landscape-jiggf/" target="_blank">Precision Glass Cutter Industry 4.0 Adoption Landscape</a></p>

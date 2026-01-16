@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-bag-drop-abd-industry-40-adoption-outlook-ktybf/" target="_blank">Auto Bag Drop (abd) Industry 4.0 Adoption Outlook</a></p>

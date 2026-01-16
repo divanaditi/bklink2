@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eco-friendly-food-packaging-industry-40-adoption-analysis-almte/" target="_blank">Eco-friendly Food Packaging Industry 4.0 Adoption Analysis</a></p>

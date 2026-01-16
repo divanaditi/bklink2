@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-interior-design-market-innovation-transformation-mg6bf/" target="_blank">Home Interior Design Market Innovation Transformation Outlook</a></p>

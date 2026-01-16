@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-submerged-sewage-pumps-industry-40-adoption-vfgbf/" target="_blank">Marine Submerged Sewage Pumps Industry 4.0 Adoption Landscape</a></p>

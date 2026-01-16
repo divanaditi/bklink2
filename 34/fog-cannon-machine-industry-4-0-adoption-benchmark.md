@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fog-cannon-machine-industry-40-adoption-benchmark-bzdme/" target="_blank">Fog Cannon Machine Industry 4.0 Adoption Benchmark</a></p>

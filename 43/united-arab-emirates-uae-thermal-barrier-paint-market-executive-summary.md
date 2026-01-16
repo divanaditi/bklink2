@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-thermal-barrier-paint-qzrkf/" target="_blank">United Arab Emirates (UAE) Thermal Barrier Paint Market Executive Summary</a></p>

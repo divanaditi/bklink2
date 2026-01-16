@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-advanced-driver-assistance-system-adas-industry-aknqf/" target="_blank">Automotive Advanced Driver Assistance System Adas Industry 4.0 Adoption Benchmark</a></p>

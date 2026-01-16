@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mono-crystal-furnace-market-competitive-vsbwf/" target="_blank">Latin America Mono Crystal Furnace Market Competitive Balance Outlook</a></p>

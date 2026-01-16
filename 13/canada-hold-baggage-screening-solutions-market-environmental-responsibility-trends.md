@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-hold-baggage-screening-solutions-market-environmental-71k3f/" target="_blank">Canada Hold Baggage Screening Solutions Market Environmental Responsibility Trends</a></p>

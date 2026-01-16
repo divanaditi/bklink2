@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-wall-brick-market-green-operations-landscape-fctif/" target="_blank">Spain Wall Brick Market Green Operations Landscape</a></p>

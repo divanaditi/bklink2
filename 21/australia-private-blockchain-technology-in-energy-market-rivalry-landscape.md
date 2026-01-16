@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-private-blockchain-technology-energy-uqcre/" target="_blank">Australia Private Blockchain Technology in Energy Market Rivalry Landscape</a></p>

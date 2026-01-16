@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-machine-vision-systems-market-maturity-bk4hf/" target="_blank">Middle East and Africa Machine Vision Systems Market Maturity Overview</a></p>

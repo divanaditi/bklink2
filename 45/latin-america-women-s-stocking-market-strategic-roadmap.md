@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-womens-stocking-market-strategic-roadmap-elaif/" target="_blank">Latin America Women's Stocking Market Strategic Roadmap</a></p>

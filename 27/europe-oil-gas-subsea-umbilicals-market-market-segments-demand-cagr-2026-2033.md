@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-oil-gas-subsea-umbilicals-market-qt2zf/" target="_blank">Europe Oil & Gas Subsea Umbilicals Market Market Segments, Demand & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-thermoplastic-purging-compound-sjehf/" target="_blank">South Korea Thermoplastic Purging Compound Market Automation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beryllium-compounds-industry-40-market-adoption-v2nnf/" target="_blank">Beryllium Compounds Industry 4.0 Market Adoption</a></p>

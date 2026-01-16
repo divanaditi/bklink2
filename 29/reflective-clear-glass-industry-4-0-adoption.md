@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reflective-clear-glass-industry-40-adoption-insightzen-1-vejaf/" target="_blank">Reflective Clear Glass Industry 4.0 Adoption</a></p>

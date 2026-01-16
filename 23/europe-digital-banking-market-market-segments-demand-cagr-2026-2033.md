@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-banking-market-segments-demand-cagr-vi9zf/" target="_blank">Europe Digital Banking Market Market Segments, Demand & CAGR 2026-2033</a></p>

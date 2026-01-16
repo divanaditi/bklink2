@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-drilling-compressors-industry-oalde/" target="_blank">Portable Drilling Compressors Industry 4.0 Adoption Analysis</a></p>

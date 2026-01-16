@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crawler-crane-export-market-green-operations-landscape-wx3ne/" target="_blank">Europe Crawler Crane Export Market Green Operations Landscape</a></p>

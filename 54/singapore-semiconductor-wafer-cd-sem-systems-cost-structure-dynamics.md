@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-semiconductor-wafer-cd-sem-systems-cost-structure-6srmc/" target="_blank">Singapore Semiconductor Wafer Cd-sem Systems Cost Structure Dynamics</a></p>

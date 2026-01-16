@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/balloon-market-innovation-technology-adoption-expansion-iqhub-sdkjf/" target="_blank">Balloon Market Innovation Technology Adoption</a></p>

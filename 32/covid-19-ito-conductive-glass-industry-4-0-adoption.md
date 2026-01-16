@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-ito-conductive-glass-industry-40-jdqbf/" target="_blank">Covid-19 Ito Conductive Glass Industry 4.0 Adoption</a></p>

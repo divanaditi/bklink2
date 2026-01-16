@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-graphic-add-in-board-market-green-innovation-fz5je/" target="_blank">Germany Graphic Add-in Board Market Green Innovation Landscape</a></p>

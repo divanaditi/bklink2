@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-film-solar-cell-industry-40-market-adoption-r4k1e/" target="_blank">Thin Film Solar Cell Industry 4.0 Market Adoption</a></p>

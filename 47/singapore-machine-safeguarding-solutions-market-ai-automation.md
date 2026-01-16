@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-machine-safeguarding-solutions-t76fe/" target="_blank">Singapore Machine Safeguarding Solutions Market AI & Automation</a></p>

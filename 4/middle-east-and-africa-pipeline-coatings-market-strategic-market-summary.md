@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pipeline-coatings-market-strategic-dmhxf/" target="_blank">Middle East and Africa Pipeline Coatings Market Strategic Market Summary</a></p>

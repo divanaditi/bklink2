@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-5g-core-network-market-green-innovation-landscape-17muf/" target="_blank">Canada 5g Core Network Market Green Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-solar-energy-panels-industry-40-adoption-777pf/" target="_blank">Asia-pacific Solar Energy Panels Industry 4.0 Adoption Landscape</a></p>

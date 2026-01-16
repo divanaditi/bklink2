@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-halal-foundation-market-opportunities-c7pff/" target="_blank">Brazil Halal Foundation Market Opportunities</a></p>

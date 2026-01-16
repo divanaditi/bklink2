@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-transformers-services-revenue-model-evolution-tbh7c/" target="_blank">Singapore Transformers And Services Revenue Model Evolution</a></p>

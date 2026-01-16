@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermoplastic-carbon-fiber-o1ebf/" target="_blank">Latin America Thermoplastic Carbon Fiber Resin Market Industry Competitive Balance</a></p>

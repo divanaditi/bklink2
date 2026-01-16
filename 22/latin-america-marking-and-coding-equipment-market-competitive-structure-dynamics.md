@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-marking-coding-equipment-market-competitive-lbzcf/" target="_blank">Latin America Marking and Coding Equipment Market Competitive Structure Dynamics</a></p>

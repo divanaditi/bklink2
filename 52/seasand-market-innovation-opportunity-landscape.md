@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seasand-market-innovation-opportunity-9a55e/" target="_blank">Seasand Market Innovation Opportunity Landscape</a></p>

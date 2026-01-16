@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/global-recycled-textiles-market-innovation-competitive-2rwof/" target="_blank">Global Recycled Textiles Market Innovation Competitive Impact</a></p>

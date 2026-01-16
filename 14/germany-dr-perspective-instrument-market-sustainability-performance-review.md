@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-dr-perspective-instrument-market-sustainability-9hpce/" target="_blank">Germany Dr Perspective Instrument Market Sustainability Performance Review</a></p>

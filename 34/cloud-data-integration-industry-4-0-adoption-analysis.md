@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-data-integration-industry-40-adoption-analysis-5gwfe/" target="_blank">Cloud Data Integration Industry 4.0 Adoption Analysis</a></p>

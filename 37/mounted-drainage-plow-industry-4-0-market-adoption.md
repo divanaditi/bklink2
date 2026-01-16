@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mounted-drainage-plow-industry-40-market-o7atf/" target="_blank">Mounted Drainage Plow Industry 4.0 Market Adoption</a></p>

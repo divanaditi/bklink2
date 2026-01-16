@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propionic-acid-cas-79-09-4-industry-40-adoption-snapshot-vlv7f/" target="_blank">Propionic Acid (cas 79-09-4) Industry 4.0 Adoption Snapshot</a></p>

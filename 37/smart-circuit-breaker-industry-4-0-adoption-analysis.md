@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-circuit-breaker-industry-40-adoption-analysis-dgvmf/" target="_blank">Smart Circuit Breaker Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mica-pearl-paint-growth-outlook-harmonic-horizon-market-c7m3f/" target="_blank">Brazil Mica Pearl Paint Growth Outlook</a></p>

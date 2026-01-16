@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-manufacturing-market-structure-lymef/" target="_blank">Latin America Manufacturing Market Structure Evolution</a></p>

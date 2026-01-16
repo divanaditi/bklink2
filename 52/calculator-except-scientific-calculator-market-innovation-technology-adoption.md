@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calculator-except-scientific-market-innovation-qxy8e/" target="_blank">Calculator (except Scientific Calculator) Market Innovation Technology Adoption</a></p>

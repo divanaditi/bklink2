@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-continuity-management-service-market-hmule/" target="_blank">Business Continuity Management Service Market Innovation Forces</a></p>

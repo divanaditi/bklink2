@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-hair-care-beauty-market-sustainability-ifn2f/" target="_blank">Japan Hair Care And Hair Beauty Market Sustainability Adoption Trends</a></p>

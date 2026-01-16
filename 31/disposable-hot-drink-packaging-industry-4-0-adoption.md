@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-hot-drink-packaging-industry-40-adoption-e8fie/" target="_blank">Disposable Hot-drink Packaging Industry 4.0 Adoption</a></p>

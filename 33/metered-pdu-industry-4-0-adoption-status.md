@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metered-pdu-industry-40-adoption-status-data-navigators-market-uyokc/" target="_blank">Metered Pdu Industry 4.0 Adoption Status</a></p>

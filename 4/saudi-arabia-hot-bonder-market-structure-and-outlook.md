@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-hot-bonder-market-structure-outlook-cav8f/" target="_blank">Saudi Arabia Hot Bonder Market Structure and Outlook</a></p>

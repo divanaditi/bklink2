@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adenosine-deaminase-deficiency-market-executive-wyzuf/" target="_blank">Brazil Adenosine Deaminase Deficiency Market Executive Industry Perspective</a></p>

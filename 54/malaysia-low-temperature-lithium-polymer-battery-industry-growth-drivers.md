@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-low-temperature-lithium-polymer-battery-industry-0wwbc/" target="_blank">Malaysia Low Temperature Lithium Polymer Battery Industry Growth Drivers</a></p>

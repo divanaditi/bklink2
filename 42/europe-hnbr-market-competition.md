@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hnbr-market-competition-swift-it-solutions-research-hazaf/" target="_blank">Europe Hnbr Market Competition</a></p>

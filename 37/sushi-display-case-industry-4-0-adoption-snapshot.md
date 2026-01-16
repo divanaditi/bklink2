@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sushi-display-case-industry-40-adoption-i8jbf/" target="_blank">Sushi Display Case Industry 4.0 Adoption Snapshot</a></p>

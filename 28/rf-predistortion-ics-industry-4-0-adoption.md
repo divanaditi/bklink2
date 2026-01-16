@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-predistortion-ics-industry-40-adoption-s52pf/" target="_blank">Rf Predistortion Ics Industry 4.0 Adoption</a></p>

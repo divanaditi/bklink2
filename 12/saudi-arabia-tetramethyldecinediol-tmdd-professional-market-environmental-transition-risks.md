@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-tetramethyldecinediol-tmdd-professional-li2xf/" target="_blank">Saudi Arabia Tetramethyldecinediol (tmdd) Professional Market Environmental Transition Risks</a></p>

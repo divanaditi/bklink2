@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-rotary-kiln-market-innovation-adoption-dmsjf/" target="_blank">Industrial Rotary Kiln Market Innovation Adoption Barriers</a></p>

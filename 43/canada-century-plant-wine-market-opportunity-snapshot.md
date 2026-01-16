@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-century-plant-wine-market-opportunity-snapshot-ti4rf/" target="_blank">Canada Century Plant Wine Market Opportunity Snapshot</a></p>

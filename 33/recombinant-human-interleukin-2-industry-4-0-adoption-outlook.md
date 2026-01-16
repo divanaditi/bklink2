@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recombinant-human-interleukin-2-industry-40-adoption-outlook-mjrqf/" target="_blank">Recombinant Human Interleukin-2 Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aluminium-paste-automotive-coatings-collaboration-eickf/" target="_blank">Brazil Aluminium Paste For Automotive Coatings Collaboration Models</a></p>

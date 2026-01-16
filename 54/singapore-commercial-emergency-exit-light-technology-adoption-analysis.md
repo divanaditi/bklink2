@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-emergency-exit-light-technology-mqbcc/" target="_blank">Singapore Commercial Emergency Exit Light Technology Adoption Analysis</a></p>

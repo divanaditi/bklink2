@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-plant-protein-based-food-market-environmental-efficiency-jf8af/" target="_blank">Japan Plant Protein-based Food Market Environmental Efficiency Dynamics</a></p>

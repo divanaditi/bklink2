@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mining-safety-refuge-chamber-technology-adoption-mwwff/" target="_blank">Australia Mining Safety Refuge Chamber Technology Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-marine-measurement-analytical-drjwe/" target="_blank">Singapore Marine Measurement and Analytical Solutions Market AI Technology Adoption</a></p>

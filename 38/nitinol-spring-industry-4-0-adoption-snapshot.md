@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitinol-spring-industry-40-adoption-snapshot-consumer-data-experts-kpwtf/" target="_blank">Nitinol Spring Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/impregnated-kraft-paper-industry-40-adoption-analysis-40wke/" target="_blank">Impregnated Kraft Paper Industry 4.0 Adoption Analysis</a></p>

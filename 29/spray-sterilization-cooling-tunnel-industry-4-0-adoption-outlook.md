@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-sterilization-cooling-tunnel-industry-40-adoption-outlook-bxu2f/" target="_blank">Spray Sterilization Cooling Tunnel Industry 4.0 Adoption Outlook</a></p>

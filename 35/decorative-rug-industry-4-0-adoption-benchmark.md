@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/decorative-rug-industry-40-adoption-benchmark-flbte/" target="_blank">Decorative Rug Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-center-ai-chips-industry-40-adoption-analysis-noiqf/" target="_blank">Data Center Ai Chips Industry 4.0 Adoption Analysis</a></p>

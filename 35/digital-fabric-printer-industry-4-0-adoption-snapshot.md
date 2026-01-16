@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-fabric-printer-industry-40-adoption-snapshot-intelsurvey-dczje/" target="_blank">Digital Fabric Printer Industry 4.0 Adoption Snapshot</a></p>

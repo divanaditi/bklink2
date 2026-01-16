@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-noise-canceling-earplugs-market-f7ekf/" target="_blank">Latin America Industrial Noise Canceling Earplugs Market M&A Activity</a></p>

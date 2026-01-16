@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-optical-sensor-personal-healthcare-qrwmf/" target="_blank">Australia Optical Sensor In Personal Healthcare Market Power Structure</a></p>

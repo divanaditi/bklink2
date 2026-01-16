@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metal-protective-paint-digital-maturity-assessment-9gqtf/" target="_blank">Brazil Metal Protective Paint Digital Maturity Assessment</a></p>

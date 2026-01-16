@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fixed-wing-uavs-market-strategic-industry-e16kf/" target="_blank">South Korea Fixed-Wing UAVs Market Strategic Industry Rivalry</a></p>

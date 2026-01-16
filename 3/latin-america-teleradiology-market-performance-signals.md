@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-teleradiology-market-performance-signals-aybnf/" target="_blank">Latin America Teleradiology Market Performance Signals</a></p>

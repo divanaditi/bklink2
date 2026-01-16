@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-fibre-optic-grade-germanium-rptmf/" target="_blank">North America Fibre Optic Grade Germanium Tetrachloride (gecl?) Market Valuation Trends</a></p>

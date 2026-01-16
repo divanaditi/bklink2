@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wood-flowerpot-strategic-recommendations-iq5hc/" target="_blank">Singapore Wood Flowerpot Strategic Recommendations</a></p>

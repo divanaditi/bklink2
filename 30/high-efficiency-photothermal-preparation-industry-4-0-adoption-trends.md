@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-efficiency-photothermal-preparation-industry-40-adoption-k5sue/" target="_blank">High-efficiency Photothermal Preparation Industry 4.0 Adoption Trends</a></p>

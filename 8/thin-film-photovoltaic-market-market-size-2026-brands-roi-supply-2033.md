@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-film-photovoltaic-market-size-2026-brands-plwqe/" target="_blank">Thin-Film Photovoltaic Market Market Size 2026 | Brands, ROI & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lactic-acid-polymers-industry-40-adoption-landscape-9u27e/" target="_blank">Lactic Acid Polymers Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-packed-gc-columns-market-u1xif/" target="_blank">Middle East and Africa Packed GC Columns Market Insights and Outlook</a></p>

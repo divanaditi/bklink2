@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcb-carbide-cutting-tools-industry-40-adoption-en0if/" target="_blank">Pcb Carbide Cutting Tools Industry 4.0 Adoption Landscape</a></p>

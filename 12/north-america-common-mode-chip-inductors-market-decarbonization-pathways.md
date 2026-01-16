@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-common-mode-chip-inductors-market-umb0f/" target="_blank">North America Common Mode Chip Inductors Market Decarbonization Pathways</a></p>

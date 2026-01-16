@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pan-tilt-zoom-ptz-camera-market-scope-summary-xqnif/" target="_blank">Latin America Pan-tilt-zoom (PTZ) Camera Market Scope and Summary</a></p>

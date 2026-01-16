@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gambling-game-services-i0qve/" target="_blank">Latin America Gambling Game Services Market Competitive Dynamics Snapshot</a></p>

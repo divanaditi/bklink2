@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tension-tester-industry-40-adoption-benchmark-modern-catchy-kqxjc/" target="_blank">Tension Tester Industry 4.0 Adoption Benchmark</a></p>

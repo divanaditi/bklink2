@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microfiber-synthetic-suede-leather-industry-40-adoption-p6yke/" target="_blank">Microfiber Synthetic Suede Leather Industry 4.0 Adoption Landscape</a></p>

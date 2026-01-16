@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/m2m-cellular-wearable-market-innovation-integration-outlook-dt9je/" target="_blank">M2m And Cellular Wearable Market Innovation Integration Outlook</a></p>

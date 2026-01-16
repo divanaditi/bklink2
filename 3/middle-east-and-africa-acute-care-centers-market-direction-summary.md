@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-acute-care-centers-market-direction-ym1hf/" target="_blank">Middle East and Africa Acute Care Centers Market Direction Summary</a></p>

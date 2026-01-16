@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rope-tension-load-cell-industry-40-adoption-analysis-cju8f/" target="_blank">Rope Tension Load Cell Industry 4.0 Adoption Analysis</a></p>

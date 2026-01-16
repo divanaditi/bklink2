@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wireless-access-point-market-ai-risk-nyzre/" target="_blank">South Korea Wireless Access Point Market AI Risk and Governance</a></p>

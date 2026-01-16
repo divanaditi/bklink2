@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-cargo-securement-market-ykpcf/" target="_blank">Middle East and Africa Cargo Securement Market Sustainability Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-outboard-electric-propulsion-yvq3f/" target="_blank">Latin America Outboard Electric Propulsion Motor Market Share Environment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cellular-polyethylene-market-industry-z0zjf/" target="_blank">South Korea Cellular Polyethylene Market Industry Rivalry Landscape</a></p>

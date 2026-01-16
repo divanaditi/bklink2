@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blind-plugging-module-industry-40-adoption-analysis-1ilzf/" target="_blank">Blind Plugging Module Industry 4.0 Adoption Analysis</a></p>

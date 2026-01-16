@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electroporators-market-industry-rivalry-hg9zf/" target="_blank">Brazil Electroporators Market Industry Rivalry Landscape</a></p>

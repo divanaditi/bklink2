@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-asthmacopd-combination-medication-market-resource-teuvf/" target="_blank">South Korea Asthma/copd Combination Medication Market Resource Efficiency Trends</a></p>

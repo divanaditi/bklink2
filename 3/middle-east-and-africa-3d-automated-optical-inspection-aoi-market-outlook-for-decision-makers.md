@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-3d-automated-optical-inspection-aoi-xrt2f/" target="_blank">Middle East and Africa 3D Automated Optical Inspection (AOI) Market Outlook for Decision Makers</a></p>

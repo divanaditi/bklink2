@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-heavy-wall-glass-bottles-industry-40-adoption-cms2e/" target="_blank">Cosmetic Heavy Wall Glass Bottles Industry 4.0 Adoption</a></p>

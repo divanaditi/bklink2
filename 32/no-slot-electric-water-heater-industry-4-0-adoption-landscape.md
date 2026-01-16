@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/no-slot-electric-water-heater-industry-40-adoption-nberf/" target="_blank">No-slot Electric Water Heater Industry 4.0 Adoption Landscape</a></p>

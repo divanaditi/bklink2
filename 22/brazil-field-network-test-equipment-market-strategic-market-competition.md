@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-field-network-test-equipment-market-strategic-ogavf/" target="_blank">Brazil Field Network Test Equipment Market Strategic Market Competition</a></p>

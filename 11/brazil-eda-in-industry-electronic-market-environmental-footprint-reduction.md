@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-eda-industry-electronic-market-environmental-fkxlf/" target="_blank">Brazil Eda In Industry Electronic Market Environmental Footprint Reduction</a></p>

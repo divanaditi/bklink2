@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stone-tile-adhesives-market-3qqif/" target="_blank">Latin America Stone and Tile Adhesives Market Competitive Balance Analysis</a></p>

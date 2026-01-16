@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-artificial-intelligence-construction-market-ogk4f/" target="_blank">Brazil Artificial Intelligence in Construction Market Performance Signals</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kras-tests-market-size-2026-technology-leaders-regions-ky8gf/" target="_blank">Kras Tests Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

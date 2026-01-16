@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ecommerce-crm-software-market-strategic-umutf/" target="_blank">Brazil Ecommerce CRM Software Market Strategic Industry Snapshot</a></p>

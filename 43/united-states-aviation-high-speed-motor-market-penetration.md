@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-aviation-high-speed-motor-market-penetration-vwhcf/" target="_blank">United States Aviation High Speed Motor Market Penetration</a></p>

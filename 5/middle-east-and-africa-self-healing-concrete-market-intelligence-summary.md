@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-self-healing-concrete-uelif/" target="_blank">Middle East and Africa Self-healing Concrete Market Intelligence Summary</a></p>

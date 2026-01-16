@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-transparent-ink-market-environmental-9icqf/" target="_blank">Japan Transparent Ink Market Environmental Footprint Reduction</a></p>

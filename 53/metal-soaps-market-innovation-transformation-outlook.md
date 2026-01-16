@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-soaps-market-innovation-transformation-outlook-l6rwe/" target="_blank">Metal Soaps Market Innovation Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bilirubin-assay-kits-industry-40-adoption-snapshot-hurbf/" target="_blank">Bilirubin Assay Kits Industry 4.0 Adoption Snapshot</a></p>

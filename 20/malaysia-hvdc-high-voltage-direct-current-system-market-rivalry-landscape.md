@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-hvdc-high-voltage-direct-current-system-market-paosf/" target="_blank">Malaysia HVDC (High Voltage Direct Current) System Market Rivalry Landscape</a></p>

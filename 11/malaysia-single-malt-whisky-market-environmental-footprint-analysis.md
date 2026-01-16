@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-single-malt-whisky-market-xkvaf/" target="_blank">Malaysia Single Malt Whisky Market Environmental Footprint Analysis</a></p>

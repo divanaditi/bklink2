@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bcl-2-b-cell-lymphoma-2-inhibitors-market-ai-bvbxf/" target="_blank">Singapore BCL-2 (B-cell lymphoma 2) Inhibitors Market AI Industry Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-marketing-account-intelligence-software-n5pff/" target="_blank">South Korea Marketing Account Intelligence Software Market Structure Insights</a></p>

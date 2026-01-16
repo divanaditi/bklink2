@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pft-systems-industry-40-adoption-landscape-urban-mobility-watch-fcdff/" target="_blank">Pft Systems Industry 4.0 Adoption Landscape</a></p>

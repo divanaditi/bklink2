@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-general-laboratory-equipment-k6hwf/" target="_blank">Saudi Arabia General Laboratory Equipment Market Landscape Summary</a></p>

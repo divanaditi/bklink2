@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-horizontal-multistage-centrifugal-pumps-we0mf/" target="_blank">Korea Horizontal Multistage Centrifugal Pumps Market Innovation Technology Outlook</a></p>

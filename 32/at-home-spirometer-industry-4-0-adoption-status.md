@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/at-home-spirometer-industry-40-adoption-status-nij9f/" target="_blank">At-home Spirometer Industry 4.0 Adoption Status</a></p>

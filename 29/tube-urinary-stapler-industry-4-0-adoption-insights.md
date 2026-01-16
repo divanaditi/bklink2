@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tube-urinary-stapler-industry-40-adoption-insights-urb3f/" target="_blank">Tube Urinary Stapler Industry 4.0 Adoption Insights</a></p>

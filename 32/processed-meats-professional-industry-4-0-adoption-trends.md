@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/processed-meats-professional-industry-40-adoption-trends-qgf8f/" target="_blank">Processed Meats Professional Industry 4.0 Adoption Trends</a></p>

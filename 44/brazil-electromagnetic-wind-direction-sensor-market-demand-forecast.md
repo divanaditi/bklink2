@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electromagnetic-wind-direction-sensor-market-fembf/" target="_blank">Brazil Electromagnetic Wind Direction Sensor Market Demand Forecast</a></p>

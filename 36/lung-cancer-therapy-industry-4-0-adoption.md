@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lung-cancer-therapy-industry-40-adoption-elevana-market-vision-psfmf/" target="_blank">Lung Cancer Therapy Industry 4.0 Adoption</a></p>

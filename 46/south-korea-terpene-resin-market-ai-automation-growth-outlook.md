@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-terpene-resin-market-ai-automation-qmr3f/" target="_blank">South Korea Terpene Resin Market AI & Automation Growth Outlook</a></p>

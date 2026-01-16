@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-water-borne-latex-paints-market-industry-7armf/" target="_blank">Latin America Water-borne Latex Paints Market Industry Market Power</a></p>

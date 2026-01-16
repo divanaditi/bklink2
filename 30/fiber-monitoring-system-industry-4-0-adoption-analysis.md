@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-monitoring-system-industry-40-adoption-analysis-lexert-global-ewkwf/" target="_blank">Fiber Monitoring System Industry 4.0 Adoption Analysis</a></p>

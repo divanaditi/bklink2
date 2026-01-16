@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sigma-delta-analog-to-digital-converters-adc-industry-40-rokcc/" target="_blank">Sigma-delta Analog-to-digital Converters (adc) Industry 4.0 Adoption Outlook</a></p>

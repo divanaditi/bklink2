@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-metering-infrastructure-ami-customized-7evtf/" target="_blank">Advanced Metering Infrastructure (ami) Customized Market Innovation Readiness Assessment</a></p>

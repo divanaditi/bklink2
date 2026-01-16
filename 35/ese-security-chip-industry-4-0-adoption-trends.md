@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ese-security-chip-industry-40-adoption-trends-vjaue/" target="_blank">Ese Security Chip Industry 4.0 Adoption Trends</a></p>

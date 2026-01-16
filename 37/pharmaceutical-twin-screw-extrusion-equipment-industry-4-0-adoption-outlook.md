@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-twin-screw-extrusion-equipment-industry-eig0f/" target="_blank">Pharmaceutical Twin-screw Extrusion Equipment Industry 4.0 Adoption Outlook</a></p>

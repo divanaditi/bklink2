@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tetrabromobisphenol-bis-cas-21850-44-2-industry-c8fle/" target="_blank">Tetrabromobisphenol A Bis Cas 21850-44-2 Industry 4.0 Adoption Status</a></p>

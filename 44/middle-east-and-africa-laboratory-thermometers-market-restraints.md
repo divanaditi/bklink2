@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-laboratory-thermometers-market-s1hif/" target="_blank">Middle East and Africa Laboratory Thermometers Market Restraints</a></p>

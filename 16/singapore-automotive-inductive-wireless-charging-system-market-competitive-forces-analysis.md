@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-inductive-wireless-charging-mtyyf/" target="_blank">Singapore Automotive Inductive Wireless Charging System Market Competitive Forces Analysis</a></p>

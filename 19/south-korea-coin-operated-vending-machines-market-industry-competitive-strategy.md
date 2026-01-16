@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-coin-operated-vending-machines-market-industry-7cnff/" target="_blank">South Korea Coin-Operated Vending Machines Market Industry Competitive Strategy</a></p>

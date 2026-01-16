@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiberglass-industry-40-adoption-status-marketinsights360-eicgf/" target="_blank">Fiberglass Industry 4.0 Adoption Status</a></p>

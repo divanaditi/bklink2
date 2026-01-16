@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-horse-stall-bedding-bias-error-5nbnf/" target="_blank">Brazil Horse Stall Bedding Bias and Error Mitigation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-payment-security-solution-market-industry-utnze/" target="_blank">Latin America Payment Security Solution Market Industry Power Dynamics</a></p>

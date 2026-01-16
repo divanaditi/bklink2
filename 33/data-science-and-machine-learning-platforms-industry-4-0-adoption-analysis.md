@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-science-machine-learning-platforms-industry-40-wwkmf/" target="_blank">Data Science And Machine-learning Platforms Industry 4.0 Adoption Analysis</a></p>

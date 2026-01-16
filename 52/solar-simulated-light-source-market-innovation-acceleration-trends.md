@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-simulated-light-source-market-innovation-acceleration-reple/" target="_blank">Solar Simulated Light Source Market Innovation Acceleration Trends</a></p>

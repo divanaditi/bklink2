@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harmonic-conditioners-industry-40-adoption-snapshot-lexerw-partners-batne/" target="_blank">Harmonic Conditioners Industry 4.0 Adoption Snapshot</a></p>

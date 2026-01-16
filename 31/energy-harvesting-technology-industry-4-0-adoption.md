@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-harvesting-technology-industry-40-llwdf/" target="_blank">Energy Harvesting Technology Industry 4.0 Adoption</a></p>

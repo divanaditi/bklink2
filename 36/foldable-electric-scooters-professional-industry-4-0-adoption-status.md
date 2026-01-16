@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foldable-electric-scooters-professional-industry-n7hgf/" target="_blank">Foldable Electric Scooters Professional Industry 4.0 Adoption Status</a></p>

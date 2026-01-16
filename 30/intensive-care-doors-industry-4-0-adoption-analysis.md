@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intensive-care-doors-industry-40-adoption-analysis-fxaye/" target="_blank">Intensive Care Doors Industry 4.0 Adoption Analysis</a></p>

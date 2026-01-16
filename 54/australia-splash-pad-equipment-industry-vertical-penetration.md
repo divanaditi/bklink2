@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-splash-pad-equipment-industry-vertical-vkzzf/" target="_blank">Australia Splash Pad Equipment Industry Vertical Penetration</a></p>

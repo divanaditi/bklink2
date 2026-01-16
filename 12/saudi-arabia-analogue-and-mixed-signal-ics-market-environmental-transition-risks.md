@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-analogue-mixed-signal-ics-market-environmental-mwzlf/" target="_blank">Saudi Arabia Analogue And Mixed Signal Ics Market Environmental Transition Risks</a></p>

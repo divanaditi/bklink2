@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pedicure-motor-market-opportunity-summary-t712f/" target="_blank">Brazil Pedicure Motor Market Opportunity Summary</a></p>

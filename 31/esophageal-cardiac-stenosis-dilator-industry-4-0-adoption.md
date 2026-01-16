@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/esophageal-cardiac-stenosis-dilator-industry-40-xoesf/" target="_blank">Esophageal Cardiac Stenosis Dilator Industry 4.0 Adoption</a></p>

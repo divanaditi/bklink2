@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/built-in-fully-automatic-coffee-machines-industry-dbwwf/" target="_blank">Built-in Fully Automatic Coffee Machines Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-aquaponics-market-ai-strategy-outlook-lexexa-solutions-fbmke/" target="_blank">Japan Aquaponics Market AI Strategy Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/social-collaboration-software-industry-40-adoption-sdlqf/" target="_blank">Social Collaboration Software Industry 4.0 Adoption Status</a></p>

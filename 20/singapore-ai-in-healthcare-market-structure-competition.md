@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ai-healthcare-market-structure-competition-phpof/" target="_blank">Singapore AI in Healthcare Market Structure & Competition</a></p>

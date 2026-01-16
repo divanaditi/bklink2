@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usy-zeolite-industry-40-adoption-outlook-gridwise-research-1ujhe/" target="_blank">Usy Zeolite Industry 4.0 Adoption Outlook</a></p>

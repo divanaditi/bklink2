@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-x-ray-film-scanner-market-innovation-value-pvudf/" target="_blank">Medical X-ray Film Scanner Market Innovation Value Creation</a></p>

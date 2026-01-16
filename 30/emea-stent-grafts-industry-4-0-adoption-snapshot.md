@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emea-stent-grafts-industry-40-adoption-ye1xf/" target="_blank">Emea Stent Grafts Industry 4.0 Adoption Snapshot</a></p>

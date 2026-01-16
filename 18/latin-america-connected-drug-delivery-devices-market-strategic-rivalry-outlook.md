@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-connected-drug-delivery-devices-market-strategic-plpve/" target="_blank">Latin America Connected Drug Delivery Devices Market Strategic Rivalry Outlook</a></p>

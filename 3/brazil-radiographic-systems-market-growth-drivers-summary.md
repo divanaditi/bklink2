@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-radiographic-systems-market-growth-drivers-summary-5f1uf/" target="_blank">Brazil Radiographic Systems Market Growth Drivers Summary</a></p>

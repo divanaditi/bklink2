@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-5g-edge-computing-gateway-market-innovation-kboqf/" target="_blank">Industrial 5g Edge Computing Gateway Market Innovation Potential</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insoluble-fibres-industry-40-adoption-landscape-lexers-labs-ovqte/" target="_blank">Insoluble Fibres Industry 4.0 Adoption Landscape</a></p>

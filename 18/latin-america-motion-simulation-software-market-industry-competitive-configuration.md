@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-motion-simulation-software-market-industry-yrd5e/" target="_blank">Latin America Motion Simulation Software Market Industry Competitive Configuration</a></p>

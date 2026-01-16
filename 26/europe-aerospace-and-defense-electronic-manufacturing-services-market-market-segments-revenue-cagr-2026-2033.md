@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aerospace-defense-electronic-manufacturing-6vnbe/" target="_blank">Europe Aerospace and Defense Electronic Manufacturing Services Market Market Segments, Revenue & CAGR 2026-2033</a></p>

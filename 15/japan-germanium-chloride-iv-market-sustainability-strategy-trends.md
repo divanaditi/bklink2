@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-germanium-chlorideiv-market-sustainability-i1mzf/" target="_blank">Japan Germanium Chloride(iv) Market Sustainability Strategy Trends</a></p>

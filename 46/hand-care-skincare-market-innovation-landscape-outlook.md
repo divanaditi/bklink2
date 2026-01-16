@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-care-skincare-market-innovation-landscape-fuf6f/" target="_blank">Hand Care (skincare) Market Innovation Landscape Outlook</a></p>

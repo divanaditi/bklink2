@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/companion-wireless-fridge-thermometer-industry-ku4ke/" target="_blank">Companion Wireless Fridge Thermometer Industry 4.0 Adoption Status</a></p>

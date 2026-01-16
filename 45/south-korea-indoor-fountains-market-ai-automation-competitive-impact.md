@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-indoor-fountains-market-ai-automation-rgwlf/" target="_blank">South Korea Indoor Fountains Market AI & Automation Competitive Impact</a></p>

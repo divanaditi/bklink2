@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pure-water-cooling-system-power-electronics-industry-40-cryuf/" target="_blank">Pure Water Cooling System For Power Electronics Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turntable-cartridge-industry-40-adoption-jwdue/" target="_blank">Turntable Cartridge Industry 4.0 Adoption Outlook</a></p>

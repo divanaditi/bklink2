@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-technical-foam-market-automation-landscape-ooste/" target="_blank">South Korea Technical Foam Market Automation Landscape Analysis</a></p>

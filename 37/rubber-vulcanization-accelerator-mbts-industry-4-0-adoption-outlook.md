@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-vulcanization-accelerator-mbts-industry-wxqkf/" target="_blank">Rubber Vulcanization Accelerator Mbts Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-pepper-market-decision-ruxwf/" target="_blank">Europe Industrial Pepper Market Decision Framework</a></p>

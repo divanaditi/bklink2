@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-tester-industry-40-adoption-sbdve/" target="_blank">Handheld Tester Industry 4.0 Adoption Benchmark</a></p>

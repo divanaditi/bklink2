@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumoconiosis-industry-40-adoption-insights-quantynz-network-v8odf/" target="_blank">Pneumoconiosis Industry 4.0 Adoption Insights</a></p>

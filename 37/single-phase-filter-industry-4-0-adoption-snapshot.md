@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-phase-filter-industry-40-adoption-snapshot-novaviewstrategic-pcyuf/" target="_blank">Single Phase Filter Industry 4.0 Adoption Snapshot</a></p>

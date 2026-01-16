@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/end-tidal-co2-module-industry-40-adoption-hze3f/" target="_blank">End-tidal Co2 Module Industry 4.0 Adoption Trends</a></p>

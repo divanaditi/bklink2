@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-coolsculptingzeltiq-market-industry-chijf/" target="_blank">Malaysia CoolSculpting/Zeltiq Market Industry Competitive Maturity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-synchronous-alternating-current-traction-motor-market-ipjvf/" target="_blank">Spain Synchronous Alternating Current Traction Motor Market Sustainability Risk Exposure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-printer-industry-40-market-adoption-quanterf-dynamics-2djlf/" target="_blank">Micro-printer Industry 4.0 Market Adoption</a></p>

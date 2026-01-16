@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spigot-end-cap-industry-40-adoption-w1ive/" target="_blank">Spigot End Cap Industry 4.0 Adoption Status</a></p>

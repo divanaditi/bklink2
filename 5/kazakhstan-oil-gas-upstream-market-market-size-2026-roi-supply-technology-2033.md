@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kazakhstan-oil-gas-upstream-market-size-2026-lgjkf/" target="_blank">Kazakhstan Oil & Gas Upstream Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

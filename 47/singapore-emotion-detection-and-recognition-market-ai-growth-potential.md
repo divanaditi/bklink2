@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-emotion-detection-recognition-market-ai-growth-potential-ahmae/" target="_blank">Singapore Emotion Detection and Recognition Market AI Growth Potential</a></p>

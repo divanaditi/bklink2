@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-satellite-connectivity-market-apcif/" target="_blank">Latin America Healthcare Satellite Connectivity Market Trajectory and Insights</a></p>

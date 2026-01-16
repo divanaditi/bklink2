@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endoscopic-vessel-harvesting-market-size-2026-brands-8fbxf/" target="_blank">Endoscopic Vessel Harvesting Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitamin-ad3-market-size-2026-investment-tech-regions-z1qgf/" target="_blank">Vitamin AD3 Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

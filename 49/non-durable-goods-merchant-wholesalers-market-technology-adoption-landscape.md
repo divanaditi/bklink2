@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-durable-goods-merchant-wholesalers-market-technology-kd88f/" target="_blank">Non-durable Goods Merchant Wholesalers Market Technology Adoption Landscape</a></p>

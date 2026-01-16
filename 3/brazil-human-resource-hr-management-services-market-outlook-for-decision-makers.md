@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-human-resource-hr-management-services-market-outlook-j1ilf/" target="_blank">Brazil Human Resource (HR) Management Services Market Outlook for Decision Makers</a></p>

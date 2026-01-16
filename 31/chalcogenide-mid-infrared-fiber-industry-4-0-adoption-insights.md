@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chalcogenide-mid-infrared-fiber-industry-40-adoption-oru1e/" target="_blank">Chalcogenide Mid-infrared Fiber Industry 4.0 Adoption Insights</a></p>

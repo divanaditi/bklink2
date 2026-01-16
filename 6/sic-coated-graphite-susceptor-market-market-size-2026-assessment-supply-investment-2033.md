@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sic-coated-graphite-susceptor-market-size-bizqf/" target="_blank">Sic Coated Graphite Susceptor Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

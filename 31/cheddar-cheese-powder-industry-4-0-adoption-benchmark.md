@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cheddar-cheese-powder-industry-40-adoption-benchmark-tubje/" target="_blank">Cheddar Cheese Powder Industry 4.0 Adoption Benchmark</a></p>

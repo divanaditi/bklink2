@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-fitting-industry-40-adoption-analysis-optiquest-analytics-sx3be/" target="_blank">Pneumatic Fitting Industry 4.0 Adoption Analysis</a></p>

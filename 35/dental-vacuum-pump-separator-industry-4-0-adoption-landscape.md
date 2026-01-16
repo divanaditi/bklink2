@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-vacuum-pump-separator-industry-40-adoption-jgdhe/" target="_blank">Dental Vacuum Pump Separator Industry 4.0 Adoption Landscape</a></p>

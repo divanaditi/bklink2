@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrastructure-monitoring-professional-market-innovation-tgy8f/" target="_blank">Infrastructure Monitoring Professional Market Innovation Capability Assessment</a></p>

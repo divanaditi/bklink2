@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-autonomous-light-vehicle-market-automation-landscape-x2zqe/" target="_blank">Malaysia Autonomous Light Vehicle Market Automation Landscape Analysis</a></p>

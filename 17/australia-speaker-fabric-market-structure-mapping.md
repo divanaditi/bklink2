@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-speaker-fabric-market-structure-mapping-htpmf/" target="_blank">Australia Speaker Fabric Market Structure Mapping</a></p>

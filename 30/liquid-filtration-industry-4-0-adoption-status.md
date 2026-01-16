@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-filtration-industry-40-adoption-status-lexerp-network-l5mye/" target="_blank">Liquid Filtration Industry 4.0 Adoption Status</a></p>

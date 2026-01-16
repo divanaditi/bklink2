@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-abaca-products-market-growth-drivers-yq9xf/" target="_blank">Middle East and Africa Abaca Products Market Growth Drivers Summary</a></p>

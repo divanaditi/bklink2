@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-products-cleaning-equipment-industry-lm1df/" target="_blank">Healthcare Products Cleaning Equipment Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pump-control-motor-speed-governing-system-inverter-market-dwkhf/" target="_blank">Pump-control-motor Speed Governing System With Inverter Market Innovation Competitive Impact</a></p>

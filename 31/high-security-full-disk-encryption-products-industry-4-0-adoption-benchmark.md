@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-security-full-disk-encryption-products-industry-5spme/" target="_blank">High Security Full Disk Encryption Products Industry 4.0 Adoption Benchmark</a></p>

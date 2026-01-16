@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/used-car-warranty-industry-40-adoption-snapshot-gpoif/" target="_blank">Used Car Warranty Industry 4.0 Adoption Snapshot</a></p>

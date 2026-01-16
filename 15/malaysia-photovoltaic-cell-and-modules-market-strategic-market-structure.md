@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-photovoltaic-cell-modules-market-strategic-otclf/" target="_blank">Malaysia Photovoltaic Cell and Modules Market Strategic Market Structure</a></p>

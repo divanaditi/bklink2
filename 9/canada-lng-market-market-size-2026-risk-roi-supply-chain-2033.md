@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-lng-market-size-2026-risk-roi-supply-chain-v7vye/" target="_blank">Canada LNG Market Market Size 2026 | Risk, ROI & Supply Chain 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stress-testing-solutions-industry-40-adoption-benchmark-af0if/" target="_blank">Stress Testing Solutions Industry 4.0 Adoption Benchmark</a></p>

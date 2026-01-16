@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-temperature-control-alarm-system-market-t0wrf/" target="_blank">Latin America Temperature Control & Alarm System Market Industry Competitive Configuration</a></p>

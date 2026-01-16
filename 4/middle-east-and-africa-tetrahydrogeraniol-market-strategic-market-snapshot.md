@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tetrahydrogeraniol-market-strategic-wjfaf/" target="_blank">Middle East and Africa Tetrahydrogeraniol Market Strategic Market Snapshot</a></p>

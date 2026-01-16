@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-digging-equipment-market-ai-cost-d0pye/" target="_blank">South Korea Digging Equipment Market AI Cost Optimization</a></p>

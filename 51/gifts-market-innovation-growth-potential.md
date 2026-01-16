@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gifts-market-innovation-growth-potential-insightvista-market-z6isf/" target="_blank">Gifts Market Innovation Growth Potential</a></p>

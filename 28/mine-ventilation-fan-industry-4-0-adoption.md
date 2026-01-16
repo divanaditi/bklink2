@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mine-ventilation-fan-industry-40-adoption-ydgif/" target="_blank">Mine Ventilation Fan Industry 4.0 Adoption</a></p>

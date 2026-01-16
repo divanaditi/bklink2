@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-traditional-enterprise-reporting-platforms-shigf/" target="_blank">Singapore Traditional Enterprise Reporting Platforms Market Direction and Outlook</a></p>

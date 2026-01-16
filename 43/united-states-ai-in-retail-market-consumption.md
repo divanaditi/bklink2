@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-ai-retail-market-consumption-me7qf/" target="_blank">United States Ai In Retail Market Consumption</a></p>

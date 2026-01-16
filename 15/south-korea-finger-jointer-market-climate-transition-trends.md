@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-finger-jointer-market-climate-nqz9f/" target="_blank">South Korea Finger Jointer Market Climate Transition Trends</a></p>

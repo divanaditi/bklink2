@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mahogany-industry-40-adoption-landscape-evolvedgecraft-rhgwc/" target="_blank">Mahogany Industry 4.0 Adoption Landscape</a></p>

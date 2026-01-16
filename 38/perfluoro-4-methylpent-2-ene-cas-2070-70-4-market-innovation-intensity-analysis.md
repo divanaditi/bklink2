@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfluoro4-methylpent-2-ene-cas-2070-70-4-market-innovation-gtrkf/" target="_blank">Perfluoro(4-methylpent-2-ene) Cas 2070-70-4 Market Innovation Intensity Analysis</a></p>

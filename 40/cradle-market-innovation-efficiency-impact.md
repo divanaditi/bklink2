@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cradle-market-innovation-efficiency-impact-knowledge-ideas-purof/" target="_blank">Cradle Market Innovation Efficiency Impact</a></p>

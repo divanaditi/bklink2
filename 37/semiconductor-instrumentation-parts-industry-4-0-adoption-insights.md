@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-instrumentation-parts-industry-dqwbf/" target="_blank">Semiconductor Instrumentation Parts Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serial-to-parallel-logic-converter-industry-40-market-o1tpf/" target="_blank">Serial-to-parallel Logic Converter Industry 4.0 Market Adoption</a></p>

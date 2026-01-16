@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/civil-aircraft-catering-hi-lift-industry-40-adoption-fz2qf/" target="_blank">Civil Aircraft Catering Hi Lift Industry 4.0 Adoption</a></p>

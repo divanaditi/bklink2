@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-goods-carriers-vehicle-market-ai-differentiation-2euve/" target="_blank">Malaysia Goods Carriers Vehicle Market AI Differentiation Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-generator-rental-temporary-power-market-nyjxf/" target="_blank">Australia Generator Rental for Temporary Power Market Landscape Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-respiratory-diseases-industry-40-adoption-landscape-j4lzf/" target="_blank">Ai In Respiratory Diseases Industry 4.0 Adoption Landscape</a></p>

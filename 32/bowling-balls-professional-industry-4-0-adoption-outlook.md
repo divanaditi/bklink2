@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bowling-balls-professional-industry-40-adoption-outlook-bcp7f/" target="_blank">Bowling Balls Professional Industry 4.0 Adoption Outlook</a></p>

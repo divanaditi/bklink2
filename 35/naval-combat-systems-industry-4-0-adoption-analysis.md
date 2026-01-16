@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naval-combat-systems-industry-40-adoption-analysis-mukfe/" target="_blank">Naval Combat Systems Industry 4.0 Adoption Analysis</a></p>

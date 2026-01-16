@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-cable-clamp-industry-40-adoption-landscape-quantynz-network-kpnmf/" target="_blank">Nylon Cable Clamp Industry 4.0 Adoption Landscape</a></p>

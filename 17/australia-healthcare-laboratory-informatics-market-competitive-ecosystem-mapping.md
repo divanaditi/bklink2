@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-healthcare-laboratory-informatics-market-c872f/" target="_blank">Australia Healthcare Laboratory Informatics Market Competitive Ecosystem Mapping</a></p>

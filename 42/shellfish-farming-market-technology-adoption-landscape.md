@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shellfish-farming-market-technology-adoption-uniaf/" target="_blank">Shellfish Farming Market Technology Adoption Landscape</a></p>

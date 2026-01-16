@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-power-converter-inverter-market-competitive-5zt0f/" target="_blank">Malaysia Power Converter and Inverter Market Competitive Differentiation</a></p>

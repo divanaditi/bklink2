@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automobile-speakers-industry-40-adoption-lywwf/" target="_blank">Automobile Speakers Industry 4.0 Adoption Status</a></p>

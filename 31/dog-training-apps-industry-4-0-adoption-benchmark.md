@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dog-training-apps-industry-40-adoption-benchmark-lexert-group-k4ede/" target="_blank">Dog Training Apps Industry 4.0 Adoption Benchmark</a></p>

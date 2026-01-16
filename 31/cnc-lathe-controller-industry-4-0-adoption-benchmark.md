@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cnc-lathe-controller-industry-40-adoption-benchmark-lexexp-dynamics-pjuhe/" target="_blank">Cnc Lathe Controller Industry 4.0 Adoption Benchmark</a></p>

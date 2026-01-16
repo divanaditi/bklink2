@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ballistic-analysis-system-industry-upiaf/" target="_blank">Ballistic Analysis System Industry 4.0 Adoption Benchmark</a></p>

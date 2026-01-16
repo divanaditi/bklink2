@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-hydrographic-survey-vessel-less-than-20-meters-9nmyf/" target="_blank">Small Hydrographic Survey Vessel (less Than 20 Meters) Industry 4.0 Adoption</a></p>

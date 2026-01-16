@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-quantum-computing-technologies-market-growth-drivers-yu2yf/" target="_blank">Brazil Quantum Computing Technologies Market Growth Drivers Summary</a></p>

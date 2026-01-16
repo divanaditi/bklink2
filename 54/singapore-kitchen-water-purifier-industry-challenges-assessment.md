@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-kitchen-water-purifier-industry-challenges-ha0sc/" target="_blank">Singapore Kitchen Water Purifier Industry Challenges Assessment</a></p>

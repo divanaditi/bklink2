@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mining-excavators-market-segments-revenue-cagr-ksqaf/" target="_blank">Europe Mining Excavators Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbial-fertilizer-inoculant-type-industry-40-market-beexf/" target="_blank">Microbial Fertilizer (inoculant Type) Industry 4.0 Market Adoption</a></p>

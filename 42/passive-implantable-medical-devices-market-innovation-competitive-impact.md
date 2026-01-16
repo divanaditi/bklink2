@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-implantable-medical-devices-market-innovation-icz7f/" target="_blank">Passive Implantable Medical Devices Market Innovation Competitive Impact</a></p>

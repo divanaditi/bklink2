@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-development-market-automation-efficiency-outlook-csyye/" target="_blank">South Korea IT Development Market Automation Efficiency Outlook</a></p>

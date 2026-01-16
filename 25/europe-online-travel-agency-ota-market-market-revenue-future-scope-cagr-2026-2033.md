@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-online-travel-agency-ota-market-revenue-future-sr2if/" target="_blank">Europe Online Travel Agency (OTA) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

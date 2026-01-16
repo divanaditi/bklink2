@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smart-energy-devices-market-insights-yc9kf/" target="_blank">United Kingdom Smart Energy Devices Market Insights</a></p>

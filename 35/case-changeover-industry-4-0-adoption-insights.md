@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/case-changeover-industry-40-adoption-insights-ethical-market-data-p43ce/" target="_blank">Case Changeover Industry 4.0 Adoption Insights</a></p>

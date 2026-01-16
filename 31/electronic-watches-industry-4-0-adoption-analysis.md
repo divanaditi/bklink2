@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-watches-industry-40-adoption-analysis-5mb1e/" target="_blank">Electronic Watches Industry 4.0 Adoption Analysis</a></p>

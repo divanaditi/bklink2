@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pim-market-size-deepdive-analytics-insights-zyrcf/" target="_blank">France Pim Market Size</a></p>

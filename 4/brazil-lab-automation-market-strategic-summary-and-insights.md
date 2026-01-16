@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lab-automation-market-strategic-zskyf/" target="_blank">Brazil Lab Automation Market Strategic Summary and Insights</a></p>

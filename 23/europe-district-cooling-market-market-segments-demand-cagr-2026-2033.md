@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-district-cooling-market-segments-demand-0ex7f/" target="_blank">Europe District Cooling Market Market Segments, Demand & CAGR 2026-2033</a></p>

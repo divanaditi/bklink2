@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cost-estimating-software-market-segments-j0qqe/" target="_blank">Europe Cost Estimating Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-range-finder-industry-40-adoption-status-ipk4f/" target="_blank">Ultrasonic Range Finder Industry 4.0 Adoption Status</a></p>

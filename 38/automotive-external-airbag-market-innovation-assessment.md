@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-external-airbag-market-innovation-assessment-0ubhf/" target="_blank">Automotive External Airbag Market Innovation Assessment</a></p>

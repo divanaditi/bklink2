@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-strappings-market-innovation-landscape-ckwwf/" target="_blank">Metal Strappings Market Innovation Landscape Analysis</a></p>

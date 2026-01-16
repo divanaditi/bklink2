@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ankylosing-spondylitis-industry-outlook-pqyef/" target="_blank">Singapore Ankylosing Spondylitis Industry Outlook</a></p>

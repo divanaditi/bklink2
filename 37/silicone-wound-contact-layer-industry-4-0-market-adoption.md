@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-wound-contact-layer-industry-40-iqvgf/" target="_blank">Silicone Wound Contact Layer Industry 4.0 Market Adoption</a></p>

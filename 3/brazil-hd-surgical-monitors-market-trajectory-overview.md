@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hd-surgical-monitors-market-trajectory-overview-9pdsf/" target="_blank">Brazil HD Surgical Monitors Market Trajectory Overview</a></p>

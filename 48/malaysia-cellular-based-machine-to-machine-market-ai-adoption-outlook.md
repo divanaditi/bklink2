@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cellular-based-machine-market-ai-adoption-bkpqe/" target="_blank">Malaysia Cellular based Machine to Machine Market AI Adoption Outlook</a></p>

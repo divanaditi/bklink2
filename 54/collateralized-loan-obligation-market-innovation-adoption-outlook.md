@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collateralized-loan-obligation-market-innovation-3zfef/" target="_blank">Collateralized Loan Obligation Market Innovation Adoption Outlook</a></p>

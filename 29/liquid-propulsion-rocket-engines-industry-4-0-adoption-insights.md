@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-propulsion-rocket-engines-industry-40-adoption-ej3mf/" target="_blank">Liquid Propulsion Rocket Engines Industry 4.0 Adoption Insights</a></p>

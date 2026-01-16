@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oral-liquid-bottle-washing-sterilizing-machines-industry-1hnof/" target="_blank">Oral Liquid Bottle Washing And Sterilizing Machines Industry 4.0 Adoption</a></p>

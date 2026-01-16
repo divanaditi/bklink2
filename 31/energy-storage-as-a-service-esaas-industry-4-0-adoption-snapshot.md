@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-service-esaas-industry-hrkzf/" target="_blank">Energy Storage As A Service (esaas) Industry 4.0 Adoption Snapshot</a></p>

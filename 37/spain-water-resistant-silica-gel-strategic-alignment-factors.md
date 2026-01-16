@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-water-resistant-silica-gel-strategic-alignment-wpmef/" target="_blank">Spain Water Resistant Silica Gel Strategic Alignment Factors</a></p>

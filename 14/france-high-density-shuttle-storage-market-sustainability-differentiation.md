@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-high-density-shuttle-storage-market-sustainability-xh0re/" target="_blank">France High Density Shuttle Storage Market Sustainability Differentiation</a></p>

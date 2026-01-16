@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tc-drawing-dies-industry-40-adoption-analysis-global-data-compass-k94wf/" target="_blank">Tc Drawing Dies Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cannabis-trimming-machines-industry-mqgve/" target="_blank">Cannabis Trimming Machines Industry 4.0 Market Adoption</a></p>

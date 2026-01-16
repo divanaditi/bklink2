@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/holmium-chloride-market-innovation-adoption-outlook-mrt7f/" target="_blank">Holmium Chloride Market Innovation Adoption Outlook</a></p>

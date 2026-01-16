@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-portable-amplifier-market-business-models-fe1kf/" target="_blank">France Portable Amplifier Market Business Models</a></p>

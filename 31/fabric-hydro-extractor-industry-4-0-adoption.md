@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fabric-hydro-extractor-industry-40-adoption-lexexm-nexer-group-wur9f/" target="_blank">Fabric Hydro-extractor Industry 4.0 Adoption</a></p>

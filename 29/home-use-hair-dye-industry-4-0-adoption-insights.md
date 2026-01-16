@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-use-hair-dye-industry-40-adoption-lf6tf/" target="_blank">Home Use Hair Dye Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-soa-application-middleware-market-9rjme/" target="_blank">Latin America SOA Application Middleware Market Power Analysis</a></p>

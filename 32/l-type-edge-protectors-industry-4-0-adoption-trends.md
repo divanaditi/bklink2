@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-type-edge-protectors-industry-40-adoption-vvsof/" target="_blank">L Type Edge Protectors Industry 4.0 Adoption Trends</a></p>

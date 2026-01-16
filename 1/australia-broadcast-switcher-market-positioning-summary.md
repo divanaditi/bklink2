@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-broadcast-switcher-market-positioning-orl5f/" target="_blank">Australia Broadcast Switcher Market Positioning Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-welding-wire-tire-bead-industrial-ehdcc/" target="_blank">Singapore Welding Wire Tire Bead Wire And Industrial Wire M&A Activity Analysis</a></p>

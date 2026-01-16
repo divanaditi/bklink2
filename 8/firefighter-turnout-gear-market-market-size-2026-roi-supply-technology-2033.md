@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/firefighter-turnout-gear-market-size-2026-7iaif/" target="_blank">Firefighter Turnout Gear Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

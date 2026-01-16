@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hpv-testing-pap-industry-40-adoption-analysis-optialh-holdings-ckmcf/" target="_blank">Hpv Testing & Pap Testing Industry 4.0 Adoption Analysis</a></p>

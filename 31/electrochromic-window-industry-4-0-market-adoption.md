@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrochromic-window-industry-40-market-adoption-lexexd-systems-eetoe/" target="_blank">Electrochromic Window Industry 4.0 Market Adoption</a></p>

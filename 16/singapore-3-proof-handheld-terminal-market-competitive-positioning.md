@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-3-proof-handheld-terminal-market-competitive-j80qf/" target="_blank">Singapore 3-proof Handheld Terminal Market Competitive Positioning</a></p>

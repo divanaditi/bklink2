@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-integrated-workplace-management-iwms-xcnwf/" target="_blank">Singapore Integrated Workplace Management (IWMS) Systems Market Strategic Industry Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-information-modelling-bim-market-size-2026-roi-investment-t0jif/" target="_blank">Building Information Modelling (BIM) Market Market Size 2026 | ROI, Investment & Regions 2033</a></p>

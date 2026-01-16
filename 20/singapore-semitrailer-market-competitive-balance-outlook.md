@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-semitrailer-market-competitive-balance-outlook-e2kmf/" target="_blank">Singapore Semitrailer Market Competitive Balance Outlook</a></p>

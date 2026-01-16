@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biliary-drainage-catheter-industry-40-adoption-deeptrend-labs-qmnff/" target="_blank">Biliary Drainage Catheter Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-refrigerated-display-cases-market-q7d1f/" target="_blank">Brazil Refrigerated Display Cases Market Growth and Outlook</a></p>

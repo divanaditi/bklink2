@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethylene-vinyl-acetate-eva-medical-application-industry-z5luc/" target="_blank">Ethylene Vinyl Acetate (eva) For Medical Application Industry 4.0 Adoption Benchmark</a></p>

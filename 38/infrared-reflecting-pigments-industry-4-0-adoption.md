@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-reflecting-pigments-industry-40-adoption-vhedf/" target="_blank">Infrared Reflecting Pigments Industry 4.0 Adoption</a></p>

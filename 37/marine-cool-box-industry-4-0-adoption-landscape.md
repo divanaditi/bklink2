@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-cool-box-industry-40-adoption-landscape-dlhkc/" target="_blank">Marine Cool Box Industry 4.0 Adoption Landscape</a></p>

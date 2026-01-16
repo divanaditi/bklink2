@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-temporary-total-artificial-heart-tah-market-segments-ipqyf/" target="_blank">Europe Temporary Total Artificial Heart (TAH) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

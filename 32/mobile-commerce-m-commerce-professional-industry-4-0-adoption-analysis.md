@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-commercem-commerce-professional-industry-40-adoption-dstsf/" target="_blank">Mobile Commerce(m-commerce) Professional Industry 4.0 Adoption Analysis</a></p>

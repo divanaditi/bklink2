@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ocr-software-market-industry-competitive-sqwce/" target="_blank">Latin America OCR Software Market Industry Competitive Intensity</a></p>

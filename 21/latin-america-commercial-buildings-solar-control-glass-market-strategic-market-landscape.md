@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-buildings-solar-control-apmwe/" target="_blank">Latin America Commercial Buildings Solar Control Glass Market Strategic Market Landscape</a></p>

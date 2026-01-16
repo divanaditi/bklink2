@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-business-catastrophe-insurance-market-snapshot-kqbof/" target="_blank">Brazil Business Catastrophe Insurance Market Snapshot and Highlights</a></p>

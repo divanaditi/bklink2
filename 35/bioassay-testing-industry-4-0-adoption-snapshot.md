@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bioassay-testing-industry-40-adoption-snapshot-competitive-markets-rqqvf/" target="_blank">Bioassay Testing Industry 4.0 Adoption Snapshot</a></p>

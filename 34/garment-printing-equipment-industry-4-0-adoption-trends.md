@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garment-printing-equipment-industry-40-adoption-trends-0mmye/" target="_blank">Garment Printing Equipment Industry 4.0 Adoption Trends</a></p>

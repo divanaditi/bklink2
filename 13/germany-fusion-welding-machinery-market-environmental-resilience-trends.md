@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fusion-welding-machinery-market-environmental-oefoe/" target="_blank">Germany Fusion Welding Machinery Market Environmental Resilience Trends</a></p>

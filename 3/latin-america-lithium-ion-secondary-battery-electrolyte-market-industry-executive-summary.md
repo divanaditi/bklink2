@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lithium-ion-secondary-battery-electrolyte-iduvf/" target="_blank">Latin America Lithium Ion Secondary Battery Electrolyte Market Industry Executive Summary</a></p>

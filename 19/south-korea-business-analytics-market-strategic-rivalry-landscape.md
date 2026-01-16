@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-business-analytics-market-strategic-rivalry-ajtyf/" target="_blank">South Korea Business Analytics Market Strategic Rivalry Landscape</a></p>

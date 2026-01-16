@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bathroom-toilet-assist-device-industry-q6bcf/" target="_blank">Bathroom & Toilet Assist Device Industry 4.0 Adoption Trends</a></p>

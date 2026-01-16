@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mirror-effect-pigment-industry-40-adoption-rixhf/" target="_blank">Mirror And Effect Pigment Industry 4.0 Adoption Snapshot</a></p>

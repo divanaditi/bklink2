@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-aluminum-plate-sheet-market-dynamics-rqaff/" target="_blank">Latin America Aluminum Plate & Sheet Market Dynamics Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-cloud-management-market-innovation-capability-plp4f/" target="_blank">Multi-cloud Management Market Innovation Capability Assessment</a></p>

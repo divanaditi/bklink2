@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ct-system-industry-40-adoption-trends-bridge-market-esplf/" target="_blank">Ct System Industry 4.0 Adoption Trends</a></p>

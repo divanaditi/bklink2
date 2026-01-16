@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plumb-plumbing-pipe-industry-40-adoption-landscape-brands-burst-vtdgf/" target="_blank">Plumb- Plumbing Pipe Industry 4.0 Adoption Landscape</a></p>

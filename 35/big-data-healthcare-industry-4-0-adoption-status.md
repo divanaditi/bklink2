@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/big-data-healthcare-industry-40-adoption-status-commerce-metrics-cnlqf/" target="_blank">Big Data Healthcare Industry 4.0 Adoption Status</a></p>

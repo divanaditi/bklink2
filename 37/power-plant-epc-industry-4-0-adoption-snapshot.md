@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-plant-epc-industry-40-adoption-snapshot-horizonshift-insights-czsdf/" target="_blank">Power Plant Epc Industry 4.0 Adoption Snapshot</a></p>

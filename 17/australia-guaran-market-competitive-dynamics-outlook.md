@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-guaran-market-competitive-dynamics-uynsf/" target="_blank">Australia Guaran Market Competitive Dynamics Outlook</a></p>

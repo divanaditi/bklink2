@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-data-center-backup-recovery-qcvze/" target="_blank">Latin America Data Center Backup and Recovery Software Market Competitive Structure Outlook</a></p>

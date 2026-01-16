@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disaster-recovery-service-industry-40-adoption-le9yf/" target="_blank">Disaster Recovery As A Service Industry 4.0 Adoption Analysis</a></p>

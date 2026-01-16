@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-conference-camera-market-industry-competition-84jpf/" target="_blank">South Korea Conference Camera Market Industry Competition Snapshot</a></p>

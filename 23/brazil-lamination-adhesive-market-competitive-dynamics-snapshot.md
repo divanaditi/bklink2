@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lamination-adhesive-market-competitive-dynamics-urvsf/" target="_blank">Brazil Lamination Adhesive Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-outdoor-cords-market-strategic-industry-snapshot-ilomf/" target="_blank">Australia Outdoor Cords Market Strategic Industry Snapshot</a></p>

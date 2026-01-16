@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thin-film-encapsulation-market-environmental-drvrf/" target="_blank">Brazil Thin-film Encapsulation Market Environmental Footprint Analysis</a></p>

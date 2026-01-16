@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-business-intelligence-ditff/" target="_blank">Latin America Healthcare Business Intelligence Market Strategic Market Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/static-reactive-energy-compensator-industry-40-adoption-wixbf/" target="_blank">Static Reactive Energy Compensator Industry 4.0 Adoption Analysis</a></p>

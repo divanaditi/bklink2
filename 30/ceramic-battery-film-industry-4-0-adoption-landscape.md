@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-battery-film-industry-40-adoption-landscape-oyvoe/" target="_blank">Ceramic Battery Film Industry 4.0 Adoption Landscape</a></p>

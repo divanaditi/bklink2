@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-business-intelligence-software-trh7e/" target="_blank">Latin America Business Intelligence Software Market Competitive Positioning</a></p>

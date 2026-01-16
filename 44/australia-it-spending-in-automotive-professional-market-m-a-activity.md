@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-spending-automotive-professional-t2sef/" target="_blank">Australia It Spending In Automotive Professional Market M&A Activity</a></p>

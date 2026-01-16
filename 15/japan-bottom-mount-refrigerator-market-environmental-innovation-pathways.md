@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-bottom-mount-refrigerator-market-environmental-fkcgf/" target="_blank">Japan Bottom-mount Refrigerator Market Environmental Innovation Pathways</a></p>

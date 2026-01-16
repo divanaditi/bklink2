@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-retail-pos-system-market-momentum-summary-9euwf/" target="_blank">Brazil Retail POS System Market Momentum Summary</a></p>

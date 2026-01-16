@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-edge-gateway-industry-40-adoption-0miof/" target="_blank">Intelligent Edge Gateway Industry 4.0 Adoption Landscape</a></p>

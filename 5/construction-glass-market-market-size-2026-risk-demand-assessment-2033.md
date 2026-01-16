@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-glass-market-size-2026-risk-demand-9yuqf/" target="_blank">Construction Glass Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/basset-clarinet-professional-industry-40-adoption-snapshot-scgve/" target="_blank">Basset Clarinet Professional Industry 4.0 Adoption Snapshot</a></p>

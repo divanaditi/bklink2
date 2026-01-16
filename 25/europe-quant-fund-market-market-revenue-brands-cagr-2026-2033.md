@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-quant-fund-market-revenue-brands-cagr-ebqff/" target="_blank">Europe Quant Fund Market Market Revenue, Brands & CAGR 2026-2033</a></p>

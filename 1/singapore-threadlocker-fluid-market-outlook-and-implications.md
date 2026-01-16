@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-threadlocker-fluid-market-outlook-implications-yh0af/" target="_blank">Singapore Threadlocker Fluid Market Outlook and Implications</a></p>

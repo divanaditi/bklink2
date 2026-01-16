@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-online-personal-training-software-market-yr8yf/" target="_blank">Japan Online Personal Training Software Market Risk Assessment</a></p>

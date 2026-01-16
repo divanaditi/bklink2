@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-organic-field-effect-transistor-c22hf/" target="_blank">Latin America Organic Field-effect Transistor (OFET) Market Structure and Outlook</a></p>

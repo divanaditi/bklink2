@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-powpered-aircraft-market-innovation-33vpe/" target="_blank">Hydrogen-powpered Aircraft Market Innovation Readiness</a></p>

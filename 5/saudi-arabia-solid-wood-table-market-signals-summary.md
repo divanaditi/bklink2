@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-solid-wood-table-market-signals-pwrxf/" target="_blank">Saudi Arabia Solid Wood Table Market Signals Summary</a></p>

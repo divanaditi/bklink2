@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-photoacoustic-imaging-industry-40-adoption-w62cf/" target="_blank">Non-invasive Photoacoustic Imaging Industry 4.0 Adoption Benchmark</a></p>

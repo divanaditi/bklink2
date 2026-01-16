@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-brackets-industry-40-adoption-analysis-n1jsf/" target="_blank">Dental Brackets Industry 4.0 Adoption Analysis</a></p>

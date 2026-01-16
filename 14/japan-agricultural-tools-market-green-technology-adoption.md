@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-agricultural-tools-market-green-technology-adoption-xxbyf/" target="_blank">Japan Agricultural Tools Market Green Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-turn-based-card-game-market-revenue-pdjof/" target="_blank">Europe Turn-based Card Game Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

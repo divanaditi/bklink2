@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-variable-gain-amplifier-industry-40-adoption-a4l0e/" target="_blank">Digital Variable Gain Amplifier Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-rolled-sheet-industry-40-adoption-status-percepta-labs-17unc/" target="_blank">Hot-rolled Sheet Industry 4.0 Adoption Status</a></p>

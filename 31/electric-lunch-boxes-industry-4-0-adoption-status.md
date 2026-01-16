@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-lunch-boxes-industry-40-adoption-status-growths-genius-mbn6e/" target="_blank">Electric Lunch Boxes Industry 4.0 Adoption Status</a></p>

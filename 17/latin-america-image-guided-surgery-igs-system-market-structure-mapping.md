@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-image-guided-surgery-igs-system-market-y7bke/" target="_blank">Latin America Image guided Surgery IGS System Market Structure Mapping</a></p>

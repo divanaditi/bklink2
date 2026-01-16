@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industry-scenario-40-adoption-insights-sphere-market-solution-qbv3f/" target="_blank">Industry Scenario Of Industry 4.0 Adoption Insights</a></p>

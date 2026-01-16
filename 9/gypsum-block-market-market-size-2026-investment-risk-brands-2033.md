@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gypsum-block-market-size-2026-investment-risk-brands-ub5ue/" target="_blank">Gypsum Block Market Market Size 2026 | Investment, Risk & Brands 2033</a></p>

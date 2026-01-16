@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vegetable-waste-product-market-competitive-xw6af/" target="_blank">Singapore Vegetable Waste Product Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/argon-plasma-high-frequency-electrosurgical-unit-industry-b2isf/" target="_blank">Argon Plasma High Frequency Electrosurgical Unit Industry 4.0 Market Adoption</a></p>

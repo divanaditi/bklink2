@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-home-therapeutic-equipments-market-green-opejf/" target="_blank">Japan Home Therapeutic Equipments Market Green Value Chain Trends</a></p>

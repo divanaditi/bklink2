@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-lift-system-industry-40-market-adoption-wpzye/" target="_blank">High Lift System Industry 4.0 Market Adoption</a></p>

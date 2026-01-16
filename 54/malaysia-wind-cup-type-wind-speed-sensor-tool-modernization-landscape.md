@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wind-cup-type-speed-sensor-tool-modernization-1smhc/" target="_blank">Malaysia Wind Cup Type Wind Speed Sensor Tool Modernization Landscape</a></p>

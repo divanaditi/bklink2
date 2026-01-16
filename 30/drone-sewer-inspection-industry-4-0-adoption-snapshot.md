@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drone-sewer-inspection-industry-40-adoption-snapshot-dbrif/" target="_blank">Drone Sewer Inspection Industry 4.0 Adoption Snapshot</a></p>

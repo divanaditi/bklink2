@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-automatic-coffee-roasting-machine-6c10f/" target="_blank">Latin America Commercial Automatic Coffee Roasting Machine Market M&A Activity</a></p>

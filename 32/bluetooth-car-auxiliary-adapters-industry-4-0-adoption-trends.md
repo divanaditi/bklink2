@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-car-auxiliary-adapters-industry-40-adoption-pf8if/" target="_blank">Bluetooth Car Auxiliary Adapters Industry 4.0 Adoption Trends</a></p>

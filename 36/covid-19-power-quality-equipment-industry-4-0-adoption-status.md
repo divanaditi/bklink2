@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-power-quality-equipment-industry-32yhe/" target="_blank">Covid-19 Power Quality Equipment Industry 4.0 Adoption Status</a></p>

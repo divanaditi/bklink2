@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-milk-coolers-industry-40-adoption-snapshot-cbxzf/" target="_blank">Stainless Steel Milk Coolers Industry 4.0 Adoption Snapshot</a></p>

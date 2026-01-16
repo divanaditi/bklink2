@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-digital-storage-device-market-automation-adoption-3egee/" target="_blank">South Korea Digital storage device Market Automation Adoption Outlook</a></p>

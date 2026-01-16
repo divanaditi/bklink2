@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-glass-building-curtain-wall-market-demand-future-nm04f/" target="_blank">Europe Glass Building Curtain Wall Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

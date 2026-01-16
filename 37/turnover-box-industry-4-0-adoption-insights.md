@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turnover-box-industry-40-adoption-insights-optientx-holdings-mubjf/" target="_blank">Turnover Box Industry 4.0 Adoption Insights</a></p>

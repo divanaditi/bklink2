@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scada-power-industry-40-adoption-trends-growthtrack-insights-p0tvf/" target="_blank">Scada In Power Industry 4.0 Adoption Trends</a></p>

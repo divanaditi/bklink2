@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oil-gas-instrumentation-market-industry-fg1cf/" target="_blank">Latin America Oil and Gas Instrumentation Market Industry Leadership Dynamics</a></p>

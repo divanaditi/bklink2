@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-wireless-socket-market-industry-otn1f/" target="_blank">Australia Wireless Socket Market Industry Structure Trends</a></p>

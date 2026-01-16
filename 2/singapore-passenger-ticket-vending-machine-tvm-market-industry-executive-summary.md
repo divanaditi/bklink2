@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passenger-ticket-vending-machine-zy02f/" target="_blank">Singapore Passenger Ticket Vending Machine (TVM) Market Industry Executive Summary</a></p>

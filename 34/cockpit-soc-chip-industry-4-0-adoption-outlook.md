@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cockpit-soc-chip-industry-40-adoption-outlook-lexexg-group-bn3ue/" target="_blank">Cockpit Soc Chip Industry 4.0 Adoption Outlook</a></p>

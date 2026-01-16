@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-rotor-market-climate-transition-analysis-data-insightx-360-12slf/" target="_blank">Italy Rotor Market Climate Transition Analysis</a></p>

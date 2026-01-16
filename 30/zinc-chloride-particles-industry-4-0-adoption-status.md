@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-chloride-particles-industry-40-adoption-dlzjf/" target="_blank">Zinc Chloride Particles Industry 4.0 Adoption Status</a></p>

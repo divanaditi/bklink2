@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/filling-coatings-industry-40-adoption-landscape-lexers-global-ydf7f/" target="_blank">Filling Coatings Industry 4.0 Adoption Landscape</a></p>

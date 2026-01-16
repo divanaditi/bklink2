@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/overhead-power-free-conveyor-industry-40-adoption-27wkf/" target="_blank">Overhead Power And Free Conveyor Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cobalt-based-amorphous-alloy-market-size-2026-leaders-demand-e6pne/" target="_blank">Cobalt Based Amorphous Alloy Market Market Size 2026 | Leaders, Demand & ROI 2033</a></p>

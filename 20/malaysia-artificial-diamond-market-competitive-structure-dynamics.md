@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-artificial-diamond-market-competitive-structure-deuwf/" target="_blank">Malaysia Artificial Diamond Market Competitive Structure Dynamics</a></p>

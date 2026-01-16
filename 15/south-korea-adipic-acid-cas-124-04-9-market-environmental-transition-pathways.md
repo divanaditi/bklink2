@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-adipic-acid-cas-124-04-9-market-environmental-yorcf/" target="_blank">South Korea Adipic Acid Cas 124-04-9 Market Environmental Transition Pathways</a></p>

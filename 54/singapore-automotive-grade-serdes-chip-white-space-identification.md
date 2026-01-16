@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-grade-serdes-chip-white-space-jgisc/" target="_blank">Singapore Automotive Grade Serdes Chip White-Space Identification</a></p>

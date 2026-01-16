@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corner-edge-bonding-material-industry-40-market-adoption-ndq4f/" target="_blank">Corner & Edge Bonding Material Industry 4.0 Market Adoption</a></p>

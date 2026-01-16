@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lab-benches-market-trends-summary-5cqqf/" target="_blank">Latin America Lab Benches Market Trends Summary</a></p>

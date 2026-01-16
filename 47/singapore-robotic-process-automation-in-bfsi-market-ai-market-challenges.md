@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-robotic-process-automation-bfsi-market-ai-challenges-pl4ze/" target="_blank">Singapore Robotic Process Automation in BFSI Market AI Market Challenges</a></p>

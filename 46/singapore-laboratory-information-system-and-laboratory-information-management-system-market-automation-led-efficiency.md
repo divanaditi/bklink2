@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-laboratory-information-system-management-fwbpe/" target="_blank">Singapore Laboratory Information System and Laboratory Information Management System Market Automation-Led Efficiency</a></p>

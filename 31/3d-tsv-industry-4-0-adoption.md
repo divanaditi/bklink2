@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-tsv-industry-40-adoption-lexexa-solutions-i1tne/" target="_blank">3d Tsv Industry 4.0 Adoption</a></p>

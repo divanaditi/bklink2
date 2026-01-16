@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ic-substrates-automotive-ics-industry-40-adoption-snapshot-geqjf/" target="_blank">Ic Substrates For Automotive Ics Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-thermal-transfer-printing-foil-market-qa9vf/" target="_blank">South Korea Thermal Transfer Printing Foil Market Strategic Rivalry Landscape</a></p>

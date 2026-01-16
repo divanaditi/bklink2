@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coolers-wind-turbines-industry-40-adoption-benchmark-lzige/" target="_blank">Coolers For Wind Turbines Industry 4.0 Adoption Benchmark</a></p>

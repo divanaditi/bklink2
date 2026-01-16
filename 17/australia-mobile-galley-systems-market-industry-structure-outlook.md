@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mobile-galley-systems-market-industry-structure-vwjff/" target="_blank">Australia Mobile Galley Systems Market Industry Structure Outlook</a></p>

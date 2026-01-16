@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-smart-connected-wallets-market-outlook-ydevf/" target="_blank">Saudi Arabia Smart-connected Wallets Market Outlook and Implications</a></p>

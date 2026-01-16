@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/go-cultivation-market-innovation-value-creation-y6gre/" target="_blank">Go Cultivation Market Innovation Value Creation</a></p>

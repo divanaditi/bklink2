@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tools-market-innovation-strategic-outlook-axexa-lexiq-solutions-fgaof/" target="_blank">Tools Market Innovation Strategic Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-coffee-machine-industry-40-adoption-outlook-5feae/" target="_blank">Commercial Coffee Machine Industry 4.0 Adoption Outlook</a></p>

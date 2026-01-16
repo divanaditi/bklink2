@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pressure-ulcer-detection-device-market-competitive-wlvfe/" target="_blank">Latin America Pressure Ulcer Detection Device Market Competitive Positioning Review</a></p>

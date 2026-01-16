@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-monoculars-market-competitive-framework-overview-3ufif/" target="_blank">Singapore Monoculars Market Competitive Framework Overview</a></p>

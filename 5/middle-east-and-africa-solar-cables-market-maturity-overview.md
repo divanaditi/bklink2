@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-solar-cables-market-maturity-etljf/" target="_blank">Middle East and Africa Solar Cables Market Maturity Overview</a></p>

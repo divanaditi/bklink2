@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-netgear-ac1900-nighthawk-smart-wifi-router-market-9yvwf/" target="_blank">Japan Netgear Ac1900 Nighthawk Smart Wifi Router Market Environmental Cost Pressures</a></p>

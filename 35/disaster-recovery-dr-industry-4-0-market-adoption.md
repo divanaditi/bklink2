@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disaster-recovery-dr-industry-40-market-adoption-rlage/" target="_blank">Disaster Recovery (dr) Industry 4.0 Market Adoption</a></p>

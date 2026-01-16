@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hair-color-professional-salons-market-esg-impact-d7h7e/" target="_blank">France Hair Color For Professional Salons Market ESG Impact Overview</a></p>

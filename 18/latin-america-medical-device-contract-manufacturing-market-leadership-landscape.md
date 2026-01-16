@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-device-contract-manufacturing-svuke/" target="_blank">Latin America Medical Device Contract Manufacturing Market Leadership Landscape</a></p>

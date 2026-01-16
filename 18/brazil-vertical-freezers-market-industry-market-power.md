@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vertical-freezers-market-industry-power-lexiqk-lexal-global-hvike/" target="_blank">Brazil Vertical Freezers Market Industry Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flow-altitude-control-valves-industry-40-adoption-u7mcf/" target="_blank">Flow Altitude Control Valves Industry 4.0 Adoption Benchmark</a></p>

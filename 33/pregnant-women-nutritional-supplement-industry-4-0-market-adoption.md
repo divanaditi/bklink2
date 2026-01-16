@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pregnant-women-nutritional-supplement-industry-40-market-a81bf/" target="_blank">Pregnant Women Nutritional Supplement Industry 4.0 Market Adoption</a></p>

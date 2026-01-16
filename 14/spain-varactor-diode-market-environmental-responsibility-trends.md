@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-varactor-diode-market-environmental-responsibility-2k3df/" target="_blank">Spain Varactor Diode Market Environmental Responsibility Trends</a></p>

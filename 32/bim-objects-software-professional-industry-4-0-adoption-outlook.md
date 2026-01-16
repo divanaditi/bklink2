@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bim-objects-software-professional-industry-loz8f/" target="_blank">Bim Objects Software Professional Industry 4.0 Adoption Outlook</a></p>

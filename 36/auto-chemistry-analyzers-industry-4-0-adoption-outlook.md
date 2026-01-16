@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-chemistry-analyzers-industry-40-adoption-outlook-prhsf/" target="_blank">Auto Chemistry Analyzers Industry 4.0 Adoption Outlook</a></p>

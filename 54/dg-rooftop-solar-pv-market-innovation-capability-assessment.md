@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dg-rooftop-solar-pv-market-innovation-wznhf/" target="_blank">Dg Rooftop Solar Pv Market Innovation Capability Assessment</a></p>

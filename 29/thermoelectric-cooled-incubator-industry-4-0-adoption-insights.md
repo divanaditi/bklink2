@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermoelectric-cooled-incubator-industry-40-adoption-6svuf/" target="_blank">Thermoelectric Cooled Incubator Industry 4.0 Adoption Insights</a></p>

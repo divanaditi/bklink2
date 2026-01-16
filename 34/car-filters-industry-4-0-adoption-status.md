@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-filters-industry-40-adoption-status-lexerp-network-nfw7e/" target="_blank">Car Filters Industry 4.0 Adoption Status</a></p>

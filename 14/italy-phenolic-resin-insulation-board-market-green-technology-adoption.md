@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-phenolic-resin-insulation-board-market-green-zbqie/" target="_blank">Italy Phenolic Resin Insulation Board Market Green Technology Adoption</a></p>

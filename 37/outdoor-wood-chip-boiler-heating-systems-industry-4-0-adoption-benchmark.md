@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-wood-chip-boiler-heating-systems-industry-9yzmf/" target="_blank">Outdoor Wood Chip Boiler Heating Systems Industry 4.0 Adoption Benchmark</a></p>

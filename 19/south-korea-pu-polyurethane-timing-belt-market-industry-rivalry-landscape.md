@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pu-polyurethane-timing-belt-market-industry-9icvf/" target="_blank">South Korea PU (Polyurethane) Timing Belt Market Industry Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-dimensional-membrane-switch-industry-ym1je/" target="_blank">Three-dimensional Membrane Switch Industry 4.0 Adoption Benchmark</a></p>

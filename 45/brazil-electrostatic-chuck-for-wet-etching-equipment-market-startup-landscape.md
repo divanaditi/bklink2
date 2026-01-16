@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electrostatic-chuck-wet-etching-equipment-market-xslsf/" target="_blank">Brazil Electrostatic Chuck For Wet Etching Equipment Market Startup Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polyether-polyols-foams-market-competitive-pcwnf/" target="_blank">Australia Polyether Polyols for Foams Market Competitive Dynamics Snapshot</a></p>

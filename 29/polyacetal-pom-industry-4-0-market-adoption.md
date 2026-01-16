@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyacetal-pom-industry-40-market-adoption-ahyxf/" target="_blank">Polyacetal (pom) Industry 4.0 Market Adoption</a></p>

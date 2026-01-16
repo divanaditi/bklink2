@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1097-cagr-online-food-delivery-market-innovation-transformation-lsqke/" target="_blank">10.97% Cagr, Online Food Delivery Market Innovation Transformation</a></p>

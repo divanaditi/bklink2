@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-shoe-dryer-industry-forecast-digipulse-research-uxo8c/" target="_blank">Singapore Electric Shoe Dryer Industry Forecast</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-evaporation-equipment-industry-40-adoption-k3xpf/" target="_blank">Thermal Evaporation Equipment Industry 4.0 Adoption Trends</a></p>

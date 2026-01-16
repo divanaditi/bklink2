@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-sided-nylon-string-trimmer-line-industry-40-adoption-i1dae/" target="_blank">Multi Sided Nylon String Trimmer Line Industry 4.0 Adoption Trends</a></p>

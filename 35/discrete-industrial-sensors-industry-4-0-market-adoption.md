@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/discrete-industrial-sensors-industry-40-market-adoption-cy9ie/" target="_blank">Discrete Industrial Sensors Industry 4.0 Market Adoption</a></p>

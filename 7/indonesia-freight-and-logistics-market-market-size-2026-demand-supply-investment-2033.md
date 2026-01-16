@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indonesia-freight-logistics-market-size-2026-demand-wkyjf/" target="_blank">Indonesia Freight and Logistics Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

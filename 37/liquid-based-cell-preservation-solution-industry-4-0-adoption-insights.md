@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-based-cell-preservation-solution-industry-nktzc/" target="_blank">Liquid-based Cell Preservation Solution Industry 4.0 Adoption Insights</a></p>

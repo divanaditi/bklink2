@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-consumer-biometrics-market-development-tfcrf/" target="_blank">Brazil Consumer Biometrics Market Development Overview</a></p>

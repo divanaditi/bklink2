@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dichroic-reflector-halogen-lamp-industry-40-scahf/" target="_blank">Dichroic & Reflector Halogen Lamp Industry 4.0 Market Adoption</a></p>

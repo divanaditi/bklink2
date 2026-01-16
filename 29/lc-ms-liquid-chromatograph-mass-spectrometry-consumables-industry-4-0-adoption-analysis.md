@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lc-ms-liquid-chromatograph-mass-spectrometry-consumables-bz5af/" target="_blank">Lc-ms (liquid Chromatograph-mass Spectrometry) Consumables Industry 4.0 Adoption Analysis</a></p>

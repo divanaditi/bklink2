@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methylene-green-industry-40-adoption-outlook-htqvf/" target="_blank">Methylene Green Industry 4.0 Adoption Outlook</a></p>

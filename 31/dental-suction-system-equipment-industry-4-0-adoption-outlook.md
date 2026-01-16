@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-suction-system-equipment-industry-40-adoption-rqzee/" target="_blank">Dental Suction System Equipment Industry 4.0 Adoption Outlook</a></p>

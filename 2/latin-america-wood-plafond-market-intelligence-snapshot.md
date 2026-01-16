@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wood-plafond-market-intelligence-snapshot-fs7wf/" target="_blank">Latin America Wood Plafond Market Intelligence Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-insulating-clothes-market-strategic-competition-csb6f/" target="_blank">Brazil Insulating Clothes Market Strategic Competition Outlook</a></p>

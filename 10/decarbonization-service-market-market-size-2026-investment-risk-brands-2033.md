@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/decarbonization-service-market-size-2026-investment-jhmqf/" target="_blank">Decarbonization Service Market Market Size 2026 | Investment, Risk & Brands 2033</a></p>

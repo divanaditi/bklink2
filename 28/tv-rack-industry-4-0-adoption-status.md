@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tv-rack-industry-40-adoption-status-smart-tech-market-overview-7txpf/" target="_blank">Tv Rack Industry 4.0 Adoption Status</a></p>

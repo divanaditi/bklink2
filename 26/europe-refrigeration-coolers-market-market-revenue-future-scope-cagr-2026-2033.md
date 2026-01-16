@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-refrigeration-coolers-market-revenue-future-1kaqe/" target="_blank">Europe Refrigeration Coolers Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

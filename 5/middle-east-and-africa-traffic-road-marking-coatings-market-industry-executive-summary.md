@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-traffic-road-marking-coatings-market-y6h4f/" target="_blank">Middle East and Africa Traffic Road Marking Coatings Market Industry Executive Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-cup-market-industry-structure-trends-h52pf/" target="_blank">Singapore Smart Cup Market Industry Structure Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pop-up-satellite-archival-tag-industry-40-adoption-0biwf/" target="_blank">Pop Up Satellite Archival Tag Industry 4.0 Adoption Analysis</a></p>

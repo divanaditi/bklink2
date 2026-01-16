@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tea-cocoyl-glutamate-industry-40-adoption-rylnc/" target="_blank">Tea-cocoyl Glutamate Industry 4.0 Adoption Trends</a></p>

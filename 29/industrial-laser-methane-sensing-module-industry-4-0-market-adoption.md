@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-laser-methane-sensing-module-industry-40-market-sdruf/" target="_blank">Industrial Laser Methane Sensing Module Industry 4.0 Market Adoption</a></p>

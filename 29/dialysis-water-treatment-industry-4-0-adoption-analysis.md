@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dialysis-water-treatment-industry-40-adoption-dtwef/" target="_blank">Dialysis Water Treatment Industry 4.0 Adoption Analysis</a></p>

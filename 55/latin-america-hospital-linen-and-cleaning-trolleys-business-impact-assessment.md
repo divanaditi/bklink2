@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hospital-linen-cleaning-trolleys-business-impact-58vkf/" target="_blank">Latin America Hospital Linen And Cleaning Trolleys Business Impact Assessment</a></p>

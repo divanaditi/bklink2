@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2356-tetrafluoroanisole-cas-2324-98-3-industry-fcvvf/" target="_blank">2,3,5,6-tetrafluoroanisole Cas 2324-98-3 Industry 4.0 Adoption Snapshot</a></p>

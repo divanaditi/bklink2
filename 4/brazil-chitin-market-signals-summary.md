@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-chitin-market-signals-summary-consumer-behavior-analysis-hp2zf/" target="_blank">Brazil Chitin Market Signals Summary</a></p>

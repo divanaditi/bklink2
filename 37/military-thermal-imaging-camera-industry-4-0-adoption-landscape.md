@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-thermal-imaging-camera-industry-k8vjf/" target="_blank">Military Thermal Imaging Camera Industry 4.0 Adoption Landscape</a></p>

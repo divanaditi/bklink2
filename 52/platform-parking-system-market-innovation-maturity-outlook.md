@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platform-parking-system-market-innovation-maturity-outlook-5upre/" target="_blank">Platform Parking System Market Innovation Maturity Outlook</a></p>

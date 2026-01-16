@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-fan-blades-market-industry-gys2f/" target="_blank">Latin America Automotive Fan Blades Market Industry Executive Summary</a></p>

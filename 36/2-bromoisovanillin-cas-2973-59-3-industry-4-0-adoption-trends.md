@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromoisovanillin-cas-2973-59-3-industry-40-adoption-trends-vsf7f/" target="_blank">2-bromoisovanillin Cas 2973-59-3 Industry 4.0 Adoption Trends</a></p>

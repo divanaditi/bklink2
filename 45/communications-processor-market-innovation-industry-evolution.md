@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/communications-processor-market-innovation-industry-rmrhf/" target="_blank">Communications Processor Market Innovation Industry Evolution</a></p>

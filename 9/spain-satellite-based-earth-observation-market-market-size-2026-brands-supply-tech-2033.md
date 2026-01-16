@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-satellite-based-earth-observation-market-9fgwe/" target="_blank">Spain Satellite-based Earth Observation Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

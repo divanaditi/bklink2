@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-modified-epoxy-structural-adhesive-ojabf/" target="_blank">Brazil Modified Epoxy Structural Adhesive Compliance Readiness Assessment</a></p>

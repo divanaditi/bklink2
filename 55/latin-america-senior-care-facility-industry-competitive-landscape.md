@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-senior-care-facility-industry-competitive-7ku9f/" target="_blank">Latin America Senior Care Facility Industry Competitive Landscape</a></p>

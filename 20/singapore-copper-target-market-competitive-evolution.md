@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-copper-target-market-competitive-evolution-otibf/" target="_blank">Singapore Copper Target Market Competitive Evolution</a></p>

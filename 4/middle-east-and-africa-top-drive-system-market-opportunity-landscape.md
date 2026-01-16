@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-top-drive-system-market-opportunity-llz1f/" target="_blank">Middle East and Africa Top Drive System Market Opportunity Landscape</a></p>

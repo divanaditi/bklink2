@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-precision-positioning-stage-market-benchmarking-ta6bf/" target="_blank">France Precision Positioning Stage Market Benchmarking</a></p>

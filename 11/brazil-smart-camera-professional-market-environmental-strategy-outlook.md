@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-camera-professional-market-environmental-63xif/" target="_blank">Brazil Smart Camera Professional Market Environmental Strategy Outlook</a></p>

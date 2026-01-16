@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-roof-inspection-services-industry-40-5iwse/" target="_blank">Commercial Roof Inspection Services Industry 4.0 Adoption Insights</a></p>

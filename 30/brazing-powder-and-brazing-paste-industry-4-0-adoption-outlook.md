@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazing-powder-paste-industry-40-adoption-outlook-optialj-group-tgkif/" target="_blank">Brazing Powder And Brazing Paste Industry 4.0 Adoption Outlook</a></p>

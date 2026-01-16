@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drip-coffee-machine-industry-40-adoption-outlook-0vple/" target="_blank">Drip Coffee Machine Industry 4.0 Adoption Outlook</a></p>

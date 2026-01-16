@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-high-purity-valves-uhp-semiconductors-industry-9j9mf/" target="_blank">Ultra High Purity Valves (uhp) For Semiconductors Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-geographic-information-system-analytics-market-plypf/" target="_blank">Brazil Geographic Information System Analytics Market High-Level Market Overview</a></p>

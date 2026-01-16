@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-platooning-industry-40-adoption-status-z5sjf/" target="_blank">Truck Platooning Industry 4.0 Adoption Status</a></p>

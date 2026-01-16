@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-commercial-gas-fryers-market-competitive-n7ykf/" target="_blank">Malaysia Commercial Gas Fryers Market Competitive Dynamics Snapshot</a></p>

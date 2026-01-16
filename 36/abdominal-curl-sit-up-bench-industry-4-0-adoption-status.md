@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/abdominal-curl-sit-up-bench-industry-obgjf/" target="_blank">Abdominal Curl Sit Up Bench Industry 4.0 Adoption Status</a></p>

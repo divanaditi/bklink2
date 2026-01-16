@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mobile-esport-market-segments-demand-cagr-2026-2033-g4a2e/" target="_blank">Europe Mobile Esport Market Market Segments, Demand & CAGR 2026-2033</a></p>

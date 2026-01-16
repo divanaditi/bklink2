@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-heavy-duty-storage-rack-market-industry-power-gatif/" target="_blank">South Korea Heavy Duty Storage Rack Market Industry Power Dynamics</a></p>

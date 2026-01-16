@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automobile-electric-sliding-door-system-industry-owigf/" target="_blank">Automobile Electric Sliding Door System Industry 4.0 Adoption Insights</a></p>

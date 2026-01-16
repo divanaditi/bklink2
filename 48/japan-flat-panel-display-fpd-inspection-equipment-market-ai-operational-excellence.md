@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-flat-panel-display-fpd-inspection-equipment-market-xlkye/" target="_blank">Japan Flat Panel Display (FPD) Inspection Equipment Market AI Operational Excellence</a></p>

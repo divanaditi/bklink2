@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-methacrylate-film-industry-40-adoption-insights-ps3qf/" target="_blank">Methyl Methacrylate Film Industry 4.0 Adoption Insights</a></p>

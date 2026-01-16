@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/africa-insurance-market-innovation-investment-nybxf/" target="_blank">Africa Insurance Market Innovation Investment Outlook</a></p>

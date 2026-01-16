@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-self-defense-products-market-kvbuf/" target="_blank">Singapore Self-Defense Products Market Strategic Outlook</a></p>

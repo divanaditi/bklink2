@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-protection-curtain-industry-40-adoption-wdm2e/" target="_blank">Radiation Protection Curtain Industry 4.0 Adoption Trends</a></p>

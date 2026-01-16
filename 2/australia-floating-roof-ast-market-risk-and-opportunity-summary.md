@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-floating-roof-ast-market-risk-opportunity-vnmaf/" target="_blank">Australia Floating Roof AST Market Risk and Opportunity Summary</a></p>

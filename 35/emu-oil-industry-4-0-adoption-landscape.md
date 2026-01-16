@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emu-oil-industry-40-adoption-landscape-energyscope-research-zr8ce/" target="_blank">Emu Oil Industry 4.0 Adoption Landscape</a></p>

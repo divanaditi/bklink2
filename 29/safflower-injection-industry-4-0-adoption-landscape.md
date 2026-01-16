@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/safflower-injection-industry-40-adoption-sl44f/" target="_blank">Safflower Injection Industry 4.0 Adoption Landscape</a></p>

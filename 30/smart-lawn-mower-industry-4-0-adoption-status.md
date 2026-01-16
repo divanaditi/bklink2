@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-lawn-mower-industry-40-adoption-status-elevate-echoes-gnref/" target="_blank">Smart Lawn Mower Industry 4.0 Adoption Status</a></p>

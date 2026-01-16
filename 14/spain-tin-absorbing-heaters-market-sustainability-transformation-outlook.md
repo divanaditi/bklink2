@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tin-absorbing-heaters-market-sustainability-q9jcf/" target="_blank">Spain Tin-absorbing Heaters Market Sustainability Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/column-type-jib-crane-industry-40-adoption-outlook-lexerx-partners-qm7se/" target="_blank">Column Type Jib Crane Industry 4.0 Adoption Outlook</a></p>

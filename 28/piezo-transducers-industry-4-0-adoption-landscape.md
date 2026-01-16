@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piezo-transducers-industry-40-adoption-landscape-truthlens-research-mpvmf/" target="_blank">Piezo Transducers Industry 4.0 Adoption Landscape</a></p>

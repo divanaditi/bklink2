@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-core-drill-rigs-market-maturity-6m8wf/" target="_blank">Latin America Core Drill Rigs Market Maturity Overview</a></p>

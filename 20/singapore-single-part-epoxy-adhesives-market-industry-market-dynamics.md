@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-single-part-epoxy-adhesives-market-industry-xnyqe/" target="_blank">Singapore Single-Part Epoxy Adhesives Market Industry Market Dynamics</a></p>

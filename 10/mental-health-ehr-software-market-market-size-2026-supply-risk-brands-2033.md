@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mental-health-ehr-software-market-size-yzjqf/" target="_blank">Mental Health EHR Software Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

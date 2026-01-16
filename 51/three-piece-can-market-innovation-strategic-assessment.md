@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-piece-can-market-innovation-strategic-assessment-7bxyf/" target="_blank">Three-piece Can Market Innovation Strategic Assessment</a></p>

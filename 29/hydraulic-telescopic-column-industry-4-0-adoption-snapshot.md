@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-telescopic-column-industry-40-adoption-snapshot-qwpcf/" target="_blank">Hydraulic Telescopic Column Industry 4.0 Adoption Snapshot</a></p>

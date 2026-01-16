@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-safety-blood-collection-sets-data-hjzdf/" target="_blank">Latin America Safety Blood Collection Sets Data Intelligence Evolution</a></p>

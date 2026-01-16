@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wine-dispenser-industry-40-adoption-snapshot-media-rise-trends-2qvaf/" target="_blank">Wine Dispenser Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-gas-transmitter-industry-40-adoption-outlook-tmh2f/" target="_blank">Smart Gas Transmitter Industry 4.0 Adoption Outlook</a></p>

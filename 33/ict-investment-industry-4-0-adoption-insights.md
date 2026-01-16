@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ict-investment-industry-40-adoption-insights-nc4xf/" target="_blank">Ict Investment Industry 4.0 Adoption Insights</a></p>

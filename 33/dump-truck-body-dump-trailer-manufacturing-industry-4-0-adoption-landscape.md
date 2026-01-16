@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dump-truckbody-trailer-manufacturing-industry-40-adoption-0jswf/" target="_blank">Dump Truck/body & Dump Trailer Manufacturing Industry 4.0 Adoption Landscape</a></p>

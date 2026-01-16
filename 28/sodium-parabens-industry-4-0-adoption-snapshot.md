@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sodium-parabens-industry-40-adoption-snapshot-xxolf/" target="_blank">Sodium Parabens Industry 4.0 Adoption Snapshot</a></p>

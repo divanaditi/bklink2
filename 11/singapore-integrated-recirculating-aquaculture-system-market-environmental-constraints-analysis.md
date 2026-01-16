@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-integrated-recirculating-aquaculture-system-m3clf/" target="_blank">Singapore Integrated Recirculating Aquaculture System Market Environmental Constraints Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-electronics-connector-industry-w08te/" target="_blank">Consumer Electronics Connector Industry 4.0 Adoption Snapshot</a></p>

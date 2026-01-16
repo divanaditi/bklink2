@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gloss-sensors-industry-40-adoption-status-urban-solutions-market-pr2tf/" target="_blank">Gloss Sensors Industry 4.0 Adoption Status</a></p>

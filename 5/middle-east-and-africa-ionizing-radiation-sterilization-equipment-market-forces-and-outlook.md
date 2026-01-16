@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ionizing-radiation-sterilization-pzogf/" target="_blank">Middle East and Africa Ionizing Radiation Sterilization Equipment Market Forces and Outlook</a></p>

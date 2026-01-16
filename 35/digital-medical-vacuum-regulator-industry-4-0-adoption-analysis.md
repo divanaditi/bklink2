@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-medical-vacuum-regulator-industry-40-adoption-o48be/" target="_blank">Digital Medical Vacuum Regulator Industry 4.0 Adoption Analysis</a></p>

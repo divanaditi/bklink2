@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-medical-pressure-sensors-industry-40-gvqwf/" target="_blank">Korea Medical Pressure Sensors Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-turbocharger-industry-40-adoption-landscape-yrzpf/" target="_blank">Industrial Turbocharger Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-pvc-co-extrusion-infusion-films-industry-wv9sf/" target="_blank">Non-pvc Co-extrusion Infusion Films Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cardiopulmonary-bypass-equipment-market-high-level-fxh5f/" target="_blank">Singapore Cardiopulmonary Bypass Equipment Market High-Level Market Overview</a></p>

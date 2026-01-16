@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-security-wi-fi-industry-40-adoption-status-deepsignal-insights-2n6xc/" target="_blank">Home Security Wi-fi Industry 4.0 Adoption Status</a></p>

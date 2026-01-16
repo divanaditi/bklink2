@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-truck-suspension-system-industry-40-adoption-qc3tf/" target="_blank">Heavy-duty Truck Suspension System Industry 4.0 Adoption Benchmark</a></p>

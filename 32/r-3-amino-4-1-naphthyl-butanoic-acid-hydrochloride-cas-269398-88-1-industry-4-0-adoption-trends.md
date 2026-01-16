@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/r-3-amino-4-1-naphthylbutanoic-acid-hydrochloride-wfjpf/" target="_blank">(r)-3-amino-4-(1-naphthyl)butanoic Acid Hydrochloride Cas 269398-88-1 Industry 4.0 Adoption Trends</a></p>

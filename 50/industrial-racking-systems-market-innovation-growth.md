@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-racking-systems-market-innovation-growth-zn45e/" target="_blank">Industrial Racking Systems Market Innovation Growth</a></p>

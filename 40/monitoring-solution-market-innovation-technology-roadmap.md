@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monitoring-solution-market-innovation-technology-q3r7f/" target="_blank">Monitoring Solution Market Innovation Technology Roadmap</a></p>

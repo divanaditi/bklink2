@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grinding-wheel-industry-40-adoption-benchmark-rjeke/" target="_blank">Grinding Wheel Industry 4.0 Adoption Benchmark</a></p>

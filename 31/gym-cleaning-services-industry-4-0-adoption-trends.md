@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gym-cleaning-services-industry-40-adoption-trends-zs3ge/" target="_blank">Gym Cleaning Services Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cholera-vaccine-industry-40-adoption-insights-t0ngf/" target="_blank">Cholera Vaccine Industry 4.0 Adoption Insights</a></p>

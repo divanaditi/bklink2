@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/allene-c3h4-industry-40-adoption-trends-marketpulse-intel-market-xt4df/" target="_blank">Allene (c3h4) Industry 4.0 Adoption Trends</a></p>

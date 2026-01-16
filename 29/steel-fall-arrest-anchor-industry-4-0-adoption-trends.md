@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-fall-arrest-anchor-industry-40-adoption-trends-t0hjf/" target="_blank">Steel Fall Arrest Anchor Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vegan-beauty-products-market-competitive-9dabf/" target="_blank">South Korea Vegan Beauty Products Market Competitive Landscape Snapshot</a></p>

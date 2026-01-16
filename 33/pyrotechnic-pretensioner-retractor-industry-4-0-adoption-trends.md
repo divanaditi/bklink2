@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyrotechnic-pretensioner-retractor-industry-40-ngglf/" target="_blank">Pyrotechnic Pretensioner Retractor Industry 4.0 Adoption Trends</a></p>

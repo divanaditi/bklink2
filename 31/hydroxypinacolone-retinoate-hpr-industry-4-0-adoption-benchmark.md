@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydroxypinacolone-retinoate-hpr-industry-40-covze/" target="_blank">Hydroxypinacolone Retinoate Hpr Industry 4.0 Adoption Benchmark</a></p>

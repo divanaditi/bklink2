@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-mixers-industry-40-adoption-benchmark-research-trends-agency-7bsee/" target="_blank">Gas Mixers Industry 4.0 Adoption Benchmark</a></p>

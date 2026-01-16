@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-prescription-reading-glasses-industry-40-adoption-m55nf/" target="_blank">Non-prescription Reading Glasses Industry 4.0 Adoption Trends</a></p>

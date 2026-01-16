@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-portable-fully-focused-phased-f8jgf/" target="_blank">North America Portable Fully Focused Phased Array Ultrasound Detector Market Environmental Innovation Pathways</a></p>

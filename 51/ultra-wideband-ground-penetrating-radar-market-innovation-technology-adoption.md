@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-wideband-ground-penetrating-radar-market-kmi8f/" target="_blank">Ultra-wideband Ground Penetrating Radar Market Innovation Technology Adoption</a></p>

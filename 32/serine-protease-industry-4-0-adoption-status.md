@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serine-protease-industry-40-adoption-status-qyk4f/" target="_blank">Serine Protease Industry 4.0 Adoption Status</a></p>

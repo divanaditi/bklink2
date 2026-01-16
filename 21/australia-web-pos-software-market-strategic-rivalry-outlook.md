@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-web-pos-software-market-strategic-rivalry-outlook-zlpye/" target="_blank">Australia Web POS Software Market Strategic Rivalry Outlook</a></p>

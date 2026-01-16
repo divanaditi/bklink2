@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-omeprazole-magnesium-market-insights-nextstage-learning-lpt0f/" target="_blank">Germany Omeprazole Magnesium Market Insights</a></p>

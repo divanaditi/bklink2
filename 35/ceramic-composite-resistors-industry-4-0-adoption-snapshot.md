@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-composite-resistors-industry-40-adoption-snapshot-f29je/" target="_blank">Ceramic Composite Resistors Industry 4.0 Adoption Snapshot</a></p>

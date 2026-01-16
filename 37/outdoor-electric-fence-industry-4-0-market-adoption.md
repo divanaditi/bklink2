@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-electric-fence-industry-40-market-fkekf/" target="_blank">Outdoor Electric Fence Industry 4.0 Market Adoption</a></p>

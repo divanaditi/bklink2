@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-structural-heart-imaging-market-green-transition-lk3af/" target="_blank">Spain Structural Heart Imaging Market Green Transition Outlook</a></p>

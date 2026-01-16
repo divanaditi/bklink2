@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-waterproof-rolls-industry-40-adoption-insightexplorers-hhevf/" target="_blank">Polymer Waterproof Rolls Industry 4.0 Adoption</a></p>

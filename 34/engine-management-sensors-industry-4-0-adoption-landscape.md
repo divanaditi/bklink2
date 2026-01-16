@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engine-management-sensors-industry-40-adoption-landscape-4cjue/" target="_blank">Engine Management Sensors Industry 4.0 Adoption Landscape</a></p>

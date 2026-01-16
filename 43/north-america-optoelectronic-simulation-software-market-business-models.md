@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-optoelectronic-simulation-software-pplkf/" target="_blank">North America Optoelectronic Simulation Software Market Business Models</a></p>

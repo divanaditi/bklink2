@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vibratory-plate-compactors-nalaf/" target="_blank">Australia Vibratory Plate Compactors Market Automation Adoption Trends</a></p>

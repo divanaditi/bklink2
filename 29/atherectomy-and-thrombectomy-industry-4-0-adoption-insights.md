@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atherectomy-thrombectomy-industry-40-adoption-insights-nm34f/" target="_blank">Atherectomy And Thrombectomy Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-processors-industry-40-adoption-trends-consumer-trendline-4vwce/" target="_blank">Iot Processors Industry 4.0 Adoption Trends</a></p>

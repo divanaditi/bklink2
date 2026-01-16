@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-well-site-monitoring-alerting-reporting-hnzzf/" target="_blank">Remote Well Site Monitoring, Alerting And Reporting Services Industry 4.0 Adoption Snapshot</a></p>

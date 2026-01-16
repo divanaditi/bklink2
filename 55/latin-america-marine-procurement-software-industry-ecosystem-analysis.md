@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-marine-procurement-software-industry-ecosystem-mu1jf/" target="_blank">Latin America Marine Procurement Software Industry Ecosystem Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-acetylphenyl-isothiocyanate-cas-3125-71-1-industry-40-tulyf/" target="_blank">3-acetylphenyl Isothiocyanate Cas 3125-71-1 Industry 4.0 Adoption Status</a></p>

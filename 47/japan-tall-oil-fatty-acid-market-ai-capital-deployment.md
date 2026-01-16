@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-tall-oil-fatty-acid-market-ai-capital-deployment-7oa6f/" target="_blank">Japan Tall Oil Fatty Acid Market AI Capital Deployment</a></p>

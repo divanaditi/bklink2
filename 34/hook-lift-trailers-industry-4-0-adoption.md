@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hook-lift-trailers-industry-40-adoption-insightzenith-iw5kf/" target="_blank">Hook Lift Trailers Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-offshore-auv-market-demand-future-scope-b1jxf/" target="_blank">Europe Offshore AUV Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

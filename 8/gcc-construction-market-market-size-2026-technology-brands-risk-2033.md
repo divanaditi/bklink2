@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gcc-construction-market-size-2026-technology-brands-risk-stqve/" target="_blank">GCC Construction Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

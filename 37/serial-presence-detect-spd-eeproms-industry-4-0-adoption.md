@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serial-presence-detect-spd-eeproms-industry-y6jyf/" target="_blank">Serial Presence Detect (spd) Eeproms Industry 4.0 Adoption</a></p>

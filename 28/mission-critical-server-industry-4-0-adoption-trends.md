@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mission-critical-server-industry-40-adoption-trends-rgumf/" target="_blank">Mission Critical Server Industry 4.0 Adoption Trends</a></p>

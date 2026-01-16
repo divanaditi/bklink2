@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-veletri-market-power-landscape-neuromarketsagehub-j0ixf/" target="_blank">Malaysia Veletri Market Power Landscape</a></p>

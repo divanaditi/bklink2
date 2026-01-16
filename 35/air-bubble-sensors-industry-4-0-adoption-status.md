@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-bubble-sensors-industry-40-adoption-status-dhumf/" target="_blank">Air Bubble Sensors Industry 4.0 Adoption Status</a></p>

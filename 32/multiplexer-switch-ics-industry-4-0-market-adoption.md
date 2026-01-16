@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multiplexer-switch-ics-industry-40-market-adoption-lvjtf/" target="_blank">Multiplexer Switch Ics Industry 4.0 Market Adoption</a></p>

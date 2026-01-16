@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-condensing-boilers-market-segments-revenue-5bnye/" target="_blank">Europe Condensing Boilers Market Market Segments, Revenue & CAGR 2026-2033</a></p>

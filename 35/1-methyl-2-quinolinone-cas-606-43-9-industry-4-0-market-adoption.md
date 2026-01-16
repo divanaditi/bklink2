@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-methyl-2-quinolinone-cas-606-43-9-industry-40-market-z2fgf/" target="_blank">1-methyl-2-quinolinone Cas 606-43-9 Industry 4.0 Market Adoption</a></p>

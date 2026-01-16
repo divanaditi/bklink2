@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-portable-eddy-current-ndt-equipment-hpcpf/" target="_blank">France Portable Eddy Current Ndt Equipment Market Insights</a></p>

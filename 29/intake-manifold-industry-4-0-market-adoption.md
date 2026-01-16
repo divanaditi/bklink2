@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intake-manifold-industry-40-market-adoption-u6kif/" target="_blank">Intake Manifold Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-ring-scanner-industry-40-market-adoption-expansion-iqhub-dmeaf/" target="_blank">Bluetooth Ring Scanner Industry 4.0 Market Adoption</a></p>

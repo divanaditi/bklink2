@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-end-point-authentication-market-strategic-rivalry-hwgwf/" target="_blank">Singapore End-point Authentication Market Strategic Market Rivalry</a></p>

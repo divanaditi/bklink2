@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/signage-market-innovation-assessment-revenue-rockets-research-lip3f/" target="_blank">Signage Market Innovation Assessment</a></p>

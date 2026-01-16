@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snowploughs-market-innovation-deployment-trends-ggjle/" target="_blank">Snowploughs Market Innovation Deployment Trends</a></p>

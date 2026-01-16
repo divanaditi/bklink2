@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/doppler-ultrasonic-flow-meter-industry-40-adoption-csvxf/" target="_blank">Doppler Ultrasonic Flow Meter Industry 4.0 Adoption Status</a></p>

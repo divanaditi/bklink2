@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-diode-market-structure-odkyf/" target="_blank">Latin America Automotive Diode Market Structure and Outlook</a></p>

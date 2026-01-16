@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-diisopropylamine-industry-40-adoption-ekahe/" target="_blank">N,n-diisopropylamine Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-lead-ecg-monitors-professional-industry-40-adoption-nlphf/" target="_blank">Single-lead Ecg Monitors Professional Industry 4.0 Adoption Landscape</a></p>

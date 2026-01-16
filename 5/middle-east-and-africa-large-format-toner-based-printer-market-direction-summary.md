@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-large-format-toner-based-printer-p1wsf/" target="_blank">Middle East and Africa Large Format Toner-based Printer Market Direction Summary</a></p>

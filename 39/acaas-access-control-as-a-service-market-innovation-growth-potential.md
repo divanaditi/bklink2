@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acaas-access-control-service-market-innovation-growth-s4qee/" target="_blank">Acaas Access Control As A Service Market Innovation Growth Potential</a></p>

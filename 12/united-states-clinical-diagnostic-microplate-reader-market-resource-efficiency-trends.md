@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-clinical-diagnostic-microplate-reader-je60f/" target="_blank">United States Clinical Diagnostic Microplate Reader Market Resource Efficiency Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silica-matting-industry-40-adoption-landscape-visiomega-research-vtaif/" target="_blank">Silica For Matting Industry 4.0 Adoption Landscape</a></p>

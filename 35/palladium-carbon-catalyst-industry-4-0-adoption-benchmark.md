@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palladium-carbon-catalyst-industry-40-adoption-rraqe/" target="_blank">Palladium Carbon Catalyst Industry 4.0 Adoption Benchmark</a></p>

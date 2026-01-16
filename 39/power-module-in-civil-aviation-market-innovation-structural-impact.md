@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-module-civil-aviation-market-innovation-structural-zm0gf/" target="_blank">Power Module In Civil Aviation Market Innovation Structural Impact</a></p>

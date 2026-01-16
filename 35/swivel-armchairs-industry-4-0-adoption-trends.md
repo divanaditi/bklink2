@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/swivel-armchairs-industry-40-adoption-trends-evoinsights-s9z4e/" target="_blank">Swivel Armchairs Industry 4.0 Adoption Trends</a></p>

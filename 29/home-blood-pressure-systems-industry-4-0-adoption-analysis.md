@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-blood-pressure-systems-industry-40-adoption-analysis-9ybyf/" target="_blank">Home Blood Pressure Systems Industry 4.0 Adoption Analysis</a></p>

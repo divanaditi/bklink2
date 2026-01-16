@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/health-screening-van-market-innovation-bagle/" target="_blank">Health Screening Van Market Innovation Growth Framework</a></p>

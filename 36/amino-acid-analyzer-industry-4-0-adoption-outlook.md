@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amino-acid-analyzer-industry-40-adoption-outlook-96u4f/" target="_blank">Amino Acid Analyzer Industry 4.0 Adoption Outlook</a></p>

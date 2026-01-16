@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-golf-wedges-industry-40-market-adoption-bzz9e/" target="_blank">Womens Golf Wedges Industry 4.0 Market Adoption</a></p>

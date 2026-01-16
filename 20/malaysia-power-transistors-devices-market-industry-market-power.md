@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-power-transistors-devices-bmchf/" target="_blank">Malaysia Power Transistors Devices Market Industry Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-electric-fireplaces-reosf/" target="_blank">United Arab Emirates (UAE) Covid-19 Electric Fireplaces Market Decarbonization Pathways</a></p>

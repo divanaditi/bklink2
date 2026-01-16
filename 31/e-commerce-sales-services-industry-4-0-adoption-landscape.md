@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-commerce-sales-services-industry-40-adoption-landscape-joxre/" target="_blank">E-commerce Sales Services Industry 4.0 Adoption Landscape</a></p>

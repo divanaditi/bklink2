@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-film-capacitor-market-innovation-long-term-40ikf/" target="_blank">Glass Film Capacitor Market Innovation Long-Term Outlook</a></p>

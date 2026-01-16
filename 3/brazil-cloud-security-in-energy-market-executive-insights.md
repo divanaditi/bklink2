@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cloud-security-energy-market-executive-insights-c9d2f/" target="_blank">Brazil Cloud Security in Energy Market Executive Insights</a></p>

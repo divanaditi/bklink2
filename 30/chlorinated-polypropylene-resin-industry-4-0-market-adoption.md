@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chlorinated-polypropylene-resin-industry-40-market-jiiae/" target="_blank">Chlorinated Polypropylene Resin Industry 4.0 Market Adoption</a></p>

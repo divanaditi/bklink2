@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pediatric-x-ray-positioning-aiohe/" target="_blank">Latin America Pediatric X-Ray Positioning Chair Market Structure Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-teaching-robot-industry-40-adoption-analysis-rulhc/" target="_blank">Medical Teaching Robot Industry 4.0 Adoption Analysis</a></p>

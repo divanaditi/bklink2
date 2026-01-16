@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-mount-technology-stencil-printer-bjpjf/" target="_blank">Surface Mount Technology Stencil Printer Industry 4.0 Adoption Benchmark</a></p>

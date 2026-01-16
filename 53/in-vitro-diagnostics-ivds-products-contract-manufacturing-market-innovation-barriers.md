@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitro-diagnostics-ivds-products-contract-manufacturing-pke5e/" target="_blank">In Vitro Diagnostics (ivds) Products Contract Manufacturing Market Innovation Barriers</a></p>

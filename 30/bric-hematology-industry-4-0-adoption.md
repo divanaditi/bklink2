@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bric-hematology-industry-40-adoption-marketscope-solutions-market-4hylf/" target="_blank">Bric Hematology Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-leadership-communications-coaching-industry-challenges-dwzrf/" target="_blank">Spain Leadership Communications Coaching Industry Challenges Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-inverter-systems-market-performance-outlook-qur4f/" target="_blank">Singapore Inverter Systems Market Performance and Outlook</a></p>

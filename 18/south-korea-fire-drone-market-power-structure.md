@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fire-drone-market-power-structure-ggtof/" target="_blank">South Korea Fire Drone Market Power Structure</a></p>

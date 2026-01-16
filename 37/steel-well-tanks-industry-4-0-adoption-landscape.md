@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-well-tanks-industry-40-adoption-landscape-researchohub-aorff/" target="_blank">Steel Well Tanks Industry 4.0 Adoption Landscape</a></p>

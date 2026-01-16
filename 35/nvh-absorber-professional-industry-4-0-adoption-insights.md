@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nvh-absorber-professional-industry-40-adoption-insights-ldk8f/" target="_blank">Nvh Absorber Professional Industry 4.0 Adoption Insights</a></p>

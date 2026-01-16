@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-fire-alarm-monitoring-system-industry-40-dlwrf/" target="_blank">Electrical Fire Alarm Monitoring System Industry 4.0 Adoption Benchmark</a></p>

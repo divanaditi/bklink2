@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bmcboard-management-controller-industry-40-adoption-status-6h12f/" target="_blank">Bmc(board Management Controller) Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-raw-image-editing-software-market-esg-impact-overview-wxdlf/" target="_blank">Italy Raw Image Editing Software Market ESG Impact Overview</a></p>

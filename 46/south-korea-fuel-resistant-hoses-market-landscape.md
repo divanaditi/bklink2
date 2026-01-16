@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fuel-resistant-hoses-market-landscape-xns6f/" target="_blank">South Korea Fuel-resistant Hoses Market Landscape</a></p>

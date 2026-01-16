@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laundry-detergent-institutional-commercial-industry-puytf/" target="_blank">Laundry Detergent For Institutional Or Commercial Industry 4.0 Adoption Trends</a></p>

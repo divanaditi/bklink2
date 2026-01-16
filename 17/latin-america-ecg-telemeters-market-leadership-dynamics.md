@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ecg-telemeters-market-leadership-dynamics-4gche/" target="_blank">Latin America ECG Telemeters Market Leadership Dynamics</a></p>

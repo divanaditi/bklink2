@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/syndromic-multiplex-test-industry-40-adoption-ascendloom-market-dcanf/" target="_blank">Syndromic Multiplex Test Industry 4.0 Adoption</a></p>

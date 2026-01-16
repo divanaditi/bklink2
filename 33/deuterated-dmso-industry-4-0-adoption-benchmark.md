@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deuterated-dmso-industry-40-adoption-benchmark-btm1f/" target="_blank">Deuterated Dmso Industry 4.0 Adoption Benchmark</a></p>

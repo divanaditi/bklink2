@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensor-probe-card-industry-40-adoption-nexone-dynamics-jvpnf/" target="_blank">Sensor Probe Card Industry 4.0 Adoption</a></p>

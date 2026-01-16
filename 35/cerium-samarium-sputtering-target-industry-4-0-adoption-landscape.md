@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cerium-samarium-sputtering-target-industry-40-adoption-livte/" target="_blank">Cerium Samarium Sputtering Target Industry 4.0 Adoption Landscape</a></p>

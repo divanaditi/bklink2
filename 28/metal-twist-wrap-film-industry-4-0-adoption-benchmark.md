@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-twist-wrap-film-industry-40-adoption-benchmark-54sef/" target="_blank">Metal Twist Wrap Film Industry 4.0 Adoption Benchmark</a></p>

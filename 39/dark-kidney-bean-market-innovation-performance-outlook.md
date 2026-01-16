@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dark-kidney-bean-market-innovation-performance-outlook-gbupf/" target="_blank">Dark Kidney Bean Market Innovation Performance Outlook</a></p>

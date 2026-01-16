@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crushing-screening-machinery-industry-40-o5jue/" target="_blank">Crushing And Screening Machinery Industry 4.0 Adoption Analysis</a></p>

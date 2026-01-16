@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-less-than-truckload-market-industry-competitive-16w4e/" target="_blank">Australia Less than Truckload Market Industry Competitive Dynamics</a></p>

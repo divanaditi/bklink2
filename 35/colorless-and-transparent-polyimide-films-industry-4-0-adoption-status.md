@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colorless-transparent-polyimide-films-industry-40-wpcle/" target="_blank">Colorless And Transparent Polyimide Films Industry 4.0 Adoption Status</a></p>

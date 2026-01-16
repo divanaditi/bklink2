@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-polyester-resin-ta8df/" target="_blank">United Arab Emirates (UAE) Polyester Resin Market Sustainability Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threaded-feet-market-innovation-risk-landscape-jmhte/" target="_blank">Threaded Feet Market Innovation Risk Landscape</a></p>

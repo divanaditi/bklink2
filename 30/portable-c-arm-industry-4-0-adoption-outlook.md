@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-c-arm-industry-40-adoption-outlook-curiotrend-research-kdw7f/" target="_blank">Portable C-arm Industry 4.0 Adoption Outlook</a></p>

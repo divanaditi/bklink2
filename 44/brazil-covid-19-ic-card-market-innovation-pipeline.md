@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-covid-19-ic-card-market-innovation-nnnhf/" target="_blank">Brazil Covid-19 Ic Card Market Innovation Pipeline</a></p>

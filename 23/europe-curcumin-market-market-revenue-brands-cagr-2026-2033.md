@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-curcumin-market-revenue-brands-dkmqf/" target="_blank">Europe Curcumin Market Market Revenue, Brands & CAGR 2026-2033</a></p>

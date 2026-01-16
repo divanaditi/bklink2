@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gis-software-market-leadership-dynamics-6btae/" target="_blank">Latin America GIS Software Market Leadership Dynamics</a></p>

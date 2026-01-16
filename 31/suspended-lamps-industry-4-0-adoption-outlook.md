@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/suspended-lamps-industry-40-adoption-outlook-lexiqh-holdings-38kpe/" target="_blank">Suspended Lamps Industry 4.0 Adoption Outlook</a></p>

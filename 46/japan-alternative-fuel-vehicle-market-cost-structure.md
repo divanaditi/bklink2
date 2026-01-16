@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-alternative-fuel-vehicle-market-cost-structure-swcgf/" target="_blank">Japan Alternative Fuel Vehicle Market Cost Structure</a></p>

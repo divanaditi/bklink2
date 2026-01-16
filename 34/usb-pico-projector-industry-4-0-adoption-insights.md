@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usb-pico-projector-industry-40-adoption-insights-quantynd-group-pisjf/" target="_blank">Usb Pico Projector Industry 4.0 Adoption Insights</a></p>

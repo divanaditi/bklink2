@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-research-workstations-industry-40-adoption-ih5lf/" target="_blank">Animal Research Workstations Industry 4.0 Adoption Trends</a></p>

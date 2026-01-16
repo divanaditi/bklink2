@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/speed-enforcement-cameras-app-industry-40-adoption-sugsf/" target="_blank">Speed Enforcement Cameras App Industry 4.0 Adoption Trends</a></p>

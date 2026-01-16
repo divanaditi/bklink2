@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/odm-smartphones-industry-40-adoption-insights-insightxcel-research-6r88f/" target="_blank">Odm Smartphones Industry 4.0 Adoption Insights</a></p>

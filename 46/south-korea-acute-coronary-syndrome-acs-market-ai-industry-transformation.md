@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-acute-coronary-syndrome-acs-market-gogue/" target="_blank">South Korea Acute Coronary Syndrome (ACS) Market AI Industry Transformation</a></p>

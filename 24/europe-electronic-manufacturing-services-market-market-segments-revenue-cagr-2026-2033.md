@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-electronic-manufacturing-services-bdbof/" target="_blank">Europe Electronic Manufacturing Services Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-melanoma-scanner-market-performance-txctf/" target="_blank">Brazil Melanoma Scanner Market Performance Signals</a></p>

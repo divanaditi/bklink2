@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-game-development-services-industry-ipdwf/" target="_blank">3d Game Development Services Industry 4.0 Adoption Benchmark</a></p>

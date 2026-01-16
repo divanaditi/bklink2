@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-recovery-wheel-industry-40-adoption-landscape-dyhpf/" target="_blank">Heat Recovery Wheel Industry 4.0 Adoption Landscape</a></p>

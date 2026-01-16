@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-real-estate-market-ai-digital-transformation-fmnxe/" target="_blank">Singapore Industrial Real Estate Market AI Digital Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-blow-torch-market-innovation-forces-the-research-gazette-trand-mj4zf/" target="_blank">Gas Blow Torch Market Innovation Forces</a></p>

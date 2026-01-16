@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/augmented-reality-professional-industry-40-adoption-iknhf/" target="_blank">Augmented Reality Professional Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ion-chromatography-guard-column-client-475kf/" target="_blank">Latin America Ion Chromatography Guard Column Client Retention Risks</a></p>

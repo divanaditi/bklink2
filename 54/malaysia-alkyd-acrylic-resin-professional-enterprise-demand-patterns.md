@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-alkyd-acrylic-resin-professional-enterprise-k2qhc/" target="_blank">Malaysia Alkyd & Acrylic Resin Professional Enterprise Demand Patterns</a></p>

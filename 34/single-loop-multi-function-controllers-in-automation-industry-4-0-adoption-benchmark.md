@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-loop-multi-function-controllers-automation-2gojf/" target="_blank">Single-loop Multi-function Controllers In Automation Industry 4.0 Adoption Benchmark</a></p>

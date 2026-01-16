@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/document-scanning-services-industry-40-adoption-wwzmf/" target="_blank">Document Scanning Services Industry 4.0 Adoption Trends</a></p>

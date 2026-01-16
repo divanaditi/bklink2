@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-calm-buoy-remote-monitoring-equipment-0xgaf/" target="_blank">Brazil Calm Buoy Remote Monitoring Equipment Market Funding Trends</a></p>

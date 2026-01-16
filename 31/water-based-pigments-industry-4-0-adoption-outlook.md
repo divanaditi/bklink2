@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-pigments-industry-40-adoption-outlook-hwzxe/" target="_blank">Water Based Pigments Industry 4.0 Adoption Outlook</a></p>

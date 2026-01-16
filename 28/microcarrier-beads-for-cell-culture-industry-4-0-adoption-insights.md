@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microcarrier-beads-cell-culture-industry-40-adoption-hmxdf/" target="_blank">Microcarrier Beads For Cell Culture Industry 4.0 Adoption Insights</a></p>

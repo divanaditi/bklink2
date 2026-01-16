@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bended-copper-busbar-electric-vehicle-zwfaf/" target="_blank">Bended Copper Busbar For Electric Vehicle Market Innovation Digital Transformation</a></p>

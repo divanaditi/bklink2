@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-variable-rate-precision-farming-market-environmental-efonf/" target="_blank">Spain Variable Rate Precision Farming Market Environmental Footprint Outlook</a></p>

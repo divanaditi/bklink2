@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pirenzepine-industry-40-market-adoption-sc7of/" target="_blank">Pirenzepine Industry 4.0 Market Adoption</a></p>

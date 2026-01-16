@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/25h-furanone-cas-497-23-4-industry-40-adoption-ddgrf/" target="_blank">2(5h)-furanone Cas 497-23-4 Industry 4.0 Adoption</a></p>

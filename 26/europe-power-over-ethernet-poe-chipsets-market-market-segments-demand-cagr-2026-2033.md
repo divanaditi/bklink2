@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-power-over-ethernet-poe-chipsets-market-segments-faj1e/" target="_blank">Europe Power over Ethernet (PoE) Chipsets Market Market Segments, Demand & CAGR 2026-2033</a></p>

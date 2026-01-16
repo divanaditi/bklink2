@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-disease-diagnostic-industry-40-adoption-trends-xzkmf/" target="_blank">Plant Disease Diagnostic Industry 4.0 Adoption Trends</a></p>

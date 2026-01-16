@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rugged-servers-industry-40-adoption-benchmark-lexers-global-mkrve/" target="_blank">Rugged Servers Industry 4.0 Adoption Benchmark</a></p>

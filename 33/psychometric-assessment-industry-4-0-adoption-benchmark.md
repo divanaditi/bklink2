@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/psychometric-assessment-industry-40-adoption-benchmark-r3pdf/" target="_blank">Psychometric Assessment Industry 4.0 Adoption Benchmark</a></p>

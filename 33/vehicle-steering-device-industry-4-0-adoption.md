@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-steering-device-industry-40-adoption-clevergauge-6yckf/" target="_blank">Vehicle Steering Device Industry 4.0 Adoption</a></p>

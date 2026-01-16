@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transformer-ferrite-cores-market-talent-trends-fhlsf/" target="_blank">Transformer Ferrite Cores Market Talent Trends</a></p>

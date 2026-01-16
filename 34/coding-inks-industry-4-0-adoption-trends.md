@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coding-inks-industry-40-adoption-trends-lexexd-systems-3gaae/" target="_blank">Coding Inks Industry 4.0 Adoption Trends</a></p>

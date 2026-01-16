@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connector-headers-pcb-receptacles-industry-40-adoption-hodxe/" target="_blank">Connector Headers And Pcb Receptacles Industry 4.0 Adoption Insights</a></p>

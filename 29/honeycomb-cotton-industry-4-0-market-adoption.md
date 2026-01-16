@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/honeycomb-cotton-industry-40-market-adoption-pyfff/" target="_blank">Honeycomb Cotton Industry 4.0 Market Adoption</a></p>

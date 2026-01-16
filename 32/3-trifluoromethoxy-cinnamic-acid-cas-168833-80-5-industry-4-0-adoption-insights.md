@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-trifluoromethoxycinnamic-acid-cas-168833-80-5-juiuf/" target="_blank">3-(trifluoromethoxy)cinnamic Acid Cas 168833-80-5 Industry 4.0 Adoption Insights</a></p>

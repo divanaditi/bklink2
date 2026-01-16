@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-upper-limb-mirror-rehabilitation-robot-partnership-eyr4f/" target="_blank">Latin America Upper Limb Mirror Rehabilitation Robot Partnership Ecosystem</a></p>

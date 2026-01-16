@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-uv-phototherapy-device-industry-40-adoption-inirf/" target="_blank">Handheld Uv Phototherapy Device Industry 4.0 Adoption</a></p>

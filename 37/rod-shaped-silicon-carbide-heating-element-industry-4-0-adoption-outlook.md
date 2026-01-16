@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rod-shaped-silicon-carbide-heating-element-industry-1iqnf/" target="_blank">Rod Shaped Silicon Carbide Heating Element Industry 4.0 Adoption Outlook</a></p>

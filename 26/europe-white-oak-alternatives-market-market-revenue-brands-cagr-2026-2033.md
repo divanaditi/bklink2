@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-white-oak-alternatives-market-revenue-brands-cagr-vo6he/" target="_blank">Europe White Oak Alternatives Market Market Revenue, Brands & CAGR 2026-2033</a></p>

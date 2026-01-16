@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-shingle-market-innovation-growth-evaluation-puftf/" target="_blank">Metal Shingle Market Innovation Growth Evaluation</a></p>

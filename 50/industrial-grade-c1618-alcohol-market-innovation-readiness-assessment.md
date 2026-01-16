@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-c1618-alcohol-market-innovation-readiness-pzrxe/" target="_blank">Industrial Grade C1618 Alcohol Market Innovation Readiness Assessment</a></p>

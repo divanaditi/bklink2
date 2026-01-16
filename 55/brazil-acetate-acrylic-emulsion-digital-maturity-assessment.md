@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-acetate-acrylic-emulsion-digital-maturity-assessment-xragf/" target="_blank">Brazil Acetate Acrylic Emulsion Digital Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-machine-learning-infrastructure-itpue/" target="_blank">Singapore Machine Learning Infrastructure as a Service Market Automation Strategy Analysis</a></p>

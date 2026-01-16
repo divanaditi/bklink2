@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isothermal-nucleic-acid-amplification-technology-3fu0e/" target="_blank">Isothermal Nucleic Acid And Amplification Technology (inaat) Market Innovation Investment Outlook</a></p>

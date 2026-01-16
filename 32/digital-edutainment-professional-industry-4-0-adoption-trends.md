@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-edutainment-professional-industry-40-adoption-kvywf/" target="_blank">Digital Edutainment Professional Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-garlic-market-direction-outlook-quantusd-group-sixrf/" target="_blank">Latin America Garlic Market Direction and Outlook</a></p>

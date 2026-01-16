@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-5g-advanced-industry-forecast-xyj2f/" target="_blank">Latin America Commercial 5g-advanced Industry Forecast</a></p>

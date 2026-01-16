@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waxes-detergents-cleaners-industry-40-adoption-6ctlf/" target="_blank">Waxes For Detergents And Cleaners Industry 4.0 Adoption Analysis</a></p>

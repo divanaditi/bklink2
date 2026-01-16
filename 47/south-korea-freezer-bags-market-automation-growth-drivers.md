@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-freezer-bags-market-automation-growth-drivers-4dkie/" target="_blank">South Korea Freezer Bags Market Automation Growth Drivers</a></p>

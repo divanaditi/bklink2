@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/karl-fischer-oven-industry-40-adoption-trends-truesight-data-exuee/" target="_blank">Karl Fischer Oven Industry 4.0 Adoption Trends</a></p>

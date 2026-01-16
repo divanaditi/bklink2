@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rugged-power-supply-industry-40-adoption-snapshot-lexusi-group-i17uf/" target="_blank">Rugged Power Supply Industry 4.0 Adoption Snapshot</a></p>

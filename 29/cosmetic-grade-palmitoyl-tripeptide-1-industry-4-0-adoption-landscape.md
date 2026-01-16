@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-grade-palmitoyl-tripeptide-1-industry-40-3u8bf/" target="_blank">Cosmetic Grade Palmitoyl Tripeptide-1 Industry 4.0 Adoption Landscape</a></p>

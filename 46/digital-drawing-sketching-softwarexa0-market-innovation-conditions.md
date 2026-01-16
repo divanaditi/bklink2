@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-drawing-sketching-softwarexa0-market-innovation-ufinf/" target="_blank">Digital Drawing & Sketching Softwarexa0 Market Innovation Conditions</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-grade-uninterruptible-power-supply-industry-6ityc/" target="_blank">Military Grade Uninterruptible Power Supply Industry 4.0 Adoption</a></p>

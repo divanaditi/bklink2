@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rice-malt-industry-40-adoption-landscape-b93ef/" target="_blank">Rice Malt Industry 4.0 Adoption Landscape</a></p>

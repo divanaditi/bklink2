@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quinacrine-hydrochloride-industry-40-adoption-qjnbf/" target="_blank">Quinacrine Hydrochloride Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-trifluoromethanesulfonate-industry-40-adoption-vnmje/" target="_blank">Potassium Trifluoromethanesulfonate Industry 4.0 Adoption Status</a></p>

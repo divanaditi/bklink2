@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terminal-management-systems-market-innovation-regulatory-fq8pf/" target="_blank">Terminal Management Systems Market Innovation Regulatory Impact</a></p>

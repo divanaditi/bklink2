@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/textured-fiberglass-industry-40-adoption-4lsqf/" target="_blank">Textured Fiberglass Industry 4.0 Adoption Landscape</a></p>

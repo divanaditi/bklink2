@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-heating-system-industry-40-adoption-jijuf/" target="_blank">Energy Storage Heating System Industry 4.0 Adoption Benchmark</a></p>

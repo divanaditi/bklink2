@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wood-based-products-market-environmental-e7whf/" target="_blank">Singapore Wood Based Products Market Environmental Adaptation Strategies</a></p>

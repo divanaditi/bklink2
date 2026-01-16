@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-bank-management-system-bbms-industry-40-adoption-itslf/" target="_blank">Blood Bank Management System (bbms) Industry 4.0 Adoption Analysis</a></p>

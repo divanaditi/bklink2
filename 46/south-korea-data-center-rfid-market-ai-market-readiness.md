@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-data-center-rfid-market-ai-readiness-p0qhf/" target="_blank">South Korea Data Center RFID Market AI Market Readiness</a></p>

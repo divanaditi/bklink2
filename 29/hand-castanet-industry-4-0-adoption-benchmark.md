@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-castanet-industry-40-adoption-benchmark-arbor-vista-collective-qwfbf/" target="_blank">Hand Castanet Industry 4.0 Adoption Benchmark</a></p>

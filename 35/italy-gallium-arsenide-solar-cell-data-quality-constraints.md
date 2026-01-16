@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-gallium-arsenide-solar-cell-data-quality-wsoke/" target="_blank">Italy Gallium Arsenide Solar Cell Data Quality Constraints</a></p>

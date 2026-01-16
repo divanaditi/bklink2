@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electronic-pedometer-market-strategic-roadmap-d3vgf/" target="_blank">Singapore Electronic Pedometer Market Strategic Roadmap</a></p>

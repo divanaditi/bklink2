@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-vivo-imaging-camera-industry-40-market-adoption-xenae/" target="_blank">In-vivo Imaging Camera Industry 4.0 Market Adoption</a></p>

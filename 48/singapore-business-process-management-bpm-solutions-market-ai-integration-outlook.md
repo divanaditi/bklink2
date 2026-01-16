@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-business-process-management-bpm-solutions-market-tehye/" target="_blank">Singapore Business Process Management (BPM) Solutions Market AI Integration Outlook</a></p>

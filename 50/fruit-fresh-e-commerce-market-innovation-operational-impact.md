@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-fresh-e-commerce-market-innovation-operational-cqpte/" target="_blank">Fruit Fresh E-commerce Market Innovation Operational Impact</a></p>

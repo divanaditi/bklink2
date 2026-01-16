@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-insurance-industry-40-adoption-analysis-a0hpf/" target="_blank">Blockchain Insurance Industry 4.0 Adoption Analysis</a></p>

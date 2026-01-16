@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-backup-sump-pump-industry-40-adoption-qnntf/" target="_blank">Battery Backup Sump Pump Industry 4.0 Adoption Status</a></p>

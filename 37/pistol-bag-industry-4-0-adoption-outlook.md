@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pistol-bag-industry-40-adoption-outlook-95qff/" target="_blank">Pistol Bag Industry 4.0 Adoption Outlook</a></p>

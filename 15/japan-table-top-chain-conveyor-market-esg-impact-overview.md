@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-table-top-chain-conveyor-market-esg-impact-7lwmf/" target="_blank">Japan Table Top Chain Conveyor Market ESG Impact Overview</a></p>

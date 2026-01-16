@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-cruciate-ligament-diagnosis-treatment-market-jy9vf/" target="_blank">Asia Pacific Cruciate Ligament Diagnosis Treatment Market Environmental Resource Intensity</a></p>

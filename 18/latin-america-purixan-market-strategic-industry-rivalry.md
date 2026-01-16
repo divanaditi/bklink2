@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-purixan-market-strategic-industry-gftwe/" target="_blank">Latin America Purixan Market Strategic Industry Rivalry</a></p>

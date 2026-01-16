@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-safe-beltings-industry-40-adoption-analysis-percepta-labs-wmdcf/" target="_blank">Food Safe Beltings Industry 4.0 Adoption Analysis</a></p>

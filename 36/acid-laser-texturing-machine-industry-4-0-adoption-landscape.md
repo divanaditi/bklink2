@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acid-laser-texturing-machine-industry-40-adoption-tkqyf/" target="_blank">Acid Laser Texturing Machine Industry 4.0 Adoption Landscape</a></p>

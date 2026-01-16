@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-remote-industry-40-adoption-analysis-trendshift-labs-hj2of/" target="_blank">Smart Remote Industry 4.0 Adoption Analysis</a></p>

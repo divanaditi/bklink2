@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-chelatesnatural-chelating-agents-industry-40-owusf/" target="_blank">Green Chelates/natural Chelating Agents Industry 4.0 Adoption Outlook</a></p>

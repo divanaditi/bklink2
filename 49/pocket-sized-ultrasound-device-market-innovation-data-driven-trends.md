@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pocket-sized-ultrasound-device-market-innovation-data-driven-6i9tf/" target="_blank">Pocket-sized Ultrasound Device Market Innovation Data-Driven Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-passenger-ropeway-market-forecast-the-research-den-rmhjf/" target="_blank">Saudi Arabia Passenger Ropeway Market Forecast</a></p>

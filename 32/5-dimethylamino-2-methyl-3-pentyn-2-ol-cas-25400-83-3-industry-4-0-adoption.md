@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-dimethylamino-2-methyl-3-pentyn-2-ol-cas-25400-83-3-adcwf/" target="_blank">5-dimethylamino-2-methyl-3-pentyn-2-ol Cas 25400-83-3 Industry 4.0 Adoption</a></p>

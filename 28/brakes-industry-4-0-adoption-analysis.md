@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brakes-industry-40-adoption-analysis-marketsynapse-research-y9nsf/" target="_blank">Brakes Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lnteractive-whiteboard-solution-industry-tsmsc/" target="_blank">Lnteractive Whiteboard Solution Industry 4.0 Market Adoption</a></p>

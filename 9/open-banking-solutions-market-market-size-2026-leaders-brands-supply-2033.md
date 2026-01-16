@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-banking-solutions-market-size-2026-leaders-brands-kw7oe/" target="_blank">Open Banking Solutions Market Market Size 2026 | Leaders, Brands & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automated-teller-machine-atm-security-bizce/" target="_blank">Latin America Automated Teller Machine ATM Security and Safety Market Industry Competitive Strategy</a></p>

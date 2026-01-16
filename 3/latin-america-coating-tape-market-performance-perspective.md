@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-coating-tape-market-performance-nk4uf/" target="_blank">Latin America Coating Tape Market Performance Perspective</a></p>

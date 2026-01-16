@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-generation-oncology-devices-industry-40-adoption-insights-xwhcf/" target="_blank">Next-generation Oncology Devices Industry 4.0 Adoption Insights</a></p>

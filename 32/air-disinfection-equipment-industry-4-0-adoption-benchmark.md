@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-disinfection-equipment-industry-vfljf/" target="_blank">Air Disinfection Equipment Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sulphonated-napthalene-formaldehyde-industry-gi54f/" target="_blank">Sulphonated Napthalene Formaldehyde Industry 4.0 Market Adoption</a></p>

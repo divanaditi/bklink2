@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasound-transcranial-doppler-blood-flow-analyzer-hmjyf/" target="_blank">Ultrasound Transcranial Doppler Blood Flow Analyzer Industry 4.0 Adoption Status</a></p>

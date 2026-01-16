@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-capsule-compound-machine-market-uobff/" target="_blank">South Korea Capsule Compound Machine Market Technology Trends</a></p>

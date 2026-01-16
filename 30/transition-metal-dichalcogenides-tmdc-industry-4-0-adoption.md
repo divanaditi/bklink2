@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transition-metal-dichalcogenides-tmdc-industry-40-9cxde/" target="_blank">Transition Metal Dichalcogenides (tmdc) Industry 4.0 Adoption</a></p>

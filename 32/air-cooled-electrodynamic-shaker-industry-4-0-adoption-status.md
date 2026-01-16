@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-cooled-electrodynamic-shaker-industry-mi1vf/" target="_blank">Air Cooled Electrodynamic Shaker Industry 4.0 Adoption Status</a></p>

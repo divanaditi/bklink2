@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hr-compliance-software-market-industry-competitive-pci6e/" target="_blank">Latin America HR Compliance Software Market Industry Competitive Configuration</a></p>

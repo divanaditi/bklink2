@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-digital-pathology-industry-40-adoption-7qife/" target="_blank">Ai In Digital Pathology Industry 4.0 Adoption Outlook</a></p>

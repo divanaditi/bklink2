@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-smart-city-big-data-service-bdaas-market-aogjf/" target="_blank">Europe Smart City Big Data as a Service (BDaaS) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

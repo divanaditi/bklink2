@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-corner-modular-sofa-industry-40-adoption-kriof/" target="_blank">Outdoor Corner Modular Sofa Industry 4.0 Adoption</a></p>

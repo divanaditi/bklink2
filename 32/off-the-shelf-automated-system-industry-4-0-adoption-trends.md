@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/off-the-shelf-automated-system-industry-cix9f/" target="_blank">Off-the-shelf Automated System Industry 4.0 Adoption Trends</a></p>

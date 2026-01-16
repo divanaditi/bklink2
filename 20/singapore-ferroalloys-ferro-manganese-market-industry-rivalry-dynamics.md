@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ferroalloys-ferro-manganese-market-industry-khyuf/" target="_blank">Singapore Ferroalloys (Ferro Manganese) Market Industry Rivalry Dynamics</a></p>

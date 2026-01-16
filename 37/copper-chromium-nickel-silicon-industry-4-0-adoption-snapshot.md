@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copper-chromium-nickel-silicon-industry-40-adoption-gluff/" target="_blank">Copper Chromium Nickel Silicon Industry 4.0 Adoption Snapshot</a></p>

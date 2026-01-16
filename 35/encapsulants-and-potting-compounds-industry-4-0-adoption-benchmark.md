@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/encapsulants-potting-compounds-industry-40-adoption-htwqe/" target="_blank">Encapsulants And Potting Compounds Industry 4.0 Adoption Benchmark</a></p>

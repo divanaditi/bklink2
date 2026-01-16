@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-usb-charging-lighter-market-industry-7fjyf/" target="_blank">Brazil USB Charging Lighter Market Industry Concentration Review</a></p>

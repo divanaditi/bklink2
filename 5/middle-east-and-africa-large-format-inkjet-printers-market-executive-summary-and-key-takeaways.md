@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-large-format-inkjet-z0gqf/" target="_blank">Middle East and Africa Large Format Inkjet Printers Market Executive Summary and Key Takeaways</a></p>

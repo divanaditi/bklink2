@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/off-grid-energy-storage-systems-professional-market-o8vde/" target="_blank">Off-grid Energy Storage Systems Professional Market Innovation Risk Landscape</a></p>

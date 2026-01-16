@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-driving-footwear-market-competitive-positioning-5wkgf/" target="_blank">South Korea Driving Footwear Market Competitive Positioning Review</a></p>

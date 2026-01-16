@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-high-performance-liquid-chromatography-j5brf/" target="_blank">Ultra High-performance Liquid Chromatography Systems Industry 4.0 Adoption</a></p>

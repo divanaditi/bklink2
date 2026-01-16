@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-metal-sputtering-target-industry-40-adoption-6pvke/" target="_blank">High Purity Metal Sputtering Target Industry 4.0 Adoption Trends</a></p>

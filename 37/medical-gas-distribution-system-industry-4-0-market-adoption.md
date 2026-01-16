@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-gas-distribution-system-industry-40-market-hgt6c/" target="_blank">Medical Gas Distribution System Industry 4.0 Market Adoption</a></p>

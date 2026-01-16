@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-healthcare-saas-software-industry-outlook-2030-o5isf/" target="_blank">Brazil Healthcare Saas Software Industry Outlook 2030+</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fenimo-soft-magnetic-powder-industry-40-adoption-yb7me/" target="_blank">Fenimo Soft Magnetic Powder Industry 4.0 Adoption Status</a></p>

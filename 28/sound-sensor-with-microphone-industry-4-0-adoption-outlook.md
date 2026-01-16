@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sound-sensor-microphone-industry-40-adoption-outlook-r7g3f/" target="_blank">Sound Sensor With Microphone Industry 4.0 Adoption Outlook</a></p>

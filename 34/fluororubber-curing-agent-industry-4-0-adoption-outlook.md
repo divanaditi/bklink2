@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluororubber-curing-agent-industry-40-adoption-outlook-wsg6e/" target="_blank">Fluororubber Curing Agent Industry 4.0 Adoption Outlook</a></p>

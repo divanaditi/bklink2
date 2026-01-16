@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cloud-enabling-technologies-market-w1kbe/" target="_blank">Latin America Cloud Enabling Technologies Market Industry Competitive Framework</a></p>

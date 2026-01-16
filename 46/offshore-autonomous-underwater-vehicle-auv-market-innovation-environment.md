@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-autonomous-underwater-vehicle-auv-market-innovation-roaaf/" target="_blank">Offshore Autonomous Underwater Vehicle (auv) Market Innovation Environment</a></p>

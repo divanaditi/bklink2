@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-clip-systems-hunting-industry-40-market-cughf/" target="_blank">Thermal Clip On Systems For Hunting Industry 4.0 Market Adoption</a></p>

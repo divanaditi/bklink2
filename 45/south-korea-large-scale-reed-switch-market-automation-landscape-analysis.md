@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-large-scale-reed-switch-market-cu25f/" target="_blank">South Korea Large-scale Reed Switch Market Automation Landscape Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-service-kiosk-industry-40-adoption-snapshot-lead-qualification-fmkjf/" target="_blank">Self-service Kiosk Industry 4.0 Adoption Snapshot</a></p>

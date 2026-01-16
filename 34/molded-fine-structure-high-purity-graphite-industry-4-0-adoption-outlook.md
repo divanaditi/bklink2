@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molded-fine-structure-high-purity-graphite-industry-hrwjc/" target="_blank">Molded Fine Structure High Purity Graphite Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-heating-ventilation-air-conditioning-industry-nb2cf/" target="_blank">Automotive Heating, Ventilation And Air Conditioning Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-allyl-methacrylate-ama-cas-96-05-9-market-environmental-0jksf/" target="_blank">Japan Allyl Methacrylate (ama) (cas 96-05-9) Market Environmental Risk Assessment</a></p>

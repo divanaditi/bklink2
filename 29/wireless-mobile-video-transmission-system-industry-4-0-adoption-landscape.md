@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-mobile-video-transmission-system-industry-40-ymv8f/" target="_blank">Wireless Mobile Video Transmission System Industry 4.0 Adoption Landscape</a></p>

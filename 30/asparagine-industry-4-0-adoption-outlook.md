@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asparagine-industry-40-adoption-outlook-surveyflow-insights-jq3se/" target="_blank">Asparagine Industry 4.0 Adoption Outlook</a></p>

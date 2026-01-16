@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-truck-mounted-lifts-market-industry-competitive-e9cbf/" target="_blank">Latin America Truck-Mounted Lifts Market Industry Competitive Balance</a></p>

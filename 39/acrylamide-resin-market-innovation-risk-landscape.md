@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylamide-resin-market-innovation-risk-landscape-qzglf/" target="_blank">Acrylamide Resin Market Innovation Risk Landscape</a></p>

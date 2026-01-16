@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-out-of-home-food-beverages-market-dnnte/" target="_blank">United Kingdom Out-of-home Food And Beverages Market ESG Maturity Trends</a></p>

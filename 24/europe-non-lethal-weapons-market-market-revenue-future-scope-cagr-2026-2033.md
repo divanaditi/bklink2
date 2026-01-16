@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-non-lethal-weapons-market-revenue-future-scope-cagr-2nvzf/" target="_blank">Europe Non-Lethal Weapons Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stretch-wrapping-machinery-industry-40-adoption-trends-ocjcf/" target="_blank">Stretch Wrapping Machinery Industry 4.0 Adoption Trends</a></p>

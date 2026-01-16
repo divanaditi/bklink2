@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/branding-industry-40-adoption-outlook-obsidian-frontier-labs-vbozf/" target="_blank">Branding Industry 4.0 Adoption Outlook</a></p>

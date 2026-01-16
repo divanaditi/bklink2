@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-graphene-thermal-adhesive-regional-performance-ehoxf/" target="_blank">Brazil Graphene Thermal Adhesive Regional Performance Comparison</a></p>

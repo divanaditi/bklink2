@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animation-gaming-industry-40-adoption-status-cleanamp-analytics-restf/" target="_blank">Animation And Gaming Industry 4.0 Adoption Status</a></p>

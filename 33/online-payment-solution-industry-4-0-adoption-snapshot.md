@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-payment-solution-industry-40-adoption-v33vf/" target="_blank">Online Payment Solution Industry 4.0 Adoption Snapshot</a></p>

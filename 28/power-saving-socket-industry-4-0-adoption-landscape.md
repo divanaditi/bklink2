@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-saving-socket-industry-40-adoption-landscape-9rejf/" target="_blank">Power Saving Socket Industry 4.0 Adoption Landscape</a></p>

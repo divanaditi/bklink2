@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blister-packaging-machinery-retail-industry-40-jj4zf/" target="_blank">Blister Packaging Machinery In Retail Industry 4.0 Adoption Landscape</a></p>

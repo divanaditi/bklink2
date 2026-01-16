@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-industrial-vehicles-sales-market-esg-impact-wsbhe/" target="_blank">France Industrial Vehicles Sales Market ESG Impact Dynamics</a></p>

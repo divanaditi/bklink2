@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-canvas-industry-40-adoption-trends-qdh6c/" target="_blank">Military Canvas Industry 4.0 Adoption Trends</a></p>

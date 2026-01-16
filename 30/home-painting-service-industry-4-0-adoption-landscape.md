@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-painting-service-industry-40-adoption-landscape-sc1xf/" target="_blank">Home Painting Service Industry 4.0 Adoption Landscape</a></p>

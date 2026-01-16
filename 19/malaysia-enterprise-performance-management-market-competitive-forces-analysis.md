@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-enterprise-performance-management-market-competitive-8h5tf/" target="_blank">Malaysia Enterprise Performance Management Market Competitive Forces Analysis</a></p>

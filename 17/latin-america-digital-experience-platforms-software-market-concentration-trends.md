@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-experience-platforms-software-bj5je/" target="_blank">Latin America Digital Experience Platforms Software Market Concentration Trends</a></p>

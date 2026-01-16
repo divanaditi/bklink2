@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-anti-theft-window-market-competitive-balance-wxwpf/" target="_blank">Singapore Anti theft Window Market Competitive Balance Outlook</a></p>

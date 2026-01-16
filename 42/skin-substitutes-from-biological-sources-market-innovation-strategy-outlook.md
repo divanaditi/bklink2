@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-substitutes-from-biological-sources-market-innovation-bumbf/" target="_blank">Skin Substitutes From Biological Sources Market Innovation Strategy Outlook</a></p>

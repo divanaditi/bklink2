@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-3-chloromethyl-124-oxadiazole-cas-51791-12-9-strategic-mvxnf/" target="_blank">Spain 3-(chloromethyl)-1,2,4-oxadiazole Cas 51791-12-9 Strategic Alignment Factors</a></p>

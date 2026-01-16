@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-high-rise-commercial-g5wkf/" target="_blank">United Arab Emirates (UAE) High - Rise Commercial Elevator Market Environmental Impact Trends</a></p>

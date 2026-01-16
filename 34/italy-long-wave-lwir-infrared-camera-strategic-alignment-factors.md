@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-long-wave-lwir-infrared-camera-strategic-alignment-rp7he/" target="_blank">Italy Long-wave (lwir) Infrared Camera Strategic Alignment Factors</a></p>

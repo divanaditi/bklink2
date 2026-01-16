@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pressure-sensitive-adhesive-market-ajxhf/" target="_blank">Latin America Pressure-sensitive Adhesive Market Competitive Structure Outlook</a></p>

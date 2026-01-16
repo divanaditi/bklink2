@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-chassis-domain-controller-cdc-market-innovation-4m79f/" target="_blank">Smart Chassis Domain Controller (cdc) Market Innovation Structure</a></p>

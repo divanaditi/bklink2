@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-feed-inkjet-printer-industry-40-adoption-65dwe/" target="_blank">Continuous Feed Inkjet Printer Industry 4.0 Adoption</a></p>

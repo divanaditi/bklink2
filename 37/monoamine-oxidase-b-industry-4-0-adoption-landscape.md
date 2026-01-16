@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monoamine-oxidase-b-industry-40-adoption-landscape-phjpf/" target="_blank">Monoamine Oxidase-b Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-light-fittings-industry-40-adoption-benchmark-ooyqf/" target="_blank">Emergency Light Fittings Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-k-pop-market-environmental-compliance-jrzcf/" target="_blank">Asia Pacific K-pop Market Environmental Compliance Landscape</a></p>

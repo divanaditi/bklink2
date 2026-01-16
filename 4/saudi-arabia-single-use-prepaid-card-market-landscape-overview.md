@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-single-use-prepaid-card-market-bmzdf/" target="_blank">Saudi Arabia Single-use Prepaid Card Market Landscape Overview</a></p>

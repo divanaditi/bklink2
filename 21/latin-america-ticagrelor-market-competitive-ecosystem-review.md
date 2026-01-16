@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ticagrelor-market-competitive-vtqpe/" target="_blank">Latin America Ticagrelor Market Competitive Ecosystem Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cock-ring-market-positioning-6ilgf/" target="_blank">Brazil Cock Ring Market Positioning Summary</a></p>

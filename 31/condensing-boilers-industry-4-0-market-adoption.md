@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/condensing-boilers-industry-40-market-adoption-axixj-global-reports-nb76e/" target="_blank">Condensing Boilers Industry 4.0 Market Adoption</a></p>

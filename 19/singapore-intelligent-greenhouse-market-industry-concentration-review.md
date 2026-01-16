@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intelligent-greenhouse-market-industry-concentration-lzkpf/" target="_blank">Singapore Intelligent Greenhouse Market Industry Concentration Review</a></p>

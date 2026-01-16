@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-protein-purification-isolation-market-tiopf/" target="_blank">South Korea Protein Purification and Isolation Market Industry Competition Trends</a></p>

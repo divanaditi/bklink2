@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-location-based-services-market-size-2026-fhpte/" target="_blank">Japan Location-based Services Market Market Size 2026 | Regions, Demand & Leaders 2033</a></p>

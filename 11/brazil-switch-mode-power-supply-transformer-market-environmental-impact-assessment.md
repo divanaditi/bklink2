@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-switch-mode-power-supply-transformer-byutf/" target="_blank">Brazil Switch Mode Power Supply Transformer Market Environmental Impact Assessment</a></p>

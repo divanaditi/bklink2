@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-mems-accelerometer-consumer-electronics-market-automation-zmohf/" target="_blank">Japan MEMS Accelerometer for Consumer Electronics Market Automation Integration Risks</a></p>

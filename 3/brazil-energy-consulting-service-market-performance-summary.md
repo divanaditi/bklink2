@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-energy-consulting-service-market-eaw8f/" target="_blank">Brazil Energy Consulting Service Market Performance Summary</a></p>

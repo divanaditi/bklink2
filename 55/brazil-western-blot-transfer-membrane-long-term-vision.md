@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-western-blot-transfer-membrane-long-term-vision-hqavf/" target="_blank">Brazil Western Blot Transfer Membrane Long-Term Vision</a></p>

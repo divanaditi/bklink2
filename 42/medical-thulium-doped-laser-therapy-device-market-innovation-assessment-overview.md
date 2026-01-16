@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-thulium-doped-laser-therapy-device-market-srypf/" target="_blank">Medical Thulium-doped Laser Therapy Device Market Innovation Assessment Overview</a></p>

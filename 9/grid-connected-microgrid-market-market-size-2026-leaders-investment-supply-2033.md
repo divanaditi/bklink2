@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grid-connected-microgrid-market-size-2026-leaders-investment-uefpe/" target="_blank">Grid-connected Microgrid Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ip-development-service-pricing-strategy-analysis-ox1lf/" target="_blank">Latin America Ip Development Service Pricing Strategy Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-portable-rv-ev-power-market-regional-analysis-iy0vf/" target="_blank">Brazil Portable Rv & Ev Power Market Regional Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-short-read-sequencing-market-industry-overview-o608f/" target="_blank">Brazil Short-read Sequencing Market Industry Overview and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-normally-open-solid-state-hk8yf/" target="_blank">United Arab Emirates (UAE) Normally Open Solid State Relay Market Environmental Operating Risks</a></p>

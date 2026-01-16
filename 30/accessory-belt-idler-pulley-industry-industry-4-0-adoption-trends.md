@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/accessory-belt-idler-pulley-industry-40-adoption-jljxf/" target="_blank">Accessory Belt Idler Pulley Industry Industry 4.0 Adoption Trends</a></p>

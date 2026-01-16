@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-books-market-competitive-environment-vurbe/" target="_blank">Singapore Books Market Competitive Environment Snapshot</a></p>

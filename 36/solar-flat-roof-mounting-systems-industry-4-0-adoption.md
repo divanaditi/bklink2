@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-flat-roof-mounting-systems-industry-lv7ne/" target="_blank">Solar & Flat Roof Mounting Systems Industry 4.0 Adoption</a></p>

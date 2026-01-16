@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-remote-starter-industry-40-adoption-analysis-epzof/" target="_blank">Automotive Remote Starter Industry 4.0 Adoption Analysis</a></p>

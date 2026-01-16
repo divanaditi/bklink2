@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-channel-reinforced-isolated-gate-driver-market-ootze/" target="_blank">Single-channel Reinforced Isolated Gate Driver Market Innovation Cost Optimization</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stretch-sleeve-labels-industry-40-market-adoption-lexery-dynamics-oibze/" target="_blank">Stretch Sleeve Labels Industry 4.0 Market Adoption</a></p>

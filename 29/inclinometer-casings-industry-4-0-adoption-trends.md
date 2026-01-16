@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inclinometer-casings-industry-40-adoption-trends-ptrbf/" target="_blank">Inclinometer Casings Industry 4.0 Adoption Trends</a></p>

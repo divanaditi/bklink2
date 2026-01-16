@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-steel-tubes-industry-40-adoption-landscape-zpjoe/" target="_blank">Carbon Steel Tubes Industry 4.0 Adoption Landscape</a></p>

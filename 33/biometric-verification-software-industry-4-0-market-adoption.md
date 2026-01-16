@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometric-verification-software-industry-f71af/" target="_blank">Biometric Verification Software Industry 4.0 Market Adoption</a></p>

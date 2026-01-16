@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrofluorocarbon-fire-extinguishing-agent-ckx4f/" target="_blank">Hydrofluorocarbon Fire Extinguishing Agent Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-dog-oral-care-product-industry-40-adoption-benchmark-ddcrf/" target="_blank">Pet Dog Oral Care Product Industry 4.0 Adoption Benchmark</a></p>

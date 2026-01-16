@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/banana-fiber-composites-market-innovation-lta0f/" target="_blank">Banana Fiber Composites Market Innovation Fundamentals</a></p>

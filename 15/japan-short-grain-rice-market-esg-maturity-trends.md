@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-short-grain-rice-market-esg-maturity-fvbcf/" target="_blank">Japan Short Grain Rice Market ESG Maturity Trends</a></p>

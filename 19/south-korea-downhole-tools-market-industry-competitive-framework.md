@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-downhole-tools-market-industry-fr5zf/" target="_blank">South Korea Downhole Tools Market Industry Competitive Framework</a></p>

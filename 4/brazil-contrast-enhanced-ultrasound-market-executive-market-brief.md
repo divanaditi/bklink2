@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-contrast-enhanced-ultrasound-market-executive-tm9mf/" target="_blank">Brazil Contrast-Enhanced Ultrasound Market Executive Market Brief</a></p>

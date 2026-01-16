@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-scaffolding-rental-services-market-innovation-fustf/" target="_blank">South Korea Scaffolding Rental Services Market Innovation Pipeline</a></p>

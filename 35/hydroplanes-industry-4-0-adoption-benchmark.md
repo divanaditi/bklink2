@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydroplanes-industry-40-adoption-benchmark-i27xe/" target="_blank">Hydroplanes Industry 4.0 Adoption Benchmark</a></p>

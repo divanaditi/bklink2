@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-charging-platform-industry-revye/" target="_blank">Electric Vehicle Charging Platform Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-isolated-heart-perfusion-fx5vf/" target="_blank">North America Isolated Heart Perfusion System Market Environmental Efficiency Outlook</a></p>

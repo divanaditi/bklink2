@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/package-drop-box-industry-40-adoption-trends-nexusy-analytics-e7qmf/" target="_blank">Package Drop Box Industry 4.0 Adoption Trends</a></p>

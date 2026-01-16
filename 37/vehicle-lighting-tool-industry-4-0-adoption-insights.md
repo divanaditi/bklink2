@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-lighting-tool-industry-40-adoption-crnqf/" target="_blank">Vehicle Lighting Tool Industry 4.0 Adoption Insights</a></p>

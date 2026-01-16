@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-permeability-testers-industry-40-adoption-trends-eh0kf/" target="_blank">Gas Permeability Testers Industry 4.0 Adoption Trends</a></p>

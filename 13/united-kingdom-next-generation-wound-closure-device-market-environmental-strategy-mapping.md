@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-next-generation-wound-closure-device-bat8e/" target="_blank">United Kingdom Next Generation Wound Closure Device Market Environmental Strategy Mapping</a></p>

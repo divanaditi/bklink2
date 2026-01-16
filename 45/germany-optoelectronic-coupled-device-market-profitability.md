@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-optoelectronic-coupled-device-market-profitability-hjejf/" target="_blank">Germany Optoelectronic Coupled Device Market Profitability</a></p>

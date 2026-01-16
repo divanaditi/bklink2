@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-spreader-truck-industry-40-market-3wpwc/" target="_blank">Liquid Spreader Truck Industry 4.0 Market Adoption</a></p>

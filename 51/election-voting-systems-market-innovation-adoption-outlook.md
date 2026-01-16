@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/election-voting-systems-market-innovation-adoption-outlook-lgbqf/" target="_blank">Election Voting Systems Market Innovation Adoption Outlook</a></p>

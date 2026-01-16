@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specialty-coffee-shops-industry-40-adoption-zp8sf/" target="_blank">Specialty Coffee Shops Industry 4.0 Adoption Landscape</a></p>

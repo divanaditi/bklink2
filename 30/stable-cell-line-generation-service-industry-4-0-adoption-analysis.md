@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stable-cell-line-generation-service-industry-40-adoption-zppjf/" target="_blank">Stable Cell Line Generation Service Industry 4.0 Adoption Analysis</a></p>

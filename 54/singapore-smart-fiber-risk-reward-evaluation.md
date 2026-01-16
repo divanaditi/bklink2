@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-fiber-riskreward-evaluation-visiomega-research-buyqc/" target="_blank">Singapore Smart Fiber Risk–Reward Evaluation</a></p>

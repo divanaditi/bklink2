@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brake-pad-off-highway-vehicles-industry-40-adoption-zlyuf/" target="_blank">Brake Pad Of Off Highway Vehicles Industry 4.0 Adoption</a></p>

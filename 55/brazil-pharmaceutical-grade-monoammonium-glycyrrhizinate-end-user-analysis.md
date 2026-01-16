@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pharmaceutical-grade-monoammonium-glycyrrhizinate-end-user-w6rff/" target="_blank">Brazil Pharmaceutical Grade Monoammonium Glycyrrhizinate End-User Analysis</a></p>

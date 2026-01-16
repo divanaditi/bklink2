@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isopropylsulfonyl-chloride-cas-10147-37-2-industry-64umf/" target="_blank">Isopropylsulfonyl Chloride Cas 10147-37-2 Industry 4.0 Adoption Analysis</a></p>

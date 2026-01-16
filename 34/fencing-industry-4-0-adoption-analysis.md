@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fencing-industry-40-adoption-analysis-lexexw-network-fv4de/" target="_blank">Fencing Industry 4.0 Adoption Analysis</a></p>

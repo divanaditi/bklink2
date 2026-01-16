@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-garden-sheds-market-ai-capital-deployment-lexexp-dynamics-0l5qe/" target="_blank">Japan Garden Sheds Market AI Capital Deployment</a></p>

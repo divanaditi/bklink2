@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-programmable-logic-devices-monetization-vyqvf/" target="_blank">Italy Programmable Logic Devices Monetization Frameworks</a></p>

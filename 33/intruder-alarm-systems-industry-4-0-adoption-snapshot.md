@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intruder-alarm-systems-industry-40-adoption-aru1f/" target="_blank">Intruder Alarm Systems Industry 4.0 Adoption Snapshot</a></p>

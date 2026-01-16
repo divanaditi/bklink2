@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-3-2-cyanoethylethylamino-4-methoxyphenylacetami-uwgkf/" target="_blank">N-[3-[(2-cyanoethyl)ethylamino]-4-methoxyphenyl]acetamide Cas 19433-94-4 Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/feed-mannanase-industry-40-adoption-urban-mobility-watch-r60vf/" target="_blank">Feed Mannanase Industry 4.0 Adoption</a></p>

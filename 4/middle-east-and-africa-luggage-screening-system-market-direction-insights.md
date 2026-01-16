@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-luggage-screening-system-market-g2hef/" target="_blank">Middle East and Africa Luggage Screening System Market Direction Insights</a></p>

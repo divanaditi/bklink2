@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-laboratory-dog-monetization-frameworks-yfwdf/" target="_blank">Latin America Laboratory Dog Monetization Frameworks</a></p>

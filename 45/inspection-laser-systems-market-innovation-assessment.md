@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inspection-laser-systems-market-innovation-assessment-j8naf/" target="_blank">Inspection Laser Systems Market Innovation Assessment</a></p>

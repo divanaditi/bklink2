@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-insecticides-industry-40-adoption-deepmarketmetrics-lygyf/" target="_blank">Plant Insecticides Industry 4.0 Adoption</a></p>

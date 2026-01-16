@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-stock-exchanges-market-industry-power-dynamics-ixfif/" target="_blank">Malaysia Stock Exchanges Market Industry Power Dynamics</a></p>

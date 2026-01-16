@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polytetrafluoroethylene-ptfe-film-market-psiof/" target="_blank">Latin America Polytetrafluoroethylene (PTFE) Film Market Strategic Competition Review</a></p>

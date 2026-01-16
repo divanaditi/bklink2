@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-rf-spectrum-analyzers-industry-3eeve/" target="_blank">Handheld Rf Spectrum Analyzers Industry 4.0 Adoption Trends</a></p>

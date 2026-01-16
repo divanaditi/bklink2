@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-protein-powder-industry-40-adoption-outlook-i9ezf/" target="_blank">Plant Protein Powder Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/external-flash-memory-market-innovation-evolution-gidkf/" target="_blank">External Flash Memory Market Innovation Evolution</a></p>

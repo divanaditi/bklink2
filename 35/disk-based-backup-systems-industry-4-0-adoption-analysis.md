@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disk-based-backup-systems-industry-40-adoption-analysis-k74je/" target="_blank">Disk Based Backup Systems Industry 4.0 Adoption Analysis</a></p>

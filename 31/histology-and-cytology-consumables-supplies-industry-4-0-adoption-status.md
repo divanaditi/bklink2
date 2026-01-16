@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/histology-cytology-consumables-supplies-industry-wj1je/" target="_blank">Histology And Cytology Consumables Supplies Industry 4.0 Adoption Status</a></p>

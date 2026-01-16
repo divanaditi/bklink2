@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-welding-positioners-market-growth-70lrf/" target="_blank">Middle East and Africa Welding Positioners Market Growth Summary</a></p>

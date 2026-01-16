@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-rotary-friction-welding-machines-market-hel6f/" target="_blank">South Korea Rotary Friction Welding Machines Market Fragmentation Analysis</a></p>

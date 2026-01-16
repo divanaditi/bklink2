@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vehicle-gps-locator-market-industry-h5edf/" target="_blank">Australia Vehicle GPS Locator Market Industry Competition Mapping</a></p>

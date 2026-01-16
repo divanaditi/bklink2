@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-busbar-industry-40-adoption-benchmark-optiquest-analytics-ro1ce/" target="_blank">Composite Busbar Industry 4.0 Adoption Benchmark</a></p>

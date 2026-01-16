@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-cutting-bandsaw-blade-industry-40-adoption-vdd1f/" target="_blank">Metal Cutting Bandsaw Blade Industry 4.0 Adoption Trends</a></p>

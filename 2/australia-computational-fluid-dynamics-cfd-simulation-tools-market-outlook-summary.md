@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-computational-fluid-dynamics-cfd-ujtff/" target="_blank">Australia Computational Fluid Dynamics (CFD) Simulation Tools Market Outlook Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-paint-roller-industry-40-adoption-benchmark-nhtdf/" target="_blank">Manual Paint Roller Industry 4.0 Adoption Benchmark</a></p>

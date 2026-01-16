@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-pure-methylene-diphenyl-diisocyanate-xziyf/" target="_blank">United Arab Emirates (UAE) Pure Methylene Diphenyl Diisocyanate Market Sustainability Cost Implications</a></p>

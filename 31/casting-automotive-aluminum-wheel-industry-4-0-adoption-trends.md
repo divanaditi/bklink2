@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/casting-automotive-aluminum-wheel-industry-1gtte/" target="_blank">Casting Automotive Aluminum Wheel Industry 4.0 Adoption Trends</a></p>

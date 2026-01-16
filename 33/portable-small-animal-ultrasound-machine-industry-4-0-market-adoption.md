@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-small-animal-ultrasound-machine-industry-40-nfw2f/" target="_blank">Portable Small Animal Ultrasound Machine Industry 4.0 Market Adoption</a></p>

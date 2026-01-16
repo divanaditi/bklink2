@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-assessment-services-market-gvzrf/" target="_blank">South Korea Assessment Services Market Power Trends</a></p>

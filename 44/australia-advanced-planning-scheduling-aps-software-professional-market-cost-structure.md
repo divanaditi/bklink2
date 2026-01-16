@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-advanced-planning-scheduling-aps-coxuf/" target="_blank">Australia Advanced Planning & Scheduling (aps) Software Professional Market Cost Structure</a></p>

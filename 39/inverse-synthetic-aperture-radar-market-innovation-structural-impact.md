@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inverse-synthetic-aperture-radar-market-innovation-hqlqf/" target="_blank">Inverse Synthetic Aperture Radar Market Innovation Structural Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-paga-systems-industry-40-market-adoption-lexexh-labs-4d1ie/" target="_blank">Industrial Pa/ga Systems Industry 4.0 Market Adoption</a></p>

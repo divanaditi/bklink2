@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-service-carrier-professional-market-technology-kqinf/" target="_blank">Full-service Carrier Professional Market Technology Innovation Landscape</a></p>

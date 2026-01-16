@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-venture-capital-market-size-vwqye/" target="_blank">United States Venture Capital Market Market Size 2026 | Leaders, Tech & Supply 2033</a></p>

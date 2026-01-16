@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stretchers-market-industry-competition-9o6pe/" target="_blank">Latin America Stretchers Market Industry Competition Mapping</a></p>

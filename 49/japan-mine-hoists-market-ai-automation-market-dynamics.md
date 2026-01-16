@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-mine-hoists-market-ai-automation-dynamics-lexiqh-nexal-group-c7fce/" target="_blank">Japan Mine Hoists Market AI & Automation Market Dynamics</a></p>

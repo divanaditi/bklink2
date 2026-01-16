@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carbohydrate-market-climate-risk-landscape-ehvxe/" target="_blank">Europe Carbohydrate Market Climate Risk Landscape</a></p>

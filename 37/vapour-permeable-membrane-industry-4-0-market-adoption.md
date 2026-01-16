@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vapour-permeable-membrane-industry-40-market-adoption-4qexf/" target="_blank">Vapour Permeable Membrane Industry 4.0 Market Adoption</a></p>

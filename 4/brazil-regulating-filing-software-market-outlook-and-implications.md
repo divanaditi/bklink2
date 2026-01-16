@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-regulating-filing-software-market-outlook-implications-qhg9f/" target="_blank">Brazil Regulating Filing Software Market Outlook and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-factory-system-industry-40-adoption-benchmark-u3ezf/" target="_blank">Virtual Factory System Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-mini-skimmers-market-grpkf/" target="_blank">Middle East and Africa Mini Skimmers Market Performance Overview</a></p>

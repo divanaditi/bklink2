@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-water-infrastructure-repair-lam2f/" target="_blank">Middle East and Africa Water Infrastructure and Repair Technology (WIRT) Market Executive Overview</a></p>

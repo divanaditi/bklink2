@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-complete-blood-count-cbc-professional-market-2c4kf/" target="_blank">Brazil Complete Blood Count (cbc) Professional Market Sustainability Compliance Outlook</a></p>

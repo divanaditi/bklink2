@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automobile-electronically-z1wyf/" target="_blank">Latin America Automobile Electronically Controlled High Pressure Common Rail Diesel Engine Industry Vertical Penetration</a></p>

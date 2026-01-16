@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reactive-power-controller-market-innovation-industry-p2xjf/" target="_blank">Reactive Power Controller Market Innovation Industry Fundamentals</a></p>

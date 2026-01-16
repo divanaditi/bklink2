@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-lead-acid-battery-market-innovation-ztrvf/" target="_blank">High Temperature Lead-acid Battery Market Innovation Productivity Impact</a></p>

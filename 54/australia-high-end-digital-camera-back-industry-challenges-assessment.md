@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-end-digital-camera-back-industry-challenges-fnp1f/" target="_blank">Australia High End Digital Camera Back Industry Challenges Assessment</a></p>

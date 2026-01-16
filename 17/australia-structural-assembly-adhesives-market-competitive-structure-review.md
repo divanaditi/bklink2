@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-structural-assembly-adhesives-bwzof/" target="_blank">Australia Structural Assembly Adhesives Market Competitive Structure Review</a></p>

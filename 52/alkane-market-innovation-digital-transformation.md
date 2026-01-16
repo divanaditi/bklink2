@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alkane-market-innovation-digital-transformation-surveytrail-hjcje/" target="_blank">Alkane Market Innovation Digital Transformation</a></p>

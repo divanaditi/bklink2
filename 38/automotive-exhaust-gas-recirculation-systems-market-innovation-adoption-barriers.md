@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-exhaust-gas-recirculation-systems-market-zpnof/" target="_blank">Automotive Exhaust Gas Recirculation Systems Market Innovation Adoption Barriers</a></p>

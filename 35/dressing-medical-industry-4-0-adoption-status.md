@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dressing-medical-industry-40-adoption-status-vdbrf/" target="_blank">Dressing Medical Industry 4.0 Adoption Status</a></p>

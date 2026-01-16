@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-accommodation-booking-market-innovation-wo08f/" target="_blank">Online Accommodation Booking Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-service-procurement-solution-market-development-axgwf/" target="_blank">Brazil Service Procurement Solution Market Development Overview</a></p>

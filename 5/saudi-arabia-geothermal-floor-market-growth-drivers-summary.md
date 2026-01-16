@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-geothermal-floor-market-growth-jgtxf/" target="_blank">Saudi Arabia Geothermal Floor Market Growth Drivers Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-human-capital-management-market-industry-3eqse/" target="_blank">Australia Human Capital Management Market Industry Structure Outlook</a></p>

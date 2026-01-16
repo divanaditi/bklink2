@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ampso-cas-68399-79-1-market-innovation-readiness-9jmvf/" target="_blank">Ampso Cas 68399-79-1 Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-acetylamino-5-bromopyridine-industry-40-market-adoption-lqsgf/" target="_blank">2-acetylamino-5-bromopyridine Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-high-purity-sicl4-market-automation-technology-impact-d0c2e/" target="_blank">Japan High Purity SiCl4 Market Automation Technology Impact</a></p>

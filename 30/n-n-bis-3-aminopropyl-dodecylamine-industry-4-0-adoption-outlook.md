@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-bis3-aminopropyldodecylamine-industry-40-adoption-nxurf/" target="_blank">N,n-bis(3-aminopropyl)dodecylamine Industry 4.0 Adoption Outlook</a></p>

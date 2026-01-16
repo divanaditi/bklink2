@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/localized-temperature-therapy-product-industry-40-2r6yc/" target="_blank">Localized Temperature Therapy Product Industry 4.0 Adoption Outlook</a></p>

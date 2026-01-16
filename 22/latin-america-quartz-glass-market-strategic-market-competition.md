@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-quartz-glass-market-strategic-competition-unwqf/" target="_blank">Latin America Quartz Glass Market Strategic Market Competition</a></p>

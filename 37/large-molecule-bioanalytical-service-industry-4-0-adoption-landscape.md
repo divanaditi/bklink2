@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-molecule-bioanalytical-service-industry-40-adoption-wpgif/" target="_blank">Large Molecule Bioanalytical Service Industry 4.0 Adoption Landscape</a></p>

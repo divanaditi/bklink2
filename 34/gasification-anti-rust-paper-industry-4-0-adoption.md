@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gasification-anti-rust-paper-industry-40-adoption-brwee/" target="_blank">Gasification Anti-rust Paper Industry 4.0 Adoption</a></p>

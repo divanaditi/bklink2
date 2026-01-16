@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-resistivity-tester-industry-40-adoption-analysis-oyyqf/" target="_blank">Metal Resistivity Tester Industry 4.0 Adoption Analysis</a></p>

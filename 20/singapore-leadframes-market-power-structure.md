@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-leadframes-market-power-structure-synergy-insight-group-m4iuf/" target="_blank">Singapore Leadframes Market Power Structure</a></p>

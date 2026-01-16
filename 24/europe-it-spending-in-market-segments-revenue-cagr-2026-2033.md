@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-spending-market-segments-revenue-cagr-2026-2033-wjbff/" target="_blank">Europe IT Spending In Market Segments, Revenue & CAGR 2026-2033</a></p>

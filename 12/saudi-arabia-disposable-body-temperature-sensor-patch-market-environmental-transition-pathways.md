@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-disposable-body-temperature-sensor-patch-akdqf/" target="_blank">Saudi Arabia Disposable Body Temperature Sensor Patch Market Environmental Transition Pathways</a></p>

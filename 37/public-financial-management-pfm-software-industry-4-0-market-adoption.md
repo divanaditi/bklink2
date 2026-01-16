@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-financial-management-pfm-software-hwwdf/" target="_blank">Public Financial Management (pfm) Software Industry 4.0 Market Adoption</a></p>

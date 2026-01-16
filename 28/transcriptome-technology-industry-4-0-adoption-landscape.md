@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transcriptome-technology-industry-40-adoption-gqdaf/" target="_blank">Transcriptome Technology Industry 4.0 Adoption Landscape</a></p>

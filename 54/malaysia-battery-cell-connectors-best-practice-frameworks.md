@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-battery-cell-connectors-best-practice-frameworks-r7asc/" target="_blank">Malaysia Battery Cell Connectors Best Practice Frameworks</a></p>

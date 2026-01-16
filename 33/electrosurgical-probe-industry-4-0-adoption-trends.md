@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrosurgical-probe-industry-40-adoption-trends-quanterf-dynamics-zarnc/" target="_blank">Electrosurgical Probe Industry 4.0 Adoption Trends</a></p>

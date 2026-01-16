@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-short-wavelength-infrared-fixed-vl4gf/" target="_blank">United Arab Emirates (UAE) Short Wavelength Infrared Fixed Focus Lenses Market Sustainability Investment Trends</a></p>

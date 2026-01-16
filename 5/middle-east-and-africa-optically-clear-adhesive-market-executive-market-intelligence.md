@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-optically-clear-adhesive-market-uwvxf/" target="_blank">Middle East and Africa Optically Clear Adhesive Market Executive Market Intelligence</a></p>

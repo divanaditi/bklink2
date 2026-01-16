@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-cartridges-industry-40-adoption-axusq-synix-group-3buwf/" target="_blank">Pharmaceutical Cartridges Industry 4.0 Adoption</a></p>

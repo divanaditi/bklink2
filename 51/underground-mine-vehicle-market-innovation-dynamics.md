@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/underground-mine-vehicle-market-innovation-dynamics-2ff2f/" target="_blank">Underground Mine Vehicle Market Innovation Dynamics</a></p>

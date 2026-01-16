@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-analog-mixed-signal-ip-market-rb6zf/" target="_blank">Malaysia Analog and Mixed Signal IP Market Competitive Positioning Review</a></p>

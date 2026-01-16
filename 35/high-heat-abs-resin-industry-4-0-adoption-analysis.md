@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-heat-abs-resin-industry-40-adoption-analysis-40a7e/" target="_blank">High Heat Abs Resin Industry 4.0 Adoption Analysis</a></p>

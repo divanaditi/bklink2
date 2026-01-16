@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-manual-valve-market-evolution-9bwyf/" target="_blank">Middle East and Africa Manual Valve Market Evolution and Outlook</a></p>

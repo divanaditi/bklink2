@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sandwich-type-busbar-trunking-systems-industry-72xkf/" target="_blank">Sandwich Type Busbar Trunking Systems Industry 4.0 Adoption Snapshot</a></p>

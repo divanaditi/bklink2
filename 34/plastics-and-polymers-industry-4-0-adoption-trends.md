@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastics-polymers-industry-40-adoption-trends-lexexp-solutions-eohhe/" target="_blank">Plastics And Polymers Industry 4.0 Adoption Trends</a></p>

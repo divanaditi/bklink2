@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alloy-steel-pipe-industry-40-adoption-landscape-wpxpf/" target="_blank">Alloy Steel Pipe Industry 4.0 Adoption Landscape</a></p>

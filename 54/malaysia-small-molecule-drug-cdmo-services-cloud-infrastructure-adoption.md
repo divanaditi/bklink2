@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-small-molecule-drug-cdmo-services-cloud-ikifc/" target="_blank">Malaysia Small Molecule Drug Cdmo Services Cloud Infrastructure Adoption</a></p>

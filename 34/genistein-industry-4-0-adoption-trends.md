@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genistein-industry-40-adoption-trends-lexers-global-1nxxe/" target="_blank">Genistein Industry 4.0 Adoption Trends</a></p>

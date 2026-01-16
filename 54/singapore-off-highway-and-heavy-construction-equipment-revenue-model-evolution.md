@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-off-highway-heavy-construction-equipment-revenue-fqbnc/" target="_blank">Singapore Off Highway And Heavy Construction Equipment Revenue Model Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-pyrometer-industry-40-adoption-benchmark-smarttrend-insights-n2n1e/" target="_blank">Fixed Pyrometer Industry 4.0 Adoption Benchmark</a></p>

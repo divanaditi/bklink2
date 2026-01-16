@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-emergency-shutdown-systems-esd-market-strategic-kmurf/" target="_blank">Brazil Emergency Shutdown Systems (ESD) Market Strategic Rivalry Outlook</a></p>

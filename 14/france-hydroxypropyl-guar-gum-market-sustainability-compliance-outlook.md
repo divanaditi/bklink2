@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hydroxypropyl-guar-gum-market-sustainability-compliance-l5nbe/" target="_blank">France Hydroxypropyl Guar Gum Market Sustainability Compliance Outlook</a></p>

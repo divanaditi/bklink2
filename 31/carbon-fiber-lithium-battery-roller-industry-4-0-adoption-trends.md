@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-fiber-lithium-battery-roller-industry-40-adoption-ktehe/" target="_blank">Carbon Fiber Lithium Battery Roller Industry 4.0 Adoption Trends</a></p>

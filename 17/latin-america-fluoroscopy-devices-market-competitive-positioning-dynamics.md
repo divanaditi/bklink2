@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fluoroscopy-devices-market-competitive-ahwee/" target="_blank">Latin America Fluoroscopy Devices Market Competitive Positioning Dynamics</a></p>

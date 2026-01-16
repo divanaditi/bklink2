@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chloromethanesulfonyl-chloride-cas-3518-65-8-odcaf/" target="_blank">Chloromethanesulfonyl Chloride Cas 3518-65-8 Industry 4.0 Adoption Snapshot</a></p>

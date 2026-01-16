@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sideboard-industry-40-adoption-snapshot-horizonmetrics-pro-40tzf/" target="_blank">Sideboard Industry 4.0 Adoption Snapshot</a></p>

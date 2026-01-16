@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-thermal-insulation-boards-industry-40-adoption-sdize/" target="_blank">Building Thermal Insulation Boards Industry 4.0 Adoption Landscape</a></p>

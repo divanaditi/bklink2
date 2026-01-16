@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-standing-raising-aids-market-automation-trends-lqflf/" target="_blank">Japan Standing & Raising Aids Market Automation Trends</a></p>

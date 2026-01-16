@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-instrument-switch-industry-40-adoption-ddwpf/" target="_blank">Automotive Instrument Switch Industry 4.0 Adoption Status</a></p>

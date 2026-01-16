@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-commercial-real-estate-market-size-2026-ydtdf/" target="_blank">Spain Commercial Real Estate Market Market Size 2026 | ROI, Tech & Demand 2033</a></p>

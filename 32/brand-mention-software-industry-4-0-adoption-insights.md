@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brand-mention-software-industry-40-adoption-insights-0snkf/" target="_blank">Brand Mention Software Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-vehicle-drive-module-industry-40-adoption-3xo5f/" target="_blank">New Energy Vehicle Drive Module Industry 4.0 Adoption Trends</a></p>

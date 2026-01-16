@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alloy-tool-steels-industry-40-adoption-insights-proanalytics-market-ordjf/" target="_blank">Alloy Tool Steels Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-in-board-rigid-inflatable-boats-market-trajectory-dabrf/" target="_blank">https://www.linkedin.com/pulse/singapore-in-board-rigid-inflatable-boats-market-trajectory-dabrf/</a></p>

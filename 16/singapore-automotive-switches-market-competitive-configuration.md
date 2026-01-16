@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-switches-market-competitive-atopf/" target="_blank">Singapore Automotive Switches Market Competitive Configuration</a></p>

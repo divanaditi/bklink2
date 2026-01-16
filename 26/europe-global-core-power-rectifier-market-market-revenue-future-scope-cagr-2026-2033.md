@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-global-core-power-rectifier-market-97p2e/" target="_blank">Europe Global Core Power Rectifier Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

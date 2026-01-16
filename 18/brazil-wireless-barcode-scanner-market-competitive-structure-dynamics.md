@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-barcode-scanner-market-competitive-structure-g4qke/" target="_blank">Brazil Wireless Barcode Scanner Market Competitive Structure Dynamics</a></p>

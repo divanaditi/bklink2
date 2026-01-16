@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-animal-softgel-capsule-industry-40-adoption-outlook-bx8hf/" target="_blank">Non-animal Softgel Capsule Industry 4.0 Adoption Outlook</a></p>

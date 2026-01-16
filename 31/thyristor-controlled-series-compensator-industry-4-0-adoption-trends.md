@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thyristor-controlled-series-compensator-industry-nsize/" target="_blank">Thyristor Controlled Series Compensator Industry 4.0 Adoption Trends</a></p>

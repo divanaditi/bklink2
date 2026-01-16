@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gmo-labelling-food-beverage-industry-40-adoption-mo5qf/" target="_blank">Gmo Labelling Food & Beverage Industry 4.0 Adoption</a></p>

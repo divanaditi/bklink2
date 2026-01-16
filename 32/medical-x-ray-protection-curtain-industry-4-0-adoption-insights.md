@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-x-ray-protection-curtain-industry-40-adoption-vwonf/" target="_blank">Medical X-ray Protection Curtain Industry 4.0 Adoption Insights</a></p>

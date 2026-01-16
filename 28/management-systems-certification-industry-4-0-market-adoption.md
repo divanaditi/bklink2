@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/management-systems-certification-industry-40-market-djclf/" target="_blank">Management Systems Certification Industry 4.0 Market Adoption</a></p>

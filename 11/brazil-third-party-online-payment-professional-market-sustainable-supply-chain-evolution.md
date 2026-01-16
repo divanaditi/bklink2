@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-third-party-online-payment-professional-n4nyf/" target="_blank">Brazil Third Party Online Payment Professional Market Sustainable Supply Chain Evolution</a></p>

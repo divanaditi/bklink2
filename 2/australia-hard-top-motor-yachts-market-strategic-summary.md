@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hard-top-motor-yachts-market-strategic-summary-b3xff/" target="_blank">Australia Hard-Top Motor Yachts Market Strategic Summary</a></p>

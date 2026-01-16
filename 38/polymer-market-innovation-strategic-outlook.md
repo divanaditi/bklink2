@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-market-innovation-strategic-outlook-bkcwf/" target="_blank">Polymer Market Innovation Strategic Outlook</a></p>

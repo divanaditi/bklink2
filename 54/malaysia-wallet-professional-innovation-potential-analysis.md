@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wallet-professional-innovation-potential-sparc/" target="_blank">Malaysia Wallet Professional Innovation Potential Analysis</a></p>

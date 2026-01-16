@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-swivels-market-environmental-innovation-outlook-pnd8f/" target="_blank">Spain Swivels Market Environmental Innovation Outlook</a></p>

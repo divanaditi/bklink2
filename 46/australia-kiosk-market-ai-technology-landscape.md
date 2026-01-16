@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-kiosk-market-ai-technology-landscape-researchridge-market-s3zae/" target="_blank">Australia Kiosk Market AI Technology Landscape</a></p>

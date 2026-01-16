@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gambling-betting-industry-40-adoption-outlook-insightzenith-6h3nf/" target="_blank">Gambling And Betting Industry 4.0 Adoption Outlook</a></p>

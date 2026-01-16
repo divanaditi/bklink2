@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-decorative-foil-balloons-industry-40-adoption-vvwre/" target="_blank">Covid-19 Decorative Foil Balloons Industry 4.0 Adoption Analysis</a></p>

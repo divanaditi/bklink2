@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/combination-fire-smoke-dampers-industry-2kmhf/" target="_blank">Combination Fire And Smoke Dampers Industry 4.0 Adoption Trends</a></p>

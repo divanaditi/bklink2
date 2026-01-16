@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-home-professional-market-innovation-industry-fundamentals-bqmue/" target="_blank">Fiber To The Home Professional Market Innovation Industry Fundamentals</a></p>

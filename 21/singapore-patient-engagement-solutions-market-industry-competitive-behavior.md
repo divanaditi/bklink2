@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-patient-engagement-solutions-market-bsaie/" target="_blank">Singapore Patient Engagement Solutions Market Industry Competitive Behavior</a></p>

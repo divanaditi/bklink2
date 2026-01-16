@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-military-radio-frequency-rf-components-hducf/" target="_blank">Europe Military Radio Frequency (RF) Components Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-blown-film-extruder-market-esg-performance-mymke/" target="_blank">France Korea Blown Film Extruder Market ESG Performance Trends</a></p>

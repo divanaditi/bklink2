@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-automated-guided-vehicle-agv-market-size-2026-gtm0f/" target="_blank">Hospital Automated Guided Vehicle AGV Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

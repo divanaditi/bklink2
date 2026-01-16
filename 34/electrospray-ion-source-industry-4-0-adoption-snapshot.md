@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrospray-ion-source-industry-40-adoption-snapshot-xazbf/" target="_blank">Electrospray Ion Source Industry 4.0 Adoption Snapshot</a></p>

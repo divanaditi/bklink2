@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corporate-recruitment-process-outsourcing-industry-40-hqubf/" target="_blank">Corporate Recruitment Process Outsourcing Industry 4.0 Adoption Landscape</a></p>

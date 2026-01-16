@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tools-erp-software-market-strategic-rivalry-kvzle/" target="_blank">Latin America Tools for ERP Software Market Strategic Rivalry Outlook</a></p>

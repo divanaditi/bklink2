@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-silicon-ferrosilicon-market-competition-kxqrf/" target="_blank">Latin America Silicon and Ferrosilicon Market Competition Assessment</a></p>

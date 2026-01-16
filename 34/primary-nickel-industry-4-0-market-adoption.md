@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-nickel-industry-40-market-adoption-insightpros-research-hps8e/" target="_blank">Primary Nickel Industry 4.0 Market Adoption</a></p>

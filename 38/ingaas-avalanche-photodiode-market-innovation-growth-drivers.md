@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ingaas-avalanche-photodiode-market-innovation-growth-drivers-898af/" target="_blank">Ingaas Avalanche Photodiode Market Innovation Growth Drivers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-enterprise-mobility-market-intelligent-automation-7lpye/" target="_blank">Singapore Enterprise Mobility Market Intelligent Automation Trends</a></p>

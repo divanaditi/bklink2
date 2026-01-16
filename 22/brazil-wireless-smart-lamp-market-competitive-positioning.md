@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-smart-lamp-market-competitive-1getf/" target="_blank">Brazil Wireless Smart Lamp Market Competitive Positioning</a></p>

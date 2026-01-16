@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/talent-acquisition-software-industry-40-adoption-analysis-tmpkf/" target="_blank">Talent Acquisition Software Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-radiographic-film-processors-market-sustainability-vvlwf/" target="_blank">Malaysia Radiographic Film Processors Market Sustainability Compliance Outlook</a></p>

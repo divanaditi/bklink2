@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-acoustic-wave-device-industry-40-adoption-idmtf/" target="_blank">Surface Acoustic Wave Device Industry 4.0 Adoption Analysis</a></p>

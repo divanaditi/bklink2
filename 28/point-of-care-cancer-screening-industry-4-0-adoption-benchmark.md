@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/point-of-care-cancer-screening-industry-40-zg41f/" target="_blank">Point-of-care Cancer Screening Industry 4.0 Adoption Benchmark</a></p>

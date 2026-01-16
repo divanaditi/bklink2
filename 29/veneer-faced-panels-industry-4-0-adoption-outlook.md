@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veneer-faced-panels-industry-40-adoption-outlook-7zfcf/" target="_blank">Veneer-faced Panels Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-automotive-luxury-industry-outlook-2030-macromicro-view-fvw8f/" target="_blank">Spain Automotive Luxury Industry Outlook 2030+</a></p>

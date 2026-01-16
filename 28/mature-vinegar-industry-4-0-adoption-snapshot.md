@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mature-vinegar-industry-40-adoption-snapshot-oftzf/" target="_blank">Mature Vinegar Industry 4.0 Adoption Snapshot</a></p>

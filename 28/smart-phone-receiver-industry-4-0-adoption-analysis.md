@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-phone-receiver-industry-40-adoption-analysis-z19ef/" target="_blank">Smart Phone Receiver Industry 4.0 Adoption Analysis</a></p>

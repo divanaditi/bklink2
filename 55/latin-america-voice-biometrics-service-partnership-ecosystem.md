@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-voice-biometrics-service-partnership-yribf/" target="_blank">Latin America Voice Biometrics Service Partnership Ecosystem</a></p>

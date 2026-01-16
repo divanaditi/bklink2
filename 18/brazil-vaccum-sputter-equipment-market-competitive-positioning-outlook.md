@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vaccum-sputter-equipment-market-competitive-5ysqe/" target="_blank">Brazil Vaccum Sputter Equipment Market Competitive Positioning Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-remote-patient-monitoring-system-market-industry-1hgpf/" target="_blank">Singapore Remote Patient Monitoring System Market Industry Competitive Configuration</a></p>

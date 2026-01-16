@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-scooter-battery-professional-market-innovation-okbnf/" target="_blank">Electric Scooter And Battery Professional Market Innovation Competitive Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wide-format-inkjet-market-innovation-industry-evolution-wrm2e/" target="_blank">Wide Format Inkjet Market Innovation Industry Evolution</a></p>

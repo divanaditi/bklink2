@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-covid-19-medical-imaging-sexaf/" target="_blank">Middle East and Africa Covid-19 Medical Imaging Market Country Analysis</a></p>

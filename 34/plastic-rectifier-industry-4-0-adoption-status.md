@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-rectifier-industry-40-adoption-status-lexexd-global-jlv9e/" target="_blank">Plastic Rectifier Industry 4.0 Adoption Status</a></p>

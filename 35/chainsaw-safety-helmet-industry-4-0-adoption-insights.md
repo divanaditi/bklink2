@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chainsaw-safety-helmet-industry-40-adoption-insights-6rc2e/" target="_blank">Chainsaw Safety Helmet Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-micro-portable-gas-chromatograph-myvsf/" target="_blank">North America Micro Portable Gas Chromatograph Market Environmental Innovation Pathways</a></p>

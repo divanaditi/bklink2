@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-truss-formwork-industry-40-adoption-insights-no6vf/" target="_blank">Steel Truss Formwork Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emobility-charging-infrastructure-industry-40-market-ri9ne/" target="_blank">Emobility Charging Infrastructure Industry 4.0 Market Adoption</a></p>

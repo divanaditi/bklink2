@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slotless-motors-industry-40-market-adoption-pmrpf/" target="_blank">Slotless Motors Industry 4.0 Market Adoption</a></p>

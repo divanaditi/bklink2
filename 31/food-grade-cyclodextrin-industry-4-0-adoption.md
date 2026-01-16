@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-cyclodextrin-industry-40-adoption-zm10e/" target="_blank">Food Grade Cyclodextrin Industry 4.0 Adoption</a></p>

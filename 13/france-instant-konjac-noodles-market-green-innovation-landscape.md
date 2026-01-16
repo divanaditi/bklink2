@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-instant-konjac-noodles-market-green-innovation-landscape-hz87e/" target="_blank">France Instant Konjac Noodles Market Green Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-round-bottom-microplate-strategic-recommendations-eaxgf/" target="_blank">Latin America Round Bottom Microplate Strategic Recommendations</a></p>

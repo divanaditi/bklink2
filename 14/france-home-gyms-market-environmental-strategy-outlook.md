@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-home-gyms-market-environmental-strategy-sxghe/" target="_blank">France Home Gyms Market Environmental Strategy Outlook</a></p>

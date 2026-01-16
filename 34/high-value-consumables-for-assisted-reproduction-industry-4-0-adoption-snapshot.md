@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-value-consumables-assisted-reproduction-industry-zxwle/" target="_blank">High-value Consumables For Assisted Reproduction Industry 4.0 Adoption Snapshot</a></p>

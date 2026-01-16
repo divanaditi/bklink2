@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecular-detection-enzyme-industry-40-adoption-l5qef/" target="_blank">Molecular Detection Enzyme Industry 4.0 Adoption</a></p>

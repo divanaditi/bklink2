@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/porous-metal-industry-40-adoption-benchmark-trendhorizon-market-tunbf/" target="_blank">Porous Metal Industry 4.0 Adoption Benchmark</a></p>

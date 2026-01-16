@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-photobooth-software-apps-market-competitive-divof/" target="_blank">Malaysia Photobooth Software & Apps Market Competitive Structure Dynamics</a></p>

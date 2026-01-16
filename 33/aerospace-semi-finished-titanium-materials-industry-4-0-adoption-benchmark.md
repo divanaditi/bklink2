@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-semi-finished-titanium-materials-industry-am1oc/" target="_blank">Aerospace Semi-finished Titanium Materials Industry 4.0 Adoption Benchmark</a></p>

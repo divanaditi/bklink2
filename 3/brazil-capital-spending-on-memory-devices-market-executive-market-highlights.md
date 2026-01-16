@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-capital-spending-memory-devices-market-executive-2hhbf/" target="_blank">Brazil Capital Spending on Memory Devices Market Executive Market Highlights</a></p>

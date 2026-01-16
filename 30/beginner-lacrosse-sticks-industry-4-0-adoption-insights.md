@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beginner-lacrosse-sticks-industry-40-adoption-insights-vhkkf/" target="_blank">Beginner Lacrosse Sticks Industry 4.0 Adoption Insights</a></p>

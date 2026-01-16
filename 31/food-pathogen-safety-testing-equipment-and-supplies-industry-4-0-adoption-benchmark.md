@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-pathogen-safety-testing-equipment-supplies-industry-viz9e/" target="_blank">Food Pathogen Safety Testing Equipment And Supplies Industry 4.0 Adoption Benchmark</a></p>

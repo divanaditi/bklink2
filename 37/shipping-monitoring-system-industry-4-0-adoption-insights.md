@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shipping-monitoring-system-industry-40-adoption-qyrif/" target="_blank">Shipping Monitoring System Industry 4.0 Adoption Insights</a></p>

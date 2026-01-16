@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boc-d-nva-oh-cas-57521-85-4-industry-40-adoption-shg6f/" target="_blank">Boc-d-nva-oh Cas 57521-85-4 Industry 4.0 Adoption</a></p>

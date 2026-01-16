@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluorosilane-industry-40-adoption-insightworx-research-y2bif/" target="_blank">Fluorosilane Industry 4.0 Adoption</a></p>

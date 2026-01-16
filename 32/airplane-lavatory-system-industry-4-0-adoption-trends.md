@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airplane-lavatory-system-industry-40-adoption-uvrof/" target="_blank">Airplane Lavatory System Industry 4.0 Adoption Trends</a></p>

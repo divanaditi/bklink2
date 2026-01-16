@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-infrared-thermal-imaging-camera-market-ai-differentiation-0toxe/" target="_blank">Malaysia Infrared Thermal Imaging Camera Market AI Differentiation Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-event-based-sensor-market-fa4kf/" target="_blank">Middle East and Africa Event-based Sensor Market Executive Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-centrifugal-submersible-pumps-market-industry-smwif/" target="_blank">Singapore Centrifugal Submersible Pumps Market Industry Rivalry Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-notepad-market-strategy-overview-am9lf/" target="_blank">Latin America Digital Notepad Market Strategy Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-bio-pharmaceutical-logistics-market-segments-lsscf/" target="_blank">Europe Bio-Pharmaceutical Logistics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

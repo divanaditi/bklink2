@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-digital-teslameter-industry-40-market-adoption-qd29f/" target="_blank">Handheld Digital Teslameter Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-marine-water-desalination-ryatf/" target="_blank">Middle East and Africa Marine Water Desalination Market Strategic Perspective</a></p>

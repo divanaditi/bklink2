@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-network-cameras-video-analytics-faoye/" target="_blank">United Kingdom Network Cameras & Video Analytics Market Climate Transition Trends</a></p>

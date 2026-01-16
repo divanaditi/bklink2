@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fermented-drinks-baverages-market-innovation-xcrqf/" target="_blank">Fermented Drinks And Baverages Market Innovation Forces Analysis</a></p>

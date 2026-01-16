@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/keyless-entry-system-industry-40-adoption-analysis-tykyf/" target="_blank">Keyless Entry System Industry 4.0 Adoption Analysis</a></p>

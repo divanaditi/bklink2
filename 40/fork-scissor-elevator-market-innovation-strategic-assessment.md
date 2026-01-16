@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fork-scissor-elevator-market-innovation-strategic-vjkle/" target="_blank">Fork Scissor Elevator Market Innovation Strategic Assessment</a></p>

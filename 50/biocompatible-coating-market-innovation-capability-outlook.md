@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biocompatible-coating-market-innovation-capability-outlook-bwshe/" target="_blank">Biocompatible Coating Market Innovation Capability Outlook</a></p>

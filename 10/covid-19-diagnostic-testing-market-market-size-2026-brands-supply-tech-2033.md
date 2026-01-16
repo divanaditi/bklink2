@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-diagnostic-testing-market-size-2026-brands-supply-1dovf/" target="_blank">COVID-19 Diagnostic Testing Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

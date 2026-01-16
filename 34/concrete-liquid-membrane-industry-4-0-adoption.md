@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concrete-liquid-membrane-industry-40-adoption-jbpie/" target="_blank">Concrete Liquid Membrane Industry 4.0 Adoption</a></p>

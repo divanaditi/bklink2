@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beverage-wet-strength-label-paper-market-innovation-technology-s9rqe/" target="_blank">Beverage Wet Strength Label Paper Market Innovation Technology Outlook</a></p>

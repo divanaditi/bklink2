@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-compensation-intelligent-vortex-flowmeter-industry-pyruf/" target="_blank">Double Compensation Intelligent Vortex Flowmeter Industry 4.0 Adoption Trends</a></p>

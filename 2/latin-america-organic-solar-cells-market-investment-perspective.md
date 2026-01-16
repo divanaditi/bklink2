@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-organic-solar-cells-market-investment-perspective-z20uf/" target="_blank">Latin America Organic Solar Cells Market Investment Perspective</a></p>

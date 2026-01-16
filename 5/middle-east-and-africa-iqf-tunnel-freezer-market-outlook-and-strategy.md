@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-iqf-tunnel-freezer-market-outlook-eyqjf/" target="_blank">Middle East and Africa IQF Tunnel Freezer Market Outlook and Strategy</a></p>

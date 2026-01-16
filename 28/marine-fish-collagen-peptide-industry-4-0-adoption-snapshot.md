@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-fish-collagen-peptide-industry-40-adoption-zuljf/" target="_blank">Marine Fish Collagen Peptide Industry 4.0 Adoption Snapshot</a></p>

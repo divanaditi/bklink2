@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-diagnostic-stopper-market-automation-xg5xf/" target="_blank">Singapore Diagnostic Stopper Market Automation Digitalization Impact</a></p>

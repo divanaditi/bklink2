@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mining-detonator-best-practice-frameworks-l20yf/" target="_blank">Brazil Mining Detonator Best Practice Frameworks</a></p>

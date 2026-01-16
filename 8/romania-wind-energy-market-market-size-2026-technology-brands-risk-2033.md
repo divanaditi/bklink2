@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/romania-wind-energy-market-size-2026-technology-brands-t5yvf/" target="_blank">Romania Wind Energy Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

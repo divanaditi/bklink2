@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-synchronous-wind-turbine-tower-market-ai-automation-6anof/" target="_blank">Australia Synchronous Wind Turbine Tower Market AI & Automation Transformation</a></p>

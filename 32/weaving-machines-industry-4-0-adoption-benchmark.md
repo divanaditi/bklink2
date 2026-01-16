@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weaving-machines-industry-40-adoption-benchmark-tbqff/" target="_blank">Weaving Machines Industry 4.0 Adoption Benchmark</a></p>

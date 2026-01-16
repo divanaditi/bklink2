@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gastrointestinal-devices-industry-40-adoption-snapshot-9kn5f/" target="_blank">Gastrointestinal Devices Industry 4.0 Adoption Snapshot</a></p>

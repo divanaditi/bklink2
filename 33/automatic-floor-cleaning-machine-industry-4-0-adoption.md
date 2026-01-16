@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-floor-cleaning-machine-industry-40-adoption-xrmrc/" target="_blank">Automatic Floor Cleaning Machine Industry 4.0 Adoption</a></p>

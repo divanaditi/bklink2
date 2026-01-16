@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4k-display-panel-industry-40-adoption-trends-quantiqc-global-a1ryf/" target="_blank">4k Display Panel Industry 4.0 Adoption Trends</a></p>

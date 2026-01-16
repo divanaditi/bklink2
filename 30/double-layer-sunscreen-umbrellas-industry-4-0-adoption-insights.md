@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-layer-sunscreen-umbrellas-industry-ojite/" target="_blank">Double Layer Sunscreen Umbrellas Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electronic-refrigeration-market-environmental-tsdce/" target="_blank">Germany Electronic Refrigeration Market Environmental Exposure Review</a></p>

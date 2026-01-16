@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sipm-based-pet-detector-industry-lmz2f/" target="_blank">Latin America Sipm Based Pet Detector Industry Transformation Path</a></p>

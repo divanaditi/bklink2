@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photocatalytic-composite-material-industry-40-uwhtf/" target="_blank">Photocatalytic Composite Material Industry 4.0 Adoption Landscape</a></p>

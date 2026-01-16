@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-presentation-software-market-industry-competition-dudse/" target="_blank">Australia Presentation Software Market Industry Competition Snapshot</a></p>

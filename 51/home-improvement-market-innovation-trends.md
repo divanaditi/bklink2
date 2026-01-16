@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-improvement-market-innovation-trends-stellar-synergy-research-h3qyf/" target="_blank">Home Improvement Market Innovation Trends</a></p>

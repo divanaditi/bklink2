@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-vehicle-antenna-industry-overview-futurefocus-market-iyaif/" target="_blank">Spain Vehicle Antenna Industry Overview</a></p>

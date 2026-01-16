@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-general-motion-control-gmc-market-strategic-mu55f/" target="_blank">Brazil General Motion Control (GMC) Market Strategic Industry Snapshot</a></p>

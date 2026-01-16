@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screen-printing-machines-industry-40-adoption-o7gzf/" target="_blank">Screen Printing Machines Industry 4.0 Adoption Analysis</a></p>

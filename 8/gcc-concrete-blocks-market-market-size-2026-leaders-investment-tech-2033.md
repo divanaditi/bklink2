@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gcc-concrete-blocks-market-size-2026-leaders-investment-pu6ze/" target="_blank">GCC Concrete Blocks Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

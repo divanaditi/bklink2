@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ip-based-nurse-call-monitoring-system-industry-40-bfcof/" target="_blank">Ip Based Nurse Call Monitoring System Industry 4.0 Market Adoption</a></p>

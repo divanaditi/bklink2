@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nickel-plated-brass-cable-gland-8tyof/" target="_blank">Middle East and Africa Nickel plated Brass Cable Gland Market Scope and Summary</a></p>

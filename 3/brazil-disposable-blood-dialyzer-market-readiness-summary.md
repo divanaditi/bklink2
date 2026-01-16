@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-disposable-blood-dialyzer-market-readiness-vv9ef/" target="_blank">Brazil Disposable Blood Dialyzer Market Readiness Summary</a></p>

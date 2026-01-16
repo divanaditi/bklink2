@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-phone-decorations-market-structure-assessment-7p1pf/" target="_blank">South Korea Mobile Phone Decorations Market Structure Assessment</a></p>

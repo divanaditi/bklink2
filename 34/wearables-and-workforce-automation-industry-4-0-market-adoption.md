@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearables-workforce-automation-industry-40-market-adoption-k4tqe/" target="_blank">Wearables And Workforce Automation Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-isobutylene-ib-market-industry-competitive-rd9hf/" target="_blank">South Korea Isobutylene (IB) Market Industry Competitive Dynamics</a></p>

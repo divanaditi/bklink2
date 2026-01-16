@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-usbl-beacon-technology-adoption-analysis-masterybridge-m5ngc/" target="_blank">Singapore Usbl Beacon Technology Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-managed-content-service-mcaas-market-04hme/" target="_blank">Latin America Managed Content as a Service (MCaaS) Market Competitive Forces Landscape</a></p>

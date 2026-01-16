@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-blackhead-remover-machine-industry-40-adoption-z0b8e/" target="_blank">Electric Blackhead Remover Machine Industry 4.0 Adoption Landscape</a></p>

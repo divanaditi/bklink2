@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-wheel-excavator-market-innovation-technology-ugcxf/" target="_blank">Korea Wheel Excavator Market Innovation Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-racing-games-industry-40-adoption-insights-pcwtf/" target="_blank">Online Racing Games Industry 4.0 Adoption Insights</a></p>

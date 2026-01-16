@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-smoke-alarms-professional-industry-gtyzf/" target="_blank">Battery Smoke Alarms Professional Industry 4.0 Adoption Landscape</a></p>

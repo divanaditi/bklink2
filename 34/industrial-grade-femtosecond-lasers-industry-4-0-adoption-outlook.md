@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-femtosecond-lasers-industry-40-adoption-18qbe/" target="_blank">Industrial Grade Femtosecond Lasers Industry 4.0 Adoption Outlook</a></p>

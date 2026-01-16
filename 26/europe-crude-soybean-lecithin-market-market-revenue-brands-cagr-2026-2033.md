@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crude-soybean-lecithin-market-revenue-brands-te8xe/" target="_blank">Europe Crude Soybean Lecithin Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-sodium-acetate-market-strategic-industry-2ni9f/" target="_blank">South Korea Sodium Acetate Market Strategic Industry Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ski-touring-helmets-industry-40-adoption-analysis-vnm5f/" target="_blank">Ski Touring Helmets Industry 4.0 Adoption Analysis</a></p>

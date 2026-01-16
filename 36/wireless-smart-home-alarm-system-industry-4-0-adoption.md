@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-smart-home-alarm-system-industry-40-adoption-yltvf/" target="_blank">Wireless Smart Home Alarm System Industry 4.0 Adoption</a></p>

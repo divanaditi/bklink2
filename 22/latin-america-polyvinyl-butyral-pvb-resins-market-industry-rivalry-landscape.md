@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polyvinyl-butyral-pvb-resins-market-qthtf/" target="_blank">Latin America Polyvinyl Butyral (PVB) Resins Market Industry Rivalry Landscape</a></p>

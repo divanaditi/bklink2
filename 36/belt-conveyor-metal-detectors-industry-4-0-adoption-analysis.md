@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/belt-conveyor-metal-detectors-industry-40-adoption-analysis-axirf/" target="_blank">Belt Conveyor Metal Detectors Industry 4.0 Adoption Analysis</a></p>

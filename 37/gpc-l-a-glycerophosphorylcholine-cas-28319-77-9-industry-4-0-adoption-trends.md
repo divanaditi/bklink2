@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gpc-l-glycerophosphorylcholine-cas-28319-77-0afnf/" target="_blank">Gpc L A Glycerophosphorylcholine Cas 28319 77 9 Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-emergency-lighting-luminaires-industry-40-adoption-232qc/" target="_blank">Led Emergency Lighting Luminaires Industry 4.0 Adoption Outlook</a></p>

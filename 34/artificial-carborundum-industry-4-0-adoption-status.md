@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-carborundum-industry-40-adoption-status-qsq6e/" target="_blank">Artificial Carborundum Industry 4.0 Adoption Status</a></p>

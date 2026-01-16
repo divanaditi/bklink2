@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/curcumol-industry-40-adoption-landscape-researchwave-market-jx0hf/" target="_blank">Curcumol Industry 4.0 Adoption Landscape</a></p>

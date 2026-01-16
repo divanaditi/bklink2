@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-synchronization-grid-connected-industry-i1tgf/" target="_blank">Automatic Synchronization Grid Connected Industry 4.0 Adoption Outlook</a></p>

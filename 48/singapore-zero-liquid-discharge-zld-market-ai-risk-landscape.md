@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-zero-liquid-discharge-zld-market-ai-risk-landscape-7vase/" target="_blank">Singapore Zero Liquid Discharge (ZLD) Market AI Risk Landscape</a></p>

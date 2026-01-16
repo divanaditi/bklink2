@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-fixed-income-assets-management-market-size-2026-ardwe/" target="_blank">Europe Fixed Income Assets Management Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

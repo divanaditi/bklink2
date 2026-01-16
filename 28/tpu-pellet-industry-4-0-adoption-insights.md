@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tpu-pellet-industry-40-adoption-insights-strategic-beaconspulse-v321f/" target="_blank">Tpu Pellet Industry 4.0 Adoption Insights</a></p>

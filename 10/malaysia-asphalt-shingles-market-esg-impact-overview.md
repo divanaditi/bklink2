@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-asphalt-shingles-market-esg-impact-fuohf/" target="_blank">Malaysia Asphalt Shingles Market ESG Impact Overview</a></p>

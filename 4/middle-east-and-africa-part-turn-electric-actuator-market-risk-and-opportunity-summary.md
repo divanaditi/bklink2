@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-part-turn-electric-actuator-market-tvn2f/" target="_blank">Middle East and Africa Part Turn Electric Actuator Market Risk and Opportunity Summary</a></p>

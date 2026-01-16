@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-detergent-packaging-industry-40-adoption-insights-lpvue/" target="_blank">Flexible Detergent Packaging Industry 4.0 Adoption Insights</a></p>

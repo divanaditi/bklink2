@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-industry-core-drill-market-size-2026-j0f3e/" target="_blank">Construction Industry Core Drill Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-soda-machine-market-industry-competitive-4pxjf/" target="_blank">Brazil Smart Soda Machine Market Industry Competitive Behavior</a></p>

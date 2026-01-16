@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-coloring-product-industry-40-adoption-analysis-7g9me/" target="_blank">Hair Coloring Product Industry 4.0 Adoption Analysis</a></p>

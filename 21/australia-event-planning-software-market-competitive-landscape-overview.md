@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-event-planning-software-market-competitive-landscape-p0ane/" target="_blank">Australia Event Planning Software Market Competitive Landscape Overview</a></p>

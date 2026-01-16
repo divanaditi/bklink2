@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-film-flexible-packaging-industry-altmf/" target="_blank">Polyester Film For Flexible Packaging Industry 4.0 Adoption</a></p>

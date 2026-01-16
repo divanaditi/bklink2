@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermal-energy-storage-technology-market-competitive-jaoqf/" target="_blank">Singapore Thermal Energy Storage Technology Market Competitive Evolution</a></p>

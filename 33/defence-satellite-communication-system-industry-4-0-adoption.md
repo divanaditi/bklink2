@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/defence-satellite-communication-system-industry-n5eaf/" target="_blank">Defence Satellite Communication System Industry 4.0 Adoption</a></p>

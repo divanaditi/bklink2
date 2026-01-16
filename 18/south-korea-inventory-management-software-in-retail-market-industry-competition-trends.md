@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-inventory-management-software-y3hhf/" target="_blank">South Korea Inventory Management Software in Retail Market Industry Competition Trends</a></p>

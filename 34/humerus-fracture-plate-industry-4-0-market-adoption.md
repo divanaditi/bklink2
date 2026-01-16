@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/humerus-fracture-plate-industry-40-market-adoption-lexerz-group-hygue/" target="_blank">Humerus Fracture Plate Industry 4.0 Market Adoption</a></p>

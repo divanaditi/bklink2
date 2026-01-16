@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-s-abscisic-acid-s-aba-market-ai-enabled-vakxf/" target="_blank">South Korea S-abscisic acid (S-ABA) Market AI-Enabled Operations</a></p>

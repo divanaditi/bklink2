@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-thermals-market-strategic-summary-synthmarket-analysis-tnfsf/" target="_blank">Saudi Arabia Thermals Market Strategic Summary</a></p>

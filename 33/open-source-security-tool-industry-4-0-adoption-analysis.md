@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-source-security-tool-industry-40-adoption-analysis-hgcxf/" target="_blank">Open Source Security Tool Industry 4.0 Adoption Analysis</a></p>

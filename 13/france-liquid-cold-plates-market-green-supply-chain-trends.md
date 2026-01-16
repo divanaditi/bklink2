@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-liquid-cold-plates-market-green-supply-chain-trends-gadxe/" target="_blank">France Liquid Cold Plates Market Green Supply Chain Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-heavy-duty-robot-platform-market-cv1ie/" target="_blank">Latin America Heavy Duty Robot Platform Market Automation Landscape Analysis</a></p>

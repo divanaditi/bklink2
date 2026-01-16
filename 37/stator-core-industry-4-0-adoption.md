@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stator-core-industry-40-adoption-deepmarketmetrics-l4bwf/" target="_blank">Stator Core Industry 4.0 Adoption</a></p>

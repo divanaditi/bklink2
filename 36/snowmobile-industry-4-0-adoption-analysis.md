@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snowmobile-industry-40-adoption-analysis-perceptix-market-solutions-rikwf/" target="_blank">Snowmobile Industry 4.0 Adoption Analysis</a></p>

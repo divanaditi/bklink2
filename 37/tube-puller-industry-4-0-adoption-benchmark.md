@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tube-puller-industry-40-adoption-benchmark-pulsecheck-research-ki7vf/" target="_blank">Tube Puller Industry 4.0 Adoption Benchmark</a></p>

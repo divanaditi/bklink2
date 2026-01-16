@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intestinal-cannulation-industry-40-adoption-insights-sjmpf/" target="_blank">Intestinal Cannulation Industry 4.0 Adoption Insights</a></p>

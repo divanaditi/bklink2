@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antimicrobial-active-packaging-industry-40-adoption-av8kf/" target="_blank">Antimicrobial Active Packaging Industry 4.0 Adoption Insights</a></p>

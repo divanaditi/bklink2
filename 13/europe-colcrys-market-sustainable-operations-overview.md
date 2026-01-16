@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-colcrys-market-sustainable-operations-overview-a933e/" target="_blank">Europe Colcrys Market Sustainable Operations Overview</a></p>

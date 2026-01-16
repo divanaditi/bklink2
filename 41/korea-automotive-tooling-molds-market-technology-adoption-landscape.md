@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-automotive-tooling-molds-market-technology-adoption-2yutf/" target="_blank">Korea Automotive Tooling (molds) Market Technology Adoption Landscape</a></p>

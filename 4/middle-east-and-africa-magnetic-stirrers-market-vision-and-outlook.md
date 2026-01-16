@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-magnetic-stirrers-market-vision-w7a9f/" target="_blank">Middle East and Africa Magnetic Stirrers Market Vision and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pipeline-sewage-pump-industry-40-adoption-trends-fvkpf/" target="_blank">Pipeline Sewage Pump Industry 4.0 Adoption Trends</a></p>

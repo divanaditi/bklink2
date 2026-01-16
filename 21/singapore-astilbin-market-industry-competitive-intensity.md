@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-astilbin-market-industry-competitive-intensity-kzsee/" target="_blank">Singapore Astilbin Market Industry Competitive Intensity</a></p>

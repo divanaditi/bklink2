@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-microwave-darkroom-test-system-jq7nf/" target="_blank">North America Microwave Darkroom Test System Market Resource Efficiency Trends</a></p>

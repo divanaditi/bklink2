@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrified-railway-contact-net-material-industry-40-adoption-xzfif/" target="_blank">Electrified Railway Contact Net Material Industry 4.0 Adoption Status</a></p>

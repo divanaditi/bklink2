@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contract-research-outsourcing-industry-40-adoption-kymwf/" target="_blank">Contract Research Outsourcing Industry 4.0 Adoption Insights</a></p>

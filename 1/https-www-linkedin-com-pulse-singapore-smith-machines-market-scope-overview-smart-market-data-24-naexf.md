@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smith-machines-market-scope-overview-smart-market-data-24-naexf/" target="_blank">https://www.linkedin.com/pulse/singapore-smith-machines-market-scope-overview-smart-market-data-24-naexf/</a></p>

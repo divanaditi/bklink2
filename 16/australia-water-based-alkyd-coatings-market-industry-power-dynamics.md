@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-water-based-alkyd-coatings-kkf7f/" target="_blank">Australia Water Based Alkyd Coatings Market Industry Power Dynamics</a></p>

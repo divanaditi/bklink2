@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-guillotines-market-competitive-ecosystem-outlook-qbhrf/" target="_blank">Singapore Guillotines Market Competitive Ecosystem Outlook</a></p>

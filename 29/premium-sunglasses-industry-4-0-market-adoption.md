@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/premium-sunglasses-industry-40-market-adoption-echo-harbor-ventures-ab7tf/" target="_blank">Premium Sunglasses Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solvent-borne-epoxy-resins-industry-40-adoption-trends-qqoff/" target="_blank">Solvent-borne Epoxy Resins Industry 4.0 Adoption Trends</a></p>

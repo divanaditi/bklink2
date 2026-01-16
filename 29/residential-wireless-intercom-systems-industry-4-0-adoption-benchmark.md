@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-wireless-intercom-systems-industry-40-tcxuf/" target="_blank">Residential Wireless Intercom Systems Industry 4.0 Adoption Benchmark</a></p>

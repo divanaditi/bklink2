@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-communication-market-innovation-forces-2vgqe/" target="_blank">Military Communication Market Innovation Forces Analysis</a></p>

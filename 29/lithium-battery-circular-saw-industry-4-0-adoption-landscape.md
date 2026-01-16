@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-battery-circular-saw-industry-40-adoption-fhs4f/" target="_blank">Lithium Battery Circular Saw Industry 4.0 Adoption Landscape</a></p>

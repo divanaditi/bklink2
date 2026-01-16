@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-12-hexanediol-cas-6920-22-5-market-skqxf/" target="_blank">Middle East and Africa 1,2 Hexanediol (CAS 6920-22-5) Market Risk and Opportunity Summary</a></p>

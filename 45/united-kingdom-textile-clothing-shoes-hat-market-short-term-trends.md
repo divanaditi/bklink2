@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-textile-clothing-shoes-a9w3f/" target="_blank">United Kingdom Textile Clothing, Shoes, Hat Market Short-Term Trends</a></p>

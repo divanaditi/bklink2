@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-liquid-scanner-market-opportunity-oarwf/" target="_blank">Middle East and Africa Liquid Scanner Market Opportunity Summary</a></p>

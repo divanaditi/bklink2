@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-physical-vapor-deposition-coating-ic2rf/" target="_blank">Latin America Physical Vapor Deposition Coating Equipment Market Strategic Industry Competition</a></p>

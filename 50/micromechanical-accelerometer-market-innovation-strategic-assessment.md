@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micromechanical-accelerometer-market-innovation-strategic-xcdve/" target="_blank">Micromechanical Accelerometer Market Innovation Strategic Assessment</a></p>

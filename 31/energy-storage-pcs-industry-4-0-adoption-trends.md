@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-pcs-industry-40-adoption-trends-agnff/" target="_blank">Energy Storage Pcs Industry 4.0 Adoption Trends</a></p>

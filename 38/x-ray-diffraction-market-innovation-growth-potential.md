@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/x-ray-diffraction-market-innovation-growth-potential-l998f/" target="_blank">X-ray Diffraction Market Innovation Growth Potential</a></p>

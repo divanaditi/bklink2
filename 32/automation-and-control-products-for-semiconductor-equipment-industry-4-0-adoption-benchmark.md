@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automation-control-products-semiconductor-equipment-industry-tsepf/" target="_blank">Automation And Control Products For Semiconductor Equipment Industry 4.0 Adoption Benchmark</a></p>

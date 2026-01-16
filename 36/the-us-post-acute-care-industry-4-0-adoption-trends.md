@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/us-post-acute-care-industry-40-adoption-trends-vlqre/" target="_blank">The Us Post-acute Care Industry 4.0 Adoption Trends</a></p>

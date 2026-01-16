@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/t-nuts-industry-40-adoption-landscape-novaviewstrategic-tue2f/" target="_blank">T-nuts Industry 4.0 Adoption Landscape</a></p>

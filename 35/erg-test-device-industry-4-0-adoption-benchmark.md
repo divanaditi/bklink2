@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/erg-test-device-industry-40-adoption-benchmark-szfpe/" target="_blank">Erg Test Device Industry 4.0 Adoption Benchmark</a></p>

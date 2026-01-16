@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-circuit-television-cctv-pipeline-hw7ue/" target="_blank">Closed Circuit Television (cctv) Pipeline Inspection Equipment Industry 4.0 Adoption Status</a></p>

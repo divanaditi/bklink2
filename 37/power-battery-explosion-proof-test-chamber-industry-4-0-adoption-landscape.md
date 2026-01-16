@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-battery-explosion-proof-test-chamber-industry-v0xbf/" target="_blank">Power Battery Explosion Proof Test Chamber Industry 4.0 Adoption Landscape</a></p>

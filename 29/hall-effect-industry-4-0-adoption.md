@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hall-effect-industry-40-adoption-nimbus-circuit-dynamics-fgiof/" target="_blank">Hall Effect Industry 4.0 Adoption</a></p>

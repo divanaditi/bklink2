@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/castor-bean-industry-40-market-adoption-lexiqp-axix-group-qzvie/" target="_blank">Castor Bean Industry 4.0 Market Adoption</a></p>

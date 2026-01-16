@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personnel-carrier-electric-industry-40-adoption-benchmark-ticdf/" target="_blank">Personnel Carrier Electric Industry 4.0 Adoption Benchmark</a></p>

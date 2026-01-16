@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/warehousing-distribution-logistics-professional-llq0e/" target="_blank">Warehousing And Distribution Logistics Professional Market Innovation Strategic Assessment</a></p>

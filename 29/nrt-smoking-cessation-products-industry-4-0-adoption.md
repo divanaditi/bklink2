@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nrt-smoking-cessation-products-industry-40-adoption-j1udf/" target="_blank">Nrt Smoking Cessation Products Industry 4.0 Adoption</a></p>

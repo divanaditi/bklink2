@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pv-bus-bar-industry-40-adoption-snapshot-insightful-analytics-hub-uca1f/" target="_blank">Pv Bus Bar Industry 4.0 Adoption Snapshot</a></p>

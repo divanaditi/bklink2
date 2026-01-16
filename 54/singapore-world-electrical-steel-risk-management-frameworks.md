@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-world-electrical-steel-risk-management-frameworks-3hscc/" target="_blank">Singapore World Electrical Steel Risk Management Frameworks</a></p>

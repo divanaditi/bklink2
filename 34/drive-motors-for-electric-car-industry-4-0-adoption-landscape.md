@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drive-motors-electric-car-industry-40-adoption-landscape-jgvoe/" target="_blank">Drive Motors For Electric Car Industry 4.0 Adoption Landscape</a></p>

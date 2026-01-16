@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dog-cookies-biscuits-industry-40-adoption-insights-szjxf/" target="_blank">Dog Cookies & Biscuits Industry 4.0 Adoption Insights</a></p>

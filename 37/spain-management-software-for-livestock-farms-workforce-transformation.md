@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-management-software-livestock-farms-workforce-ev4gf/" target="_blank">Spain Management Software For Livestock Farms Workforce Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-interactive-multimedia-platforms-imp-market-revenue-rru3f/" target="_blank">Europe Interactive Multimedia Platforms (IMP) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-speaker-stereo-speaker-industry-0ei9f/" target="_blank">Smart Speaker-stereo Speaker Industry 4.0 Adoption Snapshot</a></p>

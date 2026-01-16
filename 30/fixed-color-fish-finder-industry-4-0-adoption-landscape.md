@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-color-fish-finder-industry-40-adoption-landscape-cmlvf/" target="_blank">Fixed Color Fish Finder Industry 4.0 Adoption Landscape</a></p>

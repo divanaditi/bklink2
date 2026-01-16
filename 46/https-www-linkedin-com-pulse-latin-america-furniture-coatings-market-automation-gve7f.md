@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-furniture-coatings-market-automation-gve7f/" target="_blank">https://www.linkedin.com/pulse/latin-america-furniture-coatings-market-automation-gve7f/</a></p>

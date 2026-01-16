@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freeride-ski-industry-40-adoption-snapshot-lexerw-zenton-holdings-lfhte/" target="_blank">Freeride Ski Industry 4.0 Adoption Snapshot</a></p>

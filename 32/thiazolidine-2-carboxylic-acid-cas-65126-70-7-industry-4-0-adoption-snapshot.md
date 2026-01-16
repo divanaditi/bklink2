@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thiazolidine-2-carboxylic-acid-cas-65126-70-7-industry-ih2df/" target="_blank">Thiazolidine-2-carboxylic Acid Cas 65126-70-7 Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strontium-carbonate-mineral-market-innovation-ykl8f/" target="_blank">Strontium Carbonate Mineral Market Innovation Opportunity Landscape</a></p>

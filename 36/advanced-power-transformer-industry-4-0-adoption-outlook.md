@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-power-transformer-industry-qrrtf/" target="_blank">Advanced Power Transformer Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-surgical-sponge-market-ai-transformation-outlook-uvqbe/" target="_blank">Japan Surgical Sponge Market AI Transformation Outlook</a></p>

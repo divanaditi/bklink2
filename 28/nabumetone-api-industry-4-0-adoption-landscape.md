@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nabumetone-api-industry-40-adoption-landscape-marketsense-analytics-lrgjf/" target="_blank">Nabumetone Api Industry 4.0 Adoption Landscape</a></p>

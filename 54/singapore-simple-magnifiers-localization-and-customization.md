@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-simple-magnifiers-localization-customization-icjvc/" target="_blank">Singapore Simple Magnifiers Localization and Customization</a></p>

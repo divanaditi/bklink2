@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/time-sensitive-networking-tsn-ethernet-switches-zxt5e/" target="_blank">Time-sensitive Networking (tsn) Ethernet Switches Market Innovation Strategy Outlook</a></p>

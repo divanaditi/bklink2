@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-military-iot-market-strategic-intelligence-ibzcf/" target="_blank">Brazil Military IoT Market Strategic Market Intelligence</a></p>

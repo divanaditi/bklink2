@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nutmeg-industry-40-adoption-outlook-datanavigatorinsightcraft-6odyf/" target="_blank">Nutmeg Industry 4.0 Adoption Outlook</a></p>

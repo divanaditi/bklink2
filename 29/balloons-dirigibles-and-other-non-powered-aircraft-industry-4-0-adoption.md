@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/balloons-dirigibles-other-non-powered-aircraft-industry-y9hff/" target="_blank">Balloons, Dirigibles And Other Non-powered Aircraft Industry 4.0 Adoption</a></p>

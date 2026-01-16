@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/store-bought-baby-food-industry-40-gdqne/" target="_blank">Store Bought Baby Food Industry 4.0 Adoption</a></p>

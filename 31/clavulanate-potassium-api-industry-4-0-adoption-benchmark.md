@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clavulanate-potassium-api-industry-40-adoption-benchmark-ifmse/" target="_blank">Clavulanate Potassium Api Industry 4.0 Adoption Benchmark</a></p>

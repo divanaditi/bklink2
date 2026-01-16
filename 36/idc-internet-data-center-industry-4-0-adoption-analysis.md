@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/idc-internet-data-center-industry-40-adoption-bpfrf/" target="_blank">Idc Internet Data Center Industry 4.0 Adoption Analysis</a></p>

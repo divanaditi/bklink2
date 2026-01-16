@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-medical-workstations-industry-40-adoption-djbpf/" target="_blank">Mobile Medical Workstations Industry 4.0 Adoption</a></p>

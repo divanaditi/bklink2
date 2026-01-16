@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-know-your-customer-kyc-software-professional-winyf/" target="_blank">Australia Know Your Customer (kyc) Software Professional Market Technology Trends</a></p>

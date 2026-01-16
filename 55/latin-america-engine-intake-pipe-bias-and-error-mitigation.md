@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-engine-intake-pipe-bias-error-mitigation-195ef/" target="_blank">Latin America Engine Intake Pipe Bias and Error Mitigation</a></p>

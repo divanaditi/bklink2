@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopharmaceutical-bioseparation-systems-industry-40-6o7mf/" target="_blank">Biopharmaceutical Bioseparation Systems Industry 4.0 Market Adoption</a></p>

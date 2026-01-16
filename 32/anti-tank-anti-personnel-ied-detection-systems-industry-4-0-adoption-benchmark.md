@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-tank-anti-personnel-ied-detection-systems-ptj9f/" target="_blank">Anti-tank Anti-personnel Ied Detection Systems Industry 4.0 Adoption Benchmark</a></p>

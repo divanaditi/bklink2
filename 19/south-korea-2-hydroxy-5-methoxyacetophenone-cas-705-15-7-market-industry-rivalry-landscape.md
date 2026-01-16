@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-2-hydroxy-5-methoxyacetophenone-cas-u12jf/" target="_blank">South Korea 2-Hydroxy-5-Methoxyacetophenone (CAS 705-15-7) Market Industry Rivalry Landscape</a></p>

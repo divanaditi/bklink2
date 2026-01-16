@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-outdoor-free-space-optics-professional-market-ne69f/" target="_blank">Brazil Outdoor Free Space Optics Professional Market Decarbonization Pathways</a></p>

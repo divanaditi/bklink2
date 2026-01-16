@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-water-based-acrylic-resin-pjpbe/" target="_blank">Singapore Water based Acrylic Resin Market Competitive Pressure Landscape</a></p>

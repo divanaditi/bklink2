@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mylar-bags-market-innovation-technology-roadmap-hemkf/" target="_blank">Mylar Bags Market Innovation Technology Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-crop-protection-generics-industry-40-adoption-gjeyf/" target="_blank">New Crop Protection Generics Industry 4.0 Adoption Analysis</a></p>

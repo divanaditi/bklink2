@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-simulation-software-industry-40-adoption-5gdhf/" target="_blank">Acoustic Simulation Software Industry 4.0 Adoption Landscape</a></p>

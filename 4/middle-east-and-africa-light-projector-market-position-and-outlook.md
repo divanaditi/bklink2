@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-light-projector-market-position-outlook-psipf/" target="_blank">Middle East and Africa Light Projector Market Position and Outlook</a></p>

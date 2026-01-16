@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-coronary-guidewires-market-industry-competitive-ey58e/" target="_blank">Latin America Coronary Guidewires Market Industry Competitive Outlook</a></p>

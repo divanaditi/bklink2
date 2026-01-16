@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intramuscular-depot-medroxyrogesterone-acetate-dyyqf/" target="_blank">Intramuscular Depot Medroxyrogesterone Acetate Industry 4.0 Adoption Insights</a></p>

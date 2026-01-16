@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-transcutaneous-bilirubinometer-j8qpf/" target="_blank">Latin America Portable Transcutaneous Bilirubinometer Cloud Infrastructure Adoption</a></p>

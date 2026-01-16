@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-drill-pipe-market-strategic-takeaways-live-updates-2024-gthgf/" target="_blank">Singapore Drill Pipe Market Strategic Takeaways</a></p>

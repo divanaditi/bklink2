@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peripheral-component-interconnect-extensions-instrumentation-iqwqe/" target="_blank">Peripheral Component Interconnect Extensions For Instrumentation Pxi Industry 4.0 Adoption Analysis</a></p>

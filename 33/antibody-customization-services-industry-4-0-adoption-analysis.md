@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibody-customization-services-industry-40-adoption-yirdf/" target="_blank">Antibody Customization Services Industry 4.0 Adoption Analysis</a></p>

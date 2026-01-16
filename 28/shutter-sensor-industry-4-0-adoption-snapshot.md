@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shutter-sensor-industry-40-adoption-snapshot-insightexplorers-rlbjf/" target="_blank">Shutter Sensor Industry 4.0 Adoption Snapshot</a></p>

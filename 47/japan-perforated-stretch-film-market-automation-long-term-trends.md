@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-perforated-stretch-film-market-automation-da0wf/" target="_blank">Japan Perforated Stretch Film Market Automation Long-Term Trends</a></p>

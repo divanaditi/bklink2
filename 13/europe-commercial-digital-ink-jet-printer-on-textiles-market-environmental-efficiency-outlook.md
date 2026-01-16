@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-digital-ink-jet-printer-textiles-yn9qe/" target="_blank">Europe Commercial Digital Ink-jet Printer On Textiles Market Environmental Efficiency Outlook</a></p>

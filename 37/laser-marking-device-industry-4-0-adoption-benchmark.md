@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-marking-device-industry-40-adoption-benchmark-fnlbc/" target="_blank">Laser Marking Device Industry 4.0 Adoption Benchmark</a></p>

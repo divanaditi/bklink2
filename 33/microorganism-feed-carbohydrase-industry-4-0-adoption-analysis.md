@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microorganism-feed-carbohydrase-industry-40-adoption-lrkof/" target="_blank">Microorganism Feed Carbohydrase Industry 4.0 Adoption Analysis</a></p>

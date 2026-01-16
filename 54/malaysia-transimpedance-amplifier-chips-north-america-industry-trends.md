@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-transimpedance-amplifier-chips-north-america-192ec/" target="_blank">Malaysia Transimpedance Amplifier Chips North America Industry Trends</a></p>

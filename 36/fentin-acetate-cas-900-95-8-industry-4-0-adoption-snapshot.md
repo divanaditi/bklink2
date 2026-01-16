@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fentin-acetate-cas-900-95-8-industry-40-adoption-a003f/" target="_blank">Fentin Acetate Cas 900-95-8 Industry 4.0 Adoption Snapshot</a></p>

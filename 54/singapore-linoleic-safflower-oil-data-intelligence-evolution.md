@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-linoleic-safflower-oil-data-intelligence-auzrc/" target="_blank">Singapore Linoleic Safflower Oil Data Intelligence Evolution</a></p>

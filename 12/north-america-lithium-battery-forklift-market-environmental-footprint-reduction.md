@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-lithium-battery-forklift-market-environmental-dsblf/" target="_blank">North America Lithium Battery Forklift Market Environmental Footprint Reduction</a></p>

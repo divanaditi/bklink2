@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/negative-dihedral-wing-market-innovation-structure-4ez4f/" target="_blank">Negative Dihedral Wing Market Innovation Structure</a></p>

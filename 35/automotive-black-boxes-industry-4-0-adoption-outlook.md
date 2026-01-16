@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-black-boxes-industry-40-adoption-cdlce/" target="_blank">Automotive Black Boxes Industry 4.0 Adoption Outlook</a></p>

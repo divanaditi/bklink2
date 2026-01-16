@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-diamonds-diamond-wire-saws-professional-alyle/" target="_blank">Industrial Diamonds For Diamond Wire Saws Professional Industry 4.0 Adoption Landscape</a></p>

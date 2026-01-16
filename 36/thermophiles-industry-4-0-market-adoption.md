@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermophiles-industry-40-market-adoption-f1wpe/" target="_blank">Thermophiles Industry 4.0 Market Adoption</a></p>

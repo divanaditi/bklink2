@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ambient-light-ir-uv-sensors-market-strategic-kxtjf/" target="_blank">Singapore Ambient Light, IR, UV Sensors Market Strategic Competitive Environment</a></p>

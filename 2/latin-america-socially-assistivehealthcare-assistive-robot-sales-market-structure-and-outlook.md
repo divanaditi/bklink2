@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-socially-assistivehealthcare-assistive-yqqwf/" target="_blank">Latin America Socially AssistiveHealthcare Assistive Robot Sales Market Structure and Outlook</a></p>

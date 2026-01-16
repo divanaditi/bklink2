@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mining-vehicle-market-strategic-industry-0crmf/" target="_blank">Latin America Mining Vehicle Market Strategic Industry Snapshot</a></p>

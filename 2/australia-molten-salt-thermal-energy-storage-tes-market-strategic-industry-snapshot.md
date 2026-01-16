@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-molten-salt-thermal-energy-storage-tes-gsllf/" target="_blank">Australia Molten Salt Thermal Energy Storage (TES) Market Strategic Industry Snapshot</a></p>

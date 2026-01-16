@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulation-monitoring-device-ev-market-innovation-bf8yf/" target="_blank">Insulation Monitoring Device For Ev Market Innovation Barriers</a></p>

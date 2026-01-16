@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-emergency-x-ray-machine-market-swot-lskef/" target="_blank">Middle East and Africa Emergency X-ray Machine Market SWOT Analysis</a></p>

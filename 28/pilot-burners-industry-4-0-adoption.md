@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pilot-burners-industry-40-adoption-marketsynapse-research-xkjwf/" target="_blank">Pilot Burners Industry 4.0 Adoption</a></p>

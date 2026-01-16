@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-super-hard-material-market-growth-fzbjf/" target="_blank">Middle East and Africa Super Hard Material Market Growth Drivers Summary</a></p>

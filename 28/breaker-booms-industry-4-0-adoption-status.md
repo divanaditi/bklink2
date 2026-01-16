@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breaker-booms-industry-40-adoption-status-1gm4f/" target="_blank">Breaker Booms Industry 4.0 Adoption Status</a></p>

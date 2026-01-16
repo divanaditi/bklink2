@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-non-magnetic-drill-collars-market-automation-implementation-s1uof/" target="_blank">Japan Non-Magnetic Drill Collars Market Automation Implementation Challenges</a></p>

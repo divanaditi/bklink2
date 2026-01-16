@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-icad-pathology-market-innovation-automation-trends-eojpe/" target="_blank">World Icad Pathology Market Innovation Automation Trends</a></p>

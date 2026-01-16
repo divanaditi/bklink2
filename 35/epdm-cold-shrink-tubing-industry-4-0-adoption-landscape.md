@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epdm-cold-shrink-tubing-industry-40-adoption-tyq7e/" target="_blank">Epdm Cold Shrink Tubing Industry 4.0 Adoption Landscape</a></p>

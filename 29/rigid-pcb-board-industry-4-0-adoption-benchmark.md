@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rigid-pcb-board-industry-40-adoption-qwbgf/" target="_blank">Rigid Pcb Board Industry 4.0 Adoption Benchmark</a></p>

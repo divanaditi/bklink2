@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hall-effect-sensing-ics-market-5bzuf/" target="_blank">South Korea Hall Effect Sensing ICs Market Competitive Advantage Mapping</a></p>

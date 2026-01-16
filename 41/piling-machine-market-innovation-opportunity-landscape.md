@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piling-machine-market-innovation-opportunity-wm2tf/" target="_blank">Piling Machine Market Innovation Opportunity Landscape</a></p>

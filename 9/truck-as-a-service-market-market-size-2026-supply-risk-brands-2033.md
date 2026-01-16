@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-as-a-service-market-size-2026-supply-risk-zclhf/" target="_blank">Truck-as-a-Service Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-stage-market-technology-advancement-outlook-rszjf/" target="_blank">Mobile Stage Market Technology Advancement Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-robotic-process-automation-software-market-mmn8f/" target="_blank">Singapore Robotic Process Automation Software Market Executive Market Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gooseberry-fruit-extract-industry-40-adoption-analysis-pw1xe/" target="_blank">Gooseberry Fruit Extract Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircrafe-pitot-probes-professional-industry-40-market-gua9f/" target="_blank">Aircrafe Pitot Probes Professional Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-sexual-wellness-industry-40-adoption-insights-xgz2f/" target="_blank">Women's Sexual Wellness Industry 4.0 Adoption Insights</a></p>

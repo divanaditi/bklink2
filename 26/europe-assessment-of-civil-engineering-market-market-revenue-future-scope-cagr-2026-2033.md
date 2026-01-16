@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-assessment-civil-engineering-market-revenue-future-m3gde/" target="_blank">Europe Assessment Of Civil Engineering Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

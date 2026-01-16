@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ctc-technology-asia-pacific-growth-9kmdf/" target="_blank">Latin America Ctc Technology Asia-Pacific Growth Outlook</a></p>

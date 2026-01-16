@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-software-defined-data-center-market-geaef/" target="_blank">Latin America Software-Defined Data Center Market Readiness Summary</a></p>

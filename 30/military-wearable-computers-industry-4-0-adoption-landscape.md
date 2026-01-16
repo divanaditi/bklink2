@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-wearable-computers-industry-40-adoption-landscape-dyfnf/" target="_blank">Military Wearable Computers Industry 4.0 Adoption Landscape</a></p>

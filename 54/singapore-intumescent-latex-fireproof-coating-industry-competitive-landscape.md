@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intumescent-latex-fireproof-coating-8zp9c/" target="_blank">Singapore Intumescent Latex Fireproof Coating Industry Competitive Landscape</a></p>

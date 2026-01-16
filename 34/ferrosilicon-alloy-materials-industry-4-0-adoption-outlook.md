@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrosilicon-alloy-materials-industry-40-adoption-outlook-txdne/" target="_blank">Ferrosilicon Alloy Materials Industry 4.0 Adoption Outlook</a></p>

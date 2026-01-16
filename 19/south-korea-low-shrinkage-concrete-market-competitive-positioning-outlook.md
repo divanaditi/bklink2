@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-low-shrinkage-concrete-market-competitive-xk6qf/" target="_blank">South Korea Low Shrinkage Concrete Market Competitive Positioning Outlook</a></p>

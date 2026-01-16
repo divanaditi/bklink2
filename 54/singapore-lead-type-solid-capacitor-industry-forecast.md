@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-lead-type-solid-capacitor-industry-forecast-un5gc/" target="_blank">Singapore Lead Type Solid Capacitor Industry Forecast</a></p>

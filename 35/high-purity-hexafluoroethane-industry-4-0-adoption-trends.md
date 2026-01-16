@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-hexafluoroethane-industry-40-adoption-trends-kwk9e/" target="_blank">High Purity Hexafluoroethane Industry 4.0 Adoption Trends</a></p>

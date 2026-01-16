@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-unmanned-surface-vehicle-usv-data-quality-constraints-it5je/" target="_blank">Italy Unmanned Surface Vehicle (usv) Data Quality Constraints</a></p>

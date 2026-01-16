@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2-methyl-13-thiazole-4-carboxylic-acid-dh12f/" target="_blank">Latin America 2-methyl-1,3-thiazole-4-carboxylic Acid Cas 35272-15-2 Market Sustainability Transformation Outlook</a></p>

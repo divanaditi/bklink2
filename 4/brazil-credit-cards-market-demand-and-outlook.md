@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-credit-cards-market-demand-outlook-prime-business-analytics-mrwlf/" target="_blank">Brazil Credit Cards Market Demand and Outlook</a></p>

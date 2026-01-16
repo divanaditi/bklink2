@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-isolator-system-market-innovation-strategic-v5orf/" target="_blank">Pharmaceutical Isolator System Market Innovation Strategic Assessment</a></p>

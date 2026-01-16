@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-maintenance-industry-40-adoption-status-caq1f/" target="_blank">Aircraft Maintenance Industry 4.0 Adoption Status</a></p>

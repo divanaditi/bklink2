@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-vrla-batteries-industry-40-adoption-snapshot-1kaaf/" target="_blank">Electric Vehicle Vrla Batteries Industry 4.0 Adoption Snapshot</a></p>

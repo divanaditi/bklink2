@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-drone-industry-40-market-adoption-retail-radar-research-lt8jf/" target="_blank">Smart Drone Industry 4.0 Market Adoption</a></p>

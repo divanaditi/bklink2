@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vegan-seafood-industry-40-adoption-snapshot-luminous-grove-services-fqkxf/" target="_blank">Vegan Seafood Industry 4.0 Adoption Snapshot</a></p>

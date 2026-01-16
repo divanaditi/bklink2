@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/augmented-reality-virtual-arvr-industry-40-hzpff/" target="_blank">Augmented Reality And Virtual Reality (arvr) Industry 4.0 Market Adoption</a></p>

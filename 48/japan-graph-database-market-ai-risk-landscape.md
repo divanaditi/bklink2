@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-graph-database-market-ai-risk-landscape-echo-lantern-labs-gxu1f/" target="_blank">Japan Graph Database Market AI Risk Landscape</a></p>

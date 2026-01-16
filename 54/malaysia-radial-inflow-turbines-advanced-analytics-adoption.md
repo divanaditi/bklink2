@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-radial-inflow-turbines-advanced-analytics-bjcec/" target="_blank">Malaysia Radial-inflow Turbines Advanced Analytics Adoption</a></p>

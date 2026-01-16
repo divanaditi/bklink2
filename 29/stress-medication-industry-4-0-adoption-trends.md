@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stress-medication-industry-40-adoption-trends-nexerd-zentyn-network-4oqwf/" target="_blank">Stress Medication Industry 4.0 Adoption Trends</a></p>

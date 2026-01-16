@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-marking-system-market-readiness-summary-market-radars-jtuvf/" target="_blank">Brazil Online Marking System Market Readiness Summary</a></p>

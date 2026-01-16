@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-consumer-packaged-goods-cpg-logistics-e7mje/" target="_blank">Latin America Consumer Packaged Goods (CPG) Logistics Market Concentration Trends</a></p>

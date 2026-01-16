@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/espresso-capsules-industry-40-adoption-bhlge/" target="_blank">Espresso Capsules Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-on-demand-logistics-professional-market-environmental-qgyuf/" target="_blank">Brazil On-demand Logistics Professional Market Environmental Risk Landscape</a></p>

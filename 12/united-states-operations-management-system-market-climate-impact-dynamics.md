@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-operations-management-t7a4f/" target="_blank">United States Operations Management System Market Climate Impact Dynamics</a></p>

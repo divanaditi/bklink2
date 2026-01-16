@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-vinegars-industry-40-adoption-content-kingdom-market-wciof/" target="_blank">Organic Vinegars Industry 4.0 Adoption</a></p>

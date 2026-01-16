@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-cuvette-industry-40-adoption-trends-chalkboard-data-ql2fe/" target="_blank">Glass Cuvette Industry 4.0 Adoption Trends</a></p>

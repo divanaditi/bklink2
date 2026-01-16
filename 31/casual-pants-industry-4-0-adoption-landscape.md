@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/casual-pants-industry-40-adoption-landscape-oq97e/" target="_blank">Casual Pants Industry 4.0 Adoption Landscape</a></p>

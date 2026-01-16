@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-caps-professional-market-environmental-j8fqf/" target="_blank">Saudi Arabia Caps Professional Market Environmental Transition Risks</a></p>

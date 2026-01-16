@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-countertop-amp-pin-pad-yz9kf/" target="_blank">Middle East and Africa Portable Countertop amp PIN Pad Market Drivers and Insights</a></p>

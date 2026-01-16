@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-disposable-medical-device-sensors-gakse/" target="_blank">Latin America Disposable Medical Device Sensors Market Industry Competitive Strategy</a></p>

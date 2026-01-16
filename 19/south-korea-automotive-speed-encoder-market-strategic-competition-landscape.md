@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-speed-encoder-market-strategic-e4xdf/" target="_blank">South Korea Automotive Speed Encoder Market Strategic Competition Landscape</a></p>

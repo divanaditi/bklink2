@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diagnostic-vials-industry-40-adoption-lexiqh-network-lpcze/" target="_blank">Diagnostic Vials Industry 4.0 Adoption</a></p>

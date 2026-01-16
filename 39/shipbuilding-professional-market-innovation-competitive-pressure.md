@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shipbuilding-professional-market-innovation-competitive-gtx4e/" target="_blank">Shipbuilding Professional Market Innovation Competitive Pressure</a></p>

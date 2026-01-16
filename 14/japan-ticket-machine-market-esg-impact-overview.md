@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ticket-machine-market-esg-impact-overview-lrvhf/" target="_blank">Japan Ticket Machine Market ESG Impact Overview</a></p>

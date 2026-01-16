@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/discrete-power-mosfets-40-v-below-industry-adoption-naouf/" target="_blank">Discrete Power Mosfets 40 V And Below Industry 4.0 Adoption</a></p>

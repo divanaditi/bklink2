@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adenosine-deaminase-deficiency-therapeutic-u3arf/" target="_blank">Brazil Adenosine Deaminase Deficiency Therapeutic Market Executive Summary and Key Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quick-commerce-market-innovation-strategy-outlook-itglf/" target="_blank">Quick Commerce Market Innovation Strategy Outlook</a></p>

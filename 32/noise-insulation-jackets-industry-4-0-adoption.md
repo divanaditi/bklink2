@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noise-insulation-jackets-industry-40-adoption-aq3xf/" target="_blank">Noise Insulation Jackets Industry 4.0 Adoption</a></p>

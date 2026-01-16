@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-autonomous-truck-market-segments-revenue-cagr-2026-2033-gy48f/" target="_blank">Europe Autonomous Truck Market Market Segments, Revenue & CAGR 2026-2033</a></p>

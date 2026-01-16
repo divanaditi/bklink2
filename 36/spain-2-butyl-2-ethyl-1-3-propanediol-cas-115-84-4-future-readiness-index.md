@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-2-butyl-2-ethyl-13-propanediol-cas-115-84-4-7casf/" target="_blank">Spain 2-butyl-2-ethyl-1,3-propanediol Cas 115-84-4 Future Readiness Index</a></p>

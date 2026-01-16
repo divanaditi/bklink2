@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/23-dimethyl-1-butene-cas-563-78-0-industry-40-adoption-uyvjf/" target="_blank">2,3-dimethyl-1-butene Cas 563-78-0 Industry 4.0 Adoption Snapshot</a></p>

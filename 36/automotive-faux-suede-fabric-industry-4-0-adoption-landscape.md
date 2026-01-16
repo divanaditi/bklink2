@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-faux-suede-fabric-industry-40-adoption-1njcf/" target="_blank">Automotive Faux Suede Fabric Industry 4.0 Adoption Landscape</a></p>

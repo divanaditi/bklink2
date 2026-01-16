@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-renewable-off-grid-energy-harvesting-market-intelligence-lugfe/" target="_blank">China Renewable Off-grid Energy Harvesting Market Intelligence</a></p>

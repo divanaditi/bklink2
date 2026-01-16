@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/d-24-dichlorophenylalanine-cas-114872-98-9-industry-40-adoption-bc9fc/" target="_blank">D-2,4-dichlorophenylalanine Cas 114872-98-9 Industry 4.0 Adoption Outlook</a></p>

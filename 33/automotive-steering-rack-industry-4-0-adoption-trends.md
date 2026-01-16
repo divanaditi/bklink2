@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-steering-rack-industry-40-adoption-trends-xxhoc/" target="_blank">Automotive Steering Rack Industry 4.0 Adoption Trends</a></p>

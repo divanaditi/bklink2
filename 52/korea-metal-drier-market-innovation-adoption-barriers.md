@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-metal-drier-market-innovation-adoption-barriers-lf7wf/" target="_blank">Korea Metal Drier Market Innovation Adoption Barriers</a></p>

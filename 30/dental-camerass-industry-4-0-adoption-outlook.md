@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-camerass-industry-40-adoption-outlook-xfhgf/" target="_blank">Dental Camerass Industry 4.0 Adoption Outlook</a></p>

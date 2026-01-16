@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enteral-feeding-tube-equipment-industry-40-adoption-insightqube-zaanf/" target="_blank">Enteral Feeding Tube Equipment Industry 4.0 Adoption</a></p>

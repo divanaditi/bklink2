@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-bone-conduction-headset-industry-2iqse/" target="_blank">Wireless Bone Conduction Headset Industry 4.0 Adoption Insights</a></p>

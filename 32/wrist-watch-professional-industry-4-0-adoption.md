@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wrist-watch-professional-industry-40-adoption-uadkf/" target="_blank">Wrist Watch Professional Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bio-aviation-fuel-market-environmental-ewfmf/" target="_blank">South Korea Bio-aviation Fuel Market Environmental Footprint Outlook</a></p>

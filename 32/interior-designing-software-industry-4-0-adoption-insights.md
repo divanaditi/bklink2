@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interior-designing-software-industry-40-adoption-gda6f/" target="_blank">Interior Designing Software Industry 4.0 Adoption Insights</a></p>

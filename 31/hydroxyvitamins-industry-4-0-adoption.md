@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydroxyvitamins-industry-40-adoption-lexiqp-labs-xdine/" target="_blank">Hydroxyvitamins Industry 4.0 Adoption</a></p>

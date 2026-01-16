@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/college-management-system-industry-40-adoption-trends-ctvve/" target="_blank">College Management System Industry 4.0 Adoption Trends</a></p>

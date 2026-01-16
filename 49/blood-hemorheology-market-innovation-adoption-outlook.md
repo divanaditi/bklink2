@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-hemorheology-market-innovation-adoption-outlook-lusmf/" target="_blank">Blood Hemorheology Market Innovation Adoption Outlook</a></p>

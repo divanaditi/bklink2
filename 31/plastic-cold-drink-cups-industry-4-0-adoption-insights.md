@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-cold-drink-cups-industry-40-adoption-insights-oi74e/" target="_blank">Plastic Cold Drink Cups Industry 4.0 Adoption Insights</a></p>

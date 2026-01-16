@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-screener-sales-market-competitive-37pff/" target="_blank">Malaysia Screener Sales Market Competitive Intensity Evaluation</a></p>

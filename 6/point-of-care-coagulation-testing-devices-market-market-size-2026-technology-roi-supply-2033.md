@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/point-care-coagulation-testing-devices-market-pfquf/" target="_blank">Point of Care Coagulation Testing Devices Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

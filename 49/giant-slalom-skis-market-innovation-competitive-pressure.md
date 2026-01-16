@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/giant-slalom-skis-market-innovation-competitive-pressure-vhahf/" target="_blank">Giant Slalom Skis Market Innovation Competitive Pressure</a></p>

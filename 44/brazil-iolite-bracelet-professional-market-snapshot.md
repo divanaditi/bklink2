@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-iolite-bracelet-professional-market-snapshot-kab1f/" target="_blank">Brazil Iolite Bracelet Professional Market Snapshot</a></p>

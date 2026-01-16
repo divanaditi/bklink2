@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-process-piping-system-industry-40-adoption-urqxe/" target="_blank">High Purity Process Piping System Industry 4.0 Adoption Outlook</a></p>

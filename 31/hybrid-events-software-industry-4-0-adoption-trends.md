@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-events-software-industry-40-adoption-2sthe/" target="_blank">Hybrid Events Software Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stem-cells-industry-40-adoption-snapshot-the-industry-briefing-q51xf/" target="_blank">Stem Cells Industry 4.0 Adoption Snapshot</a></p>

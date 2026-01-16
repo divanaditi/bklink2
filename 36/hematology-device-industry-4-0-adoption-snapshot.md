@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hematology-device-industry-40-adoption-snapshot-fhugf/" target="_blank">Hematology Device Industry 4.0 Adoption Snapshot</a></p>

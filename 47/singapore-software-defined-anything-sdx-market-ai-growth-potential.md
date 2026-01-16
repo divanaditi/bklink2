@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-software-defined-anything-sdx-market-ai-g008e/" target="_blank">Singapore Software Defined Anything (SDx) Market AI Growth Potential</a></p>

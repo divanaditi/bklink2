@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wire-harness-connector-industry-40-adoption-cioff/" target="_blank">Wire Harness Connector Industry 4.0 Adoption Insights</a></p>

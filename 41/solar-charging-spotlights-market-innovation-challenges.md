@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-charging-spotlights-market-innovation-challenges-ihqof/" target="_blank">Solar Charging Spotlights Market Innovation Challenges</a></p>

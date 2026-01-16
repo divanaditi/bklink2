@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-inorganic-pigments-market-positioning-zvkkf/" target="_blank">Saudi Arabia Inorganic Pigments Market Positioning Summary</a></p>

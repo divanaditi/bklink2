@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-capital-equipments-market-hvu8e/" target="_blank">Semiconductor Capital Equipments Market Innovation Growth Evaluation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-lightweight-aggregates-market-automation-etdde/" target="_blank">Malaysia Lightweight Aggregates Market Automation Technology Trends</a></p>

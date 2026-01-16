@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-mechanical-press-machine-industry-forecast-6sgke/" target="_blank">Italy Mechanical Press Machine Industry Forecast</a></p>

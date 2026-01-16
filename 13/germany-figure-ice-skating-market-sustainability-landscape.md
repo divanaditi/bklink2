@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-figure-ice-skating-market-sustainability-landscape-ba84e/" target="_blank">Germany Figure Ice Skating Market Sustainability Landscape</a></p>

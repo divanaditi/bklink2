@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-magnetometer-market-competitive-dynamics-xvp5f/" target="_blank">Singapore Magnetometer Market Competitive Dynamics Snapshot</a></p>

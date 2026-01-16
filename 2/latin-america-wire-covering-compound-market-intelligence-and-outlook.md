@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wire-covering-compound-market-intelligence-eerdf/" target="_blank">Latin America Wire Covering Compound Market Intelligence and Outlook</a></p>

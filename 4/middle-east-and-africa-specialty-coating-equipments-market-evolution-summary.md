@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-specialty-coating-equipments-market-mbvtf/" target="_blank">Middle East and Africa Specialty Coating Equipments Market Evolution Summary</a></p>

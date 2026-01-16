@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-thunderbolt-4-cable-market-environmental-footprint-yyrsf/" target="_blank">Spain Thunderbolt 4 Cable Market Environmental Footprint Reduction</a></p>

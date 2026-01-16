@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-light-electric-four-wheel-vehicle-market-valuation-w3x8f/" target="_blank">Europe Light Electric Four-wheel Vehicle Market Valuation Trends</a></p>

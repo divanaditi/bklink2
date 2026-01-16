@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-liquid-penetrant-inspection-tnorf/" target="_blank">Middle East and Africa Liquid Penetrant Inspection Equipment Market Forces and Outlook</a></p>

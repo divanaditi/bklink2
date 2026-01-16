@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/textile-chelating-chemicals-industry-40-adoption-5ezqf/" target="_blank">Textile Chelating Chemicals Industry 4.0 Adoption Landscape</a></p>

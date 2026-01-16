@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disinfection-system-industry-40-adoption-trends-buzz-binary-leznf/" target="_blank">Disinfection System Industry 4.0 Adoption Trends</a></p>

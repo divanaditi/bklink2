@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flash-butt-welding-machines-rail-industry-40-adoption-n4pzf/" target="_blank">Flash Butt Welding Machines For Rail Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terrestrial-lidar-market-innovation-automation-yff9e/" target="_blank">Terrestrial Lidar Market Innovation Automation Trends</a></p>

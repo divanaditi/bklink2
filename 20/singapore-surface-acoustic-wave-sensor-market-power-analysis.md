@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-surface-acoustic-wave-sensor-market-power-ws16f/" target="_blank">Singapore Surface Acoustic Wave Sensor Market Power Analysis</a></p>

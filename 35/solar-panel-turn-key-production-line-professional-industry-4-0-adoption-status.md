@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-panel-turn-key-production-line-professional-f93zf/" target="_blank">Solar Panel Turn-key Production Line Professional Industry 4.0 Adoption Status</a></p>

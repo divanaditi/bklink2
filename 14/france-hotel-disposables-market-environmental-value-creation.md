@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hotel-disposables-market-environmental-uycae/" target="_blank">France Hotel Disposables Market Environmental Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-electrical-materials-industry-40-adoption-qvs9f/" target="_blank">Advanced Electrical Materials Industry 4.0 Adoption Benchmark</a></p>

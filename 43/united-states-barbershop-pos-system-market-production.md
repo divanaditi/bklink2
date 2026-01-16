@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-barbershop-pos-system-market-production-migxf/" target="_blank">United States Barbershop Pos System Market Production</a></p>

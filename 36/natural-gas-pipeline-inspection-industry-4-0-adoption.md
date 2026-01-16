@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-gas-pipeline-inspection-industry-40-adoption-smtlf/" target="_blank">Natural Gas Pipeline Inspection Industry 4.0 Adoption</a></p>

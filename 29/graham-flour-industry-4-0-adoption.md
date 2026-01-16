@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graham-flour-industry-40-adoption-electrointel-research-jog4f/" target="_blank">Graham Flour Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-optical-glass-inspection-services-market-jsqdf/" target="_blank">North America Optical Glass Inspection Services Market Executive Summary</a></p>

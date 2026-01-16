@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-terminal-tractors-industry-40-adoption-outlook-pdupe/" target="_blank">Electric Terminal Tractors Industry 4.0 Adoption Outlook</a></p>

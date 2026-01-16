@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harvesting-baling-machine-industry-40-adoption-insights-z0fzf/" target="_blank">Harvesting And Baling Machine Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hazard-warning-signs-industry-40-adoption-benchmark-kv8ue/" target="_blank">Hazard Warning Signs Industry 4.0 Adoption Benchmark</a></p>

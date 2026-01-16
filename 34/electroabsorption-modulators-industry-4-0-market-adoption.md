@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electroabsorption-modulators-industry-40-market-adoption-5vl3e/" target="_blank">Electroabsorption Modulators Industry 4.0 Market Adoption</a></p>

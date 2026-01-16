@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotor-flake-crusher-industry-40-adoption-snapshot-ayubf/" target="_blank">Rotor Flake Crusher Industry 4.0 Adoption Snapshot</a></p>

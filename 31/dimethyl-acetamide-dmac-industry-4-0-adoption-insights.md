@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dimethyl-acetamide-dmac-industry-40-adoption-insights-zpebe/" target="_blank">Dimethyl Acetamide (dmac) Industry 4.0 Adoption Insights</a></p>

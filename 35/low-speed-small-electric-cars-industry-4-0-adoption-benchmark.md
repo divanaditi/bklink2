@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-speed-small-electric-cars-industry-40-adoption-bcd3f/" target="_blank">Low-speed Small Electric Cars Industry 4.0 Adoption Benchmark</a></p>

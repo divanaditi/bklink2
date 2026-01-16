@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-equipment-management-leasing-software-szmxf/" target="_blank">Brazil Equipment Management and Leasing Software Market Outlook Summary</a></p>

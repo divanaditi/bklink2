@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-dsrc-safety-modem-market-structure-overview-ymi7f/" target="_blank">Latin America DSRC Safety Modem Market Structure Overview</a></p>

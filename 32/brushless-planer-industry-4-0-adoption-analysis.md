@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushless-planer-industry-40-adoption-analysis-xbvmf/" target="_blank">Brushless Planer Industry 4.0 Adoption Analysis</a></p>

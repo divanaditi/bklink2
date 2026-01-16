@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/psychiatry-emr-software-professional-industry-lf2of/" target="_blank">Psychiatry Emr Software Professional Industry 4.0 Adoption Benchmark</a></p>

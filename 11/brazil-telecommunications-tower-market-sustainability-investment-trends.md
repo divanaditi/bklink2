@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-telecommunications-tower-market-sustainability-lgorf/" target="_blank">Brazil Telecommunications Tower Market Sustainability Investment Trends</a></p>

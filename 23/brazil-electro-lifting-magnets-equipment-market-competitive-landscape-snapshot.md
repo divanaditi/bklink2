@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electro-lifting-magnets-equipment-market-competitive-yipzf/" target="_blank">Brazil Electro Lifting Magnets Equipment Market Competitive Landscape Snapshot</a></p>

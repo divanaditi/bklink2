@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ear-wax-washing-devices-industry-40-market-adoption-54nae/" target="_blank">Ear Wax Washing Devices Industry 4.0 Market Adoption</a></p>

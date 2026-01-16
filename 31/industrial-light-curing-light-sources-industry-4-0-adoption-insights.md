@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-light-curing-sources-industry-40-adoption-insights-qxh1e/" target="_blank">Industrial Light Curing Light Sources Industry 4.0 Adoption Insights</a></p>

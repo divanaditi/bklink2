@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/russia-self-service-kiosk-market-innovation-cost-gnauf/" target="_blank">Russia Self-service Kiosk Market Innovation Cost Optimization</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piezoresistive-force-sensors-industry-40-adoption-yeilf/" target="_blank">Piezoresistive Force Sensors Industry 4.0 Adoption Snapshot</a></p>

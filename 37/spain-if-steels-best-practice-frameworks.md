@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-steels-best-practice-frameworks-trendscape-analytics-tttff/" target="_blank">Spain If Steels Best Practice Frameworks</a></p>

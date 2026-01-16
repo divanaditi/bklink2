@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-forearm-crutch-scenario-planning-analysis-rwlje/" target="_blank">Italy Forearm Crutch Scenario Planning Analysis</a></p>

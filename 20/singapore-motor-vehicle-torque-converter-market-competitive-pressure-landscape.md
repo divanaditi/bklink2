@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-motor-vehicle-torque-converter-xzlpf/" target="_blank">Singapore Motor Vehicle Torque Converter Market Competitive Pressure Landscape</a></p>

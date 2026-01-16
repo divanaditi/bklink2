@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/creative-industries-market-innovation-productivity-impact-1htoe/" target="_blank">Creative Industries Market Innovation Productivity Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lemon-juice-industry-40-adoption-researchvaultdatastrive-72cnf/" target="_blank">Lemon Juice Industry 4.0 Adoption</a></p>

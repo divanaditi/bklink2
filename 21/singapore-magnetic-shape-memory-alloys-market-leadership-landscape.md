@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-magnetic-shape-memory-alloys-khnhe/" target="_blank">Singapore Magnetic Shape Memory Alloys Market Leadership Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microporous-film-industry-40-adoption-analysis-cvgwf/" target="_blank">Microporous Film Industry 4.0 Adoption Analysis</a></p>

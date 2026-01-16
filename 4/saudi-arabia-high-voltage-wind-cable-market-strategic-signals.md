@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-high-voltage-wind-cable-market-strategic-sztif/" target="_blank">Saudi Arabia High Voltage Wind Cable Market Strategic Signals</a></p>

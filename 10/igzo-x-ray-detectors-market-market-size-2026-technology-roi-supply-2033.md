@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/igzo-x-ray-detectors-market-size-2026-technology-xnmtf/" target="_blank">IGZO X-Ray Detectors Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-camping-power-bank-validation-accuracy-controls-jkc2c/" target="_blank">Malaysia Camping Power Bank Validation and Accuracy Controls</a></p>

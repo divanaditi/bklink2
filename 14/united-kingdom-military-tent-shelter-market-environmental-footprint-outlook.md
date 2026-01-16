@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-military-tent-shelter-market-environmental-lleae/" target="_blank">United Kingdom Military Tent & Shelter Market Environmental Footprint Outlook</a></p>

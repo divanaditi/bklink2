@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-floor-panels-industry-40-adoption-analysis-mnkue/" target="_blank">Composite Floor Panels Industry 4.0 Adoption Analysis</a></p>

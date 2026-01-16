@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-body-underbody-coating-industry-40-adoption-urudf/" target="_blank">Auto Body Underbody Coating Industry 4.0 Adoption Landscape</a></p>

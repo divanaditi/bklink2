@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-rfid-pharmaceutical-market-growth-elevate-ad-insight-8nhif/" target="_blank">North America Rfid For Pharmaceutical Market Growth</a></p>

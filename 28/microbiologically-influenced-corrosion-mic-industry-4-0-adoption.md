@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbiologically-influenced-corrosion-mic-industry-qjirf/" target="_blank">Microbiologically Influenced Corrosion (mic) Industry 4.0 Adoption</a></p>

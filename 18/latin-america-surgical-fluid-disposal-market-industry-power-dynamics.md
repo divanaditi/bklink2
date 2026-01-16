@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-surgical-fluid-disposal-market-industry-glvoe/" target="_blank">Latin America Surgical Fluid Disposal Market Industry Power Dynamics</a></p>

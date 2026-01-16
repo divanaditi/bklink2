@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tire-pressure-monitoring-sensor-ic-market-rd-innovation-sjuse/" target="_blank">Tire Pressure Monitoring Sensor Ic Market R&D Innovation Landscape</a></p>

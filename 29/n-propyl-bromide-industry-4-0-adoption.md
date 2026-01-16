@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-propyl-bromide-industry-40-adoption-igetf/" target="_blank">N-propyl Bromide Industry 4.0 Adoption</a></p>

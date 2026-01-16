@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dicyclohexyl-phthalate-dchp-market-ghkjf/" target="_blank">Singapore Dicyclohexyl Phthalate (DCHP) Market Opportunity Overview</a></p>

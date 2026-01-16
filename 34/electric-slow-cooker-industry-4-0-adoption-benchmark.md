@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-slow-cooker-industry-40-adoption-qkdze/" target="_blank">Electric Slow Cooker Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mvhr-piv-market-strategic-industry-nvvae/" target="_blank">Latin America MVHR and PIV Market Strategic Industry Rivalry</a></p>

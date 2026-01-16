@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/american-football-equipment-market-innovation-differentiation-vav7e/" target="_blank">American Football Equipment Market Innovation Differentiation Trends</a></p>

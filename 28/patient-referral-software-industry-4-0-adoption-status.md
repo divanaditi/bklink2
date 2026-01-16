@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patient-referral-software-industry-40-adoption-t4pyf/" target="_blank">Patient Referral Software Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-gdpr-software-tools-market-industry-competitive-dvgue/" target="_blank">Australia GDPR Software & Tools Market Industry Competitive Dynamics</a></p>

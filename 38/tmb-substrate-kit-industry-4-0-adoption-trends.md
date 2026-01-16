@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tmb-substrate-kit-industry-40-adoption-trends-eif6f/" target="_blank">Tmb Substrate Kit Industry 4.0 Adoption Trends</a></p>

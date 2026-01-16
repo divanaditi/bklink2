@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-engineering-software-industry-40-adoption-da4ef/" target="_blank">Structural Engineering Software Industry 4.0 Adoption Insights</a></p>

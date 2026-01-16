@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-based-solutions-automotive-market-structure-zlzve/" target="_blank">Australia Cloud Based Solutions for Automotive Market Structure & Competition</a></p>

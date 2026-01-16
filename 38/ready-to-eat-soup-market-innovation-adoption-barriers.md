@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ready-to-eat-soup-market-innovation-adoption-jos9f/" target="_blank">Ready-to-eat Soup Market Innovation Adoption Barriers</a></p>

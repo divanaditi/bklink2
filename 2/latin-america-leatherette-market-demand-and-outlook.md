@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-leatherette-market-demand-outlook-kczbf/" target="_blank">Latin America Leatherette Market Demand and Outlook</a></p>

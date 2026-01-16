@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-resistant-plastics-industry-40-adoption-0iglf/" target="_blank">Heat Resistant Plastics Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-trypsin-digestion-solution-market-industry-ygraf/" target="_blank">North America Trypsin Digestion Solution Market Industry Outlook</a></p>

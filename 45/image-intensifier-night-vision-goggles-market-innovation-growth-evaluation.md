@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/image-intensifier-night-vision-goggles-market-innovation-hj8tf/" target="_blank">Image Intensifier Night Vision Goggles Market Innovation Growth Evaluation</a></p>

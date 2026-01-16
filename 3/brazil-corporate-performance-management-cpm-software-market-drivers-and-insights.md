@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-corporate-performance-management-cpm-software-market-jt6wf/" target="_blank">Brazil Corporate Performance Management (CPM) Software Market Drivers and Insights</a></p>

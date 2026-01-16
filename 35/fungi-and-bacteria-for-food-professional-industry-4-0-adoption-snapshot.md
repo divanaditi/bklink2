@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fungi-bacteria-food-professional-industry-40-adoption-4zumf/" target="_blank">Fungi And Bacteria For Food Professional Industry 4.0 Adoption Snapshot</a></p>

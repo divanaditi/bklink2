@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-ar-platforms-market-size-2026-investment-tech-kaslf/" target="_blank">Industrial AR Platforms Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

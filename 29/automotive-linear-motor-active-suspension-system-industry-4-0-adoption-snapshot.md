@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-linear-motor-active-suspension-system-industry-0if3f/" target="_blank">Automotive Linear Motor Active Suspension System Industry 4.0 Adoption Snapshot</a></p>

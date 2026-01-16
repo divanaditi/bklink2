@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-world-banknote-counter-beslf/" target="_blank">United Arab Emirates (UAE) World Banknote Counter Market Climate Transition Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-resonance-imaging-pulse-oximeters-industry-8m9hf/" target="_blank">Magnetic Resonance Imaging Pulse Oximeters Industry 4.0 Adoption Insights</a></p>

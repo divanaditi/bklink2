@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serrapeptase-market-innovation-industry-fundamentals-jdpmf/" target="_blank">Serrapeptase Market Innovation Industry Fundamentals</a></p>

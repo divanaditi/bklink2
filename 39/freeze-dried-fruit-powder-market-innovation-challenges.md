@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freeze-dried-fruit-powder-market-innovation-challenges-gtspf/" target="_blank">Freeze-dried Fruit Powder Market Innovation Challenges</a></p>

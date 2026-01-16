@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-leasing-financing-market-power-structure-e5mvf/" target="_blank">South Korea IT Leasing And Financing Market Power Structure</a></p>

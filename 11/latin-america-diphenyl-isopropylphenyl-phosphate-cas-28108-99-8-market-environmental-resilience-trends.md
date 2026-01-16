@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-diphenyl-isopropylphenyl-phosphate-l5tbf/" target="_blank">Latin America Diphenyl Isopropylphenyl Phosphate Cas 28108-99-8 Market Environmental Resilience Trends</a></p>

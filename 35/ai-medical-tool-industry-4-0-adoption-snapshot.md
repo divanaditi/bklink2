@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-medical-tool-industry-40-adoption-snapshot-mp96f/" target="_blank">Ai Medical Tool Industry 4.0 Adoption Snapshot</a></p>

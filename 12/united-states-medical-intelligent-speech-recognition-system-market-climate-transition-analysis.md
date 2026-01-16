@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-medical-intelligent-speech-recognition-utzxf/" target="_blank">United States Medical Intelligent Speech Recognition System Market Climate Transition Analysis</a></p>

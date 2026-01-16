@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-skewers-machine-market-industry-structure-sz5tf/" target="_blank">Singapore Skewers Machine Market Industry Structure Trends</a></p>

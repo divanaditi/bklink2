@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/signal-switching-multiplexers-industry-40-adoption-sn3lf/" target="_blank">Signal Switching Multiplexers Industry 4.0 Adoption Status</a></p>

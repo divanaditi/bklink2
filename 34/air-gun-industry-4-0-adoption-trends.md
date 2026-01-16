@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-gun-industry-40-adoption-trends-elevate-digital-trending-vu5of/" target="_blank">Air Gun Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/furnace-tube-surface-mounted-thermocouple-jg5fe/" target="_blank">Furnace Tube Surface Mounted Thermocouple Industry 4.0 Adoption Trends</a></p>

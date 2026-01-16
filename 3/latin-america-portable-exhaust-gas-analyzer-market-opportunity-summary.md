@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-exhaust-gas-analyzer-market-oq7jf/" target="_blank">Latin America Portable Exhaust Gas Analyzer Market Opportunity Summary</a></p>

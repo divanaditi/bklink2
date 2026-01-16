@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-e-prescribing-market-segments-revenue-cagr-2026-2033-jnvxf/" target="_blank">Europe E- Prescribing Market Market Segments, Revenue & CAGR 2026-2033</a></p>

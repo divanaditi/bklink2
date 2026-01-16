@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apatinib-mesylate-industry-40-adoption-outlook-axusb-nexora-global-o8prf/" target="_blank">Apatinib Mesylate Industry 4.0 Adoption Outlook</a></p>

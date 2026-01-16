@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uav-mapping-software-industry-40-adoption-landscape-do6gf/" target="_blank">Uav Mapping Software Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/background-suppression-sensors-industry-40-adoption-3m9bf/" target="_blank">Background Suppression Sensors Industry 4.0 Adoption Landscape</a></p>

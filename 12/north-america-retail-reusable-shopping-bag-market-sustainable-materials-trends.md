@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-retail-reusable-shopping-bag-market-sustainable-xo9zf/" target="_blank">North America Retail Reusable Shopping Bag Market Sustainable Materials Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-imaging-clip-on-systems-industry-40-market-mrvtf/" target="_blank">Thermal Imaging Clip-on Systems Industry 4.0 Market Adoption</a></p>

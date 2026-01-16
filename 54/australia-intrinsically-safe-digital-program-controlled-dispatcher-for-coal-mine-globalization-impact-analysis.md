@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-intrinsically-safe-digital-program-controlled-gsdpf/" target="_blank">Australia Intrinsically Safe Digital Program-controlled Dispatcher For Coal Mine Globalization Impact Analysis</a></p>

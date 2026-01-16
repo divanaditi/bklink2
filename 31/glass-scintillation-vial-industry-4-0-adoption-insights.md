@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-scintillation-vial-industry-40-adoption-insights-anife/" target="_blank">Glass Scintillation Vial Industry 4.0 Adoption Insights</a></p>

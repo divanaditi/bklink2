@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-isobutanol-industry-40-adoption-outlook-ouyyf/" target="_blank">Bio-based Isobutanol Industry 4.0 Adoption Outlook</a></p>

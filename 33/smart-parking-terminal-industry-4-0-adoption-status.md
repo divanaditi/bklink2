@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-parking-terminal-industry-40-adoption-status-3srmf/" target="_blank">Smart Parking Terminal Industry 4.0 Adoption Status</a></p>

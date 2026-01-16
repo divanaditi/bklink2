@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-portable-scanners-market-strategic-rivalry-yjtzf/" target="_blank">Australia Portable Scanners Market Strategic Rivalry Analysis</a></p>

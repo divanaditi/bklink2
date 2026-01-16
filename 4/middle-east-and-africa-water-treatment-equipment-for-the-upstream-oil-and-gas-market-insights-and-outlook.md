@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-water-treatment-equipment-trg1f/" target="_blank">Middle East and Africa Water Treatment Equipment for the Upstream Oil and Gas Market Insights and Outlook</a></p>

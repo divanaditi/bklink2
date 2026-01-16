@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gaming-machine-market-trajectory-overview-bbbkf/" target="_blank">Latin America Gaming Machine Market Trajectory Overview</a></p>

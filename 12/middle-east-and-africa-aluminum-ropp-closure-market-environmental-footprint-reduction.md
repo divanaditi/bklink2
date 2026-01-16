@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-aluminum-ropp-closure-market-environmental-tenof/" target="_blank">Middle East and Africa Aluminum Ropp Closure Market Environmental Footprint Reduction</a></p>

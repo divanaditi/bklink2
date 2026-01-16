@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-cashier-industry-40-adoption-analysis-echo-strand-solutions-usu7f/" target="_blank">Smart Cashier Industry 4.0 Adoption Analysis</a></p>

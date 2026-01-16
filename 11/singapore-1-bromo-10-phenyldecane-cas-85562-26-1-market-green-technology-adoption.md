@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-1-bromo-10-phenyldecane-cas-85562-26-1-market-o7rrf/" target="_blank">Singapore 1-bromo-10-phenyldecane Cas 85562-26-1 Market Green Technology Adoption</a></p>

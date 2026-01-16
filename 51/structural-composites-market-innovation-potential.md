@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-composites-market-innovation-potential-4l1rf/" target="_blank">Structural Composites Market Innovation Potential</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ppe-food-processing-industry-40-adoption-trends-4fqmf/" target="_blank">Ppe For Food Processing Industry 4.0 Adoption Trends</a></p>

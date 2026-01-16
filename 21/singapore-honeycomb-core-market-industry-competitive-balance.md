@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-honeycomb-core-market-industry-competitive-cx16e/" target="_blank">Singapore Honeycomb Core Market Industry Competitive Balance</a></p>

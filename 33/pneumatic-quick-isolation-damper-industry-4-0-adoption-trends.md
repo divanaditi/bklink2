@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-quick-isolation-damper-industry-40-adoption-nfcyf/" target="_blank">Pneumatic Quick Isolation Damper Industry 4.0 Adoption Trends</a></p>

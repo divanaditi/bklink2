@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-renewable-energy-adhesive-tapes-differentiation-wtnhf/" target="_blank">Brazil Renewable Energy Adhesive Tapes Differentiation Strategies</a></p>

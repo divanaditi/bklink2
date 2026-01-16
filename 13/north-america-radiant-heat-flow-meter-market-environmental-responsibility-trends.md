@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-radiant-heat-flow-meter-market-environmental-pvivf/" target="_blank">North America Radiant Heat Flow Meter Market Environmental Responsibility Trends</a></p>

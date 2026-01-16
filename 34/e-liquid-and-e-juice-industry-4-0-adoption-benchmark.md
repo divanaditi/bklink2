@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-liquid-e-juice-industry-40-adoption-benchmark-rnaxf/" target="_blank">E-liquid And E-juice Industry 4.0 Adoption Benchmark</a></p>

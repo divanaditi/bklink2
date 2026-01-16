@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-pur-adhesive-electronics-market-industry-competitive-nj33f/" target="_blank">Australia PUR Adhesive in Electronics Market Industry Competitive Balance</a></p>

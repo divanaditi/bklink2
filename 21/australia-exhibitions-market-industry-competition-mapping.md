@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-exhibitions-market-industry-competition-mapping-n2dne/" target="_blank">Australia Exhibitions Market Industry Competition Mapping</a></p>

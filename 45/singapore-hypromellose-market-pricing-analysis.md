@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hypromellose-market-pricing-analysis-axusb-synent-labs-o3hff/" target="_blank">Singapore Hypromellose Market Pricing Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-carbon-capture-membrane-market-sustainable-8llbf/" target="_blank">Canada Carbon Capture Membrane Market Sustainable Materials Trends</a></p>

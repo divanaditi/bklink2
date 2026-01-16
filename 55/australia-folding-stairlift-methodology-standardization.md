@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-folding-stairlift-methodology-standardization-5mbkf/" target="_blank">Australia Folding Stairlift Methodology Standardization</a></p>

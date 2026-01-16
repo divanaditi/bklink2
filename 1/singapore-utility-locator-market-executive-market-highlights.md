@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-utility-locator-market-executive-highlights-v5ojf/" target="_blank">Singapore Utility Locator Market Executive Market Highlights</a></p>

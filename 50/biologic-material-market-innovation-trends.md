@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biologic-material-market-innovation-trends-lexexv-partners-wlqje/" target="_blank">Biologic Material Market Innovation Trends</a></p>

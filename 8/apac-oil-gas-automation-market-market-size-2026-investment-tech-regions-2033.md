@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apac-oil-gas-automation-market-size-2026-investment-tech-qtgwf/" target="_blank">APAC Oil Gas Automation Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

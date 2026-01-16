@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pharmaceutical-traceability-market-s8jhf/" target="_blank">South Korea Pharmaceutical Traceability Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

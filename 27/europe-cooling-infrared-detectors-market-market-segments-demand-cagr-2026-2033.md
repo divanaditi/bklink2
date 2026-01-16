@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cooling-infrared-detectors-market-segments-yvtcf/" target="_blank">Europe Cooling Infrared Detectors Market Market Segments, Demand & CAGR 2026-2033</a></p>

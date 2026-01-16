@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/top-column-modules-tcm-industry-40-adoption-insights-uip6f/" target="_blank">Top Column Modules (tcm) Industry 4.0 Adoption Insights</a></p>

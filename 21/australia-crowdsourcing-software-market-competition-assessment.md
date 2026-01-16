@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-crowdsourcing-software-market-0qp9e/" target="_blank">Australia Crowdsourcing Software Market Competition Assessment</a></p>

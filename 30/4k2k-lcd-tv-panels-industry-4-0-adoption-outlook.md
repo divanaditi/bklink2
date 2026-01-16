@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4k2k-lcd-tv-panels-industry-40-adoption-outlook-dataverge-analytics-vnchf/" target="_blank">4k2k Lcd Tv Panels Industry 4.0 Adoption Outlook</a></p>

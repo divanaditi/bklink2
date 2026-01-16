@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/film-laminating-machine-industry-40-market-adoption-ras5e/" target="_blank">Film Laminating Machine Industry 4.0 Market Adoption</a></p>

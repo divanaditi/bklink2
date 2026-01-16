@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wall-ovens-market-innovation-investment-trends-q5aae/" target="_blank">Wall Ovens Market Innovation Investment Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pet-food-insect-protein-market-business-xrprf/" target="_blank">France Pet Food Insect Protein Market Business Models</a></p>

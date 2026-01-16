@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-beverage-stevia-industry-40-adoption-lexexm-nexer-group-rvzue/" target="_blank">Food And Beverage Stevia Industry 4.0 Adoption</a></p>

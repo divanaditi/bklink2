@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barretts-esophagus-ablation-device-industry-40-adoption-evtff/" target="_blank">Barrett's Esophagus Ablation Device Industry 4.0 Adoption</a></p>

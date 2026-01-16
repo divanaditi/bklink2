@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-liquid-injection-molding-industry-40-adoption-sachin-chavan-s9y5f/" target="_blank">Silicone Liquid Injection Molding Industry 4.0 Adoption Analysis</a></p>

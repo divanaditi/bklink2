@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-kitchen-cookware-industry-40-adoption-analysis-xkjff/" target="_blank">Residential Kitchen Cookware Industry 4.0 Adoption Analysis</a></p>

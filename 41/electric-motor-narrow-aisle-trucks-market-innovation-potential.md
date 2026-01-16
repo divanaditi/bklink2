@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-motor-narrow-aisle-trucks-market-nfq7f/" target="_blank">Electric Motor Narrow Aisle Trucks Market Innovation Potential</a></p>

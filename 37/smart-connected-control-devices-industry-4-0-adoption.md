@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-connected-control-devices-industry-40-adoption-mh8of/" target="_blank">Smart Connected Control Devices Industry 4.0 Adoption</a></p>

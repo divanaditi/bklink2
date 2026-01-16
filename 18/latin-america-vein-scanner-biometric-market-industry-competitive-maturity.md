@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vein-scanner-biometric-market-industry-competitive-xexye/" target="_blank">Latin America Vein Scanner Biometric Market Industry Competitive Maturity</a></p>

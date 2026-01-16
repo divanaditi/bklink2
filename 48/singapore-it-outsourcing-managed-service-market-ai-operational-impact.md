@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-outsourcing-managed-service-market-ai-operational-xqe7e/" target="_blank">Singapore IT Outsourcing Managed Service Market AI Operational Impact</a></p>

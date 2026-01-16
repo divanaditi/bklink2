@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-tape-industry-40-market-adoption-linkedin-leverage-lab-amu4f/" target="_blank">Wafer Tape Industry 4.0 Market Adoption</a></p>

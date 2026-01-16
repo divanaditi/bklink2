@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-garden-planchas-next-phase-evolution-ypgtf/" target="_blank">Spain Garden Planchas Next-Phase Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transparent-3d-printing-resins-industry-40-vw4gf/" target="_blank">Transparent 3d Printing Resins Industry 4.0 Adoption Landscape</a></p>

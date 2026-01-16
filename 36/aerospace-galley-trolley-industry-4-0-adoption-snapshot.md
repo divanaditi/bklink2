@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-galley-trolley-industry-40-adoption-snapshot-52nif/" target="_blank">Aerospace Galley Trolley Industry 4.0 Adoption Snapshot</a></p>

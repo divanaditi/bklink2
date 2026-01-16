@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyacetylene-industry-40-adoption-snapshot-optiusf-group-rxfxf/" target="_blank">Polyacetylene Industry 4.0 Adoption Snapshot</a></p>

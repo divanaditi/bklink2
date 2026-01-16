@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/angle-measuring-controllers-industry-40-adoption-benchmark-jbn1f/" target="_blank">Angle Measuring Controllers Industry 4.0 Adoption Benchmark</a></p>

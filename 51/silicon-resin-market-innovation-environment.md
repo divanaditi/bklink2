@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-resin-market-innovation-environment-quantyno-group-texof/" target="_blank">Silicon Resin Market Innovation Environment</a></p>

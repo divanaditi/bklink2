@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/job-needs-car-leasing-services-industry-40-adoption-g2l9f/" target="_blank">Job Needs And Car Leasing Services Industry 4.0 Adoption</a></p>

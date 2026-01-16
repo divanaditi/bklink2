@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-configuration-management-tools-industry-csb4f/" target="_blank">Software Configuration Management Tools Industry 4.0 Market Adoption</a></p>

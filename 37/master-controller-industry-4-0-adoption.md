@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/master-controller-industry-40-adoption-winning-movesstories-1csyc/" target="_blank">Master Controller Industry 4.0 Adoption</a></p>

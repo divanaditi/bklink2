@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-portable-espresso-machines-market-uu8nf/" target="_blank">Singapore Portable Espresso Machines Market Industry Competitive Maturity</a></p>

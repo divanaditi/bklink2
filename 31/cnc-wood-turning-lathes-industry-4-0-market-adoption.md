@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cnc-wood-turning-lathes-industry-40-market-adoption-fgufe/" target="_blank">Cnc Wood Turning Lathes Industry 4.0 Market Adoption</a></p>

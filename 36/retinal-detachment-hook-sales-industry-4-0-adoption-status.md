@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retinal-detachment-hook-sales-industry-40-adoption-status-6utqe/" target="_blank">Retinal Detachment Hook Sales Industry 4.0 Adoption Status</a></p>

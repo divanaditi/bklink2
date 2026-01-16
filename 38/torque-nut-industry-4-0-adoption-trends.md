@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/torque-nut-industry-40-adoption-trends-quantynv-synyn-systems-nxp9f/" target="_blank">Torque Nut Industry 4.0 Adoption Trends</a></p>

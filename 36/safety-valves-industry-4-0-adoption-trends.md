@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/safety-valves-industry-40-adoption-trends-b5p7f/" target="_blank">Safety Valves Industry 4.0 Adoption Trends</a></p>

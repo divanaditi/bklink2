@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-electric-street-sweepers-market-innovation-2cxdf/" target="_blank">Small Electric Street Sweepers Market Innovation Capability Assessment</a></p>

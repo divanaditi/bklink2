@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-induction-motor-business-impact-assessment-lexerp-network-zftye/" target="_blank">Italy Induction Motor Business Impact Assessment</a></p>

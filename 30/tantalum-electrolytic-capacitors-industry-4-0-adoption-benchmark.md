@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tantalum-electrolytic-capacitors-industry-kk2pe/" target="_blank">Tantalum Electrolytic Capacitors Industry 4.0 Adoption Benchmark</a></p>

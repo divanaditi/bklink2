@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-wet-scrubber-industry-40-adoption-analysis-surveytrail-gc75e/" target="_blank">Heat Wet Scrubber Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-offshore-catering-market-risk-assessment-z16pf/" target="_blank">Germany Offshore Catering Market Risk Assessment</a></p>

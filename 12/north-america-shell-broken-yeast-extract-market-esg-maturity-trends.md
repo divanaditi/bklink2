@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-shell-broken-yeast-extract-market-0jjdf/" target="_blank">North America Shell-broken Yeast Extract Market ESG Maturity Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-electric-hoists-industry-40-adoption-pt2kf/" target="_blank">Marine Electric Hoists Industry 4.0 Adoption Insights</a></p>

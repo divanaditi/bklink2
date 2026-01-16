@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passenger-relation-management-im7re/" target="_blank">Singapore Passenger Relation Management (PRM) Market AI & Automation Analysis</a></p>

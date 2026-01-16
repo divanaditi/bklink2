@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lighting-aspherical-lens-industry-40-adoption-snapshot-2jl3c/" target="_blank">Lighting Aspherical Lens Industry 4.0 Adoption Snapshot</a></p>

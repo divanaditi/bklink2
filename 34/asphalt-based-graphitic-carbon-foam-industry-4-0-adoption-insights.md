@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asphalt-based-graphitic-carbon-foam-industry-40-adoption-ep7ce/" target="_blank">Asphalt Based Graphitic Carbon Foam Industry 4.0 Adoption Insights</a></p>

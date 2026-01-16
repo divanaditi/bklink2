@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-foamscore-materials-market-competitive-pressure-wtp4f/" target="_blank">Singapore Foams(Core Materials) Market Competitive Pressure Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-energy-bearings-market-innovation-growth-outlook-msawf/" target="_blank">Wind Energy Bearings Market Innovation Growth Outlook</a></p>

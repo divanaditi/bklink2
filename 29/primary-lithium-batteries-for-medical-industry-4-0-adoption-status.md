@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-lithium-batteries-medical-industry-40-adoption-status-ktruf/" target="_blank">Primary Lithium Batteries For Medical Industry 4.0 Adoption Status</a></p>

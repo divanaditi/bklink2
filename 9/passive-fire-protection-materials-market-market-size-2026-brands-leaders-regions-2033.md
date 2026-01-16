@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-fire-protection-materials-market-size-njg8e/" target="_blank">Passive Fire Protection Materials Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

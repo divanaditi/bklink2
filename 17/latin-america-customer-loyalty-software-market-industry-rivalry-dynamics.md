@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-customer-loyalty-software-market-2wd3e/" target="_blank">Latin America Customer Loyalty Software Market Industry Rivalry Dynamics</a></p>

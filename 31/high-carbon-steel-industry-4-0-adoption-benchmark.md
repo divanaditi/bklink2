@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-carbon-steel-industry-40-adoption-benchmark-lexexk-network-lv46e/" target="_blank">High Carbon Steel Industry 4.0 Adoption Benchmark</a></p>

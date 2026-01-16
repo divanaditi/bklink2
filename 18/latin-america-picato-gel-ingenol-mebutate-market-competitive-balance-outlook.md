@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-picato-gel-ingenol-mebutate-market-competitive-mdk3e/" target="_blank">Latin America Picato Gel (Ingenol Mebutate) Market Competitive Balance Outlook</a></p>

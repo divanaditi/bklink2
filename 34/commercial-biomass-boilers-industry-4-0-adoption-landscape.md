@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-biomass-boilers-industry-40-adoption-ttvee/" target="_blank">Commercial Biomass Boilers Industry 4.0 Adoption Landscape</a></p>

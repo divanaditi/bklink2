@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ms-resin-smma-market-strategic-rivalry-landscape-w97df/" target="_blank">Singapore MS Resin (SMMA) Market Strategic Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-property-management-accounting-software-market-r4znf/" target="_blank">Brazil Property Management Accounting Software Market Executive Market Brief</a></p>

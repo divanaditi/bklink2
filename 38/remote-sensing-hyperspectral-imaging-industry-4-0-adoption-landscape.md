@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-sensing-hyperspectral-imaging-industry-40-adoption-we1sf/" target="_blank">Remote Sensing Hyperspectral Imaging Industry 4.0 Adoption Landscape</a></p>

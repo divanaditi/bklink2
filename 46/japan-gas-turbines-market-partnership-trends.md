@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-gas-turbines-market-partnership-trends-nexyns-holdings-nojof/" target="_blank">Japan Gas Turbines Market Partnership Trends</a></p>

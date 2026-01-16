@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-retort-pouches-stand-up-market-industry-1sphe/" target="_blank">Latin America Retort Pouches and Stand Up Pouches Market Industry Competitive Landscape</a></p>

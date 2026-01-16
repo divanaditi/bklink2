@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tetradecane-114-diol-cas-19812-64-7-market-innovation-edhif/" target="_blank">Tetradecane-1,14-diol (cas 19812-64-7) Market Innovation Technology Impact</a></p>

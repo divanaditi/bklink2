@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-baropodometry-plateforms-partnership-ecosystem-9uitf/" target="_blank">Italy Baropodometry Plateforms Partnership Ecosystem</a></p>

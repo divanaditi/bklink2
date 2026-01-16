@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-methacryloyloxyethyl-acetoacetate-industry-3d9pf/" target="_blank">2-(methacryloyloxy)ethyl Acetoacetate Industry 4.0 Adoption Benchmark</a></p>

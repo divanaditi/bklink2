@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-adhesive-market-innovation-competitive-impact-zv9af/" target="_blank">Structural Adhesive Market Innovation Competitive Impact Analysis</a></p>

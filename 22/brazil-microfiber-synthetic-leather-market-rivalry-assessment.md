@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-microfiber-synthetic-leather-market-rivalry-assessment-igtuf/" target="_blank">Brazil Microfiber Synthetic Leather Market Rivalry Assessment</a></p>

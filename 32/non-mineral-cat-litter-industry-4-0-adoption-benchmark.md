@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-mineral-cat-litter-industry-40-adoption-cy15f/" target="_blank">Non-mineral Cat Litter Industry 4.0 Adoption Benchmark</a></p>

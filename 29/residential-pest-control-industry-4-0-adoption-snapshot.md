@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-pest-control-industry-40-adoption-snapshot-datanestle-36sdf/" target="_blank">Residential Pest Control Industry 4.0 Adoption Snapshot</a></p>

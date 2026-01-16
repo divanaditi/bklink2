@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-composite-utility-pole-market-segments-revenue-mjaaf/" target="_blank">Europe Composite Utility Pole Market Market Segments, Revenue & CAGR 2026-2033</a></p>

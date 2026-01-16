@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transvenous-implantable-cardioverter-defibrillator-0ysqf/" target="_blank">Transvenous Implantable Cardioverter Defibrillator Market Innovation Drivers</a></p>

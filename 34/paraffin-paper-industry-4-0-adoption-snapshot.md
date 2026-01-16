@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paraffin-paper-industry-40-adoption-snapshot-lexerx-partners-nnehe/" target="_blank">Paraffin Paper Industry 4.0 Adoption Snapshot</a></p>

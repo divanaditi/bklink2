@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-video-recorder-professional-market-innovation-bu6xe/" target="_blank">Digital Video Recorder Professional Market Innovation Structural Impact</a></p>

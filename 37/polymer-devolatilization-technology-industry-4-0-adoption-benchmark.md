@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-devolatilization-technology-industry-impcf/" target="_blank">Polymer Devolatilization Technology Industry 4.0 Adoption Benchmark</a></p>

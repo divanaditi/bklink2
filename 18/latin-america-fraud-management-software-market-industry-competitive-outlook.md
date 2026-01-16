@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fraud-management-software-fyoae/" target="_blank">Latin America Fraud Management Software Market Industry Competitive Outlook</a></p>

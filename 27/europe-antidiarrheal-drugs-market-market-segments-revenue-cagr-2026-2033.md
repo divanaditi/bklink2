@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-antidiarrheal-drugs-market-segments-revenue-cagr-bxtbf/" target="_blank">Europe Antidiarrheal Drugs Market Market Segments, Revenue & CAGR 2026-2033</a></p>

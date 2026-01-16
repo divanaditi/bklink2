@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-trigger-pump-sprayer-market-strategic-n5tbf/" target="_blank">Brazil Trigger Pump Sprayer Market Strategic Landscape</a></p>

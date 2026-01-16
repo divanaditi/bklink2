@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butter-alternatives-industry-40-adoption-outlook-digitals-dynamos-fhave/" target="_blank">Butter Alternatives Industry 4.0 Adoption Outlook</a></p>

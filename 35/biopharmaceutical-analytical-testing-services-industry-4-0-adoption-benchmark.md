@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopharmaceutical-analytical-testing-services-0urif/" target="_blank">Biopharmaceutical Analytical Testing Services Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bariatric-recliner-industry-40-adoption-outlook-novamarket-research-v34mf/" target="_blank">Bariatric Recliner Industry 4.0 Adoption Outlook</a></p>

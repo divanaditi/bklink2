@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chronic-hand-eczema-market-innovation-strategy-outlook-0qvee/" target="_blank">Chronic Hand Eczema Market Innovation Strategy Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-contract-manufacturing-research-c7cwf/" target="_blank">Pharmaceutical Contract Manufacturing Contract Research Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

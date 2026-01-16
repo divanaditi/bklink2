@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-security-access-control-industry-40-adoption-9ct8f/" target="_blank">Smart Security And Access Control Industry 4.0 Adoption Snapshot</a></p>

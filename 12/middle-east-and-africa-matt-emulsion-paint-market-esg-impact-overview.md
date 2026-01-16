@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-matt-emulsion-paint-market-esg-impact-qhn3f/" target="_blank">Middle East and Africa Matt Emulsion Paint Market ESG Impact Overview</a></p>

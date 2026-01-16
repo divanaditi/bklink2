@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/viscoelastic-surfactant-industry-40-adoption-landscape-lbsjf/" target="_blank">Viscoelastic Surfactant Industry 4.0 Adoption Landscape</a></p>

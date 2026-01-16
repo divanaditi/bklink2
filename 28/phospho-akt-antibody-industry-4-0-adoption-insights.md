@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phospho-akt-antibody-industry-40-adoption-insights-the-trend-radar-mrx0f/" target="_blank">Phospho Akt Antibody Industry 4.0 Adoption Insights</a></p>

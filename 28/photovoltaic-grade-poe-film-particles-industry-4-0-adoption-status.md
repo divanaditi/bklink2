@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-grade-poe-film-particles-industry-40-inpzf/" target="_blank">Photovoltaic Grade Poe Film Particles Industry 4.0 Adoption Status</a></p>

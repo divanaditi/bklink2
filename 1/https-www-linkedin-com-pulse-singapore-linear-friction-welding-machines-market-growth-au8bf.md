@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-linear-friction-welding-machines-market-growth-au8bf/" target="_blank">https://www.linkedin.com/pulse/singapore-linear-friction-welding-machines-market-growth-au8bf/</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-connected-real-estate-market-sustainability-oqltf/" target="_blank">China Connected Real Estate Market Sustainability Landscape</a></p>

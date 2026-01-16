@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-modular-containerized-renewable-energy-system-qceaf/" target="_blank">Brazil Modular Containerized Renewable Energy System Market Volume Forecast</a></p>

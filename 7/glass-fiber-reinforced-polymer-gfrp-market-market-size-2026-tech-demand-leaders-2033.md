@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-fiber-reinforced-polymer-gfrp-market-size-tygrf/" target="_blank">Glass Fiber Reinforced Polymer (GFRP) Market Market Size 2026 | Tech, Demand & Leaders 2033</a></p>

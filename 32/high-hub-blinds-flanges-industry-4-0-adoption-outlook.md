@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-hub-blinds-flanges-industry-40-adoption-kitxf/" target="_blank">High Hub Blinds Flanges Industry 4.0 Adoption Outlook</a></p>

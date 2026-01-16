@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harvest-conditioners-industry-40-adoption-benchmark-wbhxe/" target="_blank">Harvest Conditioners Industry 4.0 Adoption Benchmark</a></p>

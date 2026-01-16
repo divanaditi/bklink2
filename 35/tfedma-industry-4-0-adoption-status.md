@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tfedma-industry-40-adoption-status-lexiqi-systems-kl7fe/" target="_blank">Tfedma Industry 4.0 Adoption Status</a></p>

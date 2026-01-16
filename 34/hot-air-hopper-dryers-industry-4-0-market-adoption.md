@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-air-hopper-dryers-industry-40-market-adoption-lexexg-group-b9npe/" target="_blank">Hot Air Hopper Dryers Industry 4.0 Market Adoption</a></p>

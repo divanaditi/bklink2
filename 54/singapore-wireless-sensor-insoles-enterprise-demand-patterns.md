@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wireless-sensor-insoles-enterprise-demand-dar6c/" target="_blank">Singapore Wireless Sensor Insoles Enterprise Demand Patterns</a></p>

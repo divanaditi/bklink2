@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-freezer-collaboration-models-leap-quantum-servies-zkokf/" target="_blank">Australia Smart Freezer Collaboration Models</a></p>

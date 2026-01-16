@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plasma-component-separator-market-innovation-capability-turlf/" target="_blank">Plasma Component Separator Market Innovation Capability Outlook</a></p>

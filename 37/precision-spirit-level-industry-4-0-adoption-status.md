@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-spirit-level-industry-40-adoption-status-researchohub-ipiff/" target="_blank">Precision Spirit Level Industry 4.0 Adoption Status</a></p>

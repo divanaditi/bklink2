@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/igbt-automotive-air-conditioners-industry-40-adoption-pixgf/" target="_blank">Igbt For Automotive Air Conditioners Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/night-vision-image-intensifier-market-innovation-forces-z4v0f/" target="_blank">Night Vision Image Intensifier Market Innovation Forces</a></p>

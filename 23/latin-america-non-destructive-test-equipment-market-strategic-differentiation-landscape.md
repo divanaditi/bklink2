@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-destructive-test-equipment-market-strategic-gyfnf/" target="_blank">Latin America Non-Destructive Test Equipment Market Strategic Differentiation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/briquette-industry-40-adoption-trends-truetrends-analytics-napwf/" target="_blank">Briquette Industry 4.0 Adoption Trends</a></p>

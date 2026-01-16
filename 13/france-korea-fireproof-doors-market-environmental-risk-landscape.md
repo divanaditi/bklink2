@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-fireproof-doors-market-environmental-maqqe/" target="_blank">France Korea Fireproof Doors Market Environmental Risk Landscape</a></p>

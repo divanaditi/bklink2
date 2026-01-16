@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetes-milk-powder-industry-40-adoption-outlook-synapse-metrics-vkupf/" target="_blank">Diabetes Milk Powder Industry 4.0 Adoption Outlook</a></p>

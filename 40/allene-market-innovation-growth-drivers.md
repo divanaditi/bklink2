@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/allene-market-innovation-growth-drivers-nova-view-strategic-market-bvpuf/" target="_blank">Allene Market Innovation Growth Drivers</a></p>

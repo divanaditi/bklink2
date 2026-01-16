@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-chlor-alkali-equipment-market-industry-rivalry-mlj5f/" target="_blank">Singapore Chlor-alkali Equipment Market Industry Rivalry Dynamics</a></p>

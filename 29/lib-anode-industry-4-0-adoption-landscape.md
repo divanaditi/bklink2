@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lib-anode-industry-40-adoption-landscape-optiexe-solutions-jr9gf/" target="_blank">Lib Anode Industry 4.0 Adoption Landscape</a></p>

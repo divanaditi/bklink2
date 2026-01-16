@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-23-dibromo-2-butene-14-diol-cas-21285-46-1-industry-izjqf/" target="_blank">Trans-2,3-dibromo-2-butene-1,4-diol Cas 21285-46-1 Industry 4.0 Adoption Analysis</a></p>

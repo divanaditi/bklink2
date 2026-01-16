@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dive-computer-market-environmental-wvs1e/" target="_blank">Europe Dive Computer Market Environmental Footprint Analysis</a></p>

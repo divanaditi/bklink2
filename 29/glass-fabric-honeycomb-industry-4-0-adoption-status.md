@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-fabric-honeycomb-industry-40-adoption-status-4cpaf/" target="_blank">Glass Fabric Honeycomb Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tubular-steel-wind-tower-ve1bf/" target="_blank">Middle East and Africa Tubular Steel Wind Tower Market Performance and Outlook</a></p>

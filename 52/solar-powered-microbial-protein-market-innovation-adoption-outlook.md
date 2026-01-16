@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-powered-microbial-protein-market-innovation-uaqqf/" target="_blank">Solar-powered Microbial Protein Market Innovation Adoption Outlook</a></p>

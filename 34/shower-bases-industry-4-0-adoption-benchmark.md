@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shower-bases-industry-40-adoption-benchmark-crkzf/" target="_blank">Shower Bases Industry 4.0 Adoption Benchmark</a></p>

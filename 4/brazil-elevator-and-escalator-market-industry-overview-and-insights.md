@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-elevator-escalator-market-industry-overview-7xsgf/" target="_blank">Brazil Elevator and Escalator Market Industry Overview and Insights</a></p>

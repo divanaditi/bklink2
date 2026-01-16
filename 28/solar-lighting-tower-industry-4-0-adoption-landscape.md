@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-lighting-tower-industry-40-adoption-wlxif/" target="_blank">Solar Lighting Tower Industry 4.0 Adoption Landscape</a></p>

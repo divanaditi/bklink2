@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wiper-market-high-level-overview-0oquf/" target="_blank">Latin America Wiper Market High-Level Market Overview</a></p>

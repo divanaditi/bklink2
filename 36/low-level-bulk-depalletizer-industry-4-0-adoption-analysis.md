@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-level-bulk-depalletizer-industry-40-adoption-analysis-rzcyf/" target="_blank">Low Level Bulk Depalletizer Industry 4.0 Adoption Analysis</a></p>

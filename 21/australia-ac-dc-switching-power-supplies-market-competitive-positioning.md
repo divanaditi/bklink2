@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-acdc-switching-power-supplies-market-competitive-zbhue/" target="_blank">Australia AC/DC Switching Power Supplies Market Competitive Positioning</a></p>

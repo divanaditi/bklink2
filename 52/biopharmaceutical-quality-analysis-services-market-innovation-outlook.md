@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopharmaceutical-quality-analysis-services-market-innovation-ksiue/" target="_blank">Biopharmaceutical Quality Analysis Services Market Innovation Outlook</a></p>

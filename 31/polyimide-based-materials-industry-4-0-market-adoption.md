@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyimide-based-materials-industry-40-market-adoption-avjte/" target="_blank">Polyimide Based Materials Industry 4.0 Market Adoption</a></p>

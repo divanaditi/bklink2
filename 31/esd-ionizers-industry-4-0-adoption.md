@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/esd-ionizers-industry-40-adoption-lexiqn-holdings-tv1rf/" target="_blank">Esd Ionizers Industry 4.0 Adoption</a></p>

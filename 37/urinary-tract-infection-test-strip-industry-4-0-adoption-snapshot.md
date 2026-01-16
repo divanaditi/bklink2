@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urinary-tract-infection-test-strip-industry-rubvf/" target="_blank">Urinary Tract Infection Test Strip Industry 4.0 Adoption Snapshot</a></p>

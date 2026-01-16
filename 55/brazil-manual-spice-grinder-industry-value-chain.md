@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-manual-spice-grinder-industry-value-chain-quantentp-partners-binaf/" target="_blank">Brazil Manual Spice Grinder Industry Value Chain</a></p>

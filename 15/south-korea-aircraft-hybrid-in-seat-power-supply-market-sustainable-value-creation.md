@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aircraft-hybrid-in-seat-power-supply-j35pf/" target="_blank">South Korea Aircraft Hybrid In-seat Power Supply Market Sustainable Value Creation</a></p>

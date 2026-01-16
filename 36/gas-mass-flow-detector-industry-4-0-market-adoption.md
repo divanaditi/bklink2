@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-mass-flow-detector-industry-40-market-adoption-clqgf/" target="_blank">Gas Mass Flow Detector Industry 4.0 Market Adoption</a></p>

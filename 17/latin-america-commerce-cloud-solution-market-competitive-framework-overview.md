@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commerce-cloud-solution-market-competitive-2ptpe/" target="_blank">Latin America Commerce Cloud Solution Market Competitive Framework Overview</a></p>

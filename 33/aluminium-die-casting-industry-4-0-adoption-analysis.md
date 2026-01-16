@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminium-die-casting-industry-40-adoption-analysis-masterybridge-6klof/" target="_blank">Aluminium Die Casting Industry 4.0 Adoption Analysis</a></p>

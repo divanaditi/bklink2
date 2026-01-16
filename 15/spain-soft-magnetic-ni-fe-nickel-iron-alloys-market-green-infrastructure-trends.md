@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-soft-magnetic-ni-fe-nickel-iron-alloys-nqyhf/" target="_blank">Spain Soft Magnetic Ni-fe (nickel Iron) Alloys Market Green Infrastructure Trends</a></p>

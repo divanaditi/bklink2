@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-health-monitoring-system-industry-40-market-vfd6f/" target="_blank">Vehicle Health Monitoring System Industry 4.0 Market Adoption</a></p>

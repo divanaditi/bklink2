@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hybrid-electric-car-market-industry-competitive-qo67f/" target="_blank">Singapore Hybrid Electric Car Market Industry Competitive Strategy</a></p>

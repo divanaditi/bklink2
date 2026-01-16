@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electric-vehicle-ev-power-inverter-market-sustainability-yq34e/" target="_blank">Germany Electric Vehicle (ev) Power Inverter Market Sustainability Differentiation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-api-manufacturing-industry-40-adoption-zkxsf/" target="_blank">Veterinary Api Manufacturing Industry 4.0 Adoption Insights</a></p>

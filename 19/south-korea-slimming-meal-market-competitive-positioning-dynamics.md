@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-slimming-meal-market-competitive-positioning-dynamics-daizf/" target="_blank">South Korea Slimming Meal Market Competitive Positioning Dynamics</a></p>

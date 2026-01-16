@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-vehicle-insurance-industry-40-adoption-hcs2f/" target="_blank">Automotive And Vehicle Insurance Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implantable-cardiac-resynchronization-therapy-devices-wq5ye/" target="_blank">Implantable Cardiac Resynchronization Therapy Devices Industry 4.0 Adoption Benchmark</a></p>

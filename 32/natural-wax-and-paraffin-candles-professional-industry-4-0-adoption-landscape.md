@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-wax-paraffin-candles-professional-industry-yr8xf/" target="_blank">Natural Wax And Paraffin Candles Professional Industry 4.0 Adoption Landscape</a></p>

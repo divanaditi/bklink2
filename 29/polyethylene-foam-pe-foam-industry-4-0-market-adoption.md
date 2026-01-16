@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-foampe-foam-industry-40-market-adoption-gvmyf/" target="_blank">Polyethylene Foam(pe) Foam Industry 4.0 Market Adoption</a></p>

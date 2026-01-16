@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/p-phenylenediamine-cas-106-50-3-industry-40-adoption-9ni0f/" target="_blank">P-phenylenediamine Cas 106-50-3 Industry 4.0 Adoption Benchmark</a></p>

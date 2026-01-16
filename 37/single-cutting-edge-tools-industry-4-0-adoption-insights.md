@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-cutting-edge-tools-industry-40-adoption-insights-dccef/" target="_blank">Single Cutting Edge Tools Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/external-flash-market-innovation-forecast-i455f/" target="_blank">External Flash Market Innovation Forecast</a></p>

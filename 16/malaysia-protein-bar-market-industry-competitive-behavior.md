@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-protein-bar-market-industry-competitive-gl0ff/" target="_blank">Malaysia Protein Bar Market Industry Competitive Behavior</a></p>

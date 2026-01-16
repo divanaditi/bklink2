@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-holter-recorder-market-resource-efficiency-s3ste/" target="_blank">France Holter Recorder Market Resource Efficiency Trends</a></p>

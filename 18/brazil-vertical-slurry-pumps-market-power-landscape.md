@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vertical-slurry-pumps-market-power-landscape-lexiqi-systems-8booe/" target="_blank">Brazil Vertical Slurry Pumps Market Power Landscape</a></p>

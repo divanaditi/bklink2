@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-surgical-robotics-navigation-oytke/" target="_blank">Latin America Surgical Robotics and Navigation Market Competitive Structure Review</a></p>

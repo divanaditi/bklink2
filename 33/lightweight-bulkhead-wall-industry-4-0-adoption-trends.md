@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lightweight-bulkhead-wall-industry-40-adoption-trends-peakintel-pro-hvwxc/" target="_blank">Lightweight Bulkhead Wall Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-thermometer-industry-40-adoption-outlook-e4qbf/" target="_blank">Disposable Thermometer Industry 4.0 Adoption Outlook</a></p>

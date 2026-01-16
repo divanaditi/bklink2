@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-end-user-computing-market-industry-competitive-6ufie/" target="_blank">Latin America End User Computing Market Industry Competitive Dynamics</a></p>

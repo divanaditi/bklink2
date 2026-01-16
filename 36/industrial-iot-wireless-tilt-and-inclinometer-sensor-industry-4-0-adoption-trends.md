@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-iot-wireless-tilt-inclinometer-sensor-industry-xzd0f/" target="_blank">Industrial Iot Wireless Tilt And Inclinometer Sensor Industry 4.0 Adoption Trends</a></p>

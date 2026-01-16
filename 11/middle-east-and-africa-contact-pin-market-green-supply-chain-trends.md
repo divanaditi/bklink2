@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-contact-pin-market-green-supply-ssr5f/" target="_blank">Middle East and Africa Contact Pin Market Green Supply Chain Trends</a></p>

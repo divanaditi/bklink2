@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-squeeze-chute-industry-40-adoption-snapshot-insightqube-gyh5e/" target="_blank">Hydraulic Squeeze Chute Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spectral-thin-film-thickness-measurement-system-industry-arf8f/" target="_blank">Spectral Thin Film Thickness Measurement System Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dl-glutamine-cas-585-21-7-industry-40-adoption-insights-7my5f/" target="_blank">Dl-glutamine Cas 585-21-7 Industry 4.0 Adoption Insights</a></p>

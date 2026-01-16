@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propranolol-hydrochloride-industry-40-market-adoption-ktrwf/" target="_blank">Propranolol Hydrochloride Industry 4.0 Market Adoption</a></p>

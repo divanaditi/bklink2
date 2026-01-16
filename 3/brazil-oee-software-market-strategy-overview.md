@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-oee-software-market-strategy-overview-lexexa-solutions-utyhf/" target="_blank">Brazil OEE Software Market Strategy Overview</a></p>

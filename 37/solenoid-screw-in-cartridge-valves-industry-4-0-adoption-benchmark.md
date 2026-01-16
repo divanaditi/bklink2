@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solenoid-screw-in-cartridge-valves-industry-40-gd8zf/" target="_blank">Solenoid Screw-in Cartridge Valves Industry 4.0 Adoption Benchmark</a></p>

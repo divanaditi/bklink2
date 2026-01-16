@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-diagramming-application-byzyf/" target="_blank">Intelligent Diagramming Application Industry 4.0 Adoption Snapshot</a></p>

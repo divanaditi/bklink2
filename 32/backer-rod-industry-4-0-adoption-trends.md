@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/backer-rod-industry-40-adoption-trends-w21uf/" target="_blank">Backer Rod Industry 4.0 Adoption Trends</a></p>

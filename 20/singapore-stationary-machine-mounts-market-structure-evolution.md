@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-stationary-machine-mounts-market-structure-wzb8f/" target="_blank">Singapore Stationary Machine Mounts Market Structure Evolution</a></p>

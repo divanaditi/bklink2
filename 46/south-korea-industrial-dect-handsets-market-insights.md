@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-industrial-dect-handsets-market-insights-mvrwf/" target="_blank">South Korea Industrial Dect Handsets Market Insights</a></p>

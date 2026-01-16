@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biological-microscope-industry-40-adoption-snapshot-fhayc/" target="_blank">Biological Microscope Industry 4.0 Adoption Snapshot</a></p>

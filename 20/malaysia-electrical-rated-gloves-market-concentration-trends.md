@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-electrical-rated-gloves-market-concentration-qhh6f/" target="_blank">Malaysia Electrical Rated Gloves Market Concentration Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-search-rescue-helicopter-next-phase-evolution-zethe/" target="_blank">Italy Search And Rescue Helicopter Next-Phase Evolution</a></p>

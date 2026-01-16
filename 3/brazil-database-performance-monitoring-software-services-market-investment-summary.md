@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-database-performance-monitoring-software-services-0fvxf/" target="_blank">Brazil Database Performance Monitoring Software & Services Market Investment Summary</a></p>

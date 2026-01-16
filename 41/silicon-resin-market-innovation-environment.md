@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-resin-market-innovation-environment-knowledge-insight-hub-nbhlf/" target="_blank">Silicon Resin Market Innovation Environment</a></p>

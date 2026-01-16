@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/csbr-industry-40-adoption-outlook-quantente-systems-ixzrf/" target="_blank">Csbr Industry 4.0 Adoption Outlook</a></p>

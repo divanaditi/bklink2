@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermoelectric-cooling-devices-market-hnhnf/" target="_blank">Middle East and Africa Thermoelectric Cooling Devices Market Strategic Market Summary</a></p>

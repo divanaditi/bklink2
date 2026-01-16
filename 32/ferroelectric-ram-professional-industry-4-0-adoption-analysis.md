@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferroelectric-ram-professional-industry-40-6xtpf/" target="_blank">Ferroelectric Ram Professional Industry 4.0 Adoption Analysis</a></p>

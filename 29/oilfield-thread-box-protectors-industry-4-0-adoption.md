@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oilfield-thread-box-protectors-industry-40-adoption-qbgcf/" target="_blank">Oilfield Thread Box Protectors Industry 4.0 Adoption</a></p>

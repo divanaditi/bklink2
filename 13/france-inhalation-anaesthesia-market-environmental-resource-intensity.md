@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-inhalation-anaesthesia-market-environmental-resource-lrdse/" target="_blank">France Inhalation Anaesthesia Market Environmental Resource Intensity</a></p>

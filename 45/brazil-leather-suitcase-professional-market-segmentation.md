@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-leather-suitcase-professional-market-segmentation-bxf0f/" target="_blank">Brazil Leather Suitcase Professional Market Segmentation</a></p>

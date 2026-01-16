@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-forest-management-software-market-competitive-tabve/" target="_blank">Latin America Forest Management Software Market Competitive Pressure Analysis</a></p>

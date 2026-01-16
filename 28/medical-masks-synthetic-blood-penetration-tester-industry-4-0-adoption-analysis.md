@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-masks-synthetic-blood-penetration-tester-industry-bosuf/" target="_blank">Medical Masks Synthetic Blood Penetration Tester Industry 4.0 Adoption Analysis</a></p>

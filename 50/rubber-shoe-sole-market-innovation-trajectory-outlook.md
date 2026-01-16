@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-shoe-sole-market-innovation-trajectory-gbs1e/" target="_blank">Rubber Shoe Sole Market Innovation Trajectory Outlook</a></p>

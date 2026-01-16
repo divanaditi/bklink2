@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b2b-publishing-industry-40-adoption-outlook-yihff/" target="_blank">B2b Publishing Industry 4.0 Adoption Outlook</a></p>

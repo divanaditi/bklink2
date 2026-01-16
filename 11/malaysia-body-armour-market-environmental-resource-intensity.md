@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-body-armour-market-environmental-resource-w7tqf/" target="_blank">Malaysia Body Armour Market Environmental Resource Intensity</a></p>

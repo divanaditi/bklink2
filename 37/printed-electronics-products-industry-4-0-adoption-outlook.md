@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/printed-electronics-products-industry-40-adoption-pasif/" target="_blank">Printed Electronics Products Industry 4.0 Adoption Outlook</a></p>

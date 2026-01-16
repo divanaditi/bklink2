@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulmonary-arterial-hypertension-market-innovation-capability-6g3qf/" target="_blank">Pulmonary Arterial Hypertension Market Innovation Capability Outlook</a></p>

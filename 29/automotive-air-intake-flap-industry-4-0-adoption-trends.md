@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-air-intake-flap-industry-40-adoption-trends-q74ff/" target="_blank">Automotive Air Intake Flap Industry 4.0 Adoption Trends</a></p>

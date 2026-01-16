@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/document-imaging-equipments-industry-ttakf/" target="_blank">Document Imaging Equipments Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-sodium-silicate-industry-40-adoption-trends-auwqc/" target="_blank">Liquid Sodium Silicate Industry 4.0 Adoption Trends</a></p>

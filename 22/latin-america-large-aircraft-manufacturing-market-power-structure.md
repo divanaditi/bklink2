@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-large-aircraft-manufacturing-skszf/" target="_blank">Latin America Large Aircraft Manufacturing Market Power Structure</a></p>

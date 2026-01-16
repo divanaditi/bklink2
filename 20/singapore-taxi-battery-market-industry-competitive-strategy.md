@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-taxi-battery-market-industry-competitive-strategy-mqb7f/" target="_blank">Singapore TAXI Battery Market Industry Competitive Strategy</a></p>

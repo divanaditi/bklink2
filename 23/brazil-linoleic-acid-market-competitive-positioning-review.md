@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-linoleic-acid-market-competitive-positioning-1yo7f/" target="_blank">Brazil Linoleic Acid Market Competitive Positioning Review</a></p>

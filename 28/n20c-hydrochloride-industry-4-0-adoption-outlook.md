@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n20c-hydrochloride-industry-40-adoption-outlook-lead-qualification-bbmef/" target="_blank">N20c Hydrochloride Industry 4.0 Adoption Outlook</a></p>

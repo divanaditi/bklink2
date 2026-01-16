@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chloroxylenol-pcmx-industry-40-adoption-status-lexiqn-holdings-otffe/" target="_blank">Chloroxylenol (pcmx) Industry 4.0 Adoption Status</a></p>

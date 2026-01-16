@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-2-bromobutyrate-cas-69043-96-5-industry-40-ztkcf/" target="_blank">Methyl 2-bromobutyrate Cas 69043-96-5 Industry 4.0 Adoption Status</a></p>

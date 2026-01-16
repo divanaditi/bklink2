@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-borne-digital-computer-industry-40ekf/" target="_blank">Aircraft-borne Digital Computer Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-scandium-metal-market-segments-revenue-cagr-2026-2033-hekrf/" target="_blank">Europe Scandium Metal Market Market Segments, Revenue & CAGR 2026-2033</a></p>

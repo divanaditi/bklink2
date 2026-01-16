@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-marine-pipes-market-implications-1gsuf/" target="_blank">Middle East and Africa Marine Pipes Market Implications Overview</a></p>

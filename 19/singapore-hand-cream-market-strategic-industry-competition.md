@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hand-cream-market-strategic-industry-fmq9f/" target="_blank">Singapore Hand Cream Market Strategic Industry Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gene-editing-technologies-market-strategic-t5wff/" target="_blank">South Korea Gene Editing Technologies Market Strategic Competitive Environment</a></p>

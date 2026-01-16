@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lithotripsy-system-market-competitive-hp0ve/" target="_blank">Latin America Lithotripsy System Market Competitive Maturity Assessment</a></p>

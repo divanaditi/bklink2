@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robot-battery-industry-40-adoption-stravone-innovation-partners-df2vf/" target="_blank">Robot Battery Industry 4.0 Adoption</a></p>

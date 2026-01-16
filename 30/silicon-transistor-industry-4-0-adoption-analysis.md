@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-transistor-industry-40-adoption-analysis-p9d3f/" target="_blank">Silicon Transistor Industry 4.0 Adoption Analysis</a></p>

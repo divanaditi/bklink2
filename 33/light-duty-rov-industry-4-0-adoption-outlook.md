@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-duty-rov-industry-40-adoption-outlook-aurora-vertex-solutions-ztqlf/" target="_blank">Light Duty Rov Industry 4.0 Adoption Outlook</a></p>

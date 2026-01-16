@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ridge-ventilator-market-innovation-technology-roadmap-k9oef/" target="_blank">Ridge Ventilator Market Innovation Technology Roadmap</a></p>

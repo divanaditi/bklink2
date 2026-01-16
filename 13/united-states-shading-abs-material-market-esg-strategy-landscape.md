@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-shading-abs-material-market-esg-strategy-landscape-ngbxf/" target="_blank">United States Shading Abs Material Market ESG Strategy Landscape</a></p>

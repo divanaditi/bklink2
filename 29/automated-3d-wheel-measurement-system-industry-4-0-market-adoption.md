@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-3d-wheel-measurement-system-industry-40-market-4pfyf/" target="_blank">Automated 3d Wheel Measurement System Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frozen-food-locker-market-innovation-development-trends-npxzf/" target="_blank">Frozen Food Locker Market Innovation Development Trends</a></p>

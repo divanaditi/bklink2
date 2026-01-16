@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-marketing-resource-management-5cl5f/" target="_blank">South Korea Marketing Resource Management Software Market Competitive Differentiation</a></p>

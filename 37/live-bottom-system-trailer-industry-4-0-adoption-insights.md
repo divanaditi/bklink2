@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/live-bottom-system-trailer-industry-40-adoption-8fwuc/" target="_blank">Live Bottom System Trailer Industry 4.0 Adoption Insights</a></p>

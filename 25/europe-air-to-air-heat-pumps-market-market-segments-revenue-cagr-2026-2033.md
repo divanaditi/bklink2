@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-air-to-air-heat-pumps-market-segments-1pqqf/" target="_blank">Europe Air-To-Air Heat Pumps Market Market Segments, Revenue & CAGR 2026-2033</a></p>

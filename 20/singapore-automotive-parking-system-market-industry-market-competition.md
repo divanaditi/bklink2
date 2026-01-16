@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-parking-system-xabkf/" target="_blank">Singapore Automotive Parking System Market Industry Market Competition</a></p>

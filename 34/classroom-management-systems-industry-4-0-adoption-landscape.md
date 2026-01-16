@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/classroom-management-systems-industry-40-adoption-landscape-tw4de/" target="_blank">Classroom Management Systems Industry 4.0 Adoption Landscape</a></p>

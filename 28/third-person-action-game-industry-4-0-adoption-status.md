@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/third-person-action-game-industry-40-adoption-status-inncf/" target="_blank">Third-person Action Game Industry 4.0 Adoption Status</a></p>

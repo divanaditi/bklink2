@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-surgical-debridement-devices-market-h7apf/" target="_blank">Singapore Surgical Debridement Devices Market Performance Signals</a></p>

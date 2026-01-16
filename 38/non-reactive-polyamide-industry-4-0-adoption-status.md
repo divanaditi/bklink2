@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-reactive-polyamide-industry-40-adoption-status-u25if/" target="_blank">Non Reactive Polyamide Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-powered-pump-market-innovation-technology-q5mie/" target="_blank">Solar Powered Pump Market Innovation Technology Adoption</a></p>

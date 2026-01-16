@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-quick-connector-industry-40-adoption-status-smp2f/" target="_blank">Plastic Quick Connector Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-liquid-crystal-silicon-lcos-device-market-dvrlf/" target="_blank">Australia Liquid Crystal on Silicon (LCoS) Device Market Implications Overview</a></p>

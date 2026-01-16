@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/triple-phase-asynchronous-motors-industry-40-adoption-y8tbf/" target="_blank">Triple-phase Asynchronous Motors Industry 4.0 Adoption Insights</a></p>

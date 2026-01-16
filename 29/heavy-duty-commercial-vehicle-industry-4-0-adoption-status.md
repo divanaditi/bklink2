@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-commercial-vehicle-industry-40-adoption-lu5qf/" target="_blank">Heavy Duty Commercial Vehicle Industry 4.0 Adoption Status</a></p>

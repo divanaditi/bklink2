@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-geothermal-floor-market-competitive-pwjef/" target="_blank">Brazil Geothermal Floor Market Competitive Pressure Landscape</a></p>

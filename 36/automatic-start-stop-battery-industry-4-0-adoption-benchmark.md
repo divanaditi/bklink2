@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-start-stop-battery-industry-8jm9f/" target="_blank">Automatic Start-stop Battery Industry 4.0 Adoption Benchmark</a></p>

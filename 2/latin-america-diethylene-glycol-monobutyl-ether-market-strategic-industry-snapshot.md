@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-diethylene-glycol-monobutyl-ether-market-strategic-z2yqf/" target="_blank">Latin America Diethylene Glycol Monobutyl Ether Market Strategic Industry Snapshot</a></p>

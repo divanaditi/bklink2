@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-keratin-tablets-market-concentration-trends-9kv0e/" target="_blank">Latin America Keratin Tablets Market Concentration Trends</a></p>

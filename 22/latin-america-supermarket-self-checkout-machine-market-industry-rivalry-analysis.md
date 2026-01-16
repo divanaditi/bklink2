@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-supermarket-self-checkout-machine-market-2qhhf/" target="_blank">Latin America Supermarket Self-checkout Machine Market Industry Rivalry Analysis</a></p>

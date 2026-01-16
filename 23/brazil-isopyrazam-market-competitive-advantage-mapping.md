@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-isopyrazam-market-competitive-advantage-mapping-qe9af/" target="_blank">Brazil Isopyrazam Market Competitive Advantage Mapping</a></p>

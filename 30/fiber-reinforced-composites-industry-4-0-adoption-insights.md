@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-reinforced-composites-industry-40-adoption-qjlzf/" target="_blank">Fiber Reinforced Composites Industry 4.0 Adoption Insights</a></p>

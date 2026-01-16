@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/post-lighting-industry-40-market-adoption-webwizards-solutions-2hnkc/" target="_blank">Post Lighting Industry 4.0 Market Adoption</a></p>

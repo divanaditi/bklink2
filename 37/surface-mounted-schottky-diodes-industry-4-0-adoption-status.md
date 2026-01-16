@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-mounted-schottky-diodes-industry-40-4pv1f/" target="_blank">Surface Mounted Schottky Diodes Industry 4.0 Adoption Status</a></p>

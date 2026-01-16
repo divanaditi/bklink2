@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-bioresorbable-resorbable-polymers-market-o3yjf/" target="_blank">Asia Pacific Bioresorbable (resorbable) Polymers Market ESG Impact Overview</a></p>

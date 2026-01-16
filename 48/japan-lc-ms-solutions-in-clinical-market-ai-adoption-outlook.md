@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-lc-ms-solutions-clinical-market-ai-adoption-outlook-ahknf/" target="_blank">Japan LC-MS Solutions in Clinical Market AI Adoption Outlook</a></p>

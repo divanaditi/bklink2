@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-satellite-manufacturing-launch-systems-w8k0e/" target="_blank">North America Satellite Manufacturing & Launch Systems Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

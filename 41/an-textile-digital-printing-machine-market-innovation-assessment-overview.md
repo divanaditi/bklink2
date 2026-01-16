@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/textile-digital-printing-machine-market-innovation-dwymf/" target="_blank">An Textile Digital Printing Machine Market Innovation Assessment Overview</a></p>

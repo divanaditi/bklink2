@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-automatic-hospital-doors-market-esg-strategy-landscape-rx3he/" target="_blank">Mexico Automatic Hospital Doors Market ESG Strategy Landscape</a></p>

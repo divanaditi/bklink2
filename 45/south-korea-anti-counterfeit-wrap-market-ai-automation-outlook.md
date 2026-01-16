@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-anti-counterfeit-wrap-market-ai-automation-43lef/" target="_blank">South Korea Anti-counterfeit Wrap Market AI & Automation Outlook</a></p>

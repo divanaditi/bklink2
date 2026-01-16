@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-blood-bags-strategic-recommendations-hswtf/" target="_blank">Singapore Covid-19 Blood Bags Strategic Recommendations</a></p>

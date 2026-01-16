@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-unmanned-interactive-kiosk-market-decarbonization-vra8f/" target="_blank">Spain Unmanned Interactive Kiosk Market Decarbonization Pathways</a></p>

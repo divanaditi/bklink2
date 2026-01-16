@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/process-cooling-tower-industry-40-adoption-outlook-iqldf/" target="_blank">Process Cooling Tower Industry 4.0 Adoption Outlook</a></p>

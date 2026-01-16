@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-camera-module-market-automation-1qx5e/" target="_blank">South Korea Automotive Camera & Camera Module Market Automation Integration Risks</a></p>

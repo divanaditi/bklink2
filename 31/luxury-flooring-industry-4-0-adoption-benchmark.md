@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/luxury-flooring-industry-40-adoption-benchmark-wgmge/" target="_blank">Luxury Flooring Industry 4.0 Adoption Benchmark</a></p>

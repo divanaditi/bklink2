@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customs-audit-industry-40-adoption-landscape-uppef/" target="_blank">Customs Audit Industry 4.0 Adoption Landscape</a></p>

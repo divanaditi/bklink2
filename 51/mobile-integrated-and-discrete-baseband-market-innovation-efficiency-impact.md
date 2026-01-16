@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-integrated-discrete-baseband-market-innovation-an3if/" target="_blank">Mobile Integrated And Discrete Baseband Market Innovation Efficiency Impact</a></p>

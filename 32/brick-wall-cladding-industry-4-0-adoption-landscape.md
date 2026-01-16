@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brick-wall-cladding-industry-40-adoption-landscape-econographhub-wmjkf/" target="_blank">Brick Wall Cladding Industry 4.0 Adoption Landscape</a></p>

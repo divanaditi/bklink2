@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-soil-release-polymer-laundry-market-ehgff/" target="_blank">South Korea Soil Release Polymer in Laundry Market Competitive Pressure Landscape</a></p>

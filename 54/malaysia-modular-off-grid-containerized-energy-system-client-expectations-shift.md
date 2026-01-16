@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-modular-off-grid-containerized-energy-riljc/" target="_blank">Malaysia Modular Off-grid Containerized Energy System Client Expectations Shift</a></p>

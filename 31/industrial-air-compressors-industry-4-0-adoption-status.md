@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-air-compressors-industry-40-adoption-ckohe/" target="_blank">Industrial Air Compressors Industry 4.0 Adoption Status</a></p>

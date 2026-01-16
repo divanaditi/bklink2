@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organo-phosphorus-flame-retardant-industry-40-adoption-l5dlf/" target="_blank">Organo-phosphorus Flame Retardant Industry 4.0 Adoption Benchmark</a></p>

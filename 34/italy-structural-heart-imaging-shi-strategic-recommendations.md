@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-structural-heart-imaging-shi-strategic-recommendations-wm1te/" target="_blank">Italy Structural Heart Imaging (shi) Strategic Recommendations</a></p>

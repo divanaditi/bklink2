@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-variable-resistor-market-strategic-competition-miutf/" target="_blank">Brazil Variable Resistor Market Strategic Competition Review</a></p>

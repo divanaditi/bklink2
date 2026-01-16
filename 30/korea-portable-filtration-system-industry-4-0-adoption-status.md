@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-portable-filtration-system-industry-9f64f/" target="_blank">Korea Portable Filtration System Industry 4.0 Adoption Status</a></p>

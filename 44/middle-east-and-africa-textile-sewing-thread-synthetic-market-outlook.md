@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-textile-sewing-thread-lqfnf/" target="_blank">Middle East and Africa Textile Sewing Thread Synthetic Market Outlook</a></p>

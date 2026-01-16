@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-power-blade-market-innovation-efficiency-impact-lexext-network-xbxpe/" target="_blank">Wind Power Blade Market Innovation Efficiency Impact</a></p>

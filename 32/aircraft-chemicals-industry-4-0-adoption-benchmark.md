@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-chemicals-industry-40-adoption-benchmark-xvuvf/" target="_blank">Aircraft Chemicals Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amphibious-submersible-pump-market-innovation-strategic-f7cje/" target="_blank">Amphibious Submersible Pump Market Innovation Strategic Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-adhesive-hook-loop-industry-competitive-kmevf/" target="_blank">Italy Adhesive Hook & Loop Industry Competitive Landscape</a></p>

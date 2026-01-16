@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-hydroxide-industry-40-adoption-benchmark-puf0f/" target="_blank">Aluminum Hydroxide Industry 4.0 Adoption Benchmark</a></p>

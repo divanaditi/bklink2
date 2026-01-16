@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/twin-engine-inflatable-boats-industry-40-adoption-benchmark-ey57f/" target="_blank">Twin-engine Inflatable Boats Industry 4.0 Adoption Benchmark</a></p>

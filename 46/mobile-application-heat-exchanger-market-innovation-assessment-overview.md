@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-application-heat-exchanger-market-4he0f/" target="_blank">Mobile Application Heat Exchanger Market Innovation Assessment Overview</a></p>

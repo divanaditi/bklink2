@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-real-time-bidding-market-9ah2e/" target="_blank">Singapore Real-time Bidding Market AI Risk Landscape</a></p>

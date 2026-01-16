@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-green-sand-molding-equipment-strategic-jvmvf/" target="_blank">Spain Green Sand Molding Equipment Strategic Alignment Factors</a></p>

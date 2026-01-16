@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vibrating-dischargers-industry-40-adoption-vetrf/" target="_blank">Vibrating Dischargers Industry 4.0 Adoption Trends</a></p>

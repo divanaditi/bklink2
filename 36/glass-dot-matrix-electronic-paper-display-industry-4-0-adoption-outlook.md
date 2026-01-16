@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-dot-matrix-electronic-paper-display-industry-vsi5e/" target="_blank">Glass Dot Matrix Electronic Paper Display Industry 4.0 Adoption Outlook</a></p>

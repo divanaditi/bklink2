@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-isosorbide-mononitrate-market-competitive-k960e/" target="_blank">Latin America Isosorbide Mononitrate Market Competitive Environment Assessment</a></p>

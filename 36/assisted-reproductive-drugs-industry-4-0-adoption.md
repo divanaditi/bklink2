@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/assisted-reproductive-drugs-industry-40-adoption-trendora-analytics-gqgwf/" target="_blank">Assisted Reproductive Drugs Industry 4.0 Adoption</a></p>

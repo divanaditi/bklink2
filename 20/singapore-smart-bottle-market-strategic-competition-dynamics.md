@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-bottle-market-strategic-competition-dynamics-28abf/" target="_blank">Singapore Smart Bottle Market Strategic Competition Dynamics</a></p>

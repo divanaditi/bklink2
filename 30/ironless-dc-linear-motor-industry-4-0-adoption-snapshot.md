@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ironless-dc-linear-motor-industry-40-adoption-snapshot-dlt5e/" target="_blank">Ironless Dc Linear Motor Industry 4.0 Adoption Snapshot</a></p>

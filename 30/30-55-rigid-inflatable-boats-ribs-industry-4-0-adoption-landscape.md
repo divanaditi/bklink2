@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/30-55-rigid-inflatable-boats-ribs-industry-djn2f/" target="_blank">30'-55' Rigid Inflatable Boats (ribs) Industry 4.0 Adoption Landscape</a></p>

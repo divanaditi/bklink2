@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-solar-compactor-industry-40-adoption-insights-euuef/" target="_blank">Smart Solar Compactor Industry 4.0 Adoption Insights</a></p>

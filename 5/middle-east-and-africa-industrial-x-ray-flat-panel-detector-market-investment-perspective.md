@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-x-ray-flat-misyf/" target="_blank">Middle East and Africa Industrial X ray Flat Panel Detector Market Investment Perspective</a></p>

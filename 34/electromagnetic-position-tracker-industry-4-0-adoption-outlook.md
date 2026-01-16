@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromagnetic-position-tracker-industry-40-x3kqe/" target="_blank">Electromagnetic Position Tracker Industry 4.0 Adoption Outlook</a></p>

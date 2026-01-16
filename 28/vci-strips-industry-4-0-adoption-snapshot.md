@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vci-strips-industry-40-adoption-snapshot-dataspherescope-drk6f/" target="_blank">Vci Strips Industry 4.0 Adoption Snapshot</a></p>

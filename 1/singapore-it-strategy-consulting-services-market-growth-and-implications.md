@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-strategy-consulting-services-market-jg7ff/" target="_blank">Singapore IT Strategy Consulting Services Market Growth and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-emea-silent-air-gun-market-environmental-jz32e/" target="_blank">Germany Emea Silent Air Gun Market Environmental Performance Outlook</a></p>

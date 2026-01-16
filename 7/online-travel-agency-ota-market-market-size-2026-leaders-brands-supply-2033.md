@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-travel-agency-ota-market-size-2026-ieuqf/" target="_blank">Online Travel Agency (OTA) Market Market Size 2026 | Leaders, Brands & Supply 2033</a></p>

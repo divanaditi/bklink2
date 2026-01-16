@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coupling-capacitor-professional-market-innovation-forecast-x2ove/" target="_blank">Coupling Capacitor Professional Market Innovation Forecast</a></p>

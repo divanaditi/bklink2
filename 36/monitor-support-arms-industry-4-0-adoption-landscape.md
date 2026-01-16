@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monitor-support-arms-industry-40-adoption-q58ie/" target="_blank">Monitor Support Arms Industry 4.0 Adoption Landscape</a></p>

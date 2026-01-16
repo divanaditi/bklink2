@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-beer-keg-professional-market-innovation-gkfzf/" target="_blank">Steel Beer Keg Professional Market Innovation Landscape Outlook</a></p>

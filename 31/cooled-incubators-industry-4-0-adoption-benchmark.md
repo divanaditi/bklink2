@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooled-incubators-industry-40-adoption-benchmark-yk0te/" target="_blank">Cooled Incubators Industry 4.0 Adoption Benchmark</a></p>

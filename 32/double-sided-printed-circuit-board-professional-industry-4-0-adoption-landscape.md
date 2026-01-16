@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-sided-printed-circuit-board-professional-1b4vf/" target="_blank">Double Sided Printed Circuit Board Professional Industry 4.0 Adoption Landscape</a></p>

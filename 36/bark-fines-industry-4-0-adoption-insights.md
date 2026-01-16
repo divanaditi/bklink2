@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bark-fines-industry-40-adoption-insights-peakpath-market-analytics-ydbhf/" target="_blank">Bark Fines Industry 4.0 Adoption Insights</a></p>

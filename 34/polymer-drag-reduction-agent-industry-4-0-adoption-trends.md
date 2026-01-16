@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-drag-reduction-agent-industry-40-adoption-trends-apkye/" target="_blank">Polymer Drag Reduction Agent Industry 4.0 Adoption Trends</a></p>

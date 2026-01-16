@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/traditional-chinese-medicine-products-skincare-industry-zez3f/" target="_blank">Traditional Chinese Medicine Products For Skincare Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fleece-knitting-yarn-industry-40-adoption-xsbfe/" target="_blank">Fleece Knitting Yarn Industry 4.0 Adoption Landscape</a></p>

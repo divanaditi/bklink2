@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-force-gauge-market-automation-implementation-fkbkf/" target="_blank">Latin America Force Gauge Market Automation Implementation Challenges</a></p>

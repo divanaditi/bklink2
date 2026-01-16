@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hadoop-market-performance-signals-novaviewstrategic-s5y7f/" target="_blank">Singapore Hadoop Market Performance Signals</a></p>

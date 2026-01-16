@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temporary-pacemaker-market-innovation-differentiation-l1hzf/" target="_blank">Temporary Pacemaker Market Innovation Differentiation Trends</a></p>

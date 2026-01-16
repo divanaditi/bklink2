@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bone-grafts-substitutes-industry-40-adoption-insights-dqgxf/" target="_blank">Bone Grafts & Substitutes Industry 4.0 Adoption Insights</a></p>

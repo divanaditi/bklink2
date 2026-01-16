@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-night-vision-monocular-market-competitive-ubl9f/" target="_blank">Malaysia Night Vision Monocular Market Competitive Positioning Outlook</a></p>

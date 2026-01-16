@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corrosion-monitoring-equipment-industry-40-adoption-analysis-ddyne/" target="_blank">Corrosion Monitoring Equipment Industry 4.0 Adoption Analysis</a></p>

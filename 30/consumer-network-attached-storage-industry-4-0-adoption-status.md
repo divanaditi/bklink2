@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-network-attached-storage-industry-40-adoption-ew8qf/" target="_blank">Consumer Network-attached Storage Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-spray-polyurethane-foams-spf-market-avugf/" target="_blank">Middle East and Africa Spray Polyurethane Foams (SPF) Market Direction Summary</a></p>

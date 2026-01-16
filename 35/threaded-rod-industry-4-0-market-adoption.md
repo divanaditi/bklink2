@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threaded-rod-industry-40-market-adoption-agri-trends-analytics-nhzwe/" target="_blank">Threaded Rod Industry 4.0 Market Adoption</a></p>

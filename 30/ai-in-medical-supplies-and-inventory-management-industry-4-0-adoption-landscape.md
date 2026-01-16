@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-medical-supplies-inventory-management-industry-xmorf/" target="_blank">Ai In Medical Supplies And Inventory Management Industry 4.0 Adoption Landscape</a></p>

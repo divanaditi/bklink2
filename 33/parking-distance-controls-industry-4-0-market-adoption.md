@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parking-distance-controls-industry-40-market-adoption-didkf/" target="_blank">Parking Distance Controls Industry 4.0 Market Adoption</a></p>

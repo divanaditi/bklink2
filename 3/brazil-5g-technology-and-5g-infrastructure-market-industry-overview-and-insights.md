@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-5g-technology-infrastructure-market-industry-overview-kf2bf/" target="_blank">Brazil 5G Technology and 5G Infrastructure Market Industry Overview and Insights</a></p>

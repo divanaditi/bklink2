@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-patient-safety-risk-management-softwares-market-z6xzf/" target="_blank">Brazil Patient Safety and Risk Management Softwares Market Strategic Market Highlights</a></p>

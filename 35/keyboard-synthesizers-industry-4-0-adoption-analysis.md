@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/keyboard-synthesizers-industry-40-adoption-analysis-chalkboard-data-ojeve/" target="_blank">Keyboard Synthesizers Industry 4.0 Adoption Analysis</a></p>

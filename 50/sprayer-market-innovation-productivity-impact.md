@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sprayer-market-innovation-productivity-impact-the-startup-radar-4rmje/" target="_blank">Sprayer Market Innovation Productivity Impact</a></p>

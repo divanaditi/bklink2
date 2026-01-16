@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-used-refurbished-medical-devices-market-sw83e/" target="_blank">Latin America Used and Refurbished Medical Devices Market Competitive Advantage Landscape</a></p>

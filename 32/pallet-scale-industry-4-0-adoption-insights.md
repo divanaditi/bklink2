@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pallet-scale-industry-40-adoption-insights-zvgnf/" target="_blank">Pallet Scale Industry 4.0 Adoption Insights</a></p>

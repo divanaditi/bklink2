@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-navigated-surgical-robot-procurement-njgtf/" target="_blank">Latin America Navigated Surgical Robot Procurement Decision Trends</a></p>

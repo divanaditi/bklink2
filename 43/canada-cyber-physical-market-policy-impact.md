@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-cyber-physical-market-policy-impact-truetrends-analytics-hrnwf/" target="_blank">Canada Cyber Physical Market Policy Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polyester-polyols-rigid-foam-market-industry-5v7ff/" target="_blank">Australia Polyester Polyols for Rigid Foam Market Industry Market Dynamics</a></p>

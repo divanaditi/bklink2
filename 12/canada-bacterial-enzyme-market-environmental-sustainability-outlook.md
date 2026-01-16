@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-bacterial-enzyme-market-environmental-sustainability-qmsdf/" target="_blank">Canada Bacterial Enzyme Market Environmental Sustainability Outlook</a></p>

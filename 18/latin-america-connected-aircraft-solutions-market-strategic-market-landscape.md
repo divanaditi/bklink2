@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-connected-aircraft-solutions-market-strategic-929ie/" target="_blank">Latin America Connected Aircraft Solutions Market Strategic Market Landscape</a></p>

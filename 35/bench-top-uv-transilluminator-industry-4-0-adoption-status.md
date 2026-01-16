@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bench-top-uv-transilluminator-industry-40-adoption-status-c5fuf/" target="_blank">Bench-top Uv Transilluminator Industry 4.0 Adoption Status</a></p>

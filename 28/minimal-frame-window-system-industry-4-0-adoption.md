@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minimal-frame-window-system-industry-40-adoption-neuromarketsagehub-wmomf/" target="_blank">Minimal Frame Window System Industry 4.0 Adoption</a></p>

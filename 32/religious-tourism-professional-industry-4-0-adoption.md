@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/religious-tourism-professional-industry-kfkvf/" target="_blank">Religious Tourism Professional Industry 4.0 Adoption</a></p>

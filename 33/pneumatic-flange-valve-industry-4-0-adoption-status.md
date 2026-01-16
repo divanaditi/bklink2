@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-flange-valve-industry-40-adoption-status-ybucf/" target="_blank">Pneumatic Flange Valve Industry 4.0 Adoption Status</a></p>

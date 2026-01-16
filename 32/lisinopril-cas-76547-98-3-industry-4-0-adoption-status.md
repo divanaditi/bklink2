@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lisinopril-cas-76547-98-3-industry-40-5kibf/" target="_blank">Lisinopril Cas 76547-98-3 Industry 4.0 Adoption Status</a></p>

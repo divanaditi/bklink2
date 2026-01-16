@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zipper-pouch-industry-40-adoption-lexexm-solutions-22dde/" target="_blank">Zipper Pouch Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pure-acrylic-solid-surface-ieu9f/" target="_blank">Middle East and Africa Pure Acrylic Solid Surface Market Sustainability Roadmap</a></p>

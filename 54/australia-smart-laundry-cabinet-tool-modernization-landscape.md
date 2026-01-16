@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-laundry-cabinet-tool-modernization-landscape-maszf/" target="_blank">Australia Smart Laundry Cabinet Tool Modernization Landscape</a></p>

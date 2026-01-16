@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-connectivity-constraint-computing-market-outlook-gzzkf/" target="_blank">Australia Connectivity Constraint Computing Market Outlook Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sales-used-bikes-through-bike-marketplace-mxg0f/" target="_blank">Sales Of Used Bikes Through Bike Marketplace Industry 4.0 Adoption Status</a></p>

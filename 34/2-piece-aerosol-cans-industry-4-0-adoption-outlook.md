@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-piece-aerosol-cans-industry-40-adoption-outlook-f2e7f/" target="_blank">2-piece Aerosol Cans Industry 4.0 Adoption Outlook</a></p>

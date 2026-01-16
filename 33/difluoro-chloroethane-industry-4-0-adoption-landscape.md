@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/difluoro-chloroethane-industry-40-adoption-landscape-r8tvf/" target="_blank">Difluoro-chloroethane Industry 4.0 Adoption Landscape</a></p>

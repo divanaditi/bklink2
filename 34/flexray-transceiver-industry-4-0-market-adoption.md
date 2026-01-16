@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexray-transceiver-industry-40-market-adoption-evupe/" target="_blank">Flexray Transceiver Industry 4.0 Market Adoption</a></p>

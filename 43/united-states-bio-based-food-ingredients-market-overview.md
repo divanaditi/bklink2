@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-bio-based-food-ingredients-market-obq0f/" target="_blank">United States Bio-based Food Ingredients Market Overview</a></p>

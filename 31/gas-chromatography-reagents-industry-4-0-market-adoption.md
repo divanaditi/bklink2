@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-chromatography-reagents-industry-40-market-adoption-els8e/" target="_blank">Gas Chromatography Reagents Industry 4.0 Market Adoption</a></p>

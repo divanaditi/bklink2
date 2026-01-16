@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-plasmon-resonance-technology-spr-industry-ktxuf/" target="_blank">Surface Plasmon Resonance Technology (spr) Industry 4.0 Adoption Status</a></p>

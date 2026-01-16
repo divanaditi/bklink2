@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electronic-testing-medical-devices-data-intelligence-fxw8f/" target="_blank">Latin America Electronic Testing Medical Devices Data Intelligence Evolution</a></p>

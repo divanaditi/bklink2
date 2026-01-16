@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-big-data-storage-solutions-market-signals-summary-za8sf/" target="_blank">Brazil Big Data Storage Solutions Market Signals Summary</a></p>

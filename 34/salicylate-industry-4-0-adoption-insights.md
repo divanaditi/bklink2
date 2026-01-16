@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/salicylate-industry-40-adoption-insights-primereach-marketing-5j0oe/" target="_blank">Salicylate Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-rubber-joint-industry-40-market-adoption-grmnf/" target="_blank">Flexible Rubber Joint Industry 4.0 Market Adoption</a></p>

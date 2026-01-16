@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-occupancy-sensor-market-strategic-orrnf/" target="_blank">Brazil Wireless Occupancy Sensor Market Strategic Industry Rivalry</a></p>

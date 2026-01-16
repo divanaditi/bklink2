@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compounding-extruders-industry-40-adoption-cyxxf/" target="_blank">Compounding Extruders Industry 4.0 Adoption</a></p>

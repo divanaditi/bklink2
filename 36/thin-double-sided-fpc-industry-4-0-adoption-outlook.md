@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-double-sided-fpc-industry-40-adoption-dsazf/" target="_blank">Thin Double Sided Fpc Industry 4.0 Adoption Outlook</a></p>

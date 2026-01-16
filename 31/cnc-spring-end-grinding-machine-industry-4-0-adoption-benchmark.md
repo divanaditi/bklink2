@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cnc-spring-end-grinding-machine-industry-40-adoption-jryxe/" target="_blank">Cnc Spring End Grinding Machine Industry 4.0 Adoption Benchmark</a></p>

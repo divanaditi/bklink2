@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floating-drilling-production-storage-offloading-fdpso-umzrf/" target="_blank">Floating Drilling, Production, Storage And Offloading (fdpso) Industry 4.0 Adoption Analysis</a></p>

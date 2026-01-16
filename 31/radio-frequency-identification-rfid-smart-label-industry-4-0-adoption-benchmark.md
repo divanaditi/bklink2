@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-identification-rfid-smart-utyje/" target="_blank">Radio Frequency Identification Rfid Smart Label Industry 4.0 Adoption Benchmark</a></p>

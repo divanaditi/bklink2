@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/troponin-diagnostic-tests-industry-40-adoption-analysis-eobtf/" target="_blank">Troponin Diagnostic Tests Industry 4.0 Adoption Analysis</a></p>

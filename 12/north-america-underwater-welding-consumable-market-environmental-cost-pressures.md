@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-underwater-welding-consumable-market-hvesf/" target="_blank">North America Underwater Welding Consumable Market Environmental Cost Pressures</a></p>

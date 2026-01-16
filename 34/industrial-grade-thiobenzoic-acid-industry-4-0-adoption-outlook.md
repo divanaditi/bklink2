@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-thiobenzoic-acid-industry-40-adoption-pjlte/" target="_blank">Industrial Grade Thiobenzoic Acid Industry 4.0 Adoption Outlook</a></p>

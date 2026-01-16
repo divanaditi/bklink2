@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-beam-welding-machine-industry-40-adoption-7elhf/" target="_blank">Laser-beam Welding Machine Industry 4.0 Adoption Snapshot</a></p>

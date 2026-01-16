@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphite-granular-powder-industry-40-adoption-8pane/" target="_blank">Graphite Granular And Powder Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/22-dimethylbutyryl-chloride-industry-40-adoption-benchmark-z6wff/" target="_blank">2,2-dimethylbutyryl Chloride Industry 4.0 Adoption Benchmark</a></p>

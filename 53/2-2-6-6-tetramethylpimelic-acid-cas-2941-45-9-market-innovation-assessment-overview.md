@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2266-tetramethylpimelic-acid-cas-2941-45-9-market-dolaf/" target="_blank">2,2,6,6-tetramethylpimelic Acid Cas 2941-45-9 Market Innovation Assessment Overview</a></p>

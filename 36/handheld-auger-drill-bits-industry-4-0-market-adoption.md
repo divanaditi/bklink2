@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-auger-drill-bits-industry-40-market-adoption-ro66f/" target="_blank">Handheld Auger Drill Bits Industry 4.0 Market Adoption</a></p>

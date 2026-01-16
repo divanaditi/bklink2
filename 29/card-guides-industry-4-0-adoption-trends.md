@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/card-guides-industry-40-adoption-trends-6eb0f/" target="_blank">Card Guides Industry 4.0 Adoption Trends</a></p>

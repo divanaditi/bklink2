@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-boarding-bridge-industry-40-adoption-8ok3e/" target="_blank">Hydraulic Boarding Bridge Industry 4.0 Adoption Insights</a></p>

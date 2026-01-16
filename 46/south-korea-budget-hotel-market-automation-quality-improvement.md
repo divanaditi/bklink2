@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-budget-hotel-market-automation-quality-in2me/" target="_blank">South Korea Budget Hotel Market Automation Quality Improvement</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/o-chlorobenzylamine-industry-40-adoption-status-evolvedgecraft-1sekf/" target="_blank">O-chlorobenzylamine Industry 4.0 Adoption Status</a></p>

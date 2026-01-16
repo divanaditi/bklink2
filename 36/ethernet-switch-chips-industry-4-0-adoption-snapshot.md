@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethernet-switch-chips-industry-40-adoption-snapshot-5eulf/" target="_blank">Ethernet Switch Chips Industry 4.0 Adoption Snapshot</a></p>

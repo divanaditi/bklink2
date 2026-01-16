@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/architectural-membrane-material-industry-40-adoption-1fw8f/" target="_blank">Architectural Membrane Material Industry 4.0 Adoption Snapshot</a></p>

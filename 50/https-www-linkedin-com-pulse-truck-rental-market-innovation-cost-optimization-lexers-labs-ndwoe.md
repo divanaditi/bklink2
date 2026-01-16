@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-rental-market-innovation-cost-optimization-lexers-labs-ndwoe/" target="_blank">https://www.linkedin.com/pulse/truck-rental-market-innovation-cost-optimization-lexers-labs-ndwoe/</a></p>

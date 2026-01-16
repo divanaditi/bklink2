@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pipeline-virtual-system-market-readiness-xoitf/" target="_blank">Brazil Pipeline Virtual System Market Readiness and Outlook</a></p>

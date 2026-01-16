@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aviation-al-li-alloys-industry-40-adoption-analysis-fcvpf/" target="_blank">Aviation Al-li Alloys Industry 4.0 Adoption Analysis</a></p>

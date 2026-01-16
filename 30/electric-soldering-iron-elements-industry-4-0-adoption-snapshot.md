@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-soldering-iron-elements-industry-hal2f/" target="_blank">Electric Soldering Iron Elements Industry 4.0 Adoption Snapshot</a></p>

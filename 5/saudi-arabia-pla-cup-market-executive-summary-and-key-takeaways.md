@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-pla-cup-market-executive-summary-pmzuf/" target="_blank">Saudi Arabia PLA Cup Market Executive Summary and Key Takeaways</a></p>

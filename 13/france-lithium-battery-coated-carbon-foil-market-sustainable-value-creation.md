@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-lithium-battery-coated-carbon-foil-market-sustainable-qnzle/" target="_blank">France Lithium Battery Coated Carbon Foil Market Sustainable Value Creation</a></p>

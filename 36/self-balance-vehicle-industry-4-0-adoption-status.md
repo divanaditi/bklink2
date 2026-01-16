@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-balance-vehicle-industry-40-adoption-1rpae/" target="_blank">Self-balance Vehicle Industry 4.0 Adoption Status</a></p>

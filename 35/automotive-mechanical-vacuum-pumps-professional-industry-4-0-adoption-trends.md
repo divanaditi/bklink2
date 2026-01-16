@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-mechanical-vacuum-pumps-professional-industry-ux9bf/" target="_blank">Automotive Mechanical Vacuum Pumps Professional Industry 4.0 Adoption Trends</a></p>

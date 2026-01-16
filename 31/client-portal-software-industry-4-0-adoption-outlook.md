@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/client-portal-software-industry-40-adoption-outlook-lexexw-network-kdhne/" target="_blank">Client Portal Software Industry 4.0 Adoption Outlook</a></p>

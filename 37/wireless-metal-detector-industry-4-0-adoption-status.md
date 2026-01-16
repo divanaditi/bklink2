@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-metal-detector-industry-40-adoption-status-rptpf/" target="_blank">Wireless Metal Detector Industry 4.0 Adoption Status</a></p>

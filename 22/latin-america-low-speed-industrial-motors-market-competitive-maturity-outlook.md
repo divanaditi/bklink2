@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-low-speed-industrial-motors-market-naexf/" target="_blank">Latin America Low Speed Industrial Motors Market Competitive Maturity Outlook</a></p>

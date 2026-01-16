@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-healthcare-mobile-computer-sales-qhq8f/" target="_blank">Australia Healthcare Mobile Computer Sales Market Competitive Intensity Evaluation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ftir-spectrometer-market-fragmentation-analysis-znmaf/" target="_blank">Brazil FTIR Spectrometer Market Fragmentation Analysis</a></p>

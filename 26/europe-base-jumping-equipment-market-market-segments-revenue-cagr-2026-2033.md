@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-base-jumping-equipment-market-k0ope/" target="_blank">Europe Base Jumping Equipment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-braille-displays-industry-40-adoption-status-1wyve/" target="_blank">Electronic Braille Displays Industry 4.0 Adoption Status</a></p>

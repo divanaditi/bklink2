@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gesture-recognition-retail-market-readiness-cq5af/" target="_blank">Brazil Gesture Recognition in Retail Market Readiness and Outlook</a></p>

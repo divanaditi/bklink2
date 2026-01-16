@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/degreasing-powder-industry-40-adoption-landscape-15mme/" target="_blank">Degreasing Powder Industry 4.0 Adoption Landscape</a></p>

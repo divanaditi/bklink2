@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-grit-blasting-abrasive-industry-40-00dtf/" target="_blank">Steel Grit Blasting Abrasive Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-chloroprene-rubber-cr-market-strategic-rw0hf/" target="_blank">Singapore Chloroprene Rubber (CR) Market Strategic Market Overview</a></p>

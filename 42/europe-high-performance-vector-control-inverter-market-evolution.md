@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-performance-vector-control-inverter-market-evolution-ig5hf/" target="_blank">Europe High Performance Vector Control Inverter Market Evolution</a></p>

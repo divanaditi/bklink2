@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4k-surgical-camera-microscope-optormology-industry-jwrae/" target="_blank">4k Surgical Camera And Microscope In Optormology Industry 4.0 Adoption Trends</a></p>

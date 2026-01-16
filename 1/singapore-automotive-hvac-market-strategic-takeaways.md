@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-hvac-market-strategic-takeaways-fhpef/" target="_blank">Singapore Automotive HVAC Market Strategic Takeaways</a></p>

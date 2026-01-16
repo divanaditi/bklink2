@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-compensation-electricity-regulator-market-jwirf/" target="_blank">Canada Compensation For Electricity Regulator Market Executive Summary</a></p>

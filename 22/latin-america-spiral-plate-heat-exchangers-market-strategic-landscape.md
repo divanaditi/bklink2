@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-spiral-plate-heat-exchangers-ux8gf/" target="_blank">Latin America Spiral Plate Heat Exchangers Market Strategic Landscape</a></p>

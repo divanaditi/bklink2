@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wearable-fitness-tracker-professional-market-n8yuf/" target="_blank">Brazil Wearable Fitness Tracker Professional Market Demand</a></p>

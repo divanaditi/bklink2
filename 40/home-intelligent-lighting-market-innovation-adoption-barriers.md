@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-intelligent-lighting-market-innovation-jxdge/" target="_blank">Home Intelligent Lighting Market Innovation Adoption Barriers</a></p>

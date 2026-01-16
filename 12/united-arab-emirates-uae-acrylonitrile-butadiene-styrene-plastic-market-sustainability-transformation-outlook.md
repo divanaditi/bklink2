@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-acrylonitrile-butadiene-styrene-j1h7f/" target="_blank">United Arab Emirates (UAE) Acrylonitrile Butadiene Styrene Plastic Market Sustainability Transformation Outlook</a></p>

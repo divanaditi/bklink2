@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stationary-environmental-monitoring-equipment-market-y6xze/" target="_blank">Brazil Stationary Environmental Monitoring Equipment Market Strategic Market Power</a></p>

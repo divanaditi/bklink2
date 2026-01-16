@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-optical-pellet-sorter-sme-adoption-landscape-jk6wf/" target="_blank">Australia Optical Pellet Sorter SME Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tar-solvent-200-market-environmental-transition-risks-jjmsf/" target="_blank">Spain Tar Solvent No. 200 Market Environmental Transition Risks</a></p>

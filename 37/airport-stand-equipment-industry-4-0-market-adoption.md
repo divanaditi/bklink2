@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airport-stand-equipment-industry-40-market-adoption-ru3of/" target="_blank">Airport Stand Equipment Industry 4.0 Market Adoption</a></p>

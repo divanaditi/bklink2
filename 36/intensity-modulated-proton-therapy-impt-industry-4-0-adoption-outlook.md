@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intensity-modulated-proton-therapy-impt-industry-40-sg4sf/" target="_blank">Intensity-modulated Proton Therapy (impt) Industry 4.0 Adoption Outlook</a></p>

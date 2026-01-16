@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tpo-membranes-industry-40-adoption-snapshot-marketwireinsight-nlzdf/" target="_blank">Tpo Membranes Industry 4.0 Adoption Snapshot</a></p>

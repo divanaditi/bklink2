@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-offshore-auv-rov-market-environmental-transition-k6qef/" target="_blank">Malaysia Offshore Auv And Rov Market Environmental Transition Pathways</a></p>

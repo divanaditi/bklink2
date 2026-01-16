@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-nature-api-market-environmental-fjxrf/" target="_blank">United Arab Emirates (UAE) Nature Api Market Environmental Transition Risks</a></p>

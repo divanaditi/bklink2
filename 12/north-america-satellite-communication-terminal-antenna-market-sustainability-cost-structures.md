@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-satellite-communication-terminal-antenna-aktbf/" target="_blank">North America Satellite Communication Terminal Antenna Market Sustainability Cost Structures</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-octatriacontane-cas-7194-85-6-industry-40-adoption-ckdof/" target="_blank">N-octatriacontane Cas 7194-85-6 Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-homeowners-insurance-market-ecosystem-jll2f/" target="_blank">Japan Homeowners Insurance Market Ecosystem</a></p>

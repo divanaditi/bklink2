@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/staining-jar-industry-40-adoption-insights-insightxcel-research-thfff/" target="_blank">Staining Jar Industry 4.0 Adoption Insights</a></p>

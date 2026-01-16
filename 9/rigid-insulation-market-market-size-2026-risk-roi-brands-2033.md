@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rigid-insulation-market-size-2026-risk-roi-brands-1lzif/" target="_blank">Rigid Insulation Market Market Size 2026 | Risk, ROI & Brands 2033</a></p>

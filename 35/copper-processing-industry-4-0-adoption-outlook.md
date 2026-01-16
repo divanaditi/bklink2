@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copper-processing-industry-40-adoption-outlook-energyscope-research-dyeae/" target="_blank">Copper Processing Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-recording-reproducing-apparatus-market-innovation-adoption-rvqre/" target="_blank">Video Recording Or Reproducing Apparatus Market Innovation Adoption Barriers</a></p>

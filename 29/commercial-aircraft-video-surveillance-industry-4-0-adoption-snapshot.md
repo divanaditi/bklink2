@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-aircraft-video-surveillance-industry-40-adoption-1erif/" target="_blank">Commercial Aircraft Video Surveillance Industry 4.0 Adoption Snapshot</a></p>

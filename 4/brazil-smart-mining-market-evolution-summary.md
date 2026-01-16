@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-mining-market-evolution-summary-axixo-holdings-reports-yw4cf/" target="_blank">Brazil Smart Mining Market Evolution Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dvd-bd-uhd-bd-disc-industry-40-adoption-analysis-consumer-patterns-gc2re/" target="_blank">Dvd & Bd & Uhd-bd Disc Industry 4.0 Adoption Analysis</a></p>

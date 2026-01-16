@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/x-ray-film-processors-industry-40-adoption-awnic/" target="_blank">X-ray Film Processors Industry 4.0 Adoption Landscape</a></p>

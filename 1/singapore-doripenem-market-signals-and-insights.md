@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-doripenem-market-signals-insights-lexoral-network-y72bf/" target="_blank">Singapore Doripenem Market Signals and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weatherproof-sealing-glass-cement-industry-40-adoption-2e7yf/" target="_blank">Weatherproof Sealing Glass Cement Industry 4.0 Adoption Insights</a></p>

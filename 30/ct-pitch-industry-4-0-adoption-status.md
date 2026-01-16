@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ct-pitch-industry-40-adoption-status-the-conversion-couch-insight-la0hf/" target="_blank">Ct Pitch Industry 4.0 Adoption Status</a></p>

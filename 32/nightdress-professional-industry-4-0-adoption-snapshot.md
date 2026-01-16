@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nightdress-professional-industry-40-adoption-snapshot-z0vof/" target="_blank">Nightdress Professional Industry 4.0 Adoption Snapshot</a></p>

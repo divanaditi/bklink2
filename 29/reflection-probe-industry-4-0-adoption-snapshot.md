@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reflection-probe-industry-40-adoption-snapshot-ascendloom-market-glkqf/" target="_blank">Reflection Probe Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leisure-boat-market-innovation-opportunities-sparklogic-research-xvrxf/" target="_blank">Leisure Boat Market Innovation Opportunities</a></p>

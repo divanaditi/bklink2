@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/submersibleimmersible-motors-market-innovation-gjale/" target="_blank">Submersible/immersible Motors Market Innovation Strategic Assessment</a></p>

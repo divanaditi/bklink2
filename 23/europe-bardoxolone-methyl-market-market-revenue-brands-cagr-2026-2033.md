@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-bardoxolone-methyl-market-revenue-brands-lv9uf/" target="_blank">Europe Bardoxolone Methyl Market Market Revenue, Brands & CAGR 2026-2033</a></p>

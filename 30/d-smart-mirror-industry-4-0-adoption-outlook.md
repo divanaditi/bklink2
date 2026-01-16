@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/d-smart-mirror-industry-40-adoption-outlook-tech-tactics-insights-3hq1f/" target="_blank">D Smart Mirror Industry 4.0 Adoption Outlook</a></p>

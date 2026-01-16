@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflatable-outdoor-leisure-product-industry-40-9lqge/" target="_blank">Inflatable Outdoor Leisure Product Industry 4.0 Adoption Trends</a></p>

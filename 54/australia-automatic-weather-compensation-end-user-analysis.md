@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automatic-weather-compensation-end-user-scqvf/" target="_blank">Australia Automatic Weather Compensation End-User Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sustainability-energy-management-software-industry-40-tlmef/" target="_blank">Sustainability And Energy Management Software Industry 4.0 Adoption</a></p>

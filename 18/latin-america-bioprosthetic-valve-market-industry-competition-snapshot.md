@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bioprosthetic-valve-market-industry-zgbxe/" target="_blank">Latin America Bioprosthetic Valve Market Industry Competition Snapshot</a></p>

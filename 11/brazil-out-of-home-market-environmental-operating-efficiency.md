@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-out-home-market-environmental-operating-atxbf/" target="_blank">Brazil Out Of Home Market Environmental Operating Efficiency</a></p>

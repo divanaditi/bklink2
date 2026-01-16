@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-venous-blood-collection-tube-market-industry-kqltf/" target="_blank">South Korea Venous Blood Collection Tube Market Industry Competitive Outlook</a></p>

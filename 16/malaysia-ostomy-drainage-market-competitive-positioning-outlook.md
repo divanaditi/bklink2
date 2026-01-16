@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ostomy-drainage-market-competitive-pveff/" target="_blank">Malaysia Ostomy Drainage Market Competitive Positioning Outlook</a></p>

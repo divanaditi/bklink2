@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pesticide-testing-service-industry-40-adoption-ggfdf/" target="_blank">Pesticide Testing Service Industry 4.0 Adoption Status</a></p>

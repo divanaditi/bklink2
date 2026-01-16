@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-robot-industry-40-adoption-snapshot-quanterr-dynamics-tmlrf/" target="_blank">Micro-robot Industry 4.0 Adoption Snapshot</a></p>

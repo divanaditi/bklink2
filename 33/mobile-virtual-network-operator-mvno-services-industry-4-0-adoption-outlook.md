@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-virtual-network-operator-mvno-services-industry-qmihf/" target="_blank">Mobile Virtual Network Operator (mvno) Services Industry 4.0 Adoption Outlook</a></p>

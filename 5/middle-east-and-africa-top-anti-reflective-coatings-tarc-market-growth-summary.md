@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-top-anti-reflective-coatings-tarc-1qxgf/" target="_blank">Middle East and Africa Top Anti-Reflective Coatings (TARC) Market Growth Summary</a></p>

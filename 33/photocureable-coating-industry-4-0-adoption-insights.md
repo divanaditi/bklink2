@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photocureable-coating-industry-40-adoption-insights-j9tgf/" target="_blank">Photocureable Coating Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-alkyl-polyglucosides-apg-market-industry-dxwnf/" target="_blank">Malaysia Alkyl Polyglucosides (APG) Market Industry Power Dynamics</a></p>

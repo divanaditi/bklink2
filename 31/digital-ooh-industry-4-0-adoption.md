@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-ooh-industry-40-adoption-lexexq-solutions-g9ase/" target="_blank">Digital Ooh Industry 4.0 Adoption</a></p>

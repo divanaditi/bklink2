@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-zero-clearance-stove-market-xgjnf/" target="_blank">Latin America Zero Clearance Stove Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-automatic-curtain-opener-market-p38jf/" target="_blank">Middle East and Africa Automatic Curtain Opener Market Environmental Efficiency Outlook</a></p>

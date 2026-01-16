@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-quenching-oil-market-ai-automation-impact-cobalt-canyon-labs-vnebf/" target="_blank">Japan Quenching Oil Market AI & Automation Market Impact</a></p>

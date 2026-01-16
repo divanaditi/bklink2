@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-artificial-intelligence-litigation-funding-s3utf/" target="_blank">Brazil Artificial Intelligence In Litigation Funding Market Environmental Pressure Analysis</a></p>

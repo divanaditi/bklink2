@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spice-automatic-cryogenic-grinding-machine-industry-92cof/" target="_blank">Spice Automatic Cryogenic Grinding Machine Industry 4.0 Adoption Landscape</a></p>

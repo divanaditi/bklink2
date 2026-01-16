@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitro-diagnostics-instruments-industry-40-adoption-olrcf/" target="_blank">In Vitro Diagnostics Instruments Industry 4.0 Adoption</a></p>

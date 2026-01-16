@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thoracic-aortic-stent-graft-industry-40-adoption-insights-m111f/" target="_blank">Thoracic Aortic Stent Graft Industry 4.0 Adoption Insights</a></p>

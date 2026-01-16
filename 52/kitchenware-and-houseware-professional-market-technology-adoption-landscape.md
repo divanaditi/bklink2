@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kitchenware-houseware-professional-market-technology-rrsme/" target="_blank">Kitchenware And Houseware Professional Market Technology Adoption Landscape</a></p>

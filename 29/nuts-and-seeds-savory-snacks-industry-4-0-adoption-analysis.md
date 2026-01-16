@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nuts-seeds-savory-snacks-industry-40-adoption-analysis-unqnf/" target="_blank">Nuts And Seeds (savory Snacks) Industry 4.0 Adoption Analysis</a></p>

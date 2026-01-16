@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automatic-tire-changer-market-power-analysis-6gngf/" target="_blank">Singapore Automatic Tire Changer Market Power Analysis</a></p>

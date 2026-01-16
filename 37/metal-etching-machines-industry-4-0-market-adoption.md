@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-etching-machines-industry-40-market-5mk7c/" target="_blank">Metal Etching Machines Industry 4.0 Market Adoption</a></p>

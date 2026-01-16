@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nmd-adapter-industry-40-adoption-analysis-optiust-partners-oey4f/" target="_blank">Nmd Adapter Industry 4.0 Adoption Analysis</a></p>

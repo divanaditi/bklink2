@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-biaxial-oriented-bo-film-market-strategic-tdpzf/" target="_blank">South Korea Biaxial Oriented (BO) Film Market Strategic Rivalry Outlook</a></p>

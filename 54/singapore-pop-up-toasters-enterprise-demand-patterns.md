@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pop-up-toasters-enterprise-demand-patterns-zrsuc/" target="_blank">Singapore Pop-up Toasters Enterprise Demand Patterns</a></p>

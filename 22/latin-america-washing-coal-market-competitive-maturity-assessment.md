@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-washing-coal-market-competitive-maturity-wfftf/" target="_blank">Latin America Washing Coal Market Competitive Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-manual-transfer-switches-market-industry-calnf/" target="_blank">Latin America Manual Transfer Switches Market Industry Competitive Strategy</a></p>

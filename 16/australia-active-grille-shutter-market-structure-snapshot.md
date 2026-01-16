@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-active-grille-shutter-market-uqwuf/" target="_blank">Australia Active Grille Shutter Market Structure Snapshot</a></p>

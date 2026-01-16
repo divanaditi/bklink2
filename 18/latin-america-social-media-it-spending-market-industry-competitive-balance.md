@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-social-media-spending-market-industry-xvqoe/" target="_blank">Latin America Social Media IT Spending Market Industry Competitive Balance</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lens-engraving-machine-industry-40-market-adoption-pulviq-analytics-hroif/" target="_blank">Lens Engraving Machine Industry 4.0 Market Adoption</a></p>

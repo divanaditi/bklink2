@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-image-capture-industry-40-adoption-outlook-6inwf/" target="_blank">Digital Image Capture Industry 4.0 Adoption Outlook</a></p>

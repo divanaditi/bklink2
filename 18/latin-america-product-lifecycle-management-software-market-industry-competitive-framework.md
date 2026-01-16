@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-product-lifecycle-management-software-market-1ewje/" target="_blank">Latin America Product Lifecycle Management Software Market Industry Competitive Framework</a></p>

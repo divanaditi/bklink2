@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-new-energy-vehicle-keyless-access-control-b9rzc/" target="_blank">Singapore New Energy Vehicle Keyless Access Control System Market Projections</a></p>

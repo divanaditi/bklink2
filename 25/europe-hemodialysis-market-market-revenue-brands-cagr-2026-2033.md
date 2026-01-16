@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hemodialysis-market-revenue-uzw1f/" target="_blank">Europe Hemodialysis Market Market Revenue, Brands & CAGR 2026-2033</a></p>

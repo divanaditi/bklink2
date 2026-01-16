@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multifunctional-microplate-reader-industry-40-fwpmf/" target="_blank">Multifunctional Microplate Reader Industry 4.0 Adoption Outlook</a></p>

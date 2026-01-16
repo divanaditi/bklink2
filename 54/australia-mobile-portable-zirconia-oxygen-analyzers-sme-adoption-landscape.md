@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mobile-portable-zirconia-oxygen-analyzers-bwyff/" target="_blank">Australia Mobile Portable Zirconia Oxygen Analyzers SME Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-medical-apparel-accessories-smome/" target="_blank">United Kingdom Medical Apparel And Accessories Market Environmental Impact Assessment</a></p>

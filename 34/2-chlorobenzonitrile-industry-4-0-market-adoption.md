@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chlorobenzonitrile-industry-40-market-adoption-z6rgf/" target="_blank">2-chlorobenzonitrile Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intensive-care-product-market-industry-24lfe/" target="_blank">Latin America Intensive Care Product Market Industry Rivalry Landscape</a></p>

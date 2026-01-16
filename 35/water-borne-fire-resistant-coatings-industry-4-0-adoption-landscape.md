@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-borne-fire-resistant-coatings-industry-40-kfove/" target="_blank">Water Borne Fire Resistant Coatings Industry 4.0 Adoption Landscape</a></p>

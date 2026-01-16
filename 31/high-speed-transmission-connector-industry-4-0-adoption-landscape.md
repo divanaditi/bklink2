@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-transmission-connector-industry-m1hte/" target="_blank">High-speed Transmission Connector Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arthroscopic-instruments-industry-40-adoption-nr3uf/" target="_blank">Arthroscopic Instruments Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aloe-vera-based-drinks-market-competitive-environment-bfs8e/" target="_blank">Brazil Aloe Vera-based Drinks Market Competitive Environment Assessment</a></p>

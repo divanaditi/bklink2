@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-halogen-light-source-market-snapshot-saas-industry-research-o0baf/" target="_blank">Europe Halogen Light Source Market Snapshot</a></p>

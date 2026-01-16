@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-k-type-thermocouple-thermometers-market-gk1gf/" target="_blank">China K-type Thermocouple Thermometers Market Environmental Performance Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agm-lead-acid-battery-industry-40-adoption-snapshot-vvghf/" target="_blank">Agm Lead-acid Battery Industry 4.0 Adoption Snapshot</a></p>

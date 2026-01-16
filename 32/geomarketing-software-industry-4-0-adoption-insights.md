@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/geomarketing-software-industry-40-adoption-insights-n1iof/" target="_blank">Geomarketing Software Industry 4.0 Adoption Insights</a></p>

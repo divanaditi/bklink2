@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-electrical-load-switch-industry-40-adoption-outlook-pkqle/" target="_blank">High Electrical Load Switch Industry 4.0 Adoption Outlook</a></p>

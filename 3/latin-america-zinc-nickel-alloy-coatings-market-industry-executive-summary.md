@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-zinc-nickel-alloy-coatings-market-industry-euivf/" target="_blank">Latin America Zinc-Nickel Alloy Coatings Market Industry Executive Summary</a></p>

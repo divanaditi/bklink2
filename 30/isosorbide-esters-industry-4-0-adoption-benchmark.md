@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isosorbide-esters-industry-40-adoption-benchmark-kmztf/" target="_blank">Isosorbide Esters Industry 4.0 Adoption Benchmark</a></p>

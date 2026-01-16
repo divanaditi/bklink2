@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-embroidery-cloth-market-sustainability-transformation-hctve/" target="_blank">Germany Embroidery Cloth Market Sustainability Transformation</a></p>

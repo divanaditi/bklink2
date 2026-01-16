@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomass-electricity-generation-industry-40-adoption-bnooe/" target="_blank">Biomass For Electricity Generation Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-dimensional-force-sensor-industry-40-ecypf/" target="_blank">Multi-dimensional Force Sensor Industry 4.0 Adoption Benchmark</a></p>

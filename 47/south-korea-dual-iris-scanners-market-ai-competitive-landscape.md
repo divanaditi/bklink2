@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-dual-iris-scanners-market-ai-competitive-zhlwe/" target="_blank">South Korea Dual Iris Scanners Market AI Competitive Landscape</a></p>

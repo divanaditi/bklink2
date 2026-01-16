@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-caravan-rv-market-growth-signals-jhbbf/" target="_blank">Latin America Caravan (RV) Market Growth Signals</a></p>

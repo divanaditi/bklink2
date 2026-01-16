@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-brick-curtain-wall-industry-40-adoption-insights-6p0nf/" target="_blank">Glass Brick Curtain Wall Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-bamboo-dinnerware-industry-40-adoption-ttppf/" target="_blank">Biodegradable Bamboo Dinnerware Industry 4.0 Adoption Insights</a></p>

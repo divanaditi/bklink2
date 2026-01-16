@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amino-acrylate-resin-market-innovation-sustainability-9wauf/" target="_blank">Amino Acrylate Resin Market Innovation Sustainability Trends</a></p>

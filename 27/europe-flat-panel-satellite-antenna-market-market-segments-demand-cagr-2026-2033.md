@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-flat-panel-satellite-antenna-market-segments-1fv5f/" target="_blank">Europe Flat Panel Satellite Antenna Market Market Segments, Demand & CAGR 2026-2033</a></p>

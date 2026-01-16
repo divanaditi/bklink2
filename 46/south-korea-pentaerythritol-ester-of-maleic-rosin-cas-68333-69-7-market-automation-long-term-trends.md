@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pentaerythritol-ester-maleic-nncqf/" target="_blank">South Korea Pentaerythritol Ester of Maleic Rosin (CAS 68333-69-7) Market Automation Long-Term Trends</a></p>

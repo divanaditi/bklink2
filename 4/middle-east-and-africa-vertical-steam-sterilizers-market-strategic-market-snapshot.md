@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vertical-steam-sterilizers-xnf7f/" target="_blank">Middle East and Africa Vertical Steam Sterilizers Market Strategic Market Snapshot</a></p>

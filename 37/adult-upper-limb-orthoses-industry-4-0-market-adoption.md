@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adult-upper-limb-orthoses-industry-40-market-adoption-uqobf/" target="_blank">Adult Upper Limb Orthoses Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-portable-blenders-market-competitive-w6vlf/" target="_blank">Malaysia Portable Blenders Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-resin-packaging-industry-40-market-ql1gf/" target="_blank">Nylon Resin For Packaging Industry 4.0 Market Adoption</a></p>

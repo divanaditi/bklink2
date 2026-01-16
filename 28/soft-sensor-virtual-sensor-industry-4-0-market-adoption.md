@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-sensor-virtual-industry-40-market-adoption-vgjnf/" target="_blank">Soft Sensor (virtual Sensor) Industry 4.0 Market Adoption</a></p>

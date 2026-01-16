@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-camera-tripod-industry-40-adoption-klmof/" target="_blank">Outdoor Camera Tripod Industry 4.0 Adoption Insights</a></p>

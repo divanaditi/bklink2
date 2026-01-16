@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paperboard-trays-industry-40-adoption-status-rdzje/" target="_blank">Paperboard Trays Industry 4.0 Adoption Status</a></p>

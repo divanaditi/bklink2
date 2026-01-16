@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-temperature-adhesive-tape-industry-40-adoption-benchmark-epoif/" target="_blank">Low Temperature Adhesive Tape Industry 4.0 Adoption Benchmark</a></p>

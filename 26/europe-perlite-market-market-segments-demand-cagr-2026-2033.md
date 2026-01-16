@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-perlite-market-segments-demand-cagr-2026-2033-lexexw-network-tihte/" target="_blank">Europe Perlite Market Market Segments, Demand & CAGR 2026-2033</a></p>

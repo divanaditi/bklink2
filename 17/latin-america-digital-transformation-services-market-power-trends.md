@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-transformation-services-nw2ue/" target="_blank">Latin America Digital Transformation Services Market Power Trends</a></p>

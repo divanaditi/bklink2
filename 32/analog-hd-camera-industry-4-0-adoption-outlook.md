@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/analog-hd-camera-industry-40-adoption-outlook-trendxploreinsights-3gukf/" target="_blank">Analog Hd Camera Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/memory-development-kits-industry-40-adoption-status-ejk0e/" target="_blank">Memory Development Kits Industry 4.0 Adoption Status</a></p>

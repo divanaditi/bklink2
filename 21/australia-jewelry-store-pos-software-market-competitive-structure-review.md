@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-jewelry-store-pos-software-market-competitive-0wmke/" target="_blank">Australia Jewelry Store POS Software Market Competitive Structure Review</a></p>

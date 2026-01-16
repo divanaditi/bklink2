@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-photonics-transceiver-industry-40-adoption-j9jue/" target="_blank">Silicon Photonics Transceiver Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phosphorus-chemical-industry-40-adoption-trends-qbdnf/" target="_blank">Phosphorus And Phosphorus Chemical Industry 4.0 Adoption Trends</a></p>

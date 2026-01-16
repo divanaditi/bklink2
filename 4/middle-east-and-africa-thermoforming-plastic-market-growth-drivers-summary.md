@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermoforming-plastic-market-vyf7f/" target="_blank">Middle East and Africa Thermoforming Plastic Market Growth Drivers Summary</a></p>

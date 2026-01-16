@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dry-film-gauge-industry-40-adoption-analysis-peakintel-pro-18aqf/" target="_blank">Dry Film Gauge Industry 4.0 Adoption Analysis</a></p>

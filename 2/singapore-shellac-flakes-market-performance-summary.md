@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-shellac-flakes-market-performance-summary-elobf/" target="_blank">Singapore Shellac Flakes Market Performance Summary</a></p>

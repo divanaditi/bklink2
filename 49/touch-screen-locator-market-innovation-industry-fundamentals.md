@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touch-screen-locator-market-innovation-industry-bt2if/" target="_blank">Touch Screen Locator Market Innovation Industry Fundamentals</a></p>

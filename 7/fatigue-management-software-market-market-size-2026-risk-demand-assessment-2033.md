@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fatigue-management-software-market-size-2026-risk-gslnf/" target="_blank">Fatigue Management Software Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

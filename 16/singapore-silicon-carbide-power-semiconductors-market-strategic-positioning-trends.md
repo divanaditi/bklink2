@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-silicon-carbide-power-semiconductors-j13if/" target="_blank">Singapore Silicon Carbide Power Semiconductors Market Strategic Positioning Trends</a></p>

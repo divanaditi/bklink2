@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-optical-inspection-aoi-pcb-industry-40-ad7zf/" target="_blank">Automated Optical Inspection (aoi) For Pcb Industry 4.0 Market Adoption</a></p>

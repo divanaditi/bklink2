@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hdpe-monofilament-industry-40-adoption-outlook-wwhrf/" target="_blank">Hdpe Monofilament Industry 4.0 Adoption Outlook</a></p>

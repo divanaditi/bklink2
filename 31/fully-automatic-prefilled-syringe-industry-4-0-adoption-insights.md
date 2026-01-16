@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-prefilled-syringe-industry-iynye/" target="_blank">Fully Automatic Prefilled Syringe Industry 4.0 Adoption Insights</a></p>

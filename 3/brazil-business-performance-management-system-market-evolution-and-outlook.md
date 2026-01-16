@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-business-performance-management-system-market-evolution-gegvf/" target="_blank">Brazil Business Performance Management System Market Evolution and Outlook</a></p>

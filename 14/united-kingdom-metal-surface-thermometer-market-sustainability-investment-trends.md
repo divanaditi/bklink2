@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-metal-surface-thermometer-market-f346e/" target="_blank">United Kingdom Metal Surface Thermometer Market Sustainability Investment Trends</a></p>

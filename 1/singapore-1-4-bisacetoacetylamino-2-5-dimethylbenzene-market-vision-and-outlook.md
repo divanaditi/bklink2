@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-14-bisacetoacetylamino-25-dimethylbenzene-g0g5f/" target="_blank">Singapore 1,4-Bisacetoacetylamino-2,5-Dimethylbenzene Market Vision and Outlook</a></p>

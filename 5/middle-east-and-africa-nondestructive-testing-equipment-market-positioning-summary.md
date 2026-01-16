@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nondestructive-testing-equipment-opanf/" target="_blank">Middle East and Africa Nondestructive Testing Equipment Market Positioning Summary</a></p>

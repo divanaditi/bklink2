@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/elliptical-manhole-cover-industry-40-adoption-oishe/" target="_blank">Elliptical Manhole Cover Industry 4.0 Adoption Benchmark</a></p>

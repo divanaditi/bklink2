@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-prismatic-lithium-batteries-market-strategic-i1dqf/" target="_blank">Singapore Prismatic Lithium Batteries Market Strategic Market Intelligence</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wall-mount-power-adapters-workforce-transformation-tapac/" target="_blank">Singapore Wall Mount Power Adapters Workforce Transformation</a></p>

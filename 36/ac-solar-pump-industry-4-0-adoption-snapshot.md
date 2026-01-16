@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-solar-pump-industry-40-adoption-snapshot-ytkjf/" target="_blank">Ac Solar Pump Industry 4.0 Adoption Snapshot</a></p>

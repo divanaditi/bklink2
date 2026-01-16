@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ecg-monitoring-equipment-market-competitive-wt0ge/" target="_blank">Latin America ECG Monitoring Equipment Market Competitive Forces Landscape</a></p>

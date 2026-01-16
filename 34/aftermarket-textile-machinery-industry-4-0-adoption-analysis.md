@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aftermarket-textile-machinery-industry-40-adoption-analysis-ounzf/" target="_blank">Aftermarket Textile Machinery Industry 4.0 Adoption Analysis</a></p>

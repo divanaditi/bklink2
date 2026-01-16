@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-donation-vehicles-industry-40-adoption-insights-udolf/" target="_blank">Blood Donation Vehicles Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-short-fiber-industry-40-adoption-lexexo-analytics-xyxme/" target="_blank">Polyester Short Fiber Industry 4.0 Adoption</a></p>

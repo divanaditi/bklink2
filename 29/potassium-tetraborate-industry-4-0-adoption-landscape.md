@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-tetraborate-industry-40-adoption-landscape-optiynh-global-oy6af/" target="_blank">Potassium Tetraborate Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-dopo-hq-market-competitive-positioning-valpf/" target="_blank">South Korea DOPO-HQ Market Competitive Positioning Dynamics</a></p>

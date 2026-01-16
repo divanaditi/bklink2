@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-pull-out-cabinet-industry-40-adoption-j4eff/" target="_blank">Vertical Pull-out Cabinet Industry 4.0 Adoption Insights</a></p>

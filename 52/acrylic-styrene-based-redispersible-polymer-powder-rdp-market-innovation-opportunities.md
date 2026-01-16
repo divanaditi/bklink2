@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-styrene-based-redispersible-polymer-powder-m1qne/" target="_blank">Acrylic-styrene-based Redispersible Polymer Powder (rdp) Market Innovation Opportunities</a></p>

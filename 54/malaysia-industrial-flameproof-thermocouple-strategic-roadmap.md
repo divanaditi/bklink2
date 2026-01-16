@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-flameproof-thermocouple-strategic-3kfkc/" target="_blank">Malaysia Industrial Flameproof Thermocouple Strategic Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-spot-welding-machine-market-x6gnf/" target="_blank">United Kingdom Spot Welding Machine Market Startup Landscape</a></p>

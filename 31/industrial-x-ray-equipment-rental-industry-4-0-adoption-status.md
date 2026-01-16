@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-x-ray-equipment-rental-industry-40-l7vke/" target="_blank">Industrial X-ray Equipment Rental Industry 4.0 Adoption Status</a></p>

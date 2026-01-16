@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/goods-to-person-picking-robots-market-innovation-kug0f/" target="_blank">Goods-to-person Picking Robots Market Innovation Growth Evaluation</a></p>

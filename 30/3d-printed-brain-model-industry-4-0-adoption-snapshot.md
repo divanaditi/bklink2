@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-printed-brain-model-industry-40-adoption-cgovf/" target="_blank">3d Printed Brain Model Industry 4.0 Adoption Snapshot</a></p>

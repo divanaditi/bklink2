@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-voip-equipment-market-innovation-pipeline-uy7xf/" target="_blank">Residential Voip Equipment Market Innovation Pipeline Analysis</a></p>

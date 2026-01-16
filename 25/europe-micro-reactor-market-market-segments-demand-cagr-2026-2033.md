@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-micro-reactor-market-segments-demand-djnvf/" target="_blank">Europe Micro Reactor Market Market Segments, Demand & CAGR 2026-2033</a></p>

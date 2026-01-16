@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-hybrid-truck-professional-market-tzlwf/" target="_blank">Middle East and Africa Hybrid Truck Professional Market Environmental Impact Trends</a></p>

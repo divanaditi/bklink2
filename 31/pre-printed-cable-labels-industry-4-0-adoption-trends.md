@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pre-printed-cable-labels-industry-40-adoption-trends-h6oce/" target="_blank">Pre-printed Cable Labels Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-deformed-aluminum-market-risk-lcltf/" target="_blank">North America Deformed Aluminum Market Risk Assessment</a></p>

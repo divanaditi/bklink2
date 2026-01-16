@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-monolithic-isolation-joint-mij-market-segments-3xxuf/" target="_blank">Europe Monolithic Isolation Joint (MIJ) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

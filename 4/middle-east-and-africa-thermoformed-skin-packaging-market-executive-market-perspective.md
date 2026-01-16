@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermoformed-skin-packaging-market-maxkf/" target="_blank">Middle East and Africa Thermoformed Skin Packaging Market Executive Market Perspective</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-micro-vortex-generators-market-landscape-bealf/" target="_blank">Latin America Micro Vortex Generators Market Landscape Overview</a></p>

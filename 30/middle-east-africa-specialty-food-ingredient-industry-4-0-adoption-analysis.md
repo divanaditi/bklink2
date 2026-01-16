@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-specialty-food-ingredient-industry-lvqif/" target="_blank">Middle East & Africa Specialty Food Ingredient Industry 4.0 Adoption Analysis</a></p>

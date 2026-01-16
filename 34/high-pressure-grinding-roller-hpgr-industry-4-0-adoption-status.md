@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-grinding-roller-hpgr-industry-ixzoe/" target="_blank">High Pressure Grinding Roller (hpgr) Industry 4.0 Adoption Status</a></p>

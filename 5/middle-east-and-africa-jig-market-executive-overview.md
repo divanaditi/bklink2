@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-jig-market-executive-overview-szxaf/" target="_blank">Middle East and Africa Jig Market Executive Overview</a></p>

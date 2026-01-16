@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acid-citrate-dextrose-acd-tubes-industry-40-adoption-jcewf/" target="_blank">Acid Citrate Dextrose (acd) Tubes Industry 4.0 Adoption Insights</a></p>

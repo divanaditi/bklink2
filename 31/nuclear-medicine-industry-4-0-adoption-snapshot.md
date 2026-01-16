@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nuclear-medicine-industry-40-adoption-snapshot-rgwuf/" target="_blank">Nuclear Medicine Industry 4.0 Adoption Snapshot</a></p>

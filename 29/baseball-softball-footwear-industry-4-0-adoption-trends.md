@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baseball-softball-footwear-industry-40-adoption-trends-07wrf/" target="_blank">Baseball & Softball Footwear Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-protection-device-industry-40-adoption-trends-synapse-metrics-7e2ef/" target="_blank">Cable Protection Device Industry 4.0 Adoption Trends</a></p>

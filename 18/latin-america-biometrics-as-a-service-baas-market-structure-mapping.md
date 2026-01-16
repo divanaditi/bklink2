@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-biometrics-as-a-service-baas-8kqve/" target="_blank">Latin America Biometrics-as-a-Service (BaaS) Market Structure Mapping</a></p>

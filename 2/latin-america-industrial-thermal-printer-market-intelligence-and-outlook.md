@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-thermal-printer-market-foqnf/" target="_blank">Latin America Industrial Thermal Printer Market Intelligence and Outlook</a></p>

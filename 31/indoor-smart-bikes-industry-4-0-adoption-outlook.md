@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-smart-bikes-industry-40-adoption-outlook-lexexu-axal-group-wktue/" target="_blank">Indoor Smart Bikes Industry 4.0 Adoption Outlook</a></p>

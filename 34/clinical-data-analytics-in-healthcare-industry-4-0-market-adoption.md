@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-data-analytics-healthcare-industry-40-market-adoption-0tehe/" target="_blank">Clinical Data Analytics In Healthcare Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-flow-solenoid-valve-industry-40-adoption-status-iopoe/" target="_blank">Double Flow Solenoid Valve Industry 4.0 Adoption Status</a></p>

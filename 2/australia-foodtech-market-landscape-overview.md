@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-foodtech-market-landscape-overview-optieru-holdings-1q5af/" target="_blank">Australia Foodtech Market Landscape Overview</a></p>

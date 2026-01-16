@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unmanned-surface-vehicles-industry-40-adoption-snapshot-gagdf/" target="_blank">Unmanned Surface Vehicles Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-threaded-thermal-resistor-industry-40-adoption-trends-lsbbf/" target="_blank">Fixed Threaded Thermal Resistor Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-kitchen-storage-industry-40-market-adoption-trendclysm-sxwif/" target="_blank">Outdoor Kitchen Storage Industry 4.0 Market Adoption</a></p>

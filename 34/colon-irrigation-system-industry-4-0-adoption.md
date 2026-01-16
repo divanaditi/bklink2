@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colon-irrigation-system-industry-40-adoption-lexerz-group-kjrke/" target="_blank">Colon Irrigation System Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermoformed-steel-sheet-talent-skill-gaps-jczac/" target="_blank">Singapore Thermoformed Steel Sheet Talent and Skill Gaps</a></p>

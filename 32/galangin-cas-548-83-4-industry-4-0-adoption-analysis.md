@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/galangin-cas-548-83-4-industry-40-adoption-analysis-zfirf/" target="_blank">Galangin Cas 548-83-4 Industry 4.0 Adoption Analysis</a></p>

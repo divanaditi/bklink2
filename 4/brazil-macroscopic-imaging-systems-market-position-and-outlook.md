@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-macroscopic-imaging-systems-market-xuflf/" target="_blank">Brazil Macroscopic Imaging Systems Market Position and Outlook</a></p>

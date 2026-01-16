@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plasma-dry-glue-removal-equipment-industry-7cejf/" target="_blank">Plasma Dry Glue Removal Equipment Industry 4.0 Market Adoption</a></p>

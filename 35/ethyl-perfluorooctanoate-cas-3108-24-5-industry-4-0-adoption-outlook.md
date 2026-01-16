@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-perfluorooctanoate-cas-3108-24-5-industry-znfnf/" target="_blank">Ethyl Perfluorooctanoate Cas 3108-24-5 Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/14-cyclohexanediamine-cas-3114-70-3-industry-40-adoption-5sacf/" target="_blank">1,4-cyclohexanediamine Cas 3114-70-3 Industry 4.0 Adoption Snapshot</a></p>

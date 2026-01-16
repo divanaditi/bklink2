@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-door-window-handles-market-sustainability-x8jpe/" target="_blank">Europe Door & Window Handles Market Sustainability Investment Outlook</a></p>

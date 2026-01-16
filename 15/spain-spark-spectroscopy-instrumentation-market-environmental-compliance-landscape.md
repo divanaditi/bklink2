@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-spark-spectroscopy-instrumentation-kowvf/" target="_blank">Spain Spark Spectroscopy Instrumentation Market Environmental Compliance Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-energy-saving-ptc-electric-heating-uq4pf/" target="_blank">North America Energy Saving Ptc Electric Heating Film Market Value Chain</a></p>

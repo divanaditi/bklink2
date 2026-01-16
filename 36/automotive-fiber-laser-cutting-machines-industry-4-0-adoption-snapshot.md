@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-fiber-laser-cutting-machines-industry-jxwyf/" target="_blank">Automotive Fiber Laser Cutting Machines Industry 4.0 Adoption Snapshot</a></p>

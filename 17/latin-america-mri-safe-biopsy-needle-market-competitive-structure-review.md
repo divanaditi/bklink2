@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mri-safe-biopsy-needle-market-competitive-structure-4qoxe/" target="_blank">Latin America MRI Safe Biopsy Needle Market Competitive Structure Review</a></p>

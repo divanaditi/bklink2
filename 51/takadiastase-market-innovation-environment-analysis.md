@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/takadiastase-market-innovation-environment-82fuf/" target="_blank">Takadiastase Market Innovation Environment Analysis</a></p>

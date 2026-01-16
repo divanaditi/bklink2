@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-trial-supply-logistic-pharmaceutical-industry-ju9qf/" target="_blank">Clinical Trial Supply And Logistic For Pharmaceutical Industry 4.0 Adoption Status</a></p>

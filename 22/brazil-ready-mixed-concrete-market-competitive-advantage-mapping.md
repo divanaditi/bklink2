@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ready-mixed-concrete-market-competitive-762vf/" target="_blank">Brazil Ready Mixed Concrete Market Competitive Advantage Mapping</a></p>

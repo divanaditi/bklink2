@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corrective-preventive-action-capa-software-market-v19ff/" target="_blank">Corrective And Preventive Action (capa) Software Market Innovation Trajectory</a></p>

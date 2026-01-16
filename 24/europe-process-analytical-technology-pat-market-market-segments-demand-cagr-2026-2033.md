@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-process-analytical-technology-pat-market-segments-0vi9f/" target="_blank">Europe Process Analytical Technology (PAT) Market Market Segments, Demand & CAGR 2026-2033</a></p>

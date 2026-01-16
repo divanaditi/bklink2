@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-torque-spanners-market-growth-outlook-vivid-velocity-cvuyf/" target="_blank">Latin America Torque Spanners Market Growth and Outlook</a></p>

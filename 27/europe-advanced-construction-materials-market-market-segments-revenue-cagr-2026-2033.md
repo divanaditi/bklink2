@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-advanced-construction-materials-market-z3q3f/" target="_blank">Europe Advanced Construction Materials Market Market Segments, Revenue & CAGR 2026-2033</a></p>

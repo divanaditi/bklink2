@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-general-purpose-inverters-quality-mzyke/" target="_blank">Italy General Purpose Inverters Quality Assurance Practices</a></p>

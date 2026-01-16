@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-strapping-tape-market-direction-outlook-2pwdf/" target="_blank">Australia Strapping Tape Market Direction and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thrust-spherical-roller-bearing-industry-40-snaaf/" target="_blank">Thrust Spherical Roller Bearing Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-well-intervention-services-professional-market-ztq5f/" target="_blank">Brazil Well-intervention Services Professional Market Environmental Adaptation Strategies</a></p>

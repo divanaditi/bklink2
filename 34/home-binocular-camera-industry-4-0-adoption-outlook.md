@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-binocular-camera-industry-40-adoption-outlook-lexexp-dynamics-d9o2e/" target="_blank">Home Binocular Camera Industry 4.0 Adoption Outlook</a></p>

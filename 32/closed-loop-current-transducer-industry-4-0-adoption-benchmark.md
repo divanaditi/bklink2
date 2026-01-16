@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-loop-current-transducer-industry-40-adoption-mtdnf/" target="_blank">Closed Loop Current Transducer Industry 4.0 Adoption Benchmark</a></p>

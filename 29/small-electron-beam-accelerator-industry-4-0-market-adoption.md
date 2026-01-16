@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-electron-beam-accelerator-industry-40-market-adoption-fjh0f/" target="_blank">Small Electron Beam Accelerator Industry 4.0 Market Adoption</a></p>

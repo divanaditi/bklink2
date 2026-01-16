@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apg-market-innovation-dynamics-overview-lexexe-analytics-l4oje/" target="_blank">Apg Market Innovation Dynamics Overview</a></p>

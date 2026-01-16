@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuel-module-industry-40-adoption-landscape-yfdwe/" target="_blank">Fuel Module Industry 4.0 Adoption Landscape</a></p>

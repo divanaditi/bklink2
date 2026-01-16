@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invertase-glycoprotein-standard-industry-40-adoption-gfhof/" target="_blank">Invertase Glycoprotein Standard Industry 4.0 Adoption Outlook</a></p>

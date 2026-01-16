@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-io-power-supply-module-market-competitive-r8hnf/" target="_blank">Brazil I/O Power Supply Module Market Competitive Advantage Landscape</a></p>

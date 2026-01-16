@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-food-grade-polyvinyl-acetate-market-nm4kf/" target="_blank">Latin America Food Grade Polyvinyl Acetate Market Outlook for Decision Makers</a></p>

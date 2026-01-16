@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electronic-document-records-management-system-cy3fe/" target="_blank">Germany Electronic Document And Records Management System (edrms) Market Environmental Impact Evolution</a></p>

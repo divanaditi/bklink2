@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freshly-crafted-beer-professional-market-innovation-c7k2f/" target="_blank">Freshly-crafted Beer Professional Market Innovation Evolution</a></p>

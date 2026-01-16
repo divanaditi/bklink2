@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-engineering-procurement-construction-epc-market-1hbbf/" target="_blank">Solar Engineering, Procurement And Construction (EPC) Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

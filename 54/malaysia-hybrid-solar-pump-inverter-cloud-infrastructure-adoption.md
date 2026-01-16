@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-hybrid-solar-pump-inverter-cloud-infrastructure-ci0kc/" target="_blank">Malaysia Hybrid Solar Pump Inverter Cloud Infrastructure Adoption</a></p>

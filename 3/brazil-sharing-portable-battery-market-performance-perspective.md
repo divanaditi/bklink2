@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sharing-portable-battery-market-performance-perspective-obs7f/" target="_blank">Brazil Sharing Portable Battery Market Performance Perspective</a></p>

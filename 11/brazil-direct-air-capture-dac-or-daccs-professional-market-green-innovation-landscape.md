@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-direct-air-capture-dac-daccs-professional-bcw2f/" target="_blank">Brazil Direct Air Capture (dac Or Daccs) Professional Market Green Innovation Landscape</a></p>

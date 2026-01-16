@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-arc-welding-equipment-industry-40-adoption-rwhff/" target="_blank">Korea Arc Welding Equipment Industry 4.0 Adoption</a></p>

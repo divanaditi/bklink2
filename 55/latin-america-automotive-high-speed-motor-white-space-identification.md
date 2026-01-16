@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-high-speed-motor-qm5jf/" target="_blank">Latin America Automotive High-speed Motor White-Space Identification</a></p>

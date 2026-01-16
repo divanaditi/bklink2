@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rapid-temperature-change-test-chamber-industry-40-bhfcf/" target="_blank">Rapid Temperature Change Test Chamber Industry 4.0 Adoption Analysis</a></p>

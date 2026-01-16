@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-22-bis35-difluoro-4-hydroxyphenylhexafluoropropane-bodpf/" target="_blank">Asia Pacific 2,2-bis(3,5-difluoro-4-hydroxyphenyl)hexafluoropropane Cas 114611-30-2 Risk–Reward Evaluation</a></p>

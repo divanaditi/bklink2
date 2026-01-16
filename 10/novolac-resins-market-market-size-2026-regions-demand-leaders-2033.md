@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/novolac-resins-market-size-2026-regions-qrxqf/" target="_blank">Novolac Resins Market Market Size 2026 | Regions, Demand & Leaders 2033</a></p>

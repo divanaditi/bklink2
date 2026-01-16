@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-4-trans-4-pentylcyclohexylphenol-j9bcf/" target="_blank">Australia 4-(trans-4-pentylcyclohexyl)phenol Cas 82575-69-7 Market Green Operations Landscape</a></p>

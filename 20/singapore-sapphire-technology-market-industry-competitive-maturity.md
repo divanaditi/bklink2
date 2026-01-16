@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sapphire-technology-market-industry-competitive-9bjrf/" target="_blank">Singapore Sapphire Technology Market Industry Competitive Maturity</a></p>

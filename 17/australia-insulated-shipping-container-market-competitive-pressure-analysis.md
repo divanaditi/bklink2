@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-insulated-shipping-container-market-sxjmf/" target="_blank">Australia Insulated Shipping Container Market Competitive Pressure Analysis</a></p>

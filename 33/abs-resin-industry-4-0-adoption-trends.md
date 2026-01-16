@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/abs-resin-industry-40-adoption-trends-bluemap-insights-i0kjc/" target="_blank">Abs Resin Industry 4.0 Adoption Trends</a></p>

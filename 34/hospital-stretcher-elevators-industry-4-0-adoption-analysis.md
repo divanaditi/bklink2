@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-stretcher-elevators-industry-40-adoption-analysis-jkxke/" target="_blank">Hospital Stretcher Elevators Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microscope-slide-industry-40-adoption-snapshot-gjk0f/" target="_blank">Microscope Slide Industry 4.0 Adoption Snapshot</a></p>

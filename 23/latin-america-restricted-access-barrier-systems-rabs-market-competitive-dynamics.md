@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-restricted-access-barrier-systems-dbqrf/" target="_blank">Latin America Restricted Access Barrier Systems (RABS) Market Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vapour-control-layer-membrane-industry-40-0xatf/" target="_blank">Vapour Control Layer Membrane Industry 4.0 Adoption Snapshot</a></p>

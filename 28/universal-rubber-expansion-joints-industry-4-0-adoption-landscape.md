@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/universal-rubber-expansion-joints-industry-40-adoption-32gmf/" target="_blank">Universal Rubber Expansion Joints Industry 4.0 Adoption Landscape</a></p>

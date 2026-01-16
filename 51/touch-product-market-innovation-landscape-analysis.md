@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touch-product-market-innovation-landscape-analysis-y9nhf/" target="_blank">Touch Product Market Innovation Landscape Analysis</a></p>

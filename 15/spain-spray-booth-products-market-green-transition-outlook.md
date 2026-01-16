@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-spray-booth-products-market-green-h7tif/" target="_blank">Spain Spray Booth Products Market Green Transition Outlook</a></p>

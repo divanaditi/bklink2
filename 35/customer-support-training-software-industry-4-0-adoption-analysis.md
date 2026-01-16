@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customer-support-training-software-industry-40-adoption-nskte/" target="_blank">Customer Support Training Software Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-voltage-industrial-controls-industry-40-62m2e/" target="_blank">Low Voltage Industrial Controls Industry 4.0 Adoption Benchmark</a></p>

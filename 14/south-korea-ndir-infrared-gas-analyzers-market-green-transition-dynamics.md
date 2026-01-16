@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ndir-infrared-gas-analyzers-market-0nrpf/" target="_blank">South Korea Ndir Infrared Gas Analyzers Market Green Transition Dynamics</a></p>

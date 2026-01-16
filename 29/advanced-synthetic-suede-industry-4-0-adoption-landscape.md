@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-synthetic-suede-industry-40-adoption-wbq5f/" target="_blank">Advanced Synthetic Suede Industry 4.0 Adoption Landscape</a></p>

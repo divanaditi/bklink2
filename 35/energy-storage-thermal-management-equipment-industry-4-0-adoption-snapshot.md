@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-thermal-management-equipment-rm9je/" target="_blank">Energy Storage Thermal Management Equipment Industry 4.0 Adoption Snapshot</a></p>

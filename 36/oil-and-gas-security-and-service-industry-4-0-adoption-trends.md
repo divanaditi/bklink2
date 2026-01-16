@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-security-service-industry-40-adoption-trends-bwqvf/" target="_blank">Oil And Gas Security And Service Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ventricle-assist-devices-industry-challenges-gucac/" target="_blank">Singapore Ventricle Assist Devices Industry Challenges Assessment</a></p>

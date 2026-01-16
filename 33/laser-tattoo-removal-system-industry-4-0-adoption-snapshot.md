@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-tattoo-removal-system-industry-40-adoption-sr6tf/" target="_blank">Laser Tattoo Removal System Industry 4.0 Adoption Snapshot</a></p>

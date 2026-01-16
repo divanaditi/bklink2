@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/farmed-salmon-professional-market-innovation-plwlf/" target="_blank">Farmed Salmon Professional Market Innovation Landscape</a></p>

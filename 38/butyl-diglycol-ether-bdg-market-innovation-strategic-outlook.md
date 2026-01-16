@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butyl-diglycol-ether-bdg-market-innovation-strategic-cjf8f/" target="_blank">Butyl Diglycol Ether (bdg) Market Innovation Strategic Outlook</a></p>

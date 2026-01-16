@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-vacuum-packing-machines-market-environmental-1lqxf/" target="_blank">China Vacuum Packing Machines Market Environmental Value Chain Impact</a></p>

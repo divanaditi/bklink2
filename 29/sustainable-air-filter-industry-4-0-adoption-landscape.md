@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sustainable-air-filter-industry-40-adoption-landscape-t3gzf/" target="_blank">Sustainable Air Filter Industry 4.0 Adoption Landscape</a></p>

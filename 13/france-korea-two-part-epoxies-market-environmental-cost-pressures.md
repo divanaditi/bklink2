@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-two-part-epoxies-market-environmental-cost-syude/" target="_blank">France Korea Two-part Epoxies Market Environmental Cost Pressures</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/caryocar-brasiliense-fruit-oil-industry-grbqe/" target="_blank">Caryocar Brasiliense Fruit Oil Industry 4.0 Adoption Trends</a></p>

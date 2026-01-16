@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-alpha-chloralose-cas-15879-93-3-market-ripaf/" target="_blank">Singapore Alpha-chloralose Cas 15879-93-3 Market Environmental Resource Intensity</a></p>

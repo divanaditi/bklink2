@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-face-shields-industry-40-adoption-benchmark-wuxte/" target="_blank">Disposable Face Shields Industry 4.0 Adoption Benchmark</a></p>

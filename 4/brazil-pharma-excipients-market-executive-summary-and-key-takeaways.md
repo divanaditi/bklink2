@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pharma-excipients-market-executive-ciy1f/" target="_blank">Brazil Pharma Excipients Market Executive Summary and Key Takeaways</a></p>

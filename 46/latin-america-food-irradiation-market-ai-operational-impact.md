@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-food-irradiation-market-ai-operational-rrx0f/" target="_blank">Latin America Food Irradiation Market AI Operational Impact</a></p>

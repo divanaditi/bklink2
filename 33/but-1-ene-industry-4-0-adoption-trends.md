@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/but-1-ene-industry-40-adoption-trends-novarise-innovations-insights-g4nzf/" target="_blank">But-1-ene Industry 4.0 Adoption Trends</a></p>

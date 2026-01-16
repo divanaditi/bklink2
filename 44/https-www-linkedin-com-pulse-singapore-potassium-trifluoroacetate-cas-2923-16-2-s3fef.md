@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-potassium-trifluoroacetate-cas-2923-16-2-s3fef/" target="_blank">https://www.linkedin.com/pulse/singapore-potassium-trifluoroacetate-cas-2923-16-2-s3fef/</a></p>

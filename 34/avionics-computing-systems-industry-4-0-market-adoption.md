@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/avionics-computing-systems-industry-40-market-adoption-ou0be/" target="_blank">Avionics Computing Systems Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmacy-refrigerators-market-competitive-xmeye/" target="_blank">Latin America Pharmacy Refrigerators Market Competitive Structure Review</a></p>

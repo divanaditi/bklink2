@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-data-fabric-market-scope-overview-axixn-dynamics-05llf/" target="_blank">Latin America Data Fabric Market Scope Overview</a></p>

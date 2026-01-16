@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-thapsigargin-cas-67526-95-8-market-zktkf/" target="_blank">South Korea Thapsigargin Cas 67526-95-8 Market Resource Efficiency Trends</a></p>

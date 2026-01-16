@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pet-capsule-backpack-market-outlook-summary-12fcf/" target="_blank">Singapore Pet Capsule Backpack Market Outlook Summary</a></p>

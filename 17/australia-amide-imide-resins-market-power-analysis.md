@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-amide-imide-resins-market-power-analysis-30pif/" target="_blank">Australia Amide-imide Resins Market Power Analysis</a></p>

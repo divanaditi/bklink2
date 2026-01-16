@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exhaust-gas-constant-volume-sampler-cvs-industry-40-adoption-xm2lf/" target="_blank">Exhaust Gas Constant Volume Sampler (cvs) Industry 4.0 Adoption Snapshot</a></p>

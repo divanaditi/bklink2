@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-polyurethane-encapsulants-market-gsmnf/" target="_blank">North America Polyurethane Encapsulants Market Consumer Behavior</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-havc-coils-market-ai-innovation-givof/" target="_blank">Japan HAVC Coils Market AI Innovation Impact</a></p>

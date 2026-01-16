@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spine-orthopaedic-devices-industry-40-adoption-ailxe/" target="_blank">Spine Orthopaedic Devices Industry 4.0 Adoption Snapshot</a></p>

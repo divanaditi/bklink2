@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-channel-evacuation-slide-industry-40-adoption-yqa5f/" target="_blank">Single Channel Evacuation Slide Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-floodlight-projectors-market-opportunity-r7guf/" target="_blank">Singapore Floodlight Projectors Market Opportunity Summary</a></p>

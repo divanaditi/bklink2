@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-absorbent-pads-industry-40-adoption-status-9iate/" target="_blank">Oil Absorbent Pads Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naked-eye-3d-led-display-screens-industry-40-adoption-u6xpf/" target="_blank">Naked Eye 3d Led Display Screens Industry 4.0 Adoption Status</a></p>

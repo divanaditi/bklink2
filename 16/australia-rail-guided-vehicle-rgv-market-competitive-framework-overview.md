@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-rail-guided-vehicle-rgv-market-competitive-ok4mf/" target="_blank">Australia Rail Guided Vehicle (RGV) Market Competitive Framework Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-paprika-oleoresin-industry-40-adoption-uav6e/" target="_blank">Food Grade Paprika Oleoresin Industry 4.0 Adoption</a></p>

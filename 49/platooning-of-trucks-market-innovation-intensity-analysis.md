@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platooning-trucks-market-innovation-intensity-zvshf/" target="_blank">Platooning Of Trucks Market Innovation Intensity Analysis</a></p>

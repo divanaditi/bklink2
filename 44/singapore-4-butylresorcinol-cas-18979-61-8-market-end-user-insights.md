@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-4-butylresorcinol-cas-18979-61-8-jumpf/" target="_blank">Singapore 4-butylresorcinol Cas 18979-61-8 Market End-User Insights</a></p>

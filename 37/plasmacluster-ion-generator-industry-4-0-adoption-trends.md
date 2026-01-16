@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plasmacluster-ion-generator-industry-40-adoption-f3pdf/" target="_blank">Plasmacluster Ion Generator Industry 4.0 Adoption Trends</a></p>

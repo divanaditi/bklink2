@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-silicon-nitride-crucible-market-competitive-lkabf/" target="_blank">Singapore Silicon Nitride Crucible Market Competitive Dynamics Snapshot</a></p>

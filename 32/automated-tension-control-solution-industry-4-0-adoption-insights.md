@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-tension-control-solution-industry-40-ntrzf/" target="_blank">Automated Tension Control Solution Industry 4.0 Adoption Insights</a></p>

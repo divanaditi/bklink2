@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refrigeration-latches-industry-40-adoption-outlook-ccz6f/" target="_blank">Refrigeration Latches Industry 4.0 Adoption Outlook</a></p>

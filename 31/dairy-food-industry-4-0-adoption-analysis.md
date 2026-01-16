@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dairy-food-industry-40-adoption-analysis-peak-brand-growth-fy6we/" target="_blank">Dairy Food Industry 4.0 Adoption Analysis</a></p>

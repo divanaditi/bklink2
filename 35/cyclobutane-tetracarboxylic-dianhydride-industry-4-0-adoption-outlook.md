@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclobutane-tetracarboxylic-dianhydride-industry-h9whe/" target="_blank">Cyclobutane Tetracarboxylic Dianhydride Industry 4.0 Adoption Outlook</a></p>

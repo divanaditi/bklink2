@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-swing-door-market-ai-automation-impact-fawke/" target="_blank">South Korea Swing Door Market AI & Automation Market Impact</a></p>

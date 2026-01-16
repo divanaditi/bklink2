@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-shared-mobility-market-segments-revenue-f3qcf/" target="_blank">Europe Shared Mobility Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-masted-forklift-trucks-market-jmkof/" target="_blank">Latin America Masted Forklift Trucks Market Industry Leadership Dynamics</a></p>

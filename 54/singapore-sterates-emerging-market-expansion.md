@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sterates-emerging-market-expansion-quanti-core-analytics-kcoic/" target="_blank">Singapore Sterates Emerging Market Expansion</a></p>

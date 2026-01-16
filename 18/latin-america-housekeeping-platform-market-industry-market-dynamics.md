@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-housekeeping-platform-market-n1jpe/" target="_blank">Latin America Housekeeping Platform Market Industry Market Dynamics</a></p>

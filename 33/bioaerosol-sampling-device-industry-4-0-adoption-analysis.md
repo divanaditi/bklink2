@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bioaerosol-sampling-device-industry-40-adoption-analysis-pr3lf/" target="_blank">Bioaerosol Sampling Device Industry 4.0 Adoption Analysis</a></p>

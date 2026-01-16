@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-o-ran-radio-unit-o-ru-market-demand-future-c9ote/" target="_blank">Europe O-RAN Radio Unit (O-RU) Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

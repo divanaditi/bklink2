@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-marrows-patty-pans-industry-40-market-adoption-eroif/" target="_blank">Baby Marrows And Patty Pans Industry 4.0 Market Adoption</a></p>

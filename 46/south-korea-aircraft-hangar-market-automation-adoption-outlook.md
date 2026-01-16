@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aircraft-hangar-market-automation-adoption-tuv0e/" target="_blank">South Korea Aircraft Hangar Market Automation Adoption Outlook</a></p>

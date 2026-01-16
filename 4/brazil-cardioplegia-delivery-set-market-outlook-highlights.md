@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cardioplegia-delivery-set-market-ihpkf/" target="_blank">Brazil Cardioplegia Delivery Set Market Outlook Highlights</a></p>

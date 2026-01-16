@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diascopes-industry-40-adoption-snapshot-clairvista-insights-8uw9f/" target="_blank">Diascopes Industry 4.0 Adoption Snapshot</a></p>

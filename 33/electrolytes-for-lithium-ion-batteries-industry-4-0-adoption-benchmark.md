@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrolytes-lithium-ion-batteries-industry-40-ob0qc/" target="_blank">Electrolytes For Lithium-ion Batteries Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wall-modular-switches-industry-40-adoption-insights-jl6ae/" target="_blank">Wall Modular Switches Industry 4.0 Adoption Insights</a></p>

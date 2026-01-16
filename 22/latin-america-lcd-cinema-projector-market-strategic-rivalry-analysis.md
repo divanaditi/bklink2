@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lcd-cinema-projector-market-strategic-pel6f/" target="_blank">Latin America LCD Cinema Projector Market Strategic Rivalry Analysis</a></p>

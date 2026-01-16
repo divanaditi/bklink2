@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-photofinishing-services-market-ai-readiness-cxmke/" target="_blank">Singapore Photofinishing Services Market AI Market Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handpieces-industry-40-adoption-insights-lexery-dynamics-hgboe/" target="_blank">Handpieces Industry 4.0 Adoption Insights</a></p>

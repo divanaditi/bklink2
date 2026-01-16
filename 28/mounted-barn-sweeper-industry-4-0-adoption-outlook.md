@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mounted-barn-sweeper-industry-40-adoption-outlook-fvzjf/" target="_blank">Mounted Barn Sweeper Industry 4.0 Adoption Outlook</a></p>

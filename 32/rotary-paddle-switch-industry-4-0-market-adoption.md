@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-paddle-switch-industry-40-market-adoption-rp6kf/" target="_blank">Rotary Paddle Switch Industry 4.0 Market Adoption</a></p>

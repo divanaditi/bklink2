@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-floating-panel-industry-40-adoption-hejff/" target="_blank">Solar Floating Panel Industry 4.0 Adoption Landscape</a></p>

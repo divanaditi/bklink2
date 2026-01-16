@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chloro-6-fluoro-3-methylbenzoyl-chloride-cas-261762-82-7-nffxf/" target="_blank">2-chloro-6-fluoro-3-methylbenzoyl Chloride Cas 261762-82-7 Market Innovation Transformation</a></p>

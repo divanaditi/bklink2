@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-contents-insurance-market-innovation-trajectory-de6ze/" target="_blank">Home Contents Insurance Market Innovation Trajectory Outlook</a></p>

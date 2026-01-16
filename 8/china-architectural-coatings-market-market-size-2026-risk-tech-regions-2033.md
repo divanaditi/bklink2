@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-architectural-coatings-market-size-2026-risk-tech-licle/" target="_blank">China Architectural Coatings Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forsythiaside-e-industry-40-adoption-benchmark-ethical-market-data-qzede/" target="_blank">Forsythiaside E Industry 4.0 Adoption Benchmark</a></p>

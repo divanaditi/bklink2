@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-glass-wall-industry-40-adoption-qdtie/" target="_blank">Acoustic Glass Wall Industry 4.0 Adoption Status</a></p>

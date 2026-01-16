@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hyperthermia-device-industry-40-adoption-xeuyf/" target="_blank">Hyperthermia Device Industry 4.0 Adoption</a></p>

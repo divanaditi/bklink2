@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-ultrasonic-distance-measurer-industry-40-ul24f/" target="_blank">Handheld Ultrasonic Distance Measurer Industry 4.0 Market Adoption</a></p>

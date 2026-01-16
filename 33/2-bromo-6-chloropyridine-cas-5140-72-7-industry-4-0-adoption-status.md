@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromo-6-chloropyridine-cas-5140-72-7-industry-set5f/" target="_blank">2-bromo-6-chloropyridine Cas 5140-72-7 Industry 4.0 Adoption Status</a></p>

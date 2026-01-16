@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-semiconductor-laser-scribe-6ibnf/" target="_blank">Fully Automatic Semiconductor Laser Scribe Machine Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-explosives-detector-industry-40-adoption-q97dc/" target="_blank">Liquid Explosives Detector Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-piping-system-industry-40-adoption-insight-unlocked-500-szfdf/" target="_blank">Marine Piping System Industry 4.0 Adoption</a></p>

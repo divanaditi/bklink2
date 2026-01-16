@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/13-difluoropropane-cas-462-39-5-industry-40-adoption-yci0f/" target="_blank">1,3-difluoropropane Cas 462-39-5 Industry 4.0 Adoption Landscape</a></p>

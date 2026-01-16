@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-aatcc-rotary-vertical-crockmeter-industry-yfbrc/" target="_blank">Manual Aatcc Rotary Vertical Crockmeter Industry 4.0 Adoption Analysis</a></p>

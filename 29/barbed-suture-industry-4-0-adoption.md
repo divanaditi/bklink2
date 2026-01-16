@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barbed-suture-industry-40-adoption-viscora-research-dvk6f/" target="_blank">Barbed Suture Industry 4.0 Adoption</a></p>

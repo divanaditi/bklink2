@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-polymer-emulsion-adhesives-industry-94flf/" target="_blank">Acrylic Polymer Emulsion Adhesives Industry 4.0 Adoption</a></p>

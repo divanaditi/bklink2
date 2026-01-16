@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-pentadecanoic-acid-ethyl-ester-cas-41114-00-5-t3hwf/" target="_blank">N-pentadecanoic Acid Ethyl Ester Cas 41114-00-5 Industry 4.0 Adoption Benchmark</a></p>

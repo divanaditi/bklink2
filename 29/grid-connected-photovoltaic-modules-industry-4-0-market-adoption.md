@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grid-connected-photovoltaic-modules-industry-40-market-oykvf/" target="_blank">Grid-connected Photovoltaic Modules Industry 4.0 Market Adoption</a></p>

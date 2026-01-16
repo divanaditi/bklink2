@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gas-powered-truck-market-segments-eyaef/" target="_blank">Europe Gas-Powered Truck Market Market Segments, Demand & CAGR 2026-2033</a></p>

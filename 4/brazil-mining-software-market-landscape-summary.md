@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mining-software-market-landscape-summary-gojsf/" target="_blank">Brazil Mining Software Market Landscape Summary</a></p>

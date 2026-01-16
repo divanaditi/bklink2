@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-tonneau-cover-industry-40-adoption-outlook-du1se/" target="_blank">Hard Tonneau Cover Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tailor-dummy-industry-40-adoption-status-intellectwise-analytics-2mhrf/" target="_blank">Tailor Dummy Industry 4.0 Adoption Status</a></p>

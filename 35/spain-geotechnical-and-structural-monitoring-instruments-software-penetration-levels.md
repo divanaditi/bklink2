@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-geotechnical-structural-monitoring-instruments-0ccxf/" target="_blank">Spain Geotechnical And Structural Monitoring Instruments Software Penetration Levels</a></p>

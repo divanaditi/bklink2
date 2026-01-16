@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lobal-polycarbonates-industry-40-adoption-benchmark-isnof/" target="_blank">Lobal Polycarbonates Industry 4.0 Adoption Benchmark</a></p>

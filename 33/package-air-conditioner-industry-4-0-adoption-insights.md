@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/package-air-conditioner-industry-40-adoption-insights-d2tqf/" target="_blank">Package Air Conditioner Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kids-gps-trackers-wearables-industry-40-adoption-status-53drf/" target="_blank">Kids Gps Trackers And Wearables Industry 4.0 Adoption Status</a></p>

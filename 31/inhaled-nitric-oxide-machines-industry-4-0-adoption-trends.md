@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inhaled-nitric-oxide-machines-industry-40-adoption-whnze/" target="_blank">Inhaled Nitric Oxide Machines Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-fired-gasifier-industry-40-adoption-landscape-f3y4f/" target="_blank">Double Fired Gasifier Industry 4.0 Adoption Landscape</a></p>

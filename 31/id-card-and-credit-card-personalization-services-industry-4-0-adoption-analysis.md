@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/id-card-credit-personalization-services-industry-40-adoption-6vbge/" target="_blank">Id Card And Credit Card Personalization Services Industry 4.0 Adoption Analysis</a></p>

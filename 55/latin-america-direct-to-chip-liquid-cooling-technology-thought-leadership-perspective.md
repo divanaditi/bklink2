@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-direct-to-chip-liquid-cooling-technology-iwqsf/" target="_blank">Latin America Direct-to-chip Liquid Cooling Technology Thought Leadership Perspective</a></p>

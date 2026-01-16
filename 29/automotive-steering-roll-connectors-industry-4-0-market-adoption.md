@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-steering-roll-connectors-industry-40-market-adoption-nf5tf/" target="_blank">Automotive Steering Roll Connectors Industry 4.0 Market Adoption</a></p>

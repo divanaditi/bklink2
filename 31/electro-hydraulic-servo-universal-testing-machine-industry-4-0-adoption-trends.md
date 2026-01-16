@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electro-hydraulic-servo-universal-testing-machine-srnne/" target="_blank">Electro-hydraulic Servo Universal Testing Machine Industry 4.0 Adoption Trends</a></p>

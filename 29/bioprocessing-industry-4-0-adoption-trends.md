@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bioprocessing-industry-40-adoption-trends-optiexl-virous-global-khtkf/" target="_blank">Bioprocessing Industry 4.0 Adoption Trends</a></p>

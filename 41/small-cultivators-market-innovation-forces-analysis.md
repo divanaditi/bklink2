@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-cultivators-market-innovation-forces-raaof/" target="_blank">Small Cultivators Market Innovation Forces Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-dietary-supplement-professional-industry-40-adoption-cyedf/" target="_blank">Online Dietary Supplement Professional Industry 4.0 Adoption Status</a></p>

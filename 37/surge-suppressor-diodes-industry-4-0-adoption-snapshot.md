@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surge-suppressor-diodes-industry-40-adoption-r5b5f/" target="_blank">Surge Suppressor Diodes Industry 4.0 Adoption Snapshot</a></p>

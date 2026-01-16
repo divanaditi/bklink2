@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computing-education-franchise-industry-40-adoption-s67je/" target="_blank">Computing Education Franchise Industry 4.0 Adoption Benchmark</a></p>

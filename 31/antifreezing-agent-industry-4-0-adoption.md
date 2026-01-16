@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antifreezing-agent-industry-40-adoption-knhle/" target="_blank">Antifreezing Agent Industry 4.0 Adoption</a></p>

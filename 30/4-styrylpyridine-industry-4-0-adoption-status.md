@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-styrylpyridine-industry-40-adoption-status-insightzenith-l5abf/" target="_blank">4-styrylpyridine Industry 4.0 Adoption Status</a></p>

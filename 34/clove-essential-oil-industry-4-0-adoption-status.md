@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clove-essential-oil-industry-40-adoption-status-consumer-trendline-zjaue/" target="_blank">Clove Essential Oil Industry 4.0 Adoption Status</a></p>

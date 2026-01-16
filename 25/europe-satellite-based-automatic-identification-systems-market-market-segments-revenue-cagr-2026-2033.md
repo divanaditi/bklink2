@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-satellite-based-automatic-identification-9ywne/" target="_blank">Europe Satellite-based Automatic Identification Systems Market Market Segments, Revenue & CAGR 2026-2033</a></p>

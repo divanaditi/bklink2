@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/user-threat-prevention-tool-industry-40-adoption-hcukf/" target="_blank">User Threat Prevention Tool Industry 4.0 Adoption Analysis</a></p>

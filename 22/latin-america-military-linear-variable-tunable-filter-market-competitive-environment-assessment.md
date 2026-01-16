@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-military-linear-variable-tunable-ibewf/" target="_blank">Latin America Military Linear-Variable Tunable Filter Market Competitive Environment Assessment</a></p>

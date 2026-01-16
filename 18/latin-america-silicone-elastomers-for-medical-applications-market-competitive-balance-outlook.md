@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-silicone-elastomers-medical-applications-uyrhe/" target="_blank">Latin America Silicone Elastomers for Medical Applications Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-citral-industry-40-adoption-status-qxzke/" target="_blank">Synthetic Citral Industry 4.0 Adoption Status</a></p>

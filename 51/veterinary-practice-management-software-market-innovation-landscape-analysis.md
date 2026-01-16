@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-practice-management-software-market-vhdbf/" target="_blank">Veterinary Practice Management Software Market Innovation Landscape Analysis</a></p>

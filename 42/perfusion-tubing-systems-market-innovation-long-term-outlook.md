@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfusion-tubing-systems-market-innovation-long-term-5jfqf/" target="_blank">Perfusion Tubing Systems Market Innovation Long-Term Outlook</a></p>

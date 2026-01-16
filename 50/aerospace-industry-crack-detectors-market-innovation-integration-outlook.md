@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-industry-crack-detectors-market-innovation-9chwe/" target="_blank">Aerospace Industry Crack Detectors Market Innovation Integration Outlook</a></p>

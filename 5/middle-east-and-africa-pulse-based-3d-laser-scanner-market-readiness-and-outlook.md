@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pulse-based-3d-laser-scanner-market-gktjf/" target="_blank">Middle East and Africa Pulse-based 3D Laser Scanner Market Readiness and Outlook</a></p>

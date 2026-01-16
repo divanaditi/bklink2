@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/people-counting-tracking-sensors-industry-40-adoption-tu0af/" target="_blank">People Counting & Tracking Sensors Industry 4.0 Adoption Benchmark</a></p>

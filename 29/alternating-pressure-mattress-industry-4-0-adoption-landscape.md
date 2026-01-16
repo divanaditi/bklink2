@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternating-pressure-mattress-industry-40-adoption-dmeif/" target="_blank">Alternating Pressure Mattress Industry 4.0 Adoption Landscape</a></p>

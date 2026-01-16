@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indoor-exercise-bike-market-industry-kbo9f/" target="_blank">Singapore Indoor Exercise Bike Market Industry Rivalry Landscape</a></p>

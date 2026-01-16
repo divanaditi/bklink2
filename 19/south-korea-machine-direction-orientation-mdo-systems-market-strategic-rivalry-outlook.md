@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-machine-direction-orientation-mdo-systems-market-xa1if/" target="_blank">South Korea Machine Direction Orientation (MDO) Systems Market Strategic Rivalry Outlook</a></p>

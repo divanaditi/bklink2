@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-video-surveillance-market-ai-technology-d2uie/" target="_blank">Singapore Video Surveillance Market AI Technology Impact</a></p>

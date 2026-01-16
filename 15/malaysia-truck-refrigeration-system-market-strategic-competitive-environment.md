@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-truck-refrigeration-system-bvuaf/" target="_blank">Malaysia Truck Refrigeration System Market Strategic Competitive Environment</a></p>

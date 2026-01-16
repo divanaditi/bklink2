@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-display-driver-chip-market-innovation-potential-88cbf/" target="_blank">Direct Display Driver Chip Market Innovation Potential</a></p>

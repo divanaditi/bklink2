@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1h1h2h2h-perfluorodecyltrichlorosilane-cas-78560-44-8-x81sf/" target="_blank">1h,1h,2h,2h-perfluorodecyltrichlorosilane Cas 78560-44-8 Industry 4.0 Adoption Snapshot</a></p>

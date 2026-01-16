@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-generator-market-growth-iku2f/" target="_blank">Middle East and Africa Industrial Generator Market Growth Summary</a></p>

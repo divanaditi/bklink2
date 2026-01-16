@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/analog-voltage-controller-industry-40-adoption-insights-7vgrf/" target="_blank">Analog Voltage Controller Industry 4.0 Adoption Insights</a></p>

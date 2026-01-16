@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-2-pole-air-cooled-turbogenerators-market-wo3rf/" target="_blank">Middle East and Africa 2 Pole Air Cooled Turbogenerators Market Strategic Market Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-ablators-industry-40-adoption-analysis-zdytf/" target="_blank">Microwave Ablators Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphene-silver-conductive-paste-industry-40-adoption-trends-gxv5e/" target="_blank">Graphene Silver Conductive Paste Industry 4.0 Adoption Trends</a></p>

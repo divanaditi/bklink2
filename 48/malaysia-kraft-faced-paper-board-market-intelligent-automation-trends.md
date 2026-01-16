@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-kraft-faced-paperboard-market-intelligent-lpude/" target="_blank">Malaysia Kraft Faced Paper/Board Market Intelligent Automation Trends</a></p>

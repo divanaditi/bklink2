@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commutator-power-tool-industry-40-market-ikode/" target="_blank">Commutator For Power Tool Industry 4.0 Market Adoption</a></p>

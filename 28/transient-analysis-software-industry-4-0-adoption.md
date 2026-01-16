@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transient-analysis-software-industry-40-d1chf/" target="_blank">Transient Analysis Software Industry 4.0 Adoption</a></p>

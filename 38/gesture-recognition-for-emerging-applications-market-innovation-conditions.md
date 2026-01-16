@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gesture-recognition-emerging-applications-market-7ig4f/" target="_blank">Gesture Recognition For Emerging Applications Market Innovation Conditions</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multisports-simulator-industry-40-adoption-trends-owd2f/" target="_blank">Multisports Simulator Industry 4.0 Adoption Trends</a></p>

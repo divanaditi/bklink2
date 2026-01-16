@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-temperature-labels-industry-40-adoption-quantynn-dynamics-y7gef/" target="_blank">Low Temperature Labels Industry 4.0 Adoption</a></p>

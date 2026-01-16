@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cloud-customer-relationship-management-crm-h7jpe/" target="_blank">Europe Cloud Customer Relationship Management (crm) Market Environmental Benchmarking</a></p>

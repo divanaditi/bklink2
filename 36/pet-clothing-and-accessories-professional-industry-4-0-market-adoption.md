@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-clothing-accessories-professional-industry-2ijoe/" target="_blank">Pet Clothing And Accessories Professional Industry 4.0 Market Adoption</a></p>

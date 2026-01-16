@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amorphous-nanocrystalline-soft-magnets-industry-40-uivef/" target="_blank">Amorphous And Nanocrystalline Soft Magnets Industry 4.0 Adoption Trends</a></p>

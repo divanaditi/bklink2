@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-memory-chip-packaging-substrate-market-capital-7szjf/" target="_blank">Brazil Memory Chip Packaging Substrate Market Capital Flow</a></p>

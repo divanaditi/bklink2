@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/road-health-rapid-detection-vehicle-industry-40-downf/" target="_blank">Road Health Rapid Detection Vehicle Industry 4.0 Adoption Insights</a></p>

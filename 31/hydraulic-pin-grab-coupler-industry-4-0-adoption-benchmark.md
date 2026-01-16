@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-pin-grab-coupler-industry-40-adoption-benchmark-a5woe/" target="_blank">Hydraulic Pin Grab Coupler Industry 4.0 Adoption Benchmark</a></p>

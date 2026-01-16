@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-isopropylphenyl-isothiocyanate-cas-36176-31-5-bgqbf/" target="_blank">2-isopropylphenyl Isothiocyanate Cas 36176-31-5 Industry 4.0 Adoption Status</a></p>

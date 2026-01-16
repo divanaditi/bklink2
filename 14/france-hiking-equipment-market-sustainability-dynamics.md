@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hiking-equipment-market-sustainability-2tyne/" target="_blank">France Hiking Equipment Market Sustainability Dynamics</a></p>

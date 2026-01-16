@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nuts-ingredients-industry-40-adoption-landscape-dlbyf/" target="_blank">Nuts Ingredients Industry 4.0 Adoption Landscape</a></p>

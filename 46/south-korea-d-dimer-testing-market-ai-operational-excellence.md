@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-d-dimer-testing-market-ai-operational-excellence-ph2pe/" target="_blank">South Korea D-dimer Testing Market AI Operational Excellence</a></p>

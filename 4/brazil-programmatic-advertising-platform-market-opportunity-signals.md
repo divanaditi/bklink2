@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-programmatic-advertising-platform-market-opportunity-v8r7f/" target="_blank">Brazil Programmatic Advertising Platform Market Opportunity Signals</a></p>

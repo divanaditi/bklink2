@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/niobium-carbide-market-size-2026-supply-risk-leaders-srmof/" target="_blank">Niobium Carbide Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

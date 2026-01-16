@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-sparying-liquid-market-innovation-deployment-jmqvf/" target="_blank">Digital Sparying Liquid Market Innovation Deployment Trends</a></p>

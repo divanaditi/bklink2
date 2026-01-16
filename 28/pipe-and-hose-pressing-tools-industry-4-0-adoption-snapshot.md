@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pipe-hose-pressing-tools-industry-40-adoption-snapshot-ekapf/" target="_blank">Pipe And Hose Pressing Tools Industry 4.0 Adoption Snapshot</a></p>

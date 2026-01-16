@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-energy-management-agriculture-market-lykrf/" target="_blank">Canada Energy Management In Agriculture Market ESG Impact Dynamics</a></p>

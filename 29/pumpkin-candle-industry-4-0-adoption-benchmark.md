@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pumpkin-candle-industry-40-adoption-benchmark-focus-metric-research-p91wf/" target="_blank">Pumpkin Candle Industry 4.0 Adoption Benchmark</a></p>

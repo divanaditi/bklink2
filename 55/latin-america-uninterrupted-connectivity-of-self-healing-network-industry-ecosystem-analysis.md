@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-uninterrupted-connectivity-self-healing-network-h5tpf/" target="_blank">Latin America Uninterrupted Connectivity Of Self Healing Network Industry Ecosystem Analysis</a></p>

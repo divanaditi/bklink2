@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/berets-industry-40-adoption-snapshot-executive-market-trends-4rjke/" target="_blank">Berets Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pure-electric-truck-industry-40-adoption-2drof/" target="_blank">Pure Electric Truck Industry 4.0 Adoption</a></p>

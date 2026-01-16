@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/randomization-trial-supply-management-clinical-t6iof/" target="_blank">Randomization And Trial Supply Management In Clinical Trial Market Innovation Long-Term Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/octg-oil-country-tubular-goods-market-rnaef/" target="_blank">Octg (oil Country Tubular Goods) Market Innovation Landscape Analysis</a></p>

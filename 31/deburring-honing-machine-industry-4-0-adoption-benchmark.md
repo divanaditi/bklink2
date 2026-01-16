@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deburring-honing-machine-industry-40-adoption-benchmark-xwqte/" target="_blank">Deburring Honing Machine Industry 4.0 Adoption Benchmark</a></p>

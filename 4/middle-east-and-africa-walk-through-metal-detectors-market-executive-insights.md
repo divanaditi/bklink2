@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-walk-through-metal-y2uwf/" target="_blank">Middle East and Africa Walk Through Metal Detectors Market Executive Insights</a></p>

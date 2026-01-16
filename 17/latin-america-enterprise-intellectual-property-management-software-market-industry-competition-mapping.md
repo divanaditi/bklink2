@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-enterprise-intellectual-property-management-8crye/" target="_blank">Latin America Enterprise Intellectual Property Management Software Market Industry Competition Mapping</a></p>

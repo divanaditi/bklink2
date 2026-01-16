@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mobile-anpr-cameras-market-investment-bicif/" target="_blank">Latin America Mobile ANPR Cameras Market Investment Summary</a></p>

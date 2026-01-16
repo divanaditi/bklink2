@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-accounting-practice-management-software-dflaf/" target="_blank">Brazil Accounting Practice Management Software Market Strategic Industry Snapshot</a></p>

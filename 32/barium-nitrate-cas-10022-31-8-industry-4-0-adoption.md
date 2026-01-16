@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barium-nitrate-cas-10022-31-8-industry-40-adoption-dc3lf/" target="_blank">Barium Nitrate Cas 10022-31-8 Industry 4.0 Adoption</a></p>

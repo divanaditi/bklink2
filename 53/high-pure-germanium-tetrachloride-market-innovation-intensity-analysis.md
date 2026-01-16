@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pure-germanium-tetrachloride-market-innovation-intensity-hjdfe/" target="_blank">High Pure Germanium Tetrachloride Market Innovation Intensity Analysis</a></p>

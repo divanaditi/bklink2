@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-laser-calibration-equipment-workforce-bsxnc/" target="_blank">Singapore Laser Calibration Equipment Workforce Transformation</a></p>

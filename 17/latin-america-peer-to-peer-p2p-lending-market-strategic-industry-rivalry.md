@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-peer-p2p-lending-market-strategic-uxane/" target="_blank">Latin America Peer to Peer (P2P) Lending Market Strategic Industry Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medicinal-sterile-rubber-stopper-industry-40-adoption-ju2zc/" target="_blank">Medicinal Sterile Rubber Stopper Industry 4.0 Adoption Status</a></p>

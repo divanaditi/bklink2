@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-traumatic-brain-injury-monitoring-uxagf/" target="_blank">Non-invasive Traumatic Brain Injury Monitoring Equipment Industry 4.0 Adoption Benchmark</a></p>

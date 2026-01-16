@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gift-packaging-supplies-industry-40-adoption-benchmark-zsq5e/" target="_blank">Gift Packaging Supplies Industry 4.0 Adoption Benchmark</a></p>

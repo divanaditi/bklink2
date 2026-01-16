@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-language-learning-software-market-k2uxf/" target="_blank">Singapore Language Learning Software Market Direction Summary</a></p>

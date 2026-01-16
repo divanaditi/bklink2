@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/welding-consumable-material-industry-40-adoption-7afye/" target="_blank">Welding Consumable Material Industry 4.0 Adoption</a></p>

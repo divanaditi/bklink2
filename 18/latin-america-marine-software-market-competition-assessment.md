@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-marine-software-market-competition-dcqae/" target="_blank">Latin America Marine Software Market Competition Assessment</a></p>

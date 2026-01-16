@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ready-drink-professional-industry-40-adoption-oqivf/" target="_blank">Ready To Drink Professional Industry 4.0 Adoption</a></p>

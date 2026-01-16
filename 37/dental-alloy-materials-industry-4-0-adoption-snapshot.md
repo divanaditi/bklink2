@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-alloy-materials-industry-40-adoption-l4xyf/" target="_blank">Dental Alloy Materials Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-concrete-skips-industry-40-adoption-snapshot-percepta-labs-hfbjf/" target="_blank">Korea Concrete Skips Industry 4.0 Adoption Snapshot</a></p>

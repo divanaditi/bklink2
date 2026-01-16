@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-management-system-industry-40-eaasf/" target="_blank">Hospital Management System Industry 4.0 Adoption</a></p>

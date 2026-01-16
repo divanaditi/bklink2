@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-application-development-deployment-software-iqlkf/" target="_blank">Brazil Application Development and Deployment Software Market Executive Industry Perspective</a></p>

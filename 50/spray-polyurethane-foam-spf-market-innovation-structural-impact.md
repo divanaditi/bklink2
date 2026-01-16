@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-polyurethane-foam-spf-market-innovation-structural-giode/" target="_blank">Spray Polyurethane Foam (spf) Market Innovation Structural Impact</a></p>

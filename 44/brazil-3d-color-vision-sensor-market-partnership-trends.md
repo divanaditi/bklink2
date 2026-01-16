@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3d-color-vision-sensor-market-partnership-mwxtf/" target="_blank">Brazil 3d Color Vision Sensor Market Partnership Trends</a></p>

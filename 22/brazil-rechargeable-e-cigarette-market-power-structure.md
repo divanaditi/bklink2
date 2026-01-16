@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rechargeable-e-cigarette-market-power-structure-3fisf/" target="_blank">Brazil Rechargeable E-cigarette Market Power Structure</a></p>

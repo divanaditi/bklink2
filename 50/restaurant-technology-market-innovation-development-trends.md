@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/restaurant-technology-market-innovation-development-rz3xe/" target="_blank">Restaurant Technology Market Innovation Development Trends</a></p>

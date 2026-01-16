@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-timber-screws-market-innovation-strategic-qeeae/" target="_blank">Structural Timber Screws Market Innovation Strategic Assessment</a></p>

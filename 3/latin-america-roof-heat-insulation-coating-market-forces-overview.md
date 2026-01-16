@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-roof-heat-insulation-coating-market-gzhgf/" target="_blank">Latin America Roof Heat Insulation Coating Market Forces Overview</a></p>

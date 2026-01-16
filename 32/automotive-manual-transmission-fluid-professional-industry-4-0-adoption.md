@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-manual-transmission-fluid-professional-opqhf/" target="_blank">Automotive Manual Transmission Fluid Professional Industry 4.0 Adoption</a></p>

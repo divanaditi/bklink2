@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-auto-collision-repair-software-market-th60e/" target="_blank">Latin America Auto Collision Repair Software Market Strategic Competitive Environment</a></p>

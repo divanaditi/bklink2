@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-retail-bank-loyalty-program-market-size-58i1f/" target="_blank">Japan Retail Bank Loyalty Program Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

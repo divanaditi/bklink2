@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-biobased-polybutylene-succinate-bio-based-k5jje/" target="_blank">Europe Biobased Polybutylene Succinate (Bio-Based PBS) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

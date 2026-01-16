@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-alcohol-delivery-service-industry-cwesf/" target="_blank">Online Alcohol Delivery Service Industry 4.0 Adoption Status</a></p>

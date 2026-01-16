@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-power-detection-robot-future-investment-iqngf/" target="_blank">Latin America Electric Power Detection Robot Future Investment Priorities</a></p>

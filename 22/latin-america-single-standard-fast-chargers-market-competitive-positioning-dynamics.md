@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-standard-fast-chargers-market-dz3pf/" target="_blank">Latin America Single standard Fast Chargers Market Competitive Positioning Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-potato-peeler-professional-market-fkk2f/" target="_blank">Brazil Electric Potato Peeler Professional Market Green Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ingot-reflector-solar-market-innovation-investment-yjfff/" target="_blank">Ingot Reflector For Solar Market Innovation Investment Outlook</a></p>

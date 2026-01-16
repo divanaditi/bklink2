@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alloy-rim-industry-40-adoption-analysis-deepdive-market-analysis-w3jwf/" target="_blank">Alloy Rim Industry 4.0 Adoption Analysis</a></p>

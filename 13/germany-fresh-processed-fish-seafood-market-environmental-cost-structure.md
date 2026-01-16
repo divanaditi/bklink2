@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fresh-processed-fish-seafood-market-environmental-tp9he/" target="_blank">Germany Fresh & Processed Fish & Seafood Market Environmental Cost Structure</a></p>

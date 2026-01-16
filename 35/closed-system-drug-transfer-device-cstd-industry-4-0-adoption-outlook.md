@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-system-drug-transfer-device-cstd-industry-pialf/" target="_blank">Closed System Drug Transfer Device (cstd) Industry 4.0 Adoption Outlook</a></p>

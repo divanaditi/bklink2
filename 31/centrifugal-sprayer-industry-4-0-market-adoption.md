@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/centrifugal-sprayer-industry-40-market-adoption-p9yme/" target="_blank">Centrifugal Sprayer Industry 4.0 Market Adoption</a></p>

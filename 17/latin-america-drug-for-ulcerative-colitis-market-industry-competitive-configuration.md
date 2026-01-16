@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-drug-ulcerative-colitis-market-industry-9aa8e/" target="_blank">Latin America Drug for Ulcerative Colitis Market Industry Competitive Configuration</a></p>

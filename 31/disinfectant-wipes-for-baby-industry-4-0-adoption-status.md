@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disinfectant-wipes-baby-industry-40-adoption-status-pp6fe/" target="_blank">Disinfectant Wipes For Baby Industry 4.0 Adoption Status</a></p>

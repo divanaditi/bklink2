@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermostatic-bath-shower-faucet-industry-40-adoption-f7ylf/" target="_blank">Thermostatic Bath Shower Faucet Industry 4.0 Adoption Outlook</a></p>

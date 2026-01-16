@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-soy-protein-market-competitive-framework-g3h9f/" target="_blank">South Korea Soy Protein Market Competitive Framework Overview</a></p>

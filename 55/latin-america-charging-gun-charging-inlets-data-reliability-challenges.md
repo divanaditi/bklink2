@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-charging-gun-inlets-data-reliability-gdgmf/" target="_blank">Latin America Charging Gun Charging Inlets Data Reliability Challenges</a></p>

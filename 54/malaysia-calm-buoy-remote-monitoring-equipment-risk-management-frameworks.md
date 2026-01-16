@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-calm-buoy-remote-monitoring-equipment-risk-management-f2kec/" target="_blank">Malaysia Calm Buoy Remote Monitoring Equipment Risk Management Frameworks</a></p>

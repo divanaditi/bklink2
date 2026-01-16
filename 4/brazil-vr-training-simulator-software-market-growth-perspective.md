@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vr-training-simulator-software-market-growth-b49bf/" target="_blank">Brazil VR Training Simulator Software Market Growth Perspective</a></p>

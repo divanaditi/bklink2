@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-thermos-cup-industry-40-adoption-lxjif/" target="_blank">Stainless Steel For Thermos Cup Industry 4.0 Adoption</a></p>

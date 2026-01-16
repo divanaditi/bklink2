@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-blue-reading-glasses-industry-40-adoption-status-waqif/" target="_blank">Anti-blue Reading Glasses Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automated-industrial-door-market-competitive-ecosystem-ov9cf/" target="_blank">Singapore Automated Industrial Door Market Competitive Ecosystem Outlook</a></p>

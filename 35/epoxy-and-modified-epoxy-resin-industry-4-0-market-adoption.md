@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epoxy-modified-resin-industry-40-market-wc1ee/" target="_blank">Epoxy And Modified Epoxy Resin Industry 4.0 Market Adoption</a></p>

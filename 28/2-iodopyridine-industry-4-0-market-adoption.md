@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-iodopyridine-industry-40-market-adoption-iwvnf/" target="_blank">2-iodopyridine Industry 4.0 Market Adoption</a></p>

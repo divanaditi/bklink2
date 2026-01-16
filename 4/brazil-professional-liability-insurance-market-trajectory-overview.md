@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-professional-liability-insurance-market-hl1wf/" target="_blank">Brazil Professional Liability Insurance Market Trajectory Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sulfuric-acid-rubber-industry-40-adoption-2ljtf/" target="_blank">Sulfuric Acid Rubber Industry 4.0 Adoption Insights</a></p>

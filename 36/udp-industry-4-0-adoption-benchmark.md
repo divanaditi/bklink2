@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/udp-industry-40-adoption-benchmark-opentrax-market-research-s0xme/" target="_blank">Udp Industry 4.0 Adoption Benchmark</a></p>

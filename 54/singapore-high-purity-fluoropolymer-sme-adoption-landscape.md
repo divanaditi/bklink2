@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-purity-fluoropolymer-sme-adoption-dteec/" target="_blank">Singapore High Purity Fluoropolymer SME Adoption Landscape</a></p>

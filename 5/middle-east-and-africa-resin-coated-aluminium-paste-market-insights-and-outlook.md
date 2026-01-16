@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-resin-coated-aluminium-paste-market-i9hrf/" target="_blank">Middle East and Africa Resin Coated Aluminium Paste Market Insights and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-gas-vehicle-refueling-equipment-industry-40-4gfhf/" target="_blank">Natural Gas Vehicle Refueling Equipment Industry 4.0 Adoption Snapshot</a></p>

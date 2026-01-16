@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mobility-software-market-implications-overview-syssf/" target="_blank">Brazil Mobility Software Market Implications Overview</a></p>

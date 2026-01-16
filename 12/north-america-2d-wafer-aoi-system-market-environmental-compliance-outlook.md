@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-2d-wafer-aoi-system-market-environmental-compliance-nut6f/" target="_blank">North America 2d Wafer Aoi System Market Environmental Compliance Outlook</a></p>

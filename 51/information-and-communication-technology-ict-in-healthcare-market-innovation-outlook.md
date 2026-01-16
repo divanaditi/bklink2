@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/information-communication-technology-ict-healthcare-market-rataf/" target="_blank">Information And Communication Technology (ict) In Healthcare Market Innovation Outlook</a></p>

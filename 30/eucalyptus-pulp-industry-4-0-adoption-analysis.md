@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eucalyptus-pulp-industry-40-adoption-analysis-vivid-velocity-zz5rf/" target="_blank">Eucalyptus Pulp Industry 4.0 Adoption Analysis</a></p>

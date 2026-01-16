@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infection-prevention-control-equipment-industry-40-adoption-gc0xf/" target="_blank">Infection Prevention And Control Equipment Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-bio-based-pmma-market-technology-adoption-b0trf/" target="_blank">Synthetic And Bio-based Pmma Market Technology Adoption Landscape</a></p>

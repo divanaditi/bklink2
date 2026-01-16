@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kinetic-tiles-market-innovation-potential-lexiqk-lexal-global-zdfne/" target="_blank">Kinetic Tiles Market Innovation Potential</a></p>

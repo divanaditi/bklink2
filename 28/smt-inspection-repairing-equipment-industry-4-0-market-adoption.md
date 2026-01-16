@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smt-inspection-repairing-equipment-industry-1qh6f/" target="_blank">Smt Inspection & Repairing Equipment Industry 4.0 Market Adoption</a></p>

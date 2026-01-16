@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-loan-management-software-market-competitive-jibre/" target="_blank">Australia Loan Management Software Market Competitive Structure Dynamics</a></p>

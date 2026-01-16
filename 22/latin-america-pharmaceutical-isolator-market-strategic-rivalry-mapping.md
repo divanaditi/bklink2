@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-isolator-y4lmf/" target="_blank">Latin America Pharmaceutical Isolator Market Strategic Rivalry Mapping</a></p>

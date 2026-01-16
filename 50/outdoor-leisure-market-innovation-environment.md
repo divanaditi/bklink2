@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-leisure-market-innovation-environment-w9mne/" target="_blank">Outdoor Leisure Market Innovation Environment</a></p>

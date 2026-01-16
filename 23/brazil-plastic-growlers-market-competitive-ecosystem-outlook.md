@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-plastic-growlers-market-competitive-ecosystem-vhovf/" target="_blank">Brazil Plastic Growlers Market Competitive Ecosystem Outlook</a></p>

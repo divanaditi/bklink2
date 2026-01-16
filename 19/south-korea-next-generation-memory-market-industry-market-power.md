@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-next-generation-memory-market-industry-dx60f/" target="_blank">South Korea Next Generation Memory Market Industry Market Power</a></p>

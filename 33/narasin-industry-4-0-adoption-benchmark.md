@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/narasin-industry-40-adoption-benchmark-optiynh-global-3xaqf/" target="_blank">Narasin Industry 4.0 Adoption Benchmark</a></p>

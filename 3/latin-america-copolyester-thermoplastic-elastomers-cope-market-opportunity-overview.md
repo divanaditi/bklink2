@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-copolyester-thermoplastic-elastomers-hybkf/" target="_blank">Latin America Copolyester Thermoplastic Elastomers (COPE) Market Opportunity Overview</a></p>

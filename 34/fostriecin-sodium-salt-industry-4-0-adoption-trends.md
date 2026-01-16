@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fostriecin-sodium-salt-industry-40-adoption-trends-vfmie/" target="_blank">Fostriecin Sodium Salt Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-multihead-weighing-machine-industry-yfq2f/" target="_blank">High-speed Multihead Weighing Machine Industry 4.0 Adoption</a></p>

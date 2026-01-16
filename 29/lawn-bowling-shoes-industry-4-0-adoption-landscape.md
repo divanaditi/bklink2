@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lawn-bowling-shoes-industry-40-adoption-landscape-m3itf/" target="_blank">Lawn Bowling Shoes Industry 4.0 Adoption Landscape</a></p>

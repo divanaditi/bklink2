@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/centralized-ran-industry-40-market-adoption-ik8ee/" target="_blank">Centralized Ran Industry 4.0 Market Adoption</a></p>

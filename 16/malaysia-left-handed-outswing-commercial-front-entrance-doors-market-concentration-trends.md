@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-left-handed-outswing-commercial-front-entrance-cqcgf/" target="_blank">Malaysia Left-handed Outswing Commercial Front Entrance Doors Market Concentration Trends</a></p>

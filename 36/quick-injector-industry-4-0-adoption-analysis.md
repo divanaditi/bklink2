@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quick-injector-industry-40-adoption-analysis-datenerforschung-gmbh-krumf/" target="_blank">Quick Injector Industry 4.0 Adoption Analysis</a></p>

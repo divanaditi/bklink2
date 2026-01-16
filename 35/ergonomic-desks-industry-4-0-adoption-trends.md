@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ergonomic-desks-industry-40-adoption-dif5e/" target="_blank">Ergonomic Desks Industry 4.0 Adoption Trends</a></p>

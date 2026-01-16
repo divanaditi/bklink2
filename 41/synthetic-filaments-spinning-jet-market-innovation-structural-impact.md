@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-filaments-spinning-jet-market-innovation-est1f/" target="_blank">Synthetic Filaments Spinning Jet Market Innovation Structural Impact</a></p>

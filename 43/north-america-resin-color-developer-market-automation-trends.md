@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-resin-color-developer-market-aomff/" target="_blank">North America Resin Color Developer Market Automation Trends</a></p>

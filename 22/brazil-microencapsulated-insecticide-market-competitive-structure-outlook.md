@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-microencapsulated-insecticide-market-competitive-6uibf/" target="_blank">Brazil Microencapsulated Insecticide Market Competitive Structure Outlook</a></p>

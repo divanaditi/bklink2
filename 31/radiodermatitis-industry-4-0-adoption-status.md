@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiodermatitis-industry-40-adoption-status-lexexm-nexer-group-fiyve/" target="_blank">Radiodermatitis Industry 4.0 Adoption Status</a></p>

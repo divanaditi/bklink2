@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/membrane-clean-in-placecip-market-innovation-pwo4f/" target="_blank">Membrane Clean-in-place(cip) Market Innovation Adoption Barriers</a></p>

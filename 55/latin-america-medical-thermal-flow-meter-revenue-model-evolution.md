@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-thermal-flow-meter-revenue-model-de13f/" target="_blank">Latin America Medical Thermal Flow Meter Revenue Model Evolution</a></p>

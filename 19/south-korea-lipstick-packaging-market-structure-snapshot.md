@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-lipstick-packaging-market-structure-snapshot-p3aof/" target="_blank">South Korea Lipstick Packaging Market Structure Snapshot</a></p>

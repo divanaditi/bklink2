@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-plastic-paint-market-competitive-lrlhf/" target="_blank">Malaysia Plastic Paint Market Competitive Environment Assessment</a></p>

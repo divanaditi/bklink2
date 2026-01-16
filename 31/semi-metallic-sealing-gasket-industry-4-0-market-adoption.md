@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-metallic-sealing-gasket-industry-40-0izye/" target="_blank">Semi-metallic Sealing Gasket Industry 4.0 Market Adoption</a></p>

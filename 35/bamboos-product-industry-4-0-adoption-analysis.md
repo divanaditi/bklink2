@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bamboos-product-industry-40-adoption-analysis-axixj-global-reports-pwrie/" target="_blank">Bamboos Product Industry 4.0 Adoption Analysis</a></p>

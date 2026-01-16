@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-freight-brokerage-market-size-bmkzf/" target="_blank">United States Freight Brokerage Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crane-nuclear-power-plant-industry-40-adoption-axale-global-2o1sf/" target="_blank">Crane For Nuclear Power Plant Industry 4.0 Adoption</a></p>

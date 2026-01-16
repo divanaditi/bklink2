@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mesotherapy-professional-market-innovation-lj4af/" target="_blank">Mesotherapy Professional Market Innovation Adoption Outlook</a></p>

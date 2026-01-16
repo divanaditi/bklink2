@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/game-special-effects-production-service-industry-x9rgf/" target="_blank">Game Special Effects Production Service Industry 4.0 Adoption Snapshot</a></p>

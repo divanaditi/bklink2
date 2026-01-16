@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-vehicle-location-system-industry-40-adoption-qpl0f/" target="_blank">Automatic Vehicle Location System Industry 4.0 Adoption Benchmark</a></p>

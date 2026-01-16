@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-quality-profilers-industry-40-adoption-outlook-hn7vf/" target="_blank">Water Quality Profilers Industry 4.0 Adoption Outlook</a></p>

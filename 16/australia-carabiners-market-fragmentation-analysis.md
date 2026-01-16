@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-carabiners-market-fragmentation-analysis-xz61f/" target="_blank">Australia Carabiners Market Fragmentation Analysis</a></p>

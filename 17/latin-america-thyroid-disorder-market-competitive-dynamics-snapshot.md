@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thyroid-disorder-market-competitive-k64ne/" target="_blank">Latin America Thyroid Disorder Market Competitive Dynamics Snapshot</a></p>

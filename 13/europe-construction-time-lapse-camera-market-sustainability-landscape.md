@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-construction-time-lapse-camera-market-sustainability-hqjue/" target="_blank">Europe Construction Time Lapse Camera Market Sustainability Landscape</a></p>

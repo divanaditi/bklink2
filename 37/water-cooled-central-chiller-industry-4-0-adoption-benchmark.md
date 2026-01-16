@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-cooled-central-chiller-industry-40-adoption-7qrnf/" target="_blank">Water Cooled Central Chiller Industry 4.0 Adoption Benchmark</a></p>

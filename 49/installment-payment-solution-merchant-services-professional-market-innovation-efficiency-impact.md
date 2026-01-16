@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/installment-payment-solution-merchant-services-eghaf/" target="_blank">Installment Payment Solution (merchant Services) Professional Market Innovation Efficiency Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vre-mrsa-antibiotic-market-ai-industry-transformation-bimef/" target="_blank">Singapore VRE and MRSA Antibiotic Market AI Industry Transformation</a></p>

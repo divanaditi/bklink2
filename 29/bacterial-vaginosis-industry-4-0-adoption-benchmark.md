@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bacterial-vaginosis-industry-40-adoption-benchmark-t2dwf/" target="_blank">Bacterial Vaginosis Industry 4.0 Adoption Benchmark</a></p>

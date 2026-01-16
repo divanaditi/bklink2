@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-investment-casting-market-vision-outlook-ml0jf/" target="_blank">Singapore Investment Casting Market Vision and Outlook</a></p>

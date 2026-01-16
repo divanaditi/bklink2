@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-pet-blow-moulder-industry-40-adoption-status-dksbf/" target="_blank">Korea Pet Blow Moulder Industry 4.0 Adoption Status</a></p>

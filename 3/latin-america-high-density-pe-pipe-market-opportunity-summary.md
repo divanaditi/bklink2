@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-density-pe-pipe-market-opportunity-oymjf/" target="_blank">Latin America High-density PE Pipe Market Opportunity Summary</a></p>

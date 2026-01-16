@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-evolution-anodes-industry-40-adoption-nwrqf/" target="_blank">Hydrogen Evolution Anodes Industry 4.0 Adoption</a></p>

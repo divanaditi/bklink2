@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endoscopic-valve-industry-40-adoption-landscape-fdasf/" target="_blank">Endoscopic Valve Industry 4.0 Adoption Landscape</a></p>

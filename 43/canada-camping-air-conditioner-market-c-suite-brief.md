@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-camping-air-conditioner-market-c-suite-brief-quantynr-global-ysudf/" target="_blank">Canada Camping Air Conditioner Market C-Suite Brief</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pigment-gold-foil-paper-industry-40-adoption-landscape-ggklf/" target="_blank">Pigment Gold Foil Paper Industry 4.0 Adoption Landscape</a></p>

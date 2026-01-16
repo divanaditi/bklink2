@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zearalenone-cas-17924-92-4-industry-40-adoption-qw6zf/" target="_blank">Zearalenone Cas 17924-92-4 Industry 4.0 Adoption Benchmark</a></p>

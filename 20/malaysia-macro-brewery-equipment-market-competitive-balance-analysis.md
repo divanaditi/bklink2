@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-macro-brewery-equipment-market-competitive-x328f/" target="_blank">Malaysia Macro Brewery Equipment Market Competitive Balance Analysis</a></p>

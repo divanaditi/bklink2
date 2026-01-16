@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bookstore-software-market-readiness-outlook-n1s4f/" target="_blank">Brazil Bookstore Software Market Readiness and Outlook</a></p>

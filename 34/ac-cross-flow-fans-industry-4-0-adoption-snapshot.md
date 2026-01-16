@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-cross-flow-fans-industry-40-adoption-snapshot-rhvme/" target="_blank">Ac Cross Flow Fans Industry 4.0 Adoption Snapshot</a></p>

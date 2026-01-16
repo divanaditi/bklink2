@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-industrial-cooker-industry-40-adoption-status-9jsef/" target="_blank">Steam Industrial Cooker Industry 4.0 Adoption Status</a></p>

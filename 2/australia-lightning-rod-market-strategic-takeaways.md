@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lightning-rod-market-strategic-takeaways-quantush-group-knhaf/" target="_blank">Australia Lightning Rod Market Strategic Takeaways</a></p>

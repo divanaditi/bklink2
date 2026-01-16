@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-supply-industrial-industry-40-adoption-linkedin-leverage-lab-fuiff/" target="_blank">Power Supply For Industrial Industry 4.0 Adoption</a></p>

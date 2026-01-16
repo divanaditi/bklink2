@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-environmentally-friendly-automotive-wiring-szmyf/" target="_blank">Brazil Environmentally Friendly Automotive Wiring Harness Polyester Cloth Tape Industry Value Chain</a></p>

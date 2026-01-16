@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toothpaste-pills-industry-40-adoption-landscape-nexyns-holdings-8es8f/" target="_blank">Toothpaste Pills Industry 4.0 Adoption Landscape</a></p>

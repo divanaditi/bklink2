@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-point-of-sale-pos-systems-market-competitive-w7oyf/" target="_blank">South Korea Point-of-sale (PoS) Systems Market Competitive Maturity Outlook</a></p>

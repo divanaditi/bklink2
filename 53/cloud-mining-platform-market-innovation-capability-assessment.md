@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-mining-platform-market-innovation-capability-assessment-chtae/" target="_blank">Cloud Mining Platform Market Innovation Capability Assessment</a></p>

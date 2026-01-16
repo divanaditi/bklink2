@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/textiles-home-decor-market-size-2026-roi-demand-brands-2033-4hw8f/" target="_blank">Textiles Home Decor Market Market Size 2026 | ROI, Demand & Brands 2033</a></p>

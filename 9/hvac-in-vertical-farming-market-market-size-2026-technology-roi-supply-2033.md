@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hvac-vertical-farming-market-size-2026-technology-qbime/" target="_blank">HVAC in Vertical Farming Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

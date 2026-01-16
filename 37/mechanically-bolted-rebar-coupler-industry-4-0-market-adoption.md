@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanically-bolted-rebar-coupler-industry-crofc/" target="_blank">Mechanically Bolted Rebar Coupler Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-protein-characterization-identification-ba8if/" target="_blank">Latin America Protein Characterization and Identification Market Structure Snapshot</a></p>

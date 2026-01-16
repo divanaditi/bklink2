@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multistage-thermoelectric-coolers-industry-rzisf/" target="_blank">Multistage Thermoelectric Coolers Industry 4.0 Adoption Insights</a></p>

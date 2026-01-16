@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bead-roller-industry-40-adoption-landscape-zmehf/" target="_blank">Bead Roller Industry 4.0 Adoption Landscape</a></p>

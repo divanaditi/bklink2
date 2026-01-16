@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/holographic-plate-industry-40-adoption-outlook-kbfsf/" target="_blank">Holographic Plate Industry 4.0 Adoption Outlook</a></p>

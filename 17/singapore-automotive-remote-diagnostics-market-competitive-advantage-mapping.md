@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-remote-diagnostics-market-cimyf/" target="_blank">Singapore Automotive Remote Diagnostics Market Competitive Advantage Mapping</a></p>

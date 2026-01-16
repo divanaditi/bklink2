@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-recovery-rectifiers-market-innovation-competitive-tvcif/" target="_blank">Fast Recovery Rectifiers Market Innovation Competitive Impact</a></p>

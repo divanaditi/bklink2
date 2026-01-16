@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-rf-generators-industry-40-adoption-lexusi-group-pzp3f/" target="_blank">Radio Frequency (rf) Generators Industry 4.0 Adoption</a></p>

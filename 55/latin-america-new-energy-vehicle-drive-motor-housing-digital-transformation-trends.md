@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-new-energy-vehicle-drive-motor-f4r4f/" target="_blank">Latin America New Energy Vehicle Drive Motor Housing Digital Transformation Trends</a></p>

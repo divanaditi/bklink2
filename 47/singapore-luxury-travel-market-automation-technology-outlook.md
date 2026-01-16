@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-luxury-travel-market-automation-b5wde/" target="_blank">Singapore Luxury Travel Market Automation Technology Outlook</a></p>

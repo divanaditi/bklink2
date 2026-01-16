@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xuanmai-ganjie-granules-industry-40-adoption-insights-rrz6f/" target="_blank">Xuanmai Ganjie Granules Industry 4.0 Adoption Insights</a></p>

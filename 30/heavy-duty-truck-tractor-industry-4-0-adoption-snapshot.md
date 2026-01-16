@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-truck-tractor-industry-40-adoption-snapshot-slwve/" target="_blank">Heavy Duty Truck & Tractor Industry 4.0 Adoption Snapshot</a></p>

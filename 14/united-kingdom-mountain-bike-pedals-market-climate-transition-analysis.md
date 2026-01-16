@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-mountain-bike-pedals-market-climate-gpxve/" target="_blank">United Kingdom Mountain Bike Pedals Market Climate Transition Analysis</a></p>

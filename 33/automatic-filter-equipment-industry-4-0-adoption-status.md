@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-filter-equipment-industry-40-adoption-status-4c8ef/" target="_blank">Automatic Filter Equipment Industry 4.0 Adoption Status</a></p>

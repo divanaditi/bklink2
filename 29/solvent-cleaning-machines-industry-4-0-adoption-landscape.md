@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solvent-cleaning-machines-industry-40-adoption-landscape-trevalytix-aufqf/" target="_blank">Solvent Cleaning Machines Industry 4.0 Adoption Landscape</a></p>

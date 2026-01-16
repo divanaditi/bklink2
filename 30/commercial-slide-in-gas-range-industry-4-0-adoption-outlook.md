@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-slide-in-gas-range-industry-40-adoption-p6zoe/" target="_blank">Commercial Slide-in Gas Range Industry 4.0 Adoption Outlook</a></p>

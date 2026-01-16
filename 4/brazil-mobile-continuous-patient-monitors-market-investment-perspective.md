@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mobile-continuous-patient-monitors-market-fkvff/" target="_blank">Brazil Mobile Continuous Patient Monitors Market Investment Perspective</a></p>

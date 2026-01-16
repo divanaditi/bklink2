@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-arginine-alpha-ketoglutarate-cas-16856-18-1-xn0tf/" target="_blank">L-arginine Alpha-ketoglutarate Cas 16856-18-1 Industry 4.0 Adoption Snapshot</a></p>

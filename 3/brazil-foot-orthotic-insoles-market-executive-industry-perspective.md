@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-foot-orthotic-insoles-market-executive-948uf/" target="_blank">Brazil Foot Orthotic Insoles Market Executive Industry Perspective</a></p>

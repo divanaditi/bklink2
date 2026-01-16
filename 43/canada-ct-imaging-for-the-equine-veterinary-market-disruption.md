@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-ct-imaging-equine-veterinary-market-disruption-ni4df/" target="_blank">Canada Ct Imaging For The Equine Veterinary Market Disruption</a></p>

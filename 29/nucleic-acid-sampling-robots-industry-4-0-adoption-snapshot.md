@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nucleic-acid-sampling-robots-industry-40-adoption-snapshot-zz5ff/" target="_blank">Nucleic Acid Sampling Robots Industry 4.0 Adoption Snapshot</a></p>

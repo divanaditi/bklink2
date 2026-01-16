@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tuna-oil-industry-40-adoption-snapshot-elite-innovations-trend-gb4pf/" target="_blank">Tuna Oil Industry 4.0 Adoption Snapshot</a></p>

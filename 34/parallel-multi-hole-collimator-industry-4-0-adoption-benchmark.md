@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parallel-multi-hole-collimator-industry-40-adoption-7e7ve/" target="_blank">Parallel Multi-hole Collimator Industry 4.0 Adoption Benchmark</a></p>

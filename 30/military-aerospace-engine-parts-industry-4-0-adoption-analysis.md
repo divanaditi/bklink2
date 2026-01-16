@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-aerospace-engine-parts-industry-40-adoption-9cf7f/" target="_blank">Military Aerospace Engine Parts Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/milk-meter-industry-40-adoption-benchmark-ggucf/" target="_blank">Milk Meter Industry 4.0 Adoption Benchmark</a></p>

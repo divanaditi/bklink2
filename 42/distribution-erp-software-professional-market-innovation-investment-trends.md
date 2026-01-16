@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distribution-erp-software-professional-market-innovation-t64xf/" target="_blank">Distribution Erp Software Professional Market Innovation Investment Trends</a></p>

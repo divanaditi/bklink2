@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-surround-view-systems-industry-40-market-n4pjf/" target="_blank">Automotive Surround-view Systems Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-electronic-scale-industry-40-adoption-insights-cwzme/" target="_blank">Food Electronic Scale Industry 4.0 Adoption Insights</a></p>

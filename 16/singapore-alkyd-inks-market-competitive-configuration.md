@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-alkyd-inks-market-competitive-configuration-5oytf/" target="_blank">Singapore Alkyd Inks Market Competitive Configuration</a></p>

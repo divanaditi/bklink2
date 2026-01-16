@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-location-system-rtls-healthcare-market-uxque/" target="_blank">Real-time Location System (rtls) In Healthcare Market Innovation Roadmap Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ship-panel-pc-industry-40-adoption-landscape-stellar-systems-trends-ko85f/" target="_blank">Ship Panel Pc Industry 4.0 Adoption Landscape</a></p>

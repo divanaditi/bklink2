@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-premium-floating-dock-system-risk-management-epepf/" target="_blank">Latin America Premium Floating Dock System Risk Management Frameworks</a></p>

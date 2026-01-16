@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hexafluoroisopropanol-hfip-market-industry-ye10f/" target="_blank">Brazil Hexafluoroisopropanol (HFIP) Market Industry Competition Mapping</a></p>

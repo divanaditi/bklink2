@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hgh-biosimilars-market-snapshot-highlights-ljruf/" target="_blank">Brazil HGH Biosimilars Market Snapshot and Highlights</a></p>

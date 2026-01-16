@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-wearable-adhesives-stakeholder-perspectives-datasage-market-u80pe/" target="_blank">Italy Wearable Adhesives Stakeholder Perspectives</a></p>

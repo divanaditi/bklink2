@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-synthetic-dimethyl-ether-dme-industry-40-egkyf/" target="_blank">Bio-based And Synthetic Dimethyl Ether (dme) Industry 4.0 Adoption Benchmark</a></p>

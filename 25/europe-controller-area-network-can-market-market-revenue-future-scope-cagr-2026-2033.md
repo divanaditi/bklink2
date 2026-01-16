@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-controller-area-network-can-market-revenue-jn4of/" target="_blank">Europe Controller Area Network (CAN) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-detergent-thickener-industry-40-adoption-bexhf/" target="_blank">Liquid Detergent Thickener Industry 4.0 Adoption Analysis</a></p>

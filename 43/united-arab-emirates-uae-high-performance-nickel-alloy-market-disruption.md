@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-high-performance-nickel-alloy-market-snqpf/" target="_blank">United Arab Emirates (UAE) High Performance Nickel Alloy Market Disruption</a></p>

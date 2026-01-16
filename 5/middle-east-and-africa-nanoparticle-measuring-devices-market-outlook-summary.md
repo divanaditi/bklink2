@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nanoparticle-measuring-ilu5f/" target="_blank">Middle East and Africa Nanoparticle Measuring Devices Market Outlook Summary</a></p>

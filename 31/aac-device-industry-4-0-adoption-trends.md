@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aac-device-industry-40-adoption-trends-lexexh-holdings-t1kve/" target="_blank">Aac Device Industry 4.0 Adoption Trends</a></p>

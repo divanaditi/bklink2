@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-bulk-carrier-cargo-ships-market-power-cz8ff/" target="_blank">Australia Bulk Carrier Cargo Ships Market Power Structure</a></p>

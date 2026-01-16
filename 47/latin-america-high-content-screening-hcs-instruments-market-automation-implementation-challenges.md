@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-content-screeninghcs-instruments-market-ql4re/" target="_blank">Latin America High Content Screening(HCS) Instruments Market Automation Implementation Challenges</a></p>

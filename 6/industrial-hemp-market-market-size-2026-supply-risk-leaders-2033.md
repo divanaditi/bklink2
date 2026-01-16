@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-hemp-market-size-2026-supply-risk-leaders-809sf/" target="_blank">Industrial Hemp Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

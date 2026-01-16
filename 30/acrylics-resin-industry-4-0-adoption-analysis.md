@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylics-resin-industry-40-adoption-analysis-megnf/" target="_blank">Acrylics Resin Industry 4.0 Adoption Analysis</a></p>

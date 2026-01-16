@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-residential-ic-card-6oacf/" target="_blank">Middle East and Africa Residential IC Card Electricity Smart Meter Market Forces and Outlook</a></p>

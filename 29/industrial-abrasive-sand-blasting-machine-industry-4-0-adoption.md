@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-abrasive-sand-blasting-machine-industry-fztdf/" target="_blank">Industrial Abrasive Sand Blasting Machine Industry 4.0 Adoption</a></p>

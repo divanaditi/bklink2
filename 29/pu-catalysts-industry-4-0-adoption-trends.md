@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pu-catalysts-industry-40-adoption-trends-quantyns-viroal-analytics-uok9f/" target="_blank">Pu Catalysts Industry 4.0 Adoption Trends</a></p>

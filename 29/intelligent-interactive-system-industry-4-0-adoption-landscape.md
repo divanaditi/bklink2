@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-interactive-system-industry-40-adoption-landscape-cxkvf/" target="_blank">Intelligent Interactive System Industry 4.0 Adoption Landscape</a></p>

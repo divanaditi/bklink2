@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-data-governance-platform-market-climate-impact-dynamics-rkrvf/" target="_blank">Canada Data Governance Platform Market Climate Impact Dynamics</a></p>

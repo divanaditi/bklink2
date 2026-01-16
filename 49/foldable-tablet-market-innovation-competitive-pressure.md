@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foldable-tablet-market-innovation-competitive-bp1rf/" target="_blank">Foldable Tablet Market Innovation Competitive Pressure</a></p>

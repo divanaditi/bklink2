@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bank-full-line-support-service-industry-40-adoption-4zumf/" target="_blank">Bank Full Line Support Service Industry 4.0 Adoption Snapshot</a></p>

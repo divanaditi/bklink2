@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-modified-special-engineering-plastic-crbge/" target="_blank">High Performance Modified Special Engineering Plastic Industry 4.0 Adoption Landscape</a></p>

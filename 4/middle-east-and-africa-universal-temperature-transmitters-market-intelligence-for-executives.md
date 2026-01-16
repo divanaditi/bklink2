@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-universal-temperature-gqvif/" target="_blank">Middle East and Africa Universal Temperature Transmitters Market Intelligence for Executives</a></p>

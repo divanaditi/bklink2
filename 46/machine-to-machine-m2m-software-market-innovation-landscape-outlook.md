@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/machine-to-machinem2m-software-market-innovation-landscape-as2df/" target="_blank">Machine-to-machine(m2m) Software Market Innovation Landscape Outlook</a></p>

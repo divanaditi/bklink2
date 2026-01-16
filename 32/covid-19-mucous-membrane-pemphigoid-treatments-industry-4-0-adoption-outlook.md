@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-mucous-membrane-pemphigoid-treatments-qk4uf/" target="_blank">Covid-19 Mucous Membrane Pemphigoid Treatments Industry 4.0 Adoption Outlook</a></p>

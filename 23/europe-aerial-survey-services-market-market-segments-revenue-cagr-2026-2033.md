@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aerial-survey-services-market-segments-revenue-ze84f/" target="_blank">Europe Aerial Survey Services Market Market Segments, Revenue & CAGR 2026-2033</a></p>

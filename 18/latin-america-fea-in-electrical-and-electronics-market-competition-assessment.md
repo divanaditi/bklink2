@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fea-electrical-electronics-market-ox2de/" target="_blank">Latin America FEA in Electrical and Electronics Market Competition Assessment</a></p>

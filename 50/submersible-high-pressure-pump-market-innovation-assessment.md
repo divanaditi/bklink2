@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/submersible-high-pressure-pump-market-innovation-assessment-dfqle/" target="_blank">Submersible High-pressure Pump Market Innovation Assessment</a></p>

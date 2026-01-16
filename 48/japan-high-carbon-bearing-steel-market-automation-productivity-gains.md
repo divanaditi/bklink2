@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-high-carbon-bearing-steel-market-automation-productivity-6za0e/" target="_blank">Japan High Carbon Bearing Steel Market Automation Productivity Gains</a></p>

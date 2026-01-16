@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crusher-mining-market-environmental-cost-optimization-nclre/" target="_blank">Europe Crusher (mining) Market Environmental Cost Optimization</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/regulated-output-fixed-input-converter-industry-forrf/" target="_blank">Regulated Output Fixed Input Converter Industry 4.0 Adoption</a></p>

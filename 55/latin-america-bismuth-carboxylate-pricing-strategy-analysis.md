@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bismuth-carboxylate-pricing-strategy-analysis-qx6qf/" target="_blank">Latin America Bismuth Carboxylate Pricing Strategy Analysis</a></p>

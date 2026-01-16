@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensors-mobile-robots-agvamr-industry-40-adoption-insights-m1unf/" target="_blank">Sensors For Mobile Robots (agv&amr) Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vascular-access-market-ai-iojzf/" target="_blank">Singapore Vascular Access Market AI & Automation Market Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-small-modular-reactors-smrs-market-industry-3hqff/" target="_blank">South Korea Small Modular Reactors (SMRs) Market Industry Competition Overview</a></p>

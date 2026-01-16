@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vehicle-mounted-humidity-sensors-ktrdf/" target="_blank">South Korea Vehicle-Mounted Humidity Sensors Market Industry Competition Snapshot</a></p>

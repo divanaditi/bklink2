@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-contacting-simulation-industry-40-adoption-landscape-k0t6f/" target="_blank">Blood Contacting Simulation Industry 4.0 Adoption Landscape</a></p>

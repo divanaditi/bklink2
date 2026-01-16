@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rackmount-kvm-switch-industry-40-adoption-benchmark-no6df/" target="_blank">Rackmount Kvm Switch Industry 4.0 Adoption Benchmark</a></p>

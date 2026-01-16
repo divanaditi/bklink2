@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-casual-restaurants-market-size-2026-vibke/" target="_blank">Fast Casual Restaurants Market Market Size 2026 | ROI, Tech & Demand 2033</a></p>

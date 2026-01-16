@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-linear-accelerator-market-size-2026-brands-hnymf/" target="_blank">Industrial Linear Accelerator Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shared-coffee-machine-industry-40-adoption-benchmark-mjtvf/" target="_blank">Shared Coffee Machine Industry 4.0 Adoption Benchmark</a></p>

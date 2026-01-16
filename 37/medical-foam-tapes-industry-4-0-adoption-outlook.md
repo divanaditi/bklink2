@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-foam-tapes-industry-40-adoption-outlook-esg-market-impact-tuwec/" target="_blank">Medical Foam Tapes Industry 4.0 Adoption Outlook</a></p>

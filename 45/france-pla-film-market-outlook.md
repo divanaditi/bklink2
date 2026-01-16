@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pla-film-market-outlook-future-marketing-insight-5ksrf/" target="_blank">France Pla Film Market Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-biochanin-cas-491-80-5-market-green-hz6oe/" target="_blank">Mexico Biochanin A (cas 491 80 5) Market Green Value Chain Trends</a></p>

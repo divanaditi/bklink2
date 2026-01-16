@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/litigation-finance-professional-market-innovation-su2xe/" target="_blank">Litigation Finance Professional Market Innovation Productivity Impact</a></p>

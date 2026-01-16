@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-core-raised-access-flooring-industry-40-adoption-outlook-rnhpf/" target="_blank">Wood Core Raised Access Flooring Industry 4.0 Adoption Outlook</a></p>

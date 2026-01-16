@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chlorthal-cas-2136-79-0-industry-40-adoption-outlook-w6srf/" target="_blank">Chlorthal Cas 2136-79-0 Industry 4.0 Adoption Outlook</a></p>

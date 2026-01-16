@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-polyurethane-enamelled-wire-market-innovation-1wezf/" target="_blank">Korea Polyurethane Enamelled Wire Market Innovation Risk Landscape</a></p>

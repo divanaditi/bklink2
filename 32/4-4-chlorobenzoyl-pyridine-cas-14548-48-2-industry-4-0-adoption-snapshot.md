@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-4-chlorobenzoylpyridine-cas-14548-48-2-industry-6azvf/" target="_blank">4-(4-chlorobenzoyl)pyridine Cas 14548-48-2 Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-tools-market-innovation-value-rvxyf/" target="_blank">Construction Tools Market Innovation Value Creation</a></p>

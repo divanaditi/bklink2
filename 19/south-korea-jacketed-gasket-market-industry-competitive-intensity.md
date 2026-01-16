@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-jacketed-gasket-market-industry-competitive-16f4f/" target="_blank">South Korea Jacketed Gasket Market Industry Competitive Intensity</a></p>

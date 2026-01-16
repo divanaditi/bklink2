@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cosmetic-grade-ascorbyl-tetraisopalmitate-quality-0ihbf/" target="_blank">Brazil Cosmetic Grade Ascorbyl Tetraisopalmitate Quality Assurance Practices</a></p>

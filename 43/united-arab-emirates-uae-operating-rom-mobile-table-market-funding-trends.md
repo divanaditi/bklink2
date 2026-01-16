@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-operating-rom-mobile-table-market-funding-iu0jf/" target="_blank">United Arab Emirates (UAE) Operating Rom Mobile Table Market Funding Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chloro-1112-tetrafluoroethane-cas-2837-89-0-kuewf/" target="_blank">2-chloro-1,1,1,2-tetrafluoroethane Cas 2837-89-0 Industry 4.0 Adoption</a></p>

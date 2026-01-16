@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cooled-infrared-body-temperature-detector-s5ftc/" target="_blank">Singapore Cooled Infrared Body Temperature Detector Service Expansion Opportunities</a></p>

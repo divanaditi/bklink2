@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ammonia-solution-industry-40-adoption-benchmark-metricspro-zymae/" target="_blank">Ammonia Solution Industry 4.0 Adoption Benchmark</a></p>

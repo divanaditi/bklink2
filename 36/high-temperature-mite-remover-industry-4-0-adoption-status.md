@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-mite-remover-industry-40-adoption-xvorf/" target="_blank">High-temperature Mite Remover Industry 4.0 Adoption Status</a></p>

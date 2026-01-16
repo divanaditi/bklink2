@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-infrared-adapter-market-esg-impact-dynamics-metricspro-4y7ve/" target="_blank">France Infrared Adapter Market ESG Impact Dynamics</a></p>

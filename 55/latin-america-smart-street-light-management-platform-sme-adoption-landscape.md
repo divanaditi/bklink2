@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-street-light-management-platform-ilqrf/" target="_blank">Latin America Smart Street Light Management Platform SME Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disk-backup-restore-services-industry-40-adoption-snapshot-7hl3e/" target="_blank">Disk Backup And Restore Services Industry 4.0 Adoption Snapshot</a></p>

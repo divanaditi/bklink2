@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/function-generator-market-innovation-assessment-idgvf/" target="_blank">Function Generator Market Innovation Assessment</a></p>

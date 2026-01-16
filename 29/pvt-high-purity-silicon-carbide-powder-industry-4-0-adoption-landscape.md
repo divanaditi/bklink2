@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvt-high-purity-silicon-carbide-powder-industry-pbcif/" target="_blank">Pvt High-purity Silicon Carbide Powder Industry 4.0 Adoption Landscape</a></p>

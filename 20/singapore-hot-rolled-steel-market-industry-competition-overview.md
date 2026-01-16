@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hot-rolled-steel-market-industry-competition-aavoe/" target="_blank">Singapore Hot Rolled Steel Market Industry Competition Overview</a></p>

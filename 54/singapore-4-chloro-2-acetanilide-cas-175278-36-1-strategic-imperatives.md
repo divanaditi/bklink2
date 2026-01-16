@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-4-chloro-2-acetanilide-cas-175278-36-1-strategic-4j22c/" target="_blank">Singapore 4'-chloro-2'- Acetanilide Cas 175278-36-1 Strategic Imperatives</a></p>

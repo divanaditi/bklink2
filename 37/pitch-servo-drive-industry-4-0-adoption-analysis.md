@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pitch-servo-drive-industry-40-adoption-analysis-tthcf/" target="_blank">Pitch Servo Drive Industry 4.0 Adoption Analysis</a></p>

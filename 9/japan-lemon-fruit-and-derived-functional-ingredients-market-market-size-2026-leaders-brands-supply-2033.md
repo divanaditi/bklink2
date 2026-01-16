@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-lemon-fruit-derived-functional-ingredients-sbpsf/" target="_blank">Japan Lemon Fruit and Derived Functional Ingredients Market Market Size 2026 | Leaders, Brands & Supply 2033</a></p>

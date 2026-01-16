@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-zrc-sic-composite-market-zrysf/" target="_blank">Middle East and Africa ZrC-SiC Composite Market Growth Summary</a></p>

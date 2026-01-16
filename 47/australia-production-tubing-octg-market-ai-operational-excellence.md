@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-production-tubing-octg-market-ai-operational-cwy3e/" target="_blank">Australia Production Tubing (OCTG) Market AI Operational Excellence</a></p>

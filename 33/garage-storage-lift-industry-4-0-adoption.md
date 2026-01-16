@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garage-storage-lift-industry-40-adoption-axerv-viroent-network-vnjpf/" target="_blank">Garage Storage Lift Industry 4.0 Adoption</a></p>

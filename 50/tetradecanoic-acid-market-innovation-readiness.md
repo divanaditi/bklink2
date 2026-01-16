@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tetradecanoic-acid-market-innovation-readiness-lexert-partners-zxrye/" target="_blank">Tetradecanoic Acid Market Innovation Readiness</a></p>

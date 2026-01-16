@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-rear-parcel-shelf-industry-40-adoption-ru17f/" target="_blank">Automotive Rear Parcel Shelf Industry 4.0 Adoption Status</a></p>

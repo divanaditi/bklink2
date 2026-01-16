@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiant-cooker-market-innovation-industry-evolution-brqpe/" target="_blank">Radiant-cooker Market Innovation Industry Evolution</a></p>

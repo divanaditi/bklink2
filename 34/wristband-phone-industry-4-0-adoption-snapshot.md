@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wristband-phone-industry-40-adoption-snapshot-insightzenith-odijf/" target="_blank">Wristband Phone Industry 4.0 Adoption Snapshot</a></p>

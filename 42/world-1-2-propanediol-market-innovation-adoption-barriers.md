@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-1-2-propanediol-market-innovation-adoption-929lf/" target="_blank">World 1 2-propanediol Market Innovation Adoption Barriers</a></p>

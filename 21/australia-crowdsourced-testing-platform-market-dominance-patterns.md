@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-crowdsourced-testing-platform-market-dominance-mg9ve/" target="_blank">Australia Crowdsourced Testing Platform Market Dominance Patterns</a></p>

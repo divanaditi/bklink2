@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mlc-nand-memory-industry-40-adoption-benchmark-yuwwf/" target="_blank">Mlc Nand Memory Industry 4.0 Adoption Benchmark</a></p>

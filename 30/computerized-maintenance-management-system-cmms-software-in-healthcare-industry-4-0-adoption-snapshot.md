@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computerized-maintenance-management-system-tpokf/" target="_blank">Computerized Maintenance Management System (cmms) Software In Healthcare Industry 4.0 Adoption Snapshot</a></p>

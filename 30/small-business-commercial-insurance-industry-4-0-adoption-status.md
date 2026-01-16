@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-business-commercial-insurance-industry-40-adoption-xyzvf/" target="_blank">Small Business Commercial Insurance Industry 4.0 Adoption Status</a></p>

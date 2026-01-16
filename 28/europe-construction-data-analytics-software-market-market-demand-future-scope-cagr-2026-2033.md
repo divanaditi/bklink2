@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-construction-data-analytics-software-market-4apuf/" target="_blank">Europe Construction Data Analytics Software Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-surveillance-security-casino-management-jsvzf/" target="_blank">Video Surveillance & Video Security In Casino Management Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microgrid-service-industry-40-adoption-snapshot-dive-intelligence-9k6vf/" target="_blank">Microgrid As A Service Industry 4.0 Adoption Snapshot</a></p>

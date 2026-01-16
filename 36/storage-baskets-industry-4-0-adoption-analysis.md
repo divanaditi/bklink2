@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/storage-baskets-industry-40-adoption-analysis-mqbhe/" target="_blank">Storage Baskets Industry 4.0 Adoption Analysis</a></p>

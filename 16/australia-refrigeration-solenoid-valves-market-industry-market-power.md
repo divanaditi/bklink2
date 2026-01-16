@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-refrigeration-solenoid-valves-market-h4cqf/" target="_blank">Australia Refrigeration Solenoid Valves Market Industry Market Power</a></p>

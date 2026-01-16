@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-global-gan-substrate-wafer-market-segments-revenue-cy8of/" target="_blank">Europe Global Gan Substrate and Gan Wafer Market Market Segments, Revenue & CAGR 2026-2033</a></p>

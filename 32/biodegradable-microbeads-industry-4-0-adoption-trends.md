@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-microbeads-industry-40-adoption-trends-consumercanvas-r1rsf/" target="_blank">Biodegradable Microbeads Industry 4.0 Adoption Trends</a></p>

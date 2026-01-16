@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-coatings-industry-40-adoption-xnlje/" target="_blank">Polyethylene Coatings Industry 4.0 Adoption Status</a></p>

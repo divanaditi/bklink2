@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-breast-ultrasound-systems-industry-e6nee/" target="_blank">Automated Breast Ultrasound Systems Industry 4.0 Adoption Benchmark</a></p>

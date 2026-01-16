@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-robotic-process-automation-rpa-financial-services-p89je/" target="_blank">Singapore Robotic Process Automation RPA in Financial Services Market Automation Implementation Challenges</a></p>

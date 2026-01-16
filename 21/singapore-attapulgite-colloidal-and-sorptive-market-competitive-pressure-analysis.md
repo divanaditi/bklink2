@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-attapulgite-colloidal-sorptive-market-competitive-9lvve/" target="_blank">Singapore Attapulgite Colloidal and Sorptive Market Competitive Pressure Analysis</a></p>

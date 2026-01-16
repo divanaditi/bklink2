@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enamel-plate-curtain-wall-industry-40-adoption-status-pappf/" target="_blank">Enamel Plate Curtain Wall Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-payroll-hr-solutions-services-market-outlook-h7ntf/" target="_blank">Singapore Payroll & HR Solutions and Services Market Outlook and Key Insights</a></p>

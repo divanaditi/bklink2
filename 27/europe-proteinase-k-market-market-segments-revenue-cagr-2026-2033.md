@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-proteinase-k-market-segments-revenue-bdp8f/" target="_blank">Europe Proteinase K Market Market Segments, Revenue & CAGR 2026-2033</a></p>

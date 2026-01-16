@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-k-12-educational-technology-market-qikzf/" target="_blank">Brazil K-12 Educational Technology Market Outlook Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-gyroscope-industry-40-adoption-lexexy-zentex-group-vcq1e/" target="_blank">Laser Gyroscope Industry 4.0 Adoption</a></p>

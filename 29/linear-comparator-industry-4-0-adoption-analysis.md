@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-comparator-industry-40-adoption-analysis-lexora-analytics-uy9rf/" target="_blank">Linear Comparator Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-medical-film-printers-market-automation-scalability-6dxof/" target="_blank">Japan Medical Film Printers Market Automation Scalability Trends</a></p>

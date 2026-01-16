@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcie-capture-cards-industry-40-adoption-trends-nexa-pulse-media-xk81e/" target="_blank">Pcie Capture Cards Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hbn-market-innovation-pipeline-digitalpulse-market-study-ouddf/" target="_blank">Europe Hbn Market Innovation Pipeline</a></p>

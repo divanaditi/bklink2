@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dns-security-service-industry-40-adoption-webwizards-solutions-j7cef/" target="_blank">Dns Security Service Industry 4.0 Adoption</a></p>

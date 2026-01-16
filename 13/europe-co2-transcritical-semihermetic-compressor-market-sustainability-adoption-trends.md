@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-co2-transcritical-semihermetic-compressor-market-fi9ze/" target="_blank">Europe Co2 Transcritical Semihermetic Compressor Market Sustainability Adoption Trends</a></p>

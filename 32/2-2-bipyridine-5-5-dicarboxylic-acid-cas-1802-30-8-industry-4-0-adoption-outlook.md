@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/22-bipyridine-55-dicarboxylic-acid-cas-1802-30-8-83a8f/" target="_blank">2,2'-bipyridine-5,5'-dicarboxylic Acid Cas 1802-30-8 Industry 4.0 Adoption Outlook</a></p>

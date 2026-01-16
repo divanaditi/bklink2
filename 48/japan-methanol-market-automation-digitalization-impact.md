@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-methanol-market-automation-digitalization-bwgve/" target="_blank">Japan Methanol Market Automation Digitalization Impact</a></p>

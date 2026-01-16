@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/municipal-software-industry-40-adoption-trends-s4t7f/" target="_blank">Municipal Software Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-endoscopy-equipment-localization-customization-acdcf/" target="_blank">Brazil Medical Endoscopy Equipment Localization and Customization</a></p>

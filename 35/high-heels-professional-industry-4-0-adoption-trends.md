@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-heels-professional-industry-40-adoption-trends-knowledgetracks-yxfoe/" target="_blank">High Heels Professional Industry 4.0 Adoption Trends</a></p>

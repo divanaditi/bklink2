@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-metal-strapping-market-structure-evolution-nexyni-group-7epaf/" target="_blank">South Korea Metal Strapping Market Structure Evolution</a></p>

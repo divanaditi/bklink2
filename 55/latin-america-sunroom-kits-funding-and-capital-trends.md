@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sunroom-kits-funding-capital-trends-quantixr-group-8lpqf/" target="_blank">Latin America Sunroom Kits Funding and Capital Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-gravure-ink-market-size-2026-demand-brands-9mlyf/" target="_blank">Water-Based Gravure Ink Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

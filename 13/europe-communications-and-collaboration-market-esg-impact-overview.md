@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-communications-collaboration-market-esg-impact-87ufe/" target="_blank">Europe Communications And Collaboration Market ESG Impact Overview</a></p>

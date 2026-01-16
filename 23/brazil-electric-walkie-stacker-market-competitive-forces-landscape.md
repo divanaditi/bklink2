@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-walkie-stacker-market-competitive-jhitf/" target="_blank">Brazil Electric Walkie Stacker Market Competitive Forces Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-specialty-tape-market-innovation-development-5ceuf/" target="_blank">High Performance Specialty Tape Market Innovation Development Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/voip-conference-phones-industry-40-adoption-landscape-ij2hf/" target="_blank">Voip Conference Phones Industry 4.0 Adoption Landscape</a></p>

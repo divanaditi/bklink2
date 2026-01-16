@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-spray-foam-insulation-market-intelligence-hxcdf/" target="_blank">Latin America Spray Foam Insulation Market Intelligence and Outlook</a></p>

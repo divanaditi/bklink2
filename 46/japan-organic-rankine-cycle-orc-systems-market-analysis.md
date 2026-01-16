@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-organic-rankine-cycle-orc-systems-48k6f/" target="_blank">Japan Organic Rankine Cycle (orc) Systems Market Analysis</a></p>

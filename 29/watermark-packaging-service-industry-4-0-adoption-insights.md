@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/watermark-packaging-service-industry-40-adoption-2bokf/" target="_blank">Watermark Packaging Service Industry 4.0 Adoption Insights</a></p>

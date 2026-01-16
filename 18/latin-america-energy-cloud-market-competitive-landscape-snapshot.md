@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-energy-cloud-market-competitive-landscape-rnvwe/" target="_blank">Latin America Energy Cloud Market Competitive Landscape Snapshot</a></p>

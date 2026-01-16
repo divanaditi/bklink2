@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-transceivers-market-highlights-insights-lexoni-solutions-yagof/" target="_blank">Singapore Transceivers Market Highlights and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fractional-flow-reserve-measurement-market-o3rmf/" target="_blank">Fractional Flow Reserve Measurement Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

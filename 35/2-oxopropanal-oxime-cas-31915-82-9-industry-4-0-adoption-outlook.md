@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-oxopropanal-oxime-cas-31915-82-9-industry-40-idudf/" target="_blank">2-oxopropanal Oxime Cas 31915-82-9 Industry 4.0 Adoption Outlook</a></p>

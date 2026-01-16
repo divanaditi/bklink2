@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-shavers-market-strategic-competition-z6gsf/" target="_blank">South Korea Shavers Market Strategic Competition Landscape</a></p>

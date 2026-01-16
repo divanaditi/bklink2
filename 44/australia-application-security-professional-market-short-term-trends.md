@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-application-security-professional-market-bk6yf/" target="_blank">Australia Application Security Professional Market Short-Term Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-fuel-injector-industry-40-adoption-lcbpe/" target="_blank">High Performance Fuel Injector Industry 4.0 Adoption Trends</a></p>

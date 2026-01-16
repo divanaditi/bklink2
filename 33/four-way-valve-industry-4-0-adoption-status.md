@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/four-way-valve-industry-40-adoption-status-rise-nova-innovations-kt0zc/" target="_blank">Four-way Valve Industry 4.0 Adoption Status</a></p>

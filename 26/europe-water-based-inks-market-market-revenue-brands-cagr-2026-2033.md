@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-water-based-inks-market-revenue-brands-cagr-2026-2033-nrdve/" target="_blank">Europe Water-Based Inks Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-safety-glove-industry-40-adoption-trends-8iqjf/" target="_blank">Electrical Safety Glove Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-transport-network-otn-equipment-industry-40-adoption-2mtpf/" target="_blank">Optical Transport Network (otn) Equipment Industry 4.0 Adoption Benchmark</a></p>

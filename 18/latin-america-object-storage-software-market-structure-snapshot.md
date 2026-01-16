@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-object-storage-software-market-structure-d3jde/" target="_blank">Latin America Object Storage Software Market Structure Snapshot</a></p>

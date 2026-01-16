@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-nasal-rajdf/" target="_blank">United Arab Emirates (UAE) Covid-19 Nasal Strip Market Environmental Risk Assessment</a></p>

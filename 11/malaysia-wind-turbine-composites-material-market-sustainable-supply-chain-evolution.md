@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wind-turbine-composites-material-l4jbf/" target="_blank">Malaysia Wind Turbine Composites Material Market Sustainable Supply Chain Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-nanodiamonds-market-industry-concentration-review-bkgae/" target="_blank">Singapore Nanodiamonds Market Industry Concentration Review</a></p>

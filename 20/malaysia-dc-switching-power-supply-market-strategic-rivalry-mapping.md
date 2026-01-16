@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-dc-switching-power-supply-market-strategic-rivalry-373mf/" target="_blank">Malaysia DC Switching Power Supply Market Strategic Rivalry Mapping</a></p>

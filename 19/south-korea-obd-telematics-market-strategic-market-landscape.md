@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-obd-telematics-market-strategic-landscape-aqyof/" target="_blank">South Korea OBD Telematics Market Strategic Market Landscape</a></p>

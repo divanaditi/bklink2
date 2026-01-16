@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/risc-v-cores-market-innovation-technology-impact-securescene-vision-cxyve/" target="_blank">Risc-v Cores Market Innovation Technology Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/m-xylylene-diisocyanate-xdi-industry-40-adoption-trends-tmkgf/" target="_blank">M-xylylene Diisocyanate (xdi) Industry 4.0 Adoption Trends</a></p>

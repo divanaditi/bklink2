@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-power-amplifier-market-intelligence-highlights-aq77f/" target="_blank">Singapore Power Amplifier Market Intelligence Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-guaiacolsulfonate-industry-40-bipjf/" target="_blank">Potassium Guaiacolsulfonate Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toner-resin-industry-40-adoption-status-optiusf-group-fldbf/" target="_blank">Toner Resin Industry 4.0 Adoption Status</a></p>

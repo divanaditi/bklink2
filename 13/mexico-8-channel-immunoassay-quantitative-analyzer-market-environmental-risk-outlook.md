@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-8-channel-immunoassay-quantitative-analyzer-sndve/" target="_blank">Mexico 8-channel Immunoassay Quantitative Analyzer Market Environmental Risk Outlook</a></p>

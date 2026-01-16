@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copolymer-coated-aluminium-tape-industry-40-market-iaqnf/" target="_blank">Copolymer Coated Aluminium Tape Industry 4.0 Market Adoption</a></p>

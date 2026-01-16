@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-audio-receiver-industry-40-adoption-umdif/" target="_blank">Marine Audio Receiver Industry 4.0 Adoption</a></p>

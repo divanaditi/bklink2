@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pizza-prepared-meals-industry-40-adoption-trends-l7kcf/" target="_blank">Pizza (prepared Meals) Industry 4.0 Adoption Trends</a></p>

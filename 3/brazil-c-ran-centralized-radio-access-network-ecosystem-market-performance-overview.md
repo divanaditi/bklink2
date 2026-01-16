@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-c-ran-centralized-radio-access-network-ecosystem-kzvaf/" target="_blank">Brazil C-RAN (Centralized Radio Access Network) Ecosystem Market Performance Overview</a></p>

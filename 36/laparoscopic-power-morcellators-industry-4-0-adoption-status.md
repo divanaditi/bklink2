@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laparoscopic-power-morcellators-industry-40-adoption-cyfve/" target="_blank">Laparoscopic Power Morcellators Industry 4.0 Adoption Status</a></p>

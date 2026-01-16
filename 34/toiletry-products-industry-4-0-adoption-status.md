@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toiletry-products-industry-40-adoption-status-owqlf/" target="_blank">Toiletry Products Industry 4.0 Adoption Status</a></p>

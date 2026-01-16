@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-synthetic-industrial-wax-market-eghqf/" target="_blank">South Korea Synthetic Industrial Wax Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pentaerythriteper-industry-40-adoption-trends-quantexr-solutions-g6aqc/" target="_blank">Pentaerythrite(per) Industry 4.0 Adoption Trends</a></p>

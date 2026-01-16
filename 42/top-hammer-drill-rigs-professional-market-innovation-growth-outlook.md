@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/top-hammer-drill-rigs-professional-market-innovation-4b9of/" target="_blank">Top Hammer Drill Rigs Professional Market Innovation Growth Outlook</a></p>

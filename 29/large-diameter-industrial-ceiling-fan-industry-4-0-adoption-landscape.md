@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-diameter-industrial-ceiling-fan-industry-f8cbf/" target="_blank">Large Diameter Industrial Ceiling Fan Industry 4.0 Adoption Landscape</a></p>

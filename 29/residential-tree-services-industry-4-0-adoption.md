@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-tree-services-industry-40-adoption-kcgkf/" target="_blank">Residential Tree Services Industry 4.0 Adoption</a></p>

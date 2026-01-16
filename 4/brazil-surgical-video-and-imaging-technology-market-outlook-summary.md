@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-surgical-video-imaging-technology-ou08f/" target="_blank">Brazil Surgical Video and Imaging Technology Market Outlook Summary</a></p>

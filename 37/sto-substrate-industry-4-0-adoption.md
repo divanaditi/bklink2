@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sto-substrate-industry-40-adoption-marketiqminds-r8cxf/" target="_blank">Sto Substrate Industry 4.0 Adoption</a></p>

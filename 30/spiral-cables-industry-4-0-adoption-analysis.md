@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spiral-cables-industry-40-adoption-analysis-trendspherestrategichub-xg2ee/" target="_blank">Spiral Cables Industry 4.0 Adoption Analysis</a></p>

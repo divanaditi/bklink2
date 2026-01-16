@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-hydrolysed-vegetable-protein-market-innovation-fwdce/" target="_blank">Covid-19 Hydrolysed Vegetable Protein Market Innovation Environment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-chymotrypsin-market-investment-fvcif/" target="_blank">Latin America Chymotrypsin Market Investment Summary</a></p>

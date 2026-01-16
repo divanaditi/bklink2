@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pitot-tube-apparatus-industry-40-adoption-landscape-zilbf/" target="_blank">Pitot Tube Apparatus Industry 4.0 Adoption Landscape</a></p>

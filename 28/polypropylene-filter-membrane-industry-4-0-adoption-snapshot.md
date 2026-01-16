@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polypropylene-filter-membrane-industry-40-adoption-ood5f/" target="_blank">Polypropylene Filter Membrane Industry 4.0 Adoption Snapshot</a></p>

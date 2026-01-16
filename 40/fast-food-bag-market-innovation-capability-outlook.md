@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-food-bag-market-innovation-capability-outlook-18ale/" target="_blank">Fast Food Bag Market Innovation Capability Outlook</a></p>

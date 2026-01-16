@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-coupled-mixers-industry-40-adoption-lexiqk-quantyn-network-qbd7e/" target="_blank">Magnetic Coupled Mixers Industry 4.0 Adoption</a></p>

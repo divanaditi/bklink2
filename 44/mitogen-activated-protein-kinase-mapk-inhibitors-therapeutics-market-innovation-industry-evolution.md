@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mitogen-activated-protein-kinase-mapk-yjrsf/" target="_blank">Mitogen-activated Protein Kinase (mapk) Inhibitors Therapeutics Market Innovation Industry Evolution</a></p>

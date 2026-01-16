@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-semiconductor-light-field-cameras-workforce-sh22c/" target="_blank">Malaysia Semiconductor Light Field Cameras Workforce Transformation</a></p>

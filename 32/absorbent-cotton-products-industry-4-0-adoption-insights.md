@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absorbent-cotton-products-industry-40-adoption-insights-7rvff/" target="_blank">Absorbent Cotton Products Industry 4.0 Adoption Insights</a></p>

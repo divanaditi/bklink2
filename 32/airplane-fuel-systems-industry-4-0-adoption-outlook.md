@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airplane-fuel-systems-industry-40-adoption-nvlef/" target="_blank">Airplane Fuel Systems Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-medical-contrast-agent-market-ai-industry-transformation-jkrke/" target="_blank">Japan Medical Contrast Agent Market AI Industry Transformation</a></p>

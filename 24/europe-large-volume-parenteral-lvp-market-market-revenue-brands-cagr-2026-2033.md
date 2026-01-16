@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-large-volume-parenteral-lvp-market-revenue-qil5f/" target="_blank">Europe Large Volume Parenteral (LVP) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-compound-feed-industry-40-adoption-analysis-rfz7f/" target="_blank">Pet Compound Feed Industry 4.0 Adoption Analysis</a></p>

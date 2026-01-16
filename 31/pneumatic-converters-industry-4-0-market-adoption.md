@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-converters-industry-40-market-adoption-bjrde/" target="_blank">Pneumatic Converters Industry 4.0 Market Adoption</a></p>

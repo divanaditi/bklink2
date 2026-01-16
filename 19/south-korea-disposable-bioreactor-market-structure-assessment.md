@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-disposable-bioreactor-market-structure-rqtof/" target="_blank">South Korea Disposable Bioreactor Market Structure Assessment</a></p>

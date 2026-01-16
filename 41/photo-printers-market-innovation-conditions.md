@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photo-printers-market-innovation-conditions-cksxf/" target="_blank">Photo Printers Market Innovation Conditions</a></p>

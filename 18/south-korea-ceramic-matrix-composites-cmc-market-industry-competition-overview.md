@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ceramic-matrix-composites-cmc-market-industry-z290f/" target="_blank">South Korea Ceramic Matrix Composites (CMC) Market Industry Competition Overview</a></p>

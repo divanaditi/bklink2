@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-fabrics-sports-fitness-industry-40-adoption-fuire/" target="_blank">Smart Fabrics For Sports Fitness Industry 4.0 Adoption Outlook</a></p>

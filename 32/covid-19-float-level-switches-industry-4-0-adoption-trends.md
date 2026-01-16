@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-float-level-switches-industry-40-nomlf/" target="_blank">Covid-19 Float Level Switches Industry 4.0 Adoption Trends</a></p>

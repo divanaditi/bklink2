@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-glanzmann-thrombocytopenia-drugs-sme-adoption-fvtff/" target="_blank">Spain Glanzmann Thrombocytopenia Drugs SME Adoption Landscape</a></p>

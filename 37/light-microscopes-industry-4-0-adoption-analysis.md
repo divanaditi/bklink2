@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-microscopes-industry-40-adoption-analysis-newwave-research-vt7nf/" target="_blank">Light Microscopes Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-commercial-property-insurance-professional-hknyf/" target="_blank">Australia Commercial Property Insurance Professional Market Buyer Analysis</a></p>

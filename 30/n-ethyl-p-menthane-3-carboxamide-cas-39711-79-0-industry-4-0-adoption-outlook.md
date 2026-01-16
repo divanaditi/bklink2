@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-ethyl-p-menthane-3-carboxamide-cas-39711-79-0-industry-l0l8f/" target="_blank">N-ethyl-p-menthane-3-carboxamide Cas 39711-79-0 Industry 4.0 Adoption Outlook</a></p>

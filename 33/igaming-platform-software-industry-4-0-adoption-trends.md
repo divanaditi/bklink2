@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/igaming-platform-software-industry-40-adoption-dhprf/" target="_blank">Igaming Platform Software Industry 4.0 Adoption Trends</a></p>

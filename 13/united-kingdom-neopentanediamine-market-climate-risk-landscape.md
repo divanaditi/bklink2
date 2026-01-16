@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-neopentanediamine-market-climate-u1die/" target="_blank">United Kingdom Neopentanediamine Market Climate Risk Landscape</a></p>

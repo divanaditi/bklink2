@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-silicon-carbide-power-semiconductors-3iblf/" target="_blank">South Korea Silicon Carbide Power Semiconductors Market Automation Maturity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-character-inkjet-printer-industry-40-adoption-c3tmf/" target="_blank">Small Character Inkjet Printer Industry 4.0 Adoption Trends</a></p>

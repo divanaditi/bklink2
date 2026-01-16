@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-mining-solutions-market-c0sse/" target="_blank">Latin America Smart Mining Solutions Market Industry Competition Snapshot</a></p>

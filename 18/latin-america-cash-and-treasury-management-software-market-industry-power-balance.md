@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cash-treasury-management-k2u1e/" target="_blank">Latin America Cash and Treasury Management Software Market Industry Power Balance</a></p>

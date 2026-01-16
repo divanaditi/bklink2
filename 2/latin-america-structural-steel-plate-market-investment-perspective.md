@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-structural-steel-plate-market-investment-l8vof/" target="_blank">Latin America Structural Steel Plate Market Investment Perspective</a></p>

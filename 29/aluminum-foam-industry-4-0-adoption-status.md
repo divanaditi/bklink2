@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-foam-industry-40-adoption-status-stratalc-dynamics-0zuhf/" target="_blank">Aluminum Foam Industry 4.0 Adoption Status</a></p>

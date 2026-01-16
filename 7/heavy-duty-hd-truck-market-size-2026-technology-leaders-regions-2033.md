@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-hd-truck-market-size-2026-technology-leaders-dplff/" target="_blank">Heavy Duty (HD) Truck Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

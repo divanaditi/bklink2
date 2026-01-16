@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-functional-testing-sofware-rvnje/" target="_blank">Singapore Functional and Testing Sofware Market AI Risk and Governance</a></p>

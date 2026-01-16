@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compartment-syndrome-monitoring-devices-industry-40-xkqte/" target="_blank">Compartment Syndrome Monitoring Devices Industry 4.0 Adoption Analysis</a></p>

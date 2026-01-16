@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-rack-enclosure-market-automation-implementation-isqgf/" target="_blank">Japan Rack Enclosure Market Automation Implementation Challenges</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-enterprise-management-suites-softwarexa0-qx97e/" target="_blank">Germany Enterprise It Management Suites Softwarexa0 Market Sustainability Transformation Outlook</a></p>

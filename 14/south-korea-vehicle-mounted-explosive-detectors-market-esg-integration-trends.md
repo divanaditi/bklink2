@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vehicle-mounted-explosive-detectors-market-99eof/" target="_blank">South Korea Vehicle Mounted Explosive Detectors Market ESG Integration Trends</a></p>

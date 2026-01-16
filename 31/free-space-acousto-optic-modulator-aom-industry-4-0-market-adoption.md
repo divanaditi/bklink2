@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/free-space-acousto-optic-modulatoraom-industry-b6tce/" target="_blank">Free-space Acousto-optic Modulator(aom) Industry 4.0 Market Adoption</a></p>

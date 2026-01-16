@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-automotive-inverter-market-xzxhf/" target="_blank">High-frequency Automotive Inverter Market Innovation Challenges</a></p>

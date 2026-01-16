@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cannabidiol-gummies-market-ai-integration-5rzpe/" target="_blank">South Korea Cannabidiol Gummies Market AI Integration Outlook</a></p>

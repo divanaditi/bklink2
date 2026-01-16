@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-integrated-risk-management-irm-software-kswce/" target="_blank">Latin America Integrated Risk Management (IRM) Software Market Industry Competition Trends</a></p>

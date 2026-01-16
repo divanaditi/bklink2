@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-customer-loyalty-program-software-market-coaye/" target="_blank">Latin America Customer Loyalty Program Software Market Structure Mapping</a></p>

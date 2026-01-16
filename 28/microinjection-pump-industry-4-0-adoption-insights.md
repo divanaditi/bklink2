@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microinjection-pump-industry-40-adoption-insights-knwrf/" target="_blank">Microinjection Pump Industry 4.0 Adoption Insights</a></p>

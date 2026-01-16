@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-navigation-shoes-market-risk-opportunity-summary-kisaf/" target="_blank">Singapore Navigation Shoes Market Risk and Opportunity Summary</a></p>

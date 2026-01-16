@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switching-ptc-thermistors-industry-40-adoption-insights-wl1ie/" target="_blank">Switching Ptc Thermistors Industry 4.0 Adoption Insights</a></p>

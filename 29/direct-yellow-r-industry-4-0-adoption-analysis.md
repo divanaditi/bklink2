@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-yellow-r-industry-40-adoption-analysis-pjkef/" target="_blank">Direct Yellow R Industry 4.0 Adoption Analysis</a></p>

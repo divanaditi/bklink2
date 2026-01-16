@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-small-arms-market-size-2026-supply-demand-t4dae/" target="_blank">North America Small Arms Market Market Size 2026 | Supply, Demand & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-medical-assistive-devices-market-industry-power-bzyce/" target="_blank">Australia Medical Assistive Devices Market Industry Power Dynamics</a></p>

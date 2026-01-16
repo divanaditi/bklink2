@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-refractory-ceramic-fibers-rcf-market-qr8yf/" target="_blank">Latin America Refractory Ceramic Fibers (RCF) Market Implications Overview</a></p>

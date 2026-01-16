@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-psa-software-market-signals-insights-bydwf/" target="_blank">Latin America PSA Software Market Signals and Insights</a></p>

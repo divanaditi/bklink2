@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ketoprofen-api-industry-40-market-adoption-insightpros-research-dxoae/" target="_blank">Ketoprofen Api Industry 4.0 Market Adoption</a></p>

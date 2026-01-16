@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/time-of-flight-tof-sensor-industry-40-adoption-benchmark-q8lfe/" target="_blank">Time-of-flight (tof) Sensor Industry 4.0 Adoption Benchmark</a></p>

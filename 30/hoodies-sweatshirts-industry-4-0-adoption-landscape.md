@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hoodies-sweatshirts-industry-40-adoption-landscape-alphawave-market-cbapf/" target="_blank">Hoodies & Sweatshirts Industry 4.0 Adoption Landscape</a></p>

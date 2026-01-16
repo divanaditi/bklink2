@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbon-neutral-concrete-methodology-3tqtf/" target="_blank">Latin America Carbon Neutral Concrete Methodology Standardization</a></p>

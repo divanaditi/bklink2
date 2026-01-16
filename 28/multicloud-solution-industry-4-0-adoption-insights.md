@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multicloud-solution-industry-40-adoption-insights-zjpbf/" target="_blank">Multicloud Solution Industry 4.0 Adoption Insights</a></p>

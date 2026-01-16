@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shipbuilding-digital-twin-solution-kt1nf/" target="_blank">Latin America Shipbuilding Digital Twin Solution Client Expectations Shift</a></p>

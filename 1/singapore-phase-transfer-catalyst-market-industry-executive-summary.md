@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-phase-transfer-catalyst-market-industry-phopf/" target="_blank">Singapore Phase Transfer Catalyst Market Industry Executive Summary</a></p>

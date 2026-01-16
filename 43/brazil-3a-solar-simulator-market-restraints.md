@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3a-solar-simulator-market-restraints-dataorbitcraftanalytics-pl17f/" target="_blank">Brazil 3a Solar Simulator Market Restraints</a></p>

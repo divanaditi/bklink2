@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-scratch-proof-glass-market-structure-uymjf/" target="_blank">Latin America Scratch Proof Glass Market Structure & Competition</a></p>

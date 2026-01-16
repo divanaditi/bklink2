@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-potency-apis-hpapi-market-yuwcf/" target="_blank">Singapore High Potency APIs (HPAPI) Market Automation Adoption Outlook</a></p>

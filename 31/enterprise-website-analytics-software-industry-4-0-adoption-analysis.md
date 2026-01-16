@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-website-analytics-software-industry-40-zxjxf/" target="_blank">Enterprise Website Analytics Software Industry 4.0 Adoption Analysis</a></p>

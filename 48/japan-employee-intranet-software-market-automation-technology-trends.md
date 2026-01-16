@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-employee-intranet-software-market-automation-zxw4f/" target="_blank">Japan Employee Intranet Software Market Automation Technology Trends</a></p>

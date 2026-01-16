@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saas-enterprise-applications-industry-40-adoption-btizf/" target="_blank">Saas Enterprise Applications Industry 4.0 Adoption</a></p>

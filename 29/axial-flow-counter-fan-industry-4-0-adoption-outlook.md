@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/axial-flow-counter-fan-industry-40-adoption-outlook-prtlf/" target="_blank">Axial-flow Counter Fan Industry 4.0 Adoption Outlook</a></p>

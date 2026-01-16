@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-application-development-platform-industry-uocbf/" target="_blank">Enterprise Application Development Platform Industry 4.0 Adoption Landscape</a></p>

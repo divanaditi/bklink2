@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-market-innovation-capability-b0swf/" target="_blank">Battery Market Innovation Capability Outlook</a></p>

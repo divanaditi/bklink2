@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-utility-drone-market-environmental-impact-nbksf/" target="_blank">Spain Utility Drone Market Environmental Impact Assessment</a></p>

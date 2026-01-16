@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-konjac-flour-market-strategic-competitive-y0d4f/" target="_blank">South Korea Konjac Flour Market Strategic Competitive Environment</a></p>

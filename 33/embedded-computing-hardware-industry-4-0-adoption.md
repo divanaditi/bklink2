@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-computing-hardware-industry-40-adoption-hse4f/" target="_blank">Embedded Computing Hardware Industry 4.0 Adoption</a></p>

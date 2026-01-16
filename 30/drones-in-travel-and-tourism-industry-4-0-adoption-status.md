@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drones-travel-tourism-industry-40-adoption-pps1e/" target="_blank">Drones In Travel And Tourism Industry 4.0 Adoption Status</a></p>

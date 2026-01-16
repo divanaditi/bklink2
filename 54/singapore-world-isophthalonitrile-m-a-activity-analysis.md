@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-world-isophthalonitrile-ma-activity-analysis-wwxtc/" target="_blank">Singapore World Isophthalonitrile M&A Activity Analysis</a></p>

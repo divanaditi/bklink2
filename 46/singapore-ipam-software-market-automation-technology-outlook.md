@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ipam-software-market-automation-technology-outlook-gt41e/" target="_blank">Singapore IPAM Software Market Automation Technology Outlook</a></p>

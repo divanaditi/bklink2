@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-inverter-microwave-oven-industry-40-adoption-ceecf/" target="_blank">Smart Inverter Microwave Oven Industry 4.0 Adoption Outlook</a></p>

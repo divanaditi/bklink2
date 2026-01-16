@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-payment-industry-40-adoption-landscape-ai-glow-capture-4hk3e/" target="_blank">Mobile Payment Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wind-speed-alarm-market-e9nwf/" target="_blank">Middle East and Africa Wind Speed Alarm Market Momentum Summary</a></p>

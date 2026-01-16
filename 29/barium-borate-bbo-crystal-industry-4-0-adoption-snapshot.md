@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barium-borate-bbo-crystal-industry-40-adoption-snapshot-trendvistae-z68vf/" target="_blank">Barium Borate (bbo) Crystal Industry 4.0 Adoption Snapshot</a></p>

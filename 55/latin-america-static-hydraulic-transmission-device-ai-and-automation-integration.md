@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-static-hydraulic-transmission-device-yqxpf/" target="_blank">Latin America Static Hydraulic Transmission Device AI and Automation Integration</a></p>

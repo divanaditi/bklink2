@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrostatic-disinfectant-spray-machine-industry-40-imkme/" target="_blank">Electrostatic Disinfectant Spray Machine Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/level-2-ev-charging-stations-industry-40-adoption-landscape-bcwhf/" target="_blank">Level 2 Ev Charging Stations Industry 4.0 Adoption Landscape</a></p>

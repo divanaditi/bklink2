@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-utility-vehicle-rental-service-market-climate-gjkyf/" target="_blank">United States Utility Vehicle Rental Service Market Climate Transition Trends</a></p>

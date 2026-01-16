@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hot-rolled-pickled-oiled-market-i9wrf/" target="_blank">Singapore Hot Rolled Pickled and Oiled Market Intelligence Overview</a></p>

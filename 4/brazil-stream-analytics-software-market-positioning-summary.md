@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stream-analytics-software-market-positioning-sfqhf/" target="_blank">Brazil Stream Analytics Software Market Positioning Summary</a></p>

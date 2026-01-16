@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyglycerol-esters-fatty-acid-industry-mcwnf/" target="_blank">Polyglycerol Esters Of Fatty Acid Industry 4.0 Adoption Outlook</a></p>

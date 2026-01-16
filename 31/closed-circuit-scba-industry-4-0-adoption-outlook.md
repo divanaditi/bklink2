@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-circuit-scba-industry-40-adoption-outlook-lexexo-analytics-oyvie/" target="_blank">Closed-circuit Scba Industry 4.0 Adoption Outlook</a></p>

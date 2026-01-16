@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-literacy-course-industry-40-adoption-snapshot-pz3uf/" target="_blank">Online Literacy Course Industry 4.0 Adoption Snapshot</a></p>

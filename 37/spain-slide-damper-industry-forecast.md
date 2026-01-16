@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-slide-damper-industry-forecast-quantynr-synon-group-8epff/" target="_blank">Spain Slide Damper Industry Forecast</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-antibody-affinity-maturation-service-revenue-bnabc/" target="_blank">Malaysia Antibody Affinity Maturation Service Revenue Model Evolution</a></p>

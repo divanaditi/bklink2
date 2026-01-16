@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manufactured-mobile-homes-industry-40-adoption-trends-5ratf/" target="_blank">Manufactured And Mobile Homes Industry 4.0 Adoption Trends</a></p>

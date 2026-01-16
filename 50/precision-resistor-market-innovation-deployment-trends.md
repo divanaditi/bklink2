@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-resistor-market-innovation-deployment-trends-034he/" target="_blank">Precision Resistor Market Innovation Deployment Trends</a></p>

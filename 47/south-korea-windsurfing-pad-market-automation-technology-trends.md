@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-windsurfing-pad-market-automation-technology-offne/" target="_blank">South Korea Windsurfing Pad Market Automation Technology Trends</a></p>

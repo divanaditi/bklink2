@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-construction-bid-management-software-professional-gapqf/" target="_blank">Brazil Construction Bid Management Software Professional Market Green Infrastructure Trends</a></p>

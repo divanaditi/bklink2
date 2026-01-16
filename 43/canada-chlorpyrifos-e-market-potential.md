@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-chlorpyrifos-e-market-potential-stratald-solutions-ybeff/" target="_blank">Canada Chlorpyrifos-e Market Potential</a></p>

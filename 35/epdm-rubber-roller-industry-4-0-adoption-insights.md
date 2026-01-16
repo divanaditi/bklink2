@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epdm-rubber-roller-industry-40-adoption-pbtge/" target="_blank">Epdm Rubber Roller Industry 4.0 Adoption Insights</a></p>

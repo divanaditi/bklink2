@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-alarm-industry-40-adoption-outlook-datenerforschung-gmbh-a0awf/" target="_blank">Gas Alarm Industry 4.0 Adoption Outlook</a></p>

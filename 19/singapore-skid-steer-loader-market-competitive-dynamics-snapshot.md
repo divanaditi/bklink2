@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-skid-steer-loader-market-competitive-dynamics-02eqf/" target="_blank">Singapore Skid-Steer Loader Market Competitive Dynamics Snapshot</a></p>

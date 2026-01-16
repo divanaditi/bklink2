@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ophthalmic-surgical-instruments-industry-40-adoption-9tuof/" target="_blank">Ophthalmic Surgical Instruments Industry 4.0 Adoption Landscape</a></p>

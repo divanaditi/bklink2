@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arc-flash-protection-equipment-industry-40-adoption-status-vu8ne/" target="_blank">Arc Flash Protection Equipment Industry 4.0 Adoption Status</a></p>

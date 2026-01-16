@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oilseeds-industry-40-adoption-quantum-nexus-market-yb4if/" target="_blank">Oilseeds Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-color-shifting-coatings-market-use-case-zstyf/" target="_blank">Canada Color-shifting Coatings Market Use-Case Analysis</a></p>

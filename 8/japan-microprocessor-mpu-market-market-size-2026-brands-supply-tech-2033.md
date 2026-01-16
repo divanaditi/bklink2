@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-microprocessor-mpu-market-size-2026-brands-supply-k4zse/" target="_blank">Japan Microprocessor (MPU) Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

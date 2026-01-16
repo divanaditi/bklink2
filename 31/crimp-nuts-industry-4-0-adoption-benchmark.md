@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crimp-nuts-industry-40-adoption-benchmark-digitals-dynamos-ujv0e/" target="_blank">Crimp Nuts Industry 4.0 Adoption Benchmark</a></p>

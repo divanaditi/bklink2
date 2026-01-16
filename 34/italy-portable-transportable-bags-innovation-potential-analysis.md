@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-portable-transportable-bags-innovation-potential-analysis-gz7me/" target="_blank">Italy Portable Transportable Bags Innovation Potential Analysis</a></p>

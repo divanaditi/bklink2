@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-industry-measuring-arms-40-adoption-benchmark-wzptc/" target="_blank">Aerospace Industry Measuring Arms Industry 4.0 Adoption Benchmark</a></p>

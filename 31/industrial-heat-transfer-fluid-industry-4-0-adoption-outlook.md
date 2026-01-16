@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-heat-transfer-fluid-industry-40-adoption-outlook-vz89e/" target="_blank">Industrial Heat Transfer Fluid Industry 4.0 Adoption Outlook</a></p>

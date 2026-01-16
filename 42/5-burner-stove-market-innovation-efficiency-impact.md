@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-burner-stove-market-innovation-efficiency-impact-quantyno-group-v9lkf/" target="_blank">5 Burner Stove Market Innovation Efficiency Impact</a></p>

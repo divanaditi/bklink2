@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-heated-tobacco-products-htps-market-competitive-2issf/" target="_blank">Singapore Heated Tobacco Products HTPs Market Competitive Maturity Assessment</a></p>

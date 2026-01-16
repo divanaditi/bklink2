@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-interior-design-industry-40-adoption-status-econographhub-gjvtf/" target="_blank">Public Interior Design Industry 4.0 Adoption Status</a></p>

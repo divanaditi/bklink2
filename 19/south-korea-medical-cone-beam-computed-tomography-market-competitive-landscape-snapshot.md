@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-medical-cone-beam-computed-tomography-cms6f/" target="_blank">South Korea Medical Cone Beam Computed Tomography Market Competitive Landscape Snapshot</a></p>

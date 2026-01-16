@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-tires-industry-40-adoption-snapshot-vbr3f/" target="_blank">Aircraft Tires Industry 4.0 Adoption Snapshot</a></p>

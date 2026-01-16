@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-therapeutic-wearable-medical-devices-market-dotke/" target="_blank">Australia Therapeutic Wearable Medical Devices Market Strategic Rivalry Outlook</a></p>

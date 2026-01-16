@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-waste-recycling-service-industry-40-adoption-54clf/" target="_blank">Plastic Waste Recycling Service Industry 4.0 Adoption</a></p>

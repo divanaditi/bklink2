@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barberry-extract-market-size-2026-risk-0cdcf/" target="_blank">Barberry Extract Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

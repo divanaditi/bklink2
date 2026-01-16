@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gardening-chainsaws-industry-40-adoption-snapshot-tt9re/" target="_blank">Gardening Chainsaws Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-light-crude-oil-market-industry-competitive-mixxf/" target="_blank">Brazil Light Crude Oil Market Industry Competitive Strategy</a></p>

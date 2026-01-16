@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xylan-industry-40-adoption-insights-dynamo-market-trends-oxnnf/" target="_blank">Xylan Industry 4.0 Adoption Insights</a></p>

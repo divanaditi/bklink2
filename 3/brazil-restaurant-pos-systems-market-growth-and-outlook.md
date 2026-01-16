@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-restaurant-pos-systems-market-growth-umtef/" target="_blank">Brazil Restaurant POS Systems Market Growth and Outlook</a></p>

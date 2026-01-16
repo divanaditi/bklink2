@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-consulting-services-industry-40-adoption-snapshot-vsouf/" target="_blank">Sports Consulting Services Industry 4.0 Adoption Snapshot</a></p>

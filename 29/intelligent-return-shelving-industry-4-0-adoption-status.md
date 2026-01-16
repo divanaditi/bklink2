@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-return-shelving-industry-40-adoption-status-jga1f/" target="_blank">Intelligent Return Shelving Industry 4.0 Adoption Status</a></p>

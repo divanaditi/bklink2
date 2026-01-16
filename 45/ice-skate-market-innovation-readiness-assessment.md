@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-skate-market-innovation-readiness-assessment-live-updates-2024-rxqff/" target="_blank">Ice Skate Market Innovation Readiness Assessment</a></p>

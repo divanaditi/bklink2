@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-blast-equipment-industry-40-adoption-z5v6f/" target="_blank">Air Blast Equipment Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-jewellery-market-green-innovation-landscape-3lxcf/" target="_blank">Brazil Online Jewellery Market Green Innovation Landscape</a></p>

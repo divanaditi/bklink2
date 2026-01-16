@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industry-integrated-stove-market-strategic-h9ynf/" target="_blank">Singapore Industry Integrated Stove Market Strategic Differentiation Landscape</a></p>

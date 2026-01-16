@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ethylene-glycol-dimethacrylate-egdma-market-9iowe/" target="_blank">Germany Ethylene Glycol Dimethacrylate (egdma) Market ESG Impact Overview</a></p>

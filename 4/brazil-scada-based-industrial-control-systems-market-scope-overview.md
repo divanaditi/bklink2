@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-scada-based-industrial-control-systems-nnwnf/" target="_blank">Brazil SCADA-based Industrial Control Systems Market Scope Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-heart-closure-devices-industry-40-adoption-landscape-wbvaf/" target="_blank">Structural Heart Closure Devices Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implantable-hearing-aid-industry-40-adoption-insights-4d3bf/" target="_blank">Implantable Hearing Aid Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agile-rf-synthesizers-industry-40-adoption-fvvwf/" target="_blank">Agile Rf Synthesizers Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-vacuum-tire-industry-40-adoption-status-lexiqh-group-xsscf/" target="_blank">Auto Vacuum Tire Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wind-turbine-pitch-slip-ring-market-et2nc/" target="_blank">Malaysia Wind Turbine Pitch Slip Ring Market Projections</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soybean-isolates-market-innovation-growth-potential-u16le/" target="_blank">Soybean Isolates Market Innovation Growth Potential</a></p>

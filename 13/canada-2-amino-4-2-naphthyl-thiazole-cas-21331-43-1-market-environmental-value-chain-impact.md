@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-2-amino-4-2-naphthylthiazole-cas-21331-43-1-fcfbe/" target="_blank">Canada 2-amino-4-(2-naphthyl)thiazole Cas 21331-43-1 Market Environmental Value Chain Impact</a></p>

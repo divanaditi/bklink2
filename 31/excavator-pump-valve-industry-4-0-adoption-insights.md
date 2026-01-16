@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/excavator-pump-valve-industry-40-adoption-insights-lexexz-labs-idzif/" target="_blank">Excavator Pump Valve Industry 4.0 Adoption Insights</a></p>

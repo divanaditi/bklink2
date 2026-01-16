@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temperature-monitoring-professional-industry-40-adoption-wdbzf/" target="_blank">Temperature Monitoring Professional Industry 4.0 Adoption Snapshot</a></p>

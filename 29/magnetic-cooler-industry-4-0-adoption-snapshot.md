@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-cooler-industry-40-adoption-snapshot-54eef/" target="_blank">Magnetic Cooler Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-vertical-pumps-industry-40-adoption-benchmark-i3ybe/" target="_blank">High Pressure Vertical Pumps Industry 4.0 Adoption Benchmark</a></p>

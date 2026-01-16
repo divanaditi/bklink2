@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-agriculture-forestry-animal-husbandry-gmpme/" target="_blank">Photovoltaic + Agriculture & Forestry & Animal Husbandry & Fishing Sand Market Innovation Strategic Assessment</a></p>

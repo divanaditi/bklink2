@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automated-teller-machine-market-environmental-flrjf/" target="_blank">Malaysia Automated Teller Machine Market Environmental Operating Efficiency</a></p>

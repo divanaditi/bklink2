@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/washing-machines-dryers-professional-industry-40-adoption-coeue/" target="_blank">Washing Machines And Dryers Professional Industry 4.0 Adoption Landscape</a></p>

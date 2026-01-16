@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-fish-tracking-positioning-system-market-challenges-bs2af/" target="_blank">North America Fish Tracking And Positioning System Market Challenges</a></p>

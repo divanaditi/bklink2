@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/humidity-temperature-controller-industry-40-adoption-x2vnf/" target="_blank">Humidity And Temperature Controller Industry 4.0 Adoption Landscape</a></p>

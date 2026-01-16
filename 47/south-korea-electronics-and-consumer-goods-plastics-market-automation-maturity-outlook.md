@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-electronics-consumer-goods-gqvhe/" target="_blank">South Korea Electronics and Consumer Goods Plastics Market Automation Maturity Outlook</a></p>

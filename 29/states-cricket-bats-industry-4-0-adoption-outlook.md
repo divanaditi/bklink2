@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/states-cricket-bats-industry-40-adoption-outlook-quantenty-labs-yf1jf/" target="_blank">States Cricket Bats Industry 4.0 Adoption Outlook</a></p>

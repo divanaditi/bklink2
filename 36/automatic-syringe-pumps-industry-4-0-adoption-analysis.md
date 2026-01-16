@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-syringe-pumps-industry-40-jv3vf/" target="_blank">Automatic Syringe Pumps Industry 4.0 Adoption Analysis</a></p>

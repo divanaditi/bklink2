@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pavers-building-market-ahdlf/" target="_blank">Latin America Pavers for Building Market Competitive Pressure Analysis</a></p>

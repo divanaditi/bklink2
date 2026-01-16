@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vaccine-glass-vials-industry-40-adoption-landscape-xfb0f/" target="_blank">Vaccine Glass Vials Industry 4.0 Adoption Landscape</a></p>

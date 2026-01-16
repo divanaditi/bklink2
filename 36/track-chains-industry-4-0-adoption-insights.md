@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/track-chains-industry-40-adoption-insights-ykfnf/" target="_blank">Track Chains Industry 4.0 Adoption Insights</a></p>

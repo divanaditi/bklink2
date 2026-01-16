@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-steel-machine-structural-use-industry-40-adoption-3vyyf/" target="_blank">Carbon Steel For Machine Structural Use Industry 4.0 Adoption Trends</a></p>

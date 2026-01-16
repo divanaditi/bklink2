@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-l-glutamine-gln-market-strategic-power-5k52f/" target="_blank">South Korea L-Glutamine (Gln) Market Strategic Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-fuel-pump-motors-industry-40-adoption-lexexl-global-66nyf/" target="_blank">Automotive Fuel Pump Motors Industry 4.0 Adoption</a></p>

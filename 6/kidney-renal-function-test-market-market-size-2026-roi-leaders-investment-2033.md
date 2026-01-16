@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kidney-renal-function-test-market-size-2026-zxoyf/" target="_blank">Kidney Renal Function Test Market Market Size 2026 | ROI, Leaders & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternative-insulation-material-industry-40-adoption-lmv1e/" target="_blank">Alternative Insulation Material Industry 4.0 Adoption Benchmark</a></p>

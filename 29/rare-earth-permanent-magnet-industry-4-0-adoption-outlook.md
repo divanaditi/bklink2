@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rare-earth-permanent-magnet-industry-40-adoption-outlook-62cvf/" target="_blank">Rare Earth Permanent Magnet Industry 4.0 Adoption Outlook</a></p>

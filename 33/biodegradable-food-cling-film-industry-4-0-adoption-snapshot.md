@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-food-cling-film-industry-40-adoption-snapshot-rfu2f/" target="_blank">Biodegradable Food Cling Film Industry 4.0 Adoption Snapshot</a></p>

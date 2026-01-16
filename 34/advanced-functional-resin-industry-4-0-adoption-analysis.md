@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-functional-resin-industry-40-adoption-ktcmf/" target="_blank">Advanced Functional Resin Industry 4.0 Adoption Analysis</a></p>

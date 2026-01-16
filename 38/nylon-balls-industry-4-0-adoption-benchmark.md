@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-balls-industry-40-adoption-benchmark-quantyno-group-qvujf/" target="_blank">Nylon Balls Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-absorbent-granules-industry-40-adoption-oveif/" target="_blank">Oil Absorbent Granules Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-diverdine-market-environmental-gooae/" target="_blank">Europe Diverdine Market Environmental Cost Pressures</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mobile-device-management-software-knhaf/" target="_blank">Brazil Mobile Device Management Software Market Environmental Impact Evolution</a></p>

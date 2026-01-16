@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-intelligent-industrial-barcode-printer-market-ky1wf/" target="_blank">North America Intelligent Industrial Barcode Printer Market Sustainability Cost Structures</a></p>

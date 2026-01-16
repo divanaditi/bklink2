@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/struts-system-industry-40-market-adoption-nextstage-learning-rovsf/" target="_blank">Struts System Industry 4.0 Market Adoption</a></p>

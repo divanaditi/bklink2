@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uv-cured-resin-industry-40-adoption-analysis-peakevolvedgehub-yfqoe/" target="_blank">Uv Cured Resin Industry 4.0 Adoption Analysis</a></p>

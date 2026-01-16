@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-x-ray-security-equipment-industry-40-adoption-5m7te/" target="_blank">Portable X-ray Security Equipment Industry 4.0 Adoption Trends</a></p>

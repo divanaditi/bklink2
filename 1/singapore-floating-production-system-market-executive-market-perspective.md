@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-floating-production-system-market-executive-jxtqf/" target="_blank">Singapore Floating Production System Market Executive Market Perspective</a></p>

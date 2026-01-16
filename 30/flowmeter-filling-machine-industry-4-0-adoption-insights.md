@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flowmeter-filling-machine-industry-40-adoption-insights-eqb1f/" target="_blank">Flowmeter Filling Machine Industry 4.0 Adoption Insights</a></p>

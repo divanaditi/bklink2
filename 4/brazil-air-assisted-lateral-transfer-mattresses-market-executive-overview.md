@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-air-assisted-lateral-transfer-mattresses-market-executive-o7onf/" target="_blank">Brazil Air-assisted Lateral Transfer Mattresses Market Executive Overview</a></p>

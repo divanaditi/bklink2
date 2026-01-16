@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/first-article-inspection-market-innovation-deployment-xs5re/" target="_blank">First Article Inspection Market Innovation Deployment Trends</a></p>

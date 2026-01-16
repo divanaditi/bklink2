@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sewn-open-mouth-bags-market-size-marketpulse-intel-market-58scf/" target="_blank">Sewn Open Mouth Bags Market Size</a></p>

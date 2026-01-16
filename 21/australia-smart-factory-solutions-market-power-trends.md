@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-factory-solutions-market-power-qnene/" target="_blank">Australia Smart Factory Solutions Market Power Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/x-band-radar-professional-market-innovation-deployment-79yff/" target="_blank">X-band Radar Professional Market Innovation Deployment Trends</a></p>

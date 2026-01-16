@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-medium-voltage-inverter-market-outlook-strategy-bbzmf/" target="_blank">Australia Medium voltage Inverter Market Outlook and Strategy</a></p>

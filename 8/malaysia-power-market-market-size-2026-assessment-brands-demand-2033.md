@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-power-market-size-2026-assessment-9d2lf/" target="_blank">Malaysia Power Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

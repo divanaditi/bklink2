@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mechanical-ventilators-market-competitive-zaede/" target="_blank">Latin America Mechanical Ventilators Market Competitive Maturity Assessment</a></p>

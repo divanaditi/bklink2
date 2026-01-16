@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iprobenfos-cas-26087-47-8-industry-40-adoption-et2gf/" target="_blank">Iprobenfos Cas 26087-47-8 Industry 4.0 Adoption Status</a></p>

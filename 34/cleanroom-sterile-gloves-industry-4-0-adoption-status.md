@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cleanroom-sterile-gloves-industry-40-adoption-yyspe/" target="_blank">Cleanroom Sterile Gloves Industry 4.0 Adoption Status</a></p>

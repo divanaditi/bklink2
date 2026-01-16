@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-glass-mat-thermoplastics-gmt-sheet-6gsjf/" target="_blank">Europe Glass Mat Thermoplastics (GMT) Sheet Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

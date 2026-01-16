@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-electric-planetary-winches-yym9f/" target="_blank">Saudi Arabia Electric Planetary Winches Market Readiness Summary</a></p>

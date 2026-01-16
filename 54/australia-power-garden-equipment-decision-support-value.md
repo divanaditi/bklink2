@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-power-garden-equipment-decision-support-value-qesvf/" target="_blank">Australia Power Garden Equipment Decision Support Value</a></p>

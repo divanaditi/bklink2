@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/axs-05-industry-40-adoption-effective-insights-business-agency-t4hvf/" target="_blank">Axs-05 Industry 4.0 Adoption</a></p>

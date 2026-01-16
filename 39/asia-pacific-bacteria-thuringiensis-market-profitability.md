@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-bacteria-thuringiensis-market-profitability-wpd5e/" target="_blank">Asia Pacific Bacteria Thuringiensis Market Profitability</a></p>

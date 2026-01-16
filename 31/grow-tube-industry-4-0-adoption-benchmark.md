@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grow-tube-industry-40-adoption-benchmark-lexexl-global-feyhe/" target="_blank">Grow Tube Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-measurement-software-market-innovation-stability-gerge/" target="_blank">3d Measurement Software Market Innovation Stability</a></p>

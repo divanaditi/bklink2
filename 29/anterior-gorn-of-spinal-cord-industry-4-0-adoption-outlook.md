@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anterior-gorn-spinal-cord-industry-40-adoption-jm9mf/" target="_blank">Anterior Gorn Of Spinal Cord Industry 4.0 Adoption Outlook</a></p>

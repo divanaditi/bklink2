@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-based-smart-lock-industry-40-adoption-status-badme/" target="_blank">Bluetooth Based Smart Lock Industry 4.0 Adoption Status</a></p>

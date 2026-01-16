@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-cam-follower-industry-40-adoption-analysis-jmrbf/" target="_blank">Automotive Cam Follower Industry 4.0 Adoption Analysis</a></p>

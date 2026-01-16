@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airport-self-service-industry-40-adoption-outlook-9ifff/" target="_blank">Airport Self Service Industry 4.0 Adoption Outlook</a></p>

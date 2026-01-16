@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-blender-industry-40-adoption-insights-s3krf/" target="_blank">Mobile Blender Industry 4.0 Adoption Insights</a></p>

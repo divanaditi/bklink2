@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-world-sanitary-napkin-qmfff/" target="_blank">Middle East and Africa World Sanitary Napkin Market Penetration</a></p>

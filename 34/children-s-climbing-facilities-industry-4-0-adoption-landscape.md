@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/childrens-climbing-facilities-industry-40-adoption-landscape-xen2e/" target="_blank">Children's Climbing Facilities Industry 4.0 Adoption Landscape</a></p>

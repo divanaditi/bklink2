@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pay-to-play-p2p-mmo-games-market-4qmhe/" target="_blank">Latin America Pay-to-play (P2P) MMO Games Market Industry Competitive Balance</a></p>

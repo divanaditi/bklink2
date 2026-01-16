@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-pipe-cutter-industry-40-adoption-trends-digitals-dynamos-yv3ue/" target="_blank">Electric Pipe Cutter Industry 4.0 Adoption Trends</a></p>

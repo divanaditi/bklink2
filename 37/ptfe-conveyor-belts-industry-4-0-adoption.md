@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ptfe-conveyor-belts-industry-40-adoption-technology-research-trend-ijzef/" target="_blank">Ptfe Conveyor Belts Industry 4.0 Adoption</a></p>

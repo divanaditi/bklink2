@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-packing-cloth-tape-market-umnwf/" target="_blank">Middle East and Africa Packing Cloth Tape Market Positioning Summary</a></p>

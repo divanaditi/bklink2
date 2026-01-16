@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-nitrofertilizer-customer-intelligence-dudyf/" target="_blank">Brazil Nitrofertilizer Customer Intelligence Role</a></p>

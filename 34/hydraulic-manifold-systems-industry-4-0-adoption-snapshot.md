@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-manifold-systems-industry-40-adoption-snapshot-ipujf/" target="_blank">Hydraulic Manifold Systems Industry 4.0 Adoption Snapshot</a></p>

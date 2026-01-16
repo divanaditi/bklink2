@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-handheld-pulmonary-function-ythyf/" target="_blank">United Arab Emirates (UAE) Handheld Pulmonary Function Tester Market Innovation Pipeline</a></p>

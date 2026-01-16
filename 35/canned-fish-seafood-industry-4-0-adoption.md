@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canned-fish-seafood-industry-40-adoption-t01le/" target="_blank">Canned Fish-seafood Industry 4.0 Adoption</a></p>

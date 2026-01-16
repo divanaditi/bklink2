@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-operating-room-market-technology-innovation-do2uf/" target="_blank">Digital Operating Room Market Technology Innovation Landscape</a></p>

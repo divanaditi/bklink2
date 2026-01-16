@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-emergency-medical-transportation-service-industry-y5l2f/" target="_blank">Non-emergency Medical Transportation Service Industry 4.0 Adoption Outlook</a></p>

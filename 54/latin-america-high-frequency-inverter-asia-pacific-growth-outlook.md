@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-frequency-inverter-asia-pacific-d7jof/" target="_blank">Latin America High Frequency Inverter Asia-Pacific Growth Outlook</a></p>

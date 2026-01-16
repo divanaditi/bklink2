@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-blockchain-small-medium-business-market-94p8e/" target="_blank">Singapore Blockchain in Small and Medium Business Market AI Digital Transformation</a></p>

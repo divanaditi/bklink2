@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pha-phb-opportunity-mapping-ecometrics-insights-pqvnc/" target="_blank">Singapore Pha And Phb Opportunity Mapping</a></p>

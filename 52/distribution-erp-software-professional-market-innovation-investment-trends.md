@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distribution-erp-software-professional-market-vmque/" target="_blank">Distribution Erp Software Professional Market Innovation Investment Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-operational-analytics-market-competitive-ecosystem-qizie/" target="_blank">Singapore Operational Analytics Market Competitive Ecosystem Mapping</a></p>

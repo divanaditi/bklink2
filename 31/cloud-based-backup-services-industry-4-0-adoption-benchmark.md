@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-backup-services-industry-40-adoption-benchmark-zcewe/" target="_blank">Cloud Based Backup Services Industry 4.0 Adoption Benchmark</a></p>

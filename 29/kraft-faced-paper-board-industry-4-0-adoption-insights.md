@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kraft-faced-paperboard-industry-40-adoption-bxn5f/" target="_blank">Kraft Faced Paper/board Industry 4.0 Adoption Insights</a></p>

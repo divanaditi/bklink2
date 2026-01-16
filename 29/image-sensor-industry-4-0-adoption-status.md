@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/image-sensor-industry-40-adoption-status-revenue-rockets-research-idm5f/" target="_blank">Image Sensor Industry 4.0 Adoption Status</a></p>

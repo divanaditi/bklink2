@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agriculture-m2m-market-innovation-structure-jhsse/" target="_blank">Agriculture M2m Market Innovation Structure</a></p>

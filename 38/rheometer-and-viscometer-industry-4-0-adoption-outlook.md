@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rheometer-viscometer-industry-40-adoption-outlook-vnclf/" target="_blank">Rheometer And Viscometer Industry 4.0 Adoption Outlook</a></p>

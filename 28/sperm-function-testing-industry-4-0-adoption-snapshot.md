@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sperm-function-testing-industry-40-adoption-snapshot-m4bhf/" target="_blank">Sperm Function Testing Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garment-tags-labels-industry-40-adoption-insights-rrq6e/" target="_blank">Garment Tags And Labels Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orbital-vibrator-industry-40-market-adoption-nw4jf/" target="_blank">Orbital Vibrator Industry 4.0 Market Adoption</a></p>

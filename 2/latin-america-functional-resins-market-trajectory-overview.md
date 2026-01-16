@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-functional-resins-market-trajectory-overview-bl5uf/" target="_blank">Latin America Functional Resins Market Trajectory Overview</a></p>

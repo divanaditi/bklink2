@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-light-sources-endoscopy-market-strategic-summary-vo7mf/" target="_blank">Brazil Light Sources for Endoscopy Market Strategic Market Summary</a></p>

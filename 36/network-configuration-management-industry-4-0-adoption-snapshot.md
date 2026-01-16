@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-configuration-management-industry-zgpsf/" target="_blank">Network Configuration Management Industry 4.0 Adoption Snapshot</a></p>

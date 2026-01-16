@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/batteries-heat-resistant-coating-industry-40-adoption-ihiof/" target="_blank">Batteries Heat Resistant Coating Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-off-board-electric-vehicle-charger-evc-market-12khf/" target="_blank">Europe Off-Board Electric Vehicle Charger (EVC) Market Market Segments, Demand & CAGR 2026-2033</a></p>

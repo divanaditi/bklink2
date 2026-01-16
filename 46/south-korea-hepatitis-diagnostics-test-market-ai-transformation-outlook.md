@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hepatitis-diagnostics-test-market-ai-transformation-ss7ce/" target="_blank">South Korea Hepatitis Diagnostics Test Market AI Transformation Outlook</a></p>

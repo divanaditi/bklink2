@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-publishing-industry-40-adoption-az3se/" target="_blank">Electronic Publishing Industry 4.0 Adoption Landscape</a></p>

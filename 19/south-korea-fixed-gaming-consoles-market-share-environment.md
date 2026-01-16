@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fixed-gaming-consoles-market-share-environment-jc44f/" target="_blank">South Korea Fixed Gaming Consoles Market Share Environment</a></p>

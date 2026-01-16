@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-arc-remelting-var-furnaces-industry-40-adoption-3oguf/" target="_blank">Vacuum Arc Remelting (var) Furnaces Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-reinverting-operating-lens-systems-market-competitive-hk9qe/" target="_blank">Latin America Reinverting Operating Lens Systems Market Competitive Advantage Mapping</a></p>

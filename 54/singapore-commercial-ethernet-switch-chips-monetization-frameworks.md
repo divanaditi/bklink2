@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-ethernet-switch-chips-monetization-tdpcc/" target="_blank">Singapore Commercial Ethernet Switch Chips Monetization Frameworks</a></p>

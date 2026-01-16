@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-center-hyper-converged-infrastructure-hci-industry-6b90f/" target="_blank">Data Center Hyper-converged Infrastructure (hci) Industry 4.0 Adoption Status</a></p>

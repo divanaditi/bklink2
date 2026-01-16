@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/communications-processors-industry-40-adoption-landscape-brhuf/" target="_blank">Communications Processors Industry 4.0 Adoption Landscape</a></p>

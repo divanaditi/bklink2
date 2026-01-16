@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitinol-guidewires-industry-40-adoption-pulsewave-research-market-0czlf/" target="_blank">Nitinol Guidewires Industry 4.0 Adoption</a></p>

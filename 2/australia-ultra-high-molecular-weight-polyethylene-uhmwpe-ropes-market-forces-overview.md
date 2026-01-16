@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ultra-high-molecular-weight-polyethylene-k0vlf/" target="_blank">Australia Ultra High Molecular Weight Polyethylene (UHMWPE) Ropes Market Forces Overview</a></p>

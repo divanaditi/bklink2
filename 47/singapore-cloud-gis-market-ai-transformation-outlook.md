@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cloud-gis-market-ai-transformation-outlook-lexiqi-systems-z8gre/" target="_blank">Singapore Cloud GIS Market AI Transformation Outlook</a></p>

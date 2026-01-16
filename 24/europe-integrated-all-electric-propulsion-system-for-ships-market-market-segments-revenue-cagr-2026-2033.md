@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-integrated-all-electric-propulsion-system-5p47f/" target="_blank">Europe Integrated All Electric Propulsion System For Ships Market Market Segments, Revenue & CAGR 2026-2033</a></p>

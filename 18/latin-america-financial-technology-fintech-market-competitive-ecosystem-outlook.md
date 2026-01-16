@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-financial-technology-fintech-market-competitive-wjq8e/" target="_blank">Latin America Financial Technology (FinTech) Market Competitive Ecosystem Outlook</a></p>

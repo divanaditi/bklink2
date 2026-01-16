@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ammonium-lactate-market-innovation-readiness-lexiqh-group-4ojce/" target="_blank">Ammonium Lactate Market Innovation Readiness</a></p>

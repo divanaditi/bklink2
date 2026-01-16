@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-sterile-trash-bags-market-environmental-xu9jf/" target="_blank">United States Sterile Trash Bags Market Environmental Impact Evolution</a></p>

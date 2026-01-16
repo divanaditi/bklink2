@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-battery-powered-zero-turn-ride-on-lzczf/" target="_blank">North America Battery Powered Zero-turn Ride-on Mower Market Resource Efficiency Trends</a></p>

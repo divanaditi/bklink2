@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-engine-heat-pump-ghp-market-size-2026-tech-d1xmf/" target="_blank">Gas Engine Heat Pump (GHP) Market Market Size 2026 | Tech, Risk & ROI 2033</a></p>

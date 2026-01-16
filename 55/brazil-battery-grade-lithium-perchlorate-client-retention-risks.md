@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-battery-grade-lithium-perchlorate-client-retention-npoif/" target="_blank">Brazil Battery Grade Lithium Perchlorate Client Retention Risks</a></p>

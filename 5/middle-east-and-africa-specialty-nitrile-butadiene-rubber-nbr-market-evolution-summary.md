@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-specialty-nitrile-butadiene-4r14f/" target="_blank">Middle East and Africa Specialty Nitrile Butadiene Rubber (NBR) Market Evolution Summary</a></p>

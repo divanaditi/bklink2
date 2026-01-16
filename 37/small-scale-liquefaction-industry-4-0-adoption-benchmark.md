@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-scale-liquefaction-industry-40-adoption-jdfif/" target="_blank">Small-scale Liquefaction Industry 4.0 Adoption Benchmark</a></p>

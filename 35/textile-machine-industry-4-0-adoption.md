@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/textile-machine-industry-40-adoption-t8hhe/" target="_blank">Textile Machine Industry 4.0 Adoption</a></p>

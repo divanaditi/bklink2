@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-power-over-ethernet-poe-switches-industry-40-izlve/" target="_blank">Industrial Power-over-ethernet (poe) Switches Industry 4.0 Adoption Outlook</a></p>

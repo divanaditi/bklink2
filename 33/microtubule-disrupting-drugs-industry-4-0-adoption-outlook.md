@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microtubule-disrupting-drugs-industry-40-adoption-4lpxf/" target="_blank">Microtubule-disrupting Drugs Industry 4.0 Adoption Outlook</a></p>

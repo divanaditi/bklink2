@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-smart-stethoscopes-industry-40-lgmwf/" target="_blank">Medical Smart Stethoscopes Industry 4.0 Market Adoption</a></p>

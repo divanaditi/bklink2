@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-procurement-software-market-innovation-performance-wwqrf/" target="_blank">Marine Procurement Software Market Innovation Performance</a></p>

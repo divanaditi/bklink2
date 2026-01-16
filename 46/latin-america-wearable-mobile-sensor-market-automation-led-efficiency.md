@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wearable-mobile-sensor-market-automation-led-yvxqf/" target="_blank">Latin America Wearable Mobile Sensor Market Automation-Led Efficiency</a></p>

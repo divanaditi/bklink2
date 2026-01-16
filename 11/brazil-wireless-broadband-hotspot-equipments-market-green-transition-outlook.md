@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-broadband-hotspot-equipments-hu9df/" target="_blank">Brazil Wireless Broadband Hotspot Equipments Market Green Transition Outlook</a></p>

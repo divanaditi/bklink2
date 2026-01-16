@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inert-gas-generator-systems-iggs-industry-40-market-bacsc/" target="_blank">Inert Gas Generator Systems (iggs) Industry 4.0 Market Adoption</a></p>

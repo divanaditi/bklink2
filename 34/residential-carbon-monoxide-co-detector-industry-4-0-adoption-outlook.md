@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-carbon-monoxide-co-detector-industry-40-tncuf/" target="_blank">Residential Carbon Monoxide (co) Detector Industry 4.0 Adoption Outlook</a></p>

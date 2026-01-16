@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-journals-market-go-to-market-strategy-quanterz-holdings-gjlof/" target="_blank">Europe Journals Market Go-To-Market Strategy</a></p>

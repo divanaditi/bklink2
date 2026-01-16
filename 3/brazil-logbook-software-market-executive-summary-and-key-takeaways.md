@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-logbook-software-market-executive-summary-key-takeaways-2mz5f/" target="_blank">Brazil Logbook Software Market Executive Summary and Key Takeaways</a></p>

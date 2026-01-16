@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rare-earth-ore-industry-40-adoption-insights-s2gcf/" target="_blank">Rare Earth Ore Industry 4.0 Adoption Insights</a></p>

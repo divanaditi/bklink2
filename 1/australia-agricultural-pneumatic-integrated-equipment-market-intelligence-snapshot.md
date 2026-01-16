@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-agricultural-pneumatic-integrated-hjqff/" target="_blank">Australia Agricultural Pneumatic Integrated Equipment Market Intelligence Snapshot</a></p>

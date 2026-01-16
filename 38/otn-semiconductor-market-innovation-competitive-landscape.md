@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/otn-semiconductor-market-innovation-competitive-landscape-fwmaf/" target="_blank">Otn Semiconductor Market Innovation Competitive Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-aluminum-rolled-products-market-strategic-rivalry-ux28f/" target="_blank">Singapore Aluminum Rolled Products Market Strategic Rivalry Outlook</a></p>

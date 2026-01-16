@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sap-products-market-innovation-forces-data-driven-insights-agency-yp7ee/" target="_blank">Sap Products Market Innovation Forces</a></p>

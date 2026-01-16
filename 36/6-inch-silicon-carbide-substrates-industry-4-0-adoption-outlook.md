@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/6-inch-silicon-carbide-substrates-industry-mee5f/" target="_blank">6-inch Silicon Carbide Substrates Industry 4.0 Adoption Outlook</a></p>

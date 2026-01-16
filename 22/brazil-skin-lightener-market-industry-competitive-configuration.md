@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-skin-lightener-market-industry-competitive-hzklf/" target="_blank">Brazil Skin Lightener Market Industry Competitive Configuration</a></p>

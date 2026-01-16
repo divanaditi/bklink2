@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-artificial-intelligence-accounting-8msse/" target="_blank">Latin America Artificial Intelligence in Accounting Market Power Trends</a></p>

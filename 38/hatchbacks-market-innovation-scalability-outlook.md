@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hatchbacks-market-innovation-scalability-outlook-hgfpf/" target="_blank">Hatchbacks Market Innovation Scalability Outlook</a></p>

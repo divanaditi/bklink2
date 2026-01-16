@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-power-transformer-100-mva-market-6h7af/" target="_blank">Middle East and Africa Power Transformer (100 MVA) Market Performance Overview</a></p>

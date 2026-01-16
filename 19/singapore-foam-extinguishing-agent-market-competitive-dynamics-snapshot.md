@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-foam-extinguishing-agent-market-competitive-tb4lf/" target="_blank">Singapore Foam Extinguishing Agent Market Competitive Dynamics Snapshot</a></p>

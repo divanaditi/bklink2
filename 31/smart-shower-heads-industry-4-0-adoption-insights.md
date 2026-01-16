@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-shower-heads-industry-40-adoption-insights-nzqxe/" target="_blank">Smart Shower Heads Industry 4.0 Adoption Insights</a></p>

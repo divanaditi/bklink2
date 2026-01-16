@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-professional-services-market-ai-automation-uau1e/" target="_blank">South Korea Professional Services Market AI & Automation Transformation</a></p>

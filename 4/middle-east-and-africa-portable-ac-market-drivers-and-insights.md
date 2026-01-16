@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-ac-market-drivers-insights-ed1uf/" target="_blank">Middle East and Africa Portable AC Market Drivers and Insights</a></p>

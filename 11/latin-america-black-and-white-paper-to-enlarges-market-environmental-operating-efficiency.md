@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-black-white-paper-enlarges-market-environmental-pcrcf/" target="_blank">Latin America Black And White Paper To Enlarges Market Environmental Operating Efficiency</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-foreign-exchange-market-competitive-xphze/" target="_blank">Latin America Foreign Exchange Market Competitive Pressure Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airplane-deicing-fluid-industry-40-6n9hf/" target="_blank">Airplane Deicing Fluid Industry 4.0 Adoption Analysis</a></p>

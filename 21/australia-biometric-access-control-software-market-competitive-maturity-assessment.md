@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-biometric-access-control-software-market-competitive-jffpe/" target="_blank">Australia Biometric Access Control Software Market Competitive Maturity Assessment</a></p>

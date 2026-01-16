@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-wood-board-jointing-machines-industry-pi4ze/" target="_blank">High Frequency Wood Board Jointing Machines Industry 4.0 Adoption Status</a></p>

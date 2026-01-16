@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-axis-micropower-accelerometer-market-innovation-sozvf/" target="_blank">3 Axis Micropower Accelerometer Market Innovation Performance</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-off-highway-dump-truck-market-strategic-power-kobwf/" target="_blank">Malaysia Off-highway Dump Truck Market Strategic Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-liquefied-natural-gas-carrier-market-ai-muv5e/" target="_blank">South Korea Liquefied Natural Gas Carrier Market AI Cost Optimization</a></p>

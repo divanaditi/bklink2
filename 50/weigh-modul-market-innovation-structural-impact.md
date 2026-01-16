@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weigh-modul-market-innovation-structural-impact-lexexp-systems-bjrte/" target="_blank">Weigh Modul Market Innovation Structural Impact</a></p>

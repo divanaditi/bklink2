@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uniaxial-geogrid-industry-40-adoption-datasage-market-jrtae/" target="_blank">Uniaxial Geogrid Industry 4.0 Adoption</a></p>

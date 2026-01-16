@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wrapping-equipment-market-ai-transformation-ofpie/" target="_blank">South Korea Wrapping Equipment Market AI Transformation Outlook</a></p>

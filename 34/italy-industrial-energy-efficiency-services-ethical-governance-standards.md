@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-industrial-energy-efficiency-services-ethical-governance-wogne/" target="_blank">Italy Industrial Energy Efficiency Services Ethical Governance Standards</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-wheel-balancing-machine-industry-40-tbclf/" target="_blank">Automotive Wheel Balancing Machine Industry 4.0 Adoption</a></p>

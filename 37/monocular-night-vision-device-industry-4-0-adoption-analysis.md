@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monocular-night-vision-device-industry-40-adoption-mxvgf/" target="_blank">Monocular Night Vision Device Industry 4.0 Adoption Analysis</a></p>

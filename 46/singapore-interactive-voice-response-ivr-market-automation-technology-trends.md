@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-interactive-voice-response-ivr-market-automation-sskoe/" target="_blank">Singapore Interactive Voice Response (IVR) Market Automation Technology Trends</a></p>

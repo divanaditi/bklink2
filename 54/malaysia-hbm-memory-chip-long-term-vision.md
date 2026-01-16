@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-hbm-memory-chip-long-term-vision-ecometrics-insights-ykesc/" target="_blank">Malaysia Hbm Memory Chip Long-Term Vision</a></p>

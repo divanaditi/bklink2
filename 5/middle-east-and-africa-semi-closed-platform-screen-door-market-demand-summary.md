@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-semi-closed-platform-screen-i34zf/" target="_blank">Middle East and Africa Semi Closed Platform Screen Door Market Demand Summary</a></p>

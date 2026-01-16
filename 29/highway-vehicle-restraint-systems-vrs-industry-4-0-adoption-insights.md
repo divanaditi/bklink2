@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/highway-vehicle-restraint-systems-vrs-industry-40-jji3f/" target="_blank">Highway Vehicle Restraint Systems (vrs) Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-precision-machining-service-industry-40-adoption-gm15f/" target="_blank">Aerospace Precision Machining Service Industry 4.0 Adoption Benchmark</a></p>

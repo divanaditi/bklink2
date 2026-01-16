@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scan-pen-professional-market-innovation-adoption-wxmqe/" target="_blank">Scan Pen Professional Market Innovation Adoption Barriers</a></p>

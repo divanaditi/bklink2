@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dsl-modem-market-momentum-summary-hgx4f/" target="_blank">Singapore DSL Modem Market Momentum Summary</a></p>

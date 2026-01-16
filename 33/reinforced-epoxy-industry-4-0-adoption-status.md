@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reinforced-epoxy-industry-40-adoption-status-data-navigators-market-1gltf/" target="_blank">Reinforced Epoxy Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/avocado-professional-market-innovation-intensity-lje7f/" target="_blank">Avocado Professional Market Innovation Intensity Analysis</a></p>

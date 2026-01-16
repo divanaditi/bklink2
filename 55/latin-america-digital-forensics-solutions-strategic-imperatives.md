@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-forensics-solutions-ahtzf/" target="_blank">Latin America Digital Forensics Solutions Strategic Imperatives</a></p>

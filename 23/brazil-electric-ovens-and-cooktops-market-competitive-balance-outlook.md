@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-ovens-cooktops-market-competitive-balance-rt1af/" target="_blank">Brazil Electric Ovens and Cooktops Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inspection-crawlers-industry-40-adoption-trends-lexiqh-solutions-j415e/" target="_blank">Inspection Crawlers Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ccd-color-sorter-industry-40-adoption-status-sglhe/" target="_blank">Ccd Color Sorter Industry 4.0 Adoption Status</a></p>

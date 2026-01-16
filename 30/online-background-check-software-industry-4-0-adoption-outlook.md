@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-background-check-software-industry-40-adoption-csotf/" target="_blank">Online Background Check Software Industry 4.0 Adoption Outlook</a></p>

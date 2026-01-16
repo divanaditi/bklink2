@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-capital-market-size-2026-roi-leaders-regions-bwotf/" target="_blank">Europe Capital Market Market Size 2026 | ROI, Leaders & Regions 2033</a></p>

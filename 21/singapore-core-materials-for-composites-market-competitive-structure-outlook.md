@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-core-materials-composites-market-competitive-kp4ae/" target="_blank">Singapore Core Materials for Composites Market Competitive Structure Outlook</a></p>

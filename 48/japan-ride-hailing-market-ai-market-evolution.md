@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ride-hailing-market-ai-evolution-deeptrend-analytics-ony2f/" target="_blank">Japan Ride Hailing Market AI Market Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amino-silicone-resin-market-innovation-industry-wpoef/" target="_blank">Amino Silicone Resin Market Innovation Industry Outlook</a></p>

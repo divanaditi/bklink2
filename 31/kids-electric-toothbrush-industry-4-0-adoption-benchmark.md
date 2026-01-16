@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kids-electric-toothbrush-industry-40-adoption-benchmark-vfree/" target="_blank">Kids Electric Toothbrush Industry 4.0 Adoption Benchmark</a></p>

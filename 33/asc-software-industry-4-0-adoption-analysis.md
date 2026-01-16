@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asc-software-industry-40-adoption-analysis-the-funnel-fixer-media-tfl8f/" target="_blank">Asc Software Industry 4.0 Adoption Analysis</a></p>

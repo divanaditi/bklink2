@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-resonance-imaging-mri-compatible-ventilator-lagec/" target="_blank">Magnetic Resonance Imaging (mri) Compatible Ventilator Industry 4.0 Adoption Analysis</a></p>

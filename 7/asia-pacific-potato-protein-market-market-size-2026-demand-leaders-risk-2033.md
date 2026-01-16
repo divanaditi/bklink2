@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-potato-protein-market-size-2026-demand-68x3f/" target="_blank">Asia Pacific Potato Protein Market Market Size 2026 | Demand, Leaders & Risk 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/civil-amphibious-boat-industry-40-adoption-insights-lexiqf-dynamics-jizpe/" target="_blank">Civil Amphibious Boat Industry 4.0 Adoption Insights</a></p>

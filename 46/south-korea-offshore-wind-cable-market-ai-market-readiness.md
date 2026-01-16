@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-offshore-wind-cable-market-ai-readiness-2hzgf/" target="_blank">South Korea Offshore Wind Cable Market AI Market Readiness</a></p>

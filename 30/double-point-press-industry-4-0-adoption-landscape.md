@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-point-press-industry-40-adoption-landscape-jpauf/" target="_blank">Double Point Press Industry 4.0 Adoption Landscape</a></p>

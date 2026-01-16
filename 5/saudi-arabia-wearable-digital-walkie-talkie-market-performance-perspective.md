@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-wearable-digital-walkie-talkie-market-performance-a2ctf/" target="_blank">Saudi Arabia Wearable Digital Walkie-Talkie Market Performance Perspective</a></p>

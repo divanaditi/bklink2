@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-flexo-gravure-inks-market-strategic-industry-gegte/" target="_blank">Singapore Flexo and Gravure Inks Market Strategic Industry Competition</a></p>

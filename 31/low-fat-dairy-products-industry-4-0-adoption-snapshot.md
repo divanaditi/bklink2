@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-fat-dairy-products-industry-40-adoption-ecthe/" target="_blank">Low Fat Dairy Products Industry 4.0 Adoption Snapshot</a></p>

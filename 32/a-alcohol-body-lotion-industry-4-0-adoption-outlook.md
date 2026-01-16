@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alcohol-body-lotion-industry-40-adoption-outlook-dnsdf/" target="_blank">A Alcohol Body Lotion Industry 4.0 Adoption Outlook</a></p>

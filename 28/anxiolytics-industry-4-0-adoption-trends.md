@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anxiolytics-industry-40-adoption-trends-business-intelligence-vault-qn9if/" target="_blank">Anxiolytics Industry 4.0 Adoption Trends</a></p>

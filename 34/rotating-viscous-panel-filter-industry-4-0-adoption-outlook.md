@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotating-viscous-panel-filter-industry-40-adoption-wsurc/" target="_blank">Rotating Viscous Panel Filter Industry 4.0 Adoption Outlook</a></p>

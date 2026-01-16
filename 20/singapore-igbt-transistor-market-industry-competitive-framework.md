@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-igbt-transistor-market-industry-tnmff/" target="_blank">Singapore IGBT Transistor Market Industry Competitive Framework</a></p>

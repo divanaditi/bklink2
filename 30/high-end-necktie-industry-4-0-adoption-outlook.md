@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-end-necktie-industry-40-adoption-outlook-consumer-patterns-48u7e/" target="_blank">High-end Necktie Industry 4.0 Adoption Outlook</a></p>

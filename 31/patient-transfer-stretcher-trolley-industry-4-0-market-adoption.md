@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patient-transfer-stretcher-trolley-industry-40-market-adoption-eogde/" target="_blank">Patient Transfer Stretcher Trolley Industry 4.0 Market Adoption</a></p>

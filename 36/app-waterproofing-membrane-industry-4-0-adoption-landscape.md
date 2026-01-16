@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/app-waterproofing-membrane-industry-40-adoption-landscape-9yraf/" target="_blank">App Waterproofing Membrane Industry 4.0 Adoption Landscape</a></p>

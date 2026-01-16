@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-livestock-monitoring-market-competitive-782hf/" target="_blank">Latin America Livestock Monitoring Market Competitive Environment Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/credit-microcredit-market-innovation-technology-trends-b0s3f/" target="_blank">Credit And Microcredit Market Innovation Technology Trends Analysis</a></p>

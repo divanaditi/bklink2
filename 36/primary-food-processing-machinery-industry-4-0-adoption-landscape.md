@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-food-processing-machinery-industry-40-w5efe/" target="_blank">Primary Food Processing Machinery Industry 4.0 Adoption Landscape</a></p>

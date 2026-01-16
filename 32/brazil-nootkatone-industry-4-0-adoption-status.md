@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-nootkatone-industry-40-adoption-status-tffef/" target="_blank">Brazil Nootkatone Industry 4.0 Adoption Status</a></p>

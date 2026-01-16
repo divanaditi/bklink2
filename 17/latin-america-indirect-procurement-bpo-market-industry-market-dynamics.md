@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-indirect-procurement-bpo-market-industry-dynamics-vgdhe/" target="_blank">Latin America Indirect Procurement BPO Market Industry Market Dynamics</a></p>

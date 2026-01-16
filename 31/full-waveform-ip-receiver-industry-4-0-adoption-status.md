@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-waveform-ip-receiver-industry-40-yhkje/" target="_blank">Full Waveform Ip Receiver Industry 4.0 Adoption Status</a></p>

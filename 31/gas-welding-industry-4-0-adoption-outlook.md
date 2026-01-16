@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-welding-industry-40-adoption-outlook-market-radars-92vae/" target="_blank">Gas Welding Industry 4.0 Adoption Outlook</a></p>

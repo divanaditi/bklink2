@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-therapeutic-apparatus-market-innovation-19znf/" target="_blank">Ultrasonic Therapeutic Apparatus Market Innovation Growth Drivers</a></p>

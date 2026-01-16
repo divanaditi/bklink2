@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-ethernet-chip-industry-40-adoption-trendora-analytics-eoidf/" target="_blank">Automotive Ethernet Chip Industry 4.0 Adoption</a></p>

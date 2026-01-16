@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pouring-type-current-transformer-market-qalff/" target="_blank">Latin America Pouring Type Current Transformer Market Structure Insights</a></p>

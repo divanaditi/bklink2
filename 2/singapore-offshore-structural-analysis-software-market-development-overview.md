@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-offshore-structural-analysis-software-market-fdcdf/" target="_blank">Singapore Offshore Structural Analysis Software Market Development Overview</a></p>

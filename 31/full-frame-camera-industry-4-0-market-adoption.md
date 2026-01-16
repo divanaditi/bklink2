@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-frame-camera-industry-40-market-adoption-ndlhe/" target="_blank">Full Frame Camera Industry 4.0 Market Adoption</a></p>

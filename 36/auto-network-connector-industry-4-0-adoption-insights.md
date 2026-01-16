@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-network-connector-industry-40-adoption-uidpf/" target="_blank">Auto Network Connector Industry 4.0 Adoption Insights</a></p>

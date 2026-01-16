@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neurosyphilis-industry-40-adoption-landscape-lexert-group-rihie/" target="_blank">Neurosyphilis Industry 4.0 Adoption Landscape</a></p>

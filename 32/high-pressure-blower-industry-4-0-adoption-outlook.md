@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-blower-industry-40-adoption-outlook-fg9wf/" target="_blank">High Pressure Blower Industry 4.0 Adoption Outlook</a></p>

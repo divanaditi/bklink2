@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-drawing-sketching-software-market-overview-audlf/" target="_blank">Brazil Digital Drawing & Sketching Software Market Overview and Implications</a></p>

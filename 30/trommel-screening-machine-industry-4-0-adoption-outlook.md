@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trommel-screening-machine-industry-40-adoption-11t3f/" target="_blank">Trommel Screening Machine Industry 4.0 Adoption Outlook</a></p>

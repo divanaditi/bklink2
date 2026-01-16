@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/course-pointer-market-innovation-strategy-outlook-trend-watchtower-06j4f/" target="_blank">Course Pointer Market Innovation Strategy Outlook</a></p>

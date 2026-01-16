@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aviation-document-distribution-software-industry-40-n26tf/" target="_blank">Aviation Document Distribution Software Industry 4.0 Adoption Outlook</a></p>

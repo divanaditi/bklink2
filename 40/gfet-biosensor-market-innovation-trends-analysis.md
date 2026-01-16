@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gfet-biosensor-market-innovation-trends-analysis-3pv1f/" target="_blank">Gfet Biosensor Market Innovation Trends Analysis</a></p>

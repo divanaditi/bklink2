@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/houseware-industry-40-adoption-snapshot-creative-nexgen-studio-a0vuf/" target="_blank">Houseware Industry 4.0 Adoption Snapshot</a></p>

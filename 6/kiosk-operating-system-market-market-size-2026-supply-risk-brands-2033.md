@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kiosk-operating-system-market-size-2026-supply-qfjqf/" target="_blank">Kiosk Operating System Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

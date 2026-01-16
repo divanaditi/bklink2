@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-scale-precision-machining-industry-yrlmf/" target="_blank">Nano-scale Precision Machining Industry 4.0 Adoption Insights</a></p>

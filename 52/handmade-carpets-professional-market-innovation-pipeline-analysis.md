@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handmade-carpets-professional-market-innovation-pipeline-bozme/" target="_blank">Handmade Carpets Professional Market Innovation Pipeline Analysis</a></p>

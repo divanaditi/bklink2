@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-alpha-plating-materials-industry-40-adoption-u9frf/" target="_blank">Low Alpha Plating Materials Industry 4.0 Adoption Trends</a></p>

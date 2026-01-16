@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-programmable-automation-controller-pac-market-hhkhf/" target="_blank">Singapore Programmable Automation Controller (PAC) Market Signals Summary</a></p>

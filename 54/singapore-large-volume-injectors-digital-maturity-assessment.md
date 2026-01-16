@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-large-volume-injectors-digital-maturity-oa07f/" target="_blank">Singapore Large Volume Injectors Digital Maturity Assessment</a></p>

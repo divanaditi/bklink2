@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semiconductor-glass-wafer-market-industry-9o9rf/" target="_blank">Latin America Semiconductor Glass Wafer Market Industry Rivalry Landscape</a></p>

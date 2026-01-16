@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-surgical-navigation-software-market-strategic-n2xnf/" target="_blank">Brazil Surgical Navigation Software Market Strategic Summary and Insights</a></p>

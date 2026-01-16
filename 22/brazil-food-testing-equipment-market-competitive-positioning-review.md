@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-food-testing-equipment-market-competitive-sq8jf/" target="_blank">Brazil Food Testing Equipment Market Competitive Positioning Review</a></p>

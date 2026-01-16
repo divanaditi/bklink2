@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ultrasonic-proximity-switch-market-competitive-h5kbf/" target="_blank">Brazil Ultrasonic Proximity Switch Market Competitive Forces Landscape</a></p>

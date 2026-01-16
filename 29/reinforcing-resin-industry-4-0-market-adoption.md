@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reinforcing-resin-industry-40-market-adoption-nxoyf/" target="_blank">Reinforcing Resin Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexyl-2-methylbutyrate-cas-10032-15-2-industry-40-adoption-xmiec/" target="_blank">Hexyl 2-methylbutyrate Cas 10032-15-2 Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residual-aromatic-extract-industry-40-adoption-zm5cf/" target="_blank">Residual Aromatic Extract Industry 4.0 Adoption</a></p>

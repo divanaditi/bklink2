@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soil-gasr-market-innovation-technology-roadmap-3dakf/" target="_blank">Soil Gasr Market Innovation Technology Roadmap</a></p>

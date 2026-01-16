@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-healthcare-biomarkers-enterprise-demand-patterns-p2gkf/" target="_blank">Singapore Healthcare Biomarkers Enterprise Demand Patterns</a></p>

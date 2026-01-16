@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tactical-rpgs-market-sustainability-transformation-qppbf/" target="_blank">Singapore Tactical Rpgs Market Sustainability Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-2-chloroethanesulfonyl-chloride-market-qerhe/" target="_blank">Canada 2-chloroethanesulfonyl Chloride Market Environmental Value Chain Impact</a></p>

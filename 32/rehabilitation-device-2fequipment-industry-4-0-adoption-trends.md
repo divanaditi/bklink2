@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rehabilitation-device2fequipment-industry-x510f/" target="_blank">Rehabilitation Device%2fequipment Industry 4.0 Adoption Trends</a></p>

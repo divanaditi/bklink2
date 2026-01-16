@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sma-solar-microinverter-market-innovation-technology-x2ryf/" target="_blank">Sma Solar Microinverter Market Innovation Technology Impact</a></p>

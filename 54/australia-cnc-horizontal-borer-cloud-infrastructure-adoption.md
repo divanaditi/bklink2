@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cnc-horizontal-borer-cloud-infrastructure-3msxf/" target="_blank">Australia Cnc Horizontal Borer Cloud Infrastructure Adoption</a></p>

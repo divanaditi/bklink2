@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-utility-multiservice-platform-client-uxi3f/" target="_blank">Australia Utility Multiservice Platform Client Expectations Shift</a></p>

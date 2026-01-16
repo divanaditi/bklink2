@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-sodium-salt-124-triazole-industry-40-ll0ce/" target="_blank">Industrial Grade Sodium Salt 1,2,4 -triazole Industry 4.0 Adoption Trends</a></p>

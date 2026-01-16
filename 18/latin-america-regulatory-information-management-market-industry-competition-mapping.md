@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-regulatory-information-management-o0yoe/" target="_blank">Latin America Regulatory Information Management Market Industry Competition Mapping</a></p>

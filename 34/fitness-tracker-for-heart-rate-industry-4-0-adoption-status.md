@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fitness-tracker-heart-rate-industry-40-adoption-status-1hsce/" target="_blank">Fitness Tracker For Heart Rate Industry 4.0 Adoption Status</a></p>

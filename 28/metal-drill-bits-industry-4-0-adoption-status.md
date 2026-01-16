@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-drill-bits-industry-40-adoption-status-hyttf/" target="_blank">Metal Drill Bits Industry 4.0 Adoption Status</a></p>

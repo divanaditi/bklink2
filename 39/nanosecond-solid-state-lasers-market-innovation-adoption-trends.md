@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanosecond-solid-state-lasers-market-innovation-adoption-hfa8e/" target="_blank">Nanosecond Solid State Lasers Market Innovation Adoption Trends</a></p>

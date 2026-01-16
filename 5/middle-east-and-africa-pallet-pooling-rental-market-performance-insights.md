@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pallet-pooling-rental-market-performance-m2yhf/" target="_blank">Middle East and Africa Pallet Pooling (Rental) Market Performance Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-screwing-fastener-plastic-market-innovation-mzjjf/" target="_blank">Direct Screwing Fastener Into Plastic Market Innovation Intensity Analysis</a></p>

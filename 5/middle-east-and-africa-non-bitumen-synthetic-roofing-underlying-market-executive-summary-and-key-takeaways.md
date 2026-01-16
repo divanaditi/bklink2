@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-bitumen-synthetic-roofing-19rif/" target="_blank">Middle East and Africa Non-bitumen Synthetic Roofing Underlying Market Executive Summary and Key Takeaways</a></p>

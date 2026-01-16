@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pressure-sensor-glow-plug-industry-40-adoption-landscape-lwadf/" target="_blank">Pressure Sensor Glow Plug Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mobile-peer-to-peer-p2p-money-transfer-market-e4tve/" target="_blank">Latin America Mobile Peer-To-Peer (P2P) Money Transfer Market Strategic Market Power</a></p>

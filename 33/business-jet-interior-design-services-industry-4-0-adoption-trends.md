@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-jet-interior-design-services-industry-40-adoption-kyuyf/" target="_blank">Business Jet Interior Design Services Industry 4.0 Adoption Trends</a></p>

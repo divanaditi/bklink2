@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/circuit-simulator-industry-40-adoption-trends-lexiqg-labs-g88oe/" target="_blank">Circuit Simulator Industry 4.0 Adoption Trends</a></p>

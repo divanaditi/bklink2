@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-phosphorus-insecticides-market-innovation-yvzvf/" target="_blank">Organic Phosphorus Insecticides Market Innovation Fundamentals</a></p>

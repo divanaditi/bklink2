@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bunnchinn-market-innovation-forces-zenith-fusion-market-analysis-nnfvf/" target="_blank">Bunnchinn Market Innovation Forces</a></p>

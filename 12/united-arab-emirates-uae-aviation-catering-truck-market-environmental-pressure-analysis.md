@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-aviation-catering-truck-dvsnf/" target="_blank">United Arab Emirates (UAE) Aviation Catering Truck Market Environmental Pressure Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-shoe-gait-analysis-system-market-innovation-dynamics-lexiqp-labs-5hvpe/" target="_blank">In-shoe Gait Analysis System Market Innovation Dynamics</a></p>

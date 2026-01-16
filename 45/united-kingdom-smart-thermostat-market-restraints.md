@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smart-thermostat-market-restraints-nzcif/" target="_blank">United Kingdom Smart Thermostat Market Restraints</a></p>

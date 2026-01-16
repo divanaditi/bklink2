@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-elastic-therapeutic-zinc-paste-bandages-7dphf/" target="_blank">Brazil (Elastic Therapeutic) Zinc-paste Bandages Market Strategic Industry Snapshot</a></p>

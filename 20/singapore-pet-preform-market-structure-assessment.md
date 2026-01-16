@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pet-preform-market-structure-assessment-h14xf/" target="_blank">Singapore PET Preform Market Structure Assessment</a></p>

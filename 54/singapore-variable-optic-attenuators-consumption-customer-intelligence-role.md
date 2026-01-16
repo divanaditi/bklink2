@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-variable-optic-attenuators-consumption-oakvc/" target="_blank">Singapore Variable Optic Attenuators Consumption Customer Intelligence Role</a></p>

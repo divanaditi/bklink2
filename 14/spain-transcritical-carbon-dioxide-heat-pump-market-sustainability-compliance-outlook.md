@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-transcritical-carbon-dioxide-heat-pump-b9v2f/" target="_blank">Spain Transcritical Carbon Dioxide Heat Pump Market Sustainability Compliance Outlook</a></p>

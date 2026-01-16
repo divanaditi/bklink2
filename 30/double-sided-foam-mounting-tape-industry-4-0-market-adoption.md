@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-sided-foam-mounting-tape-industry-40-t6dfe/" target="_blank">Double Sided Foam Mounting Tape Industry 4.0 Market Adoption</a></p>

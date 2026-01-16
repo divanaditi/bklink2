@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-sleeves-industry-40-adoption-status-xjcgf/" target="_blank">Nylon Sleeves Industry 4.0 Adoption Status</a></p>

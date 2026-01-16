@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cattle-healthcare-market-industry-ojjvf/" target="_blank">Singapore Cattle healthcare Market Industry Competition Snapshot</a></p>

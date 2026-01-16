@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-receiving-tracking-software-market-ai-competitive-4rttf/" target="_blank">Japan Receiving and Tracking Software Market AI Competitive Landscape</a></p>

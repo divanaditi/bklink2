@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecular-sieve-desiccants-industry-40-adoption-trends-tr6yf/" target="_blank">Molecular Sieve Desiccants Industry 4.0 Adoption Trends</a></p>

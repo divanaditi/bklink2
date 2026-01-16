@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-speaker-mesh-market-structure-rx7ve/" target="_blank">Singapore Speaker Mesh Market Structure Snapshot</a></p>

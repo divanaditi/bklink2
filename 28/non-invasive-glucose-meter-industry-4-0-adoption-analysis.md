@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-glucose-meter-industry-40-adoption-analysis-wykjf/" target="_blank">Non-invasive Glucose Meter Industry 4.0 Adoption Analysis</a></p>

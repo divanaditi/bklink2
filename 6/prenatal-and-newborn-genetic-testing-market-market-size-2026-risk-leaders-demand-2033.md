@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prenatal-newborn-genetic-testing-market-size-2026-0liif/" target="_blank">Prenatal and Newborn Genetic Testing Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

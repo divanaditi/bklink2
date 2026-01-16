@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/international-money-transfer-software-industry-40-vdboe/" target="_blank">International Money Transfer Software Industry 4.0 Adoption Insights</a></p>

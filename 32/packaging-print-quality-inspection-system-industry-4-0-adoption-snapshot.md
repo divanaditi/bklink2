@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-print-quality-inspection-system-jwnmf/" target="_blank">Packaging Print Quality Inspection System Industry 4.0 Adoption Snapshot</a></p>

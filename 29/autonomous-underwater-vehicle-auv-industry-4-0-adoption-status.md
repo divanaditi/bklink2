@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-underwater-vehicle-auv-industry-40-aiakf/" target="_blank">Autonomous Underwater Vehicle (auv) Industry 4.0 Adoption Status</a></p>

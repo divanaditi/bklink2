@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kitchen-wall-cabinets-industry-40-adoption-trends-m4kgf/" target="_blank">Kitchen Wall Cabinets Industry 4.0 Adoption Trends</a></p>

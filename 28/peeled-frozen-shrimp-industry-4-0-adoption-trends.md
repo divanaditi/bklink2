@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peeled-frozen-shrimp-industry-40-adoption-r5cjf/" target="_blank">Peeled Frozen Shrimp Industry 4.0 Adoption Trends</a></p>

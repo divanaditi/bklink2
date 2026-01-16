@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-surgical-power-system-market-sustainability-aps7f/" target="_blank">United States Surgical Power System Market Sustainability Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-section-equipment-market-innovation-transformation-outlook-falmf/" target="_blank">Thin Section Equipment Market Innovation Transformation Outlook</a></p>

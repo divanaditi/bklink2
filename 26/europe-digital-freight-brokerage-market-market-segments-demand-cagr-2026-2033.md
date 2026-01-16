@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-freight-brokerage-market-segments-aatee/" target="_blank">Europe Digital Freight Brokerage Market Market Segments, Demand & CAGR 2026-2033</a></p>

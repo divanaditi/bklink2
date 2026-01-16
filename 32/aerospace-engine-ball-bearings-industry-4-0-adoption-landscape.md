@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-engine-ball-bearings-industry-mtkrf/" target="_blank">Aerospace Engine Ball Bearings Industry 4.0 Adoption Landscape</a></p>

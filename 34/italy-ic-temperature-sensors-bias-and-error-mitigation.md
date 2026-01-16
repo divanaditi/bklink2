@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-ic-temperature-sensors-bias-error-mitigation-lexiqh-group-ah42e/" target="_blank">Italy Ic Temperature Sensors Bias and Error Mitigation</a></p>

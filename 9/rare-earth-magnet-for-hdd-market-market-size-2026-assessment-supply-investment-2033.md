@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rare-earth-magnet-hdd-market-size-2026-assessment-supply-hrkhf/" target="_blank">Rare Earth Magnet for HDD Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

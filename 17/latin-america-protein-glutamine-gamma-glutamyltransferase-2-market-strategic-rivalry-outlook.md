@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-protein-glutamine-gamma-glutamyltransferase-gspve/" target="_blank">Latin America Protein Glutamine Gamma Glutamyltransferase 2 Market Strategic Rivalry Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pyrethroid-insecticide-market-development-fnrwf/" target="_blank">Latin America Pyrethroid Insecticide Market Development Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulp-based-degradable-disposable-paper-cup-industry-nchnf/" target="_blank">Pulp Based Degradable Disposable Paper Cup Industry 4.0 Adoption Benchmark</a></p>

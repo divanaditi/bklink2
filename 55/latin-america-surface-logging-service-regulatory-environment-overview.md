@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-surface-logging-service-regulatory-environment-kfs8f/" target="_blank">Latin America Surface Logging Service Regulatory Environment Overview</a></p>

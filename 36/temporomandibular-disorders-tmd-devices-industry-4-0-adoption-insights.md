@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temporomandibular-disorders-tmd-devices-industry-34qnf/" target="_blank">Temporomandibular Disorders (tmd) Devices Industry 4.0 Adoption Insights</a></p>

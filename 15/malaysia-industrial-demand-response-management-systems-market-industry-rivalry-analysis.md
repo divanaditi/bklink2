@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-demand-response-management-6dyxf/" target="_blank">Malaysia Industrial Demand Response Management Systems Market Industry Rivalry Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-trimethylolpropane-tricaprylatetricaprate-gyxqf/" target="_blank">Latin America Trimethylolpropane Tricaprylate/Tricaprate Market Strategic Rivalry Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cured-hot-melt-adhesive-industry-40-adoption-analysis-guwzf/" target="_blank">Cured Hot Melt Adhesive Industry 4.0 Adoption Analysis</a></p>

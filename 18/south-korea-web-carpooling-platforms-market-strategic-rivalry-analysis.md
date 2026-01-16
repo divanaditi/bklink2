@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-web-carpooling-platforms-market-strategic-ywr0f/" target="_blank">South Korea Web Carpooling Platforms Market Strategic Rivalry Analysis</a></p>

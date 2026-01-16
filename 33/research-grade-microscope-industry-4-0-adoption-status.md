@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/research-grade-microscope-industry-40-adoption-lgljf/" target="_blank">Research Grade Microscope Industry 4.0 Adoption Status</a></p>

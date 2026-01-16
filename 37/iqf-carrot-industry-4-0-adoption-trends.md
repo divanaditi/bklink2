@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iqf-carrot-industry-40-adoption-trends-dynamo-market-trends-dyzhf/" target="_blank">Iqf Carrot Industry 4.0 Adoption Trends</a></p>

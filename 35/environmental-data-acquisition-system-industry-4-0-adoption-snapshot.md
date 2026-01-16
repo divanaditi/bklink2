@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-data-acquisition-system-industry-7znye/" target="_blank">Environmental Data Acquisition System Industry 4.0 Adoption Snapshot</a></p>

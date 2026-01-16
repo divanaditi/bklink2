@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-phase-thyristor-power-controller-industry-ygpbf/" target="_blank">Single Phase Thyristor Power Controller Industry 4.0 Adoption Benchmark</a></p>

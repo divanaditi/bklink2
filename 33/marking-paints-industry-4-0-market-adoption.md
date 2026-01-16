@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marking-paints-industry-40-market-adoption-nebula-canyon-collective-aibnf/" target="_blank">Marking Paints Industry 4.0 Market Adoption</a></p>

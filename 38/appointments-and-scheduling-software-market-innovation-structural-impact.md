@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/appointments-scheduling-software-market-innovation-structural-qnkkf/" target="_blank">Appointments And Scheduling Software Market Innovation Structural Impact</a></p>

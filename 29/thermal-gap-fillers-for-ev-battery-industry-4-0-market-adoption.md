@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-gap-fillers-ev-battery-industry-40-market-mt1kf/" target="_blank">Thermal Gap Fillers For Ev Battery Industry 4.0 Market Adoption</a></p>

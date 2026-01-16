@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/milk-tablets-industry-40-adoption-snapshot-perceptra-insights-ukcmf/" target="_blank">Milk Tablets Industry 4.0 Adoption Snapshot</a></p>

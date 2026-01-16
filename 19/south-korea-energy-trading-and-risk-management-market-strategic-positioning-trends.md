@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-energy-trading-risk-management-market-bg24f/" target="_blank">South Korea Energy Trading and Risk Management Market Strategic Positioning Trends</a></p>

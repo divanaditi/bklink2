@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/o-cresol-industry-40-adoption-snapshot-visionary-market-strategies-jegcf/" target="_blank">O-cresol Industry 4.0 Adoption Snapshot</a></p>

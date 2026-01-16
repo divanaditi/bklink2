@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-preventive-maintenance-software-market-competitive-py7hf/" target="_blank">South Korea Preventive Maintenance Software Market Competitive Dynamics</a></p>

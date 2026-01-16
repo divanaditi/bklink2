@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indium-phosphide-inp-wafers-market-size-2026-leaders-ptlxe/" target="_blank">Indium Phosphide (InP) Wafers Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-radiology-information-system-market-innovation-3aboe/" target="_blank">Cloud-based Radiology Information System Market Innovation Trajectory Outlook</a></p>

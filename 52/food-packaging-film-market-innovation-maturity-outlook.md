@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-packaging-film-market-innovation-maturity-outlook-8wphe/" target="_blank">Food Packaging Film Market Innovation Maturity Outlook</a></p>

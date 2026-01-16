@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-satellite-remote-sensing-market-automation-re8he/" target="_blank">Singapore Satellite Remote Sensing Market Automation Growth Drivers</a></p>

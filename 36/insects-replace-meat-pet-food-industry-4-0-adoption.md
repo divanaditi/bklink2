@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insects-replace-meat-pet-food-industry-40-adoption-gnaqe/" target="_blank">Insects Replace Meat Pet Food Industry 4.0 Adoption</a></p>

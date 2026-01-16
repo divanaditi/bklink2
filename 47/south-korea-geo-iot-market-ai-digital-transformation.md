@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-geo-iot-market-ai-digital-transformation-w0cce/" target="_blank">South Korea Geo IoT Market AI Digital Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-penicillin-active-pharmaceutical-hjmne/" target="_blank">Latin America Penicillin Active Pharmaceutical Ingredients Market Strategic Competition Landscape</a></p>

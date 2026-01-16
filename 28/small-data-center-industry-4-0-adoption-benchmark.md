@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-data-center-industry-40-adoption-benchmark-85rhf/" target="_blank">Small Data Center Industry 4.0 Adoption Benchmark</a></p>

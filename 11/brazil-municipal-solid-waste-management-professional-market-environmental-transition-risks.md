@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-municipal-solid-waste-management-professional-wc0lf/" target="_blank">Brazil Municipal Solid Waste Management Professional Market Environmental Transition Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cpq-software-market-innovation-efficiency-impact-xnetf/" target="_blank">Cpq Software Market Innovation Efficiency Impact</a></p>

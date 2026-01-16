@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ms-polymer-adhesives-industry-40-adoption-outlook-bwg2f/" target="_blank">Ms Polymer Adhesives Industry 4.0 Adoption Outlook</a></p>

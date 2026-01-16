@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-superconducting-magnet-market-ksuef/" target="_blank">Singapore Superconducting Magnet Market Strategic Market Power</a></p>

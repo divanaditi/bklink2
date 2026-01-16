@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tennis-court-lighting-industry-40-adoption-outlook-ho0te/" target="_blank">Tennis Court Lighting Industry 4.0 Adoption Outlook</a></p>

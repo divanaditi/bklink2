@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-traction-bed-industry-40-adoption-analysis-sachin-chavan-rz0kf/" target="_blank">Orthopedic Traction Bed Industry 4.0 Adoption Analysis</a></p>

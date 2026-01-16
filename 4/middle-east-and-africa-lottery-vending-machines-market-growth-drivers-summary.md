@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-lottery-vending-machines-market-h6nxf/" target="_blank">Middle East and Africa Lottery Vending Machines Market Growth Drivers Summary</a></p>

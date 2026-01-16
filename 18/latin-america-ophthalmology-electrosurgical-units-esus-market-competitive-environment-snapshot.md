@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ophthalmology-electrosurgical-units-myy9e/" target="_blank">Latin America Ophthalmology Electrosurgical Units (ESUs) Market Competitive Environment Snapshot</a></p>

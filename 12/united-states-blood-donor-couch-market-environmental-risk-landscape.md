@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-blood-donor-couch-market-environmental-uxiuf/" target="_blank">United States Blood Donor Couch Market Environmental Risk Landscape</a></p>

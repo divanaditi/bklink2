@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-isotretinoin-drugs-market-gdhue/" target="_blank">Latin America Isotretinoin Drugs Market Industry Competitive Outlook</a></p>

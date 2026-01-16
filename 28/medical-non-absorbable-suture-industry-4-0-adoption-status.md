@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-non-absorbable-suture-industry-40-adoption-sfkrf/" target="_blank">Medical Non-absorbable Suture Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-voltage-mosfet-market-strategic-w9h6f/" target="_blank">Singapore High-voltage MOSFET Market Strategic Market Rivalry</a></p>

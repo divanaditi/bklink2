@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-vehicle-vital-signs-detection-tytvf/" target="_blank">United Arab Emirates (UAE) Vehicle Vital Signs Detection Radar Market Competitive Analysis</a></p>

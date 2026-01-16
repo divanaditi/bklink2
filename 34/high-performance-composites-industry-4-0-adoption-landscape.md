@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-composites-industry-40-adoption-landscape-vavre/" target="_blank">High Performance Composites Industry 4.0 Adoption Landscape</a></p>

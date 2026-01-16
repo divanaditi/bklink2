@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-dose-laundry-detergent-industry-40-adoption-os61e/" target="_blank">Single Dose Laundry Detergent Industry 4.0 Adoption Analysis</a></p>

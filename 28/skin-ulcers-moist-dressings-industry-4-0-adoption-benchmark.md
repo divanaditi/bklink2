@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-ulcers-moist-dressings-industry-40-adoption-benchmark-xuwif/" target="_blank">Skin Ulcers Moist Dressings Industry 4.0 Adoption Benchmark</a></p>

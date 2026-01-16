@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-infrared-thermometer-industry-40-market-adoption-qvqhf/" target="_blank">Industrial Infrared Thermometer Industry 4.0 Market Adoption</a></p>

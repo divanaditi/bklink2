@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-treatment-solution-wind-industry-rsrje/" target="_blank">Heat Treatment Solution For Wind Industry 4.0 Market Adoption</a></p>

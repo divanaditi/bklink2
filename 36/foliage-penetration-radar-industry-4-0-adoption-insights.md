@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foliage-penetration-radar-industry-40-adoption-insights-id52f/" target="_blank">Foliage Penetration Radar Industry 4.0 Adoption Insights</a></p>

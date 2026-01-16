@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oil-gas-mobility-professional-75tef/" target="_blank">Latin America Oil & Gas Mobility Professional Market Go-To-Market Strategy</a></p>

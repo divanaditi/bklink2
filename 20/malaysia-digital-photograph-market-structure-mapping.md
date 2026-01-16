@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-digital-photograph-market-structure-mapping-egoqf/" target="_blank">Malaysia Digital Photograph Market Structure Mapping</a></p>

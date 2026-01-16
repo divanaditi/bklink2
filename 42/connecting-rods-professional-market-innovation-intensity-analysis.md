@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connecting-rods-professional-market-innovation-35hpf/" target="_blank">Connecting Rods Professional Market Innovation Intensity Analysis</a></p>

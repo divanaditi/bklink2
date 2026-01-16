@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-photodiode-array-market-sustainability-investment-43o9e/" target="_blank">Italy Photodiode Array Market Sustainability Investment Outlook</a></p>

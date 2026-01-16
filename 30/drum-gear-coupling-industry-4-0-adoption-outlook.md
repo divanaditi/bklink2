@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drum-gear-coupling-industry-40-adoption-kdfoe/" target="_blank">Drum Gear Coupling Industry 4.0 Adoption Outlook</a></p>

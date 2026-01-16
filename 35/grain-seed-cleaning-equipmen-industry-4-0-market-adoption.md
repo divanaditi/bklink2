@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grain-seed-cleaning-equipmen-industry-40-nmnnf/" target="_blank">Grain & Seed Cleaning Equipmen Industry 4.0 Market Adoption</a></p>

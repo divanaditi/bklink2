@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forex-electronic-brokerage-system-industry-40-market-rhnnf/" target="_blank">Forex Electronic Brokerage System Industry 4.0 Market Adoption</a></p>

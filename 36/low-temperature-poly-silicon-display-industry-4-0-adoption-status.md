@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-temperature-poly-silicon-display-industry-ogyaf/" target="_blank">Low Temperature Poly-silicon Display Industry 4.0 Adoption Status</a></p>

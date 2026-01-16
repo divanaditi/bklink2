@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-catering-self-checkout-kiosk-market-opportunity-pvwaf/" target="_blank">Canada Catering Self-checkout Kiosk Market Opportunity Matrix</a></p>

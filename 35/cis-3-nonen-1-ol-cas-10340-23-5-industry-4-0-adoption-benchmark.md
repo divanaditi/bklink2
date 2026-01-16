@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cis-3-nonen-1-ol-cas-10340-23-5-industry-40-adoption-p1bif/" target="_blank">Cis-3-nonen-1-ol Cas 10340-23-5 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-storage-devices-industry-40-adoption-1ziqf/" target="_blank">Digital Storage Devices Industry 4.0 Adoption Snapshot</a></p>

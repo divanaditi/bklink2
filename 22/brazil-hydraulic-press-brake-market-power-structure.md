@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hydraulic-press-brake-market-power-structure-knowledge-ideas-4lopf/" target="_blank">Brazil Hydraulic Press Brake Market Power Structure</a></p>

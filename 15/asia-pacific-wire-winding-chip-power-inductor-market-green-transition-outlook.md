@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-wire-winding-chip-power-inductor-em8af/" target="_blank">Asia Pacific Wire-winding Chip Power Inductor Market Green Transition Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-patches-industry-40-adoption-status-axixn-dynamics-fyybe/" target="_blank">Dental Patches Industry 4.0 Adoption Status</a></p>

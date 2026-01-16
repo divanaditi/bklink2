@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-womens-health-diagnostics-market-structure-overview-zixxf/" target="_blank">Brazil Womens Health Diagnostics Market Structure Overview</a></p>

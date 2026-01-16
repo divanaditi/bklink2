@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/petrochemical-wastewater-treatment-market-innovation-qhqbf/" target="_blank">Petrochemical Wastewater Treatment Market Innovation Technology Adoption</a></p>

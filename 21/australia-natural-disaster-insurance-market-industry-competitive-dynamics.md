@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-natural-disaster-insurance-market-industry-competitive-cksje/" target="_blank">Australia Natural Disaster Insurance Market Industry Competitive Dynamics</a></p>

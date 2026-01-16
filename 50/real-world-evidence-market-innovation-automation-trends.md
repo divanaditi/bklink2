@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-world-evidence-market-innovation-automation-wqmge/" target="_blank">Real World Evidence Market Innovation Automation Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-implant-industry-40-market-adoption-stratald-solutions-0wn8f/" target="_blank">Titanium Implant Industry 4.0 Market Adoption</a></p>

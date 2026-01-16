@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gaas-polished-wafer-industry-40-adoption-trends-wayde/" target="_blank">Gaas Polished Wafer Industry 4.0 Adoption Trends</a></p>

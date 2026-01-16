@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-tubing-industry-40-adoption-landscape-d1wif/" target="_blank">Medical Tubing Industry 4.0 Adoption Landscape</a></p>

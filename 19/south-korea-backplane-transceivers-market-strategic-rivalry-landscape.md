@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-backplane-transceivers-market-strategic-tbqef/" target="_blank">South Korea Backplane Transceivers Market Strategic Rivalry Landscape</a></p>

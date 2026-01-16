@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushcutters-clearing-saw-industry-40-adoption-insights-jnkqf/" target="_blank">Brushcutters And Clearing Saw Industry 4.0 Adoption Insights</a></p>

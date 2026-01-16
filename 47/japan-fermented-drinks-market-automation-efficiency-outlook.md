@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-fermented-drinks-market-automation-efficiency-nohtf/" target="_blank">Japan Fermented Drinks Market Automation Efficiency Outlook</a></p>

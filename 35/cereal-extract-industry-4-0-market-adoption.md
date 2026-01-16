@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cereal-extract-industry-40-market-adoption-axixj-global-reports-gtloe/" target="_blank">Cereal Extract Industry 4.0 Market Adoption</a></p>

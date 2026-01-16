@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-talent-assessment-software-market-fsm2f/" target="_blank">United States Talent Assessment Software Market Environmental Transition Risks</a></p>

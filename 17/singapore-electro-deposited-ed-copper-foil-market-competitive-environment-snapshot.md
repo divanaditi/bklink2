@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electro-deposited-ed-copper-foil-market-v0wvf/" target="_blank">Singapore Electro-Deposited (ED) Copper Foil Market Competitive Environment Snapshot</a></p>

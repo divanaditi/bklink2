@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orbital-welding-head-industry-40-adoption-benchmark-8z2sf/" target="_blank">Orbital Welding Head Industry 4.0 Adoption Benchmark</a></p>

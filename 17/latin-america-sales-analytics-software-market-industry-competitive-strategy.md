@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sales-analytics-software-market-industry-vfmqe/" target="_blank">Latin America Sales Analytics Software Market Industry Competitive Strategy</a></p>

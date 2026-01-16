@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cbrne-detection-technologies-market-intelligence-ulsnf/" target="_blank">Brazil CBRNE Detection Technologies Market Intelligence Highlights</a></p>

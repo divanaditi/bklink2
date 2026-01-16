@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-x-ray-generators-market-innovation-pru4f/" target="_blank">High Frequency X-ray Generators Market Innovation Forces</a></p>

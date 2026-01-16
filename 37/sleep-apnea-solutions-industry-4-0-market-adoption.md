@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleep-apnea-solutions-industry-40-market-adoption-atn0f/" target="_blank">Sleep Apnea Solutions Industry 4.0 Market Adoption</a></p>

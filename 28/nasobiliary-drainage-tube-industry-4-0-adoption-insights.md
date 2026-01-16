@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nasobiliary-drainage-tube-industry-40-adoption-uh1wf/" target="_blank">Nasobiliary Drainage Tube Industry 4.0 Adoption Insights</a></p>

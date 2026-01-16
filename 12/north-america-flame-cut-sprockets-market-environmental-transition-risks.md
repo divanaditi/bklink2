@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-flame-cut-sprockets-market-environmental-0oe0f/" target="_blank">North America Flame Cut Sprockets Market Environmental Transition Risks</a></p>

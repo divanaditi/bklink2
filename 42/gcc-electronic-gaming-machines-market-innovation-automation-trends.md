@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gcc-electronic-gaming-machines-market-innovation-whfmf/" target="_blank">Gcc Electronic Gaming Machines Market Innovation Automation Trends</a></p>

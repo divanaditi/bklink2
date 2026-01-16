@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-afamelanotide-scenario-planning-analysis-muynf/" target="_blank">Brazil Afamelanotide Scenario Planning Analysis</a></p>

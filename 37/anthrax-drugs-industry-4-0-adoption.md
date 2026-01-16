@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anthrax-drugs-industry-40-adoption-ufnnf/" target="_blank">Anthrax Drugs Industry 4.0 Adoption</a></p>

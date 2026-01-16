@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-on-demand-transportation-market-ai-ppyxe/" target="_blank">South Korea On-Demand Transportation Market AI Technology Adoption</a></p>

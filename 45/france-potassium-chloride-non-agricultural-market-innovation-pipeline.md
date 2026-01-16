@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-potassium-chloride-non-agricultural-market-innovation-nuedf/" target="_blank">France Potassium Chloride (non-agricultural) Market Innovation Pipeline</a></p>

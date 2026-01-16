@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rubber-tired-crane-market-outlook-aih4f/" target="_blank">Latin America Rubber Tired Crane Market Outlook for Decision Makers</a></p>

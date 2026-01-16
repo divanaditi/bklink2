@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/life-science-multichannel-campaign-management-csuwf/" target="_blank">Life Science Multichannel Campaign Management Industry 4.0 Adoption</a></p>

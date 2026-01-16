@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-spark-equipment-industry-40-adoption-outlook-qyfsf/" target="_blank">Electric Spark Equipment Industry 4.0 Adoption Outlook</a></p>

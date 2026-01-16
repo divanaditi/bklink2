@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cognitive-computing-technology-industry-40-adoption-cblqf/" target="_blank">Cognitive Computing Technology Industry 4.0 Adoption Analysis</a></p>

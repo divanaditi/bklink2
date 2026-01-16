@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flame-retardant-frc-2-industry-40-adoption-snapshot-gqsof/" target="_blank">Flame Retardant Frc-2 Industry 4.0 Adoption Snapshot</a></p>

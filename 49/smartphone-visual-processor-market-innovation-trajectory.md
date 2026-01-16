@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smartphone-visual-processor-market-innovation-trajectory-rc5yf/" target="_blank">Smartphone Visual Processor Market Innovation Trajectory</a></p>

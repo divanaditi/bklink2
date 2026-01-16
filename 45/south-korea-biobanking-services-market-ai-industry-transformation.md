@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-biobanking-services-market-ai-industry-s2hjf/" target="_blank">South Korea Biobanking Services Market AI Industry Transformation</a></p>

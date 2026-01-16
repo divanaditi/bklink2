@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/destination-floor-elevator-system-industry-jonbf/" target="_blank">Destination Floor Elevator System Industry 4.0 Adoption Outlook</a></p>

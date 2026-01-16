@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-anti-icing-coating-market-segments-ip5uf/" target="_blank">Europe Anti-Icing Coating Market Market Segments, Revenue & CAGR 2026-2033</a></p>

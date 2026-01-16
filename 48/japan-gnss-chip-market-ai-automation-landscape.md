@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-gnss-chip-market-ai-automation-landscape-lexexd-global-thsle/" target="_blank">Japan GNSS Chip Market AI & Automation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inspection-management-software-market-size-2026-11lnf/" target="_blank">Inspection Management Software Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

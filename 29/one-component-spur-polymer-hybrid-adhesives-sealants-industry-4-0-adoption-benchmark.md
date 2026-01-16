@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-component-spur-polymer-hybrid-adhesives-sealants-tuqvf/" target="_blank">One Component Spur Polymer Hybrid Adhesives & Sealants Industry 4.0 Adoption Benchmark</a></p>

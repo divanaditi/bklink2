@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-ultrasonography-equipment-market-innovation-4ziae/" target="_blank">Medical Ultrasonography Equipment Market Innovation Growth</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-home-textile-market-size-2026-ta9ze/" target="_blank">South Korea Home Textile Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thailand-real-estate-market-size-2026-demand-supply-brands-gop3f/" target="_blank">Thailand Real Estate Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

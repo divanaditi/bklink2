@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aeronautical-telecom-industry-40-adoption-insights-gwcvf/" target="_blank">Aeronautical Telecom Industry 4.0 Adoption Insights</a></p>

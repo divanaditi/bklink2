@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bedside-lamp-industry-40-adoption-outlook-datanexus-market-research-m7mlf/" target="_blank">Bedside Lamp Industry 4.0 Adoption Outlook</a></p>

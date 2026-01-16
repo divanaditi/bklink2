@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/overvoltage-protection-controller-industry-40-adoption-benchmark-lligf/" target="_blank">Overvoltage Protection Controller Industry 4.0 Adoption Benchmark</a></p>

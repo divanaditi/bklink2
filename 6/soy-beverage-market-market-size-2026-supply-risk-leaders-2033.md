@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soy-beverage-market-size-2026-supply-risk-leaders-2033-lbhmf/" target="_blank">Soy Beverage Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rna-based-biopharmaceuticals-industry-40-market-k5j7f/" target="_blank">Rna-based Biopharmaceuticals Industry 4.0 Market Adoption</a></p>

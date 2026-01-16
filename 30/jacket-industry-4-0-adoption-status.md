@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jacket-industry-40-adoption-status-trendshift-labs-yb2sf/" target="_blank">Jacket Industry 4.0 Adoption Status</a></p>

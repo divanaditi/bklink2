@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluorocarbon-anthropoietic-blood-industry-40-market-m73re/" target="_blank">Fluorocarbon Anthropoietic Blood Industry 4.0 Market Adoption</a></p>

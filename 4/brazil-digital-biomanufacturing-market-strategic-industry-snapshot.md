@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-biomanufacturing-market-strategic-nbyxf/" target="_blank">Brazil Digital Biomanufacturing Market Strategic Industry Snapshot</a></p>

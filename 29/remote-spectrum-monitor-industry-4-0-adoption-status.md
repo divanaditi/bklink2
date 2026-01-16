@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-spectrum-monitor-industry-40-adoption-status-eqtbf/" target="_blank">Remote Spectrum Monitor Industry 4.0 Adoption Status</a></p>

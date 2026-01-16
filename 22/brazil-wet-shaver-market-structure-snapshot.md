@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wet-shaver-market-structure-snapshot-quantmind-insights-5wref/" target="_blank">Brazil Wet Shaver Market Structure Snapshot</a></p>

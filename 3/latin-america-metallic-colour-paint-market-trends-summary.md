@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metallic-colour-paint-market-trends-sjcsf/" target="_blank">Latin America Metallic Colour Paint Market Trends Summary</a></p>

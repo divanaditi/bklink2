@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-idhifa-market-ai-technology-adoption-neuravista-research-sytef/" target="_blank">Singapore Idhifa Market AI Technology Adoption</a></p>

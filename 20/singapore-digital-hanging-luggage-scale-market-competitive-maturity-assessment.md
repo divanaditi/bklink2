@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-digital-hanging-luggage-scale-market-competitive-pzqzf/" target="_blank">Singapore Digital Hanging Luggage Scale Market Competitive Maturity Assessment</a></p>

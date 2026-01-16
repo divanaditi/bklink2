@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-subsea-connectors-market-demand-z0h3f/" target="_blank">Middle East and Africa Subsea Connectors Market Demand and Outlook</a></p>

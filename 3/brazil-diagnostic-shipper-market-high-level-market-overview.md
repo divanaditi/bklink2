@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-diagnostic-shipper-market-high-level-overview-bldif/" target="_blank">Brazil Diagnostic Shipper Market High-Level Market Overview</a></p>

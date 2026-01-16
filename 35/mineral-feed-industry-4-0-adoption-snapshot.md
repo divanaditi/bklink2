@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-feed-industry-40-adoption-snapshot-bvjle/" target="_blank">Mineral Feed Industry 4.0 Adoption Snapshot</a></p>

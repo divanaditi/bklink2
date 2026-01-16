@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hardware-home-improvement-market-innovation-sustainability-ciikf/" target="_blank">Hardware & Home Improvement Market Innovation Sustainability Trends</a></p>

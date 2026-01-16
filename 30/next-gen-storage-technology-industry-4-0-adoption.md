@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-gen-storage-technology-industry-40-adoption-optiynh-systems-j12uf/" target="_blank">Next-gen Storage Technology Industry 4.0 Adoption</a></p>

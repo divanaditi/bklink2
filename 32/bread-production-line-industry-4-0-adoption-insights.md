@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bread-production-line-industry-40-adoption-insights-dqhgf/" target="_blank">Bread Production Line Industry 4.0 Adoption Insights</a></p>

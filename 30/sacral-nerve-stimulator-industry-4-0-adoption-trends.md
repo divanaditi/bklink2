@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sacral-nerve-stimulator-industry-40-adoption-trends-xg2ff/" target="_blank">Sacral Nerve Stimulator Industry 4.0 Adoption Trends</a></p>

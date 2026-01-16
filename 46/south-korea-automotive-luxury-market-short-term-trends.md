@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-luxury-market-short-term-trends-u8mtf/" target="_blank">South Korea Automotive Luxury Market Short-Term Trends</a></p>

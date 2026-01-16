@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dog-push-chair-industry-40-adoption-status-lexext-stratent-systems-nvhce/" target="_blank">Dog Push-chair Industry 4.0 Adoption Status</a></p>

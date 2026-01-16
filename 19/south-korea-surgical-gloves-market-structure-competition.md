@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-surgical-gloves-market-structure-d5xof/" target="_blank">South Korea Surgical Gloves Market Structure & Competition</a></p>

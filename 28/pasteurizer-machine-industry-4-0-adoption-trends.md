@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pasteurizer-machine-industry-40-adoption-trends-qlj0f/" target="_blank">Pasteurizer Machine Industry 4.0 Adoption Trends</a></p>

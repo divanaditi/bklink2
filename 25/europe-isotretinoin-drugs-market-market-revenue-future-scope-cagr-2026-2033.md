@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-isotretinoin-drugs-market-revenue-future-scope-skfhf/" target="_blank">Europe Isotretinoin Drugs Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

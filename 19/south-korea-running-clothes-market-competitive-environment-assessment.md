@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-running-clothes-market-competitive-environment-xbw9f/" target="_blank">South Korea Running Clothes Market Competitive Environment Assessment</a></p>

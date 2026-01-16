@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organolithium-industry-40-adoption-analysis-trend-ai-lab-wl28f/" target="_blank">Organolithium Industry 4.0 Adoption Analysis</a></p>

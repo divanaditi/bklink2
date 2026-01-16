@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cloud-management-platform-acune/" target="_blank">Latin America Cloud Management Platform (CMP) Market Power Landscape</a></p>

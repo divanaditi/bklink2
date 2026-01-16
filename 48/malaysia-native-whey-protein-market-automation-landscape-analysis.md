@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-native-whey-protein-market-automation-xb3be/" target="_blank">Malaysia Native Whey Protein Market Automation Landscape Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wireless-electric-vehicle-charging-vlmof/" target="_blank">Latin America Wireless Electric Vehicle Charging System Market Growth Perspective</a></p>

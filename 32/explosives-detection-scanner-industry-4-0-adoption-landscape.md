@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosives-detection-scanner-industry-40-adoption-jmnnf/" target="_blank">Explosives Detection Scanner Industry 4.0 Adoption Landscape</a></p>

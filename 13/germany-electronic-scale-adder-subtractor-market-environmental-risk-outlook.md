@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electronic-scale-adder-subtractor-market-environmental-epw4e/" target="_blank">Germany Electronic Scale Adder-subtractor Market Environmental Risk Outlook</a></p>

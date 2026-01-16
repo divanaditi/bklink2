@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-manual-car-charger-market-tpsaf/" target="_blank">United States Manual Car Charger Market Environmental Resource Intensity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/film-capacitor-industry-40-adoption-status-j5nbf/" target="_blank">Film For Capacitor Industry 4.0 Adoption Status</a></p>

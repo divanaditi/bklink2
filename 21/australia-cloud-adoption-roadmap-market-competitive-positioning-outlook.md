@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-adoption-roadmap-market-competitive-duf0e/" target="_blank">Australia Cloud Adoption Roadmap Market Competitive Positioning Outlook</a></p>

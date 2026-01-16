@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-half-full-height-turnstiles-market-0bsgf/" target="_blank">Saudi Arabia Half and Full Height Turnstiles Market Readiness Summary</a></p>

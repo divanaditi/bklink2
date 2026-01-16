@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hot-packs-market-power-trends-the-startup-radar-ofzye/" target="_blank">Latin America Hot Packs Market Power Trends</a></p>

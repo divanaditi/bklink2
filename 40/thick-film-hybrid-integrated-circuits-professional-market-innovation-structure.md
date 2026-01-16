@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thick-film-hybrid-integrated-circuits-professional-zaa7e/" target="_blank">Thick-film Hybrid Integrated Circuits Professional Market Innovation Structure</a></p>

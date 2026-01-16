@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poha-making-machine-industry-40-adoption-xqv2f/" target="_blank">Poha Making Machine Industry 4.0 Adoption Outlook</a></p>

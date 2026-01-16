@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-card-making-materials-market-growth-w1ykf/" target="_blank">Latin America Card-making Materials Market Growth Summary</a></p>

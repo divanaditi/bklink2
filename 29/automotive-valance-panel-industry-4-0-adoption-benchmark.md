@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-valance-panel-industry-40-bghwf/" target="_blank">Automotive Valance Panel Industry 4.0 Adoption Benchmark</a></p>

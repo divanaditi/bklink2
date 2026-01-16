@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-nfv-sdn-wireless-network-infrastructure-market-v9rze/" target="_blank">United Kingdom Nfv, Sdn And Wireless Network Infrastructure Market Environmental Impact Trends</a></p>

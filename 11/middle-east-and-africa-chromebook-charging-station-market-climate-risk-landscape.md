@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-chromebook-charging-station-market-ze5ff/" target="_blank">Middle East and Africa Chromebook Charging Station Market Climate Risk Landscape</a></p>

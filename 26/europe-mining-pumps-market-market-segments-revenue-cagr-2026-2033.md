@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mining-pumps-market-segments-revenue-cagr-wx5je/" target="_blank">Europe Mining Pumps Market Market Segments, Revenue & CAGR 2026-2033</a></p>

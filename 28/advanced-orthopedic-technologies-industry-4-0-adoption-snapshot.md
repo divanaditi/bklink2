@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-orthopedic-technologies-industry-40-drxzf/" target="_blank">Advanced Orthopedic Technologies Industry 4.0 Adoption Snapshot</a></p>

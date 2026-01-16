@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-afatinib-market-intelligence-overview-xsv3f/" target="_blank">Singapore Afatinib Market Intelligence Overview</a></p>

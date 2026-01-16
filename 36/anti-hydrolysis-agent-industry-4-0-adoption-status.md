@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-hydrolysis-agent-industry-40-adoption-status-o3tmf/" target="_blank">Anti-hydrolysis Agent Industry 4.0 Adoption Status</a></p>

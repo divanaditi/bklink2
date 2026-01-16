@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-anti-collision-system-industry-40-adoption-t8cjf/" target="_blank">Automotive Anti-collision System Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vrar-head-mounted-display-industry-40-adoption-insights-eqlpe/" target="_blank">Vr/ar Head Mounted Display Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ocean-thermal-power-generation-industry-40-market-kgyxf/" target="_blank">Ocean Thermal Power Generation Industry 4.0 Market Adoption</a></p>

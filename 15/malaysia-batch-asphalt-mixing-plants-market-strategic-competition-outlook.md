@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-batch-asphalt-mixing-plants-market-strategic-be1uf/" target="_blank">Malaysia Batch Asphalt Mixing Plants Market Strategic Competition Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-retail-e-commerce-software-market-automation-nrkoe/" target="_blank">Singapore Retail E-commerce Software Market Automation Maturity Outlook</a></p>

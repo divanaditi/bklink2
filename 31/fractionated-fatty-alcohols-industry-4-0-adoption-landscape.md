@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fractionated-fatty-alcohols-industry-40-adoption-9xile/" target="_blank">Fractionated Fatty Alcohols Industry 4.0 Adoption Landscape</a></p>

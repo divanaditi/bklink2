@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-variable-discharge-oil-pumps-onusf/" target="_blank">Singapore Automotive Variable Discharge Oil Pumps Market Outlook Highlights</a></p>

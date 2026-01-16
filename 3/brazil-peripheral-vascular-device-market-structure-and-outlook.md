@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-peripheral-vascular-device-market-structure-gyjff/" target="_blank">Brazil Peripheral vascular device Market Structure and Outlook</a></p>

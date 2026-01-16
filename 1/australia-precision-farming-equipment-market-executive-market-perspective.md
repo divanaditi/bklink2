@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-precision-farming-equipment-market-executive-owasf/" target="_blank">Australia Precision Farming Equipment Market Executive Market Perspective</a></p>

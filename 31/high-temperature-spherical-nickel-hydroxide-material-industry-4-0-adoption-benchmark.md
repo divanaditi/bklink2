@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-spherical-nickel-hydroxide-material-1ug8e/" target="_blank">High Temperature Spherical Nickel Hydroxide Material Industry 4.0 Adoption Benchmark</a></p>

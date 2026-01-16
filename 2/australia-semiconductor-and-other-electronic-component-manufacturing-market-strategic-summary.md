@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-semiconductor-other-electronic-component-nvx6f/" target="_blank">Australia Semiconductor And Other Electronic Component Manufacturing Market Strategic Summary</a></p>

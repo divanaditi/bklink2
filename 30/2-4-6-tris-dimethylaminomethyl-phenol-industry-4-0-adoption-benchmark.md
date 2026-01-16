@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/246-tris-dimethylaminomethyl-phenol-ntpof/" target="_blank">2,4,6-tris (dimethylaminomethyl) Phenol Industry 4.0 Adoption Benchmark</a></p>

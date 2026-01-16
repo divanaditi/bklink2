@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-hood-switch-market-demand-drzdf/" target="_blank">Latin America Automotive Hood Switch Market Demand Summary</a></p>

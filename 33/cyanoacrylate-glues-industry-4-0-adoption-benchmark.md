@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyanoacrylate-glues-industry-40-adoption-benchmark-trendshift-labs-fk9df/" target="_blank">Cyanoacrylate Glues Industry 4.0 Adoption Benchmark</a></p>

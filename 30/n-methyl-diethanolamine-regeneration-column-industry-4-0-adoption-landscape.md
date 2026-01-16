@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-methyl-diethanolamine-regeneration-column-industry-deqaf/" target="_blank">N-methyl Diethanolamine Regeneration Column Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eylea-industry-40-adoption-pulsematrix-analytics-g3mve/" target="_blank">Eylea Industry 4.0 Adoption</a></p>

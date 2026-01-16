@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/railroad-car-sanitary-system-industry-40-adoption-xsq6f/" target="_blank">Railroad Car Sanitary System Industry 4.0 Adoption Insights</a></p>

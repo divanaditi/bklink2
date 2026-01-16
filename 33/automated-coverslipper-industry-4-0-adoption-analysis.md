@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-coverslipper-industry-40-adoption-analysis-kfqxf/" target="_blank">Automated Coverslipper Industry 4.0 Adoption Analysis</a></p>

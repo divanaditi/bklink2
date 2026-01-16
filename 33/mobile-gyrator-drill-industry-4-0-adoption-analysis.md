@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-gyrator-drill-industry-40-adoption-jjxrf/" target="_blank">Mobile Gyrator Drill Industry 4.0 Adoption Analysis</a></p>

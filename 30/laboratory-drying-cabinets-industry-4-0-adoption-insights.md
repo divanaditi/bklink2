@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-drying-cabinets-industry-40-adoption-insights-metricspro-kzwie/" target="_blank">Laboratory Drying Cabinets Industry 4.0 Adoption Insights</a></p>

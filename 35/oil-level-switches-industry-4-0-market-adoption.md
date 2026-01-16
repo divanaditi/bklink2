@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-level-switches-industry-40-market-adoption-lexiql-network-vfpie/" target="_blank">Oil Level Switches Industry 4.0 Market Adoption</a></p>

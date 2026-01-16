@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ship-auxilary-wind-propulsion-market-implications-sdzif/" target="_blank">Singapore Ship Auxilary Wind Propulsion Market Implications Overview</a></p>

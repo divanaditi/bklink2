@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-methane-industry-40-adoption-landscape-kczpf/" target="_blank">Liquid Methane Industry 4.0 Adoption Landscape</a></p>

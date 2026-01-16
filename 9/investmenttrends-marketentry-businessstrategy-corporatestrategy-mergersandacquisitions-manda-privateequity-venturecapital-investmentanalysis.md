@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/investmenttrends-marketentry-businessstrategy-0azge/" target="_blank">#InvestmentTrends #MarketEntry #BusinessStrategy #CorporateStrategy #MergersAndAcquisitions #MAndA #PrivateEquity #VentureCapital #InvestmentAnalysis</a></p>

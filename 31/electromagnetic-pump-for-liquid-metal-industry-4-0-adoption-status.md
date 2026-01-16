@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromagnetic-pump-liquid-metal-industry-40-adoption-stwqe/" target="_blank">Electromagnetic Pump For Liquid Metal Industry 4.0 Adoption Status</a></p>

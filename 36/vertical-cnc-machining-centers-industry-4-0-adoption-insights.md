@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-cnc-machining-centers-industry-40-a92wf/" target="_blank">Vertical Cnc Machining Centers Industry 4.0 Adoption Insights</a></p>

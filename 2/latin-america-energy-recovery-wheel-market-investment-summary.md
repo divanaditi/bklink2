@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-energy-recovery-wheel-market-investment-0ecif/" target="_blank">Latin America Energy Recovery Wheel Market Investment Summary</a></p>

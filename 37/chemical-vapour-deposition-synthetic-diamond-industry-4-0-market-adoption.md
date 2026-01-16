@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-vapour-deposition-synthetic-diamond-industry-jamyf/" target="_blank">Chemical Vapour Deposition Synthetic Diamond Industry 4.0 Market Adoption</a></p>

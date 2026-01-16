@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-united-states-european-union-c0dbf/" target="_blank">Middle East and Africa United States European Union And Quartz Slabs Market Competitive Analysis</a></p>

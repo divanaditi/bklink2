@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sales-compensation-software-market-growth-outlook-qmsef/" target="_blank">Brazil Sales Compensation Software Market Growth and Outlook</a></p>

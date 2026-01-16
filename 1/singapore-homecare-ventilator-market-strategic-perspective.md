@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-homecare-ventilator-market-strategic-perspective-n455f/" target="_blank">Singapore Homecare Ventilator Market Strategic Perspective</a></p>

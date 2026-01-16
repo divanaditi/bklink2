@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-plenum-box-industry-40-market-adoption-zrchf/" target="_blank">Acoustic Plenum Box Industry 4.0 Market Adoption</a></p>

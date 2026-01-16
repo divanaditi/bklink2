@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barometric-altimeter-market-innovation-readiness-assessment-mwzae/" target="_blank">Barometric Altimeter Market Innovation Readiness Assessment</a></p>

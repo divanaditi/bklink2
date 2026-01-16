@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mens-tennis-socks-industry-market-esg-performance-tt7ff/" target="_blank">South Korea Men's Tennis Socks Industry Market ESG Performance Trends</a></p>

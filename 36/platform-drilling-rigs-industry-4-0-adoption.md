@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platform-drilling-rigs-industry-40-adoption-fglse/" target="_blank">Platform Drilling Rigs Industry 4.0 Adoption</a></p>

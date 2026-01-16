@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gentle-border-dressings-industry-40-adoption-landscape-hthjf/" target="_blank">Gentle Border Dressings Industry 4.0 Adoption Landscape</a></p>

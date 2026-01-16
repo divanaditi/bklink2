@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-capping-machine-future-readiness-kjalf/" target="_blank">Australia Electric Capping Machine Future Readiness Index</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supervisory-circuits-market-innovation-stability-jooef/" target="_blank">Supervisory Circuits Market Innovation Stability</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-pre-filled-syringe-market-innovation-risk-y6atf/" target="_blank">Glass Pre Filled Syringe Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gc-gc-ms-professional-industry-40-adoption-outlook-vinyf/" target="_blank">Gc And Gc-ms Professional Industry 4.0 Adoption Outlook</a></p>

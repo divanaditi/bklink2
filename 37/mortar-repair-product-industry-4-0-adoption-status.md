@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mortar-repair-product-industry-40-adoption-tchmf/" target="_blank">Mortar Repair Product Industry 4.0 Adoption Status</a></p>

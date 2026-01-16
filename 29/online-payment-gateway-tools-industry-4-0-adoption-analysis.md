@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-payment-gateway-tools-industry-40-adoption-analysis-wo5uf/" target="_blank">Online Payment Gateway Tools Industry 4.0 Adoption Analysis</a></p>

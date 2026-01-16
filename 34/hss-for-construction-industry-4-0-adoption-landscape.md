@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hss-construction-industry-40-adoption-landscape-umlif/" target="_blank">Hss For Construction Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-placenta-industry-40-adoption-snapshot-datapulsemarketiq-aw7if/" target="_blank">Plant Placenta Industry 4.0 Adoption Snapshot</a></p>

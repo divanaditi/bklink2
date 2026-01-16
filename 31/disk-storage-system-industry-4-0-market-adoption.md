@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disk-storage-system-industry-40-market-adoption-lexiqh-group-tpose/" target="_blank">Disk Storage System Industry 4.0 Market Adoption</a></p>

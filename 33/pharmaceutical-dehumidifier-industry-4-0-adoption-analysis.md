@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-dehumidifier-industry-40-adoption-e8g1f/" target="_blank">Pharmaceutical Dehumidifier Industry 4.0 Adoption Analysis</a></p>

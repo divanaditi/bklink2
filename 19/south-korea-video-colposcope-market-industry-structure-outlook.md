@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-video-colposcope-market-industry-qmmnf/" target="_blank">South Korea Video Colposcope Market Industry Structure Outlook</a></p>

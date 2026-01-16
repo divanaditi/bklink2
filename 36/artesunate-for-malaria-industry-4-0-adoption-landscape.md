@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artesunate-malaria-industry-40-adoption-landscape-iawhf/" target="_blank">Artesunate For Malaria Industry 4.0 Adoption Landscape</a></p>

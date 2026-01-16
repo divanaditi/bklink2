@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/myc-proto-oncogene-protein-industry-40-adoption-neurogauge-insights-5pzic/" target="_blank">Myc Proto-oncogene Protein Industry 4.0 Adoption</a></p>

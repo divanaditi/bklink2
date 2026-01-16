@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-floors-industry-40-adoption-status-ecprf/" target="_blank">Plastic Floors Industry 4.0 Adoption Status</a></p>

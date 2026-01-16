@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-patient-safety-risk-management-softwares-market-xxe0e/" target="_blank">Australia Patient Safety and Risk Management Softwares Market Industry Competitive Framework</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quartz-watch-market-innovation-expansion-reports-library-fadif/" target="_blank">Quartz Watch Market Innovation Expansion</a></p>

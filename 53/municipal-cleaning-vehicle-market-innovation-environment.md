@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/municipal-cleaning-vehicle-market-innovation-environment-2gv1e/" target="_blank">Municipal Cleaning Vehicle Market Innovation Environment</a></p>

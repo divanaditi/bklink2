@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/roll-off-trucks-bodies-industry-40-adoption-optientx-holdings-nmssf/" target="_blank">Roll-off Trucks Bodies Industry 4.0 Adoption</a></p>

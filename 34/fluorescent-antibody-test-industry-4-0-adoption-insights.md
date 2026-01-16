@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluorescent-antibody-test-industry-40-adoption-bsvfe/" target="_blank">Fluorescent Antibody Test Industry 4.0 Adoption Insights</a></p>

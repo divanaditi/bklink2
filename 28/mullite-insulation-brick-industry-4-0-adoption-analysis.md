@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mullite-insulation-brick-industry-40-adoption-analysis-s523f/" target="_blank">Mullite Insulation Brick Industry 4.0 Adoption Analysis</a></p>

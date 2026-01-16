@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automatic-teller-machines-atm-security-tygcf/" target="_blank">Malaysia Automatic Teller Machines (ATM) Security Systems Market Competitive Evolution</a></p>

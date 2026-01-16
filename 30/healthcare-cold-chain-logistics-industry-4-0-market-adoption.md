@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-cold-chain-logistics-industry-40-market-vztrf/" target="_blank">Healthcare Cold Chain Logistics Industry 4.0 Market Adoption</a></p>

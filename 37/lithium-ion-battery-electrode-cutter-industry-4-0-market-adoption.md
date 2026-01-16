@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-ion-battery-electrode-cutter-industry-40-pqytc/" target="_blank">Lithium Ion Battery Electrode Cutter Industry 4.0 Market Adoption</a></p>

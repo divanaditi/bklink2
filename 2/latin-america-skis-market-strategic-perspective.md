@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-skis-market-strategic-perspective-firdf/" target="_blank">Latin America Skis Market Strategic Perspective</a></p>

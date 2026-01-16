@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanical-pencil-leads-industry-40-adoption-benchmark-cwtuf/" target="_blank">Mechanical Pencil Leads Industry 4.0 Adoption Benchmark</a></p>

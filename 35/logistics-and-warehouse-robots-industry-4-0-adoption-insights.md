@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/logistics-warehouse-robots-industry-40-adoption-insights-wp53f/" target="_blank">Logistics And Warehouse Robots Industry 4.0 Adoption Insights</a></p>

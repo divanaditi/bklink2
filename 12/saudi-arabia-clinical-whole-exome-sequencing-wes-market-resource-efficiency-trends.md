@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-clinical-whole-exome-sequencing-wes-market-kxokf/" target="_blank">Saudi Arabia Clinical Whole Exome Sequencing (wes) Market Resource Efficiency Trends</a></p>

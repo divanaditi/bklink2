@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thyristors-ics-modules-market-innovation-regulatory-m2ize/" target="_blank">Thyristors Ics And Modules Market Innovation Regulatory Impact</a></p>

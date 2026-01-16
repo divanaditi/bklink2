@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-off-road-electric-vehicles-market-strategy-7apyf/" target="_blank">Singapore Off Road Electric Vehicles Market Strategy Overview</a></p>

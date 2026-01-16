@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethylene-glycol-diformate-cas-629-15-2-market-innovation-i3mlf/" target="_blank">Ethylene Glycol Diformate (cas 629-15-2) Market Innovation Industry Fundamentals</a></p>

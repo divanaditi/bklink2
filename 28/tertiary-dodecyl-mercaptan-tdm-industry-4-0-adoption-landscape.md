@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tertiary-dodecyl-mercaptan-tdm-industry-40-adoption-jolzf/" target="_blank">Tertiary Dodecyl Mercaptan (tdm) Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-automatic-irrigation-system-ltwuf/" target="_blank">Latin America Solar Automatic Irrigation System Strategic Imperatives</a></p>

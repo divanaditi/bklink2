@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grains-seeds-sorting-machines-industry-40-adoption-xr0ve/" target="_blank">Grains And Seeds Sorting Machines Industry 4.0 Adoption Trends</a></p>

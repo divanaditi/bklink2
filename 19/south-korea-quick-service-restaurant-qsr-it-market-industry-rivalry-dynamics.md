@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-quick-service-restaurant-qsr-market-industry-temsf/" target="_blank">South Korea Quick Service Restaurant (QSR) IT Market Industry Rivalry Dynamics</a></p>

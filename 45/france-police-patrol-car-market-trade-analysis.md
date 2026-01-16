@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-police-patrol-car-market-trade-analysis-48iaf/" target="_blank">France Police Patrol Car Market Trade Analysis</a></p>

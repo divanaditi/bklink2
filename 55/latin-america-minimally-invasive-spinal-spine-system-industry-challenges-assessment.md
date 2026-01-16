@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-minimally-invasive-spinal-spine-1l5df/" target="_blank">Latin America Minimally Invasive Spinal Spine System Industry Challenges Assessment</a></p>

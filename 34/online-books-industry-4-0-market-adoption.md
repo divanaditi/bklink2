@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-books-industry-40-market-adoption-lexexm-nexer-group-5znae/" target="_blank">Online Books Industry 4.0 Market Adoption</a></p>

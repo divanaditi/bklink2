@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-start-stop-technology-market-executive-0ynzf/" target="_blank">Latin America Start Stop Technology Market Executive Industry Perspective</a></p>

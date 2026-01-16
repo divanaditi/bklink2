@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-contact-forehead-thermometer-market-innovation-b9t0f/" target="_blank">Non-contact Forehead Thermometer Market Innovation Conditions</a></p>

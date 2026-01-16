@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refreshing-stickers-industry-40-adoption-insights-op5af/" target="_blank">Refreshing Stickers Industry 4.0 Adoption Insights</a></p>

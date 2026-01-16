@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermal-components-market-rivalry-assessment-l0yrf/" target="_blank">Latin America Thermal Components Market Rivalry Assessment</a></p>

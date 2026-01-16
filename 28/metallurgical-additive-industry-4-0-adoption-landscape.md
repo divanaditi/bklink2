@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metallurgical-additive-industry-40-adoption-landscape-x3kbf/" target="_blank">Metallurgical Additive Industry 4.0 Adoption Landscape</a></p>

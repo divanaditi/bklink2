@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-capsule-toy-vending-machines-market-gmwpf/" target="_blank">Malaysia Capsule-toy Vending Machines Market Environmental Accountability Trends</a></p>

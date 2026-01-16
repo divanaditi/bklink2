@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piston-type-poppet-valves-industry-40-adoption-1etmf/" target="_blank">Piston Type Poppet Valves Industry 4.0 Adoption Benchmark</a></p>

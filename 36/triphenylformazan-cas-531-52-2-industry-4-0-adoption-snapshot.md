@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/triphenylformazan-cas-531-52-2-industry-40-adoption-l5jjf/" target="_blank">Triphenylformazan Cas 531-52-2 Industry 4.0 Adoption Snapshot</a></p>

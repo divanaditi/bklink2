@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-precision-milling-cutter-industry-40-adoption-outlook-mza1e/" target="_blank">High Precision Milling Cutter Industry 4.0 Adoption Outlook</a></p>

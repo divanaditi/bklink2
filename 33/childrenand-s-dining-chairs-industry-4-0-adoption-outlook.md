@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/childrenands-dining-chairs-industry-40-adoption-outlook-3eysf/" target="_blank">Childrenand's Dining Chairs Industry 4.0 Adoption Outlook</a></p>

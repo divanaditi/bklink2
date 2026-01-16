@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-overtourism-market-business-l8uqf/" target="_blank">Germany Overtourism Market Business Models</a></p>

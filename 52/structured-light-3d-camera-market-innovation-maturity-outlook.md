@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structured-light-3d-camera-market-innovation-maturity-gayle/" target="_blank">Structured Light 3d Camera Market Innovation Maturity Outlook</a></p>

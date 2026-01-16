@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/teff-industry-40-adoption-outlook-decision-dynamic-bvble/" target="_blank">Teff Industry 4.0 Adoption Outlook</a></p>

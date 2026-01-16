@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-data-room-software-professional-i47zf/" target="_blank">Virtual Data Room (software) Professional Market Innovation Structure</a></p>

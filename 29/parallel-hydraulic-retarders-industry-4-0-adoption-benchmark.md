@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parallel-hydraulic-retarders-industry-40-adoption-benchmark-vxkof/" target="_blank">Parallel Hydraulic Retarders Industry 4.0 Adoption Benchmark</a></p>

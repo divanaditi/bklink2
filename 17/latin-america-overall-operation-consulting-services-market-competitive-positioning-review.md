@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-overall-operation-consulting-services-gwi7e/" target="_blank">Latin America Overall Operation Consulting Services Market Competitive Positioning Review</a></p>

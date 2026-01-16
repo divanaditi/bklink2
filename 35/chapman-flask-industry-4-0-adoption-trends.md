@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chapman-flask-industry-40-adoption-trends-lexiqn-holdings-rggge/" target="_blank">Chapman Flask Industry 4.0 Adoption Trends</a></p>

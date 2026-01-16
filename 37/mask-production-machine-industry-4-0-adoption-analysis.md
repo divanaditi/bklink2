@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mask-production-machine-industry-40-adoption-tgtpc/" target="_blank">Mask Production Machine Industry 4.0 Adoption Analysis</a></p>

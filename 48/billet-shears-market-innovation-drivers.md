@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/billet-shears-market-innovation-drivers-sparklogic-research-r6dbf/" target="_blank">Billet Shears Market Innovation Drivers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-wireless-intercom-system-industry-40-adoption-lexexo-analytics-qulje/" target="_blank">Home Wireless Intercom System Industry 4.0 Adoption</a></p>

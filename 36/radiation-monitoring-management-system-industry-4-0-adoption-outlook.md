@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-monitoring-management-system-industry-40-adoption-gbsvf/" target="_blank">Radiation Monitoring Management System Industry 4.0 Adoption Outlook</a></p>

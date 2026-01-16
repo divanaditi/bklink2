@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butterfly-control-valve-industry-40-adoption-analysis-ztmxf/" target="_blank">Butterfly Control Valve Industry 4.0 Adoption Analysis</a></p>

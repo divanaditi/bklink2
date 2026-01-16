@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mdamajor-domestic-appliances-sda-small-air-conditioners-arftf/" target="_blank">Mda(major Domestic Appliances) And Sda (small Domestic Appliances) Air Conditioners Industry 4.0 Adoption Insights</a></p>

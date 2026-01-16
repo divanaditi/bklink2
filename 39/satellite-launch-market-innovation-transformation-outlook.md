@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/satellite-launch-market-innovation-transformation-cxcmf/" target="_blank">Satellite Launch Market Innovation Transformation Outlook</a></p>

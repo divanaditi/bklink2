@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-k-12-education-technology-spend-market-nhswe/" target="_blank">Singapore K-12 Education Technology Spend Market AI Regulatory Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/groundwater-monitoring-testing-services-industry-40-adoption-zyowe/" target="_blank">Groundwater Monitoring And Testing Services Industry 4.0 Adoption Snapshot</a></p>

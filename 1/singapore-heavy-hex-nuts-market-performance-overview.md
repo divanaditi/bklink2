@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-heavy-hex-nuts-market-performance-overview-igoef/" target="_blank">Singapore Heavy Hex Nuts Market Performance Overview</a></p>

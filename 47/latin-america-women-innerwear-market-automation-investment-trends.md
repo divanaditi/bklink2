@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-women-innerwear-market-automation-investment-wbexe/" target="_blank">Latin America Women Innerwear Market Automation Investment Trends</a></p>

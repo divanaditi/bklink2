@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-plastic-industry-40-adoption-analysis-optionc-partners-tknoc/" target="_blank">Primary Plastic Industry 4.0 Adoption Analysis</a></p>

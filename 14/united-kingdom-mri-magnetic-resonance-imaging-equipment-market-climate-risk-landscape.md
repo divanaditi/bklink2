@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-mri-magnetic-resonance-imaging-equipment-oj37e/" target="_blank">United Kingdom Mri (magnetic Resonance Imaging) Equipment Market Climate Risk Landscape</a></p>

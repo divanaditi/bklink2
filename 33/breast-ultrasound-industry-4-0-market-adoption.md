@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breast-ultrasound-industry-40-market-adoption-velvet-harbor-studios-lggtc/" target="_blank">Breast Ultrasound Industry 4.0 Market Adoption</a></p>

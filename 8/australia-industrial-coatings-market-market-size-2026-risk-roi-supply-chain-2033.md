@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-coatings-market-size-4uibe/" target="_blank">Australia Industrial Coatings Market Market Size 2026 | Risk, ROI & Supply Chain 2033</a></p>

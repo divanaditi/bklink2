@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryopyrin-associated-periodic-syndrome-market-innovation-fsete/" target="_blank">Cryopyrin-associated Periodic Syndrome Market Innovation Landscape</a></p>

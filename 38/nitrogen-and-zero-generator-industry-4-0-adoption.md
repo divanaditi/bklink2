@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrogen-zero-generator-industry-40-adoption-stratalj-quantiq-group-hppef/" target="_blank">Nitrogen And Zero Generator Industry 4.0 Adoption</a></p>

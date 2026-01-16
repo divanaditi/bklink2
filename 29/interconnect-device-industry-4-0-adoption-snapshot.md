@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interconnect-device-industry-40-adoption-snapshot-afg7f/" target="_blank">Interconnect Device Industry 4.0 Adoption Snapshot</a></p>

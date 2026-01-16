@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cladding-metalworking-service-industry-40-adoption-h8isf/" target="_blank">Cladding (metalworking) Service Industry 4.0 Adoption Outlook</a></p>

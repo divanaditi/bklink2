@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-alloy-small-vibrator-industry-40-market-vzdzf/" target="_blank">Aluminum Alloy Small Vibrator Industry 4.0 Market Adoption</a></p>

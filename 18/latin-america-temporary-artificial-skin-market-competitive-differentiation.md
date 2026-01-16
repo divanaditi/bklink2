@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-temporary-artificial-skin-market-competitive-bnfxe/" target="_blank">Latin America Temporary Artificial Skin Market Competitive Differentiation</a></p>

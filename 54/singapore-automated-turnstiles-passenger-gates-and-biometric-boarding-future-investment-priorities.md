@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automated-turnstiles-passenger-gates-fzzzc/" target="_blank">Singapore Automated Turnstiles Passenger Gates And Biometric Boarding Future Investment Priorities</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-medical-fibers-resins-market-industry-lzosf/" target="_blank">South Korea Medical Fibers & Resins Market Industry Leadership Dynamics</a></p>

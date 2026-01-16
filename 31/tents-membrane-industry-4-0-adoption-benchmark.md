@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tents-membrane-industry-40-adoption-benchmark-trend-ai-lab-rn34e/" target="_blank">Tents Membrane Industry 4.0 Adoption Benchmark</a></p>

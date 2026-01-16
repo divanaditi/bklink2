@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transaminase-market-innovation-trajectory-outlook-ewvff/" target="_blank">Transaminase Market Innovation Trajectory Outlook</a></p>

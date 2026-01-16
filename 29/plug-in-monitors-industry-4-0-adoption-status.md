@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plug-in-monitors-industry-40-adoption-status-quantexh-holdings-uovtf/" target="_blank">Plug-in Monitors Industry 4.0 Adoption Status</a></p>

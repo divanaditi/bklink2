@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hob-sharpening-machines-industry-40-adoption-ztque/" target="_blank">Hob Sharpening Machines Industry 4.0 Adoption Snapshot</a></p>

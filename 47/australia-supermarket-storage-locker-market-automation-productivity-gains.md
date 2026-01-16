@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-supermarket-storage-locker-market-automation-6ubtf/" target="_blank">Australia Supermarket Storage Locker Market Automation Productivity Gains</a></p>

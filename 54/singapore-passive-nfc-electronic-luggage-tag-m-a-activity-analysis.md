@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passive-nfc-electronic-luggage-tag-ma-activity-wka7c/" target="_blank">Singapore Passive Nfc Electronic Luggage Tag M&A Activity Analysis</a></p>

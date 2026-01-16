@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/visible-optics-market-innovation-opportunity-z8rvf/" target="_blank">Visible Optics Market Innovation Opportunity Outlook</a></p>

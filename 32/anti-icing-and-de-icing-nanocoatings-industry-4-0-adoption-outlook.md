@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-icing-de-icing-nanocoatings-industry-40-adoption-t9pqf/" target="_blank">Anti-icing And De-icing Nanocoatings Industry 4.0 Adoption Outlook</a></p>

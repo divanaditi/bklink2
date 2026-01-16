@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-handling-forklifts-market-power-landscape-cjbif/" target="_blank">Malaysia Handling Forklifts Market Power Landscape</a></p>

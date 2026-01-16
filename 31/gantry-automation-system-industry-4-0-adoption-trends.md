@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gantry-automation-system-industry-40-icave/" target="_blank">Gantry Automation System Industry 4.0 Adoption Trends</a></p>

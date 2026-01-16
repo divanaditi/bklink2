@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-inkjet-heads-market-growth-drivers-ixyrf/" target="_blank">Singapore Inkjet Heads Market Growth Drivers Summary</a></p>

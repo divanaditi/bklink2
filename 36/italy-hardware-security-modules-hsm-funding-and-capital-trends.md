@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-hardware-security-modules-hsm-funding-capital-qpbwf/" target="_blank">Italy Hardware Security Modules (hsm) Funding and Capital Trends</a></p>

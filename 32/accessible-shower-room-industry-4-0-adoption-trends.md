@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/accessible-shower-room-industry-40-adoption-7sdxf/" target="_blank">Accessible Shower Room Industry 4.0 Adoption Trends</a></p>

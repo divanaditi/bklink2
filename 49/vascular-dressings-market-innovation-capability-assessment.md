@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vascular-dressings-market-innovation-capability-assessment-3jl4f/" target="_blank">Vascular Dressings Market Innovation Capability Assessment</a></p>

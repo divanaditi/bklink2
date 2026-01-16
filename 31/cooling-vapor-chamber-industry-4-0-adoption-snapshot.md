@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooling-vapor-chamber-industry-40-adoption-snapshot-xksoe/" target="_blank">Cooling Vapor Chamber Industry 4.0 Adoption Snapshot</a></p>

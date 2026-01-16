@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wearable-vital-signs-monitor-market-competitive-9hqre/" target="_blank">Latin America Wearable Vital Signs Monitor Market Competitive Dynamics Snapshot</a></p>

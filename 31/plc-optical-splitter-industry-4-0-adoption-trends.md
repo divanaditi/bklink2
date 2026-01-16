@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plc-optical-splitter-industry-40-adoption-trends-lexert-global-mhore/" target="_blank">Plc Optical Splitter Industry 4.0 Adoption Trends</a></p>

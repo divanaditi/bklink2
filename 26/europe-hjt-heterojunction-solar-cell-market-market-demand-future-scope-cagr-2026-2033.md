@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hjt-heterojunction-solar-cell-market-unb3e/" target="_blank">Europe HJT (Heterojunction) Solar Cell Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

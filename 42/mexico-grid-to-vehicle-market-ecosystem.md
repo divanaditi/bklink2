@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-grid-to-vehicle-market-ecosystem-trendscape-analytics-zmxnf/" target="_blank">Mexico Grid-to-vehicle Market Ecosystem</a></p>

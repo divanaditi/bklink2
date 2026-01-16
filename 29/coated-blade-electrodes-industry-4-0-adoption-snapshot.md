@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coated-blade-electrodes-industry-40-adoption-snapshot-masterybridge-3ebwf/" target="_blank">Coated Blade Electrodes Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-vehicle-driving-simulator-industry-40-adoption-kdntf/" target="_blank">Military Vehicle Driving Simulator Industry 4.0 Adoption Outlook</a></p>

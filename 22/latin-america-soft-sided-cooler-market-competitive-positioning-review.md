@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-soft-sided-cooler-market-fbhmf/" target="_blank">Latin America Soft Sided Cooler Market Competitive Positioning Review</a></p>

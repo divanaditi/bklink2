@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-starter-motor-industry-40-adoption-trends-kmbbe/" target="_blank">Vehicle Starter Motor Industry 4.0 Adoption Trends</a></p>

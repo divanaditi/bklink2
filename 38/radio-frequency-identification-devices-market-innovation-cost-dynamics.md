@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-identification-devices-v31bf/" target="_blank">Radio Frequency Identification Devices Market Innovation Cost Dynamics</a></p>

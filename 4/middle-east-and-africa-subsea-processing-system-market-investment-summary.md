@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-subsea-processing-system-market-4x3ef/" target="_blank">Middle East and Africa Subsea Processing System Market Investment Summary</a></p>

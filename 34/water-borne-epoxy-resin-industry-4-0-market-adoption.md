@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-borne-epoxy-resin-industry-40-market-adoption-wzo2e/" target="_blank">Water-borne Epoxy Resin Industry 4.0 Market Adoption</a></p>

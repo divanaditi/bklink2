@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-storage-area-network-san-market-strategic-7cwve/" target="_blank">Latin America Storage Area Network (SAN) Market Strategic Market Power</a></p>

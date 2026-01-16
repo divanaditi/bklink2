@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-solid-state-lidar-sensor-market-revenue-future-zfmif/" target="_blank">Europe Solid State LiDAR Sensor Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

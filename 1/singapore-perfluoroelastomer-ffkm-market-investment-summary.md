@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-perfluoroelastomer-ffkm-market-investment-jinff/" target="_blank">Singapore Perfluoroelastomer (FFKM) Market Investment Summary</a></p>

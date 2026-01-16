@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/managed-services-providers-industry-40-adoption-vn0qf/" target="_blank">Managed Services Providers Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitro-fertilization-industry-40-adoption-insights-connection-hub-ohyjf/" target="_blank">In Vitro Fertilization Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-therapies-supply-chain-management-industry-v5vjf/" target="_blank">Advanced Therapies Supply Chain Management Industry 4.0 Adoption Analysis</a></p>

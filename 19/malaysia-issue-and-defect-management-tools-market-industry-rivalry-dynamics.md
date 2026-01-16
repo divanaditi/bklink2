@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-issue-defect-management-tools-market-industry-qwzgf/" target="_blank">Malaysia Issue and Defect Management Tools Market Industry Rivalry Dynamics</a></p>

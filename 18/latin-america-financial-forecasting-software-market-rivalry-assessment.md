@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-financial-forecasting-software-market-rivalry-ea0ee/" target="_blank">Latin America Financial Forecasting Software Market Rivalry Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nfc-digital-business-card-industry-40-adoption-zkd1f/" target="_blank">Nfc Digital Business Card Industry 4.0 Adoption Snapshot</a></p>

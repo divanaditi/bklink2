@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artwork-label-management-software-market-va1ye/" target="_blank">Artwork And Label Management Software Market Innovation Structural Impact</a></p>

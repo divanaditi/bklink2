@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exoskeleton-rehabilitation-robot-industry-40-adoption-trends-aechf/" target="_blank">Exoskeleton Rehabilitation Robot Industry 4.0 Adoption Trends</a></p>

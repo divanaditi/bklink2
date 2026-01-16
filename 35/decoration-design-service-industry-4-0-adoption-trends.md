@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/decoration-design-service-industry-40-adoption-uoqme/" target="_blank">Decoration Design Service Industry 4.0 Adoption Trends</a></p>

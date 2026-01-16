@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/o-ring-gaskets-seals-industry-40-adoption-outlook-p1jbf/" target="_blank">O-ring Gaskets And Seals Industry 4.0 Adoption Outlook</a></p>

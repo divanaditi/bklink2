@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/walk-work-w2w-gangway-oil-gas-industry-40-adoption-kmsaf/" target="_blank">Walk To Work (w2w) Gangway For Oil & Gas Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-yttrium-almandine-garnet-pricing-strategy-ssb3f/" target="_blank">Brazil Yttrium Almandine Garnet Pricing Strategy Analysis</a></p>

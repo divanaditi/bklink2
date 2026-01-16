@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-air-conditioning-condenser-motor-industry-8thef/" target="_blank">Automotive Air Conditioning Condenser Motor Industry 4.0 Adoption Insights</a></p>

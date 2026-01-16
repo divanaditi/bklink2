@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-outdoor-hard-goods-market-climate-impact-o7jrf/" target="_blank">Saudi Arabia Outdoor Hard Goods Market Climate Impact Dynamics</a></p>

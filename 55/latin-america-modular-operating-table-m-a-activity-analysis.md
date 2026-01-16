@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-modular-operating-table-ma-activity-analysis-czauf/" target="_blank">Latin America Modular Operating Table M&A Activity Analysis</a></p>

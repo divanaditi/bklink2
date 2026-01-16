@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/repair-maintenance-service-industrial-robotic-ipm0f/" target="_blank">Repair And Maintenance Service For Industrial Robotic Industry 4.0 Adoption Snapshot</a></p>

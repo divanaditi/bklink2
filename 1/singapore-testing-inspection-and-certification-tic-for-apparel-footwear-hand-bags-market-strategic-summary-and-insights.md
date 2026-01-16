@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-testing-inspection-certification-tic-q8jff/" target="_blank">Singapore Testing, Inspection, and Certification TIC for Apparel Footwear Hand bags Market Strategic Summary and Insights</a></p>

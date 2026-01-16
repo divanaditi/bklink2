@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-crane-market-strategic-rivalry-dpc3f/" target="_blank">South Korea Mobile Crane Market Strategic Rivalry Mapping</a></p>

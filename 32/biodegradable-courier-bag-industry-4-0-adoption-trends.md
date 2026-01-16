@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-courier-bag-industry-40-adoption-trends-ctpvf/" target="_blank">Biodegradable Courier Bag Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-in-store-analytics-market-competitive-nliee/" target="_blank">Australia In-store Analytics Market Competitive Environment Snapshot</a></p>

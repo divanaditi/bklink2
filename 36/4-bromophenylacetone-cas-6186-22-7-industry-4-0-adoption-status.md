@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-bromophenylacetone-cas-6186-22-7-industry-40-adoption-vs4wf/" target="_blank">4-bromophenylacetone Cas 6186-22-7 Industry 4.0 Adoption Status</a></p>

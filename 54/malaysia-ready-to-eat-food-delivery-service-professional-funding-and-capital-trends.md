@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ready-to-eat-food-delivery-service-professional-2utmc/" target="_blank">Malaysia Ready-to-eat Food Delivery Service Professional Funding and Capital Trends</a></p>

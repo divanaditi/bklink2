@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-skin-care-products-industry-40-adoption-trends-5db7f/" target="_blank">Natural Skin Care Products Industry 4.0 Adoption Trends</a></p>

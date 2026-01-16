@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transistor-relay-market-innovation-data-driven-5axce/" target="_blank">Transistor Relay Market Innovation Data-Driven Trends</a></p>

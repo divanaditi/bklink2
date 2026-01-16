@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-coagulation-analysis-market-innovation-strategic-tg1of/" target="_blank">Blood Coagulation Analysis Market Innovation Strategic Outlook</a></p>

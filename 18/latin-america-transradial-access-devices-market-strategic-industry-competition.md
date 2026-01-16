@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-transradial-access-devices-market-strategic-tface/" target="_blank">Latin America Transradial Access Devices Market Strategic Industry Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nickel-automotive-market-highlights-kl5vf/" target="_blank">Latin America Nickel in the Automotive Market Highlights and Insights</a></p>

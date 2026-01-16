@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supercritical-fluid-extractor-industry-40-adoption-ldqaf/" target="_blank">Supercritical Fluid Extractor Industry 4.0 Adoption Snapshot</a></p>

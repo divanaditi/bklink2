@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-therapy-notes-software-market-ai-transformation-2ngqe/" target="_blank">Singapore Therapy Notes Software Market AI Transformation Outlook</a></p>

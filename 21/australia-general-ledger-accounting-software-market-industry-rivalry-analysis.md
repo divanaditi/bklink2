@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-general-ledger-accounting-software-market-j2pge/" target="_blank">Australia General Ledger Accounting Software Market Industry Rivalry Analysis</a></p>

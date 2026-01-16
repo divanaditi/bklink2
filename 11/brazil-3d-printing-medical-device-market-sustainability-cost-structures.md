@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3d-printing-medical-device-market-sustainability-bxypf/" target="_blank">Brazil 3d Printing Medical Device Market Sustainability Cost Structures</a></p>

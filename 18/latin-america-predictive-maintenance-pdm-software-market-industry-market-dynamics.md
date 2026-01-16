@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-predictive-maintenance-pdm-software-market-py6oe/" target="_blank">Latin America Predictive Maintenance PdM Software Market Industry Market Dynamics</a></p>

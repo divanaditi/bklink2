@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-lateral-flow-assay-testing-market-green-growth-cojme/" target="_blank">France Lateral Flow Assay Testing Market Green Growth Trajectory</a></p>

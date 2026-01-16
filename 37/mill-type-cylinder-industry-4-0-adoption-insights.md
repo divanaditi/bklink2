@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mill-type-cylinder-industry-40-adoption-insights-rkpxf/" target="_blank">Mill Type Cylinder Industry 4.0 Adoption Insights</a></p>

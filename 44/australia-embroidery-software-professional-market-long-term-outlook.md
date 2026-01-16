@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-embroidery-software-professional-market-yzzuf/" target="_blank">Australia Embroidery Software Professional Market Long-Term Outlook</a></p>

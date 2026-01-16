@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dual-interface-ic-card-industry-40-adoption-insightempiretrendhub-onu3f/" target="_blank">Dual Interface Ic Card Industry 4.0 Adoption</a></p>

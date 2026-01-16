@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-food-grade-pullulan-market-competitive-sachin-chavan-ikhif/" target="_blank">South Korea Food Grade Pullulan Market Competitive Positioning</a></p>

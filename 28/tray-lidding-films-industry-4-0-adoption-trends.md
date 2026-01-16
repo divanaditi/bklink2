@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tray-lidding-films-industry-40-adoption-trends-alcif/" target="_blank">Tray Lidding Films Industry 4.0 Adoption Trends</a></p>

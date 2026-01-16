@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-piv-compliant-fingerprint-scanner-professional-mguxf/" target="_blank">Brazil Piv Compliant Fingerprint Scanner Professional Market Sustainability Strategy Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-dispensing-pump-industry-40-adoption-snapshot-6cinc/" target="_blank">Liquid Dispensing Pump Industry 4.0 Adoption Snapshot</a></p>

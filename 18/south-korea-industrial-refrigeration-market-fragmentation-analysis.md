@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-industrial-refrigeration-market-fragmentation-wsz5f/" target="_blank">South Korea Industrial Refrigeration Market Fragmentation Analysis</a></p>

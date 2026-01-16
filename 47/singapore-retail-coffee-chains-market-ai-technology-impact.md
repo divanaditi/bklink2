@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-retail-coffee-chains-market-ai-technology-omzne/" target="_blank">Singapore Retail Coffee Chains Market AI Technology Impact</a></p>

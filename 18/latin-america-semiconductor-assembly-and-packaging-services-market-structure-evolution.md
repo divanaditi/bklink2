@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semiconductor-assembly-packaging-f64ge/" target="_blank">Latin America Semiconductor Assembly and Packaging Services Market Structure Evolution</a></p>

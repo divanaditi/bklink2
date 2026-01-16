@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-large-utilities-transmission-market-environmental-pressure-jlpie/" target="_blank">France Large Utilities And Transmission Market Environmental Pressure Analysis</a></p>

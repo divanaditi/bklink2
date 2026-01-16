@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pen-insulin-syringe-industry-40-adoption-landscape-marketscope360-m7tee/" target="_blank">Pen Insulin Syringe Industry 4.0 Adoption Landscape</a></p>

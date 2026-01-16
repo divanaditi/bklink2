@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemin-cas-16009-13-5-industry-40-adoption-status-globaltrend-watch-bznqf/" target="_blank">Hemin Cas 16009-13-5 Industry 4.0 Adoption Status</a></p>

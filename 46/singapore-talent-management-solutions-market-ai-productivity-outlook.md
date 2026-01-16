@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-talent-management-solutions-market-bxoye/" target="_blank">Singapore Talent Management Solutions Market AI Productivity Outlook</a></p>

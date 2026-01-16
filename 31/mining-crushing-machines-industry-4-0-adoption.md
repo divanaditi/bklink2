@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-crushing-machines-industry-40-adoption-xy8oe/" target="_blank">Mining Crushing Machines Industry 4.0 Adoption</a></p>

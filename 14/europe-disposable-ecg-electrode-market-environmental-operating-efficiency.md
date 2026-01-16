@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-disposable-ecg-electrode-market-environmental-ewqve/" target="_blank">Europe Disposable Ecg Electrode Market Environmental Operating Efficiency</a></p>

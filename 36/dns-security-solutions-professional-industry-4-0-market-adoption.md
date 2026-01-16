@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dns-security-solutions-professional-industry-40-market-to3ef/" target="_blank">Dns Security Solutions Professional Industry 4.0 Market Adoption</a></p>

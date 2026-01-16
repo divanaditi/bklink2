@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-mimo-5g-antenna-market-environmental-0zrpe/" target="_blank">United Kingdom Mimo 5g Antenna Market Environmental Impact Outlook</a></p>

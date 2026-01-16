@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-general-liability-insurance-4ccze/" target="_blank">South Korea General Liability Insurance Market AI Operational Excellence</a></p>

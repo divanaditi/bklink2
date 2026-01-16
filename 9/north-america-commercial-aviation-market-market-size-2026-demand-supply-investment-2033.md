@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-commercial-aviation-market-size-ctcre/" target="_blank">North America Commercial Aviation Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

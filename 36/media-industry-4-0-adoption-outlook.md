@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/media-industry-40-adoption-outlook-precision-focus-market-solutions-8kegf/" target="_blank">Media Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/church-presentation-software-report-industry-fyzbf/" target="_blank">Church Presentation Software Report On Industry 4.0 Adoption Snapshot</a></p>

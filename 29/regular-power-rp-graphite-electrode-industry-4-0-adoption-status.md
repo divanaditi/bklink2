@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/regular-power-rp-graphite-electrode-industry-40-adoption-nsy2f/" target="_blank">Regular Power (rp) Graphite Electrode Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulated-speculum-industry-40-adoption-jybue/" target="_blank">Insulated Speculum Industry 4.0 Adoption Benchmark</a></p>

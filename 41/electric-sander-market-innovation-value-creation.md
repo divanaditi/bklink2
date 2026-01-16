@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-sander-market-innovation-value-creation-prtlf/" target="_blank">Electric Sander Market Innovation Value Creation</a></p>

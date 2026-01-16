@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-help-points-intercom-system-platform-rwguf/" target="_blank">Australia Help Points Intercom System Platform Integration Trends</a></p>

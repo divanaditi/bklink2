@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transmission-industrial-vehicle-market-innovation-fddzf/" target="_blank">Transmission For Industrial Vehicle Market Innovation Competitive Pressure</a></p>

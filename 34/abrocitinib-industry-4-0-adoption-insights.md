@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/abrocitinib-industry-40-adoption-insights-hqb3f/" target="_blank">Abrocitinib Industry 4.0 Adoption Insights</a></p>

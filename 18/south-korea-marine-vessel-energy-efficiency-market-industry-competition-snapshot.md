@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-marine-vessel-energy-efficiency-market-pkmgf/" target="_blank">South Korea Marine Vessel Energy Efficiency Market Industry Competition Snapshot</a></p>

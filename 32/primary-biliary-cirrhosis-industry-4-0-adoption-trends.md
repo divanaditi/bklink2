@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-biliary-cirrhosis-industry-t0puf/" target="_blank">Primary Biliary Cirrhosis Industry 4.0 Adoption Trends</a></p>

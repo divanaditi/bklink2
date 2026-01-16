@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-metallization-slurry-industry-40-adoption-9x7nf/" target="_blank">Photovoltaic Metallization Slurry Industry 4.0 Adoption</a></p>

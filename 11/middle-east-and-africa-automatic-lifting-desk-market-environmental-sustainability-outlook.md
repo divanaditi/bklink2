@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-automatic-lifting-desk-market-environmental-5suuf/" target="_blank">Middle East and Africa Automatic Lifting Desk Market Environmental Sustainability Outlook</a></p>

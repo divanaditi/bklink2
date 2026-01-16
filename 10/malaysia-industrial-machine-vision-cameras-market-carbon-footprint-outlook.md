@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-machine-vision-cameras-market-j3s9f/" target="_blank">Malaysia Industrial Machine Vision Cameras Market Carbon Footprint Outlook</a></p>

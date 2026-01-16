@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-insulating-power-component-europe-market-q6gzc/" target="_blank">Singapore Insulating Power Component Europe Market Dynamics</a></p>

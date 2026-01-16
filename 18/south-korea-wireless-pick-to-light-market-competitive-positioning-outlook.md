@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wireless-pick-light-market-competitive-positioning-iaz4f/" target="_blank">South Korea Wireless Pick to Light Market Competitive Positioning Outlook</a></p>

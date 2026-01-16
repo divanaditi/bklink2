@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sars-cov-2-vaccine-vero-cell-industry-40-adoption-ie14f/" target="_blank">Sars-cov-2 Vaccine (vero Cell) Industry 4.0 Adoption Snapshot</a></p>

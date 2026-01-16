@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temperature-pressure-integrated-sensor-industry-40-xerqf/" target="_blank">Temperature And Pressure Integrated Sensor Industry 4.0 Market Adoption</a></p>

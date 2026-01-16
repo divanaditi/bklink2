@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-field-marking-paint-industry-40-adoption-outlook-7cgwf/" target="_blank">Sports Field Marking Paint Industry 4.0 Adoption Outlook</a></p>

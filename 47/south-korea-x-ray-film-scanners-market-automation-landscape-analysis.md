@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-x-ray-film-scanners-market-automation-landscape-1hzee/" target="_blank">South Korea X-ray Film Scanners Market Automation Landscape Analysis</a></p>

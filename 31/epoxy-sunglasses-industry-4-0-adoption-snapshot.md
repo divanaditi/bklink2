@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epoxy-sunglasses-industry-40-adoption-snapshot-iiuzf/" target="_blank">Epoxy Sunglasses Industry 4.0 Adoption Snapshot</a></p>

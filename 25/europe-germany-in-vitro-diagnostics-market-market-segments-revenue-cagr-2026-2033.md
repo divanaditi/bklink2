@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-germany-in-vitro-diagnostics-market-segments-hafbf/" target="_blank">Europe Germany In-Vitro Diagnostics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

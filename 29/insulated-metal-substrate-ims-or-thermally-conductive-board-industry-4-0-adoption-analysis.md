@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulated-metal-substrate-ims-thermally-wtjlf/" target="_blank">Insulated Metal Substrate (ims) Or Thermally Conductive Board Industry 4.0 Adoption Analysis</a></p>

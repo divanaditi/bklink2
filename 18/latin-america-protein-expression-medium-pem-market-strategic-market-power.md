@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-protein-expression-medium-pem-9vxqe/" target="_blank">Latin America Protein Expression Medium (PEM) Market Strategic Market Power</a></p>

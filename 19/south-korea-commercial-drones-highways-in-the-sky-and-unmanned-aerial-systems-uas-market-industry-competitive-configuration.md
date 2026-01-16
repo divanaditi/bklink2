@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-commercial-drones-highways-sky-unmanned-tauaf/" target="_blank">South Korea Commercial Drones Highways in the Sky and Unmanned Aerial Systems (UAS) Market Industry Competitive Configuration</a></p>

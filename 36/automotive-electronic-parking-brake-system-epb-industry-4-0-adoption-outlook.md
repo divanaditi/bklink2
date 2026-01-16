@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-electronic-parking-brake-system-n82ef/" target="_blank">Automotive Electronic Parking Brake System (epb) Industry 4.0 Adoption Outlook</a></p>

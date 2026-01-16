@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-fluorobenzyl-isothiocyanate-cas-2740-88-7-industry-myznf/" target="_blank">4-fluorobenzyl Isothiocyanate Cas 2740-88-7 Industry 4.0 Adoption Status</a></p>

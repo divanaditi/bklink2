@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/augmented-reality-collaboration-system-industry-40-3lq5f/" target="_blank">Augmented Reality Collaboration System Industry 4.0 Adoption Benchmark</a></p>

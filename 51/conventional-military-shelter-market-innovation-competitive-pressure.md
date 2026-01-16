@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conventional-military-shelter-market-innovation-competitive-sjugf/" target="_blank">Conventional Military Shelter Market Innovation Competitive Pressure</a></p>

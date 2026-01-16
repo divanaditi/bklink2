@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-generation-sequencing-ngs-services-market-b2b0f/" target="_blank">Next-Generation Sequencing (NGS) Services Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

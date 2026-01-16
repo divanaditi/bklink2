@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-revolving-floating-crane-barge-ubt7f/" target="_blank">United Arab Emirates (UAE) Revolving Floating Crane Barge Market Environmental Governance Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internet-things-iot-device-service-market-wypdf/" target="_blank">Internet Of Things (iot) Device And Service Market Innovation Adoption Outlook</a></p>

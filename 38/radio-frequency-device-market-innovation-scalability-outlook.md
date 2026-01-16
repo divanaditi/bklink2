@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-device-market-innovation-scalability-outlook-gq0yf/" target="_blank">Radio Frequency Device Market Innovation Scalability Outlook</a></p>

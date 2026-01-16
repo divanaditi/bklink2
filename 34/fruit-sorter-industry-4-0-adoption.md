@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-sorter-industry-40-adoption-jwtpe/" target="_blank">Fruit Sorter Industry 4.0 Adoption</a></p>

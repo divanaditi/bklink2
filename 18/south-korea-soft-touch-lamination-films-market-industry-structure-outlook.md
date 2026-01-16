@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-soft-touch-lamination-films-market-gwjrf/" target="_blank">South Korea Soft Touch Lamination Films Market Industry Structure Outlook</a></p>

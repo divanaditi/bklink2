@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aggregate-market-innovation-growth-audience-compass-ol5ae/" target="_blank">Aggregate Market Innovation Growth</a></p>

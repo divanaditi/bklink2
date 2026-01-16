@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isothermal-microcalorimetry-industry-40-market-h4qoe/" target="_blank">Isothermal Microcalorimetry Industry 4.0 Market Adoption</a></p>

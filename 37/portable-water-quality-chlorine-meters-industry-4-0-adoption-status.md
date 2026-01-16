@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-water-quality-chlorine-meters-industry-40-ntm5f/" target="_blank">Portable Water Quality Chlorine Meters Industry 4.0 Adoption Status</a></p>

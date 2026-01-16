@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-power-supply-electrostatic-chuck-industry-s1rbe/" target="_blank">High Voltage Power Supply For Electrostatic Chuck Industry 4.0 Adoption Trends</a></p>

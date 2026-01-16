@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poe-managed-switch-industry-40-adoption-insights-xkjuf/" target="_blank">Poe Managed Switch Industry 4.0 Adoption Insights</a></p>

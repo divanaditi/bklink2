@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pocket-selfie-drone-industry-40-adoption-visionstat-tech-analysis-1xzef/" target="_blank">Pocket Selfie Drone Industry 4.0 Adoption</a></p>

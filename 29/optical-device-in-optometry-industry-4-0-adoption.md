@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-device-optometry-industry-40-adoption-urban-tech-research-ucdwf/" target="_blank">Optical Device In Optometry Industry 4.0 Adoption</a></p>

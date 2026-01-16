@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trench-field-stop-igbt-industry-40-adoption-status-bqwuf/" target="_blank">Trench Field Stop Igbt Industry 4.0 Adoption Status</a></p>

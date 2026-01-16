@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hexafluoropropylene-market-long-term-outlook-kxvzf/" target="_blank">Europe Hexafluoropropylene Market Long-Term Outlook</a></p>

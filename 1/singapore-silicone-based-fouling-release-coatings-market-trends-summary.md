@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-silicone-based-fouling-release-coatings-market-hhn4f/" target="_blank">Singapore Silicone-based Fouling Release Coatings Market Trends Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-halal-ingredients-market-competitive-xxraf/" target="_blank">Brazil Halal Ingredients Market Competitive Landscape Overview</a></p>

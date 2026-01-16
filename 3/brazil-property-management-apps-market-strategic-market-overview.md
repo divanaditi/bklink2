@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-property-management-apps-market-strategic-4rftf/" target="_blank">Brazil Property Management Apps Market Strategic Market Overview</a></p>

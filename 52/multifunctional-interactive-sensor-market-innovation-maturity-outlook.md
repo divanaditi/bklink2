@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multifunctional-interactive-sensor-market-innovation-ylfwe/" target="_blank">Multifunctional Interactive Sensor Market Innovation Maturity Outlook</a></p>

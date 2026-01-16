@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/warehouse-execution-software-industry-40-adoption-dnagf/" target="_blank">Warehouse Execution Software Industry 4.0 Adoption Snapshot</a></p>

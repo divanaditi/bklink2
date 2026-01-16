@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/echocardiography-devices-market-technology-adoption-xiolf/" target="_blank">Echocardiography Devices Market Technology Adoption Landscape</a></p>

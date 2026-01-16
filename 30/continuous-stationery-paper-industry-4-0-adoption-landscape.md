@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-stationery-paper-industry-40-adoption-landscape-xy1oe/" target="_blank">Continuous Stationery Paper Industry 4.0 Adoption Landscape</a></p>

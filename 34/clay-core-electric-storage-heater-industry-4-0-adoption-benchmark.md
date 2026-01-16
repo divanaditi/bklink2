@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clay-core-electric-storage-heater-industry-40-adoption-mempe/" target="_blank">Clay Core Electric Storage Heater Industry 4.0 Adoption Benchmark</a></p>

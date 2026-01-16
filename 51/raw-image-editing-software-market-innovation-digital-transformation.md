@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/raw-image-editing-software-market-innovation-shoef/" target="_blank">Raw Image Editing Software Market Innovation Digital Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-menstrual-pants-market-innovation-adoption-barriers-mwv3f/" target="_blank">Pet Menstrual Pants Market Innovation Adoption Barriers</a></p>

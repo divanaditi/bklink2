@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-capital-equipment-industry-40-adoption-yuqjf/" target="_blank">Veterinary Capital Equipment Industry 4.0 Adoption Snapshot</a></p>

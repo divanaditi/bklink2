@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-garment-printers-market-power-landscape-lkbxf/" target="_blank">Brazil Garment Printers Market Power Landscape</a></p>

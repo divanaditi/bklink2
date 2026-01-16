@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-benzyl-2-chloroacetamide-cas-2564-06-9-industry-20adf/" target="_blank">N-benzyl-2-chloroacetamide Cas 2564-06-9 Industry 4.0 Adoption Status</a></p>

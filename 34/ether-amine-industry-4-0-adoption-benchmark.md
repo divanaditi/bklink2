@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ether-amine-industry-40-adoption-benchmark-lexexl-global-jr1je/" target="_blank">Ether Amine Industry 4.0 Adoption Benchmark</a></p>

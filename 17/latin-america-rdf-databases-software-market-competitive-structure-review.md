@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rdf-databases-software-market-competitive-structure-ygkxe/" target="_blank">Latin America RDF Databases Software Market Competitive Structure Review</a></p>

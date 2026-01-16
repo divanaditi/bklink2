@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/storage-water-tank-industry-40-adoption-insights-y9slf/" target="_blank">Storage Water Tank Industry 4.0 Adoption Insights</a></p>

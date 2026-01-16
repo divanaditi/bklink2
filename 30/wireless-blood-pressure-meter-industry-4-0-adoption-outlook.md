@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-blood-pressure-meter-industry-40-adoption-sivgf/" target="_blank">Wireless Blood Pressure Meter Industry 4.0 Adoption Outlook</a></p>

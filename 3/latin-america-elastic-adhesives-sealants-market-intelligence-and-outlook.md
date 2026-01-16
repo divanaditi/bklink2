@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-elastic-adhesives-sealants-market-intelligence-w7yvf/" target="_blank">Latin America Elastic Adhesives & Sealants Market Intelligence and Outlook</a></p>

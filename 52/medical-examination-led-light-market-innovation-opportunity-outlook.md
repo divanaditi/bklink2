@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-examination-led-light-market-innovation-opportunity-smzje/" target="_blank">Medical Examination Led Light Market Innovation Opportunity Outlook</a></p>

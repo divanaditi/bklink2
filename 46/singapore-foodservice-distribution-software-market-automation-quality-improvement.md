@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-foodservice-distribution-software-market-automation-ucr2e/" target="_blank">Singapore Foodservice Distribution Software Market Automation Quality Improvement</a></p>

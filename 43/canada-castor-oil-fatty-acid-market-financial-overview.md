@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-castor-oil-fatty-acid-market-financial-overview-1q3hf/" target="_blank">Canada Castor Oil Fatty Acid Market Financial Overview</a></p>

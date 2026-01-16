@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-roguelike-game-market-revenue-brands-cagr-plnef/" target="_blank">Europe Roguelike Game Market Market Revenue, Brands & CAGR 2026-2033</a></p>

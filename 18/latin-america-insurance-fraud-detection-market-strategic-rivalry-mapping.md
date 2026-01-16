@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-insurance-fraud-detection-market-cbxpe/" target="_blank">Latin America Insurance Fraud Detection Market Strategic Rivalry Mapping</a></p>

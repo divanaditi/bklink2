@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commutators-industry-40-market-adoption-v35qe/" target="_blank">Commutators Industry 4.0 Market Adoption</a></p>

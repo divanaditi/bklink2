@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gooseneck-antenna-industry-40-adoption-landscape-6qvne/" target="_blank">Gooseneck Antenna Industry 4.0 Adoption Landscape</a></p>

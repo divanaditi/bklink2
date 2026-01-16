@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-business-continuity-management-xt4se/" target="_blank">Latin America Business Continuity Management Program Solutions Market Structure Evolution</a></p>

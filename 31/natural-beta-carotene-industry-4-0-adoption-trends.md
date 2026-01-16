@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-beta-carotene-industry-40-adoption-trends-gridwise-research-druqe/" target="_blank">Natural Beta-carotene Industry 4.0 Adoption Trends</a></p>

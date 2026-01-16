@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-suede-fabric-market-fragmentation-analysis-axerv-partners-u14mf/" target="_blank">Brazil Suede Fabric Market Fragmentation Analysis</a></p>

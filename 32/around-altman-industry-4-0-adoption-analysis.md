@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/around-altman-industry-40-adoption-analysis-insighttrackers-market-frevf/" target="_blank">Around Altman Industry 4.0 Adoption Analysis</a></p>

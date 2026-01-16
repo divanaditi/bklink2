@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/astronomical-telescope-accessories-industry-40-adoption-3xcbf/" target="_blank">Astronomical Telescope And Accessories Industry 4.0 Adoption Analysis</a></p>

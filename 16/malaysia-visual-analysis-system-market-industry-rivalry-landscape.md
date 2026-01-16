@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-visual-analysis-system-market-industry-rivalry-tovif/" target="_blank">Malaysia Visual Analysis System Market Industry Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/family-board-game-industry-40-adoption-status-lexexe-analytics-hzwef/" target="_blank">Family Board Game Industry 4.0 Adoption Status</a></p>

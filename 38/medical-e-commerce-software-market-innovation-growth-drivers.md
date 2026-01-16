@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-e-commerce-software-market-innovation-growth-kxayf/" target="_blank">Medical E-commerce Software Market Innovation Growth Drivers</a></p>

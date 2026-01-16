@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-telehandler-market-executive-brief-gs7if/" target="_blank">Middle East and Africa Telehandler Market Executive Market Brief</a></p>

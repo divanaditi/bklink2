@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sanitary-paper-industry-40-adoption-snapshot-the-startup-radar-zjhee/" target="_blank">Sanitary Paper Industry 4.0 Adoption Snapshot</a></p>

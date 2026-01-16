@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subsea-injection-system-industry-40-adoption-snapshot-bsfhf/" target="_blank">Subsea Injection System Industry 4.0 Adoption Snapshot</a></p>

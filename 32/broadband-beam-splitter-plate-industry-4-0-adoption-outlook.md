@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/broadband-beam-splitter-plate-industry-40-vgdff/" target="_blank">Broadband Beam Splitter Plate Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saussurea-involucrate-culture-industry-40-wupmf/" target="_blank">Saussurea Involucrate Culture Industry 4.0 Adoption Status</a></p>

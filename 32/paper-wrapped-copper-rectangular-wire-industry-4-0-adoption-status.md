@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-wrapped-copper-rectangular-wire-industry-40-adoption-dmhif/" target="_blank">Paper Wrapped Copper Rectangular Wire Industry 4.0 Adoption Status</a></p>

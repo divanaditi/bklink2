@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-newspaper-publishing-market-performance-vpvof/" target="_blank">Brazil Digital Newspaper Publishing Market Performance Overview</a></p>

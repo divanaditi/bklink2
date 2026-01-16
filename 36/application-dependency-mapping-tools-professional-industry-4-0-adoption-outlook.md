@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/application-dependency-mapping-tools-professional-ennmf/" target="_blank">Application Dependency Mapping Tools Professional Industry 4.0 Adoption Outlook</a></p>

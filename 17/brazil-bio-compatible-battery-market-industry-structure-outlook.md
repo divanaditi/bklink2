@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bio-compatible-battery-market-industry-structure-outlook-farbe/" target="_blank">Brazil Bio-Compatible Battery Market Industry Structure Outlook</a></p>

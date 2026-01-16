@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-plastic-hemocytometer-industry-40-adoption-outlook-fw2if/" target="_blank">Disposable Plastic Hemocytometer Industry 4.0 Adoption Outlook</a></p>

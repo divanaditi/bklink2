@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cotton-feminine-sanitary-pads-industry-40-z5bje/" target="_blank">Cotton Feminine Sanitary Pads Industry 4.0 Adoption</a></p>

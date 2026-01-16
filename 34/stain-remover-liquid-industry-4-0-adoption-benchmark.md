@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stain-remover-liquid-industry-40-adoption-benchmark-6ofvc/" target="_blank">Stain Remover Liquid Industry 4.0 Adoption Benchmark</a></p>

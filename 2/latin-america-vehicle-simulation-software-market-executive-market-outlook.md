@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vehicle-simulation-software-market-xs2df/" target="_blank">Latin America Vehicle Simulation Software Market Executive Market Outlook</a></p>

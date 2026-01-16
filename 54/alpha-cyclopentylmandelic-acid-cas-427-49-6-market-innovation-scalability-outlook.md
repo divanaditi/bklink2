@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpha-cyclopentylmandelic-acid-cas-427-49-6-market-x1k1f/" target="_blank">Alpha-cyclopentylmandelic Acid Cas 427-49-6 Market Innovation Scalability Outlook</a></p>

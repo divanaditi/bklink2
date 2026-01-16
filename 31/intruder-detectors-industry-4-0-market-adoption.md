@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intruder-detectors-industry-40-market-adoption-lexiqh-group-cw5be/" target="_blank">Intruder Detectors Industry 4.0 Market Adoption</a></p>

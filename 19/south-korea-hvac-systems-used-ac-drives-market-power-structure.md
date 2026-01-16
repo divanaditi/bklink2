@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hvac-systems-used-ac-drives-market-power-fu01f/" target="_blank">South Korea HVAC Systems Used AC Drives Market Power Structure</a></p>

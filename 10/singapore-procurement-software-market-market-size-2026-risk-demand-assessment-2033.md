@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-procurement-software-market-size-xsugf/" target="_blank">Singapore Procurement Software Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

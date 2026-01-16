@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-pe-gloves-industry-40-adoption-gridwise-research-o0kke/" target="_blank">Disposable Pe Gloves Industry 4.0 Adoption</a></p>

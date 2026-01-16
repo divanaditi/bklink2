@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-telmisartan-market-competitive-k4e5e/" target="_blank">Latin America Telmisartan Market Competitive Forces Analysis</a></p>

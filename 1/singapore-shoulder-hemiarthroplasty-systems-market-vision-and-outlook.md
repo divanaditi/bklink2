@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-shoulder-hemiarthroplasty-systems-4jthf/" target="_blank">Singapore Shoulder Hemiarthroplasty Systems Market Vision and Outlook</a></p>

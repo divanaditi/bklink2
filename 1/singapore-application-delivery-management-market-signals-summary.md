@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-application-delivery-management-market-q8zlf/" target="_blank">Singapore Application Delivery Management Market Signals Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tv-backdrop-industry-40-adoption-snapshot-visionstat-tech-analysis-gdkqf/" target="_blank">Tv Backdrop Industry 4.0 Adoption Snapshot</a></p>

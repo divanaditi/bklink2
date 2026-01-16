@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cell-disruptor-market-environmental-7nw6e/" target="_blank">Europe Cell Disruptor Market Environmental Strategy Outlook</a></p>

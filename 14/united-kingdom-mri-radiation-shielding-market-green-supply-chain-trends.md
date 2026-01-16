@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-mri-radiation-shielding-market-green-ifike/" target="_blank">United Kingdom Mri Radiation Shielding Market Green Supply Chain Trends</a></p>

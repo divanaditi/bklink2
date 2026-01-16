@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-social-business-intelligence-bi-market-csvbe/" target="_blank">Latin America Social Business Intelligence (BI) Market Industry Competition Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-medical-blood-refrigerated-storage-box-wohef/" target="_blank">United States Medical Blood Refrigerated Storage Box Market Carbon Footprint Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetes-management-application-industry-40-adoption-trends-ajhie/" target="_blank">Diabetes Management Application Industry 4.0 Adoption Trends</a></p>

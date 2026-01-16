@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lcr-measuring-devices-market-innovation-challenges-lxobe/" target="_blank">Lcr Measuring Devices Market Innovation Challenges</a></p>

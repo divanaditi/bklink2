@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poultry-battery-cage-industry-40-adoption-landscape-tqqof/" target="_blank">Poultry Battery Cage Industry 4.0 Adoption Landscape</a></p>

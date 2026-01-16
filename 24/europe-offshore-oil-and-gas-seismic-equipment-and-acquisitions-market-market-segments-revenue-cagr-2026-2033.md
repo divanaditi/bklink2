@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-offshore-oil-gas-seismic-equipment-acquisitions-pnsrf/" target="_blank">Europe Offshore Oil And Gas Seismic Equipment And Acquisitions Market Market Segments, Revenue & CAGR 2026-2033</a></p>

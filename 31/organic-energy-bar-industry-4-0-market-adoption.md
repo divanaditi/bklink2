@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-energy-bar-industry-40-market-rlr9e/" target="_blank">Organic Energy Bar Industry 4.0 Market Adoption</a></p>

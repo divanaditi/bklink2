@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-coreless-motors-humanoid-robots-strategic-bng9f/" target="_blank">Latin America Coreless Motors For Humanoid Robots Strategic Roadmap</a></p>

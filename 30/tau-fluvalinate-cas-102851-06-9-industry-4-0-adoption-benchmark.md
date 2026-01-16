@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tau-fluvalinate-cas-102851-06-9-industry-40-adoption-kli7f/" target="_blank">Tau-fluvalinate Cas 102851-06-9 Industry 4.0 Adoption Benchmark</a></p>

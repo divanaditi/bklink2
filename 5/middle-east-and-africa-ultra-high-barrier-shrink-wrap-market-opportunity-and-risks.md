@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ultra-high-barrier-shrink-wrap-market-mw57f/" target="_blank">Middle East and Africa Ultra-high Barrier Shrink Wrap Market Opportunity and Risks</a></p>

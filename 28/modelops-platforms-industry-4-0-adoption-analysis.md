@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modelops-platforms-industry-40-adoption-analysis-jfsaf/" target="_blank">Modelops Platforms Industry 4.0 Adoption Analysis</a></p>

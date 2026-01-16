@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-liquid-chromatography-market-innovation-jkrre/" target="_blank">High-performance Liquid Chromatography Market Innovation Readiness Assessment</a></p>

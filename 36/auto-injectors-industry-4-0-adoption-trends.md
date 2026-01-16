@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-injectors-industry-40-adoption-trends-intellectwise-analytics-ojsgf/" target="_blank">Auto-injectors Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-infection-control-apparel-market-ai-automation-pi3df/" target="_blank">Singapore Infection Control Apparel Market AI & Automation Competitive Impact</a></p>

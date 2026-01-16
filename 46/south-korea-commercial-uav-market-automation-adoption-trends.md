@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-commercial-uav-market-automation-adoption-rctze/" target="_blank">South Korea Commercial UAV Market Automation Adoption Trends</a></p>

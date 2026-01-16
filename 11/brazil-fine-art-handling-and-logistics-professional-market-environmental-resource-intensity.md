@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fine-art-handling-logistics-professional-market-hnvcf/" target="_blank">Brazil Fine Art Handling And Logistics Professional Market Environmental Resource Intensity</a></p>

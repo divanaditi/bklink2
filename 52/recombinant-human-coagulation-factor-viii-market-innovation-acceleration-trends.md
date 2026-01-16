@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recombinant-human-coagulation-factor-viii-market-innovation-u1bze/" target="_blank">Recombinant Human Coagulation Factor Viii Market Innovation Acceleration Trends</a></p>

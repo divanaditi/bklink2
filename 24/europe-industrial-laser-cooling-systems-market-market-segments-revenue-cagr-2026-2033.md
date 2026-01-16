@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-laser-cooling-systems-market-segments-vpj9f/" target="_blank">Europe Industrial Laser Cooling Systems Market Market Segments, Revenue & CAGR 2026-2033</a></p>

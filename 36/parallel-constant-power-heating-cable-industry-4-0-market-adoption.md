@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parallel-constant-power-heating-cable-industry-ygale/" target="_blank">Parallel Constant Power Heating Cable Industry 4.0 Market Adoption</a></p>

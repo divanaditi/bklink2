@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-chopper-equipment-industry-40-adoption-um1we/" target="_blank">Rubber Chopper Equipment Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-field-refrigerator-freezers-market-strategic-structure-dutff/" target="_blank">Brazil Field Refrigerator and Freezers Market Strategic Market Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/renal-dialysis-supplies-market-innovation-adoption-5nb5f/" target="_blank">Renal Dialysis Supplies Market Innovation Adoption Outlook</a></p>

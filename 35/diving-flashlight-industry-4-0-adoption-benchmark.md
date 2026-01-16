@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diving-flashlight-industry-40-adoption-benchmark-nettrend-analytics-318me/" target="_blank">Diving Flashlight Industry 4.0 Adoption Benchmark</a></p>

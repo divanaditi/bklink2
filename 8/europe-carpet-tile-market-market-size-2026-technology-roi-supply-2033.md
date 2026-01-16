@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carpet-tile-market-size-2026-technology-roi-supply-pbpwe/" target="_blank">Europe Carpet Tile Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

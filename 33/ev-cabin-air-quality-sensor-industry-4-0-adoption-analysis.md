@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ev-cabin-air-quality-sensor-industry-40-adoption-jdpsf/" target="_blank">Ev Cabin Air Quality Sensor Industry 4.0 Adoption Analysis</a></p>

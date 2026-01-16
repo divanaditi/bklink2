@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-roofs-blue-walls-podiums-industry-40-adoption-lernf/" target="_blank">Green Roofs, Blue Roofs, Green Walls And Podiums Industry 4.0 Adoption Insights</a></p>

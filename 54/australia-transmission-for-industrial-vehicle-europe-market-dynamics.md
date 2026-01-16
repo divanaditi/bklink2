@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-transmission-industrial-vehicle-europe-kweef/" target="_blank">Australia Transmission For Industrial Vehicle Europe Market Dynamics</a></p>

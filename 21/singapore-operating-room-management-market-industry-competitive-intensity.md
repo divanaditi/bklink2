@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-operating-room-management-market-industry-xkure/" target="_blank">Singapore Operating Room Management Market Industry Competitive Intensity</a></p>

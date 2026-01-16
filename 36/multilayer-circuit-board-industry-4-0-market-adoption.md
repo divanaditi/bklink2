@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multilayer-circuit-board-industry-40-market-xqnff/" target="_blank">Multilayer Circuit Board Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-welding-table-systems-market-ybnnf/" target="_blank">Middle East and Africa Welding Table Systems Market Performance Summary</a></p>

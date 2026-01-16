@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fence-design-software-industry-40-adoption-q5tmf/" target="_blank">Fence Design Software Industry 4.0 Adoption Trends</a></p>

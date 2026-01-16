@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harvester-radial-tire-industry-40-adoption-analysis-6hxxe/" target="_blank">Harvester Radial Tire Industry 4.0 Adoption Analysis</a></p>

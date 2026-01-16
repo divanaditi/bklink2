@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-full-sack-market-innovation-strategic-5oeyf/" target="_blank">Disposable Full Sack Market Innovation Strategic Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-difluoromethane-sulfinate-industry-40-market-x5kvf/" target="_blank">Zinc Difluoromethane Sulfinate Industry 4.0 Market Adoption</a></p>

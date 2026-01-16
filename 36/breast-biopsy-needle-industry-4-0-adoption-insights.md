@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breast-biopsy-needle-industry-40-adoption-uuqhf/" target="_blank">Breast Biopsy Needle Industry 4.0 Adoption Insights</a></p>

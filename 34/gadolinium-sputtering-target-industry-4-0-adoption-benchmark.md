@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gadolinium-sputtering-target-industry-40-nvxye/" target="_blank">Gadolinium Sputtering Target Industry 4.0 Adoption Benchmark</a></p>

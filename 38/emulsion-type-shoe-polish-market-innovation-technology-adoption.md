@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emulsion-type-shoe-polish-market-innovation-technology-adoption-0fe1f/" target="_blank">Emulsion-type Shoe Polish Market Innovation Technology Adoption</a></p>

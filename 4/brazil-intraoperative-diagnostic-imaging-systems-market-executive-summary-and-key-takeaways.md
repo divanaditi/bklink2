@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-intraoperative-diagnostic-imaging-systems-market-77vpf/" target="_blank">Brazil Intraoperative Diagnostic Imaging Systems Market Executive Summary and Key Takeaways</a></p>

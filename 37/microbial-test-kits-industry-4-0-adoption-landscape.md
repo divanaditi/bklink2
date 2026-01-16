@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbial-test-kits-industry-40-adoption-landscape-trendvistapulse-9ovyc/" target="_blank">Microbial Test Kits Industry 4.0 Adoption Landscape</a></p>

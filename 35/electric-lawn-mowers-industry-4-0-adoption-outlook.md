@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-lawn-mowers-industry-40-adoption-outlook-lzfie/" target="_blank">Electric Lawn Mowers Industry 4.0 Adoption Outlook</a></p>

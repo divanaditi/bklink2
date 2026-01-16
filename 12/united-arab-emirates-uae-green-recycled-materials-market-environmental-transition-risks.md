@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-green-recycled-materials-market-vgicf/" target="_blank">United Arab Emirates (UAE) Green Recycled Materials Market Environmental Transition Risks</a></p>

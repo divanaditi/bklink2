@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heart-lung-cardiopulmonary-bypass-machine-industry-gguqe/" target="_blank">Heart Lung (cardiopulmonary) Bypass Machine Industry 4.0 Adoption Status</a></p>

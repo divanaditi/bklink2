@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ent-device-market-rd-innovation-landscape-evotrendmarketmatrics-a6vcf/" target="_blank">Ent Device Market R&D Innovation Landscape</a></p>

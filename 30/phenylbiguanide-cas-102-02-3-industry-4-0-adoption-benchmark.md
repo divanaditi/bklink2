@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phenylbiguanide-cas-102-02-3-industry-40-adoption-b7qlf/" target="_blank">Phenylbiguanide Cas 102-02-3 Industry 4.0 Adoption Benchmark</a></p>

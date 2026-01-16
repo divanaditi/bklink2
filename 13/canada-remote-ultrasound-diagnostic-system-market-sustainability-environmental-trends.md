@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-remote-ultrasound-diagnostic-system-market-sustainability-n2e0f/" target="_blank">Canada Remote Ultrasound Diagnostic System Market Sustainability & Environmental Trends</a></p>

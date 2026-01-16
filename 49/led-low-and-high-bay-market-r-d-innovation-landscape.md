@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-low-high-bay-market-rd-innovation-landscape-mms8f/" target="_blank">Led Low And High Bay Market R&D Innovation Landscape</a></p>

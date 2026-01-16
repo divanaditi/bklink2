@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cardiac-monitors-market-industry-l5mle/" target="_blank">Latin America Cardiac Monitors Market Industry Market Dynamics</a></p>

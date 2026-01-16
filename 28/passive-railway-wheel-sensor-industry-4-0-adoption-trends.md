@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-railway-wheel-sensor-industry-40-adoption-irdof/" target="_blank">Passive Railway Wheel Sensor Industry 4.0 Adoption Trends</a></p>

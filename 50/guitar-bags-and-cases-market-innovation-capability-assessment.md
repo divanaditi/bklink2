@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/guitar-bags-cases-market-innovation-capability-ves7e/" target="_blank">Guitar Bags And Cases Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inspection-equipment-food-industry-40-adoption-ibvbf/" target="_blank">Inspection Equipment For Food Industry 4.0 Adoption Landscape</a></p>

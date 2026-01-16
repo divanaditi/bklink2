@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electro-optical-infrared-eoir-camera-industry-jrfnf/" target="_blank">Australia Electro-optical Infrared (eo/ir) Camera Industry Key Trends</a></p>

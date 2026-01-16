@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mycoplasma-plate-antigens-industry-40-adoption-snapshot-axeru-labs-bpmpf/" target="_blank">Mycoplasma Plate Antigens Industry 4.0 Adoption Snapshot</a></p>

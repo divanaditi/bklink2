@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gigabit-switch-controller-industry-40-market-q4uaf/" target="_blank">Gigabit Switch Controller Industry 4.0 Market Adoption</a></p>

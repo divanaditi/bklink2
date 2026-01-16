@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-voltage-dependent-resistor-market-sustainability-ssk9f/" target="_blank">Spain Voltage Dependent Resistor Market Sustainability Competitive Advantage</a></p>

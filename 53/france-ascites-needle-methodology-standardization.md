@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-ascites-needle-methodology-standardization-ttpmf/" target="_blank">France Ascites Needle Methodology Standardization</a></p>

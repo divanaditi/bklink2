@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-butylbenzofuran-industry-40-adoption-insights-qrtwf/" target="_blank">2-butylbenzofuran Industry 4.0 Adoption Insights</a></p>

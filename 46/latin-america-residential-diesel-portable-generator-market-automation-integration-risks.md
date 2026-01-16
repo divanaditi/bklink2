@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-residential-diesel-portable-u1a1f/" target="_blank">Latin America Residential Diesel Portable Generator Market Automation Integration Risks</a></p>

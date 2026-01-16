@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concrete-design-software-market-size-2026-leaders-investment-ero4f/" target="_blank">Concrete Design Software Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

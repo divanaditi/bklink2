@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/banking-financial-iot-market-innovation-myvzf/" target="_blank">Banking And Financial Iot Market Innovation Conditions</a></p>

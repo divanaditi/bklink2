@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-transformable-furniture-market-bifgf/" target="_blank">Middle East and Africa Transformable Furniture Market Sustainability Cost Structures</a></p>

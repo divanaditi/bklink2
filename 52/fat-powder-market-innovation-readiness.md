@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fat-powder-market-innovation-readiness-global-innovation-radar-slqxf/" target="_blank">Fat Powder Market Innovation Readiness</a></p>

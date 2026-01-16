@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aerospace-parts-market-industry-trkhf/" target="_blank">South Korea Aerospace Parts Market Industry Competition Overview</a></p>

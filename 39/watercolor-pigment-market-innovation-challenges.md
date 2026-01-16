@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/watercolor-pigment-market-innovation-challenges-optiynh-systems-scauf/" target="_blank">Watercolor Pigment Market Innovation Challenges</a></p>

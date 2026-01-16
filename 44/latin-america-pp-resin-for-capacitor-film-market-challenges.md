@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pp-resin-capacitor-film-market-challenges-d5bnf/" target="_blank">Latin America Pp Resin For Capacitor Film Market Challenges</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resilient-athletic-flooring-industry-40-adoption-tcwlf/" target="_blank">Resilient Athletic Flooring Industry 4.0 Adoption Insights</a></p>

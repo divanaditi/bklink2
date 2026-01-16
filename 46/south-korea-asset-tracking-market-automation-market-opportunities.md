@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-asset-tracking-market-automation-opportunities-27phe/" target="_blank">South Korea Asset Tracking Market Automation Market Opportunities</a></p>

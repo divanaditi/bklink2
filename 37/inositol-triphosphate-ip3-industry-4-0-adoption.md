@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inositol-triphosphate-ip3-industry-40-adoption-m9ymf/" target="_blank">Inositol Triphosphate (ip3) Industry 4.0 Adoption</a></p>

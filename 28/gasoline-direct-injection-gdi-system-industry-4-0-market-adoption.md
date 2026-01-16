@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gasoline-direct-injection-gdi-system-industry-40-aps4f/" target="_blank">Gasoline Direct Injection (gdi) System Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-polymerized-cementitious-coating-industry-challenges-rfuqf/" target="_blank">Brazil Polymerized Cementitious Coating Industry Challenges Assessment</a></p>

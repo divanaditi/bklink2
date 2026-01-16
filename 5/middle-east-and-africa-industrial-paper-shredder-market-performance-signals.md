@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-paper-shredder-ker7f/" target="_blank">Middle East and Africa Industrial Paper Shredder Market Performance Signals</a></p>

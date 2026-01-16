@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rock-climbing-safety-equipment-market-competitive-qepjf/" target="_blank">Singapore Rock Climbing Safety Equipment Market Competitive Ecosystem Outlook</a></p>

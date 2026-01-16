@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-mobile-payment-market-competitive-balance-ntptf/" target="_blank">Malaysia Mobile Payment Market Competitive Balance Outlook</a></p>

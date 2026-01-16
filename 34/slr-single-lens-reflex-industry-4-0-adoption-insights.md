@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slrsingle-lens-reflex-industry-40-adoption-insights-dopsf/" target="_blank">Slr(single Lens Reflex) Industry 4.0 Adoption Insights</a></p>

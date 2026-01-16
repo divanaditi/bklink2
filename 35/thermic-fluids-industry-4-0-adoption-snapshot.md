@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermic-fluids-industry-40-adoption-snapshot-peak-brand-growth-ruyye/" target="_blank">Thermic Fluids Industry 4.0 Adoption Snapshot</a></p>

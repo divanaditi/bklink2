@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monostable-trigger-industry-40-adoption-status-lexexn-nexal-network-3ivre/" target="_blank">Monostable Trigger Industry 4.0 Adoption Status</a></p>

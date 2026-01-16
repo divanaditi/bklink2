@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bakery-grade-whipping-cream-industry-40-adoption-sk9yf/" target="_blank">Bakery Grade Whipping Cream Industry 4.0 Adoption Outlook</a></p>

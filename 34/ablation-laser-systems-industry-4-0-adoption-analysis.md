@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ablation-laser-systems-industry-40-adoption-analysis-gcg0f/" target="_blank">Ablation Laser Systems Industry 4.0 Adoption Analysis</a></p>

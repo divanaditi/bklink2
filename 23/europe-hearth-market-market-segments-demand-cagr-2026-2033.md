@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hearth-market-segments-demand-cagr-2026-2033-cknyf/" target="_blank">Europe Hearth Market Market Segments, Demand & CAGR 2026-2033</a></p>

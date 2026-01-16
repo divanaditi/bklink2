@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-press-forming-machine-industry-40-adoption-status-optiusf-group-waxsf/" target="_blank">Hot Press Forming Machine Industry 4.0 Adoption Status</a></p>

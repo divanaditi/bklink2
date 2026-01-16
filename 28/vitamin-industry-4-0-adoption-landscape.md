@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitamin-industry-40-adoption-landscape-insightbridge-solutions-ybuwf/" target="_blank">Vitamin Industry 4.0 Adoption Landscape</a></p>

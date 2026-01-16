@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-brake-pads-industry-40-adoption-benchmark-lexusd-network-w3y5f/" target="_blank">Organic Brake Pads Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gear-bicycle-industry-40-adoption-benchmark-avdpf/" target="_blank">Gear Bicycle Industry 4.0 Adoption Benchmark</a></p>

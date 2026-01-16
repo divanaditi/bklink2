@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-respiratory-humidifier-industry-40-adoption-zq1pf/" target="_blank">Fully Automatic Respiratory Humidifier Industry 4.0 Adoption</a></p>

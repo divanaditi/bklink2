@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-womens-wear-market-ai-risk-governance-lqbne/" target="_blank">Singapore Women's Wear Market AI Risk and Governance</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/8-inch-sic-substrate-industry-40-adoption-trends-macromicro-view-u1dof/" target="_blank">8-inch Sic Substrate Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-test-equipment-testing-etcif/" target="_blank">South Korea Automotive Test Equipment (Automotive Testing Equipments) Market Industry Competitive Outlook</a></p>

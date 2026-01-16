@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-spreader-industry-40-adoption-outlook-wpwef/" target="_blank">Agricultural Spreader Industry 4.0 Adoption Outlook</a></p>

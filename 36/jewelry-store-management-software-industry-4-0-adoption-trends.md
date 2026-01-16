@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jewelry-store-management-software-industry-4mixf/" target="_blank">Jewelry Store Management Software Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-fire-sprinklers-market-cvk0f/" target="_blank">Latin America Industrial Fire Sprinklers Market Opportunity Signals</a></p>

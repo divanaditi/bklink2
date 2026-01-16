@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-transparent-electrodes-ftes-industry-40-adoption-5hmde/" target="_blank">Flexible Transparent Electrodes (ftes) Industry 4.0 Adoption Insights</a></p>

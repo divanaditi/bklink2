@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-medium-sized-plc-industry-40-adoption-landscape-y5g1f/" target="_blank">Small And Medium-sized Plc Industry 4.0 Adoption Landscape</a></p>

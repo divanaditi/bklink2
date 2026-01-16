@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-leasing-market-opportunity-landscape-airzf/" target="_blank">Singapore Leasing Market Opportunity Landscape</a></p>

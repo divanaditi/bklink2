@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-finance-cloud-market-ai-operational-excellence-kyvfe/" target="_blank">Malaysia Finance Cloud Market AI Operational Excellence</a></p>

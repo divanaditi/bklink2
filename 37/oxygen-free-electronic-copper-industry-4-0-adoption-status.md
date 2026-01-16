@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oxygen-free-electronic-copper-industry-40-6rknf/" target="_blank">Oxygen Free Electronic Copper Industry 4.0 Adoption Status</a></p>

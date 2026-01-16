@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jinkui-shenqi-pill-industry-40-adoption-status-optiixq-partners-zvk4f/" target="_blank">Jinkui Shenqi Pill Industry 4.0 Adoption Status</a></p>

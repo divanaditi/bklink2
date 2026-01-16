@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electro-acoustic-drivers-industry-40-adoption-trends-zio8c/" target="_blank">Electro-acoustic Drivers Industry 4.0 Adoption Trends</a></p>

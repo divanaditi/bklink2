@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-core-banking-software-market-ai-regulatory-rfire/" target="_blank">Singapore Core Banking Software Market AI Regulatory Impact</a></p>

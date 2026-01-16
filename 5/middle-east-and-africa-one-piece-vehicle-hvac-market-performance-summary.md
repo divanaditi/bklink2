@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-one-piece-vehicle-hvac-market-n5blf/" target="_blank">Middle East and Africa One-Piece Vehicle HVAC Market Performance Summary</a></p>

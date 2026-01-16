@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ev-nylon-yarns-industry-40-adoption-benchmark-deeptrend-labs-11v0f/" target="_blank">Ev Nylon Yarns Industry 4.0 Adoption Benchmark</a></p>

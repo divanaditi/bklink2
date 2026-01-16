@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metabolic-testing-market-size-2026-risk-llppf/" target="_blank">Metabolic Testing Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

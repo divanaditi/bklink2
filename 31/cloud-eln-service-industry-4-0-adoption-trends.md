@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-eln-service-industry-40-adoption-trends-lexexq-holdings-z4o9e/" target="_blank">Cloud Eln Service Industry 4.0 Adoption Trends</a></p>

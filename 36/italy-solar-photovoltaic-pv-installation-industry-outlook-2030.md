@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-solar-photovoltaic-pv-installation-industry-efnbf/" target="_blank">Italy Solar Photovoltaic (pv) Installation Industry Outlook 2030+</a></p>

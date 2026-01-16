@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-barometer-market-segments-revenue-hrinf/" target="_blank">Europe Digital Barometer Market Market Segments, Revenue & CAGR 2026-2033</a></p>

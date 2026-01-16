@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automatic-sewing-machine-market-industry-power-dynamics-n6z7f/" target="_blank">Malaysia Automatic Sewing Machine Market Industry Power Dynamics</a></p>

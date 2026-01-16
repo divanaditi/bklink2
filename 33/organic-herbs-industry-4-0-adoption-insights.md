@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-herbs-industry-40-adoption-insights-7rbxf/" target="_blank">Organic Herbs Industry 4.0 Adoption Insights</a></p>

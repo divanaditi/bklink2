@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ad-fraud-countermeasure-tools-industry-40-adoption-snapshot-keirf/" target="_blank">Ad Fraud Countermeasure Tools Industry 4.0 Adoption Snapshot</a></p>

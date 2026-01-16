@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-wireless-bridge-market-ai-competitive-landscape-ppumf/" target="_blank">Japan Wireless Bridge Market AI Competitive Landscape</a></p>

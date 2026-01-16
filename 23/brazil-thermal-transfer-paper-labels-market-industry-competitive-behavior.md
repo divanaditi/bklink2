@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thermal-transfer-paper-labels-market-industry-nwcxf/" target="_blank">Brazil Thermal Transfer Paper Labels Market Industry Competitive Behavior</a></p>

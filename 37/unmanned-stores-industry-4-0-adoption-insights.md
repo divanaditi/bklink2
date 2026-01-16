@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unmanned-stores-industry-40-adoption-insights-lblvf/" target="_blank">Unmanned Stores Industry 4.0 Adoption Insights</a></p>

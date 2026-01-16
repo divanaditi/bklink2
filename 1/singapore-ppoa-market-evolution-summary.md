@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ppoa-market-evolution-summary-datamindstrendgenius-ln5sf/" target="_blank">Singapore PPOA Market Evolution Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anesthesia-monitoring-devices-market-technology-adoption-landscape-rovcf/" target="_blank">Anesthesia Monitoring Devices Market Technology Adoption Landscape</a></p>

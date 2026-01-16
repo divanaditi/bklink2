@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-controller-market-innovation-ecosystem-analysis-whjpf/" target="_blank">Vehicle Controller Market Innovation Ecosystem Analysis</a></p>

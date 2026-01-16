@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vibrating-separator-industry-40-adoption-status-knocf/" target="_blank">Vibrating Separator Industry 4.0 Adoption Status</a></p>

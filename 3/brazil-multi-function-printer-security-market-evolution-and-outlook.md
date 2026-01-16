@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-multi-function-printer-security-market-evolution-outlook-0z7bf/" target="_blank">Brazil Multi-function Printer Security Market Evolution and Outlook</a></p>

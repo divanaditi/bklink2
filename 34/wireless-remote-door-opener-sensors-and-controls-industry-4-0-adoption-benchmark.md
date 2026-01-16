@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-remote-door-opener-sensors-controls-industry-40-adoption-n1aie/" target="_blank">Wireless Remote Door Opener Sensors And Controls Industry 4.0 Adoption Benchmark</a></p>

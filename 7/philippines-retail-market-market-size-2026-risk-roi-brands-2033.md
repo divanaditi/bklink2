@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/philippines-retail-market-size-2026-risk-roi-brands-karff/" target="_blank">Philippines Retail Market Market Size 2026 | Risk, ROI & Brands 2033</a></p>

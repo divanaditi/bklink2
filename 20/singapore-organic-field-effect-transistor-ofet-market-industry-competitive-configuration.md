@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-organic-field-effect-transistor-ofet-market-industry-e61sf/" target="_blank">Singapore Organic Field-effect Transistor (OFET) Market Industry Competitive Configuration</a></p>

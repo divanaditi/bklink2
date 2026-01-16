@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lifestyle-market-innovation-potential-zirlf/" target="_blank">Lifestyle Market Innovation Potential</a></p>

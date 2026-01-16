@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanometer-calcium-carbonate-industry-40-adoption-cm4se/" target="_blank">Nanometer Calcium Carbonate Industry 4.0 Adoption Snapshot</a></p>

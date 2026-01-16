@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-analysis-apps-industry-40-adoption-insights-5ayef/" target="_blank">Skin Analysis Apps Industry 4.0 Adoption Insights</a></p>

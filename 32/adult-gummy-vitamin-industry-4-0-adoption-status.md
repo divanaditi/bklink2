@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adult-gummy-vitamin-industry-40-adoption-status-xprlf/" target="_blank">Adult Gummy Vitamin Industry 4.0 Adoption Status</a></p>

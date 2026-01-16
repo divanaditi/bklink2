@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/montan-wax-professional-industry-40-adoption-xz4nf/" target="_blank">Montan Wax Professional Industry 4.0 Adoption Insights</a></p>

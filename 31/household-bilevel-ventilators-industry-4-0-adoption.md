@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-bilevel-ventilators-industry-tfcze/" target="_blank">Household Bilevel Ventilators Industry 4.0 Adoption</a></p>

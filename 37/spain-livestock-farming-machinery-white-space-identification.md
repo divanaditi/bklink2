@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-livestock-farming-machinery-white-space-identification-6hmuf/" target="_blank">Spain Livestock Farming Machinery White-Space Identification</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stoneware-tableware-market-automation-fkrke/" target="_blank">Latin America Stoneware Tableware Market Automation Scalability Trends</a></p>

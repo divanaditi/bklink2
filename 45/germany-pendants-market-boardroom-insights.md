@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-pendants-market-boardroom-insights-crystal-aurora-partners-wonef/" target="_blank">Germany Pendants Market Boardroom Insights</a></p>

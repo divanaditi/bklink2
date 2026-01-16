@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-pharmaceutical-gases-market-t8ege/" target="_blank">Latin America Medical and Pharmaceutical Gases Market AI Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-insulation-industry-40-adoption-insights-dtrwf/" target="_blank">High Temperature Insulation Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-nano-plc-professional-market-innovation-opportunity-royxf/" target="_blank">Micro And Nano Plc Professional Market Innovation Opportunity Outlook</a></p>

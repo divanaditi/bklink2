@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-load-bank-industry-40-market-adoption-obs9f/" target="_blank">Portable Load Bank Industry 4.0 Market Adoption</a></p>

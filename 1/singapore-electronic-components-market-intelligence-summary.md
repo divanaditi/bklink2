@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electronic-components-market-njxkf/" target="_blank">Singapore Electronic Components Market Intelligence Summary</a></p>

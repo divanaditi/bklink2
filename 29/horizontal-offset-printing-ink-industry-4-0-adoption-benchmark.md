@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-offset-printing-ink-industry-2adqf/" target="_blank">Horizontal Offset Printing Ink Industry 4.0 Adoption Benchmark</a></p>

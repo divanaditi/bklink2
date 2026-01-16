@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absorbent-dressings-industry-40-adoption-insights-5wtxf/" target="_blank">Absorbent Dressings Industry 4.0 Adoption Insights</a></p>

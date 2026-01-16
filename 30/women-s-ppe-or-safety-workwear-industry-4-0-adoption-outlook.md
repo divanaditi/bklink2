@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-ppe-safety-workwear-industry-40-adoption-outlook-obgjf/" target="_blank">Women's Ppe Or Safety Workwear Industry 4.0 Adoption Outlook</a></p>

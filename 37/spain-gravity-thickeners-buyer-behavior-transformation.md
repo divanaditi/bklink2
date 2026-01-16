@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-gravity-thickeners-buyer-behavior-transformation-ibvlf/" target="_blank">Spain Gravity Thickeners Buyer Behavior Transformation</a></p>

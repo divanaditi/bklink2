@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-time-work-management-software-ped6f/" target="_blank">Brazil Real-time Work Management Software Market Intelligence Snapshot</a></p>

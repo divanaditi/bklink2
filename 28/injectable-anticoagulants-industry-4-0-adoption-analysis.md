@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/injectable-anticoagulants-industry-40-adoption-enjxf/" target="_blank">Injectable Anticoagulants Industry 4.0 Adoption Analysis</a></p>

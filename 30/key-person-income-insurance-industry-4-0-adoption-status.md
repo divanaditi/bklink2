@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/key-person-income-insurance-industry-40-adoption-5pq9e/" target="_blank">Key Person Income Insurance Industry 4.0 Adoption Status</a></p>

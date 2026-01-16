@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pecvd-market-innovation-automation-trends-lexeru-synal-analytics-7oyee/" target="_blank">Pecvd Market Innovation Automation Trends</a></p>

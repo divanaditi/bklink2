@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-encapsulation-machines-market-industry-7bshf/" target="_blank">Brazil Encapsulation Machines Market Industry Competitive Configuration</a></p>

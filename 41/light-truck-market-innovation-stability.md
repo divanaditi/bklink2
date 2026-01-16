@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-truck-market-innovation-stability-axert-solutions-rtukf/" target="_blank">Light Truck Market Innovation Stability</a></p>

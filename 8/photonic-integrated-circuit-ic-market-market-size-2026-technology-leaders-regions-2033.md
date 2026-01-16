@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photonic-integrated-circuit-ic-market-size-2026-technology-iutqe/" target="_blank">Photonic Integrated Circuit (IC) Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

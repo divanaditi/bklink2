@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temp-single-phase-ferrous-magnets-industry-pzvcf/" target="_blank">High Temp Single Phase Ferrous Magnets Industry 4.0 Adoption Insights</a></p>

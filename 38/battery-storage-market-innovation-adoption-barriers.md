@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-storage-market-innovation-adoption-h526f/" target="_blank">Battery Storage Market Innovation Adoption Barriers</a></p>

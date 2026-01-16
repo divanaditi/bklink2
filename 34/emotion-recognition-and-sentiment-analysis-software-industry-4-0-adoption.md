@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emotion-recognition-sentiment-analysis-373uf/" target="_blank">Emotion Recognition And Sentiment Analysis Software Industry 4.0 Adoption</a></p>

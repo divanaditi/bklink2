@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/general-display-technologies-industry-40-adoption-outlook-wtmle/" target="_blank">General Display Technologies Industry 4.0 Adoption Outlook</a></p>

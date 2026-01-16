@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-embedded-operating-system-software-market-qu1af/" target="_blank">United States Embedded Operating System Software Market Green Infrastructure Trends</a></p>

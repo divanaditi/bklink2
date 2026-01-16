@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electronic-data-interchange-software-professional-ed8af/" target="_blank">Brazil Electronic Data Interchange Software Professional Market Sustainability Dynamics</a></p>

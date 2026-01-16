@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ireland-fresh-frozen-prepared-vegetables-industry-40-cfazf/" target="_blank">And Ireland Fresh & Frozen Prepared Vegetables Industry 4.0 Adoption</a></p>

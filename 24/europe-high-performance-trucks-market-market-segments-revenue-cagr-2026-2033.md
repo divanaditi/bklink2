@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-performance-trucks-market-segments-revenue-llhuf/" target="_blank">Europe High-Performance Trucks Market Market Segments, Revenue & CAGR 2026-2033</a></p>

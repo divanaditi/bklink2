@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/container-terminal-operation-management-system-eruoe/" target="_blank">Container Terminal Operation Management System Industry 4.0 Adoption</a></p>

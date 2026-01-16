@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-narrowband-iot-nb-iot-chipset-professional-bvpef/" target="_blank">Australia Narrowband Iot (nb-iot) Chipset Professional Market Business Models</a></p>

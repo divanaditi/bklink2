@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quinoline-7-carbaldehyde-cas-49573-30-0-industry-roxwf/" target="_blank">Quinoline-7-carbaldehyde Cas 49573-30-0 Industry 4.0 Adoption Status</a></p>

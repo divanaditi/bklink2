@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-big-data-technology-service-market-competitive-ehgje/" target="_blank">Latin America Big Data Technology and Service Market Competitive Forces Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hypertrophic-keloid-scar-treatment-market-bpwbf/" target="_blank">Singapore Hypertrophic and Keloid Scar Treatment Market Opportunity Overview</a></p>

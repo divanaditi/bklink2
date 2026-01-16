@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-irrigation-cart-market-sustainability-transformation-57ewe/" target="_blank">France Irrigation Cart Market Sustainability Transformation</a></p>

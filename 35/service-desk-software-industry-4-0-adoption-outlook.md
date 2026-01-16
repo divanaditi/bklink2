@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/service-desk-software-industry-40-adoption-qzrsf/" target="_blank">Service Desk Software Industry 4.0 Adoption Outlook</a></p>

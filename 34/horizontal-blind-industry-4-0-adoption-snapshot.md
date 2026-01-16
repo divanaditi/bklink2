@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-blind-industry-40-adoption-snapshot-nexalo-group-t0f0f/" target="_blank">Horizontal Blind Industry 4.0 Adoption Snapshot</a></p>

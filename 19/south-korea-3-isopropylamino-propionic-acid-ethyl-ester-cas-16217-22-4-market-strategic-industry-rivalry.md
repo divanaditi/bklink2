@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-3-isopropylamino-propionic-acid-ethyl-tuyxf/" target="_blank">South Korea 3-Isopropylamino-Propionic Acid Ethyl Ester (CAS 16217-22-4) Market Strategic Industry Rivalry</a></p>

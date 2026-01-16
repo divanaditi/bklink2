@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-camera-module-industry-40-adoption-status-jrehf/" target="_blank">Micro Camera Module Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-diaper-making-machine-industry-40-adoption-outlook-rtdvf/" target="_blank">Baby Diaper Making Machine Industry 4.0 Adoption Outlook</a></p>

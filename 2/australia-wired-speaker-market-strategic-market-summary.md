@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-wired-speaker-market-strategic-summary-trendvistae-kfxhf/" target="_blank">Australia Wired Speaker Market Strategic Market Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gis-market-green-technology-adoption-lexiqm-lexex-dynamics-juwue/" target="_blank">Germany Gis Market Green Technology Adoption</a></p>

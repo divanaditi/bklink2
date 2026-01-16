@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-tool-turrets-market-innovation-technology-yva5f/" target="_blank">Korea Tool Turrets Market Innovation Technology Roadmap</a></p>

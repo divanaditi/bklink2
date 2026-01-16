@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-data-center-colocation-market-segments-revenue-cagr-swm5f/" target="_blank">Europe Data Center Colocation Market Market Segments, Revenue & CAGR 2026-2033</a></p>

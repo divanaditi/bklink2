@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ai-medicine-software-market-competitive-riotf/" target="_blank">South Korea AI Medicine Software Market Competitive Maturity Outlook</a></p>

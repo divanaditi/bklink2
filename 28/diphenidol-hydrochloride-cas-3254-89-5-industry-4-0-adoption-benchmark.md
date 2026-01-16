@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diphenidol-hydrochloride-cas-3254-89-5-industry-sbkxf/" target="_blank">Diphenidol Hydrochloride (cas 3254-89-5) Industry 4.0 Adoption Benchmark</a></p>

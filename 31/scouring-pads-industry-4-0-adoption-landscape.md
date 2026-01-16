@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scouring-pads-industry-40-adoption-landscape-mindscale-insights-bymje/" target="_blank">Scouring Pads Industry 4.0 Adoption Landscape</a></p>

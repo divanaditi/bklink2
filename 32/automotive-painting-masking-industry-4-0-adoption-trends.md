@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-painting-masking-industry-40-adoption-b2asf/" target="_blank">Automotive Painting Masking Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gloss-control-agents-industry-40-adoption-analysis-lexexz-labs-skzge/" target="_blank">Gloss Control Agents Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/men27s-wallet-market-innovation-acceleration-hoplf/" target="_blank">Men%27s Wallet Market Innovation Acceleration Trends</a></p>

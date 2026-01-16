@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gear-shifter-market-innovation-outlook-hi32e/" target="_blank">Gear Shifter Market Innovation Outlook</a></p>

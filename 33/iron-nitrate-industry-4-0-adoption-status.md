@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iron-nitrate-industry-40-adoption-status-bnryf/" target="_blank">Iron Nitrate Industry 4.0 Adoption Status</a></p>

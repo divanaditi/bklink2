@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-non-leather-footwear-market-green-transition-r3w0f/" target="_blank">Saudi Arabia Non-leather Footwear Market Green Transition Outlook</a></p>

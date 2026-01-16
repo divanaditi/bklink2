@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/end-of-life-tire-elt-management-industry-40-adoption-5paae/" target="_blank">End-of-life Tire (elt) Management Industry 4.0 Adoption Outlook</a></p>

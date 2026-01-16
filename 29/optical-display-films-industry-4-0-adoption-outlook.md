@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-display-films-industry-40-adoption-outlook-po8ef/" target="_blank">Optical Display Films Industry 4.0 Adoption Outlook</a></p>

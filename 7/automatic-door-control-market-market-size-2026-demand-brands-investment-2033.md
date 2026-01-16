@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-door-control-market-size-2026-demand-brands-38rhf/" target="_blank">Automatic Door Control Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

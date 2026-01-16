@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyurethane-coated-controlled-release-fertilizer-industry-rywqf/" target="_blank">Polyurethane Coated Controlled Release Fertilizer Industry 4.0 Adoption Analysis</a></p>

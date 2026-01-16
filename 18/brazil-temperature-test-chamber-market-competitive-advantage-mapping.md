@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-temperature-test-chamber-market-competitive-57t5e/" target="_blank">Brazil Temperature Test Chamber Market Competitive Advantage Mapping</a></p>

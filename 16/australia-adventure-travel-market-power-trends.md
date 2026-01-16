@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-adventure-travel-market-power-trends-trevalytix-qqucf/" target="_blank">Australia Adventure Travel Market Power Trends</a></p>

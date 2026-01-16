@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-seed-trait-testing-service-market-environmental-l2ntf/" target="_blank">Canada Seed Trait Testing Service Market Environmental Resource Intensity</a></p>

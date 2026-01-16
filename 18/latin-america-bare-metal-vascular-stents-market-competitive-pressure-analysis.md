@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bare-metal-vascular-stents-market-rcbye/" target="_blank">Latin America Bare-metal Vascular Stents Market Competitive Pressure Analysis</a></p>

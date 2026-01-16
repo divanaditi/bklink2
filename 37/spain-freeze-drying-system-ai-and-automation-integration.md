@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-freeze-drying-system-ai-automation-integration-bzojf/" target="_blank">Spain Freeze Drying System AI and Automation Integration</a></p>

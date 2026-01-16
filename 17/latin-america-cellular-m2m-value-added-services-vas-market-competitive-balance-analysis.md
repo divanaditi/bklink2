@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cellular-m2m-value-added-services-vas-fdzbe/" target="_blank">Latin America Cellular M2M Value-Added Services (VAS) Market Competitive Balance Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-moto-taxi-service-market-structure-snapshot-uus9f/" target="_blank">Singapore Moto Taxi Service Market Structure Snapshot</a></p>

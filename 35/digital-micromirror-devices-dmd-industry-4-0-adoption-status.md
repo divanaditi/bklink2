@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-micromirror-devices-dmd-industry-40-adoption-qvowe/" target="_blank">Digital Micromirror Devices (dmd) Industry 4.0 Adoption Status</a></p>

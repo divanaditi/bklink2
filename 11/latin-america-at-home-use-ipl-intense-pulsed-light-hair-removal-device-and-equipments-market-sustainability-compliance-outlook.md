@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-at-home-use-ipl-intense-pulsed-ykb2f/" target="_blank">Latin America At-home Use Ipl (intense Pulsed Light) Hair Removal Device And Equipments Market Sustainability Compliance Outlook</a></p>

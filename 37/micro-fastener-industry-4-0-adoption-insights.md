@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-fastener-industry-40-adoption-insights-datamindstrendgenius-nupqc/" target="_blank">Micro Fastener Industry 4.0 Adoption Insights</a></p>

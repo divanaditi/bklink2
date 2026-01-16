@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gcc-countries-metal-recycling-industry-40-adoption-rokbf/" target="_blank">Gcc Countries Metal Recycling Industry 4.0 Adoption Outlook</a></p>

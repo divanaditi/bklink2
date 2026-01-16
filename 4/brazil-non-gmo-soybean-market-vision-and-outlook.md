@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-non-gmo-soybean-market-vision-outlook-insightqube-pymrf/" target="_blank">Brazil Non-GMO Soybean Market Vision and Outlook</a></p>

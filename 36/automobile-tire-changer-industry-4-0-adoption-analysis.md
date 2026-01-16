@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automobile-tire-changer-industry-40-ouohf/" target="_blank">Automobile Tire Changer Industry 4.0 Adoption Analysis</a></p>

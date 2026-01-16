@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/music-production-equipment-industry-40-adoption-a8qbf/" target="_blank">Music Production Equipment Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-intensity-discharge-floodlight-market-share-analomiq-0ou3f/" target="_blank">Europe High-intensity Discharge Floodlight Market Share</a></p>

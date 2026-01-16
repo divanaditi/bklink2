@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-double-conductor-heating-cable-market-concentration-t1eif/" target="_blank">South Korea Double Conductor Heating Cable Market Concentration Trends</a></p>

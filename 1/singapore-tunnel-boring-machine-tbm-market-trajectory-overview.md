@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tunnel-boring-machine-tbm-market-trajectory-r1aef/" target="_blank">Singapore Tunnel Boring Machine (TBM) Market Trajectory Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-laser-industry-40-adoption-snapshot-the-research-den-lgu0f/" target="_blank">Semiconductor Laser Industry 4.0 Adoption Snapshot</a></p>

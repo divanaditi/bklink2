@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-child-resistant-closures-market-automation-aazfe/" target="_blank">South Korea Child Resistant Closures Market Automation Investment Trends</a></p>

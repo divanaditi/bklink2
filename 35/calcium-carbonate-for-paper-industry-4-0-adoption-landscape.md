@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calcium-carbonate-paper-industry-40-adoption-qrdne/" target="_blank">Calcium Carbonate For Paper Industry 4.0 Adoption Landscape</a></p>

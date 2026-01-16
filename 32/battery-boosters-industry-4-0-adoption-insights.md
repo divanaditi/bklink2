@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-boosters-industry-40-adoption-insights-9ezyf/" target="_blank">Battery Boosters Industry 4.0 Adoption Insights</a></p>

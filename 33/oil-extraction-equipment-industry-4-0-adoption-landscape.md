@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-extraction-equipment-industry-40-adoption-landscape-xkkof/" target="_blank">Oil Extraction Equipment Industry 4.0 Adoption Landscape</a></p>

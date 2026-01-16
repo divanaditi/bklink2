@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-project-intelligent-operation-maintenance-aerhf/" target="_blank">Photovoltaic Project Intelligent Operation And Maintenance Industry 4.0 Adoption Status</a></p>

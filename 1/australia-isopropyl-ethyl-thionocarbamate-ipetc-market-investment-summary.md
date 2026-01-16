@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-isopropyl-ethyl-thionocarbamate-ipetc-market-pazlf/" target="_blank">Australia Isopropyl Ethyl Thionocarbamate (Ipetc) Market Investment Summary</a></p>

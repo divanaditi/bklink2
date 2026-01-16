@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slow-blow-fuse-industry-40-adoption-snapshot-marketiqminds-kcc8f/" target="_blank">Slow Blow Fuse Industry 4.0 Adoption Snapshot</a></p>

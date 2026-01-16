@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-energy-storage-systems-ess-market-green-8dztf/" target="_blank">Malaysia Energy Storage Systems (ess) Market Green Supply Chain Trends</a></p>

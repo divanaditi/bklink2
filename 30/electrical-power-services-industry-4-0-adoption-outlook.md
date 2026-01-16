@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-power-services-industry-40-adoption-imenf/" target="_blank">Electrical Power Services Industry 4.0 Adoption Outlook</a></p>

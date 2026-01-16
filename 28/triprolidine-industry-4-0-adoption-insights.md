@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/triprolidine-industry-40-adoption-insights-the-analyst-s-desk-yxg4f/" target="_blank">Triprolidine Industry 4.0 Adoption Insights</a></p>

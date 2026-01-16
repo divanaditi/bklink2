@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-knitting-yarn-market-ai-automation-jecze/" target="_blank">Latin America Knitting Yarn Market AI & Automation Competitive Impact</a></p>

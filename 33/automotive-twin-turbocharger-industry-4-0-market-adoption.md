@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-twin-turbocharger-industry-40-market-2mtgf/" target="_blank">Automotive Twin Turbocharger Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-cold-water-self-priming-pump-industry-40-adoption-71qbf/" target="_blank">Automatic Cold Water Self-priming Pump Industry 4.0 Adoption Landscape</a></p>

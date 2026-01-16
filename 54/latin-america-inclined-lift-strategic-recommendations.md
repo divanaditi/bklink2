@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-inclined-lift-strategic-recommendations-innovametrics-a1ilf/" target="_blank">Latin America Inclined Lift Strategic Recommendations</a></p>

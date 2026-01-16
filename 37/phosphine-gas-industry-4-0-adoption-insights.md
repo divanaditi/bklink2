@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phosphine-gas-industry-40-adoption-insights-pulseaxismarketcrux-z8uff/" target="_blank">Phosphine Gas Industry 4.0 Adoption Insights</a></p>

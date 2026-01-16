@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thioctic-acid-alpha-lipoic-professional-industry-40-adoption-gxwwe/" target="_blank">Thioctic Acid (alpha Lipoic Acid) Professional Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gtl-fluids-solvents-industry-40-adoption-8tlpe/" target="_blank">Gtl Fluids And Solvents Industry 4.0 Adoption Snapshot</a></p>

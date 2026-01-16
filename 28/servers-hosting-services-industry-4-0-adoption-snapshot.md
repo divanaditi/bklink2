@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/servers-hosting-services-industry-40-adoption-tjlgf/" target="_blank">Servers Hosting Services Industry 4.0 Adoption Snapshot</a></p>

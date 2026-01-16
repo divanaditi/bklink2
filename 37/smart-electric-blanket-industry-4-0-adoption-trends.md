@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-electric-blanket-industry-40-adoption-trends-wmhvf/" target="_blank">Smart Electric Blanket Industry 4.0 Adoption Trends</a></p>

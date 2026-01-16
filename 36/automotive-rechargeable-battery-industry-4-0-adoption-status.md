@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-rechargeable-battery-industry-40-nzv7f/" target="_blank">Automotive Rechargeable Battery Industry 4.0 Adoption Status</a></p>

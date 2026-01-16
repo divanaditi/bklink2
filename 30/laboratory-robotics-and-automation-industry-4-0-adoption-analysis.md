@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-robotics-automation-industry-40-adoption-analysis-fjwxe/" target="_blank">Laboratory Robotics And Automation Industry 4.0 Adoption Analysis</a></p>

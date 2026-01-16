@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-saas-based-expense-management-market-as9bf/" target="_blank">Singapore SaaS-Based Expense Management Market Signals Summary</a></p>

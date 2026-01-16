@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-linear-clamper-market-climate-accountability-ujc3e/" target="_blank">France Linear Clamper Market Climate Accountability Trends</a></p>

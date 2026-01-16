@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ion-beam-technology-market-ginvf/" target="_blank">Middle East and Africa Ion Beam Technology Market Demand and Outlook</a></p>

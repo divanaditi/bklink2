@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contactless-button-industry-40-adoption-snapshot-myise/" target="_blank">Contactless Button Industry 4.0 Adoption Snapshot</a></p>

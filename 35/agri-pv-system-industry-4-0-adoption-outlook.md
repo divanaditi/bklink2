@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agri-pv-system-industry-40-adoption-outlook-tech-strategies-envkf/" target="_blank">Agri-pv System Industry 4.0 Adoption Outlook</a></p>

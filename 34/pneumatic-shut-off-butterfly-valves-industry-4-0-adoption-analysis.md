@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-shut-off-butterfly-valves-industry-40-adoption-analysis-1nv0e/" target="_blank">Pneumatic Shut-off Butterfly Valves Industry 4.0 Adoption Analysis</a></p>

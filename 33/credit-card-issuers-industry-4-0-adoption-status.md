@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/credit-card-issuers-industry-40-adoption-status-innovametrics-4o6vf/" target="_blank">Credit Card Issuers Industry 4.0 Adoption Status</a></p>

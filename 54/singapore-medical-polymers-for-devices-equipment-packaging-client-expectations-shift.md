@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-medical-polymers-devices-equipment-glwsf/" target="_blank">Singapore Medical Polymers For Devices Equipment Packaging Client Expectations Shift</a></p>

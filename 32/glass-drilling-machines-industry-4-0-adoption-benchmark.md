@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-drilling-machines-industry-40-adoption-hxztf/" target="_blank">Glass Drilling Machines Industry 4.0 Adoption Benchmark</a></p>

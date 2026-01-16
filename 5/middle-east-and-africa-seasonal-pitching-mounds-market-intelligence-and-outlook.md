@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-seasonal-pitching-mounds-q8ecf/" target="_blank">Middle East and Africa Seasonal Pitching Mounds Market Intelligence and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-steel-bearing-industry-40-adoption-gn3zf/" target="_blank">Aerospace Steel Bearing Industry 4.0 Adoption Snapshot</a></p>

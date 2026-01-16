@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/server-monitoring-software-industry-40-frhlf/" target="_blank">Server Monitoring Software Industry 4.0 Adoption Analysis</a></p>

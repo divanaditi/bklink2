@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-man-portable-radar-system-industry-4tapf/" target="_blank">Military Man-portable Radar System Industry 4.0 Adoption Trends</a></p>

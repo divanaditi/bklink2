@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/evaluation-board-industry-40-adoption-outlook-lexexk-network-0bjwe/" target="_blank">Evaluation Board Industry 4.0 Adoption Outlook</a></p>

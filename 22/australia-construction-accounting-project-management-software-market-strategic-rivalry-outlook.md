@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-construction-accounting-project-management-ntube/" target="_blank">Australia Construction Accounting & Project Management Software Market Strategic Rivalry Outlook</a></p>

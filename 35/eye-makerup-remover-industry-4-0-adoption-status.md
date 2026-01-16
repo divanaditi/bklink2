@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eye-makerup-remover-industry-40-adoption-status-oqjye/" target="_blank">Eye-makerup Remover Industry 4.0 Adoption Status</a></p>

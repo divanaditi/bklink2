@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sophocarpidine-cas519-02-8-market-automation-wzayf/" target="_blank">Singapore Sophocarpidine (CAS:519-02-8) Market Automation Market Structure</a></p>

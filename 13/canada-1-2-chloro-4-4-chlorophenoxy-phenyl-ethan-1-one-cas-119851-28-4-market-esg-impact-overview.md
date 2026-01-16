@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-1-2-chloro-4-4-chlorophenoxyphenylethan-1-one-ynprf/" target="_blank">Canada 1-[2-chloro-4-(4-chlorophenoxy)phenyl]ethan-1-one Cas 119851-28-4 Market ESG Impact Overview</a></p>

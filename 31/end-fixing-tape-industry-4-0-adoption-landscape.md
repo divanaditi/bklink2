@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/end-fixing-tape-industry-40-adoption-landscape-ws6df/" target="_blank">End-fixing Tape Industry 4.0 Adoption Landscape</a></p>

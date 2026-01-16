@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-ratchet-bit-set-market-environmental-transition-8rpuf/" target="_blank">Italy Ratchet Bit Set Market Environmental Transition Pathways</a></p>

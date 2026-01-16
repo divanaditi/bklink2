@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-membrane-foam-dressing-industry-competitive-clvpf/" target="_blank">Latin America Membrane Foam Dressing Industry Competitive Landscape</a></p>

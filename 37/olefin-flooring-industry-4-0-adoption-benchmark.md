@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/olefin-flooring-industry-40-adoption-benchmark-lexoral-network-d4dxf/" target="_blank">Olefin Flooring Industry 4.0 Adoption Benchmark</a></p>

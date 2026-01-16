@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-antibiotic-treatment-medication-nxikf/" target="_blank">Veterinary Antibiotic Treatment Medication Industry 4.0 Adoption Outlook</a></p>

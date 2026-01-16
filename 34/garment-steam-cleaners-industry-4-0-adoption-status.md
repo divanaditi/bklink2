@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garment-steam-cleaners-industry-40-adoption-status-wwr0e/" target="_blank">Garment Steam Cleaners Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refrigerated-freight-service-industry-40-adoption-yvtcf/" target="_blank">Refrigerated Freight Service Industry 4.0 Adoption Status</a></p>

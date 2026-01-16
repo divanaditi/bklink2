@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-spray-coating-powder-industry-40-adoption-p5ecf/" target="_blank">Ceramic Spray Coating Powder Industry 4.0 Adoption</a></p>

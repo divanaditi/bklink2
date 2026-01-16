@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retinal-lasers-industry-40-adoption-benchmark-deeptrend-analytics-lx8gf/" target="_blank">Retinal Lasers Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-portable-wind-turbine-market-competitive-ucenf/" target="_blank">Singapore Portable Wind Turbine Market Competitive Dynamics Snapshot</a></p>

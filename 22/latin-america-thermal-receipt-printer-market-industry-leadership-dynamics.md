@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermal-receipt-printer-market-k15bf/" target="_blank">Latin America Thermal Receipt Printer Market Industry Leadership Dynamics</a></p>

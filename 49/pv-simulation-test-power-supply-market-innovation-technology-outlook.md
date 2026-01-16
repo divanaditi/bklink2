@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pv-simulation-test-power-supply-market-innovation-6mjef/" target="_blank">Pv Simulation Test Power Supply Market Innovation Technology Outlook</a></p>

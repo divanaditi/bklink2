@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-ticketing-system-industry-40-adoption-lexiqg-labs-i4pxf/" target="_blank">E-ticketing System Industry 4.0 Adoption</a></p>

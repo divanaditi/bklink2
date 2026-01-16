@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-connected-device-management-platform-tnzpf/" target="_blank">Australia Connected Device Management Platform Market Overview and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-coal-market-size-2026-brands-roi-supply-2033-jwvqe/" target="_blank">Canada Coal Market Market Size 2026 | Brands, ROI & Supply 2033</a></p>

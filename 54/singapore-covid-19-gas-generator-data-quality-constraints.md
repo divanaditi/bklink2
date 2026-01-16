@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-gas-generator-data-quality-dcifc/" target="_blank">Singapore Covid-19 Gas Generator Data Quality Constraints</a></p>

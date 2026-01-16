@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-video-generation-tool-procurement-decision-zv3pf/" target="_blank">Latin America Ai Video Generation Tool Procurement Decision Trends</a></p>

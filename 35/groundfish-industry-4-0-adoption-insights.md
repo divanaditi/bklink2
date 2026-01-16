@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/groundfish-industry-40-adoption-insights-lexiqp-labs-bjste/" target="_blank">Groundfish Industry 4.0 Adoption Insights</a></p>

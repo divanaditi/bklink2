@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dual-contrast-injector-industry-40-adoption-insights-mnovf/" target="_blank">Dual Contrast Injector Industry 4.0 Adoption Insights</a></p>

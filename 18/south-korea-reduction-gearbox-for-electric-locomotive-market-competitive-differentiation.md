@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-reduction-gearbox-electric-locomotive-rvizf/" target="_blank">South Korea Reduction Gearbox for Electric Locomotive Market Competitive Differentiation</a></p>

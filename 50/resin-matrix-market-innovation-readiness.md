@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-matrix-market-innovation-readiness-intelsurvey-ap92e/" target="_blank">Resin Matrix Market Innovation Readiness</a></p>

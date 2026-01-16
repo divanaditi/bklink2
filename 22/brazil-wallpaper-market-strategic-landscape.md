@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wallpaper-market-strategic-landscape-oaa6f/" target="_blank">Brazil Wallpaper Market Strategic Landscape</a></p>

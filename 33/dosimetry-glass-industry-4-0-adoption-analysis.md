@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dosimetry-glass-industry-40-adoption-analysis-quantusj-global-vwulf/" target="_blank">Dosimetry Glass Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fetus-monitors-industry-40-adoption-smart-market-forecasting-pbfvf/" target="_blank">Fetus Monitors Industry 4.0 Adoption</a></p>

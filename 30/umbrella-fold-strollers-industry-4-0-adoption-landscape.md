@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/umbrella-fold-strollers-industry-40-adoption-snbwf/" target="_blank">Umbrella-fold Strollers Industry 4.0 Adoption Landscape</a></p>

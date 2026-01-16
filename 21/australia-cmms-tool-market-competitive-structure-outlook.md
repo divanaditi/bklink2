@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cmms-tool-market-competitive-structure-outlook-sgr1e/" target="_blank">Australia CMMS Tool Market Competitive Structure Outlook</a></p>

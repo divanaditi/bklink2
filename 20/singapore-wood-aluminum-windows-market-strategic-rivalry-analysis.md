@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wood-aluminum-windows-market-strategic-rivalry-q3kzf/" target="_blank">Singapore Wood-Aluminum Windows Market Strategic Rivalry Analysis</a></p>

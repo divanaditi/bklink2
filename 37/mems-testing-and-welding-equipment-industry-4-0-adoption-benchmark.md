@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mems-testing-welding-equipment-industry-40-adoption-teuec/" target="_blank">Mems Testing And Welding Equipment Industry 4.0 Adoption Benchmark</a></p>

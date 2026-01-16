@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wst-8-industry-40-adoption-insight-unlocked-500-bcsnf/" target="_blank">Wst-8 Industry 4.0 Adoption</a></p>

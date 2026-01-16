@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-neurosurgery-assistant-system-executive-tczmf/" target="_blank">Latin America Neurosurgery Assistant System Executive Takeaways</a></p>

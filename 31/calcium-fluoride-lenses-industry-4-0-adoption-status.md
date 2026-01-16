@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calcium-fluoride-lenses-industry-40-adoption-status-pyp9e/" target="_blank">Calcium Fluoride Lenses Industry 4.0 Adoption Status</a></p>

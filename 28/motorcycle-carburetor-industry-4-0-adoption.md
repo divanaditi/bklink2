@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motorcycle-carburetor-industry-40-adoption-vgikf/" target="_blank">Motorcycle Carburetor Industry 4.0 Adoption</a></p>

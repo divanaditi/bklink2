@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/professional-online-makeup-course-industry-40-adoption-kaqif/" target="_blank">Professional Online Makeup Course Professional Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-multistage-photodetector-market-sustainability-1ueoe/" target="_blank">United Kingdom Multistage Photodetector Market Sustainability Cost Implications</a></p>

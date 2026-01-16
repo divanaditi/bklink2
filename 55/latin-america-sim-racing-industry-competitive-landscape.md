@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sim-racing-industry-competitive-8qjhf/" target="_blank">Latin America Sim Racing Industry Competitive Landscape</a></p>

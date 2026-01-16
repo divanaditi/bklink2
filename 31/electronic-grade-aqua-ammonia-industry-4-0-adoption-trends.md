@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-grade-aqua-ammonia-industry-khhxe/" target="_blank">Electronic Grade Aqua Ammonia Industry 4.0 Adoption Trends</a></p>

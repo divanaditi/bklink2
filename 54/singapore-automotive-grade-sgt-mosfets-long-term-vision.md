@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-grade-sgt-mosfets-long-term-hoymc/" target="_blank">Singapore Automotive Grade Sgt Mosfets Long-Term Vision</a></p>

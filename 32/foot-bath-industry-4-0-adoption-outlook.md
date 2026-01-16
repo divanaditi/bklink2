@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foot-bath-industry-40-adoption-outlook-freshscope-insights-1e8if/" target="_blank">Foot Bath Industry 4.0 Adoption Outlook</a></p>

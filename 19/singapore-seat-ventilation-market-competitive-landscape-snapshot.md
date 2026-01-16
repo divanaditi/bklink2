@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-seat-ventilation-market-competitive-landscape-o6fuf/" target="_blank">Singapore Seat Ventilation Market Competitive Landscape Snapshot</a></p>

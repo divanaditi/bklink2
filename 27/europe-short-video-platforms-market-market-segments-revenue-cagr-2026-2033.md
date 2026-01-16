@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-short-video-platforms-market-segments-fteqf/" target="_blank">Europe Short Video Platforms Market Market Segments, Revenue & CAGR 2026-2033</a></p>

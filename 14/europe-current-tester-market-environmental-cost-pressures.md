@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-current-tester-market-environmental-cost-pressures-mcive/" target="_blank">Europe Current Tester Market Environmental Cost Pressures</a></p>

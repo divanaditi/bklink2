@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulsed-eddy-current-testing-system-market-rd-innovation-n3coe/" target="_blank">Pulsed Eddy Current Testing System Market R&D Innovation Landscape</a></p>

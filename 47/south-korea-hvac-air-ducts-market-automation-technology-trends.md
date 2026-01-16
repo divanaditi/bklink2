@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hvac-air-ducts-market-automation-technology-gzrpe/" target="_blank">South Korea HVAC Air Ducts Market Automation Technology Trends</a></p>

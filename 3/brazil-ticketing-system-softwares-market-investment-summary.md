@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ticketing-system-softwares-market-investment-summary-a88bf/" target="_blank">Brazil Ticketing System Softwares Market Investment Summary</a></p>

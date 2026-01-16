@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-diagnostic-reagents-market-automation-ltabf/" target="_blank">Singapore Diagnostic Reagents Market Automation Technology Trends</a></p>

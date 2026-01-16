@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-electric-vehicle-ev-battery-leasing-service-market-matwf/" target="_blank">Europe Electric Vehicle (EV) Battery Leasing Service Market Market Segments, Demand & CAGR 2026-2033</a></p>

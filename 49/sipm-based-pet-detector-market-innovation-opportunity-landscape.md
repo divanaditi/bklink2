@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sipm-based-pet-detector-market-innovation-opportunity-ytfpf/" target="_blank">Sipm Based Pet Detector Market Innovation Opportunity Landscape</a></p>

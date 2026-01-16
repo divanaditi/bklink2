@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-vertical-garden-construction-industry-40-ro2of/" target="_blank">Indoor Vertical Garden Construction Industry 4.0 Adoption Analysis</a></p>

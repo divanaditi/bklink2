@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-evaporation-vacuum-coating-equipment-49jwf/" target="_blank">Thermal Evaporation? Vacuum Coating Equipment Market Innovation Potential</a></p>

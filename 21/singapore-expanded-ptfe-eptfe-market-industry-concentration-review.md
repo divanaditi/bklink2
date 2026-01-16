@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-expanded-ptfe-eptfe-market-industry-concentration-ftm2e/" target="_blank">Singapore Expanded PTFE (ePTFE) Market Industry Concentration Review</a></p>

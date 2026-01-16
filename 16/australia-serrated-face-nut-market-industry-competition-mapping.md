@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-serrated-face-nut-market-industry-competition-qfzuf/" target="_blank">Australia Serrated Face Nut Market Industry Competition Mapping</a></p>

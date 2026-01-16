@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jelly-candies-gummies-industry-40-market-376qe/" target="_blank">Jelly Candies (gummies) Industry 4.0 Market Adoption</a></p>

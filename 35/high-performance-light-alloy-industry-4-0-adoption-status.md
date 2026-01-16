@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-light-alloy-industry-40-adoption-status-ovcte/" target="_blank">High Performance Light Alloy Industry 4.0 Adoption Status</a></p>

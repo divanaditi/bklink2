@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-acting-injectable-medications-market-size-2026-qkixf/" target="_blank">Long-Acting Injectable Medications Market Market Size 2026 | Tech, Risk & ROI 2033</a></p>

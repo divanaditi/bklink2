@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motion-sensor-night-light-industry-40-adoption-benchmark-chu6f/" target="_blank">Motion Sensor Night Light Industry 4.0 Adoption Benchmark</a></p>

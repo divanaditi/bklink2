@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bipolar-micro-switches-industry-40-adoption-dquzf/" target="_blank">Bipolar Micro Switches Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wind-turbine-blade-market-forces-outlook-abief/" target="_blank">Brazil Wind Turbine Blade Market Forces and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-freight-audit-payment-market-concentration-o6zje/" target="_blank">Latin America Freight Audit and Payment Market Concentration Trends</a></p>

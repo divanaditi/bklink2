@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-micronized-polyamide-wax-market-automation-znv3f/" target="_blank">Japan Micronized Polyamide Wax Market Automation Market Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metallized-plastic-filtering-capacitor-industry-bia2f/" target="_blank">Metallized Plastic Filtering Capacitor Industry 4.0 Adoption</a></p>

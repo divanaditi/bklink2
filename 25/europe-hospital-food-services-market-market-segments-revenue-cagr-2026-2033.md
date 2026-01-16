@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hospital-food-services-market-segments-revenue-aehif/" target="_blank">Europe Hospital Food Services Market Market Segments, Revenue & CAGR 2026-2033</a></p>

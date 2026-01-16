@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulated-winding-wires-industry-40-adoption-landscape-kn2me/" target="_blank">Insulated Winding Wires Industry 4.0 Adoption Landscape</a></p>

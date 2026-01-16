@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/navigation-satellite-system-gnss-industry-40-adoption-w5hif/" target="_blank">Navigation Satellite System (gnss) Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-healthcare-ultrasound-equipment-global-asque/" target="_blank">Italy Healthcare Ultrasound Equipment Global Industry Landscape</a></p>

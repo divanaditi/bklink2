@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resistance-welding-equipment-market-size-2026-supply-pa7yf/" target="_blank">Resistance Welding Equipment Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

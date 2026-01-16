@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-rugged-smartphone-market-innovation-performance-flc1f/" target="_blank">5g Rugged Smartphone Market Innovation Performance</a></p>

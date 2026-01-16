@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vulcanized-rubber-professional-market-policy-impact-9k5ff/" target="_blank">Brazil Vulcanized Rubber Professional Market Policy Impact</a></p>

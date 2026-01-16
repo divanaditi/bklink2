@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-clinical-documentation-software-market-competitive-y7gve/" target="_blank">Australia Clinical Documentation Software Market Competitive Intensity Evaluation</a></p>

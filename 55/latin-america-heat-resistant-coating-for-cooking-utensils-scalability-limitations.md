@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-heat-resistant-coating-cooking-tjwvf/" target="_blank">Latin America Heat Resistant Coating For Cooking Utensils Scalability Limitations</a></p>

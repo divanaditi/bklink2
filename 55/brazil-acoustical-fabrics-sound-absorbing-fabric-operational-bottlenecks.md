@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-acoustical-fabrics-sound-absorbing-fabric-operational-fgljf/" target="_blank">Brazil Acoustical Fabrics (sound-absorbing Fabric) Operational Bottlenecks</a></p>

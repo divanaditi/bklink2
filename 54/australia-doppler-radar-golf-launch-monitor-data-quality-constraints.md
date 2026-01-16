@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-doppler-radar-golf-launch-monitor-data-quality-jpkjf/" target="_blank">Australia Doppler Radar Golf Launch Monitor Data Quality Constraints</a></p>

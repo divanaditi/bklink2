@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-manned-underwater-vehicle-market-hosyf/" target="_blank">Middle East and Africa Manned Underwater Vehicle Market Direction and Insights</a></p>

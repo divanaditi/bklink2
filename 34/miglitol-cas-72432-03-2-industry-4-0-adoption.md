@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/miglitol-cas-72432-03-2-industry-40-adoption-qrhjf/" target="_blank">Miglitol Cas 72432-03-2 Industry 4.0 Adoption</a></p>

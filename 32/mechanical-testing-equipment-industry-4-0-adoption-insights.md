@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanical-testing-equipment-industry-40-adoption-qtwpf/" target="_blank">Mechanical Testing Equipment Industry 4.0 Adoption Insights</a></p>

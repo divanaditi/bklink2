@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-folding-machine-industry-40-adoption-outlook-7xw3f/" target="_blank">Manual Folding Machine Industry 4.0 Adoption Outlook</a></p>

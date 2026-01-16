@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-seat-belt-adjustor-market-power-ramif/" target="_blank">South Korea Automotive Seat Belt Adjustor Market Power Landscape</a></p>

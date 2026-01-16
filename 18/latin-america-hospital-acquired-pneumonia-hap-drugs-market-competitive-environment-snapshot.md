@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hospital-acquired-pneumonia-hap-ajt0e/" target="_blank">Latin America Hospital acquired Pneumonia HAP Drugs Market Competitive Environment Snapshot</a></p>

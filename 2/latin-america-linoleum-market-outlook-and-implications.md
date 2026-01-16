@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-linoleum-market-outlook-implications-fbsjf/" target="_blank">Latin America Linoleum Market Outlook and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rare-kidney-diseases-treatment-industry-40-adoption-status-ftqtf/" target="_blank">Rare Kidney Diseases Treatment Industry 4.0 Adoption Status</a></p>

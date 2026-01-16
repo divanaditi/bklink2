@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insect-frass-biofertilisers-market-size-8bjje/" target="_blank">Insect Frass (Biofertilisers) Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

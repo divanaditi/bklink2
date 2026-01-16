@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sglt2-inhibitors-nephrology-market-innovation-a1vse/" target="_blank">Sglt2 Inhibitors For Nephrology Market Innovation Deployment Trends</a></p>

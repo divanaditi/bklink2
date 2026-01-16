@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-machine-condition-monitoring-systems-market-power-lqdee/" target="_blank">Australia Machine Condition Monitoring Systems Market Power Landscape</a></p>

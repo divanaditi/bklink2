@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-shaft-pin-industry-40-adoption-outlook-vrcif/" target="_blank">Automotive Shaft Pin Industry 4.0 Adoption Outlook</a></p>

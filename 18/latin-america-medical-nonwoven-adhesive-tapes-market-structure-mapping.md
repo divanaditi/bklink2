@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-nonwoven-adhesive-nyjce/" target="_blank">Latin America Medical Nonwoven Adhesive Tapes Market Structure Mapping</a></p>

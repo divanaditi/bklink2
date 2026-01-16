@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometrics-banking-professional-industry-40-adoption-ibntf/" target="_blank">Biometrics Banking Professional Industry 4.0 Adoption Insights</a></p>

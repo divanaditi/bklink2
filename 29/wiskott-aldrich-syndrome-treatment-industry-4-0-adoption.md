@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wiskott-aldrich-syndrome-treatment-industry-40-7rvxf/" target="_blank">Wiskott-aldrich Syndrome Treatment Industry 4.0 Adoption</a></p>

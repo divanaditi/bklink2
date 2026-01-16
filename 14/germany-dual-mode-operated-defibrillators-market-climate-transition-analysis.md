@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-dual-mode-operated-defibrillators-market-climate-mbgxe/" target="_blank">Germany Dual Mode Operated Defibrillators Market Climate Transition Analysis</a></p>

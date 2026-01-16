@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cards-payments-professional-market-trade-hr2yf/" target="_blank">Australia Cards & Payments Professional Market Trade Analysis</a></p>

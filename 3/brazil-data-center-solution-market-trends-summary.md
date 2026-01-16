@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-data-center-solution-market-trends-summary-lexert-partners-ag9vf/" target="_blank">Brazil Data Center Solution Market Trends Summary</a></p>

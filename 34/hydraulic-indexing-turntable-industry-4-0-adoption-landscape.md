@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-indexing-turntable-industry-40-adoption-ajsde/" target="_blank">Hydraulic Indexing Turntable Industry 4.0 Adoption Landscape</a></p>

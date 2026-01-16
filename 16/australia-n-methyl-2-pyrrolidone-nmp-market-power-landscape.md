@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-n-methyl-2-pyrrolidone-nmp-market-power-skbkf/" target="_blank">Australia N-Methyl-2-pyrrolidone (NMP) Market Power Landscape</a></p>

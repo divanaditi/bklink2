@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-floor-bus-industry-40-market-adoption-quantynr-synon-group-pt0sf/" target="_blank">Low-floor Bus Industry 4.0 Market Adoption</a></p>

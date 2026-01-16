@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-automation-testing-tools-market-signals-insights-78elf/" target="_blank">Brazil Automation Testing Tools Market Signals and Insights</a></p>

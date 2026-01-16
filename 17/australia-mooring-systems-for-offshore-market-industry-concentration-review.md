@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mooring-systems-offshore-market-industry-concentration-bj6mf/" target="_blank">Australia Mooring Systems for Offshore Market Industry Concentration Review</a></p>

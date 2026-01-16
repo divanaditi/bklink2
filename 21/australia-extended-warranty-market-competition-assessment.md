@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-extended-warranty-market-competition-lvmke/" target="_blank">Australia Extended Warranty Market Competition Assessment</a></p>

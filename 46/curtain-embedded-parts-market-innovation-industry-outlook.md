@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/curtain-embedded-parts-market-innovation-lop2f/" target="_blank">Curtain Embedded Parts Market Innovation Industry Outlook</a></p>

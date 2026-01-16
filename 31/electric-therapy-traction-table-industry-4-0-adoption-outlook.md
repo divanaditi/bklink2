@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-therapy-traction-table-industry-40-adoption-w3ode/" target="_blank">Electric Therapy Traction Table Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-household-microwave-oven-market-risk-vjrof/" target="_blank">Asia Pacific Household Microwave Oven Market Risk Assessment</a></p>

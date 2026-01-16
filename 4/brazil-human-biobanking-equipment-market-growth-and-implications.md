@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-human-biobanking-equipment-market-bwgif/" target="_blank">Brazil Human Biobanking Equipment Market Growth and Implications</a></p>

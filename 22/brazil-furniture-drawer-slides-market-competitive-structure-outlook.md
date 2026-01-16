@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-furniture-drawer-slides-market-competitive-structure-6ac3f/" target="_blank">Brazil Furniture Drawer Slides Market Competitive Structure Outlook</a></p>

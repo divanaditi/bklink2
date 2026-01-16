@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-integrated-circuits-ics-wireless-portable-medical-ilm6e/" target="_blank">France Integrated Circuits (ics) For Wireless Portable Medical Devices Market Environmental Strategic Outlook</a></p>

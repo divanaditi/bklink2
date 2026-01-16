@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-wearable-tft-lcd-driver-chip-industry-umy8f/" target="_blank">Smart Wearable Tft-lcd Driver Chip Industry 4.0 Adoption Outlook</a></p>

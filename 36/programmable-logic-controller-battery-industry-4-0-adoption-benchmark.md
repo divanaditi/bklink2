@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/programmable-logic-controller-battery-industry-h77vf/" target="_blank">Programmable Logic Controller Battery Industry 4.0 Adoption Benchmark</a></p>

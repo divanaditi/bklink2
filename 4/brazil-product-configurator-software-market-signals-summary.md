@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-product-configurator-software-9i8tf/" target="_blank">Brazil Product Configurator Software Market Signals Summary</a></p>

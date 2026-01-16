@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/private-wireless-networks-industry-40-adoption-analysis-v3rtf/" target="_blank">Private Wireless Networks Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-non-ic-card-water-smart-meter-mljdf/" target="_blank">Latin America Industrial Non IC Card Water Smart Meter Market Industry Rivalry Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/merchant-industry-40-adoption-benchmark-trendtrack-data-research-nkv7f/" target="_blank">Merchant Industry 4.0 Adoption Benchmark</a></p>

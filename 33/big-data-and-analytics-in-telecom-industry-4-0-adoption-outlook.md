@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/big-data-analytics-telecom-industry-40-adoption-kjmrc/" target="_blank">Big Data And Analytics In Telecom Industry 4.0 Adoption Outlook</a></p>

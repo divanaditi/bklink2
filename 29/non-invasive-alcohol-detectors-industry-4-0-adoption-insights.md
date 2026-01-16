@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-alcohol-detectors-industry-40-adoption-insights-z9yqf/" target="_blank">Non-invasive Alcohol Detectors Industry 4.0 Adoption Insights</a></p>

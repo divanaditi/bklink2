@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cold-chain-monitoring-software-strategic-fwylf/" target="_blank">Latin America Cold Chain Monitoring Software Strategic Alignment Factors</a></p>

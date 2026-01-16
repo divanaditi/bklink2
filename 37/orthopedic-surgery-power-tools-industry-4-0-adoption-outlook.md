@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-surgery-power-tools-industry-40-adoption-v9u7f/" target="_blank">Orthopedic Surgery Power Tools Industry 4.0 Adoption Outlook</a></p>

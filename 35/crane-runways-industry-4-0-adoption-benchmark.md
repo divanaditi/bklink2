@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crane-runways-industry-40-adoption-benchmark-securescene-vision-uqfae/" target="_blank">Crane Runways Industry 4.0 Adoption Benchmark</a></p>

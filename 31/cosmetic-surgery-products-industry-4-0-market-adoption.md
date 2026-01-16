@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-surgery-products-industry-40-market-adoption-tqxce/" target="_blank">Cosmetic Surgery Products Industry 4.0 Market Adoption</a></p>

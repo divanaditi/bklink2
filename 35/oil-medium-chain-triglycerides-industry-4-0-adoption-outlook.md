@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-medium-chain-triglycerides-industry-40-adoption-u3ute/" target="_blank">Oil Medium Chain Triglycerides Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/raman-fiber-laser-industry-40-adoption-status-web-wave-trends-iilof/" target="_blank">Raman Fiber Laser Industry 4.0 Adoption Status</a></p>

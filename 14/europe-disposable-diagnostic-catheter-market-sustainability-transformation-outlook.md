@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-disposable-diagnostic-catheter-fnz2e/" target="_blank">Europe Disposable Diagnostic Catheter Market Sustainability Transformation Outlook</a></p>

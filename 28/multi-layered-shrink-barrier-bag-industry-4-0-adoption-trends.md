@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-layered-shrink-barrier-bag-industry-40-adoption-nqkef/" target="_blank">Multi-layered Shrink Barrier Bag Industry 4.0 Adoption Trends</a></p>

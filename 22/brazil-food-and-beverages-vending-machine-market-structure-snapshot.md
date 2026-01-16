@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-food-beverages-vending-machine-market-structure-4p7yf/" target="_blank">Brazil Food and Beverages Vending Machine Market Structure Snapshot</a></p>

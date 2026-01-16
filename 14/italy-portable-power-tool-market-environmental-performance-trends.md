@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-portable-power-tool-market-environmental-im6ue/" target="_blank">Italy Portable Power Tool Market Environmental Performance Trends</a></p>

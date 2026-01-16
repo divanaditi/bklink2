@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neuromorphic-computer-market-innovation-readiness-tech-strategies-hywjf/" target="_blank">Neuromorphic Computer Market Innovation Readiness</a></p>

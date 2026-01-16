@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screw-element-industry-40-adoption-analysis-evotrendmarketmatrics-khssf/" target="_blank">Screw Element Industry 4.0 Adoption Analysis</a></p>

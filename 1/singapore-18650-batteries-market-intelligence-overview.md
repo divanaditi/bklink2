@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-18650-batteries-market-intelligence-cbyaf/" target="_blank">Singapore 18650 Batteries Market Intelligence Overview</a></p>

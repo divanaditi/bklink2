@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-synthetic-coolants-industry-40-adoption-ai-glow-capture-z7ihe/" target="_blank">Semi-synthetic Coolants Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-packaged-salad-industry-40-adoption-landscape-3memf/" target="_blank">Organic Packaged Salad Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-systems-ess-industry-40-adoption-3aoxf/" target="_blank">Energy Storage Systems (ess) Industry 4.0 Adoption</a></p>

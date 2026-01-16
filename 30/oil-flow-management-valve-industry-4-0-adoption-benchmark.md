@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-flow-management-valve-industry-40-adoption-4h5kf/" target="_blank">Oil Flow Management Valve Industry 4.0 Adoption Benchmark</a></p>

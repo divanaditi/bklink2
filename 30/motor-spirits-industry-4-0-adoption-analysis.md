@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-spirits-industry-40-adoption-analysis-kwrff/" target="_blank">Motor Spirits Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-rotary-instrument-industry-40-market-gcwde/" target="_blank">Dental Rotary Instrument Industry 4.0 Market Adoption</a></p>

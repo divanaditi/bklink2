@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-pharmaceutical-market-innovation-ezjvf/" target="_blank">Blockchain In Pharmaceutical Market Innovation Opportunity Landscape</a></p>

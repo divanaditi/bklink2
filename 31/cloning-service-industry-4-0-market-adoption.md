@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloning-service-industry-40-market-adoption-lexexv-partners-ujkle/" target="_blank">Cloning Service Industry 4.0 Market Adoption</a></p>

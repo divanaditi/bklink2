@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-carbohydrate-antigen-242-determination-tiyof/" target="_blank">Brazil Carbohydrate Antigen 242 Determination Kit Market Industry Executive Summary</a></p>

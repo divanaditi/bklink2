@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inorganic-polymers-industry-40-adoption-qhnce/" target="_blank">Inorganic Polymers Industry 4.0 Adoption Snapshot</a></p>

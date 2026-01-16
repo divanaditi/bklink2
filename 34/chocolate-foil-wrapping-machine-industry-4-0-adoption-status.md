@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chocolate-foil-wrapping-machine-industry-40-adoption-status-xk24e/" target="_blank">Chocolate Foil Wrapping Machine Industry 4.0 Adoption Status</a></p>

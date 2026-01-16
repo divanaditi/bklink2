@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-baghouse-filter-industry-40-43lwe/" target="_blank">Industrial Baghouse Filter Industry 4.0 Market Adoption</a></p>

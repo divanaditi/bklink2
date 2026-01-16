@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-two-reports-combined-purchase-link-chipping-f8q0f/" target="_blank">Brazil Two Reports Combined Purchase Link For Chipping & Grinding Equipment Market Decarbonization Pathways</a></p>

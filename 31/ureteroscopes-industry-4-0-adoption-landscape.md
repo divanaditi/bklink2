@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ureteroscopes-industry-40-adoption-landscape-lexerz-group-mtvte/" target="_blank">Ureteroscopes Industry 4.0 Adoption Landscape</a></p>

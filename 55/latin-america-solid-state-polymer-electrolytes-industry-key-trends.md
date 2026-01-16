@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solid-state-polymer-electrolytes-oqdgf/" target="_blank">Latin America Solid State Polymer Electrolytes Industry Key Trends</a></p>

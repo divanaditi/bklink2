@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-food-service-equipment-commercial-ubzof/" target="_blank">Australia Food Service Equipment (Commercial Refrigeration) Market Strategic Industry Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/image-data-processors-industry-40-market-adoption-fzjgf/" target="_blank">Image Data Processors Industry 4.0 Market Adoption</a></p>

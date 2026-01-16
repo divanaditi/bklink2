@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-processor-industry-40-adoption-outlook-optiiqc-dynamics-kl3xf/" target="_blank">Embedded Processor Industry 4.0 Adoption Outlook</a></p>

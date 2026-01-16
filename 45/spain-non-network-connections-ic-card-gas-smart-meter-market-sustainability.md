@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-non-network-connections-ic-card-gas-smart-tknsf/" target="_blank">Spain Non-network Connections Ic Card Gas Smart Meter Market Sustainability</a></p>

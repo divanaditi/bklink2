@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-food-wrapping-paper-industry-40-market-adoption-chpqe/" target="_blank">Fast Food Wrapping Paper Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/controlled-atmosphere-cold-storage-industry-40-adoption-lbhxe/" target="_blank">Controlled Atmosphere Controlled Cold Storage Industry 4.0 Adoption Outlook</a></p>

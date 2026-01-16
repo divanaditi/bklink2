@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-recycling-industry-40-adoption-snapshot-ktosf/" target="_blank">Stainless Steel Recycling Industry 4.0 Adoption Snapshot</a></p>

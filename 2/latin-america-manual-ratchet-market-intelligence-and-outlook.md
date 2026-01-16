@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-manual-ratchet-market-intelligence-0oxtf/" target="_blank">Latin America Manual Ratchet Market Intelligence and Outlook</a></p>

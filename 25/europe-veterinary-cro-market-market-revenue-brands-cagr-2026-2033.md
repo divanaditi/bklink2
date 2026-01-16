@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-veterinary-cro-market-revenue-brands-cagr-zskfe/" target="_blank">Europe Veterinary CRO Market Market Revenue, Brands & CAGR 2026-2033</a></p>

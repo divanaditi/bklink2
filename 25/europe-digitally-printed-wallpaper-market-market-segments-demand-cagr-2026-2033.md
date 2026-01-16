@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digitally-printed-wallpaper-market-segments-rn1zf/" target="_blank">Europe Digitally Printed Wallpaper Market Market Segments, Demand & CAGR 2026-2033</a></p>

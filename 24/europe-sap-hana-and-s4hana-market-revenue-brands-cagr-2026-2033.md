@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-sap-hana-s4hana-market-revenue-brands-cagr-2026-2033-joc9f/" target="_blank">Europe SAP HANA and S4HANA Market Revenue, Brands & CAGR 2026-2033</a></p>

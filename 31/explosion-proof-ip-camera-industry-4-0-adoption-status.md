@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-ip-camera-industry-40-adoption-zntxf/" target="_blank">Explosion-proof Ip Camera Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-information-management-software-industry-40-adoption-7acbf/" target="_blank">Animal Information Management Software Industry 4.0 Adoption Insights</a></p>

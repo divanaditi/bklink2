@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-womens-golf-market-environmental-nkywf/" target="_blank">Asia Pacific Women's Golf Market Environmental Footprint Analysis</a></p>

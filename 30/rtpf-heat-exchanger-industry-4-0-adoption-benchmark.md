@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rtpf-heat-exchanger-industry-40-adoption-benchmark-jq6cf/" target="_blank">Rtpf Heat Exchanger Industry 4.0 Adoption Benchmark</a></p>

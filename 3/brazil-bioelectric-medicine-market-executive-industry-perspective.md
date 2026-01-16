@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bioelectric-medicine-market-executive-industry-pvmgf/" target="_blank">Brazil Bioelectric Medicine Market Executive Industry Perspective</a></p>

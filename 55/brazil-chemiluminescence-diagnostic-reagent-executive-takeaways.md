@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-chemiluminescence-diagnostic-reagent-executive-hbtvf/" target="_blank">Brazil Chemiluminescence Diagnostic Reagent Executive Takeaways</a></p>

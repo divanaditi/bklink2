@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multifunctional-genetic-analyzer-market-innovation-vbqqe/" target="_blank">Multifunctional Genetic Analyzer Market Innovation Expansion Outlook</a></p>

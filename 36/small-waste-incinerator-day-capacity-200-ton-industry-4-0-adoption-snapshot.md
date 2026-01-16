@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-waste-incinerator-day-capacity200-ton-industry-40-f9ewf/" target="_blank">Small Waste Incinerator (day Capacity?200 Ton) Industry 4.0 Adoption Snapshot</a></p>

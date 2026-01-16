@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-consumer-iot-market-executive-summary-key-takeaways-aktxf/" target="_blank">Brazil Consumer IoT Market Executive Summary and Key Takeaways</a></p>

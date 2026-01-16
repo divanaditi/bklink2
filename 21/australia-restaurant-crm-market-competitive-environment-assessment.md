@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-restaurant-crm-market-competitive-environment-3cq0e/" target="_blank">Australia Restaurant CRM Market Competitive Environment Assessment</a></p>

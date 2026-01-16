@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rigid-flex-pcbs-rfpc-market-innovation-investment-3cluf/" target="_blank">Rigid-flex Pcbs (rfpc) Market Innovation Investment Trends</a></p>

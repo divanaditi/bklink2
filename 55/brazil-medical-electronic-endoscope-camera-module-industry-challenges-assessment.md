@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-electronic-endoscope-camera-module-jlgff/" target="_blank">Brazil Medical Electronic Endoscope Camera Module Industry Challenges Assessment</a></p>

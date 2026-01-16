@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/workwear-uniforms-workwears-industry-40-adoption-snapshot-0gsbf/" target="_blank">Workwear Or Uniforms (uniforms And Workwears) Industry 4.0 Adoption Snapshot</a></p>

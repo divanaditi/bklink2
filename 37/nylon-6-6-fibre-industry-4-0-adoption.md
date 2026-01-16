@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-66-fibre-industry-40-adoption-data-patterns-reports-iwl4f/" target="_blank">Nylon 6,6 Fibre Industry 4.0 Adoption</a></p>

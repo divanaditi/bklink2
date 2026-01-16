@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-oleic-acid-industry-transformation-path-the-startup-radar-zmgde/" target="_blank">Italy Oleic Acid Industry Transformation Path</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-all-in-one-modular-data-center-market-e02uf/" target="_blank">Europe All-In-One Modular Data Center Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propachlor-cas-1918-16-7-industry-40-adoption-status-insightzenith-hxpff/" target="_blank">Propachlor Cas 1918-16-7 Industry 4.0 Adoption Status</a></p>

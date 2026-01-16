@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-anesthesia-ventilator-industry-40-adoption-snapshot-prnuf/" target="_blank">Electric Anesthesia Ventilator Industry 4.0 Adoption Snapshot</a></p>

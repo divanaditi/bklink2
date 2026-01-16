@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-cyanophenol-industry-40-adoption-trends-the-funnel-fixer-media-rfcsf/" target="_blank">4-cyanophenol Industry 4.0 Adoption Trends</a></p>

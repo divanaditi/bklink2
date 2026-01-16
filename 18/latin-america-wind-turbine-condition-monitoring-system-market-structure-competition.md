@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wind-turbine-condition-monitoring-iyiue/" target="_blank">Latin America Wind Turbine Condition Monitoring System Market Structure & Competition</a></p>

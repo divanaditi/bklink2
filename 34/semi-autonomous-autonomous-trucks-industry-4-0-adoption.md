@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-autonomous-trucks-industry-40-adoption-lexexc-holdings-tnmre/" target="_blank">Semi Autonomous Autonomous Trucks Industry 4.0 Adoption</a></p>

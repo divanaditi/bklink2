@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extremely-high-frequency-military-antenna-market-innovation-aiknf/" target="_blank">Extremely High Frequency Military Antenna Market Innovation Competitive Impact Analysis</a></p>

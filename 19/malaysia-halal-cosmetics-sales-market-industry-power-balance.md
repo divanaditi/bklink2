@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-halal-cosmetics-sales-market-industry-power-inw2f/" target="_blank">Malaysia Halal Cosmetics Sales Market Industry Power Balance</a></p>

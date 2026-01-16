@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lhd-load-haul-dump-loaders-industry-40-market-pojef/" target="_blank">Lhd (load, Haul And Dump) Loaders Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-isothermal-packaging-market-performance-glf9f/" target="_blank">Saudi Arabia Isothermal Packaging Market Performance Perspective</a></p>

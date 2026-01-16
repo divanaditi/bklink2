@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-single-point-anchor-reservoir-spar-market-environmental-v6o3f/" target="_blank">Spain Single Point Anchor Reservoir (spar) Market Environmental Risk Mitigation</a></p>

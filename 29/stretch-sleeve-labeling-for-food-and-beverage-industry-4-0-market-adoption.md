@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stretch-sleeve-labeling-food-beverage-deisf/" target="_blank">Stretch Sleeve Labeling For Food And Beverage Industry 4.0 Market Adoption</a></p>

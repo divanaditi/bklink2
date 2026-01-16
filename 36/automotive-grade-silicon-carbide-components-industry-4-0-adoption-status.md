@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-grade-silicon-carbide-components-vy36f/" target="_blank">Automotive Grade Silicon Carbide Components Industry 4.0 Adoption Status</a></p>

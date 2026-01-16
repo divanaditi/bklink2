@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/braking-energy-recovery-system-industry-40-adoption-633wf/" target="_blank">Braking Energy Recovery System Industry 4.0 Adoption Benchmark</a></p>

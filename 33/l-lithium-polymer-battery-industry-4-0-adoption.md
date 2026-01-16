@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-lithium-polymer-battery-industry-40-adoption-ivory-prism-ventures-1sqqf/" target="_blank">L Lithium Polymer Battery Industry 4.0 Adoption</a></p>

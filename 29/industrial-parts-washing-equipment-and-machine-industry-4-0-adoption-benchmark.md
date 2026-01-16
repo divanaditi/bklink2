@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-parts-washing-equipment-dovef/" target="_blank">Industrial Parts Washing Equipment And Machine Industry 4.0 Adoption Benchmark</a></p>

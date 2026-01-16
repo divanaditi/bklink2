@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-alternative-finance-market-power-raaxe/" target="_blank">Latin America Alternative Finance Market Power Analysis</a></p>

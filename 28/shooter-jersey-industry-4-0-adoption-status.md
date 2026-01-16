@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shooter-jersey-industry-40-adoption-status-innovation-market-review-gkswf/" target="_blank">Shooter Jersey Industry 4.0 Adoption Status</a></p>

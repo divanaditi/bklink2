@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-car-as-a-service-market-power-structure-5vm8f/" target="_blank">Australia Car-as-a-Service Market Power Structure</a></p>

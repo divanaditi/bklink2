@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/navigation-light-industry-40-adoption-landscape-oxnwf/" target="_blank">Navigation Light Industry 4.0 Adoption Landscape</a></p>

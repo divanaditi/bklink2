@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-windmill-cables-market-structure-w8pnf/" target="_blank">Middle East and Africa Windmill Cables Market Structure Overview</a></p>

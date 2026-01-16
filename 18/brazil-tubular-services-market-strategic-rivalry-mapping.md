@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tubular-services-market-strategic-rivalry-hlowe/" target="_blank">Brazil Tubular Services Market Strategic Rivalry Mapping</a></p>

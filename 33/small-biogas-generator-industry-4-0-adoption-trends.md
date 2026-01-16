@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-biogas-generator-industry-40-adoption-0vi0f/" target="_blank">Small Biogas Generator Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-proteinase-activated-receptor-2-market-imcoe/" target="_blank">Australia Proteinase Activated Receptor 2 Market Industry Competitive Framework</a></p>

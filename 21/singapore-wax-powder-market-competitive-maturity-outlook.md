@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wax-powder-market-competitive-maturity-outlook-5nfxe/" target="_blank">Singapore Wax Powder Market Competitive Maturity Outlook</a></p>

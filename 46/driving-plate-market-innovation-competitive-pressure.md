@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/driving-plate-market-innovation-competitive-pressure-gf1of/" target="_blank">Driving Plate Market Innovation Competitive Pressure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dolly-trailers-industry-40-adoption-status-n5pvf/" target="_blank">Dolly Trailers Industry 4.0 Adoption Status</a></p>

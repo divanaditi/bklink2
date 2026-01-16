@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telemonitoring-platforms-systems-market-innovation-hawtf/" target="_blank">Telemonitoring Platforms And Systems Market Innovation Dynamics</a></p>

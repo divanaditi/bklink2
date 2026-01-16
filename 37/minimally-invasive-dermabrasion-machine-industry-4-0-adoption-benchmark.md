@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minimally-invasive-dermabrasion-machine-industry-1bnaf/" target="_blank">Minimally Invasive Dermabrasion Machine Industry 4.0 Adoption Benchmark</a></p>

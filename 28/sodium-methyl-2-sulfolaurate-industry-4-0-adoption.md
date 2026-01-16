@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sodium-methyl-2-sulfolaurate-industry-40-adoption-z1wff/" target="_blank">Sodium Methyl 2-sulfolaurate Industry 4.0 Adoption</a></p>

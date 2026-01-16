@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bio-film-processor-market-positioning-summary-8v9tf/" target="_blank">Latin America Bio Film Processor Market Positioning Summary</a></p>

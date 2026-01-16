@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noise-vibration-harshness-testing-professional-8jhsf/" target="_blank">Noise Vibration Harshness Testing Professional Industry 4.0 Adoption Outlook</a></p>

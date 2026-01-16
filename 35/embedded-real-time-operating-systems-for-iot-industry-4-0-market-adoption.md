@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-real-time-operating-systems-iot-industry-n6dze/" target="_blank">Embedded Real-time Operating Systems For Iot Industry 4.0 Market Adoption</a></p>

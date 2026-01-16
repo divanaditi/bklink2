@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuums-floor-care-market-innovation-intensity-b9h7f/" target="_blank">Vacuums & Floor Care Market Innovation Intensity Analysis</a></p>

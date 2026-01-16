@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vacuum-relief-valves-vrv-market-trends-otcwf/" target="_blank">Middle East and Africa Vacuum Relief Valves (VRV) Market Trends Summary</a></p>

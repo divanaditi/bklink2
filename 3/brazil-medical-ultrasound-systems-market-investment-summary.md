@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-ultrasound-systems-market-investment-summary-sznef/" target="_blank">Brazil Medical Ultrasound Systems Market Investment Summary</a></p>

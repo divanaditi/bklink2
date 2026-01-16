@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-testing-industry-40-adoption-status-live-updates-2024-yfprf/" target="_blank">Agricultural Testing Industry 4.0 Adoption Status</a></p>

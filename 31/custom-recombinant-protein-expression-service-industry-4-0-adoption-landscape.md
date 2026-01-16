@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/custom-recombinant-protein-expression-service-jkfje/" target="_blank">Custom Recombinant Protein Expression Service Industry 4.0 Adoption Landscape</a></p>

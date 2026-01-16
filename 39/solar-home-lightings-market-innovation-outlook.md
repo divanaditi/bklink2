@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-home-lightings-market-innovation-outlook-quantum-nexus-market-zaurf/" target="_blank">Solar Home Lightings Market Innovation Outlook</a></p>

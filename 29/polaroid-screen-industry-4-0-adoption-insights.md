@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polaroid-screen-industry-40-adoption-insights-crimson-tidal-labs-qj87f/" target="_blank">Polaroid Screen Industry 4.0 Adoption Insights</a></p>

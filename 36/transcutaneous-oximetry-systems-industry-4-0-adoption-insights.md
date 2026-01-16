@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transcutaneous-oximetry-systems-industry-40-adoption-ukiae/" target="_blank">Transcutaneous Oximetry Systems Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gastric-surgical-tube-products-industry-40-adoption-laghf/" target="_blank">Gastric Surgical Tube Products Industry 4.0 Adoption Status</a></p>

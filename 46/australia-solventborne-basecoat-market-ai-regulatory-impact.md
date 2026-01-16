@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-solventborne-basecoat-market-ai-regulatory-qq8ye/" target="_blank">Australia Solventborne Basecoat Market AI Regulatory Impact</a></p>

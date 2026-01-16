@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forging-casting-market-innovation-landscape-analysis-acgxf/" target="_blank">Forging And Casting Market Innovation Landscape Analysis</a></p>

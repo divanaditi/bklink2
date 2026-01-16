@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-united-states-bariatric-surgery-market-segments-mrwpe/" target="_blank">Europe United States Bariatric Surgery Market Market Segments, Demand & CAGR 2026-2033</a></p>

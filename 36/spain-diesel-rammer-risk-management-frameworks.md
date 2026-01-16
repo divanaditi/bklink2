@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-diesel-rammer-risk-management-frameworks-the-consumer-mindset-ewvcf/" target="_blank">Spain Diesel Rammer Risk Management Frameworks</a></p>

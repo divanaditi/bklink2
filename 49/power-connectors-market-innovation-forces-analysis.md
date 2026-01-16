@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-connectors-market-innovation-forces-analysis-turzf/" target="_blank">Power Connectors Market Innovation Forces Analysis</a></p>

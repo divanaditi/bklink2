@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-2-fluoro-6-nitrophenol-cas-1526-17-6-operational-ooejf/" target="_blank">Spain 2-fluoro-6-nitrophenol Cas 1526-17-6 Operational Bottlenecks</a></p>

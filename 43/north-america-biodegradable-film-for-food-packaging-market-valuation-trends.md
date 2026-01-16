@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-biodegradable-film-food-packaging-cmrrf/" target="_blank">North America Biodegradable Film For Food Packaging Market Valuation Trends</a></p>

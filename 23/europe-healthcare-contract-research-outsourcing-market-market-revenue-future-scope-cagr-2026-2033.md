@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-healthcare-contract-research-outsourcing-sslbf/" target="_blank">Europe Healthcare Contract Research Outsourcing Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

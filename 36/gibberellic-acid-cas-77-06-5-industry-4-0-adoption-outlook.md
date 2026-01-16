@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gibberellic-acid-cas-77-06-5-industry-wsxhf/" target="_blank">Gibberellic Acid Cas 77-06-5 Industry 4.0 Adoption Outlook</a></p>

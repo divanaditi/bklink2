@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-workstation-cranes-market-dominance-patterns-xpvbe/" target="_blank">Brazil Workstation Cranes Market Dominance Patterns</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-financial-analytics-market-environmental-impact-xr44e/" target="_blank">Germany Financial Analytics Market Environmental Impact Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pptc-cptc-industry-40-adoption-outlook-deepmarketmetrics-o1nhf/" target="_blank">Pptc And Cptc Industry 4.0 Adoption Outlook</a></p>

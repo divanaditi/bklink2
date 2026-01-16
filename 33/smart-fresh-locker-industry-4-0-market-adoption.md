@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-fresh-locker-industry-40-market-adoption-axusg-solutions-j4a4f/" target="_blank">Smart Fresh Locker Industry 4.0 Market Adoption</a></p>

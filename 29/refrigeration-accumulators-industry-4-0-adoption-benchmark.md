@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refrigeration-accumulators-industry-40-adoption-hjq3f/" target="_blank">Refrigeration Accumulators Industry 4.0 Adoption Benchmark</a></p>

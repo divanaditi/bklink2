@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensor-based-smart-parking-meter-industry-40-adoption-landscape-gzg5f/" target="_blank">Sensor-based Smart Parking Meter Industry 4.0 Adoption Landscape</a></p>

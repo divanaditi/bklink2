@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ice-hockey-equipment-professional-tool-modernization-uosqc/" target="_blank">Malaysia Ice Hockey Equipment Professional Tool Modernization Landscape</a></p>

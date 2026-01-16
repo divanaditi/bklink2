@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-based-medical-diagnostic-tools-market-fss8e/" target="_blank">Latin America AI-based Medical Diagnostic Tools Market Competitive Positioning Outlook</a></p>

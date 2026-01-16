@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-price-optimization-software-solution-lcpvf/" target="_blank">Japan Price Optimization Software And Solution Market Sustainability Transformation</a></p>

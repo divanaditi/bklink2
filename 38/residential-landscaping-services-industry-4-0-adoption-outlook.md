@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-landscaping-services-industry-40-adoption-2zk6f/" target="_blank">Residential Landscaping Services Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expanded-polytetrafluoroethylene-industry-40-adoption-insights-ehjoe/" target="_blank">Expanded Polytetrafluoroethylene Industry 4.0 Adoption Insights</a></p>

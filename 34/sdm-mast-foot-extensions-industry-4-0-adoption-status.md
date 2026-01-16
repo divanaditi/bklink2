@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sdm-mast-foot-extensions-industry-40-adoption-bnohe/" target="_blank">Sdm Mast Foot Extensions Industry 4.0 Adoption Status</a></p>

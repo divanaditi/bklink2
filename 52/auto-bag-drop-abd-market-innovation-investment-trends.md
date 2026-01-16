@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-bag-drop-abd-market-innovation-investment-trends-xtide/" target="_blank">Auto Bag Drop (abd) Market Innovation Investment Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/si-photonics-transceivers-industry-40-adoption-landscape-uau1f/" target="_blank">Si Photonics Transceivers Industry 4.0 Adoption Landscape</a></p>

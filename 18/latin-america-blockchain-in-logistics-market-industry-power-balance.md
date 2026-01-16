@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-blockchain-logistics-market-cifme/" target="_blank">Latin America Blockchain in Logistics Market Industry Power Balance</a></p>

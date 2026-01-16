@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-manual-ratchet-market-competitive-maturity-4qx3f/" target="_blank">Singapore Manual Ratchet Market Competitive Maturity Assessment</a></p>

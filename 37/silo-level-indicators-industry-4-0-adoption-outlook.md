@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silo-level-indicators-industry-40-adoption-5582f/" target="_blank">Silo Level Indicators Industry 4.0 Adoption Outlook</a></p>

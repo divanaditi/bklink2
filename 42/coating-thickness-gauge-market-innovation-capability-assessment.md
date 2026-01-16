@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coating-thickness-gauge-market-innovation-capability-hexbf/" target="_blank">Coating Thickness Gauge Market Innovation Capability Assessment</a></p>

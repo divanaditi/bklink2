@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-kava-root-extract-market-segments-imsrf/" target="_blank">Europe Kava Root Extract Market Market Segments, Revenue & CAGR 2026-2033</a></p>

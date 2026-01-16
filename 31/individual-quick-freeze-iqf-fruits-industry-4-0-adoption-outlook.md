@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/individual-quick-freeze-iqf-fruits-industry-vym7e/" target="_blank">Individual Quick Freeze (iqf) Fruits Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-social-listening-market-green-vsx1f/" target="_blank">United States Social Listening And Market Green Operations Landscape</a></p>

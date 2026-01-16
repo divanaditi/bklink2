@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-marine-engine-monitoring-system-market-w8vcf/" target="_blank">Latin America Marine Engine Monitoring System Market Investment Perspective</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-indoor-monitor-market-h1cwf/" target="_blank">Latin America Portable Indoor Monitor Market Industry Competition Snapshot</a></p>

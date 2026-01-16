@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adult-coloring-book-industry-40-market-adoption-axusa-holdings-mp0xf/" target="_blank">Adult Coloring Book Industry 4.0 Market Adoption</a></p>

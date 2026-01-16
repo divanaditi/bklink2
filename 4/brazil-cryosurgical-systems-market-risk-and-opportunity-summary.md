@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cryosurgical-systems-market-risk-opportunity-yn1yf/" target="_blank">Brazil Cryosurgical Systems Market Risk and Opportunity Summary</a></p>

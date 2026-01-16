@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-smart-wheelchair-market-a46be/" target="_blank">Australia Electric Smart Wheelchair Market Power Trends</a></p>

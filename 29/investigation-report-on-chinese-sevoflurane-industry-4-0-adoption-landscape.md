@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/investigation-report-chinese-sevoflurane-industry-40-adoption-5ia2f/" target="_blank">Investigation Report On Chinese Sevoflurane Industry 4.0 Adoption Landscape</a></p>

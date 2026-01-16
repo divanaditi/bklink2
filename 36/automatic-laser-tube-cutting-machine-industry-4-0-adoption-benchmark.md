@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-laser-tube-cutting-machine-y6juf/" target="_blank">Automatic Laser Tube Cutting Machine Industry 4.0 Adoption Benchmark</a></p>

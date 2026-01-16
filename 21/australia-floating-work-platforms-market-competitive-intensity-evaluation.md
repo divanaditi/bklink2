@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-floating-work-platforms-market-competitive-aaode/" target="_blank">Australia Floating Work Platforms Market Competitive Intensity Evaluation</a></p>

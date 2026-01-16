@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-specific-standard-wavelength-laser-removal-machine-etpae/" target="_blank">Brazil Specific Standard Wavelength laser Removal Machine Market Competitive Dynamics Snapshot</a></p>

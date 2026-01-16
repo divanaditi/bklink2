@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-search-rescue-helicopter-market-segments-tyb1e/" target="_blank">Europe Search And Rescue Helicopter Market Market Segments, Demand & CAGR 2026-2033</a></p>

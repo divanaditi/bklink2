@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shoe-deodorizers-industry-40-adoption-outlook-the-startup-radar-jt86e/" target="_blank">Shoe Deodorizers Industry 4.0 Adoption Outlook</a></p>

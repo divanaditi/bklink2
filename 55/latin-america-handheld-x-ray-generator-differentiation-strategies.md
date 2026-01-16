@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-handheld-x-ray-generator-differentiation-3apqf/" target="_blank">Latin America Handheld X-ray Generator Differentiation Strategies</a></p>

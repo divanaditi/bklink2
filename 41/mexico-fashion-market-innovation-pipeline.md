@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-fashion-market-innovation-pipeline-mpkjf/" target="_blank">Mexico Fashion Market Innovation Pipeline</a></p>

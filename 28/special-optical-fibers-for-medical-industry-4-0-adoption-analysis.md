@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/special-optical-fibers-medical-industry-ns11f/" target="_blank">Special Optical Fibers For Medical Industry 4.0 Adoption Analysis</a></p>

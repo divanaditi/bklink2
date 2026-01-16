@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vitamin-k2-market-industry-structure-yzd9f/" target="_blank">South Korea An Vitamin K2 Market Industry Structure Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-microwave-rf-solid-state-power-amplifier-sxbfc/" target="_blank">Malaysia Microwave And Rf Solid State Power Amplifier (sspa) For Defence Methodology Standardization</a></p>

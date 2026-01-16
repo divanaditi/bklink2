@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-electric-vehicles-market-innovation-dbaif/" target="_blank">High-performance Electric Vehicles Market Innovation Operational Impact</a></p>

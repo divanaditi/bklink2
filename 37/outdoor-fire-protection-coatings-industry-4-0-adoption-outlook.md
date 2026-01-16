@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-fire-protection-coatings-industry-40-adoption-pgmrf/" target="_blank">Outdoor Fire Protection Coatings Industry 4.0 Adoption Outlook</a></p>

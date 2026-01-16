@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-grade-cmos-camera-industry-ckuae/" target="_blank">Consumer Grade Cmos Camera Industry 4.0 Adoption Benchmark</a></p>

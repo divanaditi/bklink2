@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-healthcare-laboratory-labels-xm55f/" target="_blank">Singapore Healthcare and Laboratory Labels Sales Market Strategic Industry Competition</a></p>

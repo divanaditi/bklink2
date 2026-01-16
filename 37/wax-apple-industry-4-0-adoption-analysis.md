@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wax-apple-industry-40-adoption-analysis-business-trend-radar-qye8f/" target="_blank">Wax Apple Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-insulation-film-industry-40-adoption-trends-k1mof/" target="_blank">Automotive Insulation Film Industry 4.0 Adoption Trends</a></p>

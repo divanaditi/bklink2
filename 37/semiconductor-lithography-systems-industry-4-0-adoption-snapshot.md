@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-lithography-systems-industry-40-adoption-ngvyf/" target="_blank">Semiconductor Lithography Systems Industry 4.0 Adoption Snapshot</a></p>

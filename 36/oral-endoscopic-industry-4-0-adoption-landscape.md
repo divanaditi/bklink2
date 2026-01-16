@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oral-endoscopic-industry-40-adoption-landscape-axert-solutions-r2duf/" target="_blank">Oral Endoscopic Industry 4.0 Adoption Landscape</a></p>

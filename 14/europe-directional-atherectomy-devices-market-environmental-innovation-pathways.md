@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-directional-atherectomy-devices-market-tdj3e/" target="_blank">Europe Directional Atherectomy Devices Market Environmental Innovation Pathways</a></p>

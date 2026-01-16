@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-concrete-pumps-market-automation-zj6fe/" target="_blank">South Korea Concrete Pumps Market Automation Long-Term Trends</a></p>

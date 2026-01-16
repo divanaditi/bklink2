@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invert-sugar-syrups-industry-40-adoption-benchmark-rw0ke/" target="_blank">Invert Sugar Syrups Industry 4.0 Adoption Benchmark</a></p>

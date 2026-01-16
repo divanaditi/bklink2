@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/haptic-interface-device-industry-40-adoption-trends-2zfff/" target="_blank">Haptic Interface Device Industry 4.0 Adoption Trends</a></p>

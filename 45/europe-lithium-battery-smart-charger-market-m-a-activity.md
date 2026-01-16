@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-lithium-battery-smart-charger-market-ma-activity-xvtqf/" target="_blank">Europe Lithium Battery Smart Charger Market M&A Activity</a></p>

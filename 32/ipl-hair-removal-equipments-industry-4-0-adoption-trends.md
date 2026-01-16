@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ipl-hair-removal-equipments-industry-40-adoption-trends-zrylf/" target="_blank">Ipl Hair Removal Equipments Industry 4.0 Adoption Trends</a></p>

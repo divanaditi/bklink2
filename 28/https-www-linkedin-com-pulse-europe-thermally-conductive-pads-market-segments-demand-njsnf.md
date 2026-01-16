@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-thermally-conductive-pads-market-segments-demand-njsnf/" target="_blank">https://www.linkedin.com/pulse/europe-thermally-conductive-pads-market-segments-demand-njsnf/</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beauty-photography-software-industry-40-adoption-trends-xdxqf/" target="_blank">Beauty Photography Software Industry 4.0 Adoption Trends</a></p>

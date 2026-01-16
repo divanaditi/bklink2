@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitive-ito-conductive-film-market-innovation-ftzhe/" target="_blank">Capacitive Ito Conductive Film Market Innovation Data-Driven Trends</a></p>

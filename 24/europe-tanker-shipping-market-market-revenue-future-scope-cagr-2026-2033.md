@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tanker-shipping-market-revenue-future-6qhnf/" target="_blank">Europe Tanker Shipping Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-aging-regenerative-product-industry-40-adoption-kijuf/" target="_blank">Anti-aging And Regenerative Product Industry 4.0 Adoption Snapshot</a></p>

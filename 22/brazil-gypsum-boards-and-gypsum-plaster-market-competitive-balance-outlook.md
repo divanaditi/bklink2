@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gypsum-boards-plaster-market-competitive-yozmf/" target="_blank">Brazil Gypsum Boards and Gypsum Plaster Market Competitive Balance Outlook</a></p>

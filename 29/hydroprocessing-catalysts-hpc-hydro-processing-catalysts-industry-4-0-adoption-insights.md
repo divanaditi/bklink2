@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydroprocessing-catalysts-hpc-hydro-processing-pjbtf/" target="_blank">Hydroprocessing Catalysts (hpc) (hydro-processing Catalysts) Industry 4.0 Adoption Insights</a></p>

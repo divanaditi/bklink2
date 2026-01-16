@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stone-remover-industry-40-market-adoption-media-rise-trends-vmhvf/" target="_blank">Stone Remover Industry 4.0 Market Adoption</a></p>

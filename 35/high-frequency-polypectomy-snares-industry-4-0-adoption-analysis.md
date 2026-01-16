@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-polypectomy-snares-industry-40-adoption-llhce/" target="_blank">High Frequency Polypectomy Snares Industry 4.0 Adoption Analysis</a></p>

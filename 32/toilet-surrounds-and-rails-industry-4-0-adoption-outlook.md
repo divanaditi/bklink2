@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toilet-surrounds-rails-industry-40-adoption-outlook-yydpf/" target="_blank">Toilet Surrounds And Rails Industry 4.0 Adoption Outlook</a></p>

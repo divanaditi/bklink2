@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-protein-bar-market-risk-opportunity-summary-rsfuf/" target="_blank">Singapore Protein Bar Market Risk and Opportunity Summary</a></p>

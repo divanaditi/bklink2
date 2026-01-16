@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-information-model-bim-industry-40-adoption-status-3jirc/" target="_blank">Building Information Model (bim) Industry 4.0 Adoption Status</a></p>

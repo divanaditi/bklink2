@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conversational-ai-industry-40-market-adoption-zybmf/" target="_blank">Conversational Ai Industry 4.0 Market Adoption</a></p>

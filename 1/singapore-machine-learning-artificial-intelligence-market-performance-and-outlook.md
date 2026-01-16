@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-machine-learning-artificial-intelligence-market-performance-b4trf/" target="_blank">Singapore Machine Learning Artificial intelligence Market Performance and Outlook</a></p>

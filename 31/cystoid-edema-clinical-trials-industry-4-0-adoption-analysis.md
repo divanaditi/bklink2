@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cystoid-edema-clinical-trials-industry-40-adoption-us7re/" target="_blank">Cystoid Edema Clinical Trials Industry 4.0 Adoption Analysis</a></p>

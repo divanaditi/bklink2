@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitamin-b5-hyaluronic-acid-serum-industry-40-adoption-stckf/" target="_blank">Vitamin B5 Hyaluronic Acid Serum Industry 4.0 Adoption Outlook</a></p>

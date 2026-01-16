@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-tv-app-development-service-industry-40-adoption-zzwgf/" target="_blank">Smart Tv App Development Service Industry 4.0 Adoption Insights</a></p>

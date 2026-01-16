@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-wire-battery-industry-40-adoption-ahjbf/" target="_blank">Aluminum Wire Battery Industry 4.0 Adoption Insights</a></p>

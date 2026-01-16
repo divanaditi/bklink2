@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capsule-endoscopy-market-size-2026-supply-risk-leaders-pemve/" target="_blank">Capsule Endoscopy Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

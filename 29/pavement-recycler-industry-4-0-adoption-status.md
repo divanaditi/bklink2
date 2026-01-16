@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pavement-recycler-industry-40-adoption-status-vunaf/" target="_blank">Pavement Recycler Industry 4.0 Adoption Status</a></p>

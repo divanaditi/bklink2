@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electrotherapy-system-market-sxfbe/" target="_blank">Latin America Electrotherapy System Market Industry Competitive Outlook</a></p>

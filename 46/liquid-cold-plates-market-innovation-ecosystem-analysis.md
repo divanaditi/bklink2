@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-cold-plates-market-innovation-ecosystem-dr1tf/" target="_blank">Liquid Cold Plates Market Innovation Ecosystem Analysis</a></p>

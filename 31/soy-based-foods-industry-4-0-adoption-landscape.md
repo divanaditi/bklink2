@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soy-based-foods-industry-40-adoption-landscape-wbnme/" target="_blank">Soy-based Foods Industry 4.0 Adoption Landscape</a></p>

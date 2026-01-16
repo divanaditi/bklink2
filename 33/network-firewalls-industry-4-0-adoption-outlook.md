@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-firewalls-industry-40-adoption-outlook-axald-nexiq-global-hjddf/" target="_blank">Network Firewalls Industry 4.0 Adoption Outlook</a></p>

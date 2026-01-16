@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-art-insurance-market-intelligence-caqxf/" target="_blank">Brazil Art Insurance Market Intelligence Snapshot</a></p>

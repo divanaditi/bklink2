@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-oak-barrel-wine-spirit-market-carbon-doode/" target="_blank">United Kingdom Oak Barrel For Wine And Spirit Market Carbon Footprint Outlook</a></p>

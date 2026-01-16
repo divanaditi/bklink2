@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-bluetooth-cycling-helmet-industry-40-adoption-analysis-lpzzf/" target="_blank">Smart Bluetooth Cycling Helmet Industry 4.0 Adoption Analysis</a></p>

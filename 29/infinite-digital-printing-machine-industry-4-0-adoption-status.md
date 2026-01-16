@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infinite-digital-printing-machine-industry-40-adoption-s8kqf/" target="_blank">Infinite Digital Printing Machine Industry 4.0 Adoption Status</a></p>

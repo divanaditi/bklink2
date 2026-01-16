@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thixotropes-industry-40-adoption-snapshot-marketing-minds-unite-q8yqf/" target="_blank">Thixotropes Industry 4.0 Adoption Snapshot</a></p>

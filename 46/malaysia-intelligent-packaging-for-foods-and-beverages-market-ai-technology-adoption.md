@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-intelligent-packaging-foods-beverages-7ytqf/" target="_blank">Malaysia Intelligent Packaging for Foods and Beverages Market AI Technology Adoption</a></p>

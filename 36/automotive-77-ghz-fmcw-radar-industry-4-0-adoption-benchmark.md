@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-77-ghz-fmcw-radar-industry-40-adoption-purpe/" target="_blank">Automotive 77 Ghz Fmcw Radar Industry 4.0 Adoption Benchmark</a></p>

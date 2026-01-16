@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafers-market-innovation-technology-outlook-lexexk-nexix-analytics-hb2xe/" target="_blank">Wafers Market Innovation Technology Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vernal-keratoconjunctivitis-industry-40-adoption-snapshot-qotjf/" target="_blank">Vernal Keratoconjunctivitis Industry 4.0 Adoption Snapshot</a></p>

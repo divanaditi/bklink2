@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-poly-silicon-lcd-industry-40-2rhuf/" target="_blank">High Temperature Poly-silicon Lcd Industry 4.0 Adoption Analysis</a></p>

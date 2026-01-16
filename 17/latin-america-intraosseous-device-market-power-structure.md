@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intraosseous-device-market-power-tzlxe/" target="_blank">Latin America Intraosseous Device Market Power Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dvd-remote-controls-industry-40-adoption-eahle/" target="_blank">Dvd Remote Controls Industry 4.0 Adoption Analysis</a></p>

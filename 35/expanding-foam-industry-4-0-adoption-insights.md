@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expanding-foam-industry-40-adoption-insights-kqxge/" target="_blank">Expanding Foam Industry 4.0 Adoption Insights</a></p>

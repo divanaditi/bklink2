@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platform-ladder-industry-40-adoption-snapshot-growthtrack-insights-ng9pf/" target="_blank">Platform Ladder Industry 4.0 Adoption Snapshot</a></p>

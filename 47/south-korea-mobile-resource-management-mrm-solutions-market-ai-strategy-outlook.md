@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-resource-management-mrm-solutions-market-krnze/" target="_blank">South Korea Mobile Resource Management (MRM) Solutions Market AI Strategy Outlook</a></p>

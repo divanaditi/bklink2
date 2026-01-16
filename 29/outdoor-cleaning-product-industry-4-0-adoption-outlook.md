@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-cleaning-product-industry-40-adoption-outlook-ejtdf/" target="_blank">Outdoor Cleaning Product Industry 4.0 Adoption Outlook</a></p>

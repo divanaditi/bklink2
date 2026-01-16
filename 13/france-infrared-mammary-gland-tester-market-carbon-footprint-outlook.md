@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-infrared-mammary-gland-tester-market-carbon-eodve/" target="_blank">France Infrared Mammary Gland Tester Market Carbon Footprint Outlook</a></p>

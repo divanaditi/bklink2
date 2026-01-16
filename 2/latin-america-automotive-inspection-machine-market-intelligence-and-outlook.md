@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-inspection-machine-market-7b7vf/" target="_blank">Latin America Automotive Inspection Machine Market Intelligence and Outlook</a></p>

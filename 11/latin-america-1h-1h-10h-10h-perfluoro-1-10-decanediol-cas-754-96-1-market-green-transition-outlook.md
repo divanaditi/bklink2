@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-1h1h10h10h-perfluoro-110-decanediol-ywzpf/" target="_blank">Latin America 1h,1h,10h,10h-perfluoro-1,10-decanediol Cas 754-96-1 Market Green Transition Outlook</a></p>

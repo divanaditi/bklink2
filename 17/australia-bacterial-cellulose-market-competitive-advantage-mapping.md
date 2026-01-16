@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-bacterial-cellulose-market-competitive-advantage-nxihf/" target="_blank">Australia Bacterial Cellulose Market Competitive Advantage Mapping</a></p>

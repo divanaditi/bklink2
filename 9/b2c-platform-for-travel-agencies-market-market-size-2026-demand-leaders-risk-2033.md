@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b2c-platform-travel-agencies-market-size-g36we/" target="_blank">B2C Platform For Travel Agencies Market Market Size 2026 | Demand, Leaders & Risk 2033</a></p>

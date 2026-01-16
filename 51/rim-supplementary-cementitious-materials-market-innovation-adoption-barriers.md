@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rim-supplementary-cementitious-materials-market-innovation-nywzf/" target="_blank">Rim Supplementary Cementitious Materials Market Innovation Adoption Barriers</a></p>

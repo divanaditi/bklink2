@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apple-picking-machine-industry-40-adoption-trends-sodqf/" target="_blank">Apple Picking Machine Industry 4.0 Adoption Trends</a></p>

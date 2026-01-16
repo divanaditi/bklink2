@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/courier-tape-industry-40-adoption-snapshot-ek7he/" target="_blank">Courier Tape Industry 4.0 Adoption Snapshot</a></p>

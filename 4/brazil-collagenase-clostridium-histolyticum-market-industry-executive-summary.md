@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-collagenase-clostridium-histolyticum-htp1f/" target="_blank">Brazil Collagenase Clostridium Histolyticum Market Industry Executive Summary</a></p>

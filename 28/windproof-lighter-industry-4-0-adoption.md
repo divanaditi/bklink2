@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/windproof-lighter-industry-40-adoption-ojmzf/" target="_blank">Windproof Lighter Industry 4.0 Adoption</a></p>

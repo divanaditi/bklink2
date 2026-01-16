@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mobile-credit-card-processing-software-u6n4e/" target="_blank">Australia Mobile Credit Card Processing Software Market Rivalry Assessment</a></p>

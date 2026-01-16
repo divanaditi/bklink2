@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/back-office-outsourcing-financial-service-industry-mhitf/" target="_blank">Back Office Outsourcing In Financial Service Industry 4.0 Adoption Trends</a></p>

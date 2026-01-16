@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/positron-emission-tomography-pet-industry-4pycf/" target="_blank">Positron Emission Tomography (pet) Industry 4.0 Adoption</a></p>

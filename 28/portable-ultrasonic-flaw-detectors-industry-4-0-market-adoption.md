@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-ultrasonic-flaw-detectors-industry-40-market-jjslf/" target="_blank">Portable Ultrasonic Flaw Detectors Industry 4.0 Market Adoption</a></p>

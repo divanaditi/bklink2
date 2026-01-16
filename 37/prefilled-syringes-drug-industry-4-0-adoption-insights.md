@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prefilled-syringes-drug-industry-40-adoption-insights-g0off/" target="_blank">Prefilled Syringes Drug Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-temperature-sensors-ntc-thermistors-market-vrlff/" target="_blank">Singapore Temperature Sensors Ntc Thermistors Market Momentum Summary</a></p>

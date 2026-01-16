@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ultrasound-imaging-devices-market-overview-28swf/" target="_blank">Latin America Ultrasound Imaging Devices Market Overview and Implications</a></p>

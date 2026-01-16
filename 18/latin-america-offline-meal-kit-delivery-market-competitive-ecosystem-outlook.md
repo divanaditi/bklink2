@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-offline-meal-kit-delivery-iceve/" target="_blank">Latin America Offline Meal Kit Delivery Market Competitive Ecosystem Outlook</a></p>

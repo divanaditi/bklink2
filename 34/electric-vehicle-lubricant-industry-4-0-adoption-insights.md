@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-lubricant-industry-40-adoption-insights-1xgae/" target="_blank">Electric Vehicle Lubricant Industry 4.0 Adoption Insights</a></p>

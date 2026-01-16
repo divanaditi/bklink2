@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-public-safety-analytics-market-industry-1bgre/" target="_blank">Latin America Public Safety Analytics Market Industry Competitive Framework</a></p>

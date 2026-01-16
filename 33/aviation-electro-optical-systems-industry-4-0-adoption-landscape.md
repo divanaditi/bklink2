@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aviation-electro-optical-systems-industry-40-adoption-mhkif/" target="_blank">Aviation Electro Optical Systems Industry 4.0 Adoption Landscape</a></p>

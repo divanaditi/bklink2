@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-undecyne-cas-60212-30-8-industry-40-adoption-hngvf/" target="_blank">3-undecyne Cas 60212-30-8 Industry 4.0 Adoption Status</a></p>

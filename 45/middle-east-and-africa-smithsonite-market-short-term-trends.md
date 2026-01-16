@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smithsonite-market-short-term-ymgef/" target="_blank">Middle East and Africa Smithsonite Market Short-Term Trends</a></p>

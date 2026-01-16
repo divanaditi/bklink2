@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/climbing-gears-market-innovation-strategy-outlook-innodata-insights-nfcof/" target="_blank">Climbing Gears Market Innovation Strategy Outlook</a></p>

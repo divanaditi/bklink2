@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-programmable-thermostat-industry-40-adoption-vo7bf/" target="_blank">Residential Programmable Thermostat Industry 4.0 Adoption Insights</a></p>

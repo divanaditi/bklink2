@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-horizontal-flow-wrapping-machine-market-ai-capital-j2nhe/" target="_blank">Latin America Horizontal Flow Wrapping Machine Market AI Capital Deployment</a></p>

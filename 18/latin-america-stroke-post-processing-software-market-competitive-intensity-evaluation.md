@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stroke-post-processing-gmtde/" target="_blank">Latin America Stroke Post Processing Software Market Competitive Intensity Evaluation</a></p>

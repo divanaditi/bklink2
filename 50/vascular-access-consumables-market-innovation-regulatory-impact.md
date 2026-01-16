@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vascular-access-consumables-market-innovation-regulatory-9c1fe/" target="_blank">Vascular Access Consumables Market Innovation Regulatory Impact</a></p>

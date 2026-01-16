@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-lng-carrier-containment-market-revenue-74tqf/" target="_blank">Europe LNG Carrier Containment Market Market Revenue, Brands & CAGR 2026-2033</a></p>

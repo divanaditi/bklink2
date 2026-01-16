@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-telecom-cloud-billing-market-competitive-xacme/" target="_blank">Singapore Telecom Cloud Billing Market Competitive Dynamics Snapshot</a></p>

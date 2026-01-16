@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rooftop-solar-photovoltaic-systems-market-innovation-evwaf/" target="_blank">Rooftop Solar Photovoltaic Systems Market Innovation Growth Framework</a></p>

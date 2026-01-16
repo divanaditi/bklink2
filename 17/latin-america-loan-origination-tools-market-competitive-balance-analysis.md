@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-loan-origination-tools-market-tdlie/" target="_blank">Latin America Loan Origination Tools Market Competitive Balance Analysis</a></p>

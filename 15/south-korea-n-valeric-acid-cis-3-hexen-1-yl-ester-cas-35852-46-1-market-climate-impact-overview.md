@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-n-valeric-acid-cis-3-hexen-1-yl-7qh2f/" target="_blank">South Korea N-valeric Acid Cis-3-hexen-1-yl Ester Cas 35852-46-1 Market Climate Impact Overview</a></p>

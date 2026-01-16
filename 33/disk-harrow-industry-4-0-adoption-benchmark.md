@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disk-harrow-industry-40-adoption-benchmark-optif/" target="_blank">Disk Harrow Industry 4.0 Adoption Benchmark</a></p>

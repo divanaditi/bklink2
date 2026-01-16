@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pdo-thread-plla-workforce-transformation-rdaaf/" target="_blank">Brazil Pdo Thread And Plla Thread Workforce Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-planning-production-software-market-competitive-buwre/" target="_blank">Australia Planning Production Software Market Competitive Balance Outlook</a></p>

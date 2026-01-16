@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-handheld-blood-pressure-bp-ichlf/" target="_blank">Electric Handheld Blood Pressure (bp) Devices Industry 4.0 Adoption Trends</a></p>

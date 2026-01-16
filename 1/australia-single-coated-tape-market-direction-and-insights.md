@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-single-coated-tape-market-direction-insights-41xyf/" target="_blank">Australia Single Coated Tape Market Direction and Insights</a></p>

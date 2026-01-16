@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nylon-copolymer-market-aieyf/" target="_blank">Middle East and Africa Nylon Copolymer Market Performance Summary</a></p>

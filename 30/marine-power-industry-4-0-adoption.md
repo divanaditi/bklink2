@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-power-industry-40-adoption-zenith-fusion-market-analysis-w16kf/" target="_blank">Marine Power Industry 4.0 Adoption</a></p>

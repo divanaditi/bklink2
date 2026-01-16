@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-heaters-industry-40-adoption-izwoe/" target="_blank">Household Heaters Industry 4.0 Adoption Analysis</a></p>

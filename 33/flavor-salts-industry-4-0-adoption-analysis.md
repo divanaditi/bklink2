@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flavor-salts-industry-40-adoption-analysis-verdant-ember-holdings-acxof/" target="_blank">Flavor Salts Industry 4.0 Adoption Analysis</a></p>

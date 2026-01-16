@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-rapid-prototyping-automotive-mukuf/" target="_blank">South Korea Rapid Prototyping in Automotive Market Competitive Dynamics Snapshot</a></p>

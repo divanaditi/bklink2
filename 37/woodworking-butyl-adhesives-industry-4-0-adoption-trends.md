@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/woodworking-butyl-adhesives-industry-40-adoption-mrkdf/" target="_blank">Woodworking Butyl Adhesives Industry 4.0 Adoption Trends</a></p>

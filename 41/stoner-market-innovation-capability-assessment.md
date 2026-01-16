@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stoner-market-innovation-capability-assessment-the-consumer-mindset-60kwf/" target="_blank">Stoner Market Innovation Capability Assessment</a></p>

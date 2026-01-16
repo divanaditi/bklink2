@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insurance-agency-tools-professional-industry-40-adoption-37ykf/" target="_blank">Insurance Agency Tools Professional Industry 4.0 Adoption Snapshot</a></p>

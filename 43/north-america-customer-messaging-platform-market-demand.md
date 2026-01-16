@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-customer-messaging-platform-market-demand-oqdhf/" target="_blank">North America Customer Messaging Platform Market Demand</a></p>

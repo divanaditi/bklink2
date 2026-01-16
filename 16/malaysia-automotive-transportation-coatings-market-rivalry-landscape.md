@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-transportation-coatings-market-aopef/" target="_blank">Malaysia Automotive & Transportation Coatings Market Rivalry Landscape</a></p>

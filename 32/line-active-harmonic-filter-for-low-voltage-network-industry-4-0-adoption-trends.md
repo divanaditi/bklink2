@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/line-active-harmonic-filter-low-voltage-network-bmxtf/" target="_blank">Line Active Harmonic Filter For Low-voltage Network Industry 4.0 Adoption Trends</a></p>

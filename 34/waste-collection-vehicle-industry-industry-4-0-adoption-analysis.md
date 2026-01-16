@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waste-collection-vehicle-industry-40-adoption-vi7uf/" target="_blank">Waste Collection Vehicle Industry Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-metallic-pipes-market-wrdxf/" target="_blank">Middle East and Africa Non-Metallic Pipes Market Opportunity and Risks</a></p>

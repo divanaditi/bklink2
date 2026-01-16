@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-vapor-permeability-film-2g9of/" target="_blank">United Arab Emirates (UAE) Vapor Permeability Film Market Carbon Footprint Outlook</a></p>

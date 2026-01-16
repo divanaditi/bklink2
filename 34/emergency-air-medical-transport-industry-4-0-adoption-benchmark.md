@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-air-medical-transport-industry-40-adoption-benchmark-mbfmf/" target="_blank">Emergency Air Medical Transport Industry 4.0 Adoption Benchmark</a></p>

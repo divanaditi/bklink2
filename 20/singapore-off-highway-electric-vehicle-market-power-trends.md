@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-off-highway-electric-vehicle-market-power-trends-sozff/" target="_blank">Singapore Off-highway Electric Vehicle Market Power Trends</a></p>

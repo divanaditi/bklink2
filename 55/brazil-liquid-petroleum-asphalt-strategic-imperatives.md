@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-liquid-petroleum-asphalt-strategic-cfuhf/" target="_blank">Brazil Liquid Petroleum Asphalt Strategic Imperatives</a></p>

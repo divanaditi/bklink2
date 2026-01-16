@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/health-fitness-av-systems-industry-40-market-adoption-lexert-group-tfrie/" target="_blank">Health And Fitness Av Systems Industry 4.0 Market Adoption</a></p>

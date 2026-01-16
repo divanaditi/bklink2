@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-process-management-bpm-industry-40-po8sf/" target="_blank">Business Process Management (bpm) Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bipolar-coagulation-electrosurgical-unit-r3wof/" target="_blank">Bipolar Coagulation Electrosurgical Unit Industry 4.0 Adoption Trends</a></p>

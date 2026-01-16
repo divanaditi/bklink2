@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-examination-table-echocardiography-x33yf/" target="_blank">Latin America Electric Examination Table For Echocardiography Strategic Recommendations</a></p>

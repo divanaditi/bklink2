@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-screw-pump-industry-40-adoption-ksk6f/" target="_blank">Multi Screw Pump Industry 4.0 Adoption</a></p>

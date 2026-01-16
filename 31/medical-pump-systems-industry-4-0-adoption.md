@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-pump-systems-industry-40-adoption-lexexd-global-hu09e/" target="_blank">Medical Pump Systems Industry 4.0 Adoption</a></p>

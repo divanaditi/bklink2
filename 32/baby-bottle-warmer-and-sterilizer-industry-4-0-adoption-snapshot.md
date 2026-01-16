@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-bottle-warmer-sterilizer-industry-ljutf/" target="_blank">Baby Bottle Warmer And Sterilizer Industry 4.0 Adoption Snapshot</a></p>

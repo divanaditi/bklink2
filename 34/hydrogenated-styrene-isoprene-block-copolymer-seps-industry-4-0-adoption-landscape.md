@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogenated-styrene-isoprene-block-7dpre/" target="_blank">Hydrogenated Styrene-isoprene Block Copolymer (seps) Industry 4.0 Adoption Landscape</a></p>

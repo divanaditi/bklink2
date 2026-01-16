@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnesium-injection-molding-machine-industry-40-nadrc/" target="_blank">Magnesium Injection Molding Machine Industry 4.0 Market Adoption</a></p>

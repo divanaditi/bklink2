@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passive-temperature-controlled-packaging-market-f56af/" target="_blank">Singapore Passive Temperature Controlled Packaging Market Industry Competitive Configuration</a></p>

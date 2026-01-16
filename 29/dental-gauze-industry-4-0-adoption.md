@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-gauze-industry-40-adoption-nextview-market-analytics-sroyf/" target="_blank">Dental Gauze Industry 4.0 Adoption</a></p>

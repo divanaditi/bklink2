@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-strain-amplifier-industry-40-adoption-snapshot-yho6f/" target="_blank">Ac Strain Amplifier Industry 4.0 Adoption Snapshot</a></p>

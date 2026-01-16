@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thulium-fiber-laser-surgical-device-industry-40-adoption-vocdf/" target="_blank">Thulium Fiber Laser Surgical Device Industry 4.0 Adoption Analysis</a></p>

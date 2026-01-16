@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-unshielded-single-core-cable-market-uanwf/" target="_blank">North America Unshielded Single Core Cable Market End-User Insights</a></p>

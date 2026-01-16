@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-micro-drone-professional-5kzmf/" target="_blank">Middle East and Africa Micro Drone Professional Market Environmental Cost Optimization</a></p>

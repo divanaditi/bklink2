@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dried-liquid-frozen-egg-processing-industry-40-adoption-j3zuf/" target="_blank">Dried, Liquid And Frozen Egg Processing Industry 4.0 Adoption</a></p>

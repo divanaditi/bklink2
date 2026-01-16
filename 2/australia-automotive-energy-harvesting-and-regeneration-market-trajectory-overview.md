@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-energy-harvesting-regeneration-j8hrf/" target="_blank">Australia Automotive Energy Harvesting and Regeneration Market Trajectory Overview</a></p>

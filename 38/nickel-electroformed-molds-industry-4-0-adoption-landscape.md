@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-electroformed-molds-industry-40-adoption-landscape-emruf/" target="_blank">Nickel Electroformed Molds Industry 4.0 Adoption Landscape</a></p>

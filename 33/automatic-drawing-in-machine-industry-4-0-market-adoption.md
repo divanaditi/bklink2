@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-drawing-in-machine-industry-40-market-adoption-n39wf/" target="_blank">Automatic Drawing-in Machine Industry 4.0 Market Adoption</a></p>

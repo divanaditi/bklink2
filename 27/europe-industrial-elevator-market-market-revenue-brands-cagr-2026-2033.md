@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-elevator-market-revenue-brands-roulf/" target="_blank">Europe Industrial Elevator Market Market Revenue, Brands & CAGR 2026-2033</a></p>

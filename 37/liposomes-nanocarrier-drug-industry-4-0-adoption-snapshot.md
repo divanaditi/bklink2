@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liposomes-nanocarrier-drug-industry-40-adoption-snapshot-ch2kc/" target="_blank">Liposomes Nanocarrier Drug Industry 4.0 Adoption Snapshot</a></p>

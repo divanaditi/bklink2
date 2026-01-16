@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-quaternary-ammonium-biocides-aajzf/" target="_blank">Latin America Quaternary Ammonium Biocides Market Executive Market Intelligence</a></p>

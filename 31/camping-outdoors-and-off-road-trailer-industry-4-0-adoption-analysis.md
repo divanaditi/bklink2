@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/camping-outdoors-off-road-trailer-industry-40-adoption-rvuce/" target="_blank">Camping, Outdoors, And Off-road Trailer Industry 4.0 Adoption Analysis</a></p>

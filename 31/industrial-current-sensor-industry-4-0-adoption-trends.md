@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-current-sensor-industry-40-adoption-trends-yibqe/" target="_blank">Industrial Current Sensor Industry 4.0 Adoption Trends</a></p>

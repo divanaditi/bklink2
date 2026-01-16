@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3a-solar-simulator-market-innovation-differentiation-4oede/" target="_blank">3a Solar Simulator Market Innovation Differentiation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-dimensional-camera-market-innovation-structure-lexiqg-labs-m6d3e/" target="_blank">Three-dimensional Camera Market Innovation Structure</a></p>

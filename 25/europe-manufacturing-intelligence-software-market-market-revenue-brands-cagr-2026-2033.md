@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-manufacturing-intelligence-software-market-revenue-qmzgf/" target="_blank">Europe Manufacturing Intelligence Software Market Market Revenue, Brands & CAGR 2026-2033</a></p>

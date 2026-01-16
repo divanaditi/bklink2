@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-ribbon-industry-40-market-adoption-clairvista-insights-h435f/" target="_blank">Polyester Ribbon Industry 4.0 Market Adoption</a></p>

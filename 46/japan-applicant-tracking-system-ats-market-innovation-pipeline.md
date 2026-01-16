@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-applicant-tracking-system-ats-market-innovation-uvzrf/" target="_blank">Japan Applicant Tracking System (ats) Market Innovation Pipeline</a></p>

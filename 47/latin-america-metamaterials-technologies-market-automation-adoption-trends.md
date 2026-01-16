@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metamaterials-technologies-market-automation-3izoe/" target="_blank">Latin America Metamaterials Technologies Market Automation Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-semi-permanent-hair-dye-market-ai-qq91e/" target="_blank">Japan Semi-permanent Hair Dye Market AI Technology Adoption</a></p>

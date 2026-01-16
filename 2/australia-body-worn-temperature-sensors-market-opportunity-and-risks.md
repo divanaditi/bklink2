@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-body-worn-temperature-sensors-market-opportunity-lasrf/" target="_blank">Australia Body-Worn Temperature Sensors Market Opportunity and Risks</a></p>

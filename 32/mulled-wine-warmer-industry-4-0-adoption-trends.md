@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mulled-wine-warmer-industry-40-adoption-trends-xncpf/" target="_blank">Mulled Wine Warmer Industry 4.0 Adoption Trends</a></p>

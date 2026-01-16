@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cemetery-software-market-strategic-power-skzpe/" target="_blank">Latin America Cemetery Software Market Strategic Market Power</a></p>

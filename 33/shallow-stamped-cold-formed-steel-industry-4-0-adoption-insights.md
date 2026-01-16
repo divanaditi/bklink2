@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shallow-stamped-cold-formed-steel-industry-40-adoption-insights-zswnf/" target="_blank">Shallow Stamped Cold Formed Steel Industry 4.0 Adoption Insights</a></p>

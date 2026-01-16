@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-wireless-sensor-industry-40-adoption-outlook-cpdef/" target="_blank">Industrial Wireless Sensor Industry 4.0 Adoption Outlook</a></p>

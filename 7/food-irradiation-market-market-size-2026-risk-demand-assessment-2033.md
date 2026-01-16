@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-irradiation-market-size-2026-risk-demand-assessment-fmclf/" target="_blank">Food Irradiation Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

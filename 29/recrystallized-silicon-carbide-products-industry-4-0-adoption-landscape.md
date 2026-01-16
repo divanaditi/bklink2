@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recrystallized-silicon-carbide-products-industry-gtxif/" target="_blank">Recrystallized Silicon Carbide Products Industry 4.0 Adoption Landscape</a></p>

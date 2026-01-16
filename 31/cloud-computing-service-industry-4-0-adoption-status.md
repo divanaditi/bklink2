@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-computing-service-industry-40-adoption-status-axixn-dynamics-1p6he/" target="_blank">Cloud Computing Service Industry 4.0 Adoption Status</a></p>

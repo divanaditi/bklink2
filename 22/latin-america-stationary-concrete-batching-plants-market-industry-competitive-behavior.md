@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stationary-concrete-batching-rc5qf/" target="_blank">Latin America Stationary Concrete Batching Plants Market Industry Competitive Behavior</a></p>

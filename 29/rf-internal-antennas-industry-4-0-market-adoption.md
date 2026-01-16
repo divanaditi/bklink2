@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-internal-antennas-industry-40-market-adoption-cpylf/" target="_blank">Rf Internal Antennas Industry 4.0 Market Adoption</a></p>

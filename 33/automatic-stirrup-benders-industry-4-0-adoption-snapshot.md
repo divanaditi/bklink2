@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-stirrup-benders-industry-40-adoption-pvcxf/" target="_blank">Automatic Stirrup Benders Industry 4.0 Adoption Snapshot</a></p>

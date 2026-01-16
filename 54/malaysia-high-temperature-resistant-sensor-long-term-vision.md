@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-temperature-resistant-sensor-long-term-8wpzc/" target="_blank">Malaysia High Temperature Resistant Sensor Long-Term Vision</a></p>

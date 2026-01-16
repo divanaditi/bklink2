@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/operating-room-integration-systems-market-innovation-jidif/" target="_blank">Operating Room Integration Systems Market Innovation Roadmap Analysis</a></p>

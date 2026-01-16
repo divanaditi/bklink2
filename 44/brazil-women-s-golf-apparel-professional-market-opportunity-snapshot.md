@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-womens-golf-apparel-professional-market-3gdsf/" target="_blank">Brazil Women's Golf Apparel Professional Market Opportunity Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tripotassium-phosphate-tkp-market-growth-nqdkf/" target="_blank">Middle East and Africa Tripotassium Phosphate (TKP) Market Growth Summary</a></p>

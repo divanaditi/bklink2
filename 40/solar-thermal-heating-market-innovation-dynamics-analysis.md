@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-thermal-heating-market-innovation-dynamics-ahx5e/" target="_blank">Solar Thermal Heating Market Innovation Dynamics Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vertical-ring-high-gradient-magnetic-qtzif/" target="_blank">Singapore Vertical Ring High Gradient Magnetic Separator Market Overview and Implications</a></p>

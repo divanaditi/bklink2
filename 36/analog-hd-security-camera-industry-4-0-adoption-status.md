@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/analog-hd-security-camera-industry-40-adoption-status-kxyle/" target="_blank">Analog Hd Security Camera Industry 4.0 Adoption Status</a></p>

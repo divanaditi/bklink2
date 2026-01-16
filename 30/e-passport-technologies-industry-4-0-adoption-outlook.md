@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-passport-technologies-industry-40-adoption-outlook-mp9mf/" target="_blank">E-passport Technologies Industry 4.0 Adoption Outlook</a></p>

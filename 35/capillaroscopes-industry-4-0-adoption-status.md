@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capillaroscopes-industry-40-adoption-status-qmqqe/" target="_blank">Capillaroscopes Industry 4.0 Adoption Status</a></p>

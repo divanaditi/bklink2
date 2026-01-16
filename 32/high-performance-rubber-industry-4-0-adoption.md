@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-rubber-industry-40-adoption-insightstream-market-14oaf/" target="_blank">High Performance Rubber Industry 4.0 Adoption</a></p>

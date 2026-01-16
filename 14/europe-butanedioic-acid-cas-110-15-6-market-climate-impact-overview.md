@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-butanedioic-acid-cas-110-15-6-market-climate-impact-w1wye/" target="_blank">Europe Butanedioic Acid (cas 110-15-6) Market Climate Impact Overview</a></p>

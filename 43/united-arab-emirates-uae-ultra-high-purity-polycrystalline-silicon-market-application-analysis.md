@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-ultra-high-purity-polycrystalline-xzm0f/" target="_blank">United Arab Emirates (UAE) Ultra High Purity Polycrystalline Silicon Market Application Analysis</a></p>

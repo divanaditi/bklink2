@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passport-photo-id-printer-systems-market-innovation-bufxf/" target="_blank">Passport Photo And Id Printer Systems Market Innovation Performance Outlook</a></p>

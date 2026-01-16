@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/renal-denervation-technologies-industry-40-adoption-iiqkf/" target="_blank">Renal Denervation Technologies Industry 4.0 Adoption Benchmark</a></p>

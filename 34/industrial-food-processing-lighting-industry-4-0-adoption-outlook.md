@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-food-processing-lighting-industry-40-adoption-m8ppe/" target="_blank">Industrial Food Processing Lighting Industry 4.0 Adoption Outlook</a></p>

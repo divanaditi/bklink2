@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-foam-nickel-market-snapshot-highlights-elevate-echoes-nry9f/" target="_blank">Latin America Foam Nickel Market Snapshot and Highlights</a></p>

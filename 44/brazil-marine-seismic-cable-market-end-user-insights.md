@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-marine-seismic-cable-market-end-user-insights-k7ddf/" target="_blank">Brazil Marine Seismic Cable Market End-User Insights</a></p>

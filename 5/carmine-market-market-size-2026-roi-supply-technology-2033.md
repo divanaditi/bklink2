@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carmine-market-size-2026-roi-supply-technology-2033-axusi-network-coadf/" target="_blank">Carmine Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

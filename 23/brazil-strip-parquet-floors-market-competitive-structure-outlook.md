@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-strip-parquet-floors-market-competitive-structure-qxcwf/" target="_blank">Brazil Strip Parquet Floors Market Competitive Structure Outlook</a></p>

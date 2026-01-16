@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/h-ala-oipr-hcl-cas-39825-33-7-industry-40-adoption-landscape-n8kdc/" target="_blank">H-ala-oipr Hcl Cas 39825-33-7 Industry 4.0 Adoption Landscape</a></p>

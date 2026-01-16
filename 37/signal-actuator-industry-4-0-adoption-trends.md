@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/signal-actuator-industry-40-adoption-trends-gqzjf/" target="_blank">Signal Actuator Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-meter-data-management-software-market-readiness-c7xqf/" target="_blank">Brazil Meter Data Management Software Market Readiness Summary</a></p>

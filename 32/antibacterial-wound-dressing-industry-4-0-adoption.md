@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibacterial-wound-dressing-industry-40-adoption-rz50f/" target="_blank">Antibacterial Wound Dressing Industry 4.0 Adoption</a></p>

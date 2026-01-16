@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryogenic-semi-trailers-industry-40-market-adoption-axndf/" target="_blank">Cryogenic Semi-trailers Industry 4.0 Market Adoption</a></p>

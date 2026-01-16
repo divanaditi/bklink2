@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-mirror-lamp-industry-40-adoption-insights-ioxie/" target="_blank">Cosmetic Mirror With Lamp Industry 4.0 Adoption Insights</a></p>

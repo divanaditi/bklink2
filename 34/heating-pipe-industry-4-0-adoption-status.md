@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heating-pipe-industry-40-adoption-status-4bjbf/" target="_blank">Heating Pipe Industry 4.0 Adoption Status</a></p>

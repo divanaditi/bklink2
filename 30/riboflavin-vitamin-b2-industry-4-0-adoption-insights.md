@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/riboflavin-vitamin-b2-industry-40-adoption-insights-lrpge/" target="_blank">Riboflavin Vitamin B2 Industry 4.0 Adoption Insights</a></p>

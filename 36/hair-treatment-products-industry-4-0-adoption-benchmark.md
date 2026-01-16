@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-treatment-products-industry-40-adoption-5l1of/" target="_blank">Hair Treatment Products Industry 4.0 Adoption Benchmark</a></p>

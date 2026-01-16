@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-grow-bags-industry-40-adoption-trends-marketvantage-analytics-5utzf/" target="_blank">Plant Grow Bags Industry 4.0 Adoption Trends</a></p>

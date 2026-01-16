@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hazardous-area-market-startup-landscape-6zgof/" target="_blank">Europe Hazardous Area Market Startup Landscape</a></p>

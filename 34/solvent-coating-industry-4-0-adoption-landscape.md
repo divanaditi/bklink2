@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solvent-coating-industry-40-adoption-landscape-the-analysis-zone-lvgne/" target="_blank">Solvent Coating Industry 4.0 Adoption Landscape</a></p>

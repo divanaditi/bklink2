@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rebar-locator-industry-40-adoption-insights-lexusd-network-5vwvf/" target="_blank">Rebar Locator Industry 4.0 Adoption Insights</a></p>

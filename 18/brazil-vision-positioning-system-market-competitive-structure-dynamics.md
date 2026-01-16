@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vision-positioning-system-market-competitive-structure-g6ble/" target="_blank">Brazil Vision Positioning System Market Competitive Structure Dynamics</a></p>

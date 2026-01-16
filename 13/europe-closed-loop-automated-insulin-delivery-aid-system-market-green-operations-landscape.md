@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-closed-loop-automated-insulin-delivery-aid-system-f3jse/" target="_blank">Europe Closed-loop Automated Insulin Delivery (aid) System Market Green Operations Landscape</a></p>

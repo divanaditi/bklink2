@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/circular-steel-hollow-section-industry-40-adoption-jpymf/" target="_blank">Circular Steel Hollow Section Industry 4.0 Adoption Analysis</a></p>

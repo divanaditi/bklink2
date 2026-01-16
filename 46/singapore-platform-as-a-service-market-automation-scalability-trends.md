@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-platform-service-market-automation-scalability-jvdpe/" target="_blank">Singapore Platform as a Service Market Automation Scalability Trends</a></p>

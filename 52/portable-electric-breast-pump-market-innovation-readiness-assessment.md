@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-electric-breast-pump-market-innovation-readiness-9f8le/" target="_blank">Portable Electric Breast Pump Market Innovation Readiness Assessment</a></p>

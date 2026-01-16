@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-ventilator-breathing-circuit-industry-ep9xf/" target="_blank">Open Ventilator Breathing Circuit Industry 4.0 Adoption Landscape</a></p>

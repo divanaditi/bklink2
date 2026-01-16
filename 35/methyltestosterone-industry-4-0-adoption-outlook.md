@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyltestosterone-industry-40-adoption-outlook-sharpscope-insights-wrwzf/" target="_blank">Methyltestosterone Industry 4.0 Adoption Outlook</a></p>

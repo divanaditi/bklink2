@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-injection-pen-market-concentration-trends-lfyce/" target="_blank">Latin America Injection Pen Market Concentration Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/custom-rfid-software-market-innovation-cost-qhnje/" target="_blank">Custom Rfid Software Market Innovation Cost Optimization</a></p>

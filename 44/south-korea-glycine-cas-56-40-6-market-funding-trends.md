@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-glycine-cas-56-40-6-market-funding-0gxcf/" target="_blank">South Korea Glycine Cas 56-40-6 Market Funding Trends</a></p>

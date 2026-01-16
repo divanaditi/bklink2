@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metal-based-safety-gratings-market-strategic-industry-rchmf/" target="_blank">Brazil Metal Based Safety Gratings Market Strategic Industry Competition</a></p>

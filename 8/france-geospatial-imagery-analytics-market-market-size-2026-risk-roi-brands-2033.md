@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-geospatial-imagery-analytics-market-size-2026-risk-mabue/" target="_blank">France Geospatial Imagery Analytics Market Market Size 2026 | Risk, ROI & Brands 2033</a></p>

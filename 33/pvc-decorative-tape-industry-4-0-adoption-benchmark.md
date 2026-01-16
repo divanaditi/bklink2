@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvc-decorative-tape-industry-40-adoption-benchmark-ahnhc/" target="_blank">Pvc Decorative Tape Industry 4.0 Adoption Benchmark</a></p>

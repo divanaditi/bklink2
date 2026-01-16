@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-resolution-dispensing-systems-equipment-sf9tf/" target="_blank">Malaysia High Resolution Dispensing Systems and Equipment Market Competitive Framework Overview</a></p>

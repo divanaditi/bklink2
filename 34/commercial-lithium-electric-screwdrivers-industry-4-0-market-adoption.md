@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-lithium-electric-screwdrivers-ell1e/" target="_blank">Commercial Lithium Electric Screwdrivers Industry 4.0 Market Adoption</a></p>

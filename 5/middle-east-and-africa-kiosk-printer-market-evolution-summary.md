@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-kiosk-printer-market-evolution-h0pxf/" target="_blank">Middle East and Africa Kiosk Printer Market Evolution Summary</a></p>

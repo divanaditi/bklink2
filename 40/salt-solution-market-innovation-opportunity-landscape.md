@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/salt-solution-market-innovation-opportunity-landscape-ihhtf/" target="_blank">Salt Solution Market Innovation Opportunity Landscape</a></p>

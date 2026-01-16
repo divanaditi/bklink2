@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-project-portfolio-management-platform-market-trice/" target="_blank">Singapore Project Portfolio Management Platform Market Automation Maturity Outlook</a></p>

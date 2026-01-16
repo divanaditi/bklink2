@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bismuthinite-industry-40-adoption-trends-dtclf/" target="_blank">Bismuthinite Industry 4.0 Adoption Trends</a></p>

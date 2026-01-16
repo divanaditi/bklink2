@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-epicatechin-market-automation-scalability-hayff/" target="_blank">Japan Epicatechin Market Automation Scalability Trends</a></p>

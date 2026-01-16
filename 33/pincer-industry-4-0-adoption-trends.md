@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pincer-industry-40-adoption-trends-quantust-stratent-dynamics-lpmtf/" target="_blank">Pincer Industry 4.0 Adoption Trends</a></p>

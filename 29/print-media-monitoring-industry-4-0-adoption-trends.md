@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/print-media-monitoring-industry-40-adoption-mccjf/" target="_blank">Print Media Monitoring Industry 4.0 Adoption Trends</a></p>

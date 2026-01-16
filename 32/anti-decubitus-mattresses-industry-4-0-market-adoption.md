@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-decubitus-mattresses-industry-40-market-wrvvf/" target="_blank">Anti-decubitus Mattresses Industry 4.0 Market Adoption</a></p>

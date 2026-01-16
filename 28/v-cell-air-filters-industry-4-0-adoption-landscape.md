@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/v-cell-air-filters-industry-40-adoption-landscape-intelleflashpoint-tuy9f/" target="_blank">V-cell Air Filters Industry 4.0 Adoption Landscape</a></p>

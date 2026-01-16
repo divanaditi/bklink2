@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasound-bone-strength-tester-industry-40-adoption-optialj-group-etmvc/" target="_blank">Ultrasound Bone Strength Tester Industry 4.0 Adoption</a></p>

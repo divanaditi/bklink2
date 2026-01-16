@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-spot-welders-market-strategic-tqm9f/" target="_blank">Latin America Portable Spot Welders Market Strategic Competition Outlook</a></p>

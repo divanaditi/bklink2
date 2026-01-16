@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-detergent-alcohol-market-segments-revenue-cagr-2026-2033-x75gf/" target="_blank">Europe Detergent Alcohol Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-advanced-energy-ixx4f/" target="_blank">Middle East and Africa Advanced Energy Storage For Telecommunication Rectifiers And Inverters Market Cost Structure</a></p>

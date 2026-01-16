@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sour-gas-tubing-industry-40-adoption-analysis-qexbf/" target="_blank">Sour Gas Tubing Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mental-health-intellectual-disability-facilities-market-lto6f/" target="_blank">Mental Health And Intellectual Disability Facilities Market Technology Adoption Landscape</a></p>

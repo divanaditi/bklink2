@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/detergent-professional-industry-40-market-adoption-ox49e/" target="_blank">Detergent Professional Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-filters-industry-40-adoption-analysis-lexiqh-network-tiore/" target="_blank">Nylon Filters Industry 4.0 Adoption Analysis</a></p>

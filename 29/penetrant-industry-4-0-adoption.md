@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/penetrant-industry-40-adoption-verdant-ember-holdings-njtef/" target="_blank">Penetrant Industry 4.0 Adoption</a></p>

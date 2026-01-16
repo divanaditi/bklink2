@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultraviolet-absorber-uv-770-industry-40-adoption-trends-qz8ue/" target="_blank">Ultraviolet Absorber Uv 770 Industry 4.0 Adoption Trends</a></p>

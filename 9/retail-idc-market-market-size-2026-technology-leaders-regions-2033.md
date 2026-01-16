@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-idc-market-size-2026-technology-fbhxf/" target="_blank">Retail IDC Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

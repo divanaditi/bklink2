@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-accessory-cord-market-strategic-rivalry-gqcoe/" target="_blank">Singapore Accessory Cord Market Strategic Rivalry Mapping</a></p>

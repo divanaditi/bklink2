@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noise-absorbing-air-intake-duct-industry-40-3qxif/" target="_blank">Noise Absorbing Air Intake Duct Industry 4.0 Adoption Status</a></p>

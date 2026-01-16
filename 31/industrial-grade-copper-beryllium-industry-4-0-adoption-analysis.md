@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-copper-beryllium-industry-40-adoption-bdlae/" target="_blank">Industrial Grade Copper Beryllium Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vehicle-parking-meter-market-opportunity-hnpbf/" target="_blank">Middle East and Africa Vehicle Parking Meter Market Opportunity and Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-commercial-fan-blower-industry-40-adoption-qhedf/" target="_blank">Industrial And Commercial Fan And Blower Industry 4.0 Adoption Snapshot</a></p>

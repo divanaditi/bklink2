@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-chemically-defined-cell-culture-media-vaccine-5qz9e/" target="_blank">Europe Chemically Defined Cell Culture Media For Vaccine Market Green Technology Adoption</a></p>

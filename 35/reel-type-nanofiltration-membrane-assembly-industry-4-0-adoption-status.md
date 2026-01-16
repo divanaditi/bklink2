@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reel-type-nanofiltration-membrane-assembly-industry-wlo7f/" target="_blank">Reel Type Nanofiltration Membrane Assembly Industry 4.0 Adoption Status</a></p>

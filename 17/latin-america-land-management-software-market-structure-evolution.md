@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-land-management-software-market-structure-evolution-mluje/" target="_blank">Latin America Land Management Software Market Structure Evolution</a></p>

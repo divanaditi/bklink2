@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smoke-filter-industry-40-adoption-research-vaultdata-strive-hub-dfhhf/" target="_blank">Smoke Filter Industry 4.0 Adoption</a></p>

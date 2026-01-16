@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brandy-professional-industry-40-adoption-analysis-macromicro-view-3lilf/" target="_blank">Brandy Professional Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-footwears-market-challenges-axusq-synix-group-qfd6f/" target="_blank">Singapore Industrial Footwears Market Challenges</a></p>

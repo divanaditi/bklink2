@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-preservative-industry-40-market-tv1pe/" target="_blank">Fruit Preservative Industry 4.0 Market Adoption</a></p>

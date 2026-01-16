@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pesticide-formulation-industry-40-adoption-landscape-jangf/" target="_blank">Pesticide Formulation Industry 4.0 Adoption Landscape</a></p>

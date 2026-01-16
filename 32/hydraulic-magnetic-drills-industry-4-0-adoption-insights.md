@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-magnetic-drills-industry-40-adoption-insights-an8hf/" target="_blank">Hydraulic Magnetic Drills Industry 4.0 Adoption Insights</a></p>

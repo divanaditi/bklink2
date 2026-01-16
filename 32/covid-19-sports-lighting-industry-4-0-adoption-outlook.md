@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-sports-lighting-industry-40-adoption-ezxff/" target="_blank">Covid-19 Sports Lighting Industry 4.0 Adoption Outlook</a></p>

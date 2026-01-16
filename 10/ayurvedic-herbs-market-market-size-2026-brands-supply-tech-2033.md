@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ayurvedic-herbs-market-size-2026-brands-supply-ya3xf/" target="_blank">Ayurvedic Herbs Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

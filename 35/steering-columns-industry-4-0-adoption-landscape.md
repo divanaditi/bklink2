@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steering-columns-industry-40-adoption-landscape-peak-brand-growth-mzr5e/" target="_blank">Steering Columns Industry 4.0 Adoption Landscape</a></p>

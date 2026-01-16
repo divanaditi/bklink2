@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-machinery-manufacturing-market-segments-demand-svime/" target="_blank">Europe Machinery Manufacturing Market Market Segments, Demand & CAGR 2026-2033</a></p>

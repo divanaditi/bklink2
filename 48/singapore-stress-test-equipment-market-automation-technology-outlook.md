@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-stress-test-equipment-market-automation-wz4pf/" target="_blank">Singapore Stress Test Equipment Market Automation Technology Outlook</a></p>

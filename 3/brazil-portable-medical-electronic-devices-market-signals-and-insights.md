@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-portable-medical-electronic-devices-market-signals-axxtf/" target="_blank">Brazil Portable Medical Electronic Devices Market Signals and Insights</a></p>

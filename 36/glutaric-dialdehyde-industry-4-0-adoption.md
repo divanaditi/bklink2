@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glutaric-dialdehyde-industry-40-adoption-wadle/" target="_blank">Glutaric Dialdehyde Industry 4.0 Adoption</a></p>

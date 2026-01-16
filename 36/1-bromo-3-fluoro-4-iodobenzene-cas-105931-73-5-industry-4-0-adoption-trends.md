@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-bromo-3-fluoro-4-iodobenzene-cas-105931-73-5-industry-kbjqf/" target="_blank">1-bromo-3-fluoro-4-iodobenzene Cas 105931-73-5 Industry 4.0 Adoption Trends</a></p>

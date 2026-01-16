@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trailer-coupling-hitch-industry-40-adoption-outlook-zq0uf/" target="_blank">Trailer Coupling Hitch Industry 4.0 Adoption Outlook</a></p>

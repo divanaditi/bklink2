@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-construction-materials-services-industry-q9enf/" target="_blank">Green Construction Materials And Services Industry 4.0 Adoption Analysis</a></p>

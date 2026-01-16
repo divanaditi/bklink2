@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-trusted-platform-module-tpm-market-y96ef/" target="_blank">Saudi Arabia Trusted Platform Module (TPM) Market Investment Summary</a></p>

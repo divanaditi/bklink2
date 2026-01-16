@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reference-ic-industry-40-adoption-outlook-research-vaultdata-strive-jofee/" target="_blank">Reference Ic Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-hot-mirrors-market-porters-five-forces-voltview-analytics-nyzaf/" target="_blank">Spain Hot Mirrors Market Porter’s Five Forces</a></p>

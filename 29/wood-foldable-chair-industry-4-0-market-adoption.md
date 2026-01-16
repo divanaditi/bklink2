@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-foldable-chair-industry-40-market-adoption-bright-sky-market-fthhf/" target="_blank">Wood Foldable Chair Industry 4.0 Market Adoption</a></p>

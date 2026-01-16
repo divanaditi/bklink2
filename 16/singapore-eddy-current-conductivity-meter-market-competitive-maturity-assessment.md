@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-eddy-current-conductivity-meter-market-tls3f/" target="_blank">Singapore Eddy Current Conductivity Meter Market Competitive Maturity Assessment</a></p>

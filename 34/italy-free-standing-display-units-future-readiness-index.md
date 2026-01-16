@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-free-standing-display-units-future-unuue/" target="_blank">Italy Free Standing Display Units Future Readiness Index</a></p>

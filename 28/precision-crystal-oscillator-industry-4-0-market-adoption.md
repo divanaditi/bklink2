@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-crystal-oscillator-industry-40-market-adoption-wfutf/" target="_blank">Precision Crystal Oscillator Industry 4.0 Market Adoption</a></p>

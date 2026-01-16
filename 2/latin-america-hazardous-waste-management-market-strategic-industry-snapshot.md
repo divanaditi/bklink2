@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hazardous-waste-management-market-strategic-8vaif/" target="_blank">Latin America Hazardous Waste Management Market Strategic Industry Snapshot</a></p>

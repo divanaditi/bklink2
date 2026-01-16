@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-polyurethane-polysulfide-other-construction-6mcmf/" target="_blank">Silicone, Polyurethane, Polysulfide And Other Construction Sealants Industry 4.0 Market Adoption</a></p>

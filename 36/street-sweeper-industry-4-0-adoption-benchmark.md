@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/street-sweeper-industry-40-adoption-benchmark-digitaldynamoshq-mxjxf/" target="_blank">Street Sweeper Industry 4.0 Adoption Benchmark</a></p>

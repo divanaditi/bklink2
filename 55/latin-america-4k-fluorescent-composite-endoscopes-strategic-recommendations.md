@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-4k-fluorescent-composite-endoscopes-strategic-tqauf/" target="_blank">Latin America 4k Fluorescent Composite Endoscopes Strategic Recommendations</a></p>

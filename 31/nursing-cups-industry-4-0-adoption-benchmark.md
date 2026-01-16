@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nursing-cups-industry-40-adoption-benchmark-ipwte/" target="_blank">Nursing Cups Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-photoresist-market-size-2026-assessment-guowf/" target="_blank">North America Photoresist Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

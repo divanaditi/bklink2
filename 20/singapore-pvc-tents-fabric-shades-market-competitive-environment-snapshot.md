@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pvc-tents-fabric-shades-market-competitive-environment-cckkf/" target="_blank">Singapore PVC Tents & Fabric Shades Market Competitive Environment Snapshot</a></p>

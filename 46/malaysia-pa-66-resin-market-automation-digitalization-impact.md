@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-pa-66-resin-market-automation-digitalization-rl9ue/" target="_blank">Malaysia PA 66 Resin Market Automation Digitalization Impact</a></p>

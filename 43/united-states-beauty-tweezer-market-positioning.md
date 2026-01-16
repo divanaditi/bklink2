@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-beauty-tweezer-market-positioning-zwtpf/" target="_blank">United States Beauty Tweezer Market Positioning</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-desktop-label-printers-market-industry-d4zaf/" target="_blank">Canada Desktop Label Printers Market Industry Outlook</a></p>

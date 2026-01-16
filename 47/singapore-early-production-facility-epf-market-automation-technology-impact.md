@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-early-production-facility-epf-ls0je/" target="_blank">Singapore Early Production Facility (EPF) Market Automation Technology Impact</a></p>

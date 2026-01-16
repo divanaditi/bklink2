@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-trident-specimen-radiography-system-strategic-ppglc/" target="_blank">Singapore Trident Specimen Radiography System Strategic Imperatives</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-food-desiccant-market-climate-accountability-7an0e/" target="_blank">Germany Food Desiccant Market Climate Accountability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-imager-market-innovation-growth-metriclair-morif/" target="_blank">Automatic Imager Market Innovation Growth</a></p>

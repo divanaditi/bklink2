@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-barcode-printer-market-strategic-fpv4f/" target="_blank">Latin America Portable Barcode Printer Market Strategic Market Overview</a></p>

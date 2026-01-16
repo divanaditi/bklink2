@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-satellite-transponder-market-performance-ffg1f/" target="_blank">Latin America Satellite Transponder Market Performance Perspective</a></p>

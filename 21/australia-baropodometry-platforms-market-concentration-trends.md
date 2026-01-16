@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-baropodometry-platforms-market-concentration-yxj2e/" target="_blank">Australia Baropodometry Platforms Market Concentration Trends</a></p>

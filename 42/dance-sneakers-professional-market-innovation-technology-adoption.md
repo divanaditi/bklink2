@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dance-sneakers-professional-market-innovation-technology-23ucf/" target="_blank">Dance Sneakers Professional Market Innovation Technology Adoption</a></p>

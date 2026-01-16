@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-billing-provisioning-software-market-5osnf/" target="_blank">Brazil Billing and Provisioning Software Market Opportunity Signals</a></p>

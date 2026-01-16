@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-triple-open-refrigerator-market-environmental-lylrf/" target="_blank">Spain Triple-open Refrigerator Market Environmental Constraints Analysis</a></p>

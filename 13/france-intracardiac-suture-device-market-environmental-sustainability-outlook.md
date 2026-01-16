@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-intracardiac-suture-device-market-environmental-6oxme/" target="_blank">France Intracardiac Suture Device Market Environmental Sustainability Outlook</a></p>

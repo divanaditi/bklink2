@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temperature-sensitive-patch-industry-40-adoption-status-datanestle-bms8f/" target="_blank">Temperature Sensitive Patch Industry 4.0 Adoption Status</a></p>

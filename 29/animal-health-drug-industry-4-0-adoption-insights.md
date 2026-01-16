@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-health-drug-industry-40-adoption-insights-solar-ember-nexus-izphf/" target="_blank">Animal Health Drug Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pasteurizers-market-competitive-o5wyf/" target="_blank">Latin America Pasteurizers Market Competitive Environment Snapshot</a></p>

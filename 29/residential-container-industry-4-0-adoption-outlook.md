@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-container-industry-40-adoption-outlook-mo7yf/" target="_blank">Residential Container Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-direct-consumer-dtc-dna-test-kits-market-demand-mmv7f/" target="_blank">Europe Direct To Consumer Dtc Dna Test Kits Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

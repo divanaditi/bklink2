@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moisturizing-lip-gloss-industry-40-33eyf/" target="_blank">Moisturizing Lip Gloss Industry 4.0 Adoption Benchmark</a></p>

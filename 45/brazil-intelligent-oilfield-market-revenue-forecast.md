@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-intelligent-oilfield-market-revenue-forecast-k4hef/" target="_blank">Brazil Intelligent Oilfield Market Revenue Forecast</a></p>

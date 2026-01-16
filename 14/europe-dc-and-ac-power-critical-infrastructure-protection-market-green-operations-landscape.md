@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dc-ac-power-critical-infrastructure-protection-622ge/" target="_blank">Europe Dc And Ac Power Critical Infrastructure Protection Market Green Operations Landscape</a></p>

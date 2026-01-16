@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-tattoo-market-growth-drivers-summary-9xvif/" target="_blank">Saudi Arabia Tattoo Market Growth Drivers Summary</a></p>

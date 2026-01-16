@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/printable-self-laminating-label-market-innovation-industry-j1rxf/" target="_blank">Printable Self-laminating Label Market Innovation Industry Fundamentals</a></p>

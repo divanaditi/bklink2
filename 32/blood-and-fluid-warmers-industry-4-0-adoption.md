@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-fluid-warmers-industry-40-adoption-quantmind-insights-h9n1f/" target="_blank">Blood And Fluid Warmers Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-slurry-pumps-industry-40-adoption-ho37f/" target="_blank">Horizontal Slurry Pumps Industry 4.0 Adoption Snapshot</a></p>

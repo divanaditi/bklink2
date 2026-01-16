@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-large-diameter-steel-pipe-piles-market-sustainability-nau7e/" target="_blank">France Large Diameter Steel Pipe Piles Market Sustainability Risk Exposure</a></p>

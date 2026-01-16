@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barium-molybdate-cas-7787-37-3-industry-40-adoption-benchmark-cx5wf/" target="_blank">Barium Molybdate Cas 7787-37-3 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-pneumatic-actuators-industry-40-adoption-trends-c8nae/" target="_blank">Heavy Duty Pneumatic Actuators Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-augmented-reality-hardware-software-3kvye/" target="_blank">Latin America Augmented Reality Hardware and Software Market Competitive Intensity Evaluation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-animation-software-industry-40-adoption-weghf/" target="_blank">Facial Animation Software Industry 4.0 Adoption Trends</a></p>

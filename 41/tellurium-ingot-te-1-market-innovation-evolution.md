@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tellurium-ingot-te-1-market-innovation-evolution-trendora-analytics-txdtf/" target="_blank">Tellurium Ingot (te-1) Market Innovation Evolution</a></p>

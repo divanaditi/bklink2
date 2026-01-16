@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-textiles-market-strategic-wj3tf/" target="_blank">Brazil Industrial Textiles Market Strategic Market Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ingestible-pressure-sensor-market-environmental-vjadf/" target="_blank">Japan Ingestible Pressure Sensor Market Environmental Footprint Analysis</a></p>

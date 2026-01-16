@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-supercomputing-public-rnanf/" target="_blank">Latin America Supercomputing Public Cloud Computing Service Industry Demand Analysis</a></p>

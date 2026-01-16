@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-indoor-ip-cameras-market-esg-strategy-wrqxe/" target="_blank">France Indoor Ip Cameras Market ESG Strategy Landscape</a></p>

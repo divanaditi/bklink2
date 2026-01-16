@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molded-optics-industry-40-adoption-marketwise-rsesearch-analytics-9fjlf/" target="_blank">Molded Optics Industry 4.0 Adoption</a></p>

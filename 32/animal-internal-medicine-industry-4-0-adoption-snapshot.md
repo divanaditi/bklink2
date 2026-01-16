@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-internal-medicine-industry-40-adoption-2ghlf/" target="_blank">Animal Internal Medicine Industry 4.0 Adoption Snapshot</a></p>

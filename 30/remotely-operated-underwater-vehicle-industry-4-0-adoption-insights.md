@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remotely-operated-underwater-vehicle-industry-yjqhf/" target="_blank">Remotely Operated Underwater Vehicle Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/makeup-egg-industry-40-adoption-snapshot-dynamic-insight-network-sox4f/" target="_blank">Makeup Egg Industry 4.0 Adoption Snapshot</a></p>

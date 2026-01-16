@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-soybean-hull-market-funding-trends-innoveiw-research-mdzmf/" target="_blank">Europe Korea Soybean Hull Market Funding Trends</a></p>

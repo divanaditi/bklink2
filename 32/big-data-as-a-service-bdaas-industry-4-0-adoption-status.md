@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/big-data-service-bdaas-industry-40-adoption-status-x71gf/" target="_blank">Big Data As A Service (bdaas) Industry 4.0 Adoption Status</a></p>

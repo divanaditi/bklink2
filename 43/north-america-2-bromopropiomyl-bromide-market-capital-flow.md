@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-2-bromopropiomyl-bromide-market-tupdf/" target="_blank">North America 2-bromopropiomyl Bromide Market Capital Flow</a></p>

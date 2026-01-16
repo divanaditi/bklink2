@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-blot-processor-industry-40-adoption-benchmark-2uthf/" target="_blank">Automated Blot Processor Industry 4.0 Adoption Benchmark</a></p>

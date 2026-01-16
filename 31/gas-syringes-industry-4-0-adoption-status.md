@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-syringes-industry-40-adoption-status-decision-dynamic-wfbne/" target="_blank">Gas Syringes Industry 4.0 Adoption Status</a></p>

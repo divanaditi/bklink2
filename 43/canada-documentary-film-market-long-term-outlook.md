@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-documentary-film-market-long-term-outlook-p2dvf/" target="_blank">Canada Documentary Film Market Long-Term Outlook</a></p>

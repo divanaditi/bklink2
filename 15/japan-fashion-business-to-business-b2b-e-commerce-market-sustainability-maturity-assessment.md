@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-fashion-business-to-business-b2b-uuisf/" target="_blank">Japan Fashion Business-to-business (b2b) E-commerce Market Sustainability Maturity Assessment</a></p>

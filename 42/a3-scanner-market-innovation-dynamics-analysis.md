@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/a3-scanner-market-innovation-dynamics-analysis-optieru-holdings-dycof/" target="_blank">A3 Scanner Market Innovation Dynamics Analysis</a></p>

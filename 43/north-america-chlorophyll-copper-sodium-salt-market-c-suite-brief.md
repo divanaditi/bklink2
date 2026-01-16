@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-chlorophyll-copper-sodium-ajwgf/" target="_blank">North America Chlorophyll Copper Sodium Salt Market C-Suite Brief</a></p>

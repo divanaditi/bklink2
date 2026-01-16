@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-aircraft-auxiliary-vuxef/" target="_blank">Singapore Commercial Aircraft Auxiliary Power Unit (APU) Market Control Dynamics</a></p>

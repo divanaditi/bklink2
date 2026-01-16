@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acerola-tablet-industry-40-adoption-landscape-gxlff/" target="_blank">Acerola Tablet Industry 4.0 Adoption Landscape</a></p>

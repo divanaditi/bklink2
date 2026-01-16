@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-contactless-3d-hall-sensor-client-expectations-zh4pc/" target="_blank">Malaysia Contactless 3d Hall Sensor Client Expectations Shift</a></p>

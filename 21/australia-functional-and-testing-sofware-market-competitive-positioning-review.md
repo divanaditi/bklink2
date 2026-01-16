@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-functional-testing-sofware-market-competitive-tviue/" target="_blank">Australia Functional and Testing Sofware Market Competitive Positioning Review</a></p>

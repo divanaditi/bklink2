@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-steel-brush-industry-40-adoption-outlook-olc0e/" target="_blank">Industrial Steel Brush Industry 4.0 Adoption Outlook</a></p>

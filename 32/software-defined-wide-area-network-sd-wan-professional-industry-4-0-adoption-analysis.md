@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-defined-wide-area-network-sd-wan-professional-sxa1f/" target="_blank">Software-defined Wide Area Network (sd-wan) Professional Industry 4.0 Adoption Analysis</a></p>

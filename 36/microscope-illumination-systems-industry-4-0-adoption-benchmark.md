@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microscope-illumination-systems-industry-40-adoption-uxpdf/" target="_blank">Microscope Illumination Systems Industry 4.0 Adoption Benchmark</a></p>

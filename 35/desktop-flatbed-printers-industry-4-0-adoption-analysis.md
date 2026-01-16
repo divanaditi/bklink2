@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-flatbed-printers-industry-40-adoption-pay1e/" target="_blank">Desktop Flatbed Printers Industry 4.0 Adoption Analysis</a></p>

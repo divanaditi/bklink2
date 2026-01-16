@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-gas-expansion-thermometer-market-2k0xf/" target="_blank">North America Gas Expansion Thermometer Market Decarbonization Pathways</a></p>

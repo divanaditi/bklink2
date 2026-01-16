@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-e-scooters-industry-40-market-adoption-lexexy-zentex-group-j9xve/" target="_blank">Battery For E-scooters Industry 4.0 Market Adoption</a></p>

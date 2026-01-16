@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-automotive-battery-market-opportunity-risks-w7t4f/" target="_blank">Brazil Automotive battery Market Opportunity and Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vonoprazan-fumarate-api-market-size-2026-brands-supply-tech-uv57f/" target="_blank">Vonoprazan Fumarate API Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

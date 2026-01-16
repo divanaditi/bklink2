@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apac-specialty-food-ingredient-market-size-2026-brands-t4zte/" target="_blank">APAC Specialty Food Ingredient Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

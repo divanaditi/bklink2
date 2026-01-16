@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-animal-plethysmography-market-industry-competition-xzufe/" target="_blank">Latin America Animal Plethysmography Market Industry Competition Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precious-metal-smelting-recycling-industry-40-market-knysf/" target="_blank">Precious Metal Smelting And Recycling Industry 4.0 Market Adoption</a></p>

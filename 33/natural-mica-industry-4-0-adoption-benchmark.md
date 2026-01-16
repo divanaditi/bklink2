@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-mica-industry-40-adoption-benchmark-4zauf/" target="_blank">Natural Mica Industry 4.0 Adoption Benchmark</a></p>

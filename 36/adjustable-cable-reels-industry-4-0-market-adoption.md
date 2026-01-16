@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adjustable-cable-reels-industry-40-market-adoption-vov4e/" target="_blank">Adjustable Cable Reels Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-snow-blower-industry-40-adoption-pvpmf/" target="_blank">Household Snow Blower Industry 4.0 Adoption</a></p>

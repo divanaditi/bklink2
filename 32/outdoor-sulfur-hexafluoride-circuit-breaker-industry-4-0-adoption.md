@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-sulfur-hexafluoride-circuit-breaker-industry-40-rcwxf/" target="_blank">Outdoor Sulfur Hexafluoride Circuit Breaker Industry 4.0 Adoption</a></p>

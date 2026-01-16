@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-furniture-furnishing-industry-40-adoption-yicke/" target="_blank">Hotel Furniture And Furnishing Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-operating-systems-os-haptic-interface-industry-d3def/" target="_blank">Mobile Operating Systems (os) Haptic Interface Industry 4.0 Adoption Trends</a></p>

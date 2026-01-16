@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-plastic-polymer-self-lubricating-bearings-industry-sadpc/" target="_blank">Metal-plastic Polymer Self-lubricating Bearings Industry 4.0 Adoption Benchmark</a></p>

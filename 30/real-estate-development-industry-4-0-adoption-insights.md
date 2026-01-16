@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-estate-development-industry-40-adoption-insights-optiiqn-group-ub1mf/" target="_blank">Real Estate Development Industry 4.0 Adoption Insights</a></p>

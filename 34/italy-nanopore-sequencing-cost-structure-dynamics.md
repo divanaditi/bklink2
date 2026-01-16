@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-nanopore-sequencing-cost-structure-dynamics-lexexq-solutions-2nrpe/" target="_blank">Italy Nanopore Sequencing Cost Structure Dynamics</a></p>

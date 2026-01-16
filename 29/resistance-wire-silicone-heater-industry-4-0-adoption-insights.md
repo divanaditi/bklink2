@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resistance-wire-silicone-heater-industry-40-adoption-wqlof/" target="_blank">Resistance Wire Silicone Heater Industry 4.0 Adoption Insights</a></p>

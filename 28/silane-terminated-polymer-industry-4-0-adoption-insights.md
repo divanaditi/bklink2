@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silane-terminated-polymer-industry-40-adoption-insights-ckq1f/" target="_blank">Silane Terminated Polymer Industry 4.0 Adoption Insights</a></p>

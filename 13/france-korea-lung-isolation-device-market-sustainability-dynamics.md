@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-lung-isolation-device-market-sustainability-plewe/" target="_blank">France Korea Lung Isolation Device Market Sustainability Dynamics</a></p>

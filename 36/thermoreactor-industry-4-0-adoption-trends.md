@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermoreactor-industry-40-adoption-trends-lead-qualification-7p1hf/" target="_blank">Thermoreactor Industry 4.0 Adoption Trends</a></p>

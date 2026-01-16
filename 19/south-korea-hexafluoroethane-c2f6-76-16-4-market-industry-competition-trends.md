@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hexafluoroethane-c2f6-76-16-4-market-industry-o7uff/" target="_blank">South Korea Hexafluoroethane (C2F6: 76-16-4) Market Industry Competition Trends</a></p>

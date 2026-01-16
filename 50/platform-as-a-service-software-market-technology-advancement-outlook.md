@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platform-service-software-market-technology-advancement-pedre/" target="_blank">Platform As A Service Software Market Technology Advancement Outlook</a></p>

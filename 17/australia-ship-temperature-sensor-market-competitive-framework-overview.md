@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ship-temperature-sensor-market-competitive-8kikf/" target="_blank">Australia Ship Temperature Sensor Market Competitive Framework Overview</a></p>

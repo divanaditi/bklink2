@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fttx-blown-fibre-cable-industry-40-adoption-fydke/" target="_blank">Fttx Blown Fibre Cable Industry 4.0 Adoption Analysis</a></p>

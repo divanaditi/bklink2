@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invasive-blood-pressure-cable-industry-40-adoption-q18me/" target="_blank">Invasive Blood Pressure Cable Industry 4.0 Adoption Snapshot</a></p>

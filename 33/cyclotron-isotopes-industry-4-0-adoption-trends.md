@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclotron-isotopes-industry-40-adoption-trends-co0jc/" target="_blank">Cyclotron Isotopes Industry 4.0 Adoption Trends</a></p>

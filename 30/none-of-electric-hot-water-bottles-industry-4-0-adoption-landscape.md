@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/none-electric-hot-water-bottles-industry-40-adoption-7atte/" target="_blank">None Of Electric Hot Water Bottles Industry 4.0 Adoption Landscape</a></p>

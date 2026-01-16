@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/legal-research-software-market-size-2026-technology-ryoff/" target="_blank">Legal Research Software Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

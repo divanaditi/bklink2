@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tube-swaging-service-industry-40-adoption-landscape-lmxqf/" target="_blank">Tube Swaging Service Industry 4.0 Adoption Landscape</a></p>

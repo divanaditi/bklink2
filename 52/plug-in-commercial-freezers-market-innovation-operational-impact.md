@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plug-in-commercial-freezers-market-innovation-qmfwe/" target="_blank">Plug-in Commercial Freezers Market Innovation Operational Impact</a></p>

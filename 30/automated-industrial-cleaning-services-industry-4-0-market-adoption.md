@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-industrial-cleaning-services-industry-8dhaf/" target="_blank">Automated Industrial Cleaning Services Industry 4.0 Market Adoption</a></p>

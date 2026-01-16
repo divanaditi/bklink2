@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-vacation-rentals-market-environmental-haprf/" target="_blank">Asia Pacific Vacation Rentals Market Environmental Risk Outlook</a></p>

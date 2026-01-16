@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-manual-locking-retractors-industry-zsjyf/" target="_blank">Korea Manual Locking Retractors Industry 4.0 Adoption Insights</a></p>

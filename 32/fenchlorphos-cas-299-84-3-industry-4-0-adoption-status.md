@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fenchlorphos-cas-299-84-3-industry-40-adoption-s0rnf/" target="_blank">Fenchlorphos Cas 299-84-3 Industry 4.0 Adoption Status</a></p>

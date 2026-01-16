@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-hydroxyethylethoxypiperazine-industry-40-adoption-e9jqf/" target="_blank">1-hydroxyethylethoxypiperazine Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-renewable-energy-systems-market-size-2026-gtggf/" target="_blank">Mining Renewable Energy Systems Market Market Size 2026 | Tech, Risk & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lactic-acid-poly-pla-market-industry-competitive-hk5wf/" target="_blank">Brazil Lactic Acid and Poly Lactic Acid (PLA) Market Industry Competitive Configuration</a></p>

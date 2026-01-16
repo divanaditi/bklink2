@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/viral-packaging-services-industry-40-adoption-insights-tpxyf/" target="_blank">Viral Packaging Services Industry 4.0 Adoption Insights</a></p>

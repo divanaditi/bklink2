@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-packaging-liners-industry-40-adoption-sirwe/" target="_blank">Fruit Packaging Liners Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-covers-industry-40-adoption-status-statix-solutions-a4vof/" target="_blank">Spray Covers Industry 4.0 Adoption Status</a></p>

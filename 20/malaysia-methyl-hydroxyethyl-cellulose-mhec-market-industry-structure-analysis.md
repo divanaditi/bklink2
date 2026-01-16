@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-methyl-hydroxyethyl-cellulose-mhec-7mi6f/" target="_blank">Malaysia Methyl Hydroxyethyl Cellulose (MHEC) Market Industry Structure Analysis</a></p>

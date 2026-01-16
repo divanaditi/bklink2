@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-lead-ecg-equipment-market-competitive-eaqce/" target="_blank">Latin America Single Lead ECG Equipment Market Competitive Framework Overview</a></p>

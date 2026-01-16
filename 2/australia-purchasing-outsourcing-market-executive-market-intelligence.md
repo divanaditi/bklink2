@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-purchasing-outsourcing-market-executive-intelligence-vz2hf/" target="_blank">Australia Purchasing Outsourcing Market Executive Market Intelligence</a></p>

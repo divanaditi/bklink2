@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemicals-metering-pump-industry-40-adoption-benchmark-21oqe/" target="_blank">Chemicals Metering Pump Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-zero-ohm-resistance-professional-market-sustainability-v97lf/" target="_blank">Brazil Zero Ohm Resistance Professional Market Sustainability Compliance Outlook</a></p>

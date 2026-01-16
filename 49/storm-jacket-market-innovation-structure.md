@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/storm-jacket-market-innovation-structure-market-disruptors-watch-erzvf/" target="_blank">Storm Jacket Market Innovation Structure</a></p>

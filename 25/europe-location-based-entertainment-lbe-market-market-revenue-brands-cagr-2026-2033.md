@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-location-based-entertainment-lbe-market-rvdvf/" target="_blank">Europe Location Based Entertainment (LBE) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

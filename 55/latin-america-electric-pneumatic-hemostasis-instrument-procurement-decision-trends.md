@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-pneumatic-hemostasis-instrument-iahnf/" target="_blank">Latin America Electric Pneumatic Hemostasis Instrument Procurement Decision Trends</a></p>

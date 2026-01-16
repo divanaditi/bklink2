@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-offshore-vessel-market-sustainability-drvmf/" target="_blank">Malaysia Offshore Vessel Market Sustainability Dynamics</a></p>

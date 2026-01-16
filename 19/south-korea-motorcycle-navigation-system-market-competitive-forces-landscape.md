@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-motorcycle-navigation-system-market-r7zpf/" target="_blank">South Korea Motorcycle Navigation System Market Competitive Forces Landscape</a></p>

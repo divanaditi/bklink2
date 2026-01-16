@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-plastic-conduit-industry-40-adoption-r9qof/" target="_blank">Flexible Plastic Conduit Industry 4.0 Adoption Outlook</a></p>

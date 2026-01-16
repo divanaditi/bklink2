@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-polyurethane-boat-varnishes-market-environmental-n0j3f/" target="_blank">Canada Polyurethane Boat Varnishes Market Environmental Cost Dynamics</a></p>

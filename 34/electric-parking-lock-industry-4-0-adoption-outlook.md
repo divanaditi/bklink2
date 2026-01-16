@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-parking-lock-industry-40-adoption-outlook-ebcze/" target="_blank">Electric Parking Lock Industry 4.0 Adoption Outlook</a></p>

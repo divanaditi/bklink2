@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-lithographic-mask-market-environmental-pressure-kh47e/" target="_blank">France Lithographic Mask Market Environmental Pressure Analysis</a></p>

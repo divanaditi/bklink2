@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-molecular-sieves-industry-40-adoption-r6xce/" target="_blank">Synthetic Molecular Sieves Industry 4.0 Adoption Insights</a></p>

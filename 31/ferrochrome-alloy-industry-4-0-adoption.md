@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrochrome-alloy-industry-40-adoption-lexeru-synal-analytics-dhvhe/" target="_blank">Ferrochrome Alloy Industry 4.0 Adoption</a></p>

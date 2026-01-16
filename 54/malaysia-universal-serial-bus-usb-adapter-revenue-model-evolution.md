@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-universal-serial-bus-usb-adapter-scarc/" target="_blank">Malaysia Universal Serial Bus (usb) Adapter Revenue Model Evolution</a></p>

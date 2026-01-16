@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-temperature-mechanical-seal-market-n17qf/" target="_blank">Brazil High Temperature Mechanical Seal Market Strategic Competition Review</a></p>

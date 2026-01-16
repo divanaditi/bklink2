@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sheep-wool-industry-40-adoption-analysis-optiynh-global-mzc2f/" target="_blank">Sheep Wool Industry 4.0 Adoption Analysis</a></p>

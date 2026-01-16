@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/regenerative-drive-converters-industry-40-adoption-axale-partners-chabf/" target="_blank">Regenerative Drive Converters Industry 4.0 Adoption</a></p>

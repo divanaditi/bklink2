@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-heat-shrinkable-tubing-market-industry-wxh3f/" target="_blank">South Korea Heat-Shrinkable Tubing Market Industry Competitive Landscape</a></p>

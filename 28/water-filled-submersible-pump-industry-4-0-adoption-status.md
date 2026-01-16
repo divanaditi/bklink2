@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-filled-submersible-pump-industry-40-adoption-5f32f/" target="_blank">Water-filled Submersible Pump Industry 4.0 Adoption Status</a></p>

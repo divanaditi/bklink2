@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/redox-meter-industry-40-adoption-landscape-deepdive-market-analysis-4gnlf/" target="_blank">Redox Meter Industry 4.0 Adoption Landscape</a></p>

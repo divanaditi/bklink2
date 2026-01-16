@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-1-2-3-hydroxyadamant-1-ylaminoacetylpyrrolidine-2s-carbonitrile-7hy5f/" target="_blank">Singapore 1-[2-(3-Hydroxyadamant-1-ylamino)acetyl]pyrrolidine-2(S)-carbonitrile Market Strategic Market Snapshot</a></p>

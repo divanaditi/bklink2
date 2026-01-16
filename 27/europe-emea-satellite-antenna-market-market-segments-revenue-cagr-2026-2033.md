@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-emea-satellite-antenna-market-segments-revenue-hhiqe/" target="_blank">Europe EMEA Satellite Antenna Market Market Segments, Revenue & CAGR 2026-2033</a></p>

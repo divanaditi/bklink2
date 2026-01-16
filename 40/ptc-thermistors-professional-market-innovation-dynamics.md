@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ptc-thermistors-professional-market-innovation-dynamics-h2qhe/" target="_blank">Ptc Thermistors Professional Market Innovation Dynamics</a></p>

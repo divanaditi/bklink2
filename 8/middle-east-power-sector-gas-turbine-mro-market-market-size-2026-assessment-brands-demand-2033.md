@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-power-sector-gas-turbine-mro-market-size-jejrf/" target="_blank">Middle East Power Sector Gas Turbine MRO Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

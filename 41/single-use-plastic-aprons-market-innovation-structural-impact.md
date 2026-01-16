@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-use-plastic-aprons-market-innovation-1z9jf/" target="_blank">Single-use Plastic Aprons Market Innovation Structural Impact</a></p>

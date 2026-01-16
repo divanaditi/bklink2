@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reagent-grade-bensultap-industry-40-adoption-landscape-jdo2f/" target="_blank">Reagent Grade Bensultap Industry 4.0 Adoption Landscape</a></p>

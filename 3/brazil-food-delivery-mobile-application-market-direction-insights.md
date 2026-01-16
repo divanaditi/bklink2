@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-food-delivery-mobile-application-market-direction-endef/" target="_blank">Brazil Food Delivery Mobile Application Market Direction Insights</a></p>

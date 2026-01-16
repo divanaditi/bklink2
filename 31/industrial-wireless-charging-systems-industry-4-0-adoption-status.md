@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-wireless-charging-systems-industry-40-adoption-fvbae/" target="_blank">Industrial Wireless Charging Systems Industry 4.0 Adoption Status</a></p>

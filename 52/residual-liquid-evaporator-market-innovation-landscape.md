@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residual-liquid-evaporator-market-innovation-81a5e/" target="_blank">Residual Liquid Evaporator Market Innovation Landscape</a></p>

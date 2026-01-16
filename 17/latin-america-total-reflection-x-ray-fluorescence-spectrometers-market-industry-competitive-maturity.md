@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-total-reflection-x-ray-fluorescence-nyp0e/" target="_blank">Latin America Total Reflection X-Ray Fluorescence Spectrometers Market Industry Competitive Maturity</a></p>

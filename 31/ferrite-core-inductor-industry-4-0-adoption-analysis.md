@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrite-core-inductor-industry-40-adoption-analysis-hbozf/" target="_blank">Ferrite Core Inductor Industry 4.0 Adoption Analysis</a></p>

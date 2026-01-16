@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-touch-display-integration-tddi-panel-xkdof/" target="_blank">Middle East and Africa Touch and Display Integration (TDDI) Panel Market Dynamics Overview</a></p>

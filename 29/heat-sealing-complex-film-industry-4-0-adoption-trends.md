@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-sealing-complex-film-industry-40-adoption-trends-7gihf/" target="_blank">Heat Sealing Complex Film Industry 4.0 Adoption Trends</a></p>

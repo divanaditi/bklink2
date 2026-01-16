@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-outdoor-power-equipment-market-t8oef/" target="_blank">South Korea Outdoor Power Equipment Market Competitive Environment Snapshot</a></p>

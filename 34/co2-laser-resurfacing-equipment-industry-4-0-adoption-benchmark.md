@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/co2-laser-resurfacing-equipment-industry-40-adoption-a3jse/" target="_blank">Co2 Laser Resurfacing Equipment Industry 4.0 Adoption Benchmark</a></p>

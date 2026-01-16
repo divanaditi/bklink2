@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/total-ankle-replacement-systems-industry-40-adoption-outlook-plwsf/" target="_blank">Total Ankle Replacement Systems Industry 4.0 Adoption Outlook</a></p>

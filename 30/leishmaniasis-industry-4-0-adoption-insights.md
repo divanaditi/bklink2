@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leishmaniasis-industry-40-adoption-insights-quantusj-global-tvbqf/" target="_blank">Leishmaniasis Industry 4.0 Adoption Insights</a></p>

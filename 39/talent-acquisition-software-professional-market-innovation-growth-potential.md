@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/talent-acquisition-software-professional-market-innovation-unive/" target="_blank">Talent Acquisition Software Professional Market Innovation Growth Potential</a></p>

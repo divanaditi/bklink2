@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/playcation-travel-industry-40-adoption-status-kkbtf/" target="_blank">Playcation Travel Industry 4.0 Adoption Status</a></p>

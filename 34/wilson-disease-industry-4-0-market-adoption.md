@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wilson-disease-industry-40-market-adoption-silver-oak-nexus-kaqif/" target="_blank">Wilson Disease Industry 4.0 Market Adoption</a></p>

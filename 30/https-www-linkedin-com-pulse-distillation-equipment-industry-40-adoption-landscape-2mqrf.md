@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distillation-equipment-industry-40-adoption-landscape-2mqrf/" target="_blank">https://www.linkedin.com/pulse/distillation-equipment-industry-40-adoption-landscape-2mqrf/</a></p>

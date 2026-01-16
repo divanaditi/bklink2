@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fixed-route-autonomous-vehicle-market-vgaqf/" target="_blank">Singapore Fixed-route Autonomous Vehicle Market Power Analysis</a></p>

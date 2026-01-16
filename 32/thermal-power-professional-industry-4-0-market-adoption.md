@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-power-professional-industry-40-market-adoption-uqixf/" target="_blank">Thermal Power Professional Industry 4.0 Market Adoption</a></p>

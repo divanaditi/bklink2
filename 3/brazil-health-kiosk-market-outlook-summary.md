@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-health-kiosk-market-outlook-summary-lexexk-network-dctdf/" target="_blank">Brazil Health Kiosk Market Outlook Summary</a></p>

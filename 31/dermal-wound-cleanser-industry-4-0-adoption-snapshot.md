@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermal-wound-cleanser-industry-40-adoption-snapshot-qt5ve/" target="_blank">Dermal Wound Cleanser Industry 4.0 Adoption Snapshot</a></p>

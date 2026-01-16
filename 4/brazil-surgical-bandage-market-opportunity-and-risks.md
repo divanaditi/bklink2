@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-surgical-bandage-market-opportunity-vszgf/" target="_blank">Brazil Surgical Bandage Market Opportunity and Risks</a></p>

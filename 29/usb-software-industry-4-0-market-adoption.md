@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usb-software-industry-40-market-adoption-nexusy-analytics-eldtf/" target="_blank">Usb Software Industry 4.0 Market Adoption</a></p>

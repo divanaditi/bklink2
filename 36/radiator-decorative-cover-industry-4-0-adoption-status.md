@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiator-decorative-cover-industry-40-adoption-xdfef/" target="_blank">Radiator Decorative Cover Industry 4.0 Adoption Status</a></p>

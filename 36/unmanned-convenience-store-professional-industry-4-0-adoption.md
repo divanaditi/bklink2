@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unmanned-convenience-store-professional-industry-40-adoption-ornif/" target="_blank">Unmanned Convenience Store Professional Industry 4.0 Adoption</a></p>

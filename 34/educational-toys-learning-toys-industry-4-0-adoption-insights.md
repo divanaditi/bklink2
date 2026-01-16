@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/educational-toys-learning-industry-40-adoption-dbfoe/" target="_blank">Educational Toys & Learning Toys Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-indoor-rowing-machines-market-power-structure-we3sf/" target="_blank">Brazil Indoor Rowing Machines Market Power Structure</a></p>

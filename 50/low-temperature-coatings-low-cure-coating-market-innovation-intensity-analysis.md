@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-temperature-coatings-cure-coating-jaabe/" target="_blank">Low Temperature Coatings (low Cure Coating) Market Innovation Intensity Analysis</a></p>

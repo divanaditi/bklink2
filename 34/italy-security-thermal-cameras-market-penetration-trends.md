@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-security-thermal-cameras-market-penetration-xihoe/" target="_blank">Italy Security Thermal Cameras Market Penetration Trends</a></p>

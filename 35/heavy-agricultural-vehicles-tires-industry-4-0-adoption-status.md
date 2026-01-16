@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-agricultural-vehicles-tires-industry-43xue/" target="_blank">Heavy Agricultural Vehicles Tires Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-thin-film-encapsulation-tfe-market-xb3pf/" target="_blank">Saudi Arabia Thin Film Encapsulation TFE Market Overview and Implications</a></p>

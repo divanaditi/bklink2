@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/columnar-crystalline-silicon-industry-40-adoption-wto1e/" target="_blank">Columnar Crystalline Silicon Industry 4.0 Adoption Insights</a></p>

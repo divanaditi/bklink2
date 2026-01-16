@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-clean-energy-system-sensor-strategic-1os1c/" target="_blank">Malaysia Clean Energy System Sensor Strategic Recommendations</a></p>

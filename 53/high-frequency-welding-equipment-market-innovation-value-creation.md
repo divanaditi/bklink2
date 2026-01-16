@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-welding-equipment-market-innovation-value-uuwae/" target="_blank">High-frequency Welding Equipment Market Innovation Value Creation</a></p>

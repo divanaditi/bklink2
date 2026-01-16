@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-banking-software-market-strategic-ejbuf/" target="_blank">Singapore Banking Software Market Strategic Rivalry Landscape</a></p>

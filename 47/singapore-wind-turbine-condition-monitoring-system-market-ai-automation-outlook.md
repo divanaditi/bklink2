@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-turbine-condition-monitoring-system-jrckf/" target="_blank">Singapore Wind Turbine Condition Monitoring System Market AI & Automation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-3-9h-carbazole-9-ylphenylboronic-acid-zeimf/" target="_blank">Singapore 3-(9H-carbazole-9-yl)phenylboronic acid Market Forces Overview</a></p>

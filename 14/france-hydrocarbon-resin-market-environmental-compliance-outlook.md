@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hydrocarbon-resin-market-environmental-1i5te/" target="_blank">France Hydrocarbon Resin Market Environmental Compliance Outlook</a></p>

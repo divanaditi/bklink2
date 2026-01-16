@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thick-film-smd-resistor-market-innovation-expansion-outlook-phyfe/" target="_blank">Thick-film Smd Resistor Market Innovation Expansion Outlook</a></p>

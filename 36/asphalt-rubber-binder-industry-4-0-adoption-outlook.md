@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asphalt-rubber-binder-industry-40-adoption-outlook-kqxaf/" target="_blank">Asphalt Rubber Binder Industry 4.0 Adoption Outlook</a></p>

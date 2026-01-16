@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antioxidant-barrier-coating-industry-40-3ijgf/" target="_blank">Antioxidant Barrier Coating Industry 4.0 Adoption</a></p>

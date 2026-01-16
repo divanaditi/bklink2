@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-egg-yolk-lecithin-market-automation-opportunities-kjsxf/" target="_blank">Japan Egg Yolk Lecithin Market Automation Market Opportunities</a></p>

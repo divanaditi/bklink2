@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/geotechnical-instrumentation-monitoring-industry-4szof/" target="_blank">Geotechnical Instrumentation And Monitoring Industry 4.0 Adoption Insights</a></p>

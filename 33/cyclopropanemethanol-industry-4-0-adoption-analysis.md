@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclopropanemethanol-industry-40-adoption-analysis-optiixq-partners-kt8df/" target="_blank">Cyclopropanemethanol Industry 4.0 Adoption Analysis</a></p>

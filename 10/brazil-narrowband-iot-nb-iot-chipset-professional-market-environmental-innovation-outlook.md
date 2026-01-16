@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-narrowband-iot-nb-iot-chipset-professional-g7uhf/" target="_blank">Brazil Narrowband Iot (nb-iot) Chipset Professional Market Environmental Innovation Outlook</a></p>

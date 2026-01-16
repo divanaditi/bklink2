@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-smart-manhole-cover-monitoring-system-industry-nlydf/" target="_blank">Iot Smart Manhole Cover Monitoring System Industry 4.0 Adoption Outlook</a></p>

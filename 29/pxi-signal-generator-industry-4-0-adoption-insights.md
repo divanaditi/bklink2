@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pxi-signal-generator-industry-40-adoption-insights-doiof/" target="_blank">Pxi Signal Generator Industry 4.0 Adoption Insights</a></p>

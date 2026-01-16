@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/catering-highloaders-industry-40-adoption-outlook-yddye/" target="_blank">Catering Highloaders Industry 4.0 Adoption Outlook</a></p>

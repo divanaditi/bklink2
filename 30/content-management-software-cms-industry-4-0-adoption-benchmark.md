@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/content-management-software-cms-industry-40-gt6hf/" target="_blank">Content Management Software (cms) Industry 4.0 Adoption Benchmark</a></p>

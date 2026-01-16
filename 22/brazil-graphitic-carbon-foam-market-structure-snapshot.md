@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-graphitic-carbon-foam-market-structure-xlosf/" target="_blank">Brazil Graphitic Carbon Foam Market Structure Snapshot</a></p>

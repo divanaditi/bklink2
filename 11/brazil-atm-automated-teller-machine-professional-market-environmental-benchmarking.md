@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-atm-automated-teller-machine-professional-4ajbf/" target="_blank">Brazil Atm (automated Teller Machine) Professional Market Environmental Benchmarking</a></p>

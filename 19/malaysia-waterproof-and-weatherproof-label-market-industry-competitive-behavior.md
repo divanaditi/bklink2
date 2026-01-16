@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-waterproof-weatherproof-label-market-cjfzf/" target="_blank">Malaysia Waterproof and Weatherproof Label Market Industry Competitive Behavior</a></p>

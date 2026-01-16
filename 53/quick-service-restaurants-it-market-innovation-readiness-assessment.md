@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quick-service-restaurants-market-innovation-krkgf/" target="_blank">Quick Service Restaurants It Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propulsion-system-market-innovation-adoption-qcscf/" target="_blank">Propulsion System Market Innovation Adoption Trends</a></p>

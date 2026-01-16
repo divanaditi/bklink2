@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/furfuryl-alcohol-market-innovation-growth-0ayff/" target="_blank">Furfuryl Alcohol Market Innovation Growth Framework</a></p>

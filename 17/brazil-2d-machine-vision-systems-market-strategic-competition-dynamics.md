@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-2d-machine-vision-systems-market-strategic-competition-u3fse/" target="_blank">Brazil 2D Machine Vision Systems Market Strategic Competition Dynamics</a></p>

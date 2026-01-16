@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vessel-traffic-service-radar-industry-40-adoption-ow0rf/" target="_blank">Vessel Traffic Service Radar Industry 4.0 Adoption Status</a></p>

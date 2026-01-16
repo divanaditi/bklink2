@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramide-vi-industry-40-adoption-insights-vivid-velocity-heyqf/" target="_blank">Ceramide Vi Industry 4.0 Adoption Insights</a></p>

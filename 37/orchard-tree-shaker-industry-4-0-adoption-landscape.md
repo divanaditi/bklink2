@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orchard-tree-shaker-industry-40-adoption-landscape-yiw4f/" target="_blank">Orchard Tree Shaker Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomarker-technologies-industry-40-adoption-kszjf/" target="_blank">Biomarker Technologies Industry 4.0 Adoption Benchmark</a></p>

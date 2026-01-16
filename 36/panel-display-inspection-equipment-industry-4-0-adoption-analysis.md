@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/panel-display-inspection-equipment-industry-40-adoption-cfu2f/" target="_blank">Panel Display Inspection Equipment Industry 4.0 Adoption Analysis</a></p>

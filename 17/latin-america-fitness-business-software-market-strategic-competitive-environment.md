@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fitness-business-software-market-strategic-g8tue/" target="_blank">Latin America Fitness Business Software Market Strategic Competitive Environment</a></p>

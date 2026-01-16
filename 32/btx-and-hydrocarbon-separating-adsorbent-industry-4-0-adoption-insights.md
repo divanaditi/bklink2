@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/btx-hydrocarbon-separating-adsorbent-industry-40-adoption-2eqzf/" target="_blank">Btx And Hydrocarbon Separating Adsorbent Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-full-hydraulic-core-drilling-rig-market-carbon-footprint-ovbwe/" target="_blank">Germany Full Hydraulic Core Drilling Rig Market Carbon Footprint Outlook</a></p>

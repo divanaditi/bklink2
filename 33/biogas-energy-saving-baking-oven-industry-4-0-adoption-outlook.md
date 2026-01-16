@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biogas-energy-saving-baking-oven-industry-40-adoption-outlook-yezff/" target="_blank">Biogas Energy Saving Baking Oven Industry 4.0 Adoption Outlook</a></p>

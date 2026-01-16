@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-printing-low-cost-satellite-industry-40-adoption-ayote/" target="_blank">3d Printing In Low-cost Satellite Industry 4.0 Adoption Landscape</a></p>

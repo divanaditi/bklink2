@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-intensity-focused-ultrasound-industry-agh5f/" target="_blank">Singapore High-intensity Focused Ultrasound Industry Competitive Landscape</a></p>

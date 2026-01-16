@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-microbial-tests-industry-40-adoption-benchmark-o3bpf/" target="_blank">Anti-microbial Tests Industry 4.0 Adoption Benchmark</a></p>

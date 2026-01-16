@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-car-carrier-trailer-market-green-infrastructure-3gyde/" target="_blank">Europe Car Carrier Trailer Market Green Infrastructure Trends</a></p>

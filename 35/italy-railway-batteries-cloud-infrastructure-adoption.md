@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-railway-batteries-cloud-infrastructure-adoption-bdyde/" target="_blank">Italy Railway Batteries Cloud Infrastructure Adoption</a></p>

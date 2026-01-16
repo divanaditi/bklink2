@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/railway-rubber-pads-industry-40-adoption-nlbef/" target="_blank">Railway Rubber Pads Industry 4.0 Adoption Benchmark</a></p>

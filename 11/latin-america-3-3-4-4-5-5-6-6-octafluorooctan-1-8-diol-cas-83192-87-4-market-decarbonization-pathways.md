@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-33445566-octafluorooctan-18-diol-cas-83192-87-4-jd7uf/" target="_blank">Latin America 3,3,4,4,5,5,6,6-octafluorooctan-1,8-diol Cas 83192-87-4 Market Decarbonization Pathways</a></p>

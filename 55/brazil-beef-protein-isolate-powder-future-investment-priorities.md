@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-beef-protein-isolate-powder-future-investment-dabtf/" target="_blank">Brazil Beef Protein Isolate Powder Future Investment Priorities</a></p>

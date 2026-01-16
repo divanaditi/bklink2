@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electrostatic-printer-market-environmental-ddqxe/" target="_blank">Germany Electrostatic Printer Market Environmental Impact Outlook</a></p>

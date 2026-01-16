@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gut-hook-knives-industry-40-adoption-snapshot-lexerv-optiex-group-yjjee/" target="_blank">Gut Hook Knives Industry 4.0 Adoption Snapshot</a></p>

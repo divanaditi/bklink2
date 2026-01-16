@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-7th-generation-cnfof/" target="_blank">United Arab Emirates (UAE) 7th Generation Igbt Chip Market Environmental Exposure Review</a></p>

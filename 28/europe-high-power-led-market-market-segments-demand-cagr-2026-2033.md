@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-power-led-market-segments-demand-cagr-2026-2033-k8n3f/" target="_blank">Europe High Power LED Market Market Segments, Demand & CAGR 2026-2033</a></p>

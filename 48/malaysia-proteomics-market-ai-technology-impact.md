@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-proteomics-market-ai-technology-impact-lexexy-zentex-group-b4p4e/" target="_blank">Malaysia Proteomics Market AI Technology Impact</a></p>

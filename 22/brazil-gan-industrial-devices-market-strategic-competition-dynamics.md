@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gan-industrial-devices-market-strategic-e5cxf/" target="_blank">Brazil GaN Industrial Devices Market Strategic Competition Dynamics</a></p>

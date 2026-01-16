@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-spare-parts-logistics-warehousing-market-qmoof/" target="_blank">Spain Spare Parts Logistics And Warehousing Market Environmental Risk Landscape</a></p>

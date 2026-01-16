@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spunbond-polyester-industry-40-adoption-snapshot-7dsof/" target="_blank">Spunbond Polyester Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-defence-telemetry-industry-40-adoption-snapshot-6dt6e/" target="_blank">Aerospace & Defence Telemetry Industry 4.0 Adoption Snapshot</a></p>

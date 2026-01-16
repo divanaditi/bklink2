@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brake-line-industry-40-adoption-status-infocrafter-intelligence-zmgvf/" target="_blank">Brake Line Industry 4.0 Adoption Status</a></p>

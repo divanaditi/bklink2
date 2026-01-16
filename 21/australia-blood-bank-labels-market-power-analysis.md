@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-blood-bank-labels-market-power-analysis-aiede/" target="_blank">Australia Blood Bank Labels Market Power Analysis</a></p>

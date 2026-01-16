@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/negative-pressure-wound-therapy-npwt-equipment-g1ytf/" target="_blank">Negative Pressure Wound Therapy (npwt) Equipment Industry 4.0 Adoption</a></p>

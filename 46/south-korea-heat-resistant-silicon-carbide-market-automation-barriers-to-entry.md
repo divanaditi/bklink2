@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-heat-resistant-silicon-carbide-lgkgf/" target="_blank">South Korea Heat-Resistant Silicon Carbide Market Automation Barriers to Entry</a></p>

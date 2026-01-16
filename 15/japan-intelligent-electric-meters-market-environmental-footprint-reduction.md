@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-intelligent-electric-meters-market-environmental-mw1mf/" target="_blank">Japan Intelligent Electric Meters Market Environmental Footprint Reduction</a></p>

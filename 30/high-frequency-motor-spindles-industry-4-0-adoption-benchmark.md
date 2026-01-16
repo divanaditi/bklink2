@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-motor-spindles-industry-40-adoption-lwkie/" target="_blank">High-frequency Motor Spindles Industry 4.0 Adoption Benchmark</a></p>

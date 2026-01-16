@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reworkable-tape-industry-40-adoption-status-stellar-systems-trends-vv4nf/" target="_blank">Reworkable Tape Industry 4.0 Adoption Status</a></p>

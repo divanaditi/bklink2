@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-band-gnss-antenna-industry-40-adoption-n8bie/" target="_blank">Full-band Gnss Antenna Industry 4.0 Adoption</a></p>

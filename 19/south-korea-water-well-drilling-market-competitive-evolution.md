@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-water-well-drilling-market-competitive-iwbwf/" target="_blank">South Korea Water Well Drilling Market Competitive Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ground-air-on-board-connectivity-abj8e/" target="_blank">Latin America Ground to Air On-Board Connectivity Market Strategic Competition Dynamics</a></p>

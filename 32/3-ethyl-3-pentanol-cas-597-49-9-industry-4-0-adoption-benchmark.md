@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-ethyl-3-pentanol-cas-597-49-9-industry-vsuef/" target="_blank">3-ethyl-3-pentanol Cas 597-49-9 Industry 4.0 Adoption Benchmark</a></p>

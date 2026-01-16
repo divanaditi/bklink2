@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-ethylhexyl-alcohol-cas-704-76-7-market-t9soe/" target="_blank">2-ethylhexyl Alcohol (cas 704-76-7) Market Innovation Regulatory Impact</a></p>

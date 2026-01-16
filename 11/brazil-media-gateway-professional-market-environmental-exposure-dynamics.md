@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-media-gateway-professional-market-environmental-w0q8f/" target="_blank">Brazil Media Gateway Professional Market Environmental Exposure Dynamics</a></p>

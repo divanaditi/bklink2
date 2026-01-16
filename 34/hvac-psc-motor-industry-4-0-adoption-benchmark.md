@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hvac-psc-motor-industry-40-adoption-benchmark-5gigf/" target="_blank">Hvac Psc Motor Industry 4.0 Adoption Benchmark</a></p>

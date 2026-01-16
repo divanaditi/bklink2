@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bunker-fuel-market-performance-summary-lo6df/" target="_blank">Singapore Bunker Fuel Market Performance Summary</a></p>

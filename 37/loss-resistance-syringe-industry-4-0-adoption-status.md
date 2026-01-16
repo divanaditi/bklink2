@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/loss-resistance-syringe-industry-40-adoption-jdu8c/" target="_blank">Loss Resistance Syringe Industry 4.0 Adoption Status</a></p>

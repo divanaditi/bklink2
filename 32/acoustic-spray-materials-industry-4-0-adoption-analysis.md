@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-spray-materials-industry-40-adoption-analysis-lvg3f/" target="_blank">Acoustic Spray Materials Industry 4.0 Adoption Analysis</a></p>

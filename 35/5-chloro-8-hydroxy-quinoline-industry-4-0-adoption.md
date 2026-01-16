@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-chloro-8-hydroxy-quinoline-industry-40-adoption-strategys-spheres-kicle/" target="_blank">5-chloro 8-hydroxy Quinoline Industry 4.0 Adoption</a></p>

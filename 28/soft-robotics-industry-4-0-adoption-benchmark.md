@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-robotics-industry-40-adoption-benchmark-ifuaf/" target="_blank">Soft Robotics Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-military-grade-drone-talent-skill-gaps-gclcf/" target="_blank">Australia Military Grade Drone Talent and Skill Gaps</a></p>

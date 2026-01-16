@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-automobile-semi-tempered-a9qlf/" target="_blank">United Arab Emirates (UAE) Automobile Semi-tempered Laminated Glass Market Short-Term Trends</a></p>

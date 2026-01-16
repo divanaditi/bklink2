@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-regenerative-frequency-inverter-market-z0qnf/" target="_blank">North America Regenerative Frequency Inverter Market Sustainability Risk Exposure</a></p>

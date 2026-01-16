@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parp-poly-adp-ribose-polymerase-inhibitor-market-cbcre/" target="_blank">Parp (poly Adp-ribose Polymerase) Inhibitor Market Innovation Assessment</a></p>

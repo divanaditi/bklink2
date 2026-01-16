@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reinforced-prestressed-machinery-industry-40-adoption-itdif/" target="_blank">Reinforced Prestressed Machinery Industry 4.0 Adoption Status</a></p>

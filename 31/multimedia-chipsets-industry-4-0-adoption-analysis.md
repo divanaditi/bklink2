@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multimedia-chipsets-industry-40-adoption-e9g2e/" target="_blank">Multimedia Chipsets Industry 4.0 Adoption Analysis</a></p>

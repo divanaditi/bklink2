@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometrics-government-sector-market-innovation-5i2ee/" target="_blank">Biometrics In The Government Sector Market Innovation Operational Impact</a></p>

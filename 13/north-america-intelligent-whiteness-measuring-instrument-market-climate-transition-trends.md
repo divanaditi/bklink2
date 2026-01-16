@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-intelligent-whiteness-measuring-instrument-ngavf/" target="_blank">North America Intelligent Whiteness Measuring Instrument Market Climate Transition Trends</a></p>

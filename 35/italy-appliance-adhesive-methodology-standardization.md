@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-appliance-adhesive-methodology-standardization-yg7le/" target="_blank">Italy Appliance Adhesive Methodology Standardization</a></p>

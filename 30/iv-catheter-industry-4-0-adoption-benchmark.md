@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iv-catheter-industry-40-adoption-benchmark-quantusn-truus-systems-qrgkf/" target="_blank">Iv Catheter Industry 4.0 Adoption Benchmark</a></p>

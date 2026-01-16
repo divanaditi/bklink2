@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-essential-0il-diffuser-industry-40-adoption-outlook-g4ocf/" target="_blank">Wireless Essential 0il Diffuser Industry 4.0 Adoption Outlook</a></p>

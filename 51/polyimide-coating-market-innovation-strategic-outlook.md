@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyimide-coating-market-innovation-strategic-rzghf/" target="_blank">Polyimide Coating Market Innovation Strategic Outlook</a></p>

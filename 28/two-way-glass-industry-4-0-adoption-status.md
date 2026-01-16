@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-way-glass-industry-40-adoption-status-next-gen-industry-trends-dzz9f/" target="_blank">Two-way Glass Industry 4.0 Adoption Status</a></p>

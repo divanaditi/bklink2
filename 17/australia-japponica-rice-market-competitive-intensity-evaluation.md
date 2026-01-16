@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-japponica-rice-market-competitive-intensity-txv0f/" target="_blank">Australia Japponica Rice Market Competitive Intensity Evaluation</a></p>

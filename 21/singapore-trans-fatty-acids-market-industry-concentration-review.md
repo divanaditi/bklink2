@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-trans-fatty-acids-market-industry-concentration-omawe/" target="_blank">Singapore Trans Fatty Acids Market Industry Concentration Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-civil-band-radio-station-market-vu00f/" target="_blank">South Korea Civil Band Radio Station Market Opportunity Snapshot</a></p>

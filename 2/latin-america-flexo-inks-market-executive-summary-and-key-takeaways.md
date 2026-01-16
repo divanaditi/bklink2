@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-flexo-inks-market-executive-summary-to9vf/" target="_blank">Latin America Flexo Inks Market Executive Summary and Key Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pop-up-power-outlet-market-competitive-dgtuf/" target="_blank">Latin America Pop Up Power Outlet Market Competitive Benchmark</a></p>

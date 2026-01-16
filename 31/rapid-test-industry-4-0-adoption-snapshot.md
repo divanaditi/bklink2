@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rapid-test-industry-40-adoption-snapshot-insightcam-pro-h4zpe/" target="_blank">Rapid Test Industry 4.0 Adoption Snapshot</a></p>

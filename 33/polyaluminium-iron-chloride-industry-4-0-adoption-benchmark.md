@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyaluminium-iron-chloride-industry-40-adoption-benchmark-7uwwf/" target="_blank">Polyaluminium Iron Chloride Industry 4.0 Adoption Benchmark</a></p>

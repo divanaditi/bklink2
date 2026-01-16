@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-big-data-exchange-market-segments-revenue-tdkne/" target="_blank">Europe Big Data Exchange Market Market Segments, Revenue & CAGR 2026-2033</a></p>

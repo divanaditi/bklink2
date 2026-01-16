@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-angiopoietin-2-market-strategic-intelligence-focusforesight-qddpf/" target="_blank">Brazil Angiopoietin 2 Market Strategic Market Intelligence</a></p>

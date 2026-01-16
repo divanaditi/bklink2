@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-angular-position-sensor-industry-40-adoption-nnkqf/" target="_blank">Automotive Angular Position Sensor Industry 4.0 Adoption Analysis</a></p>

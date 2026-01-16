@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hot-foil-machine-market-evolution-nexusa-strater-global-vezvf/" target="_blank">Europe Hot Foil Machine Market Evolution</a></p>

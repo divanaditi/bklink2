@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-aluminum-alloy-powder-industry-40-pr8qf/" target="_blank">Zinc Aluminum Alloy Powder Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-full-flight-simulator-market-automation-grupe/" target="_blank">Latin America Full Flight Simulator Market Automation Adoption Outlook</a></p>

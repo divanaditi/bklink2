@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-embedded-database-system-market-demand-outlook-lexiqh-group-i1dnf/" target="_blank">Brazil Embedded Database System Market Demand and Outlook</a></p>

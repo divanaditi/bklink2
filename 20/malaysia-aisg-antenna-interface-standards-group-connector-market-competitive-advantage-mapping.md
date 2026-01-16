@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-aisg-antenna-interface-standards-group-connector-ehyof/" target="_blank">Malaysia AISG Antenna Interface Standards Group Connector Market Competitive Advantage Mapping</a></p>

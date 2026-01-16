@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-outlet-adapters-industry-40-adoption-outlook-ahtdf/" target="_blank">Electrical Outlet Adapters Industry 4.0 Adoption Outlook</a></p>

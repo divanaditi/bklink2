@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-charging-system-evcs-industry-40-market-nkeqf/" target="_blank">Electric Vehicle Charging System (evcs) Industry 4.0 Market Adoption</a></p>

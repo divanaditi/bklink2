@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-resolution-industrial-inkjet-printers-rlhqf/" target="_blank">Brazil High Resolution Industrial Inkjet Printers Market Competitive Balance Outlook</a></p>

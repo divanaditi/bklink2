@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lev-lithium-battery-packs-industry-40-adoption-snapshot-8snne/" target="_blank">Lev Lithium Battery Packs Industry 4.0 Adoption Snapshot</a></p>

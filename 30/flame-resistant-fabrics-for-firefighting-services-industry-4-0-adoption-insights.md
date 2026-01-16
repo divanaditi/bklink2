@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flame-resistant-fabrics-firefighting-services-industry-znglf/" target="_blank">Flame Resistant Fabrics For Firefighting Services Industry 4.0 Adoption Insights</a></p>

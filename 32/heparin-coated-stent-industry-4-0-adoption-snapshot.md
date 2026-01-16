@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heparin-coated-stent-industry-40-adoption-6i3lf/" target="_blank">Heparin Coated Stent Industry 4.0 Adoption Snapshot</a></p>

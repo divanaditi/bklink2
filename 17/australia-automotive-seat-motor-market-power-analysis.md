@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-seat-motor-market-power-a0llf/" target="_blank">Australia Automotive Seat Motor Market Power Analysis</a></p>

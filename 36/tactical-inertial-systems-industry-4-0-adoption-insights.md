@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tactical-inertial-systems-industry-40-adoption-tuzlf/" target="_blank">Tactical Inertial Systems Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-13-diphenylacetone-cas-102-04-5-platform-6vnhf/" target="_blank">Asia Pacific 1,3-diphenylacetone Cas 102-04-5 Platform Integration Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blow-molding-machine-industry-40-adoption-analysis-researchpivot-jrqef/" target="_blank">Blow Molding Machine Industry 4.0 Adoption Analysis</a></p>

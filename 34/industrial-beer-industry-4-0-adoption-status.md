@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-beer-industry-40-adoption-status-consumer-patterns-i79ge/" target="_blank">Industrial Beer Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-slip-additives-industry-40-adoption-status-gk7se/" target="_blank">Anti-slip Additives Industry 4.0 Adoption Status</a></p>

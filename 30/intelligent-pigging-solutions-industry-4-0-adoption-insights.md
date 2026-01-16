@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-pigging-solutions-industry-40-adoption-iw3lf/" target="_blank">Intelligent Pigging Solutions Industry 4.0 Adoption Insights</a></p>

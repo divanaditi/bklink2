@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-aseptic-transfer-system-industry-40-market-p8ewf/" target="_blank">Medical Aseptic Transfer System Industry 4.0 Market Adoption</a></p>

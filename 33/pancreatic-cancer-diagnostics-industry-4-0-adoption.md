@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pancreatic-cancer-diagnostics-industry-40-adoption-orirf/" target="_blank">Pancreatic Cancer Diagnostics Industry 4.0 Adoption</a></p>

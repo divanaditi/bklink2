@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-mobility-management-software-industry-40-adoption-irusf/" target="_blank">Enterprise Mobility Management Software Industry 4.0 Adoption Insights</a></p>

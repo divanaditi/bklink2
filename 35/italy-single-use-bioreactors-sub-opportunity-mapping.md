@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-single-use-bioreactors-sub-opportunity-mapping-n7jre/" target="_blank">Italy Single-use Bioreactors (sub) Opportunity Mapping</a></p>

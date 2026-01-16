@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/base-metal-thermocouple-industry-40-adoption-analysis-46b1f/" target="_blank">Base Metal Thermocouple Industry 4.0 Adoption Analysis</a></p>

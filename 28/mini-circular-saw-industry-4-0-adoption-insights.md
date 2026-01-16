@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mini-circular-saw-industry-40-adoption-insights-marketiqminds-wvmof/" target="_blank">Mini Circular Saw Industry 4.0 Adoption Insights</a></p>

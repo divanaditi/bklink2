@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-infrastructure-service-iaas-market-fhcwe/" target="_blank">Singapore Infrastructure as a Service (IaaS) Market Strategic Market Power</a></p>

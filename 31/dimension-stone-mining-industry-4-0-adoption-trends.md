@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dimension-stone-mining-industry-40-adoption-trends-efrbe/" target="_blank">Dimension Stone Mining Industry 4.0 Adoption Trends</a></p>

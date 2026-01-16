@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flammable-liquid-transport-vehicle-industry-40-adoption-vk71e/" target="_blank">Flammable Liquid Transport Vehicle Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deuterium-lamp-industry-40-adoption-trends-rmo2f/" target="_blank">Deuterium Lamp Industry 4.0 Adoption Trends</a></p>

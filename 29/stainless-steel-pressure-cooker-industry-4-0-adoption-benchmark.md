@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-pressure-cooker-industry-40-adoption-petsf/" target="_blank">Stainless Steel Pressure Cooker Industry 4.0 Adoption Benchmark</a></p>

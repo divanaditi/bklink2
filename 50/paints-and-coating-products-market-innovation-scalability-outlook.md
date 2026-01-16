@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paints-coating-products-market-innovation-scalability-hjmbe/" target="_blank">Paints And Coating Products Market Innovation Scalability Outlook</a></p>

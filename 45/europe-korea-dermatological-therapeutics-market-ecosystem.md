@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-dermatological-therapeutics-market-raxlf/" target="_blank">Europe Korea Dermatological Therapeutics Market Ecosystem</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-sensors-precision-agriculture-environmental-mh4tf/" target="_blank">Brazil Wireless Sensors in Precision Agriculture and Environmental Monitoring Market Competitive Dynamics</a></p>

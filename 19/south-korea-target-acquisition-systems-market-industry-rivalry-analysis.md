@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-target-acquisition-systems-market-industry-rlv8f/" target="_blank">South Korea Target Acquisition Systems Market Industry Rivalry Analysis</a></p>

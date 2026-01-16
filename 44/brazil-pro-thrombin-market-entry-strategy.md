@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pro-thrombin-market-entry-strategy-truwave-market-research-f8q3f/" target="_blank">Brazil Pro Thrombin Market Entry Strategy</a></p>

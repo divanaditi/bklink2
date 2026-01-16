@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-kraft-paper-shopping-bag-market-competitive-vnyme/" target="_blank">Singapore Kraft Paper Shopping Bag Market Competitive Differentiation</a></p>

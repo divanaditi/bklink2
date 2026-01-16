@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyanoacrylate-based-bioadhesive-industry-c0oke/" target="_blank">Cyanoacrylate-based Bioadhesive Industry 4.0 Adoption Outlook</a></p>

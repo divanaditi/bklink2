@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amr-used-3pl-industry-40-adoption-snapshot-yvjbf/" target="_blank">Amr Used In 3pl Industry 4.0 Adoption Snapshot</a></p>

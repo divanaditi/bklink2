@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/effective-microorganisms-industry-40-adoption-78i3f/" target="_blank">Effective Microorganisms Industry 4.0 Adoption Insights</a></p>

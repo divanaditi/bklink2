@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-crane-industry-40-adoption-consulting-performance-market-pexvf/" target="_blank">Car Crane Industry 4.0 Adoption</a></p>

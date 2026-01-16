@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-turbine-planetary-gearing-system-industry-751kf/" target="_blank">Wind Turbine Planetary Gearing System Industry 4.0 Adoption Trends</a></p>

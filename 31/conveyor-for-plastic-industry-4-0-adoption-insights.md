@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conveyor-plastic-industry-40-adoption-insights-g4dve/" target="_blank">Conveyor For Plastic Industry 4.0 Adoption Insights</a></p>

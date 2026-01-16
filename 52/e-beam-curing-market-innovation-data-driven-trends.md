@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-beam-curing-market-innovation-data-driven-trends-8zsle/" target="_blank">E-beam Curing Market Innovation Data-Driven Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-general-tactical-vehicles-market-power-0waff/" target="_blank">Singapore General Tactical Vehicles Market Power Landscape</a></p>

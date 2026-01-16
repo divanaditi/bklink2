@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/d-potassium-tartrate-industry-40-adoption-status-zejvf/" target="_blank">D-potassium Tartrate Industry 4.0 Adoption Status</a></p>

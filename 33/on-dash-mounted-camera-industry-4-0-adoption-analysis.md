@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/on-dash-mounted-camera-industry-40-adoption-analysis-optialj-group-tbftf/" target="_blank">On-dash Mounted Camera Industry 4.0 Adoption Analysis</a></p>

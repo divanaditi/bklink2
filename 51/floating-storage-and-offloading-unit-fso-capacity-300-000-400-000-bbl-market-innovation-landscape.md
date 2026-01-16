@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floating-storage-offloading-unit-fso-capacity-ekb1f/" target="_blank">Floating Storage And Offloading Unit (fso) (capacity 300,000 - 400,000 Bbl) Market Innovation Landscape</a></p>

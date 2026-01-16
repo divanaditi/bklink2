@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-insulated-storage-vessel-market-trade-analysis-g6bjf/" target="_blank">Europe Insulated Storage Vessel Market Trade Analysis</a></p>

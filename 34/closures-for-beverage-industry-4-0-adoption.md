@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closures-beverage-industry-40-adoption-lexexq-holdings-pnnce/" target="_blank">Closures For Beverage Industry 4.0 Adoption</a></p>

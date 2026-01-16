@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitor-discharge-ignition-system-industry-40-adoption-jo7jc/" target="_blank">Capacitor Discharge Ignition System Industry 4.0 Adoption Benchmark</a></p>

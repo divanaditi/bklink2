@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-bio-compatible-battery-market-carbon-jeqzf/" target="_blank">Asia Pacific Bio-compatible Battery Market Carbon Footprint Outlook</a></p>

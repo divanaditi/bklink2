@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-sodium-high-temperature-alumina-industry-40-adoption-i4rhc/" target="_blank">Low Sodium High Temperature Alumina Industry 4.0 Adoption</a></p>

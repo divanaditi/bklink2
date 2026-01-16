@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/depression-treatment-therapy-industry-40-adoption-n3fef/" target="_blank">Depression Treatment Therapy Industry 4.0 Adoption Landscape</a></p>

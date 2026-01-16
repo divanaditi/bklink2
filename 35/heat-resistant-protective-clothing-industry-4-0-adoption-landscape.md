@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-resistant-protective-clothing-industry-klzwe/" target="_blank">Heat Resistant Protective Clothing Industry 4.0 Adoption Landscape</a></p>

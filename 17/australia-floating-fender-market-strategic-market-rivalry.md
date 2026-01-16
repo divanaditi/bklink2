@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-floating-fender-market-strategic-rivalry-pxm9f/" target="_blank">Australia Floating Fender Market Strategic Market Rivalry</a></p>

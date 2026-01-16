@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fraud-management-software-market-forces-overview-y7b4f/" target="_blank">Brazil Fraud Management Software Market Forces Overview</a></p>

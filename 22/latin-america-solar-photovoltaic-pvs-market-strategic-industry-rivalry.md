@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-photovoltaic-pvs-toysf/" target="_blank">Latin America Solar Photovoltaic PVs Market Strategic Industry Rivalry</a></p>

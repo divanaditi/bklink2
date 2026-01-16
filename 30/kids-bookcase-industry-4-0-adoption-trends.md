@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kids-bookcase-industry-40-adoption-trends-vivid-velocity-zdfzf/" target="_blank">Kids Bookcase Industry 4.0 Adoption Trends</a></p>

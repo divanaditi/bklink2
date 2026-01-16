@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-calibration-equipments-industry-bw4rf/" target="_blank">Italy Calibration Equipments Industry Competitive Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-acquired-methicillin-resistant-staphylococcus-sj9vf/" target="_blank">Hospital Acquired Methicillin-resistant Staphylococcus Aureus Infections Market Innovation Challenges</a></p>

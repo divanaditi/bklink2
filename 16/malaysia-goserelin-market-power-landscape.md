@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-goserelin-market-power-landscape-insightforgebeaconscraft-nwyaf/" target="_blank">Malaysia Goserelin Market Power Landscape</a></p>

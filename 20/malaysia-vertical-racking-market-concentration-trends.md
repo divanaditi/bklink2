@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-vertical-racking-market-concentration-fmjcf/" target="_blank">Malaysia Vertical Racking Market Concentration Trends</a></p>

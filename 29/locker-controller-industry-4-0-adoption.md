@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/locker-controller-industry-40-adoption-the-social-strategy-marketa-mxo3f/" target="_blank">Locker Controller Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cipher-machine-industry-40-adoption-insights-lexexw-group-t8koe/" target="_blank">Cipher Machine Industry 4.0 Adoption Insights</a></p>

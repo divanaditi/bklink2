@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methanesulfonic-anhydride-industry-40-adoption-benchmark-crd2c/" target="_blank">Methanesulfonic Anhydride Industry 4.0 Adoption Benchmark</a></p>

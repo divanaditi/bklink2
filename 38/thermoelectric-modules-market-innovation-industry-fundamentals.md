@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermoelectric-modules-market-innovation-industry-fundamentals-aeacf/" target="_blank">Thermoelectric Modules Market Innovation Industry Fundamentals</a></p>

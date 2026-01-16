@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/panoramic-ip-cameras-industry-40-adoption-8ruzf/" target="_blank">Panoramic Ip Cameras Industry 4.0 Adoption Trends</a></p>

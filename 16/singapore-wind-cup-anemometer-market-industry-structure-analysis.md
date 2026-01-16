@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-cup-anemometer-market-industry-structure-b6r3f/" target="_blank">Singapore Wind Cup Anemometer Market Industry Structure Analysis</a></p>

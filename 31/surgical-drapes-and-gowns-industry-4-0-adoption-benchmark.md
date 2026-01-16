@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-drapes-gowns-industry-40-adoption-benchmark-jwtse/" target="_blank">Surgical Drapes And Gowns Industry 4.0 Adoption Benchmark</a></p>

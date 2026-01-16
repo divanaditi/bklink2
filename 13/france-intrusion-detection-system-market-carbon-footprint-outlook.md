@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-intrusion-detection-system-market-carbon-2evee/" target="_blank">France Intrusion Detection System Market Carbon Footprint Outlook</a></p>

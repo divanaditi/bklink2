@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-payment-api-professional-industry-40-tvsxf/" target="_blank">Online Payment Api Professional Industry 4.0 Market Adoption</a></p>

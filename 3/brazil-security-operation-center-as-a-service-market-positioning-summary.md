@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-security-operation-center-service-market-positioning-0n0xf/" target="_blank">Brazil Security Operation Center as a Service Market Positioning Summary</a></p>

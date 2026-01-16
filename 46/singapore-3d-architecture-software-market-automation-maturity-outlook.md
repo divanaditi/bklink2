@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-3d-architecture-software-market-automation-dzf3e/" target="_blank">Singapore 3D Architecture Software Market Automation Maturity Outlook</a></p>

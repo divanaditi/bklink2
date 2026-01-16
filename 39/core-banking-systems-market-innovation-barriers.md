@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/core-banking-systems-market-innovation-xhmne/" target="_blank">Core Banking Systems Market Innovation Barriers</a></p>

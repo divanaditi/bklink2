@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-solar-blanket-market-leadership-dynamics-macromicro-view-tyg7f/" target="_blank">Brazil Solar Blanket Market Leadership Dynamics</a></p>

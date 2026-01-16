@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-2-pyridylthiophene-2-carboxylic-acid-cas-119082-97-2-o5p5f/" target="_blank">5-(2-pyridyl)thiophene-2-carboxylic Acid Cas 119082-97-2 Industry 4.0 Adoption</a></p>

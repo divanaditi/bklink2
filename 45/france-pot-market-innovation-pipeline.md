@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pot-market-innovation-pipeline-optionc-partners-x7r1f/" target="_blank">France Pot Market Innovation Pipeline</a></p>

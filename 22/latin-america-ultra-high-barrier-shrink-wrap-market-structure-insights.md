@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ultra-high-barrier-shrink-wrap-vywkf/" target="_blank">Latin America Ultra-high Barrier Shrink Wrap Market Structure Insights</a></p>

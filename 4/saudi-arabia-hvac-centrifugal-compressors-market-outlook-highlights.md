@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-hvac-centrifugal-compressors-market-7xdtf/" target="_blank">Saudi Arabia HVAC Centrifugal Compressors Market Outlook Highlights</a></p>

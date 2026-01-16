@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-locomotive-door-enterprise-demand-patterns-lexext-network-alg7e/" target="_blank">Italy Locomotive Door Enterprise Demand Patterns</a></p>

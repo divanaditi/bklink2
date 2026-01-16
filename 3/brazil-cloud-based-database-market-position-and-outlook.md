@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cloud-based-database-market-position-outlook-lexerw-partners-schmf/" target="_blank">Brazil Cloud-based Database Market Position and Outlook</a></p>

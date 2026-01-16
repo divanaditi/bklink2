@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contractor-safety-management-software-industry-40-adoption-hgvye/" target="_blank">Contractor Safety Management Software Industry 4.0 Adoption Outlook</a></p>

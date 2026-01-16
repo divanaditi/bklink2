@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-battery-performance-calorimeter-market-ijivf/" target="_blank">Europe Battery Performance Calorimeter Market Market Segments, Revenue & CAGR 2026-2033</a></p>

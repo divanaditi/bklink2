@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-document-analysis-market-competitive-ecosystem-rvj3e/" target="_blank">Latin America Document Analysis Market Competitive Ecosystem Review</a></p>

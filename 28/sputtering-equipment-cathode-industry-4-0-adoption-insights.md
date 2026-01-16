@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sputtering-equipment-cathode-industry-40-adoption-sdotf/" target="_blank">Sputtering Equipment Cathode Industry 4.0 Adoption Insights</a></p>

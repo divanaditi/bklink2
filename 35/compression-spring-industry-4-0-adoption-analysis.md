@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compression-spring-industry-40-adoption-analysis-researchgrove-ogize/" target="_blank">Compression Spring Industry 4.0 Adoption Analysis</a></p>

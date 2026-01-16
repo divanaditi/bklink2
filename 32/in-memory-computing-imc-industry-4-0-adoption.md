@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-memory-computing-imc-industry-40-adoption-consumeredge-analytics-mjjgf/" target="_blank">In-memory Computing (imc) Industry 4.0 Adoption</a></p>

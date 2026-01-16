@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aesthetic-ultrasound-generators-plbif/" target="_blank">Brazil Aesthetic Ultrasound Generators Market Key Market Insights</a></p>

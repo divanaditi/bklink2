@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cloud-analytics-market-industry-ncmke/" target="_blank">Latin America Cloud Analytics Market Industry Competitive Strategy</a></p>

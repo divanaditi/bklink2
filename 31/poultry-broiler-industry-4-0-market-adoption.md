@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poultry-broiler-industry-40-market-yfoke/" target="_blank">Poultry Broiler Industry 4.0 Market Adoption</a></p>

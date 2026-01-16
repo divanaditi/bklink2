@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-conductive-plastic-additive-industry-40-fgrtf/" target="_blank">Thermal Conductive Plastic Additive Industry 4.0 Adoption Snapshot</a></p>

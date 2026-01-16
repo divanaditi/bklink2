@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-voip-telephone-gateway-market-environmental-g7jef/" target="_blank">North America Voip Telephone Gateway Market Environmental Transition Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-insulated-mi-cable-industry-40-market-krvzf/" target="_blank">Mineral Insulated (mi) Cable Industry 4.0 Market Adoption</a></p>

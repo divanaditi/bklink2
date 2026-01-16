@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/h-trp-pro-oh-reagent-industry-40-adoption-snapshot-lexexa-solutions-qtype/" target="_blank">H-trp-pro-oh Reagent Industry 4.0 Adoption Snapshot</a></p>

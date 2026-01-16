@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-interior-design-industry-40-adoption-outlook-statix-solutions-hxwwf/" target="_blank">https://www.linkedin.com/pulse/ai-interior-design-industry-40-adoption-outlook-statix-solutions-hxwwf/</a></p>

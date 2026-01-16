@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glue-stick-industry-40-adoption-landscape-axixn-dynamics-xbvae/" target="_blank">Glue Stick Industry 4.0 Adoption Landscape</a></p>

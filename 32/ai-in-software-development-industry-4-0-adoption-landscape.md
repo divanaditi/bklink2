@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-software-development-industry-40-adoption-landscape-m5spf/" target="_blank">Ai In Software Development Industry 4.0 Adoption Landscape</a></p>

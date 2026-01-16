@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-small-business-invoicing-software-market-x97yf/" target="_blank">Singapore Small Business Invoicing Software Market Strategic Market Summary</a></p>

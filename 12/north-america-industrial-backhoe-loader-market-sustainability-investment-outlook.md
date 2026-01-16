@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-industrial-backhoe-loader-market-sustainability-gb3qf/" target="_blank">North America Industrial Backhoe Loader Market Sustainability Investment Outlook</a></p>

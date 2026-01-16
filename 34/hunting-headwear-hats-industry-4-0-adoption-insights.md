@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hunting-headwear-hats-industry-40-adoption-insights-lexerx-partners-zfxee/" target="_blank">Hunting Headwear & Hats Industry 4.0 Adoption Insights</a></p>

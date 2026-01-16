@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-breast-rotary-biopsy-needle-industry-djm3f/" target="_blank">Disposable Breast Rotary Biopsy Needle Industry 4.0 Adoption Snapshot</a></p>

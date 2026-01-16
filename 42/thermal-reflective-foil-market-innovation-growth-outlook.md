@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-reflective-foil-market-innovation-growth-s0puf/" target="_blank">Thermal Reflective Foil Market Innovation Growth Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-lubrication-pump-industry-40-adoption-analysis-tfref/" target="_blank">Pneumatic Lubrication Pump Industry 4.0 Adoption Analysis</a></p>

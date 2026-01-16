@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expanded-polyethylene-sales-industry-40-adoption-benchmark-dh1pe/" target="_blank">Expanded Polyethylene Sales Industry 4.0 Adoption Benchmark</a></p>

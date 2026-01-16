@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrosurgical-cutting-electrode-industry-40-adoption-reb4f/" target="_blank">Electrosurgical Cutting Electrode Industry 4.0 Adoption Snapshot</a></p>

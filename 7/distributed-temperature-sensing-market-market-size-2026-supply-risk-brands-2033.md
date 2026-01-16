@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distributed-temperature-sensing-market-size-2026-supply-plyjf/" target="_blank">Distributed Temperature Sensing Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

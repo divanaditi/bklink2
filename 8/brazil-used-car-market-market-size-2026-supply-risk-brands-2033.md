@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-used-car-market-size-2026-supply-risk-brands-hxm3e/" target="_blank">Brazil Used Car Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

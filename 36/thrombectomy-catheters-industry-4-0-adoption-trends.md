@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thrombectomy-catheters-industry-40-adoption-trends-qk4bf/" target="_blank">Thrombectomy Catheters Industry 4.0 Adoption Trends</a></p>

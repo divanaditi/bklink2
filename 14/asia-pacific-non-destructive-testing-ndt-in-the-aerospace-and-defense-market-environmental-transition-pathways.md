@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-non-destructive-testing-ndt-aerospace-defense-eoqgf/" target="_blank">Asia Pacific Non-destructive Testing (ndt) In The Aerospace And Defense Market Environmental Transition Pathways</a></p>

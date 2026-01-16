@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-propylene-glycol-monomethyl-ether-pgme-market-yu1hf/" target="_blank">Latin America Propylene Glycol Monomethyl Ether (PGME) Market Rivalry Assessment</a></p>

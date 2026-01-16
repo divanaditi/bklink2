@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/protable-steam-cleaner-industry-40-adoption-trends-um4zf/" target="_blank">Protable Steam Cleaner Industry 4.0 Adoption Trends</a></p>

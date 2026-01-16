@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-human-prothrombin-complex-market-outlook-5nnjf/" target="_blank">Singapore Human Prothrombin Complex Market Outlook for Decision Makers</a></p>

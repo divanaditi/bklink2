@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-compact-market-green-strategy-trends-lexexp-systems-wlpbe/" target="_blank">Europe Compact Market Green Strategy Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/di2-ethyl-hexyl-monophenyl-phosphite-industry-nluif/" target="_blank">Di2-ethyl Hexyl Monophenyl Phosphite Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-insustrial-pcs-market-environmental-resource-fm3qf/" target="_blank">Japan Insustrial Pcs Market Environmental Resource Intensity</a></p>

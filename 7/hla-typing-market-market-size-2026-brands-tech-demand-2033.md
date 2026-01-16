@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hla-typing-market-size-2026-brands-tech-demand-2033-th7wf/" target="_blank">HLA Typing Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

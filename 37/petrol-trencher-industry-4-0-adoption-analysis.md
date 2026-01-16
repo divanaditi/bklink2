@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/petrol-trencher-industry-40-adoption-analysis-dejlf/" target="_blank">Petrol Trencher Industry 4.0 Adoption Analysis</a></p>

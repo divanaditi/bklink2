@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-picture-framing-industry-40-adoption-dtukf/" target="_blank">Online Picture Framing Industry 4.0 Adoption Outlook</a></p>

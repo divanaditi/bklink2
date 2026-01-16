@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-currency-derivatives-trading-platform-industry-wmv4e/" target="_blank">Digital Currency Derivatives Trading Platform Industry 4.0 Adoption Landscape</a></p>

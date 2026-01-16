@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-ambient-lighting-industry-40-adoption-10jkf/" target="_blank">Led Ambient Lighting Industry 4.0 Adoption Status</a></p>

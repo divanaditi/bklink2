@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-phase-transfer-catalyst-ptc-market-sustainability-ze0wf/" target="_blank">Canada Phase Transfer Catalyst (ptc) Market Sustainability Competitive Advantage</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-temperature-calibrators-market-strategic-mnpce/" target="_blank">Brazil Temperature Calibrators Market Strategic Landscape</a></p>

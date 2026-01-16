@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smoke-exhaust-ventilator-market-executive-qtjof/" target="_blank">United Kingdom Smoke Exhaust Ventilator Market Executive Summary</a></p>

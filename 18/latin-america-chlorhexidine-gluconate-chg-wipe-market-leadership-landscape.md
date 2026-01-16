@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-chlorhexidine-gluconate-chg-wipe-urhoe/" target="_blank">Latin America Chlorhexidine Gluconate (CHG) Wipe Market Leadership Landscape</a></p>

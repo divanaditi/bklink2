@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-engineering-tire-industry-vertical-penetration-efyuf/" target="_blank">Latin America Engineering Tire Industry Vertical Penetration</a></p>

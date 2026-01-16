@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-terahertz-technology-market-competitive-balance-7u6hf/" target="_blank">Malaysia Terahertz Technology Market Competitive Balance Outlook</a></p>

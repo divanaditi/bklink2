@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-k-band-radar-transmitter-market-opportunity-matrix-okbof/" target="_blank">Europe K Band Radar Transmitter Market Opportunity Matrix</a></p>

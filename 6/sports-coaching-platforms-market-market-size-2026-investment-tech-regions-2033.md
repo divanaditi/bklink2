@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-coaching-platforms-market-size-2026-investment-kamcf/" target="_blank">Sports Coaching Platforms market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

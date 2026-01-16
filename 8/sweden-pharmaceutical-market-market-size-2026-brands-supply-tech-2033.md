@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sweden-pharmaceutical-market-size-2026-k1vce/" target="_blank">Sweden Pharmaceutical Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

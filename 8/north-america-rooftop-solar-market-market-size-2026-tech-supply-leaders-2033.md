@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-rooftop-solar-market-size-2026-tech-supply-w29xf/" target="_blank">North America Rooftop Solar Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

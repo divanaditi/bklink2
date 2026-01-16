@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/penetration-testing-services-market-innovation-readiness-q2ecf/" target="_blank">Penetration Testing Services Market Innovation Readiness</a></p>

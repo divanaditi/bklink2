@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-mounted-auger-drill-bits-industry-40-adoption-phjff/" target="_blank">Truck Mounted Auger Drill Bits Industry 4.0 Adoption Outlook</a></p>

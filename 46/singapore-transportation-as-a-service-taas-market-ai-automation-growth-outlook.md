@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-transportation-service-taas-c2s8e/" target="_blank">Singapore Transportation as a service (TaaS) Market AI & Automation Growth Outlook</a></p>

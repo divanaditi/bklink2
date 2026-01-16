@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-grouping-reagent-industry-40-adoption-consumeredge-analytics-vxywf/" target="_blank">Blood-grouping Reagent Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-perfluorododecanoate-cas-56554-52-0-nc8wf/" target="_blank">https://www.linkedin.com/pulse/methyl-perfluorododecanoate-cas-56554-52-0-nc8wf/</a></p>

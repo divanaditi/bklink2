@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-digital-hearing-aid-chip-industry-40-bowaf/" target="_blank">Smart Digital Hearing Aid Chip Industry 4.0 Adoption Snapshot</a></p>

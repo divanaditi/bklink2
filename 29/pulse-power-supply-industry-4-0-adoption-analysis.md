@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulse-power-supply-industry-40-adoption-analysis-ozezf/" target="_blank">Pulse Power Supply Industry 4.0 Adoption Analysis</a></p>

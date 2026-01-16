@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-solution-consulting-provider-services-market-tgzcf/" target="_blank">Brazil Solution Consulting Provider Services Market Signals Summary</a></p>

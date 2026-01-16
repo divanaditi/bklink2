@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-retirement-communities-market-ai-competitive-na0ye/" target="_blank">Singapore Retirement Communities Market AI Competitive Landscape</a></p>

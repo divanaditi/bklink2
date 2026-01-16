@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-service-solution-industry-40-adoption-analysis-oh2mf/" target="_blank">Desktop As A Service Solution Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-fitness-studio-management-software-market-strategic-lb7qe/" target="_blank">Australia Fitness Studio Management Software Market Strategic Industry Competition</a></p>

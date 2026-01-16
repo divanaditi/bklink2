@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-asphalt-concrete-market-revenue-future-scope-cagr-zpope/" target="_blank">Europe Asphalt Concrete Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-power-management-w5m3e/" target="_blank">South Korea Automotive Power Management IC Sales Market AI Technology Landscape</a></p>

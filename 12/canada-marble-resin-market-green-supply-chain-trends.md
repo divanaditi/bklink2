@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-marble-resin-market-green-supply-chain-xxrrf/" target="_blank">Canada Marble Resin Market Green Supply Chain Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-dry-vibrating-screen-industry-40-adoption-brgme/" target="_blank">Industrial Dry Vibrating Screen Industry 4.0 Adoption</a></p>

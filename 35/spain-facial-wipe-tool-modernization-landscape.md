@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-facial-wipe-tool-modernization-landscape-econographhub-vbjlf/" target="_blank">Spain Facial Wipe Tool Modernization Landscape</a></p>

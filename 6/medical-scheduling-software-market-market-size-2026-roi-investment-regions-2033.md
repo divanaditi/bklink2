@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-scheduling-software-market-size-2026-roi-investment-ua9hf/" target="_blank">Medical Scheduling Software Market Market Size 2026 | ROI, Investment & Regions 2033</a></p>

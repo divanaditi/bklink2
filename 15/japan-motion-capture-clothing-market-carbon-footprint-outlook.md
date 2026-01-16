@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-motion-capture-clothing-market-uhglf/" target="_blank">Japan Motion Capture Clothing Market Carbon Footprint Outlook</a></p>

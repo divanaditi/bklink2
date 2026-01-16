@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-passive-electronic-components-market-e9xhe/" target="_blank">Europe Passive Electronic Components Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

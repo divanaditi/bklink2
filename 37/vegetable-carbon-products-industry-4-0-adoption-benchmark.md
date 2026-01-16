@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vegetable-carbon-products-industry-40-adoption-benchmark-txccf/" target="_blank">Vegetable Carbon Products Industry 4.0 Adoption Benchmark</a></p>

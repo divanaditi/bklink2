@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-cost-pizza-franchise-market-innovation-structural-4v1rf/" target="_blank">Low-cost Pizza Franchise Market Innovation Structural Impact</a></p>

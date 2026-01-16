@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-risk-analytics-software-market-power-hlw3e/" target="_blank">Australia Risk Analytics Software Market Power Trends</a></p>

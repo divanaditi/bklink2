@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/6-axis-stages-market-innovation-evolution-marketiqminds-nmgkf/" target="_blank">6-axis Stages Market Innovation Evolution</a></p>

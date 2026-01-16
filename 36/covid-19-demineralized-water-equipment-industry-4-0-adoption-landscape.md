@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-demineralized-water-equipment-industry-hvtne/" target="_blank">Covid-19 Demineralized Water Equipment Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vic-technology-market-innovation-digital-transformation-sea9e/" target="_blank">Vic Technology Market Innovation Digital Transformation</a></p>

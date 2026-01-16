@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gantry-electroplating-equipment-future-bqihf/" target="_blank">Latin America Gantry Electroplating Equipment Future Readiness Index</a></p>

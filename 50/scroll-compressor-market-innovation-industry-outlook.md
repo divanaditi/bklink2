@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scroll-compressor-market-innovation-industry-3qa7e/" target="_blank">Scroll Compressor Market Innovation Industry Outlook</a></p>

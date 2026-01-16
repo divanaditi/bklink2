@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/estrous-detectors-industry-40-adoption-status-lexiqi-systems-u0nwf/" target="_blank">Estrous Detectors Industry 4.0 Adoption Status</a></p>

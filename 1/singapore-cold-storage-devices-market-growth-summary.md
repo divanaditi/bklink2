@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cold-storage-devices-market-growth-wldkf/" target="_blank">Singapore Cold Storage Devices Market Growth Summary</a></p>

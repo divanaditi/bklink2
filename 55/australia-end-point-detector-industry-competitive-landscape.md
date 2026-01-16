@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-end-point-detector-industry-c235f/" target="_blank">Australia End Point Detector Industry Competitive Landscape</a></p>

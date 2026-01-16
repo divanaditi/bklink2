@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ferrochrome-market-intelligent-automation-trends-7x5we/" target="_blank">Japan Ferrochrome Market Intelligent Automation Trends</a></p>

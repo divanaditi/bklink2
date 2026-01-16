@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stop-start-energy-storage-equipment-industry-40-nq7kc/" target="_blank">Stop-start Energy Storage Equipment Industry 4.0 Adoption Landscape</a></p>

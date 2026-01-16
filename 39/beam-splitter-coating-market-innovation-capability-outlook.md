@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beam-splitter-coating-market-innovation-capability-5rwnf/" target="_blank">Beam Splitter Coating Market Innovation Capability Outlook</a></p>

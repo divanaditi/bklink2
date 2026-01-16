@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceiling-swirl-diffusers-industry-40-adoption-71ghe/" target="_blank">Ceiling Swirl Diffusers Industry 4.0 Adoption Outlook</a></p>

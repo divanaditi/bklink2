@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/white-leds-lighting-applications-industry-40-adoption-n3a6e/" target="_blank">White Leds For Lighting Applications Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-insurance-big-data-analytics-professional-yyjaf/" target="_blank">Brazil Insurance Big Data Analytics Professional Market Sustainable Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clothes-iron-market-strategic-implications-4iz2f/" target="_blank">Latin America Clothes Iron Market Strategic Implications</a></p>

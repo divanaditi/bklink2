@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-versa-climbers-market-competitive-ecosystem-wn0pf/" target="_blank">Brazil Versa Climbers Market Competitive Ecosystem Outlook</a></p>

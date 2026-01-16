@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rotocasting-machine-market-concentration-llt2f/" target="_blank">Latin America Rotocasting Machine Market Concentration Trends</a></p>

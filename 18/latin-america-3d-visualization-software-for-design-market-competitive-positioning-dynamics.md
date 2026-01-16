@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3d-visualization-software-design-jc4qe/" target="_blank">Latin America 3D Visualization Software for Design Market Competitive Positioning Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-hud-head-up-display-industry-40-adoption-4hubf/" target="_blank">Automotive Hud (head-up Display) Industry 4.0 Adoption Landscape</a></p>

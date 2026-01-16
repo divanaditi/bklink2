@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-flue-gas-desulfurization-equipment-t47xe/" target="_blank">Covid-19 Flue-gas Desulfurization Equipment Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-america-pancreatic-cancer-therapeutics-diagnostics-g5ief/" target="_blank">South America Pancreatic Cancer Therapeutics & Diagnostics Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

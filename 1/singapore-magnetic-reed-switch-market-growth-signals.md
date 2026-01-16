@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-magnetic-reed-switch-market-growth-5staf/" target="_blank">Singapore Magnetic Reed Switch Market Growth Signals</a></p>

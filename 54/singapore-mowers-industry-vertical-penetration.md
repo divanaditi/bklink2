@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mowers-industry-vertical-penetration-xnq6c/" target="_blank">Singapore Mowers Industry Vertical Penetration</a></p>

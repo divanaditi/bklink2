@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-developers-thermal-papers-market-industry-ap4nf/" target="_blank">Malaysia Developers for Thermal Papers Market Industry Structure Trends</a></p>

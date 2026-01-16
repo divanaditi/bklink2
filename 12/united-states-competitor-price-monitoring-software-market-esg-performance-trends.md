@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-competitor-price-monitoring-software-verff/" target="_blank">United States Competitor Price Monitoring Software Market ESG Performance Trends</a></p>

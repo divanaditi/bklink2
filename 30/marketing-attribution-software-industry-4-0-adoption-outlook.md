@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marketing-attribution-software-industry-40-adoption-bzuwf/" target="_blank">Marketing Attribution Software Industry 4.0 Adoption Outlook</a></p>

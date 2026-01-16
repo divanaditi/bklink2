@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plc-scada-dcs-training-market-innovation-technology-adoption-jwbwe/" target="_blank">Plc, Scada, And Dcs Training Market Innovation Technology Adoption</a></p>

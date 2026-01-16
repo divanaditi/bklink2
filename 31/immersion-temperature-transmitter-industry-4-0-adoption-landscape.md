@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/immersion-temperature-transmitter-industry-40-adoption-landscape-kv69e/" target="_blank">Immersion Temperature Transmitter Industry 4.0 Adoption Landscape</a></p>

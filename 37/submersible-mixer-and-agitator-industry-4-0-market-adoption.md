@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/submersible-mixer-agitator-industry-40-market-adoption-9gcaf/" target="_blank">Submersible Mixer And Agitator Industry 4.0 Market Adoption</a></p>

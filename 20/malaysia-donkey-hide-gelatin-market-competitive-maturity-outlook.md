@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-donkey-hide-gelatin-market-competitive-fhr8f/" target="_blank">Malaysia Donkey-Hide Gelatin Market Competitive Maturity Outlook</a></p>

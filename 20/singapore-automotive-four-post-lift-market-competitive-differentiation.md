@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-four-post-lift-market-competitive-fzsff/" target="_blank">Singapore Automotive Four-post Lift Market Competitive Differentiation</a></p>

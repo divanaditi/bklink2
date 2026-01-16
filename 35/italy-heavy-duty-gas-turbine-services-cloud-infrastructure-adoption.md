@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-heavy-duty-gas-turbine-services-cloud-infrastructure-xnvxe/" target="_blank">Italy Heavy-duty Gas Turbine Services Cloud Infrastructure Adoption</a></p>

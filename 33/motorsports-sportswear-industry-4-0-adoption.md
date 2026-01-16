@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motorsports-sportswear-industry-40-adoption-crimson-harbor-ventures-tjyrf/" target="_blank">Motorsports Sportswear Industry 4.0 Adoption</a></p>

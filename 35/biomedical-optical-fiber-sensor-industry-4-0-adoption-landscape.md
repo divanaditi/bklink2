@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomedical-optical-fiber-sensor-industry-40-adoption-rgmhf/" target="_blank">Biomedical Optical Fiber Sensor Industry 4.0 Adoption Landscape</a></p>

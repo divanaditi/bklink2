@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shaking-water-baths-industry-40-adoption-outlook-sqvve/" target="_blank">Shaking Water Baths Industry 4.0 Adoption Outlook</a></p>

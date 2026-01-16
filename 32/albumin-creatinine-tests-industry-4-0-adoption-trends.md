@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/albumin-creatinine-tests-industry-40-adoption-osxvf/" target="_blank">Albumin & Creatinine Tests Industry 4.0 Adoption Trends</a></p>

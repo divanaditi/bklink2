@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-accelerator-pedal-module-market-intelligence-dpzgf/" target="_blank">Singapore Accelerator Pedal Module Market Intelligence and Outlook</a></p>

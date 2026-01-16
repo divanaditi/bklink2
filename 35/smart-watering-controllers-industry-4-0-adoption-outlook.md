@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-watering-controllers-industry-40-adoption-e90ce/" target="_blank">Smart Watering Controllers Industry 4.0 Adoption Outlook</a></p>

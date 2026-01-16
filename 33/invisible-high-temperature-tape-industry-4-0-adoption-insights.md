@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invisible-high-temperature-tape-industry-eslkf/" target="_blank">Invisible High-temperature Tape Industry 4.0 Adoption Insights</a></p>

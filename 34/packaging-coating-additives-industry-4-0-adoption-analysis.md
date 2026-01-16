@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-coating-additives-industry-40-adoption-analysis-qxsqe/" target="_blank">Packaging Coating Additives Industry 4.0 Adoption Analysis</a></p>

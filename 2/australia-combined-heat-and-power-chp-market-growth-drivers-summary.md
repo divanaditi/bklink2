@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-combined-heat-power-chp-market-growth-drivers-b9jbf/" target="_blank">Australia Combined Heat and Power (CHP) Market Growth Drivers Summary</a></p>

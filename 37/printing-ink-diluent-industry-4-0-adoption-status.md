@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/printing-ink-diluent-industry-40-adoption-status-dataspherescope-xgeff/" target="_blank">Printing Ink Diluent Industry 4.0 Adoption Status</a></p>

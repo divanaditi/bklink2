@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-based-recommendation-engine-strategic-recommendations-3jgpf/" target="_blank">Latin America Ai-based Recommendation Engine Strategic Recommendations</a></p>

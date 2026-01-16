@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-silicon-carbide-discrete-devices-hoqjf/" target="_blank">Middle East and Africa Silicon Carbide Discrete Devices Market Opportunity Summary</a></p>

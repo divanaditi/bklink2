@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-b2b-telecommunication-market-taclf/" target="_blank">Middle East and Africa B2B Telecommunication Market Executive Overview</a></p>

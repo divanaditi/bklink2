@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-based-fleet-management-industry-40-si7ze/" target="_blank">Iot-based Fleet Management Industry 4.0 Adoption Benchmark</a></p>

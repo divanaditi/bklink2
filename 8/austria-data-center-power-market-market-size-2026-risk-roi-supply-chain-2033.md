@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/austria-data-center-power-market-size-2026-risk-roi-supply-cuxwe/" target="_blank">Austria Data Center Power Market Market Size 2026 | Risk, ROI & Supply Chain 2033</a></p>

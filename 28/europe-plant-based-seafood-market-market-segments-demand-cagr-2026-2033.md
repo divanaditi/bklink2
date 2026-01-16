@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-plant-based-seafood-market-segments-demand-fi9jf/" target="_blank">Europe Plant-based Seafood Market Market Segments, Demand & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-single-turn-absolute-encoder-industry-ecosystem-analysis-wtixe/" target="_blank">Italy Single-turn Absolute Encoder Industry Ecosystem Analysis</a></p>

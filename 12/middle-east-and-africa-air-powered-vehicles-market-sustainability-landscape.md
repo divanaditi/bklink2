@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-air-powered-vehicles-market-sustainability-p91af/" target="_blank">Middle East and Africa Air Powered Vehicles Market Sustainability Landscape</a></p>

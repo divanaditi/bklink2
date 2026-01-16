@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vape-professional-industry-40-adoption-analysis-cipherfactalyzeedge-nscjf/" target="_blank">Vape Professional Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temperature-controlled-logistics-life-science-industry-nxorf/" target="_blank">Temperature Controlled Logistics For Life Science Industry 4.0 Adoption</a></p>

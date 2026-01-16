@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-secondary-assembly-engineering-1j4rf/" target="_blank">Semiconductor Secondary Assembly Engineering Industry 4.0 Adoption Insights</a></p>

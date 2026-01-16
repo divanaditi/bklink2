@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laparoscopic-minimally-invasive-surgery-market-innovation-w6uyf/" target="_blank">Laparoscopic Minimally Invasive Surgery Market Innovation Forecast</a></p>

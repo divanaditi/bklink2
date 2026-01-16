@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dichroic-filters-industry-40-adoption-nv8xe/" target="_blank">Dichroic Filters Industry 4.0 Adoption Trends</a></p>

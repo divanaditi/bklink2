@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-multifunctional-interactive-sensor-market-risk-xcxnf/" target="_blank">Brazil Multifunctional Interactive Sensor Market Risk Assessment</a></p>

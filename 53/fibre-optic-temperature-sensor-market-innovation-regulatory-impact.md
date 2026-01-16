@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fibre-optic-temperature-sensor-market-innovation-kf7of/" target="_blank">Fibre Optic Temperature Sensor Market Innovation Regulatory Impact</a></p>

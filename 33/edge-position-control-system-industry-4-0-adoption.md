@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/edge-position-control-system-industry-40-adoption-vs1rf/" target="_blank">Edge Position Control System Industry 4.0 Adoption</a></p>

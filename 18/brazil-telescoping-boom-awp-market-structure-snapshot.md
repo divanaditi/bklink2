@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-telescoping-boom-awp-market-sstie/" target="_blank">Brazil Telescoping Boom AWP Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyglyceryl-2-lanolin-alcohol-ether-market-innovation-ngbke/" target="_blank">Polyglyceryl-2 Lanolin Alcohol Ether Market Innovation Environment</a></p>

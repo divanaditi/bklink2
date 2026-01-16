@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-straightener-market-innovation-competitive-hl8rf/" target="_blank">Hair Straightener Market Innovation Competitive Impact</a></p>

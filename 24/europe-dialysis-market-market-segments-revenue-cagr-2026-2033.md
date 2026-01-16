@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dialysis-market-segments-revenue-cagr-fx08f/" target="_blank">Europe Dialysis Market Market Segments, Revenue & CAGR 2026-2033</a></p>

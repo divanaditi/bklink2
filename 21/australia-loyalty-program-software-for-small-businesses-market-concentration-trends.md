@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-loyalty-program-software-small-businesses-market-z6c1e/" target="_blank">Australia Loyalty Program Software for Small Businesses Market Concentration Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-canoe-kayak-clothing-market-sustainability-lwyle/" target="_blank">Europe Canoe And Kayak Clothing Market Sustainability Competitive Advantage</a></p>

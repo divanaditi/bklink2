@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implantable-remote-patient-monitoring-devices-industry-0l6yf/" target="_blank">Implantable Remote Patient Monitoring Devices Industry 4.0 Adoption Outlook</a></p>

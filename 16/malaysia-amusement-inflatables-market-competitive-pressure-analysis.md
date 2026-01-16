@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-amusement-inflatables-market-competitive-vuz5f/" target="_blank">Malaysia Amusement Inflatables Market Competitive Pressure Analysis</a></p>

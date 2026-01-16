@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-trochar-market-industry-power-ndihe/" target="_blank">Latin America Trochar Market Industry Power Dynamics</a></p>

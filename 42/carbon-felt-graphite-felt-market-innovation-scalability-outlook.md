@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-felt-graphite-market-innovation-scalability-outlook-4xuef/" target="_blank">Carbon Felt & Graphite Felt Market Innovation Scalability Outlook</a></p>

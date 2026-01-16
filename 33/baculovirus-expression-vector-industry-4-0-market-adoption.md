@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baculovirus-expression-vector-industry-40-market-yvygf/" target="_blank">Baculovirus Expression Vector Industry 4.0 Market Adoption</a></p>

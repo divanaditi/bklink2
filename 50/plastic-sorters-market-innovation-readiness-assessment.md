@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-sorters-market-innovation-readiness-assessment-hnc6e/" target="_blank">Plastic Sorters Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-shot-blasting-abrasives-5vzof/" target="_blank">Middle East and Africa Shot Blasting Abrasives Market Growth Perspective</a></p>

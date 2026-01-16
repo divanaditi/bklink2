@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bourbon-professional-market-innovation-adoption-barriers-miqrf/" target="_blank">Bourbon Professional Market Innovation Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plant-vaccine-funding-capital-trends-fq0yf/" target="_blank">Latin America Plant Vaccine Funding and Capital Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thrombotic-thrombocytopenic-purpura-treatment-gs3jf/" target="_blank">Brazil Thrombotic Thrombocytopenic Purpura Treatment Market Performance Perspective</a></p>

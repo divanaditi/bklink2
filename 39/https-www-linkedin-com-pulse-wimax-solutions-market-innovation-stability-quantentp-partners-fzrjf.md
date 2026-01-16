@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wimax-solutions-market-innovation-stability-quantentp-partners-fzrjf/" target="_blank">https://www.linkedin.com/pulse/wimax-solutions-market-innovation-stability-quantentp-partners-fzrjf/</a></p>

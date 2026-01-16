@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pediatric-anesthesia-machine-industry-40-adoption-ug5af/" target="_blank">Pediatric Anesthesia Machine Industry 4.0 Adoption Outlook</a></p>

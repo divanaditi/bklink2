@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pmma-modified-resin-industry-40-adoption-landscape-nbo5e/" target="_blank">Pmma Modified Resin Industry 4.0 Adoption Landscape</a></p>

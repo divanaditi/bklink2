@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-destructive-testing-devices-jvumf/" target="_blank">Middle East and Africa Non-destructive Testing Devices Market Signals and Insights</a></p>

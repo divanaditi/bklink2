@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-light-truck-riskreward-evaluation-a1amf/" target="_blank">Latin America Electric Light Truck Risk–Reward Evaluation</a></p>

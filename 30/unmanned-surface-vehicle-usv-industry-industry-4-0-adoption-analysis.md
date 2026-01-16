@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unmanned-surface-vehicle-usv-industry-40-adoption-ofqvf/" target="_blank">Unmanned Surface Vehicle (usv) Industry Industry 4.0 Adoption Analysis</a></p>

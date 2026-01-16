@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-drying-cabinet-market-innovation-structural-impact-i9gof/" target="_blank">Medical Drying Cabinet Market Innovation Structural Impact</a></p>

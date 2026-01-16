@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-window-digital-signage-market-readiness-ea39f/" target="_blank">Singapore Window Digital Signage Market Readiness and Outlook</a></p>

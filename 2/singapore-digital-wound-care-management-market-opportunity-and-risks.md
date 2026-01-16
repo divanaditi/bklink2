@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-digital-wound-care-management-market-opportunity-y4lif/" target="_blank">Singapore Digital Wound Care Management Market Opportunity and Risks</a></p>

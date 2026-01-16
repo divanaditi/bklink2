@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vortex-trichome-separator-industry-40-adoption-9tm6f/" target="_blank">Vortex Trichome Separator Industry 4.0 Adoption Benchmark</a></p>

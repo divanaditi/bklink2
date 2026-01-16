@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dc-variable-frequency-drive-market-innovation-j7xdf/" target="_blank">Dc Variable Frequency Drive Market Innovation Trajectory</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seat-covers-industry-40-adoption-benchmark-alphawave-market-dvhze/" target="_blank">Seat Covers Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-video-cameras-market-boardroom-fxhdf/" target="_blank">Europe Industrial Video Cameras Market Boardroom Insights</a></p>

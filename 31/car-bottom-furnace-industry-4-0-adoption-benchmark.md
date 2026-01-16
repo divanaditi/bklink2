@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-bottom-furnace-industry-40-adoption-dc0ae/" target="_blank">Car Bottom Furnace Industry 4.0 Adoption Benchmark</a></p>

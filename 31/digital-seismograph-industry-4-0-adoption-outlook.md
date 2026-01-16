@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-seismograph-industry-40-adoption-outlook-lexexp-network-gjgqe/" target="_blank">Digital Seismograph Industry 4.0 Adoption Outlook</a></p>

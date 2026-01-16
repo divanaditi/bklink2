@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/land-based-recirculating-aquaculture-system-cdelf/" target="_blank">Land-based Recirculating Aquaculture System Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

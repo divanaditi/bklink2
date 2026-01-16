@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-cabinets-industry-40-adoption-trends-ofepf/" target="_blank">Network Cabinets Industry 4.0 Adoption Trends</a></p>

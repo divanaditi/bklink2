@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lightweight-slewing-bearings-industry-40-adoption-gtc4f/" target="_blank">Lightweight Slewing Bearings Industry 4.0 Adoption Status</a></p>

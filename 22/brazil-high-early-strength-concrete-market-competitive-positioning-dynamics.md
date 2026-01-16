@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-early-strength-concrete-market-vgkkf/" target="_blank">Brazil High Early Strength Concrete Market Competitive Positioning Dynamics</a></p>

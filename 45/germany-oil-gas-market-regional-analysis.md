@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-oil-gas-market-regional-analysis-nextview-market-analytics-fbv4f/" target="_blank">Germany Oil & Gas Market Regional Analysis</a></p>

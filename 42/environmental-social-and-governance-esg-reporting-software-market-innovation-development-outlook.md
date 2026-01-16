@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-social-governance-esg-reporting-software-ozdlf/" target="_blank">Environmental, Social, And Governance (esg) Reporting Software Market Innovation Development Outlook</a></p>

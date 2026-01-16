@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grease-sulfate-compound-industry-40-adoption-quantalx-group-oyk4f/" target="_blank">Grease Of Sulfate Compound Industry 4.0 Adoption</a></p>

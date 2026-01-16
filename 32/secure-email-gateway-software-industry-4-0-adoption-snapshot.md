@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/secure-email-gateway-software-industry-40-adoption-ure1f/" target="_blank">Secure Email Gateway Software Industry 4.0 Adoption Snapshot</a></p>

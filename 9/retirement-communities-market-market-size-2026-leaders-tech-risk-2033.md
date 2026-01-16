@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retirement-communities-market-size-2026-leaders-q0mif/" target="_blank">Retirement Communities Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

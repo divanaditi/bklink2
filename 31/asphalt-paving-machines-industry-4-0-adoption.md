@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asphalt-paving-machines-industry-40-adoption-digipulse-research-fec1e/" target="_blank">Asphalt Paving Machines Industry 4.0 Adoption</a></p>

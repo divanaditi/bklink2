@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bone-densitometers-industry-40-adoption-landscape-zsokf/" target="_blank">Bone Densitometers Industry 4.0 Adoption Landscape</a></p>

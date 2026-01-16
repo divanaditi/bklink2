@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-plows-industry-40-adoption-ls7sf/" target="_blank">Agricultural Plows Industry 4.0 Adoption</a></p>

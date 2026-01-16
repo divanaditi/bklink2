@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermoplastic-films-market-signals-g4oof/" target="_blank">Middle East and Africa Thermoplastic Films Market Signals Overview</a></p>

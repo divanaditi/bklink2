@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-radiant-heater-industry-40-adoption-snapshot-trendlytichub-sti2f/" target="_blank">Mobile Radiant Heater Industry 4.0 Adoption Snapshot</a></p>

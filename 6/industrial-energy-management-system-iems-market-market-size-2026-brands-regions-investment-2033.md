@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-energy-management-system-iems-market-lwhkf/" target="_blank">Industrial Energy Management System (IEMS) Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

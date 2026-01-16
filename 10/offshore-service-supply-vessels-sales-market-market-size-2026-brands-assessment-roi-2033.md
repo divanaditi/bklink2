@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-service-supply-vessels-sales-market-size-2026-kt70f/" target="_blank">Offshore Service & Supply Vessels Sales Market Market Size 2026 | Brands, Assessment & ROI 2033</a></p>

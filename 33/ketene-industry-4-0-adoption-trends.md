@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ketene-industry-40-adoption-trends-nebula-ember-ventures-evtvf/" target="_blank">Ketene Industry 4.0 Adoption Trends</a></p>

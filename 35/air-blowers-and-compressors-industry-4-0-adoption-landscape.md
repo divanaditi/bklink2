@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-blowers-compressors-industry-40-adoption-landscape-7whuf/" target="_blank">Air Blowers And Compressors Industry 4.0 Adoption Landscape</a></p>

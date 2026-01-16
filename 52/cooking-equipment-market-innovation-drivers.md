@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooking-equipment-market-innovation-drivers-intellicadataminds-afkhf/" target="_blank">Cooking Equipment Market Innovation Drivers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-direct-injection-plasma-spray-spqsf/" target="_blank">North America Direct Injection Plasma Spray Gun Market Sustainability Compliance Outlook</a></p>

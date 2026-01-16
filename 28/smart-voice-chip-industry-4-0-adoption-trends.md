@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-voice-chip-industry-40-adoption-trends-syi3f/" target="_blank">Smart Voice Chip Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-natural-gas-chromatograph-market-resource-efficiency-nixpf/" target="_blank">North America Natural Gas Chromatograph Market Resource Efficiency Trends</a></p>

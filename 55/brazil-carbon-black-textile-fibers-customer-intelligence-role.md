@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-carbon-black-textile-fibers-customer-intelligence-m8a0f/" target="_blank">Brazil Carbon Black Textile Fibers Customer Intelligence Role</a></p>

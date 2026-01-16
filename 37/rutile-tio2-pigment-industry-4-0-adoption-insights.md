@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rutile-tio2-pigment-industry-40-adoption-insights-web-wave-trends-bdgmf/" target="_blank">Rutile Tio2 Pigment Industry 4.0 Adoption Insights</a></p>

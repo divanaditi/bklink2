@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/on-board-oxygen-generating-system-industry-gmfef/" target="_blank">On-board Oxygen Generating System Industry 4.0 Adoption Trends</a></p>

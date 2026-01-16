@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/net-zero-energy-buildings-nzebs-market-size-2026-leaders-agbqf/" target="_blank">Net Zero Energy Buildings NZEBs Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

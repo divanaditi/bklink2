@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cbd-oil-beauty-products-industry-40-wc0gc/" target="_blank">Cbd Oil In Beauty Products Industry 4.0 Adoption Trends</a></p>

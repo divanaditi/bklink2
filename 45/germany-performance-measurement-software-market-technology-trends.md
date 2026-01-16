@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-performance-measurement-software-market-pnkjf/" target="_blank">Germany Performance Measurement Software Market Technology Trends</a></p>

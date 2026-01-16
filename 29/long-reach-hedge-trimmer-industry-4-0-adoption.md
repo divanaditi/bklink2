@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-reach-hedge-trimmer-industry-40-adoption-analomiq-f7z2f/" target="_blank">Long Reach Hedge Trimmer Industry 4.0 Adoption</a></p>

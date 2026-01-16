@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-pancreas-systems-industry-40-adoption-qq2cf/" target="_blank">Artificial Pancreas Systems Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dust-collector-explosion-vent-industry-40-adoption-insights-mfoxe/" target="_blank">Dust Collector Explosion Vent Industry 4.0 Adoption Insights</a></p>

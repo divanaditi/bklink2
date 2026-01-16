@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-acetoacetamide-aamid-market-jaamf/" target="_blank">United States Acetoacetamide (aamid) Market Partnership Trends</a></p>

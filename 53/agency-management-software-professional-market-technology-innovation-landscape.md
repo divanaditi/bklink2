@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agency-management-software-professional-yzuef/" target="_blank">Agency Management Software Professional Market Technology Innovation Landscape</a></p>

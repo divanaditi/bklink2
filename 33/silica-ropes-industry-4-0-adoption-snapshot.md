@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silica-ropes-industry-40-adoption-snapshot-jcwgf/" target="_blank">Silica Ropes Industry 4.0 Adoption Snapshot</a></p>

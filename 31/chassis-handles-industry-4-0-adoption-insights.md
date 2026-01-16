@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chassis-handles-industry-40-adoption-insights-insightqube-lvj2e/" target="_blank">Chassis Handles Industry 4.0 Adoption Insights</a></p>

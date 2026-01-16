@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/guaiacol-carbonate-cas-553-17-3-market-innovation-ubnsf/" target="_blank">Guaiacol Carbonate Cas 553-17-3 Market Innovation Competitive Impact</a></p>

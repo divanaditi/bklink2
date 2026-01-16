@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kinesiology-therapeutic-kt-tape-market-zwdce/" target="_blank">Latin America Kinesiology Therapeutic (KT) Tape Market Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-performance-video-intelligent-analysis-umf9f/" target="_blank">Latin America High-performance Video Intelligent Analysis Platform Industry Outlook 2030+</a></p>

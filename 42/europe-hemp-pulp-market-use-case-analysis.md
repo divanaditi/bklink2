@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hemp-pulp-market-use-case-analysis-snl7f/" target="_blank">Europe Hemp Pulp Market Use-Case Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-medical-exam-gloves-industry-40-adoption-bqwpf/" target="_blank">Disposable Medical Exam Gloves Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-2-hydroxy-4-phenylbutyrate-industry-40-7ozuf/" target="_blank">Ethyl -2-hydroxy-4-phenylbutyrate Industry 4.0 Adoption Snapshot</a></p>

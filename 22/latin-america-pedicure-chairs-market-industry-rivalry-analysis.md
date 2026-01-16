@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pedicure-chairs-market-industry-3aqzf/" target="_blank">Latin America Pedicure Chairs Market Industry Rivalry Analysis</a></p>

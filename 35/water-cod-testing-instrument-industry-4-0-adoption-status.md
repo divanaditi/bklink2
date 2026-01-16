@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-cod-testing-instrument-industry-40-adoption-status-nir7e/" target="_blank">Water Cod Testing Instrument Industry 4.0 Adoption Status</a></p>

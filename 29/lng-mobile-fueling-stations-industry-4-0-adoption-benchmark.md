@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lng-mobile-fueling-stations-industry-40-adoption-benchmark-8r9rf/" target="_blank">Lng Mobile Fueling Stations Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/regulatory-data-industry-40-adoption-snapshot-dgflf/" target="_blank">Regulatory Data Industry 4.0 Adoption Snapshot</a></p>

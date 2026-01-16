@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hemorrhoid-treatment-devices-market-qxjre/" target="_blank">Latin America Hemorrhoid Treatment Devices Market Competitive Intensity Evaluation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-polyvinyl-chloride-strip-curtain-k2baf/" target="_blank">Brazil Polyvinyl Chloride Strip Curtain Market Strategic Industry Competition</a></p>

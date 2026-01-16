@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-internal-combustion-engine-ice-market-segments-kbayf/" target="_blank">Europe Internal Combustion Engine (ICE) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

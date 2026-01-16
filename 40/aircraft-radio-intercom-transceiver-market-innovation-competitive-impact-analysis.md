@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-radio-intercom-transceiver-market-innovation-dgatf/" target="_blank">Aircraft Radio Intercom Transceiver Market Innovation Competitive Impact Analysis</a></p>

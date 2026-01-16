@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-outdoor-fire-hydrant-market-strategy-bx2af/" target="_blank">Middle East and Africa Outdoor Fire Hydrant Market Strategy Overview</a></p>

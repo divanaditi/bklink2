@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-grade-anhydrous-piperazine-industry-l1jmf/" target="_blank">Pharmaceutical Grade Anhydrous Piperazine Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-connector-industry-40-adoption-status-dvenf/" target="_blank">Compact Connector Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-frame-panel-pc-industry-40-adoption-outlook-lexynm-analytics-tzdmf/" target="_blank">Open-frame Panel Pc Industry 4.0 Adoption Outlook</a></p>

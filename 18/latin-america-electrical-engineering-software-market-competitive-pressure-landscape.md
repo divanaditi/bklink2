@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electrical-engineering-software-market-wmdpe/" target="_blank">Latin America Electrical Engineering Software Market Competitive Pressure Landscape</a></p>

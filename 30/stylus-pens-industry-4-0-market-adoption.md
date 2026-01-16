@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stylus-pens-industry-40-market-adoption-digital-elite-services-37fwf/" target="_blank">Stylus Pens Industry 4.0 Market Adoption</a></p>

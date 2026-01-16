@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-hyperbaric-oxygen-chamber-industry-40-adoption-gn2gf/" target="_blank">Medical Hyperbaric Oxygen Chamber Industry 4.0 Adoption Benchmark</a></p>

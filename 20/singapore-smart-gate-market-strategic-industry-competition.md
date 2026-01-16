@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-gate-market-strategic-industry-4bsef/" target="_blank">Singapore Smart Gate Market Strategic Industry Competition</a></p>

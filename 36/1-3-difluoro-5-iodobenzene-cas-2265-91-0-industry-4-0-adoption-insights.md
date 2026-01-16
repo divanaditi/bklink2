@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/13-difluoro-5-iodobenzene-cas-2265-91-0-industry-6ts3f/" target="_blank">1,3-difluoro-5-iodobenzene Cas 2265-91-0 Industry 4.0 Adoption Insights</a></p>

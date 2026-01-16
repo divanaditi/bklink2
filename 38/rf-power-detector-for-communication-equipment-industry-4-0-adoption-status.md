@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-power-detector-communication-equipment-industry-dx2vf/" target="_blank">Rf Power Detector For Communication Equipment Industry 4.0 Adoption Status</a></p>

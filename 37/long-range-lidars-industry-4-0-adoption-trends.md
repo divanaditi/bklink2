@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-range-lidars-industry-40-adoption-rf2hc/" target="_blank">Long-range Lidars Industry 4.0 Adoption Trends</a></p>

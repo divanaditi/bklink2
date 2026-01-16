@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-america-offshore-energy-market-size-2026-brands-yekzf/" target="_blank">South America Offshore Energy Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

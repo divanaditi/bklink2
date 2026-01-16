@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robotic-screwdriver-industry-40-adoption-insights-a4gxf/" target="_blank">Robotic Screwdriver Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-air-nga-battery-market-innovation-technology-cm31f/" target="_blank">Metal-air Nga Battery Market Innovation Technology Roadmap</a></p>

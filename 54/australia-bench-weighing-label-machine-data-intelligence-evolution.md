@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-bench-weighing-label-machine-data-intelligence-kqevf/" target="_blank">Australia Bench Weighing Label Machine Data Intelligence Evolution</a></p>

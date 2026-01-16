@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mould-incubator-industry-40-adoption-outlook-futurefocus-market-63tdf/" target="_blank">Mould Incubator Industry 4.0 Adoption Outlook</a></p>

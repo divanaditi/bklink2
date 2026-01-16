@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-phytosphingosine-powder-market-vsggf/" target="_blank">North America Phytosphingosine Powder Market Snapshot</a></p>

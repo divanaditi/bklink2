@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ldpe-geomembrane-industry-40-adoption-analysis-c5z5e/" target="_blank">Ldpe Geomembrane Industry 4.0 Adoption Analysis</a></p>

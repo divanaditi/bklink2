@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/night-observation-device-nod-industry-40-adoption-landscape-v5fuf/" target="_blank">Night Observation Device (nod) Industry 4.0 Adoption Landscape</a></p>

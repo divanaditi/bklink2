@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pharmacovigilance-pv-outsourcing-market-nhqjf/" target="_blank">South Korea Pharmacovigilance (PV) Outsourcing Market Leadership Dynamics</a></p>

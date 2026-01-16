@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hvac-thermal-management-industry-40-adoption-pvmae/" target="_blank">Hvac Thermal Management Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diamond-hand-pad-industry-40-adoption-deep-data-insights-bi5hf/" target="_blank">Diamond Hand Pad Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/study-stationery-industry-40-market-adoption-k0ggf/" target="_blank">Study Stationery Industry 4.0 Market Adoption</a></p>

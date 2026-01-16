@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-driving-truck-technology-industry-40-adoption-5jssf/" target="_blank">Self-driving Truck Technology Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-bromobenzophenone-industry-40-market-adoption-quantentp-partners-aih8f/" target="_blank">https://www.linkedin.com/pulse/4-bromobenzophenone-industry-40-market-adoption-quantentp-partners-aih8f/</a></p>

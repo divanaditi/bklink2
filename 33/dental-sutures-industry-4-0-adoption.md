@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-sutures-industry-40-adoption-trendclysm-qjv2f/" target="_blank">Dental Sutures Industry 4.0 Adoption</a></p>

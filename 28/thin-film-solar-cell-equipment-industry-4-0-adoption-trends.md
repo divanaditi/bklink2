@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-film-solar-cell-equipment-industry-40-adoption-smnqf/" target="_blank">Thin Film Solar Cell Equipment Industry 4.0 Adoption Trends</a></p>

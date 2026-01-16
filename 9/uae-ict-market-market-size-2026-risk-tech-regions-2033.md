@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uae-ict-market-size-2026-risk-tech-regions-2033-0cb8e/" target="_blank">UAE ICT Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

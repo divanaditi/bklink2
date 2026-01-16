@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-component-thermally-conductive-structural-adhesive-gxquf/" target="_blank">One-component Thermally Conductive Structural Adhesive Industry 4.0 Adoption Insights</a></p>

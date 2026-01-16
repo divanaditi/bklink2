@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/encryption-key-management-software-professional-5awnf/" target="_blank">Encryption Key Management Software Professional Industry 4.0 Adoption Outlook</a></p>

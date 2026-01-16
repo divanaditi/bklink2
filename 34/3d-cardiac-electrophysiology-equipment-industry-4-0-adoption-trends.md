@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-cardiac-electrophysiology-equipment-industry-40-adoption-dcwuf/" target="_blank">3d Cardiac Electrophysiology Equipment Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metaverse-travel-workforce-transformation-wkjxf/" target="_blank">Latin America Metaverse For Travel Workforce Transformation</a></p>

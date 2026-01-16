@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pr-analytic-software-market-innovation-pipeline-lbsrf/" target="_blank">Pr Analytic Software Market Innovation Pipeline Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-text-mining-market-competitive-maturity-da2ue/" target="_blank">Australia Text Mining Market Competitive Maturity Outlook</a></p>

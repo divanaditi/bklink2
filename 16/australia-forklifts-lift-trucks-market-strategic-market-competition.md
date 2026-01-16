@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-forklifts-lift-trucks-market-strategic-competition-do5uf/" target="_blank">Australia Forklifts & Lift Trucks Market Strategic Market Competition</a></p>

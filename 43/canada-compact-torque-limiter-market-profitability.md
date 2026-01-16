@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-compact-torque-limiter-market-profitability-s6upf/" target="_blank">Canada Compact Torque Limiter Market Profitability</a></p>

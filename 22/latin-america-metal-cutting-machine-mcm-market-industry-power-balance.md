@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metal-cutting-machine-mcm-market-hw7zf/" target="_blank">Latin America Metal Cutting Machine MCM Market Industry Power Balance</a></p>

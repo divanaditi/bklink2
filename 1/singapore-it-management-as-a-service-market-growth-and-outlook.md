@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-management-service-market-growth-outlook-urncf/" target="_blank">Singapore IT Management as a Service Market Growth and Outlook</a></p>

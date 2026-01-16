@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-position-sensors-hydraulic-cylinder-industry-nmdbe/" target="_blank">Linear Position Sensors For Hydraulic Cylinder Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mine-tunnel-repair-machine-industry-40-adoption-outlook-cdrqf/" target="_blank">Mine Tunnel Repair Machine Industry 4.0 Adoption Outlook</a></p>

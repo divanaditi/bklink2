@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portal-slewing-cranes-market-lbgkf/" target="_blank">Middle East and Africa Portal Slewing Cranes Market Outlook Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-discrete-misc-market-environmental-gy8ke/" target="_blank">Europe Discrete Misc Market Environmental Footprint Reduction</a></p>

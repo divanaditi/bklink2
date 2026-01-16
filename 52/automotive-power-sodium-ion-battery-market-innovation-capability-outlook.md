@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-power-sodium-ion-battery-market-dskpe/" target="_blank">Automotive Power Sodium-ion Battery Market Innovation Capability Outlook</a></p>

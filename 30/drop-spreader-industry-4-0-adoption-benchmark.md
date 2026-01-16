@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drop-spreader-industry-40-adoption-benchmark-dxjxf/" target="_blank">Drop Spreader Industry 4.0 Adoption Benchmark</a></p>

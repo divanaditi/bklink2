@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vivarium-management-software-market-industry-mvmae/" target="_blank">Latin America Vivarium Management Software Market Industry Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/global-mine-ventilation-market-innovation-growth-synapse-metrics-8rppf/" target="_blank">Global Mine Ventilation Market Innovation Growth</a></p>

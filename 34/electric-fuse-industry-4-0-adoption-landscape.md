@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-fuse-industry-40-adoption-landscape-smartdata-market-7sgge/" target="_blank">Electric Fuse Industry 4.0 Adoption Landscape</a></p>

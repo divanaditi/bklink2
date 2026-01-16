@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiberglass-reinforced-plastic-frp-coil-industry-sgetf/" target="_blank">Fiberglass Reinforced Plastic (frp) Coil Industry 4.0 Adoption Benchmark</a></p>

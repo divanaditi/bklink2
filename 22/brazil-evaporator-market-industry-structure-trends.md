@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-evaporator-market-industry-structure-trends-vw1pf/" target="_blank">Brazil Evaporator Market Industry Structure Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiator-mounted-load-bank-market-innovation-long-term-3dq2f/" target="_blank">Radiator Mounted Load Bank Market Innovation Long-Term Outlook</a></p>

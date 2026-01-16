@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-intensive-care-bed-market-climate-accountability-mzque/" target="_blank">France Intensive Care Bed Market Climate Accountability Trends</a></p>

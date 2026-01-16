@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conductive-plastic-carbon-based-fillers-industry-xzn9e/" target="_blank">Conductive Plastic With Carbon-based Fillers Industry 4.0 Adoption Snapshot</a></p>

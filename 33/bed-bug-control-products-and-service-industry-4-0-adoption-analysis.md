@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bed-bug-control-products-service-industry-40-adoption-7kaif/" target="_blank">Bed Bug Control Products And Service Industry 4.0 Adoption Analysis</a></p>

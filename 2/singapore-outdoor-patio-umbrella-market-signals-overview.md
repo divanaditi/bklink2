@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-outdoor-patio-umbrella-market-signals-overview-lgh5f/" target="_blank">Singapore Outdoor Patio Umbrella Market Signals Overview</a></p>

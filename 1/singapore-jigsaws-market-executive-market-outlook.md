@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-jigsaws-market-executive-outlook-i5rwf/" target="_blank">Singapore Jigsaws Market Executive Market Outlook</a></p>

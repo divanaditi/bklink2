@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-high-voltage-on-board-charger-market-zkpcf/" target="_blank">United States High Voltage On-board Charger Market Resource Efficiency Trends</a></p>

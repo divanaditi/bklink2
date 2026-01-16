@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-refrigerated-shelves-scalability-limitations-iitwf/" target="_blank">Australia Refrigerated Shelves Scalability Limitations</a></p>

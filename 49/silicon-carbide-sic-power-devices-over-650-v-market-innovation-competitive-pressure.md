@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-carbide-sic-power-devices-over-650-v-market-innovation-61vef/" target="_blank">Silicon Carbide (sic) Power Devices (over 650 V) Market Innovation Competitive Pressure</a></p>

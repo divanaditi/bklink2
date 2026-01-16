@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vivo-preclinical-brain-imaging-devices-industry-agjwf/" target="_blank">In Vivo Preclinical Brain Imaging Devices Industry 4.0 Adoption Landscape</a></p>

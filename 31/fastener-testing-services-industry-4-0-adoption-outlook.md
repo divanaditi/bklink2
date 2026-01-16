@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fastener-testing-services-industry-40-adoption-outlook-6ezbf/" target="_blank">Fastener Testing Services Industry 4.0 Adoption Outlook</a></p>

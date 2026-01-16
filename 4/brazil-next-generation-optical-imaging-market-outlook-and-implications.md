@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-next-generation-optical-imaging-market-outlook-bkyaf/" target="_blank">Brazil Next-Generation Optical Imaging Market Outlook and Implications</a></p>

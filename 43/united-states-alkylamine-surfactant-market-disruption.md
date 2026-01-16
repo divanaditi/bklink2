@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-alkylamine-surfactant-market-disruption-1juqf/" target="_blank">United States Alkylamine Surfactant Market Disruption</a></p>

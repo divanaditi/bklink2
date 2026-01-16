@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-home-desktop-built-kitchen-appliances-long-term-sqa0f/" target="_blank">Brazil Home Desktop And Built In Kitchen Appliances Long-Term Vision</a></p>

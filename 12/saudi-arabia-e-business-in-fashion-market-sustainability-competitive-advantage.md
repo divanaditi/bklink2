@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-e-business-fashion-market-sustainability-yozdf/" target="_blank">Saudi Arabia E-business In Fashion Market Sustainability Competitive Advantage</a></p>

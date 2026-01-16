@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-capacitance-material-industry-40-fi2xe/" target="_blank">Embedded Capacitance Material Industry 4.0 Adoption Analysis</a></p>

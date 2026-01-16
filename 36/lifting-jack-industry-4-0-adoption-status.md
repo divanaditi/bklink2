@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lifting-jack-industry-40-adoption-status-prismedge-market-insights-1cchf/" target="_blank">Lifting Jack Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-drillships-market-strategic-rivalry-outlook-ketpf/" target="_blank">Singapore Drillships Market Strategic Rivalry Outlook</a></p>

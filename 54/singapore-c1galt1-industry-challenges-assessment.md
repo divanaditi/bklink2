@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-c1galt1-industry-challenges-assessment-yjurc/" target="_blank">Singapore C1galt1 Industry Challenges Assessment</a></p>

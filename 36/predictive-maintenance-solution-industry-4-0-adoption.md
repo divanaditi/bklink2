@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/predictive-maintenance-solution-industry-j0euf/" target="_blank">Predictive Maintenance Solution Industry 4.0 Adoption</a></p>

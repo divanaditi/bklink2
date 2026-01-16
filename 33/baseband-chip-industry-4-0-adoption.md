@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baseband-chip-industry-40-adoption-flux-marketing-insight-5nqof/" target="_blank">Baseband Chip Industry 4.0 Adoption</a></p>

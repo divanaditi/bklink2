@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-revolving-floating-crane-barge-market-projections-x03ic/" target="_blank">Singapore Revolving Floating Crane Barge Market Projections</a></p>

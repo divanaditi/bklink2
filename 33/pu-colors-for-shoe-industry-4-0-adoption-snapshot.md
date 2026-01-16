@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pu-colors-shoe-industry-40-adoption-snapshot-8ersf/" target="_blank">Pu Colors For Shoe Industry 4.0 Adoption Snapshot</a></p>

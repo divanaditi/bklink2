@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-polyurethane-pu-foam-market-h4xcf/" target="_blank">Middle East and Africa Polyurethane (PU) Foam Market Trends Summary</a></p>

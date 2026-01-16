@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-affiliate-market-competitive-positioning-dynamics-andve/" target="_blank">Australia Affiliate Market Competitive Positioning Dynamics</a></p>

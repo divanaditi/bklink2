@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-synthetic-leather-market-1qlnf/" target="_blank">Malaysia Automotive Synthetic Leather Market Automation Scalability Trends</a></p>

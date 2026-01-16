@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-laparoscopic-forceps-market-landscape-ibmff/" target="_blank">Singapore Laparoscopic Forceps Market Landscape Summary</a></p>

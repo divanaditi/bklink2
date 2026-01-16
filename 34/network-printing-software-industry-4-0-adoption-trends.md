@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-printing-software-industry-igexf/" target="_blank">Network Printing Software Industry 4.0 Adoption Trends</a></p>

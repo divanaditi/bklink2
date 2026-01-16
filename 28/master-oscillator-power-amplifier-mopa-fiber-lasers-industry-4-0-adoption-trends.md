@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/master-oscillator-power-amplifier-mopa-fiber-lasers-etmgf/" target="_blank">Master Oscillator Power Amplifier (mopa) Fiber Lasers Industry 4.0 Adoption Trends</a></p>

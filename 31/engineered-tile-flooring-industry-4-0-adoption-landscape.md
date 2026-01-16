@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engineered-tile-flooring-industry-40-adoption-bnc9f/" target="_blank">Engineered Tile Flooring Industry 4.0 Adoption Landscape</a></p>

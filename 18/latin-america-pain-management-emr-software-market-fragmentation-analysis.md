@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pain-management-emr-software-ehdge/" target="_blank">Latin America Pain Management EMR Software Market Fragmentation Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-overprint-varnish-market-positioning-bzxsf/" target="_blank">Middle East and Africa Overprint Varnish Market Positioning Summary</a></p>

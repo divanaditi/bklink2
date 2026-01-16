@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-outdoor-ptz-camera-market-ij1ff/" target="_blank">Latin America Outdoor PTZ Camera Market Strategic Rivalry Analysis</a></p>

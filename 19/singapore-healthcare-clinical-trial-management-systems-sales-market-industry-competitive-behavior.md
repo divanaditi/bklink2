@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-healthcare-clinical-trial-management-7edqf/" target="_blank">Singapore Healthcare Clinical Trial Management Systems Sales Market Industry Competitive Behavior</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subsea-umbilical-systems-market-rd-innovation-landscape-lexexh-labs-gtyme/" target="_blank">Subsea Umbilical Systems Market R&D Innovation Landscape</a></p>

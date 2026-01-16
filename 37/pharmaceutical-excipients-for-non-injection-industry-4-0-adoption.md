@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-excipients-non-injection-2beff/" target="_blank">Pharmaceutical Excipients For Non-injection Industry 4.0 Adoption</a></p>

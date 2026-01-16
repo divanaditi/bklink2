@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spending-aviation-market-size-2026-supply-tech-assessment-6ertf/" target="_blank">IT Spending in Aviation Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

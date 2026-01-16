@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-pp-ropes-market-environmental-accountability-kx7be/" target="_blank">Italy Pp Ropes Market Environmental Accountability Trends</a></p>

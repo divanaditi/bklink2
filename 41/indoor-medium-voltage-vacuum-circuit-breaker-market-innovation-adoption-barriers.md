@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-medium-voltage-vacuum-circuit-breaker-2kizf/" target="_blank">Indoor Medium Voltage Vacuum Circuit Breaker Market Innovation Adoption Barriers</a></p>

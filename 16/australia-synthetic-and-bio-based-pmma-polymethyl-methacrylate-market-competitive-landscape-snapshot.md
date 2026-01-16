@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-synthetic-bio-based-pmma-polymethyl-methacrylate-hct1f/" target="_blank">Australia Synthetic and Bio-based PMMA (Polymethyl Methacrylate) Market Competitive Landscape Snapshot</a></p>

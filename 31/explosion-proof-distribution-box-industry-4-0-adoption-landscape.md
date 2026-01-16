@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-distribution-box-industry-40-adoption-qhlhf/" target="_blank">Explosion-proof Distribution Box Industry 4.0 Adoption Landscape</a></p>

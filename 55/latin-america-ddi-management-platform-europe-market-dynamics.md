@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ddi-management-platform-europe-market-dynamics-usegf/" target="_blank">Latin America Ddi Management Platform Europe Market Dynamics</a></p>

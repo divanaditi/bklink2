@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-pheromone-industry-40-market-adoption-bwd5f/" target="_blank">Agricultural Pheromone Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-talent-relationship-management-market-by5kf/" target="_blank">Brazil Talent Relationship Management Market Intelligence Summary</a></p>

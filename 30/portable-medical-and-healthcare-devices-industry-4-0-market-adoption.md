@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-medical-healthcare-devices-industry-0wwtf/" target="_blank">Portable Medical And Healthcare Devices Industry 4.0 Market Adoption</a></p>

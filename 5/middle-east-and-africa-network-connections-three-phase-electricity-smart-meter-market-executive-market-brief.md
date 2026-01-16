@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-network-connections-gl2ff/" target="_blank">Middle East and Africa Network Connections Three Phase Electricity Smart Meter Market Executive Market Brief</a></p>

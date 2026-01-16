@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-bathroom-shower-industry-40-adoption-benchmark-nf4ef/" target="_blank">Modular Bathroom And Shower Industry 4.0 Adoption Benchmark</a></p>

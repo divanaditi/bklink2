@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-x-ray-cameras-market-innovation-technology-ljj7f/" target="_blank">Veterinary X-ray Cameras Market Innovation Technology Roadmap</a></p>

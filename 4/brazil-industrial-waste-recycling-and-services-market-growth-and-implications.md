@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-waste-recycling-services-market-qvrwf/" target="_blank">Brazil Industrial Waste Recycling and Services Market Growth and Implications</a></p>

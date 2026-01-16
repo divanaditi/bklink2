@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfluorotri-n-butylamine-industry-40-adoption-outlook-69xxf/" target="_blank">Perfluorotri-n-butylamine Industry 4.0 Adoption Outlook</a></p>

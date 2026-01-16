@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-powder-coatings-market-drivers-8iz2f/" target="_blank">Latin America Industrial Powder Coatings Market Drivers and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-inorganic-zinc-coatings-market-competition-ntbkf/" target="_blank">Singapore Inorganic Zinc Coatings Market Competition Assessment</a></p>

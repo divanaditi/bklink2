@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ethylhexanoic-acid-zinc-salt-cas-136-53-8-r415f/" target="_blank">Singapore Ethylhexanoic Acid Zinc Salt Cas 136-53-8 Market ESG Impact Overview</a></p>

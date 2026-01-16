@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/second-generation-fluorine-refrigerants-industry-40-market-u70zf/" target="_blank">Second Generation Fluorine Refrigerants Industry 4.0 Market Adoption</a></p>

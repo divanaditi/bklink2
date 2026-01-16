@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-high-voltage-direct-current-hvdc-izwie/" target="_blank">France High Voltage Direct Current (hvdc) Valves Market Climate Accountability Trends</a></p>

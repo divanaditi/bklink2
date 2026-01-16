@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-general-pelvic-endoscopic-surgery-devices-s4nuf/" target="_blank">Singapore General and Pelvic Endoscopic Surgery Devices Market Strategic Perspective</a></p>

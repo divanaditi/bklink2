@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-party-supplies-market-strategic-competition-landscape-1m67f/" target="_blank">Brazil Party Supplies Market Strategic Competition Landscape</a></p>

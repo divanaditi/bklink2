@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-eye-patch-industry-40-adoption-trends-1hsnf/" target="_blank">Steam Eye Patch Industry 4.0 Adoption Trends</a></p>

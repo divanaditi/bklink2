@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanoencapsulation-food-products-industry-40-sbfce/" target="_blank">Nanoencapsulation For Food Products Industry 4.0 Adoption Snapshot</a></p>

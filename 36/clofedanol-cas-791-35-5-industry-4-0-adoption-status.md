@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clofedanol-cas-791-35-5-industry-40-adoption-8fluf/" target="_blank">Clofedanol (cas 791-35-5) Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oxazoline-cas-27341-52-2-industry-40-adoption-landscape-rbfqf/" target="_blank">Oxazoline Cas 27341-52-2 Industry 4.0 Adoption Landscape</a></p>

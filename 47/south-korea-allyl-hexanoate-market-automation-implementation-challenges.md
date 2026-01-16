@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-allyl-hexanoate-market-automation-03gje/" target="_blank">South Korea Allyl Hexanoate Market Automation Implementation Challenges</a></p>

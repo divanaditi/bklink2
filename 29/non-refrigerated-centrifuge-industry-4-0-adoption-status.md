@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-refrigerated-centrifuge-industry-40-adoption-cen4f/" target="_blank">Non Refrigerated Centrifuge Industry 4.0 Adoption Status</a></p>

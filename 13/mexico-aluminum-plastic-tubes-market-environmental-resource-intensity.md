@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-aluminum-plastic-tubes-market-environmental-mrcue/" target="_blank">Mexico Aluminum Plastic Tubes Market Environmental Resource Intensity</a></p>

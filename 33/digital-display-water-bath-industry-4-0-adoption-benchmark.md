@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-display-water-bath-industry-40-adoption-benchmark-7bxyc/" target="_blank">Digital Display Water-bath Industry 4.0 Adoption Benchmark</a></p>

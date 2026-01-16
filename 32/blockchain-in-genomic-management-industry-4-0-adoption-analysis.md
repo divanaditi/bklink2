@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-genomic-management-industry-40-ymo5f/" target="_blank">Blockchain In Genomic Management Industry 4.0 Adoption Analysis</a></p>

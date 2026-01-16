@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toothpaste-thickeners-industry-40-adoption-insights-surveytrail-5wyue/" target="_blank">Toothpaste Thickeners Industry 4.0 Adoption Insights</a></p>

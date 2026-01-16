@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-patrol-ship-market-opportunity-qdhcf/" target="_blank">Latin America Patrol Ship Market Opportunity Signals</a></p>

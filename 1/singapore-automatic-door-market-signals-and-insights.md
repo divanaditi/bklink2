@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automatic-door-market-signals-insights-uh5kf/" target="_blank">Singapore Automatic Door Market Signals and Insights</a></p>

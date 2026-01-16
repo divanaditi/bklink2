@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-phone-chipsets-industry-40-adoption-mf08e/" target="_blank">Mobile Phone Chipsets Industry 4.0 Adoption Trends</a></p>

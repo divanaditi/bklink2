@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-ultracapacitors-industry-40-adoption-vtqtf/" target="_blank">Aerospace Ultracapacitors Industry 4.0 Adoption Snapshot</a></p>

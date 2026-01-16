@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hyperspectral-camera-market-innovation-technology-taq8f/" target="_blank">Hyperspectral Camera Market Innovation Technology Roadmap</a></p>

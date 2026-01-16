@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pe-cast-film-industry-40-adoption-snapshot-4ucwf/" target="_blank">Pe Cast Film Industry 4.0 Adoption Snapshot</a></p>

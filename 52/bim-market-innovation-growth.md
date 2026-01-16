@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bim-market-innovation-growth-lexiql-optius-holdings-4af8e/" target="_blank">Bim Market Innovation Growth</a></p>

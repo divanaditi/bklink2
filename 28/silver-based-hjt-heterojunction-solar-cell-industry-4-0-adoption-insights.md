@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silver-based-hjt-heterojunction-solar-cell-industry-b7luf/" target="_blank">Silver-based Hjt (heterojunction) Solar Cell Industry 4.0 Adoption Insights</a></p>

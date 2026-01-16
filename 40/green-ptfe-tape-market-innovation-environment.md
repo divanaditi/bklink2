@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-ptfe-tape-market-innovation-environment-lm4ff/" target="_blank">Green Ptfe Tape Market Innovation Environment</a></p>

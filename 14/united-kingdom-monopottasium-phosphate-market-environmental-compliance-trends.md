@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-monopottasium-phosphate-market-environmental-vcv7e/" target="_blank">United Kingdom Monopottasium Phosphate Market Environmental Compliance Trends</a></p>

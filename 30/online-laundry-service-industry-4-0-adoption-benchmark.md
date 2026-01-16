@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-laundry-service-industry-40-adoption-benchmark-jycrf/" target="_blank">Online Laundry Service Industry 4.0 Adoption Benchmark</a></p>

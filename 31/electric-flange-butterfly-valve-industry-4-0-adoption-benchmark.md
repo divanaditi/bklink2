@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-flange-butterfly-valve-industry-syxle/" target="_blank">Electric Flange Butterfly Valve Industry 4.0 Adoption Benchmark</a></p>

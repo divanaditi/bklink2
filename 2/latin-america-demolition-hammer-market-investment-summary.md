@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-demolition-hammer-market-investment-summary-v23wf/" target="_blank">Latin America Demolition Hammer Market Investment Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerogel-textiles-industry-40-adoption-status-marketmind-reports-lab-klrjf/" target="_blank">Aerogel In Textiles Industry 4.0 Adoption Status</a></p>

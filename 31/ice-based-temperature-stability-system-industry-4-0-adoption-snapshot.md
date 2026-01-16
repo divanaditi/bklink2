@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-based-temperature-stability-system-industry-40-adoption-ilj4e/" target="_blank">Ice-based Temperature Stability System Industry 4.0 Adoption Snapshot</a></p>

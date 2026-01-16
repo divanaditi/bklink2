@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-connected-health-wellness-devices-i2kbf/" target="_blank">Singapore Connected Health Wellness Devices Market Evolution and Outlook</a></p>

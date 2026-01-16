@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-biomedical-sensors-industry-transformation-6iqwf/" target="_blank">Italy Biomedical Sensors Industry Transformation Path</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hardware-load-balancers-industry-40-adoption-outlook-7nvze/" target="_blank">Hardware Load Balancers Industry 4.0 Adoption Outlook</a></p>

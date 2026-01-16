@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-connected-machine-industry-40-adoption-trends-lexert-partners-ipdze/" target="_blank">Iot Connected Machine Industry 4.0 Adoption Trends</a></p>

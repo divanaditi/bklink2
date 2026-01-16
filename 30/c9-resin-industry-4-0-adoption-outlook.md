@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/c9-resin-industry-40-adoption-outlook-percepta-labs-u86pf/" target="_blank">C9 Resin Industry 4.0 Adoption Outlook</a></p>

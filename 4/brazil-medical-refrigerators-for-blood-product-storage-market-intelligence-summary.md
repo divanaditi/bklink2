@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-refrigerators-blood-product-storage-market-pmuef/" target="_blank">Brazil Medical Refrigerators for Blood Product Storage Market Intelligence Summary</a></p>

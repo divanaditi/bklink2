@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-brake-caliper-industry-40-adoption-benchmark-smartdata-market-kzv7f/" target="_blank">Fixed Brake Caliper Industry 4.0 Adoption Benchmark</a></p>

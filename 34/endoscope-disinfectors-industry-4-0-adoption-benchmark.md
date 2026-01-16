@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endoscope-disinfectors-industry-40-adoption-benchmark-nhqpe/" target="_blank">Endoscope Disinfectors Industry 4.0 Adoption Benchmark</a></p>

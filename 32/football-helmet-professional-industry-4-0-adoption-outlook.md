@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/football-helmet-professional-industry-40-adoption-xfutf/" target="_blank">Football Helmet Professional Industry 4.0 Adoption Outlook</a></p>

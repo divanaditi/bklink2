@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-hair-logrowth-treatments-products-industry-40-5et7e/" target="_blank">World Hair Lo&growth Treatments And Products Industry 4.0 Adoption Landscape</a></p>

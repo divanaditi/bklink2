@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-air-conditioning-system-compressor-industry-xplzf/" target="_blank">Automotive Air Conditioning System Compressor Industry 4.0 Adoption Snapshot</a></p>

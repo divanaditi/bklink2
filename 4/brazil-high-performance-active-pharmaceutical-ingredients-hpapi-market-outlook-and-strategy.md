@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-performance-active-pharmaceutical-2kpff/" target="_blank">Brazil High Performance Active Pharmaceutical Ingredients HPAPI Market Outlook and Strategy</a></p>

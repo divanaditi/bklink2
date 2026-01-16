@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-truck-refrigeration-market-strategic-2co0f/" target="_blank">Malaysia Truck Refrigeration Market Strategic Industry Competition</a></p>

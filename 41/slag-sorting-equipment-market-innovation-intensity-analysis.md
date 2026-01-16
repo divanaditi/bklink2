@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slag-sorting-equipment-market-innovation-intensity-wf5uf/" target="_blank">Slag Sorting Equipment Market Innovation Intensity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mainframe-development-market-risk-opportunity-5eblf/" target="_blank">Singapore Mainframe Development Market Risk and Opportunity Summary</a></p>

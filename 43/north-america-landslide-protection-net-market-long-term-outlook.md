@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-landslide-protection-net-market-long-term-outlook-1lsaf/" target="_blank">North America Landslide Protection Net Market Long-Term Outlook</a></p>

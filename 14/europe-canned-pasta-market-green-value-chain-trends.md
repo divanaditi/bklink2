@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-canned-pasta-market-green-value-chain-trends-hgnxe/" target="_blank">Europe Canned Pasta Market Green Value Chain Trends</a></p>

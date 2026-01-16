@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tail-light-holder-industry-40-adoption-outlook-qisze/" target="_blank">Tail Light Holder Industry 4.0 Adoption Outlook</a></p>

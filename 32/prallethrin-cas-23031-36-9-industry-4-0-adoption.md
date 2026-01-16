@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prallethrin-cas-23031-36-9-industry-40-adoption-wjdcf/" target="_blank">Prallethrin Cas 23031-36-9 Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-angiotensin-receptor-blockers-arbs-minnf/" target="_blank">Malaysia Angiotensin Receptor Blockers (ARBs) Market Power Trends</a></p>

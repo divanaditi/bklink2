@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-ro-cartridge-industry-40-adoption-landscape-dxgqf/" target="_blank">Residential Ro Cartridge Industry 4.0 Adoption Landscape</a></p>

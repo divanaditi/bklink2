@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/climbing-sleeper-pad-industry-40-adoption-lexexw-group-18spe/" target="_blank">Climbing Sleeper Pad Industry 4.0 Adoption</a></p>

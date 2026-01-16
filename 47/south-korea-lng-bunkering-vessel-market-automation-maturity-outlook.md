@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-lng-bunkering-vessel-market-automation-maturity-mzf8e/" target="_blank">South Korea LNG Bunkering Vessel Market Automation Maturity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-96-well-microplates-market-intelligence-8fief/" target="_blank">Latin America 96-Well Microplates Market Intelligence Highlights</a></p>

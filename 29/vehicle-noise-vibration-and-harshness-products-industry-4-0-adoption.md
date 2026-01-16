@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-noise-vibration-harshness-products-industry-vcqrf/" target="_blank">Vehicle Noise, Vibration, And Harshness Products Industry 4.0 Adoption</a></p>

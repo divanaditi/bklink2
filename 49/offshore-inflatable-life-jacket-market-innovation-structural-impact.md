@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-inflatable-life-jacket-market-innovation-xcapf/" target="_blank">Offshore Inflatable Life Jacket Market Innovation Structural Impact</a></p>

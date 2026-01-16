@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-titanium-orthodontic-archwire-industry-40-adoption-h8hkf/" target="_blank">Nickel Titanium Orthodontic Archwire Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-military-electronic-contract-manufacturing-5allf/" target="_blank">Brazil Military Electronic Contract Manufacturing Market Automation Trends</a></p>

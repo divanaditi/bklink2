@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-carbon-adsorbers-market-strategic-positioning-of7hf/" target="_blank">South Korea Carbon Adsorbers Market Strategic Positioning Trends</a></p>

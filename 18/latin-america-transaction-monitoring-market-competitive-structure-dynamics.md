@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-transaction-monitoring-market-competitive-structure-ubawe/" target="_blank">Latin America Transaction Monitoring Market Competitive Structure Dynamics</a></p>

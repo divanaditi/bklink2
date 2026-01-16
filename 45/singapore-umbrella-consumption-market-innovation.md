@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-umbrella-consumption-market-innovation-axusp-syner-global-6gh5f/" target="_blank">Singapore Umbrella Consumption Market Innovation</a></p>

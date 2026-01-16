@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medium-pressure-inflatable-cabinet-industry-ydd4f/" target="_blank">Medium Pressure Inflatable Cabinet Industry 4.0 Adoption Outlook</a></p>

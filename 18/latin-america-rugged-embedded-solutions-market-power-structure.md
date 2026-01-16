@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rugged-embedded-solutions-market-power-structure-nbmre/" target="_blank">Latin America Rugged Embedded Solutions Market Power Structure</a></p>

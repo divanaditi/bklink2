@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-parking-guidance-system-market-pfe5f/" target="_blank">Latin America Parking Guidance System Market Momentum Summary</a></p>

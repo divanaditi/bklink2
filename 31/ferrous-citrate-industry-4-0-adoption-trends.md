@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrous-citrate-industry-40-adoption-trends-lexeru-synal-analytics-f55qf/" target="_blank">Ferrous Citrate Industry 4.0 Adoption Trends</a></p>

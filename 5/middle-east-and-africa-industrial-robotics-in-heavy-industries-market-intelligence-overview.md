@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-robotics-heavy-rvv4f/" target="_blank">Middle East and Africa Industrial Robotics in Heavy Industries Market Intelligence Overview</a></p>

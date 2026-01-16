@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-processing-equipment-industry-40-adoption-8e83e/" target="_blank">Ultrasonic Processing Equipment Industry 4.0 Adoption Landscape</a></p>

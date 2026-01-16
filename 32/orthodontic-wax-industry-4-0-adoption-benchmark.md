@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthodontic-wax-industry-40-adoption-benchmark-nexaresearch-market-aqd7f/" target="_blank">Orthodontic Wax Industry 4.0 Adoption Benchmark</a></p>

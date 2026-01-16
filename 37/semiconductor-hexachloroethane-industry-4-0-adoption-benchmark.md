@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-hexachloroethane-industry-40-adoption-es7cf/" target="_blank">Semiconductor Hexachloroethane Industry 4.0 Adoption Benchmark</a></p>

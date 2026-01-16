@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-laminated-film-pouch-cell-industry-40-adoption-nwhnf/" target="_blank">Aluminum Laminated Film For Pouch Cell Industry 4.0 Adoption Landscape</a></p>

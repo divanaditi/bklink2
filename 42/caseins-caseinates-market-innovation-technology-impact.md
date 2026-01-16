@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/caseins-caseinates-market-innovation-technology-60mpf/" target="_blank">Caseins & Caseinates Market Innovation Technology Impact</a></p>

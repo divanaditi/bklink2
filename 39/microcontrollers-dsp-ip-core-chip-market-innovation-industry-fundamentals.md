@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microcontrollers-dsp-ip-core-chip-market-innovation-industry-usdxe/" target="_blank">Microcontrollers Dsp & Ip Core Chip Market Innovation Industry Fundamentals</a></p>

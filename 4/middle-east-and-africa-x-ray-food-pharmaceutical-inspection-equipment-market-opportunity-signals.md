@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-x-ray-food-pharmaceutical-inspection-hq5df/" target="_blank">Middle East and Africa X-ray Food & Pharmaceutical Inspection Equipment Market Opportunity Signals</a></p>

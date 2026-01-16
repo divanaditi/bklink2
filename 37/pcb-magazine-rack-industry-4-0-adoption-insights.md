@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcb-magazine-rack-industry-40-adoption-insights-94xxf/" target="_blank">Pcb Magazine Rack Industry 4.0 Adoption Insights</a></p>

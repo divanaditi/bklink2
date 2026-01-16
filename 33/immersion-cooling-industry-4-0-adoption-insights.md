@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/immersion-cooling-industry-40-adoption-insights-8n7qf/" target="_blank">Immersion Cooling Industry 4.0 Adoption Insights</a></p>

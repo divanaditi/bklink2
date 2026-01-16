@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-oil-gas-rigs-market-competitive-positioning-koiif/" target="_blank">Malaysia Oil and Gas Rigs Market Competitive Positioning Review</a></p>

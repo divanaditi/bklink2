@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eradicane-cas-759-94-4-industry-40-adoption-optiiqn-group-fjw3f/" target="_blank">Eradicane Cas 759-94-4 Industry 4.0 Adoption</a></p>

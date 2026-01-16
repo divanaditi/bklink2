@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-cybersecurity-industry-40-adoption-snapshot-pillar-insights-sgnof/" target="_blank">5g Cybersecurity Industry 4.0 Adoption Snapshot</a></p>

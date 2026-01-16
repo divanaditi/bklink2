@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deep-groove-ball-bearings-industry-40-adoption-ygb8e/" target="_blank">Deep Groove Ball Bearings Industry 4.0 Adoption Status</a></p>

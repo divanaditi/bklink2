@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-tow-tractors-industry-40-adoption-trends-kwflf/" target="_blank">Aircraft Tow Tractors Industry 4.0 Adoption Trends</a></p>

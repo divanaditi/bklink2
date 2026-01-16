@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coagulation-analyzer-industry-40-adoption-kwlff/" target="_blank">Coagulation Analyzer Industry 4.0 Adoption Outlook</a></p>

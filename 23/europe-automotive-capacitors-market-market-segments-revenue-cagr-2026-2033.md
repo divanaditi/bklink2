@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-automotive-capacitors-market-segments-revenue-oz6lf/" target="_blank">Europe Automotive Capacitors Market Market Segments, Revenue & CAGR 2026-2033</a></p>

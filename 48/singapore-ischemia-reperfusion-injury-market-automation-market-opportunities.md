@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ischemia-reperfusion-injury-market-automation-ip2nf/" target="_blank">Singapore Ischemia Reperfusion Injury Market Automation Market Opportunities</a></p>

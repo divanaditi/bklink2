@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrolyzed-casein-protein-industry-40-adoption-analysis-fsvue/" target="_blank">Hydrolyzed Casein Protein Industry 4.0 Adoption Analysis</a></p>

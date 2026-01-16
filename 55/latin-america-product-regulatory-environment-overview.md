@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-product-regulatory-environment-zyuvf/" target="_blank">Latin America Product Regulatory Environment Overview</a></p>

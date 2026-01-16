@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-3d-automated-optical-inspection-yxvze/" target="_blank">France Korea 3d Automated Optical Inspection (aoi) Market Environmental Cost Pressures</a></p>

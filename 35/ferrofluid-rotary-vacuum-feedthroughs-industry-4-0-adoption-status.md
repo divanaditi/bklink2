@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrofluid-rotary-vacuum-feedthroughs-industry-40-07n3e/" target="_blank">Ferrofluid Rotary Vacuum Feedthroughs Industry 4.0 Adoption Status</a></p>

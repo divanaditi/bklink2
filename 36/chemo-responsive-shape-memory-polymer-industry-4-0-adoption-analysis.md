@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemo-responsive-shape-memory-polymer-2ausf/" target="_blank">Chemo-responsive Shape Memory Polymer Industry 4.0 Adoption Analysis</a></p>

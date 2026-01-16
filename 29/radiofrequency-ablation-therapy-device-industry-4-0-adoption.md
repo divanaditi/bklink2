@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiofrequency-ablation-therapy-device-industry-e99hf/" target="_blank">Radiofrequency Ablation Therapy Device Industry 4.0 Adoption</a></p>

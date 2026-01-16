@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hte-electrolytic-copper-foil-industry-40-adoption-wpf2e/" target="_blank">Hte Electrolytic Copper Foil Industry 4.0 Adoption</a></p>

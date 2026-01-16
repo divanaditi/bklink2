@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medium-low-voltage-inverter-industry-40-adoption-ga3lf/" target="_blank">Medium And Low Voltage Inverter Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-laboratory-developed-testing-market-development-fzh3f/" target="_blank">Singapore Laboratory-developed Testing Market Development Overview</a></p>

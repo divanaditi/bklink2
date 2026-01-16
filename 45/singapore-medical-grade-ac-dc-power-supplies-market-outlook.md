@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-medical-grade-ac-dc-power-supplies-market-outlook-ivdof/" target="_blank">Singapore Medical Grade Ac-dc Power Supplies Market Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microgrid-battery-system-industry-40-adoption-v66wf/" target="_blank">Microgrid Battery System Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-low-fat-cool-whip-market-climate-transition-yeppe/" target="_blank">United Kingdom Low-fat Cool Whip Market Climate Transition Trends</a></p>

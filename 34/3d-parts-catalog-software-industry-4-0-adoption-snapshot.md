@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-parts-catalog-software-industry-40-adoption-snapshot-metriclair-izbuf/" target="_blank">3d Parts Catalog Software Industry 4.0 Adoption Snapshot</a></p>

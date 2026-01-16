@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-glare-laptop-screen-protectors-industry-40-adoption-z3jnf/" target="_blank">Anti-glare Laptop Screen Protectors Industry 4.0 Adoption Snapshot</a></p>

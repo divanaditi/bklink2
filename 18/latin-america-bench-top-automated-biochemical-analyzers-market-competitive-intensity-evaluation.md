@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bench-top-automated-biochemical-analyzers-3whoe/" target="_blank">Latin America Bench top Automated Biochemical Analyzers Market Competitive Intensity Evaluation</a></p>

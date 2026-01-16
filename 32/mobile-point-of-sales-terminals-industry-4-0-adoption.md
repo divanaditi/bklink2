@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-point-sales-terminals-industry-40-adoption-gycnf/" target="_blank">Mobile Point Of Sales Terminals Industry 4.0 Adoption</a></p>

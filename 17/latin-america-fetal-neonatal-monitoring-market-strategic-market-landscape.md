@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fetal-neonatal-monitoring-s3zpe/" target="_blank">Latin America Fetal & Neonatal Monitoring Market Strategic Market Landscape</a></p>

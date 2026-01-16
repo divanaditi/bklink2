@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-glabridin-cas-59870-68-7-industry-2020-market-cov3f/" target="_blank">Singapore Glabridin (cas 59870-68-7) Industry 2020 Market Environmental Cost Dynamics</a></p>

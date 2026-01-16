@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-myristyl-alcohol-market-industry-4cumf/" target="_blank">Singapore Myristyl Alcohol Market Industry Competitive Dynamics</a></p>

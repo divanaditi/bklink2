@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-agar-plate-medium-industry-40-adoption-analysis-ljhnf/" target="_blank">Blood Agar Plate Medium Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laparoscopy-instruments-industry-40-adoption-optieru-holdings-ketzf/" target="_blank">Laparoscopy Instruments Industry 4.0 Adoption</a></p>

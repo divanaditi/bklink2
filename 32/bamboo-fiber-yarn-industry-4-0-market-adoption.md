@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bamboo-fiber-yarn-industry-40-market-adoption-hrapf/" target="_blank">Bamboo Fiber Yarn Industry 4.0 Market Adoption</a></p>

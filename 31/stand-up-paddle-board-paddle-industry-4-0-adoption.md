@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stand-up-paddle-board-industry-40-adoption-wvkae/" target="_blank">Stand Up Paddle Board Paddle Industry 4.0 Adoption</a></p>

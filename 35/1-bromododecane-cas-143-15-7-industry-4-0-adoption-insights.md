@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-bromododecane-cas-143-15-7-industry-40-adoption-gxu3f/" target="_blank">1-bromododecane Cas 143-15-7 Industry 4.0 Adoption Insights</a></p>

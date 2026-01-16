@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-augmented-virtual-reality-ar-vr-market-evolution-summary-bcwjf/" target="_blank">Brazil Augmented and Virtual Reality (AR VR) Market Evolution Summary</a></p>

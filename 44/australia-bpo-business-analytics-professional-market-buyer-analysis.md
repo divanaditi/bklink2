@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-bpo-business-analytics-professional-bbgwf/" target="_blank">Australia Bpo Business Analytics Professional Market Buyer Analysis</a></p>

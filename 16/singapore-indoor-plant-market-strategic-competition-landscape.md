@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indoor-plant-market-strategic-competition-imqlf/" target="_blank">Singapore Indoor Plant Market Strategic Competition Landscape</a></p>

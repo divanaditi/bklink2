@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kitchen-cabinets-cupboards-industry-40-adoption-xpbde/" target="_blank">Kitchen Cabinets & Cupboards Industry 4.0 Adoption</a></p>

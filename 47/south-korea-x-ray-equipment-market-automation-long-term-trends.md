@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-x-ray-equipment-market-automation-9d1be/" target="_blank">South Korea X-Ray Equipment Market Automation Long-Term Trends</a></p>

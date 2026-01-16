@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromagnetic-interference-emi-absorbing-foam-3r1mf/" target="_blank">Electromagnetic Interference (emi) Absorbing Foam Industry 4.0 Adoption Snapshot</a></p>

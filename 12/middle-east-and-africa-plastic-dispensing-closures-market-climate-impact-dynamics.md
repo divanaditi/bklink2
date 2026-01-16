@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-plastic-dispensing-closures-market-xotaf/" target="_blank">Middle East and Africa Plastic Dispensing Closures Market Climate Impact Dynamics</a></p>

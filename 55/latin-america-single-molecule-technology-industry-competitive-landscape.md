@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-molecule-technology-industry-competitive-rw6qf/" target="_blank">Latin America Single-molecule Technology Industry Competitive Landscape</a></p>

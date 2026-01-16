@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-boats-market-demand-kqi4f/" target="_blank">Latin America Electric Boats Market Demand Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foot-ankle-devices-industry-40-adoption-insights-nptke/" target="_blank">Foot & Ankle Devices Industry 4.0 Adoption Insights</a></p>

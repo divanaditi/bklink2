@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oilfield-hose-industry-40-adoption-landscape-loxbe/" target="_blank">Oilfield Hose Industry 4.0 Adoption Landscape</a></p>

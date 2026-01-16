@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-heater-element-market-competitive-wjb0f/" target="_blank">Brazil Electric Heater Element Market Competitive Balance Analysis</a></p>

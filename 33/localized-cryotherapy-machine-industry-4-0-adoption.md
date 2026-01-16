@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/localized-cryotherapy-machine-industry-40-adoption-paa7f/" target="_blank">Localized Cryotherapy Machine Industry 4.0 Adoption</a></p>

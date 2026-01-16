@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-thermal-power-market-innovation-bwgsf/" target="_blank">United Kingdom Thermal Power Market Innovation Pipeline</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-temperature-retort-bag-market-market-at-a-glance-ot1nf/" target="_blank">Europe High-temperature Retort Bag Market Market-at-a-Glance</a></p>

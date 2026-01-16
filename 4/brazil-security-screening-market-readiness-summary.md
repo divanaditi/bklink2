@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-security-screening-market-readiness-xn0uf/" target="_blank">Brazil Security Screening Market Readiness Summary</a></p>

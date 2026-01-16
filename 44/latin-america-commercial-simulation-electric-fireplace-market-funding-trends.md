@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-simulation-electric-fireplace-wrllf/" target="_blank">Latin America Commercial Simulation Electric Fireplace Market Funding Trends</a></p>

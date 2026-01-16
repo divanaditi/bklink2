@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-machining-industry-40-adoption-insights-xkhuf/" target="_blank">Precision Machining Industry 4.0 Adoption Insights</a></p>

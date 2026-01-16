@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chloromethyl-isopropyl-carbonate-cas-35180-01-9-market-zp7gf/" target="_blank">Chloromethyl Isopropyl Carbonate (CAS 35180-01-9) Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

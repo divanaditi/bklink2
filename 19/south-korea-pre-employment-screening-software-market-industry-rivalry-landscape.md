@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pre-employment-screening-software-mvy9f/" target="_blank">South Korea Pre-Employment Screening Software Market Industry Rivalry Landscape</a></p>

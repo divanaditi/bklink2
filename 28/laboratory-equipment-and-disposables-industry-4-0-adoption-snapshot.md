@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-equipment-disposables-industry-40-adoption-snapshot-sliff/" target="_blank">Laboratory Equipment And Disposables Industry 4.0 Adoption Snapshot</a></p>

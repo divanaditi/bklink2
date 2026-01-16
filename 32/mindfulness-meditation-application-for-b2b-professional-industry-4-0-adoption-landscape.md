@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mindfulness-meditation-application-b2b-professional-cjxvf/" target="_blank">Mindfulness Meditation Application For B2b Professional Industry 4.0 Adoption Landscape</a></p>

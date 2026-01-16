@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-diameter-plastic-pipes-industry-40-adoption-1hnye/" target="_blank">Large Diameter Plastic Pipes Industry 4.0 Adoption Status</a></p>

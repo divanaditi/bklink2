@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-rear-view-camera-rvc-market-strategy-4vyaf/" target="_blank">Singapore Automotive Rear-view Camera (RVC) Market Strategy Overview</a></p>

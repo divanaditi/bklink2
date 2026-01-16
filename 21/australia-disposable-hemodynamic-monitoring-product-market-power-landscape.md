@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-disposable-hemodynamic-monitoring-8gime/" target="_blank">Australia Disposable Hemodynamic Monitoring Product Market Power Landscape</a></p>

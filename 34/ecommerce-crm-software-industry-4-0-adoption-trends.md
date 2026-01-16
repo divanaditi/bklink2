@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ecommerce-crm-software-industry-40-5hxaf/" target="_blank">Ecommerce Crm Software Industry 4.0 Adoption Trends</a></p>

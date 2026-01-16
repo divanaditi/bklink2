@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eye-tracking-industry-40-adoption-benchmark-click-convert-market-zdqyf/" target="_blank">Eye Tracking Industry 4.0 Adoption Benchmark</a></p>

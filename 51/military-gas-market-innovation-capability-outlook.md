@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-gas-market-innovation-capability-outlook-ugm2f/" target="_blank">Military Gas Market Innovation Capability Outlook</a></p>

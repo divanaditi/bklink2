@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-dna-gene-chip-market-ai-opportunities-jmo3f/" target="_blank">Japan DNA & Gene Chip Market AI Market Opportunities</a></p>

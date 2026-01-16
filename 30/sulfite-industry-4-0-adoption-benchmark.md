@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sulfite-industry-40-adoption-benchmark-optiixq-partners-wzhuf/" target="_blank">Sulfite Industry 4.0 Adoption Benchmark</a></p>

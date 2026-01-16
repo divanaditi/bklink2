@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-isopropylcyclohexane-cas-696-29-7-3ni0f/" target="_blank">South Korea Isopropylcyclohexane Cas 696-29-7 Market Intelligence</a></p>

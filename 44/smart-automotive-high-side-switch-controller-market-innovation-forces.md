@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-automotive-high-side-switch-controller-qggvf/" target="_blank">Smart Automotive High-side Switch Controller Market Innovation Forces</a></p>

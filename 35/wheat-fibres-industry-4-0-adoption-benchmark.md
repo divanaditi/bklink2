@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wheat-fibres-industry-40-adoption-benchmark-growth-insights-agency-i6v7e/" target="_blank">Wheat Fibres Industry 4.0 Adoption Benchmark</a></p>

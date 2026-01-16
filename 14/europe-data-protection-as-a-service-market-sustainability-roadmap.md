@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-data-protection-service-market-sustainability-xl4re/" target="_blank">Europe Data Protection As A Service Market Sustainability Roadmap</a></p>

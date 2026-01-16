@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-toaster-ovens-market-structure-overview-insightzen-1-srcrf/" target="_blank">Latin America Toaster Ovens Market Structure Overview</a></p>

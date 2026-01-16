@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perimeter-intrusion-prevention-system-market-k6pxf/" target="_blank">Perimeter Intrusion Prevention System Market Innovation Readiness Assessment</a></p>

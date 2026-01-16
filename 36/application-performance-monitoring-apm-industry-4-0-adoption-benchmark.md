@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/application-performance-monitoring-apm-industry-2d5yf/" target="_blank">Application Performance Monitoring (apm) Industry 4.0 Adoption Benchmark</a></p>

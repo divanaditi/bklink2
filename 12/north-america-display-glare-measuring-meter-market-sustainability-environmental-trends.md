@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-display-glare-measuring-meter-market-v3ywf/" target="_blank">North America Display Glare Measuring Meter Market Sustainability & Environmental Trends</a></p>

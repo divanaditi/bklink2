@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-trunk-trim-industry-40-adoption-outlook-tmpvf/" target="_blank">Automotive Trunk Trim Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-recovery-steam-generator-market-size-c1trf/" target="_blank">Heat Recovery Steam Generator Market Market Size 2026 | Regions, Demand & Leaders 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hazardous-location-led-lighting-market-w5c1f/" target="_blank">Brazil Hazardous Location LED Lighting Market Strategic Competition Review</a></p>

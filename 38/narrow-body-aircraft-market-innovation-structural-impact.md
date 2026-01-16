@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/narrow-body-aircraft-market-innovation-structural-f3nkf/" target="_blank">Narrow-body Aircraft Market Innovation Structural Impact</a></p>

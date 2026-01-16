@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-call-center-outsourcing-market-competitive-vznve/" target="_blank">Latin America Call Center Outsourcing Market Competitive Forces Analysis</a></p>

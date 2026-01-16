@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-materials-chemicals-industry-40-adoption-6j6xf/" target="_blank">Electronic Materials & Chemicals Industry 4.0 Adoption</a></p>

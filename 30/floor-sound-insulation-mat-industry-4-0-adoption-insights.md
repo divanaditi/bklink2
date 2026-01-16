@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floor-sound-insulation-mat-industry-40-adoption-idq2f/" target="_blank">Floor Sound Insulation Mat Industry 4.0 Adoption Insights</a></p>

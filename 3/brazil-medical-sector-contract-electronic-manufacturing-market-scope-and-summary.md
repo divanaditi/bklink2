@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-sector-contract-electronic-manufacturing-zerif/" target="_blank">Brazil Medical Sector Contract Electronic Manufacturing Market Scope and Summary</a></p>

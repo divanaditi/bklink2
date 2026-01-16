@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ras-salmon-industry-40-adoption-snapshot-6gl6f/" target="_blank">Ras Salmon Industry 4.0 Adoption Snapshot</a></p>

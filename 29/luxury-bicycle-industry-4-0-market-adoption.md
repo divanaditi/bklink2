@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/luxury-bicycle-industry-40-market-adoption-quantalo-axex-global-npj6f/" target="_blank">Luxury Bicycle Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-operational-analytics-market-readiness-nrylf/" target="_blank">Latin America Operational Analytics Market Readiness and Outlook</a></p>

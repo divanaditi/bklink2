@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-silicon-cast-iron-anode-rod-industry-40-market-adoption-8clbe/" target="_blank">High Silicon Cast Iron Anode Rod Industry 4.0 Market Adoption</a></p>

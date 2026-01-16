@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-meters-market-innovation-deployment-trends-marketiqminds-ivvxf/" target="_blank">Gas Meters Market Innovation Deployment Trends</a></p>

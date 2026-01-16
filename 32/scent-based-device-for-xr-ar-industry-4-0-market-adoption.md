@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scent-based-device-xrar-industry-40-market-adoption-lac3f/" target="_blank">Scent-based Device For Xr/ar Industry 4.0 Market Adoption</a></p>

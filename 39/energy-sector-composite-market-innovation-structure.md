@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-sector-composite-market-innovation-structure-lexext-network-p2nje/" target="_blank">Energy Sector Composite Market Innovation Structure</a></p>

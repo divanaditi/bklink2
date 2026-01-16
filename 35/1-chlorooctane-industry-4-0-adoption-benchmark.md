@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-chlorooctane-industry-40-adoption-benchmark-6z7ge/" target="_blank">1-chlorooctane Industry 4.0 Adoption Benchmark</a></p>

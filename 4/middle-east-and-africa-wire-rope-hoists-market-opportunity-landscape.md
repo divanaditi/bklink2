@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wire-rope-hoists-market-pb1qf/" target="_blank">Middle East and Africa Wire Rope Hoists Market Opportunity Landscape</a></p>

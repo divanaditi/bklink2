@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fitness-center-studio-software-market-competitive-x9sce/" target="_blank">Latin America Fitness Center & Studio Software Market Competitive Positioning Review</a></p>

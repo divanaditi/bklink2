@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-clothing-print-label-market-growth-mfjkf/" target="_blank">Singapore Clothing Print Label Market Growth and Implications</a></p>

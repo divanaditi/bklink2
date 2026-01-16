@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/26-dichloro-4-methylnicotinonitrile-cas-875-35-4-haxjf/" target="_blank">2,6-dichloro-4-methylnicotinonitrile Cas 875-35-4 Industry 4.0 Adoption Benchmark</a></p>

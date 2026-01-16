@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boundary-element-analysis-bea-software-industry-tvcaf/" target="_blank">Boundary Element Analysis (bea) Software Industry 4.0 Adoption Trends</a></p>

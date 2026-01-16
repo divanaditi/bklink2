@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-quick-service-restaurant-qsr-market-size-2026-roi-4e0lf/" target="_blank">Spain Quick Service Restaurant (QSR) IT Market Market Size 2026 | ROI, Leaders & Investment 2033</a></p>

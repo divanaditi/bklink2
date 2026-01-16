@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-scoreboard-market-innovation-opportunities-futurefocus-market-lpwlf/" target="_blank">Solar Scoreboard Market Innovation Opportunities</a></p>

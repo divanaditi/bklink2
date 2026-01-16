@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/montmorillonite-clay-bentonites-industry-40-adoption-z7txf/" target="_blank">Montmorillonite Clay (bentonites) Industry 4.0 Adoption Benchmark</a></p>

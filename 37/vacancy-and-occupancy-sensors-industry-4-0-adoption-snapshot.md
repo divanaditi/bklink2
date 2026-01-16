@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacancy-occupancy-sensors-industry-40-adoption-snapshot-vacuf/" target="_blank">Vacancy And Occupancy Sensors Industry 4.0 Adoption Snapshot</a></p>

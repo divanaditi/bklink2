@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-transportation-refrigeration-unit-market-automation-3puze/" target="_blank">South Korea Transportation Refrigeration Unit Market Automation Scalability Trends</a></p>

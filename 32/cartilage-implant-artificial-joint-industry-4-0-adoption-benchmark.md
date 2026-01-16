@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cartilage-implant-artificial-joint-industry-2sdyf/" target="_blank">Cartilage Implant & Artificial Joint Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-metal-injection-molding-market-segments-revenue-at5xf/" target="_blank">Europe Metal Injection Molding Market Market Segments, Revenue & CAGR 2026-2033</a></p>

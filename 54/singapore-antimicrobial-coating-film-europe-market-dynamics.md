@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-antimicrobial-coating-film-europe-market-dlyvc/" target="_blank">Singapore Antimicrobial Coating Film Europe Market Dynamics</a></p>

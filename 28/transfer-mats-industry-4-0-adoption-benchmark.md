@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transfer-mats-industry-40-adoption-benchmark-rxf4f/" target="_blank">Transfer Mats Industry 4.0 Adoption Benchmark</a></p>

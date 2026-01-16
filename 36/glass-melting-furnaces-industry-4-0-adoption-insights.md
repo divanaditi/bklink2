@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-melting-furnaces-industry-40-adoption-xzjtf/" target="_blank">Glass-melting Furnaces Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-drum-plastic-jerry-can-industry-40-market-adoption-oqrcf/" target="_blank">Steel Drum, Plastic Drum And Jerry Can Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-in-line-mooring-tensioner-ilmt-regulatory-gbarf/" target="_blank">Australia In-line Mooring Tensioner (ilmt) Regulatory Environment Overview</a></p>

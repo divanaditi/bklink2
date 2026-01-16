@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-type-cross-roller-bearing-industry-40-adoption-analysis-op3lf/" target="_blank">Thin-type Cross Roller Bearing Industry 4.0 Adoption Analysis</a></p>

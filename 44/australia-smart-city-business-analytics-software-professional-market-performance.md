@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-city-business-analytics-software-professional-n3fdf/" target="_blank">Australia Smart City Business Analytics Software Professional Market Performance</a></p>

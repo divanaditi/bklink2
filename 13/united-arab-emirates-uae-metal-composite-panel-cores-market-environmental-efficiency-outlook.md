@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-metal-composite-b71jf/" target="_blank">United Arab Emirates (UAE) Metal Composite Panel Cores Market Environmental Efficiency Outlook</a></p>

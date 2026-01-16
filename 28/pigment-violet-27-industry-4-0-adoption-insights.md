@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pigment-violet-27-industry-40-adoption-insights-mgmzf/" target="_blank">Pigment Violet 27 Industry 4.0 Adoption Insights</a></p>

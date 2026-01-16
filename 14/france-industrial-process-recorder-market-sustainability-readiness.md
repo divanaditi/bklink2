@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-industrial-process-recorder-market-sustainability-9y2we/" target="_blank">France Industrial Process Recorder Market Sustainability Readiness</a></p>

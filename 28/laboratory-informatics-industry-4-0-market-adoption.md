@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-informatics-industry-40-market-adoption-h7f3f/" target="_blank">Laboratory Informatics Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airbag-anti-fall-clothing-industry-40-adoption-trends-ab79f/" target="_blank">Airbag Anti-fall Clothing Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/credit-management-system-industry-40-adoption-wauif/" target="_blank">Credit Management System Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clinical-immunochemistry-analyzers-9yqke/" target="_blank">Latin America Clinical Immunochemistry Analyzers Market Industry Concentration Review</a></p>

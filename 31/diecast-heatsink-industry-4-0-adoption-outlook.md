@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diecast-heatsink-industry-40-adoption-outlook-lexiqc-network-vbave/" target="_blank">Diecast Heatsink Industry 4.0 Adoption Outlook</a></p>

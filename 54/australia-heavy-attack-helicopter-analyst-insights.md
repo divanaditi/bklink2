@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-heavy-attack-helicopter-analyst-insights-ayylf/" target="_blank">Australia Heavy Attack Helicopter Analyst Insights</a></p>

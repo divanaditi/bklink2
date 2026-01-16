@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-construction-accounting-project-management-8iwie/" target="_blank">Latin America Construction Accounting & Project Management Software Market Strategic Competition Landscape</a></p>

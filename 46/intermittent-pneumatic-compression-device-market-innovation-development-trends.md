@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intermittent-pneumatic-compression-okkqf/" target="_blank">Intermittent Pneumatic Compression Device Market Innovation Development Trends</a></p>

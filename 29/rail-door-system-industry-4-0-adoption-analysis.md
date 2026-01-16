@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rail-door-system-industry-40-adoption-analysis-bright-sky-market-iezbf/" target="_blank">Rail Door System Industry 4.0 Adoption Analysis</a></p>

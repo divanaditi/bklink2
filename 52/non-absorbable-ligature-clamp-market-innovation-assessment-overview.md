@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-absorbable-ligature-clamp-market-innovation-assessment-x9goe/" target="_blank">Non-absorbable Ligature Clamp Market Innovation Assessment Overview</a></p>

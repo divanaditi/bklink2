@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amalgam-lamp-industry-40-adoption-outlook-research-reports-updates-ojitf/" target="_blank">Amalgam Lamp Industry 4.0 Adoption Outlook</a></p>

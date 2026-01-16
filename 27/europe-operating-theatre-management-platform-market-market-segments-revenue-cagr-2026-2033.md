@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-operating-theatre-management-platform-3d26f/" target="_blank">Europe Operating Theatre Management Platform Market Market Segments, Revenue & CAGR 2026-2033</a></p>

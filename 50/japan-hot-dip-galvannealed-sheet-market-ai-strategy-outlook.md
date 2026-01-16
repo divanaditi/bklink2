@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-hot-dip-galvannealed-sheet-market-ai-strategy-sy1qe/" target="_blank">Japan Hot dip Galvannealed Sheet Market AI Strategy Outlook</a></p>

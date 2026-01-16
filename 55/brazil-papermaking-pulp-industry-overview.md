@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-papermaking-pulp-industry-overview-nei4f/" target="_blank">Brazil Papermaking Pulp Industry Overview</a></p>

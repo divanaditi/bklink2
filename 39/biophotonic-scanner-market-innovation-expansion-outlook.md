@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biophotonic-scanner-market-innovation-expansion-outlook-wj3ve/" target="_blank">Biophotonic Scanner Market Innovation Expansion Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hd-audio-industry-40-adoption-landscape-lexexe-analytics-vf2xe/" target="_blank">Hd Audio Industry 4.0 Adoption Landscape</a></p>

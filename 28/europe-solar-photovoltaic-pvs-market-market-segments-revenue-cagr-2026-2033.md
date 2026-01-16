@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-solar-photovoltaic-pvs-market-segments-revenue-n3x7f/" target="_blank">Europe Solar Photovoltaic PVS Market Market Segments, Revenue & CAGR 2026-2033</a></p>

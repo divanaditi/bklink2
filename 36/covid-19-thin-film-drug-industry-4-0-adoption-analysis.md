@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-thin-film-drug-industry-40-adoption-alepe/" target="_blank">Covid-19 Thin Film Drug Industry 4.0 Adoption Analysis</a></p>

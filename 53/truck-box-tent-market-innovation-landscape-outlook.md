@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-box-tent-market-innovation-landscape-outlook-knowledge-ideas-kpeuf/" target="_blank">Truck Box Tent Market Innovation Landscape Outlook</a></p>

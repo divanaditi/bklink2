@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-taps-industry-40-market-adoption-b3qje/" target="_blank">Electric Taps Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/workplace-services-professional-industry-40-adoption-benchmark-dutgf/" target="_blank">Workplace Services Professional Industry 4.0 Adoption Benchmark</a></p>

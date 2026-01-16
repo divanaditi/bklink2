@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-excipient-albumin-industry-40-gt57f/" target="_blank">Pharmaceutical Excipient Albumin Industry 4.0 Adoption Snapshot</a></p>

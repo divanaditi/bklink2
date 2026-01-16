@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-vehicle-to-everything-qd6lf/" target="_blank">Japan Automotive Vehicle-to-everything (v2x) Chip Market Sustainability Maturity Assessment</a></p>

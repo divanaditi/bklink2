@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-application-robotic-process-automation-medical-lzemf/" target="_blank">Spain Application Of Robotic Process Automation In Medical Field Market Projections</a></p>

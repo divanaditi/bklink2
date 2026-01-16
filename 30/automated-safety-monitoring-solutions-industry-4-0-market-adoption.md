@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-safety-monitoring-solutions-industry-40-market-kxyaf/" target="_blank">Automated Safety Monitoring Solutions Industry 4.0 Market Adoption</a></p>

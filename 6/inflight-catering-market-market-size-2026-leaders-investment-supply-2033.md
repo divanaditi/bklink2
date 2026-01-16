@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflight-catering-market-size-2026-leaders-investment-supply-5j6uf/" target="_blank">Inflight Catering Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

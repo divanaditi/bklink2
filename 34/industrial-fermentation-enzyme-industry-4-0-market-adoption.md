@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-fermentation-enzyme-industry-40-market-caole/" target="_blank">Industrial Fermentation Enzyme Industry 4.0 Market Adoption</a></p>

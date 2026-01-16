@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-altitude-pseudo-satellites-haps-0h7zf/" target="_blank">Australia High-Altitude Pseudo Satellites (HAPS) Market Industry Competition Structure</a></p>

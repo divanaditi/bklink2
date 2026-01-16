@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grain-drum-cleaning-machine-industry-40-adoption-snapshot-erodf/" target="_blank">Grain Drum Cleaning Machine Industry 4.0 Adoption Snapshot</a></p>

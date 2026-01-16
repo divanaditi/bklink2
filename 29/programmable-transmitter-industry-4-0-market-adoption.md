@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/programmable-transmitter-industry-40-market-j1z2f/" target="_blank">Programmable Transmitter Industry 4.0 Market Adoption</a></p>

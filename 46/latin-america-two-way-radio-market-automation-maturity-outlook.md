@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-two-way-radio-market-automation-ylm1f/" target="_blank">Latin America Two-Way Radio Market Automation Maturity Outlook</a></p>

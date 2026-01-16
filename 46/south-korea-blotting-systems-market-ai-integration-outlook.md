@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-blotting-systems-market-ai-integration-smb0e/" target="_blank">South Korea Blotting Systems Market AI Integration Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-titanium-abutment-market-readiness-nidqf/" target="_blank">Latin America Titanium Abutment Market Readiness Summary</a></p>

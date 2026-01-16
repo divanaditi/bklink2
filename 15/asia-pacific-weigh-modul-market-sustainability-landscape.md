@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-weigh-modul-market-sustainability-m9m0f/" target="_blank">Asia Pacific Weigh Modul Market Sustainability Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/miniature-sensor-industry-40-adoption-status-thinkwave-analytics-pofkf/" target="_blank">Miniature Sensor Industry 4.0 Adoption Status</a></p>

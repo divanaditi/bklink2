@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-loading-unloading-mobile-robot-industry-40-fvauf/" target="_blank">Intelligent Loading And Unloading Mobile Robot Industry 4.0 Adoption Benchmark</a></p>

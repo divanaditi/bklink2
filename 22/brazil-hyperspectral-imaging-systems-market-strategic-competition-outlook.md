@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hyperspectral-imaging-systems-market-strategic-isz9f/" target="_blank">Brazil Hyperspectral Imaging Systems Market Strategic Competition Outlook</a></p>

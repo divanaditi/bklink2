@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-based-lcd-photomask-market-rd-innovation-uw0gf/" target="_blank">Glass Based Lcd Photomask Market R&D Innovation Landscape</a></p>

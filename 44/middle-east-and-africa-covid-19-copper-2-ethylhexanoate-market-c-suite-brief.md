@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-covid-19-copper-2-ethylhexanoate-irb9f/" target="_blank">Middle East and Africa Covid-19 Copper 2-ethylhexanoate Market C-Suite Brief</a></p>

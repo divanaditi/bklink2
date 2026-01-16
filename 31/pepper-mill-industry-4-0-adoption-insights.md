@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pepper-mill-industry-40-adoption-insights-1v8se/" target="_blank">Pepper Mill Industry 4.0 Adoption Insights</a></p>

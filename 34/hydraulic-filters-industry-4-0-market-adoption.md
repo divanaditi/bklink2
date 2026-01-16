@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-filters-industry-40-market-adoption-svtue/" target="_blank">Hydraulic Filters Industry 4.0 Market Adoption</a></p>

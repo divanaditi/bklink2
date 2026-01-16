@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stockings-industry-40-adoption-landscape-lexiqc-network-qcrle/" target="_blank">Stockings Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-networked-speaker-market-k9yuf/" target="_blank">Brazil Smart and Networked Speaker Market Investment Summary</a></p>

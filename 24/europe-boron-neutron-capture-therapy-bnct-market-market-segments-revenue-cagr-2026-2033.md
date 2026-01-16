@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-boron-neutron-capture-therapy-bnct-market-segments-zwrjf/" target="_blank">Europe Boron Neutron Capture Therapy (BNCT) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

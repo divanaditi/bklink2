@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cervical-care-device-market-innovation-trajectory-9bm7f/" target="_blank">Cervical Care Device Market Innovation Trajectory</a></p>

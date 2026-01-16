@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-stone-industry-40-adoption-lexexu-solutions-pycre/" target="_blank">Construction Stone Industry 4.0 Adoption</a></p>

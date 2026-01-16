@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-cellular-modem-market-intelligence-doukf/" target="_blank">Singapore Industrial Cellular Modem Market Intelligence Snapshot</a></p>

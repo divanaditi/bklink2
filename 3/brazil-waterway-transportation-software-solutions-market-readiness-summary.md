@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-waterway-transportation-software-dosaf/" target="_blank">Brazil Waterway Transportation Software Solutions Market Readiness Summary</a></p>

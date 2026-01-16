@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-iot-roaming-professional-market-environmental-8bnuf/" target="_blank">Brazil Iot Roaming Professional Market Environmental Benchmarking</a></p>

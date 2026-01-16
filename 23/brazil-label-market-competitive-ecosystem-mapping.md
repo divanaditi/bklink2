@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-label-market-competitive-ecosystem-mapping-sta9f/" target="_blank">Brazil Label Market Competitive Ecosystem Mapping</a></p>

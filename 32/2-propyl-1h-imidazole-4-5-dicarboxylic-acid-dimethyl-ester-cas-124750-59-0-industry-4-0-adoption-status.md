@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-propyl-1h-imidazole-45-dicarboxylic-acid-il7tf/" target="_blank">2-propyl-1h-imidazole-4,5-dicarboxylic Acid Dimethyl Ester Cas 124750-59-0 Industry 4.0 Adoption Status</a></p>

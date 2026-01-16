@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precolumn-filter-industry-40-adoption-outlook-qrwjf/" target="_blank">Precolumn Filter Industry 4.0 Adoption Outlook</a></p>

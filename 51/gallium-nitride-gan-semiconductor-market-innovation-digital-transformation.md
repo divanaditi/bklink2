@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gallium-nitride-gan-semiconductor-market-innovation-dcddf/" target="_blank">Gallium Nitride Gan Semiconductor Market Innovation Digital Transformation</a></p>

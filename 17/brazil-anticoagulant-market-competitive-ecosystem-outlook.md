@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-anticoagulant-market-competitive-ecosystem-outlook-b2wte/" target="_blank">Brazil Anticoagulant Market Competitive Ecosystem Outlook</a></p>

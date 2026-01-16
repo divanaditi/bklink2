@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbohydrate-antigen-market-industry-concentration-a6hoe/" target="_blank">Latin America Carbohydrate Antigen Market Industry Concentration Review</a></p>

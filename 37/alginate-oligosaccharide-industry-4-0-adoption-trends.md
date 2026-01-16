@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alginate-oligosaccharide-industry-40-adoption-trends-trendlytichub-jfjsf/" target="_blank">Alginate Oligosaccharide Industry 4.0 Adoption Trends</a></p>

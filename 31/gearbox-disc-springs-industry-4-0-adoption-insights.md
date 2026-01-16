@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gearbox-disc-springs-industry-40-adoption-insights-3erze/" target="_blank">Gearbox Disc Springs Industry 4.0 Adoption Insights</a></p>

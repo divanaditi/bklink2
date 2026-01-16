@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lng-regasification-skid-system-market-innovation-adoption-r6qzf/" target="_blank">Lng Regasification Skid System Market Innovation Adoption Trends</a></p>

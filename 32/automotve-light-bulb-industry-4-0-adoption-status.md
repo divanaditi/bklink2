@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotve-light-bulb-industry-40-adoption-status-y3msf/" target="_blank">Automotve Light Bulb Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ai-inference-accelerator-card-market-segments-whpce/" target="_blank">Europe AI Inference Accelerator Card Market Market Segments, Demand & CAGR 2026-2033</a></p>

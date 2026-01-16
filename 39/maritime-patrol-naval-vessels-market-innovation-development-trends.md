@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maritime-patrol-naval-vessels-market-innovation-development-hxwfe/" target="_blank">Maritime Patrol Naval Vessels Market Innovation Development Trends</a></p>

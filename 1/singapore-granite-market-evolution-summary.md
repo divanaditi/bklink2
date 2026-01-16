@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-granite-market-evolution-summary-dataperceptivepulsehub-rebyf/" target="_blank">Singapore Granite Market Evolution Summary</a></p>

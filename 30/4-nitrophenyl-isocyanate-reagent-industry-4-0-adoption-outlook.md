@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-nitrophenyl-isocyanate-reagent-industry-2jh7f/" target="_blank">4-nitrophenyl Isocyanate Reagent Industry 4.0 Adoption Outlook</a></p>

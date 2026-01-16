@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endoplasmic-reticulum-isolation-kit-industry-40-p3mqe/" target="_blank">Endoplasmic Reticulum Isolation Kit Industry 4.0 Adoption</a></p>

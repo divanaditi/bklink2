@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-aerospace-aluminum-panels-industry-ejfof/" target="_blank">Aircraft And Aerospace Aluminum Panels Industry 4.0 Adoption Benchmark</a></p>

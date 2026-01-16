@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vial-adapters-market-strategic-rivalry-rl14e/" target="_blank">Australia Vial Adapters Market Strategic Rivalry Mapping</a></p>

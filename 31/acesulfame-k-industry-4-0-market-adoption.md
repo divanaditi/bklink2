@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acesulfame-k-industry-40-market-adoption-visioniqresearchversehub-yqwuf/" target="_blank">Acesulfame-k Industry 4.0 Market Adoption</a></p>

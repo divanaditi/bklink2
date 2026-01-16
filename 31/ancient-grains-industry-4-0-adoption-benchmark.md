@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ancient-grains-industry-40-adoption-benchmark-lrk7e/" target="_blank">Ancient Grains Industry 4.0 Adoption Benchmark</a></p>

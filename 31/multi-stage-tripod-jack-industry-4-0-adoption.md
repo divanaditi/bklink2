@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-stage-tripod-jack-industry-40-adoption-lexexd-stratus-systems-juv6f/" target="_blank">Multi Stage Tripod Jack Industry 4.0 Adoption</a></p>

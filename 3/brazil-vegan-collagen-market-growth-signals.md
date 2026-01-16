@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vegan-collagen-market-growth-signals-knowledge-ideas-hub-prtuf/" target="_blank">Brazil Vegan Collagen Market Growth Signals</a></p>

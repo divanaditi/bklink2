@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-foil-laminated-film-market-decarbonization-pathways-vdpae/" target="_blank">Germany Foil Laminated Film Market Decarbonization Pathways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-golf-rangefinders-scenario-planning-analysis-ktc8e/" target="_blank">Italy Golf Rangefinders Scenario Planning Analysis</a></p>

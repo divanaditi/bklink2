@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/footwear-industry-40-adoption-landscape-intellectwise-analytics-dbpgf/" target="_blank">Footwear Industry 4.0 Adoption Landscape</a></p>

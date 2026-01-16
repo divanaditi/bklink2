@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metal-shredders-market-performance-outlook-cu7tf/" target="_blank">Latin America Metal Shredders Market Performance and Outlook</a></p>

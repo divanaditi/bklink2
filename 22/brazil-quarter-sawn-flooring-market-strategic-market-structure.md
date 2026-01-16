@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-quarter-sawn-flooring-market-strategic-structure-gdtpf/" target="_blank">Brazil Quarter Sawn Flooring Market Strategic Market Structure</a></p>

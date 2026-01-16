@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-constant-speed-friction-tester-end-user-analysis-3xx8f/" target="_blank">Australia Constant Speed Friction Tester End-User Analysis</a></p>

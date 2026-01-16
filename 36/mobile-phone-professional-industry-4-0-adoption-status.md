@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-phone-professional-industry-40-adoption-agpmf/" target="_blank">Mobile Phone Professional Industry 4.0 Adoption Status</a></p>

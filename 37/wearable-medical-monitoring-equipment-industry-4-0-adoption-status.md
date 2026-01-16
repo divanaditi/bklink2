@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearable-medical-monitoring-equipment-industry-mvvrf/" target="_blank">Wearable Medical Monitoring Equipment Industry 4.0 Adoption Status</a></p>

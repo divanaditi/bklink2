@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-menu-boards-industry-40-adoption-status-axixn-dynamics-xxmze/" target="_blank">Digital Menu Boards Industry 4.0 Adoption Status</a></p>

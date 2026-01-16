@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spectrum-water-treatment-healthcare-devices-industry-svxdf/" target="_blank">Spectrum Water Treatment & Healthcare Devices Industry 4.0 Adoption Outlook</a></p>

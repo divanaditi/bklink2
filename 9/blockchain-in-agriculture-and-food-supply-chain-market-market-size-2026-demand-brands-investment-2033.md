@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-agriculture-food-supply-chain-market-size-wxoue/" target="_blank">Blockchain In Agriculture And Food Supply Chain Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

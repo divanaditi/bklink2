@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/children-digital-watch-industry-40-adoption-trends-q7zke/" target="_blank">Children Digital Watch Industry 4.0 Adoption Trends</a></p>

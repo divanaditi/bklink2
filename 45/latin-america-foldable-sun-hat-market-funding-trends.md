@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-foldable-sun-hat-market-funding-trends-8l4uf/" target="_blank">Latin America Foldable Sun Hat Market Funding Trends</a></p>

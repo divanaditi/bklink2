@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barium-octaote-industry-40-adoption-trends-ush0f/" target="_blank">Barium Octaote Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-exposure-machine-consumer-electronics-pg8hf/" target="_blank">Saudi Arabia Exposure Machine For Consumer Electronics Market M&A Activity</a></p>

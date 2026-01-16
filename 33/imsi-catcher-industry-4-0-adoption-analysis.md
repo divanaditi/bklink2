@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/imsi-catcher-industry-40-adoption-analysis-quantenty-labs-6phkc/" target="_blank">Imsi Catcher Industry 4.0 Adoption Analysis</a></p>

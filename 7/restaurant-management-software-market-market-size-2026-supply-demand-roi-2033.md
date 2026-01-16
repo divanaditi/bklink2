@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/restaurant-management-software-market-size-2026-76jjf/" target="_blank">Restaurant Management Software Market Market Size 2026 | Supply, Demand & ROI 2033</a></p>

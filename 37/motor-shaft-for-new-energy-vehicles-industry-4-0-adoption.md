@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-shaft-new-energy-vehicles-industry-40-adoption-tpkgf/" target="_blank">Motor Shaft For New Energy Vehicles Industry 4.0 Adoption</a></p>

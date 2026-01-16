@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/induction-furnace-industry-40-adoption-status-apex-ridge-strategies-peuxf/" target="_blank">Induction Furnace Industry 4.0 Adoption Status</a></p>

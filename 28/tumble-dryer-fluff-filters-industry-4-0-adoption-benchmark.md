@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tumble-dryer-fluff-filters-industry-40-adoption-cikuf/" target="_blank">Tumble Dryer Fluff Filters Industry 4.0 Adoption Benchmark</a></p>

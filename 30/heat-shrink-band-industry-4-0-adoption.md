@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-shrink-band-industry-40-adoption-lexerp-nexex-partners-jelse/" target="_blank">Heat Shrink Band Industry 4.0 Adoption</a></p>

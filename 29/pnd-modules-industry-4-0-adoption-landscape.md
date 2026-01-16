@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pnd-modules-industry-40-adoption-landscape-c0a3f/" target="_blank">Pnd Modules Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-wireless-discrete-manufacturing-industry-xa2of/" target="_blank">Industrial Wireless In Discrete Manufacturing Industry 4.0 Adoption Trends</a></p>

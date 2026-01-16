@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-23-difluorobenzoyl-chloride-cas-18355-73-2-jbakf/" target="_blank">Spain 2,3-difluorobenzoyl Chloride Cas 18355-73-2 Decision Support Value</a></p>

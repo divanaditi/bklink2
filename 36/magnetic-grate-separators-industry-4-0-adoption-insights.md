@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-grate-separators-industry-40-adoption-pbysf/" target="_blank">Magnetic Grate Separators Industry 4.0 Adoption Insights</a></p>

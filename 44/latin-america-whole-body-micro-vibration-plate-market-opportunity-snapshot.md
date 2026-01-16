@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-whole-body-micro-vibration-uv3nf/" target="_blank">Latin America Whole-body Micro Vibration Plate Market Opportunity Snapshot</a></p>

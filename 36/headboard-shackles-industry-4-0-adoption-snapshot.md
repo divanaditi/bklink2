@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/headboard-shackles-industry-40-adoption-snapshot-quantmind-insights-gvmaf/" target="_blank">Headboard Shackles Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-commerce-market-strategic-direction-qdvwf/" target="_blank">Brazil Digital Commerce Market Strategic Market Direction</a></p>

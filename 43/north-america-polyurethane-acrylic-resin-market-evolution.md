@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-polyurethane-acrylic-resin-market-vdfhf/" target="_blank">North America Polyurethane Acrylic Resin Market Evolution</a></p>

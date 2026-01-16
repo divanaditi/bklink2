@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-disposable-pointed-laparoscopic-p1djf/" target="_blank">Latin America Disposable Pointed Laparoscopic Trocar Procurement Decision Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-anticorrosive-coating-industry-40-adoption-outlook-zwmne/" target="_blank">Wood Anticorrosive Coating Industry 4.0 Adoption Outlook</a></p>

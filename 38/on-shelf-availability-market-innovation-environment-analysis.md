@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/on-shelf-availability-market-innovation-environment-analysis-hp3vf/" target="_blank">On-shelf Availability Market Innovation Environment Analysis</a></p>

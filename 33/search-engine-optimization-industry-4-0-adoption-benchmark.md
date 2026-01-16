@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/search-engine-optimization-industry-40-adoption-benchmark-ebvyf/" target="_blank">Search Engine Optimization Industry 4.0 Adoption Benchmark</a></p>

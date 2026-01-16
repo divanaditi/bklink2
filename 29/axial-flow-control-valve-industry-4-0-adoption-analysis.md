@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/axial-flow-control-valve-industry-40-adoption-analysis-flayf/" target="_blank">Axial Flow Control Valve Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-night-vision-spotting-scope-industry-vnmsf/" target="_blank">Digital Night Vision Spotting Scope Industry 4.0 Adoption Landscape</a></p>

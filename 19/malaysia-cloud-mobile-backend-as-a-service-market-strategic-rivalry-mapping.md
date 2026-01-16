@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cloud-mobile-backend-service-market-strategic-yceuf/" target="_blank">Malaysia Cloud Mobile Backend as a Service Market Strategic Rivalry Mapping</a></p>

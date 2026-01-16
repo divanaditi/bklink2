@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bone-growth-stimulation-industry-40-vhncf/" target="_blank">Bone Growth Stimulation Industry 4.0 Adoption Trends</a></p>

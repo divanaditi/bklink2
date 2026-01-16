@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threaded-pipe-fittings-industry-40-adoption-trends-fv3je/" target="_blank">Threaded Pipe Fittings Industry 4.0 Adoption Trends</a></p>

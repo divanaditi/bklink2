@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-curing-autoclave-industry-40-adoption-benchmark-nygge/" target="_blank">Composite Curing Autoclave Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sapphire-substrates-market-readiness-npk2f/" target="_blank">Latin America Sapphire Substrates Market Readiness Summary</a></p>

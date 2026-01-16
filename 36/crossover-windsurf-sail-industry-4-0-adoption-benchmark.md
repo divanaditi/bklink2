@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crossover-windsurf-sail-industry-40-adoption-ynwsf/" target="_blank">Crossover Windsurf Sail Industry 4.0 Adoption Benchmark</a></p>

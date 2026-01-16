@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-pedal-parts-industry-40-adoption-9hxlf/" target="_blank">Automotive Pedal Parts Industry 4.0 Adoption Landscape</a></p>

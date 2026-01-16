@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-wrist-anti-vomiting-device-y27zf/" target="_blank">Latin America Medical Wrist Anti-vomiting Device Regional Performance Comparison</a></p>

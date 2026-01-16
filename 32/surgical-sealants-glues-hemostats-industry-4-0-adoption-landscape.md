@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-sealants-glues-hemostats-industry-pu4jf/" target="_blank">Surgical Sealants, Glues, Hemostats Industry 4.0 Adoption Landscape</a></p>

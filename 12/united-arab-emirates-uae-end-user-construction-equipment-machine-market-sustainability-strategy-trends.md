@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-end-user-construction-equipment-id2lf/" target="_blank">United Arab Emirates (UAE) End-user Construction Equipment Machine Market Sustainability Strategy Trends</a></p>

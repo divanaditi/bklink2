@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linen-fabric-napkins-industry-40-adoption-landscape-nclie/" target="_blank">Linen Fabric Napkins Industry 4.0 Adoption Landscape</a></p>

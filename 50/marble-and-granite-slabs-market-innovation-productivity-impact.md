@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marble-granite-slabs-market-innovation-productivity-5ache/" target="_blank">Marble And Granite Slabs Market Innovation Productivity Impact</a></p>

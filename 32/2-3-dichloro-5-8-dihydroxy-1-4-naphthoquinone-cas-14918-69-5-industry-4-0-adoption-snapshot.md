@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/23-dichloro-58-dihydroxy-14-naphtho-j4vnf/" target="_blank">2,3-dichloro-5,8-dihydroxy-1,4-naphthoquinone Cas 14918-69-5 Industry 4.0 Adoption Snapshot</a></p>

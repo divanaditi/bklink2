@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-parallelometer-market-forces-outlook-1c7af/" target="_blank">Brazil Parallelometer Market Forces and Outlook</a></p>

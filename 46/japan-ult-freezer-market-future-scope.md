@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ult-freezer-market-future-scope-deepmarketmetrics-nokmf/" target="_blank">Japan Ult Freezer Market Future Scope</a></p>

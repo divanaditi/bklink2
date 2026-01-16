@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lumogallion-industry-40-adoption-benchmark-financeflux-insights-i5qlf/" target="_blank">Lumogallion Industry 4.0 Adoption Benchmark</a></p>

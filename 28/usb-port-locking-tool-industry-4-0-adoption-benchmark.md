@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usb-port-locking-tool-industry-40-adoption-benchmark-bvjdf/" target="_blank">Usb Port Locking Tool Industry 4.0 Adoption Benchmark</a></p>

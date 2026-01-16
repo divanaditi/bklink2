@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rolling-walking-industry-40-adoption-analysis-horizonmetrics-pro-eochf/" target="_blank">Rolling Walking Industry 4.0 Adoption Analysis</a></p>

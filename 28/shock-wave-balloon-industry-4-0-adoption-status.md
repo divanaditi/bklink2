@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shock-wave-balloon-industry-40-adoption-status-iu0lf/" target="_blank">Shock Wave Balloon Industry 4.0 Adoption Status</a></p>

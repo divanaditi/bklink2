@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-flow-toilet-flush-rates-1-gallon-less-industry-dgpbf/" target="_blank">Low-flow Toilet (flush Rates Of 1 Gallon Or Less) Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cannabis-cosmetics-industry-40-adoption-analysis-kurye/" target="_blank">Cannabis Cosmetics Industry 4.0 Adoption Analysis</a></p>

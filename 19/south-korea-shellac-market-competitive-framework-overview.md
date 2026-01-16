@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-shellac-market-competitive-framework-overview-5xmnf/" target="_blank">South Korea Shellac Market Competitive Framework Overview</a></p>

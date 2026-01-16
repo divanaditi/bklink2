@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-liquid-epoxy-encapsulant-material-semiconductor-pwljf/" target="_blank">Brazil Liquid Epoxy Encapsulant Material For Semiconductor Future Readiness Index</a></p>

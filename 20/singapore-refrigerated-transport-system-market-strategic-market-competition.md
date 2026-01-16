@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-refrigerated-transport-system-market-xhhvf/" target="_blank">Singapore Refrigerated Transport System Market Strategic Market Competition</a></p>

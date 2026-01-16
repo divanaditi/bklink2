@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-entry-plates-market-innovation-outlook-the-startup-radar-wylze/" target="_blank">Cable Entry Plates Market Innovation Outlook</a></p>

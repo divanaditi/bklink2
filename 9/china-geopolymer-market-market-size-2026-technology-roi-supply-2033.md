@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-geopolymer-market-size-2026-technology-2fj4e/" target="_blank">China Geopolymer Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

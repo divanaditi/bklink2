@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garlic-seeds-industry-40-adoption-landscape-oc17e/" target="_blank">Garlic Seeds Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-chloronaphthalene-cas-90-13-1-industry-40-adoption-136ie/" target="_blank">1-chloronaphthalene Cas 90-13-1 Industry 4.0 Adoption Trends</a></p>

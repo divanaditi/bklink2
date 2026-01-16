@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-wlan-industry-40-adoption-outlook-v0pkf/" target="_blank">Enterprise Wlan Industry 4.0 Adoption Outlook</a></p>

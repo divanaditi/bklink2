@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refill-rolls-industry-40-market-adoption-quantust-stratent-dynamics-fmalf/" target="_blank">Refill Rolls Industry 4.0 Market Adoption</a></p>

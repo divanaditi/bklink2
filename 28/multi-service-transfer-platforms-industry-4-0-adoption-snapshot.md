@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-service-transfer-platforms-industry-40-adoption-ru9gf/" target="_blank">Multi-service Transfer Platforms Industry 4.0 Adoption Snapshot</a></p>

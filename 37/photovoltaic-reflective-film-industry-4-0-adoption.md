@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-reflective-film-industry-40-adoption-ghgpf/" target="_blank">Photovoltaic Reflective Film Industry 4.0 Adoption</a></p>

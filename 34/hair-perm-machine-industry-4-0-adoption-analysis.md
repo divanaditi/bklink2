@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-perm-machine-industry-40-adoption-analysis-curiotrend-research-6ck2f/" target="_blank">Hair Perm Machine Industry 4.0 Adoption Analysis</a></p>

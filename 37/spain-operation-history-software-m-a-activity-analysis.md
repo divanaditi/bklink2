@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-operation-history-software-ma-activity-cyaqf/" target="_blank">Spain Operation History Software M&A Activity Analysis</a></p>

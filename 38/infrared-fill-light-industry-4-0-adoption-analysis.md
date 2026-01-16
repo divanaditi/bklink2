@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-fill-light-industry-40-adoption-analysis-avfef/" target="_blank">Infrared Fill Light Industry 4.0 Adoption Analysis</a></p>

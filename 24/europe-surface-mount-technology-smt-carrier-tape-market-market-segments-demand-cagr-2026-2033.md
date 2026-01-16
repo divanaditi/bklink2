@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-surface-mount-technology-smt-carrier-910lf/" target="_blank">Europe Surface Mount Technology (SMT) Carrier Tape Market Market Segments, Demand & CAGR 2026-2033</a></p>

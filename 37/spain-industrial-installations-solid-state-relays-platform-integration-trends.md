@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-industrial-installations-solid-state-relays-o9ayf/" target="_blank">Spain Industrial Installations Solid State Relays Platform Integration Trends</a></p>

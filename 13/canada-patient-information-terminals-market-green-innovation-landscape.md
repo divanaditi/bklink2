@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-patient-information-terminals-market-green-4qolf/" target="_blank">Canada Patient Information Terminals Market Green Innovation Landscape</a></p>

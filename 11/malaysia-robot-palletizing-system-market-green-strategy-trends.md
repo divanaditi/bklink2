@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-robot-palletizing-system-market-yt9if/" target="_blank">Malaysia Robot Palletizing System Market Green Strategy Trends</a></p>

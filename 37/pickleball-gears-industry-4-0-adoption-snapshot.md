@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pickleball-gears-industry-40-adoption-snapshot-evolvedgecraft-idhff/" target="_blank">Pickleball Gears Industry 4.0 Adoption Snapshot</a></p>

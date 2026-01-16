@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eavyprecious-industry-robotic-total-station-40-adoption-bf7df/" target="_blank">Eavy/precious Industry Robotic Total Station Industry 4.0 Adoption Outlook</a></p>

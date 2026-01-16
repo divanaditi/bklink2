@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-wind-power-pile-foundation-industry-40-adoption-whodf/" target="_blank">Offshore Wind Power Pile Foundation Industry 4.0 Adoption Status</a></p>

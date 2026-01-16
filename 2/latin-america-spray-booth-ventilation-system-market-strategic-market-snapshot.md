@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-spray-booth-ventilation-system-market-jzbtf/" target="_blank">Latin America Spray Booth Ventilation System Market Strategic Market Snapshot</a></p>

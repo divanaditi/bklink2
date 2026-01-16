@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agv-integration-solutions-industry-40-market-adoption-az17f/" target="_blank">Agv Integration Solutions Industry 4.0 Market Adoption</a></p>

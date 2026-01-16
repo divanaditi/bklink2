@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-vehicle-battery-management-system-market-k1eof/" target="_blank">Australia Electric Vehicle Battery Management System Market Control Dynamics</a></p>

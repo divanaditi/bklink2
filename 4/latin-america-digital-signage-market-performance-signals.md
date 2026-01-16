@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-signage-market-performance-signals-mkpgf/" target="_blank">Latin America Digital Signage Market Performance Signals</a></p>

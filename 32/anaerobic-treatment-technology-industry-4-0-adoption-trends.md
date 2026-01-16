@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anaerobic-treatment-technology-industry-40-adoption-m0p9f/" target="_blank">Anaerobic Treatment Technology Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hypothermia-therapy-apparatus-qp7ze/" target="_blank">Latin America Hypothermia Therapy Apparatus Market Strategic Rivalry Mapping</a></p>

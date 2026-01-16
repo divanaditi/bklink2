@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-joint-box-industry-40-adoption-trends-nzypf/" target="_blank">Cable Joint Box Industry 4.0 Adoption Trends</a></p>

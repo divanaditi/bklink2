@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chronic-wound-care-dressing-industry-40-adoption-lexiqh-network-ejvte/" target="_blank">Chronic Wound Care Dressing Industry 4.0 Adoption</a></p>

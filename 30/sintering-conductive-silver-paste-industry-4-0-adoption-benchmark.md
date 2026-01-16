@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sintering-conductive-silver-paste-industry-40-adoption-qw1ff/" target="_blank">Sintering Conductive Silver Paste Industry 4.0 Adoption Benchmark</a></p>

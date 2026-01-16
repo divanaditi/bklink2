@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aloe-vera-extracts-industry-40-adoption-m6sde/" target="_blank">Aloe Vera Extracts Industry 4.0 Adoption Benchmark</a></p>

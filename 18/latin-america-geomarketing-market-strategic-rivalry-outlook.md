@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-geomarketing-market-strategic-mzqhe/" target="_blank">Latin America Geomarketing Market Strategic Rivalry Outlook</a></p>

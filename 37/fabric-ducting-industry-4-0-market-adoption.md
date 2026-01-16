@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fabric-ducting-industry-40-market-adoption-trendspire-research-p4wef/" target="_blank">Fabric Ducting Industry 4.0 Market Adoption</a></p>

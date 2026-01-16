@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-polyurethane-enamelled-wire-market-yl3lf/" target="_blank">Europe Korea Polyurethane Enamelled Wire Market Policy Impact</a></p>

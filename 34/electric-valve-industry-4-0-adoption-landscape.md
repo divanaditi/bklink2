@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-valve-industry-40-adoption-landscape-dataspectrum-market-vsjxe/" target="_blank">Electric Valve Industry 4.0 Adoption Landscape</a></p>

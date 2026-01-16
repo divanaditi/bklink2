@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pentaerythrityl-rosinate-cas-bxwkf/" target="_blank">South Korea Pentaerythrityl Rosinate (CAS 8050-26-8) Market AI & Automation Trends</a></p>

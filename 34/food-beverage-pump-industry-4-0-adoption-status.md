@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-beverage-pump-industry-40-adoption-status-lexexl-global-aanbe/" target="_blank">Food & Beverage Pump Industry 4.0 Adoption Status</a></p>

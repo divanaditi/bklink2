@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-lead-acid-battery-market-iqyjf/" target="_blank">Singapore Automotive Lead-acid Battery Market Overview and Implications</a></p>

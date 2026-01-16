@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oled-phosphorescence-light-emitting-materials-3jtsf/" target="_blank">Oled Phosphorescence Light Emitting Materials Industry 4.0 Market Adoption</a></p>

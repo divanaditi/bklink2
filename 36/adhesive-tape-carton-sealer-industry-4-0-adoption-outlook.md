@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adhesive-tape-carton-sealer-industry-40-adoption-outlook-xzkkf/" target="_blank">Adhesive Tape Carton Sealer Industry 4.0 Adoption Outlook</a></p>

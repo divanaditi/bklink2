@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-gas-turbine-aero-derivative-services-odctf/" target="_blank">Covid-19 Gas Turbine Aero-derivative Services Industry 4.0 Adoption Status</a></p>

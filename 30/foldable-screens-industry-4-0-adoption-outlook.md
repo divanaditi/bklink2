@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foldable-screens-industry-40-adoption-outlook-vgvff/" target="_blank">Foldable Screens Industry 4.0 Adoption Outlook</a></p>

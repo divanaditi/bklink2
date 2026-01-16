@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-gas-turbine-heavy-duty-services-votec/" target="_blank">Singapore Covid-19 Gas Turbine Heavy Duty Services Monetization Frameworks</a></p>

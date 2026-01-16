@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/finger-jointer-industry-market-innovation-automation-7hvxf/" target="_blank">Finger Jointer Industry Market Innovation Automation Trends</a></p>

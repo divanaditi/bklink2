@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-finance-industry-40-adoption-smart-data-exploration-group-9tlae/" target="_blank">Embedded Finance Industry 4.0 Adoption</a></p>

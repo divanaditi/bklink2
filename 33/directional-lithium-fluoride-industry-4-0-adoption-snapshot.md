@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/directional-lithium-fluoride-industry-40-adoption-uzkbf/" target="_blank">Directional Lithium Fluoride Industry 4.0 Adoption Snapshot</a></p>

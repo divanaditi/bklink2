@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ski-equipments-market-innovation-adoption-ccekf/" target="_blank">Ski Equipments Market Innovation Adoption Trends</a></p>

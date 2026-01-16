@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automated-breach-attack-simulation-bas-ml3mf/" target="_blank">South Korea Automated Breach and Attack Simulation (BAS) Market Competitive Advantage Mapping</a></p>

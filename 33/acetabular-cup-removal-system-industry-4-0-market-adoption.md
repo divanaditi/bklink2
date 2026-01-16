@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acetabular-cup-removal-system-industry-40-market-ovvof/" target="_blank">Acetabular Cup Removal System Industry 4.0 Market Adoption</a></p>

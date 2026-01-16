@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tissue-engineered-heart-valve-market-industry-djgfe/" target="_blank">Latin America Tissue Engineered Heart Valve Market Industry Competition Snapshot</a></p>

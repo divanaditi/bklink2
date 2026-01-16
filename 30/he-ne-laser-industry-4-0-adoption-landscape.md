@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/he-ne-laser-industry-40-adoption-landscape-viral-vortexes-u0x7f/" target="_blank">He-ne Laser Industry 4.0 Adoption Landscape</a></p>

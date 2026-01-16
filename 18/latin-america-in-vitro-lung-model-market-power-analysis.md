@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vitro-lung-model-market-power-lguye/" target="_blank">Latin America In Vitro Lung Model Market Power Analysis</a></p>

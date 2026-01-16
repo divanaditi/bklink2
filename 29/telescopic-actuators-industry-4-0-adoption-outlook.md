@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telescopic-actuators-industry-40-adoption-outlook-sfevf/" target="_blank">Telescopic Actuators Industry 4.0 Adoption Outlook</a></p>

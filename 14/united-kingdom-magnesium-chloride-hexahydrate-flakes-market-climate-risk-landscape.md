@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-magnesium-chloride-hexahydrate-flakes-p0b2e/" target="_blank">United Kingdom Magnesium Chloride Hexahydrate Flakes Market Climate Risk Landscape</a></p>

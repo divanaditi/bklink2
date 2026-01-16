@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-truck-trailer-market-green-transition-nypqe/" target="_blank">Europe Commercial Truck Trailer Market Green Transition Dynamics</a></p>

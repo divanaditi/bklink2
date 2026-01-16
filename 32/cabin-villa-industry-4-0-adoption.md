@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cabin-villa-industry-40-adoption-consumer-electronics-report-nhdaf/" target="_blank">Cabin & Villa Industry 4.0 Adoption</a></p>

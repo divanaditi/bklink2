@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopsy-system-industry-40-adoption-snapshot-novaviewstrategic-xw80f/" target="_blank">Biopsy System Industry 4.0 Adoption Snapshot</a></p>

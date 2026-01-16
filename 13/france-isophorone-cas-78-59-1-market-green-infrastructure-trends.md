@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-isophorone-cas-78-59-1-market-green-infrastructure-re9ae/" target="_blank">France Isophorone (cas 78-59-1) Market Green Infrastructure Trends</a></p>

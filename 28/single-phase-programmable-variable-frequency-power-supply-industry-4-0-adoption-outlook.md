@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-phase-programmable-variable-frequency-power-hhn6f/" target="_blank">Single-phase Programmable Variable Frequency Power Supply Industry 4.0 Adoption Outlook</a></p>

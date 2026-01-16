@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semiconductor-assembly-test-services-hepce/" target="_blank">Latin America Semiconductor Assembly and Test Services Market Competition Assessment</a></p>

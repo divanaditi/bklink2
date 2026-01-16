@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piezo-drivers-industry-40-adoption-insights-neuravista-research-25nyc/" target="_blank">Piezo Drivers Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sucrose-monolaurate-cas-25339-99-5-industry-vmqaf/" target="_blank">Sucrose Monolaurate Cas 25339-99-5 Industry 4.0 Adoption</a></p>

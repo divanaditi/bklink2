@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-portable-liposuction-device-market-environmental-8d13f/" target="_blank">United States Portable Liposuction Device Market Environmental Impact Outlook</a></p>

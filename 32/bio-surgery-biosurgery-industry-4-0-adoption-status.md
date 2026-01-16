@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-surgery-biosurgery-industry-40-adoption-status-j49xf/" target="_blank">Bio Surgery Biosurgery Industry 4.0 Adoption Status</a></p>

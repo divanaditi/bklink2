@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-manual-chiropractic-table-market-climate-melkf/" target="_blank">United States Manual Chiropractic Table Market Climate Impact Overview</a></p>

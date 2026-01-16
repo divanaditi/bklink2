@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hvac-system-sensor-industry-40-adoption-insightstream-market-0hm5e/" target="_blank">Hvac System Sensor Industry 4.0 Adoption</a></p>

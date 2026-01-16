@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-automatic-parking-system-market-monetization-c3fdf/" target="_blank">United States Automatic Parking System Market Monetization</a></p>

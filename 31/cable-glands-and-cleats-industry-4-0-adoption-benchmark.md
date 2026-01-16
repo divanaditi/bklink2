@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-glands-cleats-industry-40-adoption-benchmark-phkse/" target="_blank">Cable Glands And Cleats Industry 4.0 Adoption Benchmark</a></p>

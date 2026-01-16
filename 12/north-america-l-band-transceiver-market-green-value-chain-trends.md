@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-l-band-transceiver-market-green-value-chain-vfvmf/" target="_blank">North America L-band Transceiver Market Green Value Chain Trends</a></p>

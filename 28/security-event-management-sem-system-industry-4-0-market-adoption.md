@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/security-event-management-sem-system-industry-40-8zmaf/" target="_blank">Security Event Management (sem) System Industry 4.0 Market Adoption</a></p>

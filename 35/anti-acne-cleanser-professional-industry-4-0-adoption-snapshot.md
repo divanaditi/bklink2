@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-acne-cleanser-professional-industry-40-adoption-njrke/" target="_blank">Anti Acne Cleanser Professional Industry 4.0 Adoption Snapshot</a></p>

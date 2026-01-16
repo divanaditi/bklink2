@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-hardware-industry-40-adoption-outlook-dataverge-analytics-2w4vf/" target="_blank">Wood Hardware Industry 4.0 Adoption Outlook</a></p>

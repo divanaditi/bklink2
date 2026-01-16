@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-resistant-coatings-industry-40-adoption-trends-lexiqh-holdings-vyude/" target="_blank">Ice-resistant Coatings Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-warm-winter-jacket-market-competitive-dffnf/" target="_blank">Brazil Warm Winter Jacket Market Competitive Framework Overview</a></p>

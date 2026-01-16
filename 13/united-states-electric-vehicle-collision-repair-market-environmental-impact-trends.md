@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-electric-vehicle-collision-repair-market-0bpgf/" target="_blank">United States Electric Vehicle Collision Repair Market Environmental Impact Trends</a></p>

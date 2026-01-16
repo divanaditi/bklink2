@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implantable-drug-infusion-devices-industry-40-adoption-51wze/" target="_blank">Implantable Drug Infusion Devices Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-handheld-lithium-battery-power-equipment-y109f/" target="_blank">Saudi Arabia Handheld Lithium Battery Power Equipment Market Long-Term Outlook</a></p>

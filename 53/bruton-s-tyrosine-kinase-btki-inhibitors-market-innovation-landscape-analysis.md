@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brutons-tyrosine-kinase-btki-inhibitors-market-innovation-l8w3f/" target="_blank">Bruton's Tyrosine Kinase (btki) Inhibitors Market Innovation Landscape Analysis</a></p>

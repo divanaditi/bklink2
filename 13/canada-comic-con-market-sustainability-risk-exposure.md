@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-comic-con-market-sustainability-3wfaf/" target="_blank">Canada Comic Con Market Sustainability Risk Exposure</a></p>

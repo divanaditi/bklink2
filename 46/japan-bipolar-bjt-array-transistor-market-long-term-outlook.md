@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-bipolar-bjt-array-transistor-market-long-term-outlook-fpvcf/" target="_blank">Japan Bipolar (bjt) Array Transistor Market Long-Term Outlook</a></p>

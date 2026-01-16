@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acetylacetonatobisethylenerhodiumi-cas-12082-47-2-cxeaf/" target="_blank">Acetylacetonatobis(ethylene)rhodium(i) Cas 12082-47-2 Industry 4.0 Adoption Landscape</a></p>

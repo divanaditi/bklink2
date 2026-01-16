@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-remanufactured-equipment-industry-vg3jf/" target="_blank">Semiconductor Remanufactured Equipment Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-integrated-circuit-ics-q2yyf/" target="_blank">Latin America Automotive Integrated Circuit ICs Market Strategic Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-video-guided-pericardial-access-device-dggef/" target="_blank">China Video-guided Pericardial Access Device Market ESG Impact Dynamics</a></p>

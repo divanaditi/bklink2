@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-synthetic-adhesives-market-strategic-competition-p5spf/" target="_blank">Singapore Synthetic Adhesives Market Strategic Market Competition</a></p>

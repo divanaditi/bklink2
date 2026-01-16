@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-meal-kits-delivery-service-market-hcgfe/" target="_blank">United Kingdom Meal Kits Delivery Service Market Environmental Resource Intensity</a></p>

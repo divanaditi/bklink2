@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smd-reed-switch-industry-40-adoption-snapshot-cqpqf/" target="_blank">Smd Reed Switch Industry 4.0 Adoption Snapshot</a></p>

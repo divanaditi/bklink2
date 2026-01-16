@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dog-brush-industry-40-adoption-marketing-tomorrow-research-report-bsgzf/" target="_blank">Dog Brush Industry 4.0 Adoption</a></p>

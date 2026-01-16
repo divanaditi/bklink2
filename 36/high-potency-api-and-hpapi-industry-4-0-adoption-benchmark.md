@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-potency-api-hpapi-industry-40-adoption-benchmark-hyzue/" target="_blank">High Potency Api And Hpapi Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-safety-traceability-system-market-innovation-readiness-mfccf/" target="_blank">Food Safety Traceability System Market Innovation Readiness</a></p>

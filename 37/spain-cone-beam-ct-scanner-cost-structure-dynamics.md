@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-cone-beam-ct-scanner-cost-structure-dynamics-aexxf/" target="_blank">Spain Cone Beam Ct Scanner Cost Structure Dynamics</a></p>

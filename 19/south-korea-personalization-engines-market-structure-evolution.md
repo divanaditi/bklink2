@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-personalization-engines-market-structure-v8opf/" target="_blank">South Korea Personalization Engines Market Structure Evolution</a></p>

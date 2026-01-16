@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-temperature-alarm-market-competitive-tnk7f/" target="_blank">Australia Temperature Alarm Market Competitive Forces Landscape</a></p>

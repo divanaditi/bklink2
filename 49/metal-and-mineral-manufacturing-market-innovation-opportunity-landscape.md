@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-mineral-manufacturing-market-innovation-4etvf/" target="_blank">Metal And Mineral Manufacturing Market Innovation Opportunity Landscape</a></p>

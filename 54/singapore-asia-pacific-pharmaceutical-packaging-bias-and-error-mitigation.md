@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-asia-pacific-pharmaceutical-packaging-bv61f/" target="_blank">Singapore Asia Pacific Pharmaceutical Packaging Bias and Error Mitigation</a></p>

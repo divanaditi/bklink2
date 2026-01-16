@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rigid-electrical-conduit-pipe-industry-dnn5e/" target="_blank">Rigid Electrical Conduit Pipe Industry 4.0 Adoption Analysis</a></p>

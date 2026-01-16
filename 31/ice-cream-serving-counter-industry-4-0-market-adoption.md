@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-cream-serving-counter-industry-40-market-adoption-krnte/" target="_blank">Ice Cream Serving Counter Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-testing-center-excellence-tcoe-market-t5eve/" target="_blank">Latin America Testing Center of Excellence (TCoE) Market Industry Competitive Maturity</a></p>

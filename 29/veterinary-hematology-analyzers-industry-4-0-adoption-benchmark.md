@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-hematology-analyzers-industry-40-adoption-5fpzf/" target="_blank">Veterinary Hematology Analyzers Industry 4.0 Adoption Benchmark</a></p>

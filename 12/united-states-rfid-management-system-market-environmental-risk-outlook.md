@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-rfid-management-system-market-environmental-cv6of/" target="_blank">United States Rfid Management System Market Environmental Risk Outlook</a></p>

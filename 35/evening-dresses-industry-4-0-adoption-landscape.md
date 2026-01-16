@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/evening-dresses-industry-40-adoption-landscape-qimff/" target="_blank">Evening Dresses Industry 4.0 Adoption Landscape</a></p>

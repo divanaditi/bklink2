@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-regulated-medical-waste-service-wsaaf/" target="_blank">South Korea Regulated Medical Waste Service Market Power Analysis</a></p>

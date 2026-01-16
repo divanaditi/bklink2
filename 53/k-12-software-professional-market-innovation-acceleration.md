@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/k-12-software-professional-market-innovation-tej2f/" target="_blank">K-12 Software Professional Market Innovation Acceleration</a></p>

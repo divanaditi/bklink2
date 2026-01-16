@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-finfet-fpga-market-automation-yufve/" target="_blank">South Korea FinFET FPGA Market Automation Productivity Gains</a></p>

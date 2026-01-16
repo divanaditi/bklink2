@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-voice-assistant-application-market-landscape-summary-u5hwf/" target="_blank">Brazil Voice Assistant Application Market Landscape Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-x-ray-inspection-system-axi-pcb-industry-40-adoption-vscsf/" target="_blank">Advanced X-ray Inspection System (axi) In Pcb Industry 4.0 Adoption Analysis</a></p>

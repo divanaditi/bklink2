@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-urine-chemical-analysis-system-oascf/" target="_blank">Automatic Urine Chemical Analysis System Industry 4.0 Adoption Insights</a></p>

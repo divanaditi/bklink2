@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pentaerythritol-ester-maleic-rosin-cas-ide8e/" target="_blank">Pentaerythritol Ester Of Maleic Rosin (cas 68333-69-7) Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micronized-pea-flour-industry-40-adoption-trends-vjplf/" target="_blank">Micronized Pea Flour Industry 4.0 Adoption Trends</a></p>

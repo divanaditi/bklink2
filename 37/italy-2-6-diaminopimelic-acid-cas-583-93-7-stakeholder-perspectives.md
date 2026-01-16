@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-26-diaminopimelic-acid-cas-583-93-7-stakeholder-j0qnf/" target="_blank">Italy 2,6-diaminopimelic Acid Cas 583-93-7 Stakeholder Perspectives</a></p>

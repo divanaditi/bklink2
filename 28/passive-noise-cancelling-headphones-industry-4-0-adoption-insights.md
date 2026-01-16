@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-noise-cancelling-headphones-industry-40-sfbpf/" target="_blank">Passive Noise-cancelling Headphones Industry 4.0 Adoption Insights</a></p>

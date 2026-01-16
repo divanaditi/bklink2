@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phosphorus-recovery-harvesting-system-industry-40-adlof/" target="_blank">Phosphorus Recovery And Harvesting System Industry 4.0 Market Adoption</a></p>

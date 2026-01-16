@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mri-medical-equipment-industry-40-adoption-trends-innoveiw-research-gz9yf/" target="_blank">Mri Medical Equipment Industry 4.0 Adoption Trends</a></p>

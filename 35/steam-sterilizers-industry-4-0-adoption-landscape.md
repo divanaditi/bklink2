@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-sterilizers-industry-40-adoption-landscape-lexiqj-solutions-eb61e/" target="_blank">Steam Sterilizers Industry 4.0 Adoption Landscape</a></p>

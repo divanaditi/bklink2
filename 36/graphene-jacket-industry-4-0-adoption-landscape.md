@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphene-jacket-industry-40-adoption-landscape-axusd-axon-group-xnzhf/" target="_blank">Graphene Jacket Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vertical-boat-lifts-localization-cqohf/" target="_blank">Australia Vertical Boat Lifts Localization and Customization</a></p>

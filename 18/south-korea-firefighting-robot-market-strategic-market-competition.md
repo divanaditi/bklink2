@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-firefighting-robot-market-strategic-vbp2f/" target="_blank">South Korea Firefighting Robot Market Strategic Market Competition</a></p>

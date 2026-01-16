@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-programmable-controller-market-strategic-cdccf/" target="_blank">Middle East and Africa Programmable Controller Market Strategic Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-thermostatic-devices-industry-40-adoption-ciawf/" target="_blank">Laboratory Thermostatic Devices Industry 4.0 Adoption Trends</a></p>

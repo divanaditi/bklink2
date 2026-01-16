@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-functional-glass-coatings-market-competitive-tqpmf/" target="_blank">Brazil Functional Glass Coatings Market Competitive Environment Assessment</a></p>

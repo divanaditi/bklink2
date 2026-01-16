@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrosurgical-probe-industry-40-adoption-snapshot-4tfmf/" target="_blank">Electrosurgical Probe Industry 4.0 Adoption Snapshot</a></p>

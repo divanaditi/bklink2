@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-eliasa-market-leadership-dynamics-verometrics-pro-h6pef/" target="_blank">Australia ELIASA Market Leadership Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-ink-jet-printing-textiles-market-size-2026-wgxif/" target="_blank">Digital Ink-Jet Printing On Textiles Market Market Size 2026 | Leaders, Brands & Supply 2033</a></p>

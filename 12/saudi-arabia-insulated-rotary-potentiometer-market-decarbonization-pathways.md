@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-insulated-rotary-potentiometer-market-tssif/" target="_blank">Saudi Arabia Insulated Rotary Potentiometer Market Decarbonization Pathways</a></p>

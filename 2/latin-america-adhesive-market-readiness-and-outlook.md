@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-adhesive-market-readiness-outlook-edgefuture-services-zsvzf/" target="_blank">Latin America Adhesive Market Readiness and Outlook</a></p>

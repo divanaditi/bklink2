@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermogravimetric-analysis-wx5sf/" target="_blank">Latin America Thermogravimetric Analysis Market Momentum Summary</a></p>

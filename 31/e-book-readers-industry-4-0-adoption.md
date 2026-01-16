@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-book-readers-industry-40-adoption-lexexj-lexent-solutions-kxche/" target="_blank">E-book Readers Industry 4.0 Adoption</a></p>

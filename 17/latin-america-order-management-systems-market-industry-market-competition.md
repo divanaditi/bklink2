@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-order-management-systems-market-industry-competition-xkpve/" target="_blank">Latin America Order Management Systems Market Industry Market Competition</a></p>

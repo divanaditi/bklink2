@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-transportation-service-industry-40-adoption-sdh6f/" target="_blank">Animal Transportation Service Industry 4.0 Adoption Analysis</a></p>

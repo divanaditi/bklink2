@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-water-quality-monitoring-sjnic/" target="_blank">Singapore Water Quality Monitoring Equipments Industry Market Dynamics</a></p>

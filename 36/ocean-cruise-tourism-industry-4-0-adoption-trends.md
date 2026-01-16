@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ocean-cruise-tourism-industry-40-adoption-trends-truiqr-partners-vzd8f/" target="_blank">Ocean Cruise Tourism Industry 4.0 Adoption Trends</a></p>

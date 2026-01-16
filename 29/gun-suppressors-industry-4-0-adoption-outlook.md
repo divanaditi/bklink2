@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gun-suppressors-industry-40-adoption-outlook-neolearn-systems-s1obf/" target="_blank">Gun Suppressors Industry 4.0 Adoption Outlook</a></p>

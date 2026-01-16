@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-debris-collection-equipments-market-innovation-b4a4f/" target="_blank">Marine Debris Collection Equipments Market Innovation Industry Outlook</a></p>

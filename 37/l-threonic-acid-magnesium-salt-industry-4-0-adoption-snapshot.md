@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-threonic-acid-magnesium-salt-industry-40-adoption-c34rc/" target="_blank">L-threonic Acid Magnesium Salt Industry 4.0 Adoption Snapshot</a></p>

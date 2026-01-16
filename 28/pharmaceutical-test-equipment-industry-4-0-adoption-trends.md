@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-test-equipment-industry-40-adoption-xhjlf/" target="_blank">Pharmaceutical Test Equipment Industry 4.0 Adoption Trends</a></p>

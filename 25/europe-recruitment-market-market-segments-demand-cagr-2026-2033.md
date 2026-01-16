@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-recruitment-market-segments-demand-cagr-2026-2033-y6jef/" target="_blank">Europe Recruitment Market Market Segments, Demand & CAGR 2026-2033</a></p>

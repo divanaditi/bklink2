@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotels-reverse-osmosis-system-industry-40x8e/" target="_blank">Hotels Reverse Osmosis System Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-pediatric-nasal-aspirator-jelxf/" target="_blank">Latin America Electric Pediatric Nasal Aspirator Software Penetration Levels</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-creche-market-innovation-cost-dynamics-y0kcf/" target="_blank">Mobile Creche Market Innovation Cost Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/job-shop-management-software-industry-40-adoption-trends-eqlcf/" target="_blank">Job Shop Management Software Industry 4.0 Adoption Trends</a></p>

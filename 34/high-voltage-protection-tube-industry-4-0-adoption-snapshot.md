@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-protection-tube-industry-40-adoption-snapshot-ruyte/" target="_blank">High Voltage Protection Tube Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dha-oil-powder-industry-40-adoption-status-verometrics-pro-ru8df/" target="_blank">Dha Oil Powder Industry 4.0 Adoption Status</a></p>

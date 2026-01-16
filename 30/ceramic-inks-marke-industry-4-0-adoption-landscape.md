@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-inks-marke-industry-40-adoption-landscape-nexlens-analytics-0s95f/" target="_blank">Ceramic Inks Marke Industry 4.0 Adoption Landscape</a></p>

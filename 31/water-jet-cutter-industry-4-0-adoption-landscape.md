@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-jet-cutter-industry-40-adoption-landscape-n9bxe/" target="_blank">Water Jet Cutter Industry 4.0 Adoption Landscape</a></p>

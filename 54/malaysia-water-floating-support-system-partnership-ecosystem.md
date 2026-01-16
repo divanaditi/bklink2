@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-water-floating-support-system-partnership-9wvoc/" target="_blank">Malaysia Water Floating Support System Partnership Ecosystem</a></p>

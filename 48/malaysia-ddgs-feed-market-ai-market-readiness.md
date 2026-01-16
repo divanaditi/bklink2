@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ddgs-feed-market-ai-readiness-crimsonpeakdigitalventures-dxbze/" target="_blank">Malaysia DDGS Feed Market AI Market Readiness</a></p>

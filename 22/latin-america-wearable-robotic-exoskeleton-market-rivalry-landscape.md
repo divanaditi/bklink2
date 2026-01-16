@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wearable-robotic-exoskeleton-market-c0pef/" target="_blank">Latin America Wearable Robotic Exoskeleton Market Rivalry Landscape</a></p>

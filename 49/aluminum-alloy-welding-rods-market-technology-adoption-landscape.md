@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-alloy-welding-rods-market-technology-adoption-kymsf/" target="_blank">Aluminum Alloy Welding Rods Market Technology Adoption Landscape</a></p>

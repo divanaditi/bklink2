@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-oil-gas-risk-management-software-market-natsf/" target="_blank">Germany Oil And Gas Risk Management Software Market Growth</a></p>

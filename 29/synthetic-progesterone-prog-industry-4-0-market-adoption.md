@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-progesterone-prog-industry-40-market-hzugf/" target="_blank">Synthetic Progesterone Prog Industry 4.0 Market Adoption</a></p>

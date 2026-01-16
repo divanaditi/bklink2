@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-drug-discovery-informatics-market-4wrde/" target="_blank">Europe Drug Discovery Informatics Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-2-amino-13-propanediol-market-revenue-brands-cagr-bpxmf/" target="_blank">Europe 2-Amino-13-Propanediol Market Market Revenue, Brands & CAGR 2026-2033</a></p>

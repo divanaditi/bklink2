@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-hot-water-generators-market-readiness-fsq8f/" target="_blank">Saudi Arabia Hot Water Generators Market Readiness Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/type-1-diabetes-medicine-industry-40-adoption-analysis-asj3e/" target="_blank">Type 1 Diabetes Medicine Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-printed-chipless-rfid-market-green-value-thx7f/" target="_blank">Brazil Printed Chipless Rfid Market Green Value Chain Trends</a></p>

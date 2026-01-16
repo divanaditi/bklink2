@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-ground-engaging-tools-get-market-a2bjf/" target="_blank">Saudi Arabia Ground Engaging Tools (GET) Market Signals and Insights</a></p>

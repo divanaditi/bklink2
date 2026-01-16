@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-enterprise-network-market-ai-investment-wubce/" target="_blank">South Korea Enterprise Network Market AI Investment Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-yaw-gearbox-quality-assurance-practices-lshof/" target="_blank">Australia Yaw Gearbox Quality Assurance Practices</a></p>

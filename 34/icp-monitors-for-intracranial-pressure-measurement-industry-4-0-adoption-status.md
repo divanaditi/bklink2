@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/icp-monitors-intracranial-pressure-measurement-industry-v62be/" target="_blank">Icp Monitors For Intracranial Pressure Measurement Industry 4.0 Adoption Status</a></p>

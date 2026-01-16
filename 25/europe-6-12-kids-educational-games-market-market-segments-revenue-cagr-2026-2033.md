@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-6-12-kids-educational-games-market-segments-revenue-q2i6f/" target="_blank">Europe 6-12 Kids Educational Games Market Market Segments, Revenue & CAGR 2026-2033</a></p>

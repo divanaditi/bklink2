@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-outdoor-high-bar-tables-chairs-market-54u1f/" target="_blank">South Korea Outdoor High Bar Tables and Chairs Market Strategic Market Landscape</a></p>

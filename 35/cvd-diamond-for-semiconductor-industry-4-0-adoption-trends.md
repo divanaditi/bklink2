@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cvd-diamond-semiconductor-industry-40-adoption-xul3e/" target="_blank">Cvd Diamond For Semiconductor Industry 4.0 Adoption Trends</a></p>

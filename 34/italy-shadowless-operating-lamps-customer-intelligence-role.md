@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-shadowless-operating-lamps-customer-intelligence-p0vbe/" target="_blank">Italy Shadowless Operating Lamps Customer Intelligence Role</a></p>

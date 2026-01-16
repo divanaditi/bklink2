@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shared-bicycle-service-professional-industry-40-adoption-vihkf/" target="_blank">Shared Bicycle Service Professional Industry 4.0 Adoption Landscape</a></p>

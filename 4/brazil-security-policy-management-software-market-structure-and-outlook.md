@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-security-policy-management-software-market-structure-339ef/" target="_blank">Brazil Security Policy Management Software Market Structure and Outlook</a></p>

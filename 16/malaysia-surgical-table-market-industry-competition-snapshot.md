@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-surgical-table-market-industry-competition-cxexf/" target="_blank">Malaysia Surgical Table Market Industry Competition Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibacterial-led-panel-light-industry-40-adoption-insights-3ogwf/" target="_blank">Antibacterial Led Panel Light Industry 4.0 Adoption Insights</a></p>

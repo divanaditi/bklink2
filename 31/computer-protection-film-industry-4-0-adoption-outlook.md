@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computer-protection-film-industry-40-adoption-tki7e/" target="_blank">Computer Protection Film Industry 4.0 Adoption Outlook</a></p>

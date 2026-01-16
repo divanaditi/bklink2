@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recreational-air-cushion-vehicles-industry-40-adoption-5m1lf/" target="_blank">Recreational Air Cushion Vehicles Industry 4.0 Adoption Landscape</a></p>

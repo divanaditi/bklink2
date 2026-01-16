@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-hammers-industry-40-adoption-trends-market-intelligence-firm-z7rbe/" target="_blank">Steel Hammers Industry 4.0 Adoption Trends</a></p>

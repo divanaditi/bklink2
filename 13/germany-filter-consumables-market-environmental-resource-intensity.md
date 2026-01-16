@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-filter-consumables-market-environmental-2245e/" target="_blank">Germany Filter Consumables Market Environmental Resource Intensity</a></p>

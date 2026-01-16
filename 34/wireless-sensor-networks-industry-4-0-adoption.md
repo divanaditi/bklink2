@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-sensor-networks-industry-40-adoption-velvet-canyon-works-pqiuf/" target="_blank">Wireless Sensor Networks Industry 4.0 Adoption</a></p>

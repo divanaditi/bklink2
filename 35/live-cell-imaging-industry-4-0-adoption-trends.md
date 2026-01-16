@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/live-cell-imaging-industry-40-adoption-trends-econographhub-8xdvf/" target="_blank">Live Cell Imaging Industry 4.0 Adoption Trends</a></p>

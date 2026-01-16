@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-ntc-thermostat-industry-40-adoption-analysis-krtcf/" target="_blank">Digital Ntc Thermostat Industry 4.0 Adoption Analysis</a></p>

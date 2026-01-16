@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-end-user-construction-equipment-machine-nlwrc/" target="_blank">Singapore End-user Construction Equipment Machine Service Expansion Opportunities</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reflective-clothing-airports-industry-40-adoption-0i5tf/" target="_blank">Reflective Clothing For Airports Industry 4.0 Adoption</a></p>

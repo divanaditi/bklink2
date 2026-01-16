@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-half-circle-tables-enterprise-demand-patterns-qv57e/" target="_blank">Italy Half-circle Tables Enterprise Demand Patterns</a></p>

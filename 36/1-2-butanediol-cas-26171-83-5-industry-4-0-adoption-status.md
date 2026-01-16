@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/12-butanediol-cas-26171-83-5-industry-40-adoption-anlaf/" target="_blank">1,2-butanediol Cas 26171-83-5 Industry 4.0 Adoption Status</a></p>

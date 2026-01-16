@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tedders-industry-40-adoption-snapshot-insighthub-market-5ffxf/" target="_blank">Tedders Industry 4.0 Adoption Snapshot</a></p>

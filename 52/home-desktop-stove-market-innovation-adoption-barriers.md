@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-desktop-stove-market-innovation-adoption-barriers-gwlqe/" target="_blank">Home Desktop Stove Market Innovation Adoption Barriers</a></p>

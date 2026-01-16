@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-optical-network-equipment-industry-ll6pf/" target="_blank">Passive Optical Network Equipment Industry 4.0 Adoption Landscape</a></p>

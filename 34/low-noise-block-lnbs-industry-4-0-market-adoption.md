@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-noise-block-lnbs-industry-40-market-adoption-5quae/" target="_blank">Low Noise Block (lnbs) Industry 4.0 Market Adoption</a></p>

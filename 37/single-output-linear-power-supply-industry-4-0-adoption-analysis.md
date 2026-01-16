@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-output-linear-power-supply-industry-40-fycaf/" target="_blank">Single Output Linear Power Supply Industry 4.0 Adoption Analysis</a></p>

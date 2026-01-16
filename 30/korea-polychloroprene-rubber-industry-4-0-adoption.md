@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-polychloroprene-rubber-industry-40-adoption-b3aaf/" target="_blank">Korea Polychloroprene Rubber Industry 4.0 Adoption</a></p>

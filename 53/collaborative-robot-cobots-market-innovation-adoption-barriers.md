@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collaborative-robot-cobots-market-innovation-adoption-izyle/" target="_blank">Collaborative Robot (cobots) Market Innovation Adoption Barriers</a></p>

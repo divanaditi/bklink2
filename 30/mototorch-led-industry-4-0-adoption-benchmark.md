@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mototorch-led-industry-40-adoption-benchmark-o7qhf/" target="_blank">Mototorch Led Industry 4.0 Adoption Benchmark</a></p>

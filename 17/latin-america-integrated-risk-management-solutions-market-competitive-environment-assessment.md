@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-integrated-risk-management-solutions-klgie/" target="_blank">Latin America Integrated Risk Management Solutions Market Competitive Environment Assessment</a></p>

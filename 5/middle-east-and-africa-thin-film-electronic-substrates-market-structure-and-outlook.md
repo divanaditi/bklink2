@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thin-film-electronic-substrates-market-a9vaf/" target="_blank">Middle East and Africa Thin-Film Electronic Substrates Market Structure and Outlook</a></p>

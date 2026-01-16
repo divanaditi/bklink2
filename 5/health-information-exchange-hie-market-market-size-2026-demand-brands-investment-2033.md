@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/health-information-exchange-hie-market-size-2026-il1rf/" target="_blank">Health Information Exchange (HIE) Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

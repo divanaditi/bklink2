@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/obesity-therapeutic-drugs-industry-40-adoption-qcizf/" target="_blank">Obesity Therapeutic Drugs Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-convective-forced-air-warming-system-xj0af/" target="_blank">Latin America Convective Forced Air Warming System Operational Bottlenecks</a></p>

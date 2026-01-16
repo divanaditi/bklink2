@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pension-service-industry-40-market-adoption-wbzpf/" target="_blank">Pension Service Industry 4.0 Market Adoption</a></p>

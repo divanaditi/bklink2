@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silver-dressings-bandages-industry-40-adoption-rdt5f/" target="_blank">Silver Dressings And Bandages Industry 4.0 Adoption Landscape</a></p>

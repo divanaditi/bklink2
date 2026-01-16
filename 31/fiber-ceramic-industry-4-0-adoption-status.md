@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-ceramic-industry-40-adoption-status-lexert-partners-amlnf/" target="_blank">Fiber Ceramic Industry 4.0 Adoption Status</a></p>

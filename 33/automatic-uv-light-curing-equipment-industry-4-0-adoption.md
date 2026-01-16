@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-uv-light-curing-equipment-industry-40-iblqf/" target="_blank">Automatic Uv Light Curing Equipment Industry 4.0 Adoption</a></p>

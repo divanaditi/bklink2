@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-food-quick-service-restaurant-market-xfcte/" target="_blank">Fast Food and Quick Service Restaurant Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

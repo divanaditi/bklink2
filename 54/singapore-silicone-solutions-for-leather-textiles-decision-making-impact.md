@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-silicone-solutions-leather-textiles-decision-making-nznac/" target="_blank">Singapore Silicone Solutions For Leather Textiles Decision-Making Impact</a></p>

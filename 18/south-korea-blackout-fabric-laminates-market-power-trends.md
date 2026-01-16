@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-blackout-fabric-laminates-market-lqmxf/" target="_blank">South Korea Blackout Fabric Laminates Market Power Trends</a></p>

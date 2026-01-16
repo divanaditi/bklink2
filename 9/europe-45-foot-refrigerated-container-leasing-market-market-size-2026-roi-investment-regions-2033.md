@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-45-foot-refrigerated-container-leasing-market-size-wc1re/" target="_blank">Europe 45-foot Refrigerated Container Leasing Market Market Size 2026 | ROI, Investment & Regions 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-distribution-automation-solutions-market-trajectory-z4tkf/" target="_blank">Brazil Distribution Automation Solutions Market Trajectory Overview</a></p>

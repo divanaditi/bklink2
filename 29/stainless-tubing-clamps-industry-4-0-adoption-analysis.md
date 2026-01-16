@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-tubing-clamps-industry-40-adoption-analysis-v4c1f/" target="_blank">Stainless Tubing Clamps Industry 4.0 Adoption Analysis</a></p>

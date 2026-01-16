@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/injury-prevention-pressure-industry-40-market-adoption-xbk0f/" target="_blank">Injury Prevention (pressure Injury Prevention) Industry 4.0 Market Adoption</a></p>

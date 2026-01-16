@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-refrigeration-equipment-market-ta9af/" target="_blank">Europe Commercial Refrigeration Equipment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

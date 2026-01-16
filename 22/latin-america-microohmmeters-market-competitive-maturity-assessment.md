@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-microohmmeters-market-competitive-qwijf/" target="_blank">Latin America Microohmmeters Market Competitive Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-porous-cell-culture-plate-market-industry-ocfpf/" target="_blank">France Porous Cell Culture Plate Market Industry Outlook</a></p>

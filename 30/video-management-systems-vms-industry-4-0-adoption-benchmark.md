@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-management-systems-vms-industry-40-bxgsf/" target="_blank">Video Management Systems (vms) Industry 4.0 Adoption Benchmark</a></p>

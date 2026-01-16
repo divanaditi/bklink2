@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-groove-barcode-reading-device-market-green-kodgf/" target="_blank">North America Groove Barcode Reading Device Market Green Value Chain Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recruiting-software-market-k7ese/" target="_blank">Latin America Recruiting Software Market Industry Competitive Balance</a></p>

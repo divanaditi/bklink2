@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/date-fruit-professional-industry-40-adoption-status-9q2ef/" target="_blank">Date Fruit Professional Industry 4.0 Adoption Status</a></p>

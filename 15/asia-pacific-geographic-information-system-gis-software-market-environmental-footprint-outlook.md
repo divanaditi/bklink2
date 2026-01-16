@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-geographic-information-system-unnqf/" target="_blank">Asia Pacific Geographic Information System (gis) Software Market Environmental Footprint Outlook</a></p>

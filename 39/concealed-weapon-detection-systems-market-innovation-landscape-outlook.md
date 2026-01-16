@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concealed-weapon-detection-systems-market-innovation-mgdwe/" target="_blank">Concealed Weapon Detection Systems Market Innovation Landscape Outlook</a></p>

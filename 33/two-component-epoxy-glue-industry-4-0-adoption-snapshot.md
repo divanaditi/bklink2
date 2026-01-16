@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-component-epoxy-glue-industry-40-adoption-snapshot-0dprf/" target="_blank">Two-component Epoxy Glue Industry 4.0 Adoption Snapshot</a></p>

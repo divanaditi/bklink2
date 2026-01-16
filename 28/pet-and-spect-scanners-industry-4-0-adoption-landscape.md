@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-spect-scanners-industry-40-adoption-landscape-the-research-den-hmobf/" target="_blank">Pet And Spect Scanners Industry 4.0 Adoption Landscape</a></p>

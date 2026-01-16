@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vacuum-formed-trays-market-momentum-tgpef/" target="_blank">Singapore Vacuum Formed Trays Market Momentum Summary</a></p>

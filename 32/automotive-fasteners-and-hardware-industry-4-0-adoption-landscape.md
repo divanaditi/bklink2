@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-fasteners-hardware-industry-40-cjhcf/" target="_blank">Automotive Fasteners And Hardware Industry 4.0 Adoption Landscape</a></p>

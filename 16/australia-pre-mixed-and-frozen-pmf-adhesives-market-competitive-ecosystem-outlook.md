@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-pre-mixed-frozen-pmf-adhesives-etalf/" target="_blank">Australia Pre-mixed and Frozen (PMF) Adhesives Market Competitive Ecosystem Outlook</a></p>

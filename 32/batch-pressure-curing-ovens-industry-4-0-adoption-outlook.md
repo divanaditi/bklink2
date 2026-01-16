@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/batch-pressure-curing-ovens-industry-40-adoption-kyyff/" target="_blank">Batch Pressure Curing Ovens Industry 4.0 Adoption Outlook</a></p>

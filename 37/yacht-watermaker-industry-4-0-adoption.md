@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/yacht-watermaker-industry-40-adoption-smart-market-data-24-ljr5f/" target="_blank">Yacht Watermaker Industry 4.0 Adoption</a></p>

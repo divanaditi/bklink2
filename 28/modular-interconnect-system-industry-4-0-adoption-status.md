@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-interconnect-system-industry-40-adoption-sh8rf/" target="_blank">Modular Interconnect System Industry 4.0 Adoption Status</a></p>

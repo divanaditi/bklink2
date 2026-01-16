@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitive-bars-sensor-market-innovation-value-burye/" target="_blank">Capacitive Bars Sensor Market Innovation Value Creation</a></p>

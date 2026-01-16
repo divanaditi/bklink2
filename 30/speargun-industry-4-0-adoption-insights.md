@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/speargun-industry-40-adoption-insights-dukif/" target="_blank">Speargun Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specialty-optical-fibers-laser-industry-40-adoption-status-bfeff/" target="_blank">Specialty Optical Fibers For Laser Industry 4.0 Adoption Status</a></p>

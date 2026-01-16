@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intrinsically-safe-digital-program-controlled-dispatcher-lj4vf/" target="_blank">Intrinsically Safe Digital Program-controlled Dispatcher For Coal Mine Market Innovation Forces</a></p>

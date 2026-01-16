@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-methoxyindole-3-acetonitrile-cas-2436-17-1-7gqlf/" target="_blank">5-methoxyindole-3-acetonitrile Cas 2436-17-1 Industry 4.0 Adoption Outlook</a></p>

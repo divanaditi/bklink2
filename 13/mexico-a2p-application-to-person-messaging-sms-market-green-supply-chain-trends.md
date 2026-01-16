@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-a2p-application-person-messaging-sms-market-vpbae/" target="_blank">Mexico A2p (application To Person) Messaging Sms Market Green Supply Chain Trends</a></p>

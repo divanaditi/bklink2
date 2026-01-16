@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-eot-cranes-market-outlook-hy2mf/" target="_blank">Saudi Arabia EOT Cranes Market Outlook Summary</a></p>

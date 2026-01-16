@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trypsin-solution-industry-40-adoption-insights-lexiqh-holdings-mlvfe/" target="_blank">Trypsin Solution Industry 4.0 Adoption Insights</a></p>

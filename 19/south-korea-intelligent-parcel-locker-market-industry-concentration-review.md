@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-intelligent-parcel-locker-market-industry-nenvf/" target="_blank">South Korea Intelligent Parcel Locker Market Industry Concentration Review</a></p>

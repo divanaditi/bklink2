@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/borehole-pumps-industry-40-adoption-insights-mgzvf/" target="_blank">Borehole Pumps Industry 4.0 Adoption Insights</a></p>

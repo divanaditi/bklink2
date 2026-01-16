@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-food-delivery-apps-market-automation-competitive-ntouf/" target="_blank">Singapore Food Delivery Apps Market Automation Competitive Dynamics</a></p>

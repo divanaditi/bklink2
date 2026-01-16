@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gene-editing-market-segments-revenue-cagr-9bjge/" target="_blank">Europe Gene Editing Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-tourniquets-industry-40-adoption-landscape-commerce-metrics-fmyof/" target="_blank">Medical Tourniquets Industry 4.0 Adoption Landscape</a></p>

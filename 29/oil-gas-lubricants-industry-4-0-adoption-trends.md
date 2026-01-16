@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-lubricants-industry-40-adoption-trends-quantynr-global-8hu0f/" target="_blank">Oil & Gas Lubricants Industry 4.0 Adoption Trends</a></p>

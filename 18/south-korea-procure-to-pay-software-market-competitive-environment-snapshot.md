@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-procure-pay-software-market-competitive-environment-jfaaf/" target="_blank">South Korea Procure to Pay Software Market Competitive Environment Snapshot</a></p>

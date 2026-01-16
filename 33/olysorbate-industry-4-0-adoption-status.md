@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/olysorbate-industry-40-adoption-status-trendshift-labs-tauqf/" target="_blank">Olysorbate Industry 4.0 Adoption Status</a></p>

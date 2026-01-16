@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/symdeko-drug-insight-market-innovation-acceleration-trends-rwwze/" target="_blank">Symdeko - Drug Insight And Market Innovation Acceleration Trends</a></p>

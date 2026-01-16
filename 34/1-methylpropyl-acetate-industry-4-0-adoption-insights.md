@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-methylpropyl-acetate-industry-40-adoption-insights-l6xvf/" target="_blank">1-methylpropyl Acetate Industry 4.0 Adoption Insights</a></p>

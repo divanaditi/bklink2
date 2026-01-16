@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/voc-rotor-concentrator-industry-40-adoption-status-xlhvf/" target="_blank">Voc Rotor Concentrator Industry 4.0 Adoption Status</a></p>

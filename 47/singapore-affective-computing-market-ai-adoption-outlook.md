@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-affective-computing-market-ai-adoption-lhh1e/" target="_blank">Singapore Affective Computing Market AI Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-focus-lenses-industry-40-adoption-trends-9tg7f/" target="_blank">Fixed Focus Lenses Industry 4.0 Adoption Trends</a></p>

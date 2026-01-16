@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-fiber-identifier-industry-40-adoption-analysis-nbhzf/" target="_blank">Optical Fiber Identifier Industry 4.0 Adoption Analysis</a></p>

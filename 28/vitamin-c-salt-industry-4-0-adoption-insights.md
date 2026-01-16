@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitamin-c-salt-industry-40-adoption-insights-yrnof/" target="_blank">Vitamin C Salt Industry 4.0 Adoption Insights</a></p>

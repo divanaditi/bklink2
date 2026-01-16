@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-lightweight-aggregate-concrete-h154f/" target="_blank">Saudi Arabia Lightweight Aggregate Concrete Market Strategic Industry Snapshot</a></p>

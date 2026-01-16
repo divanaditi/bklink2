@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/yogurt-marker-industry-40-adoption-insights-research-prodigy-market-igysf/" target="_blank">Yogurt Marker Industry 4.0 Adoption Insights</a></p>

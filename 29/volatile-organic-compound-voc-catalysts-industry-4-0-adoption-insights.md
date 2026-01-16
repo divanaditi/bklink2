@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/volatile-organic-compound-voc-catalysts-industry-p9v0f/" target="_blank">Volatile Organic Compound (voc) Catalysts Industry 4.0 Adoption Insights</a></p>

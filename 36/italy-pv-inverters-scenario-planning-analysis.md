@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-pv-inverters-scenario-planning-analysis-marketsense-analytics-hsvdf/" target="_blank">Italy Pv Inverters Scenario Planning Analysis</a></p>

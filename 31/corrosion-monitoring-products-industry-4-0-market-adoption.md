@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corrosion-monitoring-products-industry-40-market-7ahte/" target="_blank">Corrosion Monitoring Products Industry 4.0 Market Adoption</a></p>

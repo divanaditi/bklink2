@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ring-lug-connectors-market-innovation-capability-jlcmf/" target="_blank">Ring Lug Connectors Market Innovation Capability Assessment</a></p>

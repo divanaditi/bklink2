@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/free-space-optics-fso-visible-light-communication-utgpf/" target="_blank">Free Space Optics (fso) And Visible Light Communication (vlc) Industry 4.0 Adoption Trends</a></p>

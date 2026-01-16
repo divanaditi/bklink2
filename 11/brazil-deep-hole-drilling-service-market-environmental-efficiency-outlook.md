@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-deep-hole-drilling-service-market-environmental-pqjyf/" target="_blank">Brazil Deep Hole Drilling Service Market Environmental Efficiency Outlook</a></p>

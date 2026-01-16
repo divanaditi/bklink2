@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-carbon-crystal-plate-advanced-2xydf/" target="_blank">Brazil Carbon Crystal Plate Advanced Analytics Adoption</a></p>

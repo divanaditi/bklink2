@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-issue-defect-management-tools-market-fqfpe/" target="_blank">South Korea Issue and Defect Management Tools Market AI & Automation Analysis</a></p>

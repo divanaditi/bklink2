@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-self-service-printing-terminal-differentiation-0u0df/" target="_blank">Latin America Medical Self-service Printing Terminal Differentiation Strategies</a></p>

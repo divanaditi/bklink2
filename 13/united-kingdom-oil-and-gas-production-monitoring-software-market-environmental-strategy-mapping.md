@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-oil-gas-production-monitoring-software-t4xce/" target="_blank">United Kingdom Oil And Gas Production Monitoring Software Market Environmental Strategy Mapping</a></p>

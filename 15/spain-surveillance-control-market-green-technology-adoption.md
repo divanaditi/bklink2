@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-surveillance-control-market-green-technology-adoption-pooyf/" target="_blank">Spain Surveillance Control Market Green Technology Adoption</a></p>

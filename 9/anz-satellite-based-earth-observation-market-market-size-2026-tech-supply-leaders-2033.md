@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anz-satellite-based-earth-observation-market-juhle/" target="_blank">ANZ Satellite-based Earth Observation Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

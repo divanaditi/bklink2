@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vertical-unit-heater-market-5vxff/" target="_blank">Middle East and Africa Vertical Unit Heater Market Readiness Summary</a></p>

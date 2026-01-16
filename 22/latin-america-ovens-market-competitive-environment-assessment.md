@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ovens-market-competitive-environment-pty3f/" target="_blank">Latin America Ovens Market Competitive Environment Assessment</a></p>

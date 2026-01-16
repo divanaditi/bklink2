@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-stand-alone-motion-controller-industry-gpmvc/" target="_blank">Malaysia Stand-alone Motion Controller Industry Ecosystem Analysis</a></p>

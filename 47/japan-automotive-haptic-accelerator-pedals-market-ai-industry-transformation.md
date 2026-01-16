@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-haptic-accelerator-pedals-market-ai-bynrf/" target="_blank">Japan Automotive Haptic Accelerator Pedals Market AI Industry Transformation</a></p>

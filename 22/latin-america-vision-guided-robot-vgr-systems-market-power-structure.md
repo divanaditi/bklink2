@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vision-guided-robot-vgr-systems-market-dwndf/" target="_blank">Latin America Vision Guided Robot (VGR) Systems Market Power Structure</a></p>

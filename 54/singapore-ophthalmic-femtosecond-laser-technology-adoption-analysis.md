@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ophthalmic-femtosecond-laser-lz79f/" target="_blank">Singapore Ophthalmic Femtosecond Laser Technology Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-winter-tire-market-innovation-risk-yrzsf/" target="_blank">Automotive Winter Tire Market Innovation Risk Landscape</a></p>

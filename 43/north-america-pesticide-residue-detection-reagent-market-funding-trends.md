@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-pesticide-residue-detection-ds4uf/" target="_blank">North America Pesticide Residue Detection Reagent Market Funding Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/push-to-talk-over-lte-market-innovation-environment-fcpkf/" target="_blank">Push-to-talk Over Lte Market Innovation Environment</a></p>

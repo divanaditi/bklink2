@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-linear-electric-motors-market-wcssf/" target="_blank">Latin America Linear Electric Motors Market Power Trends</a></p>

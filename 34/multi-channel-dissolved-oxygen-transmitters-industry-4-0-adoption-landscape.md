@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-channel-dissolved-oxygen-transmitters-industry-vu6xe/" target="_blank">Multi-channel Dissolved Oxygen Transmitters Industry 4.0 Adoption Landscape</a></p>

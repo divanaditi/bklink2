@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absorbable-polydioxanone-suture-industry-73qvf/" target="_blank">Absorbable Polydioxanone Suture Industry 4.0 Market Adoption</a></p>

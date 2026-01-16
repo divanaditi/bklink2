@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-accelerator-cards-industry-40-adoption-deeptrack-analytics-xzuef/" target="_blank">Ai Accelerator Cards Industry 4.0 Adoption</a></p>

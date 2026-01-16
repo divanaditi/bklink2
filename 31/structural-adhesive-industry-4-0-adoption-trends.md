@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-adhesive-industry-40-adoption-v4cie/" target="_blank">Structural Adhesive Industry 4.0 Adoption Trends</a></p>

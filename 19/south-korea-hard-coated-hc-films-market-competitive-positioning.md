@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hard-coated-hc-films-market-competitive-positioning-pjdnf/" target="_blank">South Korea Hard Coated (HC) Films Market Competitive Positioning</a></p>

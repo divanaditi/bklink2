@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-small-vertical-water-cooled-diesel-engines-global-vy9uf/" target="_blank">Australia Small Vertical Water-cooled Diesel Engines Global Industry Landscape</a></p>

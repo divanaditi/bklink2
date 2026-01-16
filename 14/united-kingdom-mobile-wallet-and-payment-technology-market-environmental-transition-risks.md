@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-mobile-wallet-payment-technology-market-av8de/" target="_blank">United Kingdom Mobile Wallet And Payment Technology Market Environmental Transition Risks</a></p>

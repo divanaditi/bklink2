@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rv-curtain-industry-40-adoption-trends-trade-forecast-lonzf/" target="_blank">Rv Curtain Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-20s-proteasome-market-competitive-pev6e/" target="_blank">Latin America 20s Proteasome Market Competitive Maturity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-water-quench-furnace-differentiation-dsgyf/" target="_blank">Australia Water Quench Furnace Differentiation Strategies</a></p>

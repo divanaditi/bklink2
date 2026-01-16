@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bulk-gases-industry-40-market-adoption-quantexr-solutions-lpctf/" target="_blank">Bulk Gases Industry 4.0 Market Adoption</a></p>

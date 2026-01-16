@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infant-milk-powder-industry-40-adoption-trends-lexext-network-2at2e/" target="_blank">Infant Milk Powder Industry 4.0 Adoption Trends</a></p>

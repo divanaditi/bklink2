@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibacterial-stainless-steel-industry-40-adoption-k8pqf/" target="_blank">Antibacterial Stainless Steel Industry 4.0 Adoption Status</a></p>

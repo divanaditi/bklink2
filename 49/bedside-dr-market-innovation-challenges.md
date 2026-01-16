@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bedside-dr-market-innovation-challenges-marketorbit-research-f39nf/" target="_blank">Bedside Dr Market Innovation Challenges</a></p>

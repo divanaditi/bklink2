@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nucleic-acid-therapeutics-industry-40-adoption-p1lqf/" target="_blank">Nucleic Acid Therapeutics Industry 4.0 Adoption Landscape</a></p>

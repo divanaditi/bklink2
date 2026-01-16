@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-freezing-staining-sealing-dlyqe/" target="_blank">Fully Automatic Freezing Staining And Sealing Machine Industry 4.0 Adoption Trends</a></p>

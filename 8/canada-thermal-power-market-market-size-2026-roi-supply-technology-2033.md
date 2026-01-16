@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-thermal-power-market-size-2026-roi-supply-technology-cqf6e/" target="_blank">Canada Thermal Power Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

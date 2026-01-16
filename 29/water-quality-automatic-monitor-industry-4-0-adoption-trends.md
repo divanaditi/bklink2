@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-quality-automatic-monitor-industry-40-adoption-5xikf/" target="_blank">Water Quality Automatic Monitor Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-machine-vision-software-market-32kte/" target="_blank">Latin America Machine Vision Software Market Competitive Positioning Dynamics</a></p>

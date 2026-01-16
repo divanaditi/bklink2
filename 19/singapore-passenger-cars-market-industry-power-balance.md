@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passenger-cars-market-industry-power-balance-bmedf/" target="_blank">Singapore Passenger cars Market Industry Power Balance</a></p>

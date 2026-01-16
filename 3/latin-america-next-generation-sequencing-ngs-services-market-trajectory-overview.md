@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-next-generation-sequencing-ngs-services-ywi6f/" target="_blank">Latin America Next-Generation Sequencing (NGS) Services Market Trajectory Overview</a></p>

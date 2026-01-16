@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cardiology-peripheral-vascular-devices-industry-9kmnf/" target="_blank">Singapore Cardiology & Peripheral Vascular Devices Industry Forecast</a></p>

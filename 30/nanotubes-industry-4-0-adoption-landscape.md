@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanotubes-industry-40-adoption-landscape-viral-vortexes-wyrlf/" target="_blank">Nanotubes Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rock-drills-market-share-environment-usiqf/" target="_blank">Latin America Rock Drills Market Share Environment</a></p>

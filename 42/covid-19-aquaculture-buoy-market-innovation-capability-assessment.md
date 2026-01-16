@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-aquaculture-buoy-market-innovation-capability-lbowf/" target="_blank">Covid-19 Aquaculture Buoy Market Innovation Capability Assessment</a></p>

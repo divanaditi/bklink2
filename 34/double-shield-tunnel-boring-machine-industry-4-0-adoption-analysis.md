@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-shield-tunnel-boring-machine-industry-40-06gze/" target="_blank">Double Shield Tunnel Boring Machine Industry 4.0 Adoption Analysis</a></p>

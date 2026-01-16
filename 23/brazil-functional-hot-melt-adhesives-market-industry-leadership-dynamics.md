@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-functional-hot-melt-adhesives-market-industry-leadership-9lwmf/" target="_blank">Brazil Functional Hot Melt Adhesives Market Industry Leadership Dynamics</a></p>

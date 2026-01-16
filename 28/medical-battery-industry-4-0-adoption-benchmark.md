@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-battery-industry-40-adoption-benchmark-ebtif/" target="_blank">Medical Battery Industry 4.0 Adoption Benchmark</a></p>

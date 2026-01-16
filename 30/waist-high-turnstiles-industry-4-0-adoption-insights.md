@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waist-high-turnstiles-industry-40-adoption-insights-13drf/" target="_blank">Waist High Turnstiles Industry 4.0 Adoption Insights</a></p>

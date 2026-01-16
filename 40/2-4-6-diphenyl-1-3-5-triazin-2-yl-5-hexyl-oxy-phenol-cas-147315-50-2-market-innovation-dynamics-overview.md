@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-46-diphenyl-135-triazin-2-yl-5-hexyloxy-phenol-cas-gk3ne/" target="_blank">2-(4,6-diphenyl-1,3,5-triazin-2-yl)-5-[(hexyl)oxy]-phenol Cas 147315-50-2 Market Innovation Dynamics Overview</a></p>

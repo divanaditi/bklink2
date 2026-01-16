@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-software-project-management-spm-market-competitive-2zcqf/" target="_blank">Singapore Software Project Management (SPM) Software Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-power-transformer-market-dynamics-aurora-vertex-solutions-3csuf/" target="_blank">Italy Power Transformer Market Dynamics</a></p>

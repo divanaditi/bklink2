@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mobile-cpu-market-structure-competition-web-wave-trends-kkklf/" target="_blank">Singapore Mobile Cpu Market Structure & Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-gas-liquid-separator-industry-40-adoption-h5ace/" target="_blank">Compact Gas-liquid Separator Industry 4.0 Adoption Benchmark</a></p>

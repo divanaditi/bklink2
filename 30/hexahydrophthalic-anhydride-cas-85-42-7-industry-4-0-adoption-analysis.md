@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexahydrophthalic-anhydride-cas-85-42-7-industry-40-adoption-lcmhf/" target="_blank">Hexahydrophthalic Anhydride Cas 85-42-7 Industry 4.0 Adoption Analysis</a></p>

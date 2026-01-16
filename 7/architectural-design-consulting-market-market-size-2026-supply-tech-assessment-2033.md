@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/architectural-design-consulting-market-size-sewff/" target="_blank">Architectural Design Consulting Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

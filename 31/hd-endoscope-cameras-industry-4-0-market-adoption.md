@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hd-endoscope-cameras-industry-40-market-adoption-5yjde/" target="_blank">Hd Endoscope Cameras Industry 4.0 Market Adoption</a></p>

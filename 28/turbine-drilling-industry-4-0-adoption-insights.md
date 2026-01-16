@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turbine-drilling-industry-40-adoption-insights-urban-mobility-watch-8nlyf/" target="_blank">Turbine Drilling Industry 4.0 Adoption Insights</a></p>

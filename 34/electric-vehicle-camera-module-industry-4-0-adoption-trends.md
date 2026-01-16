@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-camera-module-industry-40-7gp5e/" target="_blank">Electric Vehicle Camera Module Industry 4.0 Adoption Trends</a></p>

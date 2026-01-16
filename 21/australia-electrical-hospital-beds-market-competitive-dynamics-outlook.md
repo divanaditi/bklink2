@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electrical-hospital-beds-market-hcbne/" target="_blank">Australia Electrical Hospital Beds Market Competitive Dynamics Outlook</a></p>

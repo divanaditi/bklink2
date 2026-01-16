@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-nutrition-supplement-industry-40-adoption-dagae/" target="_blank">Sports Nutrition And Supplement Industry 4.0 Adoption Analysis</a></p>

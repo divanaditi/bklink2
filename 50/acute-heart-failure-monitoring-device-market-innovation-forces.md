@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acute-heart-failure-monitoring-device-market-innovation-wwnre/" target="_blank">Acute Heart Failure Monitoring Device Market Innovation Forces</a></p>

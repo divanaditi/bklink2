@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turnstile-gates-access-control-market-innovation-jm46f/" target="_blank">Turnstile Gates And Access Control Market Innovation Data-Driven Trends</a></p>

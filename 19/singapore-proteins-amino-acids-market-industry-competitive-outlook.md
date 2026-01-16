@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-proteins-amino-acids-market-industry-competitive-sdgif/" target="_blank">Singapore Proteins Amino Acids Market Industry Competitive Outlook</a></p>

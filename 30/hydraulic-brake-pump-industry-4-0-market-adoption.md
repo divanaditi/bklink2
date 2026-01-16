@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-brake-pump-industry-40-market-adoption-quantexr-solutions-ucxkf/" target="_blank">Hydraulic Brake Pump Industry 4.0 Market Adoption</a></p>

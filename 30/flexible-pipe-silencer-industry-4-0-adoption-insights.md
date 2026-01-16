@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-pipe-silencer-industry-40-adoption-insights-x48pf/" target="_blank">Flexible Pipe Silencer Industry 4.0 Adoption Insights</a></p>

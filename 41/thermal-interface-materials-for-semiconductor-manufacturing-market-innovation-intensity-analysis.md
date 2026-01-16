@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-interface-materials-semiconductor-manufacturing-8bckf/" target="_blank">Thermal Interface Materials For Semiconductor Manufacturing Market Innovation Intensity Analysis</a></p>

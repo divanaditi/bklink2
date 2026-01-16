@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-name-plate-industry-40-adoption-insights-the-trend-radar-4en6f/" target="_blank">Metal Name Plate Industry 4.0 Adoption Insights</a></p>

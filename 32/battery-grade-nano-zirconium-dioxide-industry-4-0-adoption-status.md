@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-grade-nano-zirconium-dioxide-industry-hxwsf/" target="_blank">Battery Grade Nano Zirconium Dioxide Industry 4.0 Adoption Status</a></p>

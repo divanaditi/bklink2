@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-blast-resistant-modules-market-segments-revenue-cagr-nb4sf/" target="_blank">Europe Blast Resistant Modules Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phenolic-microsphere-industry-40-adoption-benchmark-vxxof/" target="_blank">Phenolic Microsphere Industry 4.0 Adoption Benchmark</a></p>

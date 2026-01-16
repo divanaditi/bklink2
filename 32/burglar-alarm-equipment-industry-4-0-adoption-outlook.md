@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/burglar-alarm-equipment-industry-40-adoption-outlook-xelif/" target="_blank">Burglar Alarm Equipment Industry 4.0 Adoption Outlook</a></p>

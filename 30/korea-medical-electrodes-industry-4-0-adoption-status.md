@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-medical-electrodes-industry-40-adoption-status-4lwsf/" target="_blank">Korea Medical Electrodes Industry 4.0 Adoption Status</a></p>

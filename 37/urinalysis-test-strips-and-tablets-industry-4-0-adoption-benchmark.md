@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urinalysis-test-strips-tablets-industry-40-adoption-benchmark-zkvjf/" target="_blank">Urinalysis Test Strips And Tablets Industry 4.0 Adoption Benchmark</a></p>

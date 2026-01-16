@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-automotive-interior-adhesive-tape-industry-unvef/" target="_blank">Brazil Automotive Interior Adhesive Tape Industry Transformation Path</a></p>

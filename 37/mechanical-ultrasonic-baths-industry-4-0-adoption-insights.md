@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanical-ultrasonic-baths-industry-40-adoption-insights-eprec/" target="_blank">Mechanical Ultrasonic Baths Industry 4.0 Adoption Insights</a></p>

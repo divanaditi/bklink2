@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithography-laminated-labels-industry-40-adoption-mpw1f/" target="_blank">Lithography Laminated Labels Industry 4.0 Adoption Snapshot</a></p>

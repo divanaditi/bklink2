@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/meat-substitutes-professional-market-m2kqf/" target="_blank">Meat Substitutes Professional Market Innovation Intensity Analysis</a></p>

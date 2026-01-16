@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-marking-machine-industry-40-adoption-benchmark-researchohub-gsnaf/" target="_blank">Plastic Marking Machine Industry 4.0 Adoption Benchmark</a></p>

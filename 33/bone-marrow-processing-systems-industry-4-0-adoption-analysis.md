@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bone-marrow-processing-systems-industry-40-adoption-e3a6f/" target="_blank">Bone Marrow Processing Systems Industry 4.0 Adoption Analysis</a></p>

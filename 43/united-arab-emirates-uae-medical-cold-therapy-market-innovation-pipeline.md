@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-medical-cold-therapy-market-tmtaf/" target="_blank">United Arab Emirates (UAE) Medical Cold Therapy Market Innovation Pipeline</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-electric-smart-meters-market-competitive-cowpf/" target="_blank">Malaysia Electric Smart Meters Market Competitive Balance Analysis</a></p>

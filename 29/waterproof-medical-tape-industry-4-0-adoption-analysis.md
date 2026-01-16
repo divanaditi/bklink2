@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waterproof-medical-tape-industry-40-adoption-analysis-nexyni-group-mqvbf/" target="_blank">Waterproof Medical Tape Industry 4.0 Adoption Analysis</a></p>

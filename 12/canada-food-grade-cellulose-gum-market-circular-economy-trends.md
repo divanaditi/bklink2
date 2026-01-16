@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-food-grade-cellulose-gum-market-circular-ekuaf/" target="_blank">Canada Food Grade Cellulose Gum Market Circular Economy Trends</a></p>

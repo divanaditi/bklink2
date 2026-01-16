@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-intelligent-management-software-industry-40-7ezdf/" target="_blank">Hotel Intelligent Management Software Industry 4.0 Adoption Landscape</a></p>

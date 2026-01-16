@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-industrial-rotary-kiln-market-green-strategy-lvlhe/" target="_blank">France Industrial Rotary Kiln Market Green Strategy Trends</a></p>

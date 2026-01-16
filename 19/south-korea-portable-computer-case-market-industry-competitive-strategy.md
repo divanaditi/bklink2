@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-portable-computer-case-market-industry-ylo1f/" target="_blank">South Korea Portable Computer Case Market Industry Competitive Strategy</a></p>

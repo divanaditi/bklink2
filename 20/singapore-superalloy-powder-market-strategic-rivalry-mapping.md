@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-superalloy-powder-market-strategic-rivalry-4grxf/" target="_blank">Singapore Superalloy Powder Market Strategic Rivalry Mapping</a></p>

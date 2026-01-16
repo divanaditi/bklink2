@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chronic-total-occlusion-catheter-industry-40-adoption-7f7oe/" target="_blank">Chronic Total Occlusion Catheter Industry 4.0 Adoption</a></p>

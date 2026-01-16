@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fosfomycin-trometamol-power-market-innovation-lxure/" target="_blank">Fosfomycin Trometamol Power Market Innovation Strategic Assessment</a></p>

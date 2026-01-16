@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cellular-health-testing-industry-40-market-adoption-insightqube-fx92e/" target="_blank">Cellular Health Testing Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screw-driven-actuators-industry-40-adoption-snapshot-asjmf/" target="_blank">Screw Driven Actuators Industry 4.0 Adoption Snapshot</a></p>

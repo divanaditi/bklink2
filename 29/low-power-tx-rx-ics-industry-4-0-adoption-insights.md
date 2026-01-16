@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-power-tx-rx-ics-industry-40-adoption-insights-lexynm-analytics-yfasf/" target="_blank">Low Power Tx-rx Ics Industry 4.0 Adoption Insights</a></p>

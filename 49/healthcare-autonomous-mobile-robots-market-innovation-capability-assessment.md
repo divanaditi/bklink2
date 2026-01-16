@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-autonomous-mobile-robots-market-i4pif/" target="_blank">Healthcare Autonomous Mobile Robots Market Innovation Capability Assessment</a></p>

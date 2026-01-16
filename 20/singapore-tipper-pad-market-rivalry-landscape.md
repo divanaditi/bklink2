@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tipper-pad-market-rivalry-landscape-optionc-partners-jienf/" target="_blank">Singapore Tipper Pad Market Rivalry Landscape</a></p>

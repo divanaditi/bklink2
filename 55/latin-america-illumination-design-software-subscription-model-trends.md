@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-illumination-design-software-subscription-arzxf/" target="_blank">Latin America Illumination Design Software Subscription Model Trends</a></p>

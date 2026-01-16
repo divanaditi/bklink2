@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-coast-surveillance-radar-market-strategic-rqe9f/" target="_blank">South Korea Coast Surveillance Radar Market Strategic Differentiation Landscape</a></p>

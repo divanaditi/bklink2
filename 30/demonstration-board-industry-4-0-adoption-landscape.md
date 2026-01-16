@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/demonstration-board-industry-40-adoption-landscape-6nxrf/" target="_blank">Demonstration Board Industry 4.0 Adoption Landscape</a></p>

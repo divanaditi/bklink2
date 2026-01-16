@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-off-grid-solar-lighting-market-elhzf/" target="_blank">Singapore Off-grid Solar Lighting Market Share Environment</a></p>

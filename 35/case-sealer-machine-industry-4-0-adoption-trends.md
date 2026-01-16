@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/case-sealer-machine-industry-40-adoption-yq2ze/" target="_blank">Case Sealer Machine Industry 4.0 Adoption Trends</a></p>

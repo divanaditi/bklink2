@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-4-fluoro-phenyl-isoxazole-3-carboxylic-acid-4knqf/" target="_blank">5-(4-fluoro-phenyl)-isoxazole-3-carboxylic Acid Cas 33282-24-5 Industry 4.0 Market Adoption</a></p>

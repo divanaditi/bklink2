@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-lead-lined-gypsum-board-chcif/" target="_blank">United Arab Emirates (UAE) Lead Lined Gypsum Board Market Competitive Benchmark</a></p>

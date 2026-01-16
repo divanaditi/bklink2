@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manufacturing-forecast-analysis-industry-40-adoption-w93gf/" target="_blank">Manufacturing Forecast Analysis Industry 4.0 Adoption Outlook</a></p>

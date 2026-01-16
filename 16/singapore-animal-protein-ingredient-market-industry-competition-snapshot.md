@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-animal-protein-ingredient-market-industry-wnymf/" target="_blank">Singapore Animal Protein Ingredient Market Industry Competition Snapshot</a></p>

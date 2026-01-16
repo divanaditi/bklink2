@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-traction-inverter-professional-ajogf/" target="_blank">Middle East and Africa Traction Inverter Professional Market Environmental Innovation Pathways</a></p>

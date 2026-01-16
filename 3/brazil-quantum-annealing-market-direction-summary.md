@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-quantum-annealing-market-direction-summary-fth9f/" target="_blank">Brazil Quantum Annealing Market Direction Summary</a></p>

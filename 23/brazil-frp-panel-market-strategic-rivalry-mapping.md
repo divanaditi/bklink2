@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-frp-panel-market-strategic-rivalry-mapping-yn7pf/" target="_blank">Brazil FRP Panel Market Strategic Rivalry Mapping</a></p>

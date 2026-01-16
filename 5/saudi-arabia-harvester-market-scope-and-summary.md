@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-harvester-market-scope-summary-nova-view-strategic-hub-8tcaf/" target="_blank">Saudi Arabia Harvester Market Scope and Summary</a></p>

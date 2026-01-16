@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-garden-led-courtyard-light-market-esg-yuq6f/" target="_blank">Saudi Arabia Garden Led Courtyard Light Market ESG Impact Dynamics</a></p>

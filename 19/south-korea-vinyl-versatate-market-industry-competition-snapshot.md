@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vinyl-versatate-market-industry-competition-yqxyf/" target="_blank">South Korea Vinyl Versatate Market Industry Competition Snapshot</a></p>

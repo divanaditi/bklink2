@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-silicon-carbide-coating-market-concentration-mppsf/" target="_blank">Latin America Silicon Carbide Coating Market Concentration Trends</a></p>

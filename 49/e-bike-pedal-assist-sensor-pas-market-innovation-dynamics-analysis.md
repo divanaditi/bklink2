@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-bike-pedal-assist-sensor-pas-market-innovation-7y7if/" target="_blank">E-bike Pedal Assist Sensor (pas) Market Innovation Dynamics Analysis</a></p>

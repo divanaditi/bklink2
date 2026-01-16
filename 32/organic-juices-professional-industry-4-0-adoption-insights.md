@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-juices-professional-industry-40-adoption-ssp1f/" target="_blank">Organic Juices Professional Industry 4.0 Adoption Insights</a></p>

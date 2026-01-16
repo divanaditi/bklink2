@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mining-switchgear-market-revenue-br3nf/" target="_blank">Europe Mining Switchgear Market Market Revenue, Brands & CAGR 2026-2033</a></p>

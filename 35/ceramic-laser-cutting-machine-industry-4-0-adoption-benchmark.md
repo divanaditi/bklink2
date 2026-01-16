@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-laser-cutting-machine-industry-40-adoption-5ppoe/" target="_blank">Ceramic Laser Cutting Machine Industry 4.0 Adoption Benchmark</a></p>

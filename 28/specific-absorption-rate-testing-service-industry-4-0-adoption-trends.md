@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specific-absorption-rate-testing-service-industry-0dlyf/" target="_blank">Specific Absorption Rate Testing Service Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customized-miniature-market-innovation-deployment-rw3rf/" target="_blank">Customized Miniature Market Innovation Deployment Trends</a></p>

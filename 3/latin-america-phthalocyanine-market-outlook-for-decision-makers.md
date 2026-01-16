@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-phthalocyanine-market-outlook-decision-makers-ffjsf/" target="_blank">Latin America Phthalocyanine Market Outlook for Decision Makers</a></p>

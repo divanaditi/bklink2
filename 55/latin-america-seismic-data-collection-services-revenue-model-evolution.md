@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-seismic-data-collection-services-x9h0f/" target="_blank">Latin America Seismic Data Collection Services Revenue Model Evolution</a></p>

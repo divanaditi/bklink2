@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-hetnets-market-cost-structure-consumer-trend-watch-vab7e/" target="_blank">China Hetnets Market Cost Structure</a></p>

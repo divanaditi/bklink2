@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ingestible-medical-devices-market-development-overview-zuuvf/" target="_blank">Brazil Ingestible Medical Devices Market Development Overview</a></p>

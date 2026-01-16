@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germacrone-industry-40-market-adoption-voltinsight-analytics-lrzxe/" target="_blank">Germacrone Industry 4.0 Market Adoption</a></p>

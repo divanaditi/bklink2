@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invertase-industry-40-adoption-lexexd-stratus-systems-cdzbe/" target="_blank">Invertase Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-cat-houses-furniture-market-yekne/" target="_blank">Outdoor Cat Houses And Furniture Market Innovation Adoption Barriers</a></p>

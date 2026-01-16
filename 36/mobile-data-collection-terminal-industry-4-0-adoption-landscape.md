@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-data-collection-terminal-industry-40-adoption-qicfe/" target="_blank">Mobile Data Collection Terminal Industry 4.0 Adoption Landscape</a></p>

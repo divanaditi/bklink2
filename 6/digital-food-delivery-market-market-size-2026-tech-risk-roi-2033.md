@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-food-delivery-market-size-2026-tech-risk-cjkcf/" target="_blank">Digital Food Delivery Market Market Size 2026 | Tech, Risk & ROI 2033</a></p>

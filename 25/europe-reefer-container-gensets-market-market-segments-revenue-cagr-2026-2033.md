@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-reefer-container-gensets-market-segments-c4ryf/" target="_blank">Europe Reefer Container Gensets Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/swirling-false-eyelashes-industry-40-adoption-insights-gbrmf/" target="_blank">Swirling False Eyelashes Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vietnam-mice-market-size-2026-brands-leaders-assessment-9ucie/" target="_blank">Vietnam MICE Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

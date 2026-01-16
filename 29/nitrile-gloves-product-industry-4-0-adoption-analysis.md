@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrile-gloves-product-industry-40-adoption-analysis-obnzf/" target="_blank">Nitrile Gloves Product Industry 4.0 Adoption Analysis</a></p>

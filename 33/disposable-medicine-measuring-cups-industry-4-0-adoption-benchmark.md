@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-medicine-measuring-cups-industry-40-adoption-qwnpf/" target="_blank">Disposable Medicine Measuring Cups Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-proteolysis-targeting-chimera-protac-market-j0mhf/" target="_blank">Europe PROteolysis Targeting Chimera (PROTAC) Market Market Segments, Demand & CAGR 2026-2033</a></p>

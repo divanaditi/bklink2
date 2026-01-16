@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/irritable-bowel-syndrome-ibs-market-size-2026-roi-txf1f/" target="_blank">Irritable Bowel Syndrome (IBS) Market Market Size 2026 | ROI, Tech & Demand 2033</a></p>

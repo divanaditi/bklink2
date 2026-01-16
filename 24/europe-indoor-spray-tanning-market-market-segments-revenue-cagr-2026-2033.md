@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-indoor-spray-tanning-market-segments-revenue-nt9lf/" target="_blank">Europe Indoor Spray Tanning Market Market Segments, Revenue & CAGR 2026-2033</a></p>

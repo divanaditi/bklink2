@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-tapes-adhesives-industry-40-adoption-8ol6f/" target="_blank">Optical Tapes & Adhesives Industry 4.0 Adoption Status</a></p>

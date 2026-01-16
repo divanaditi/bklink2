@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-pigment-market-innovation-competitive-yepke/" target="_blank">Synthetic Pigment Market Innovation Competitive Pressure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prefabricated-environmental-rooms-industry-40-adoption-1zpkf/" target="_blank">Prefabricated Environmental Rooms Industry 4.0 Adoption Outlook</a></p>

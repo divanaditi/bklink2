@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intraoral-suction-retraction-industry-40-adoption-rymgf/" target="_blank">Intraoral Suction And Retraction Industry 4.0 Adoption Outlook</a></p>

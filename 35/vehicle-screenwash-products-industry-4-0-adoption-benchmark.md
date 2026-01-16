@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-screenwash-products-industry-40-adoption-benchmark-kpere/" target="_blank">Vehicle Screenwash Products Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/relay-boxes-industry-40-adoption-benchmark-marketintellect-research-pr7te/" target="_blank">Relay Boxes Industry 4.0 Adoption Benchmark</a></p>

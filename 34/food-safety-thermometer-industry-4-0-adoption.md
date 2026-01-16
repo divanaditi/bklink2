@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-safety-thermometer-industry-40-adoption-lexexd-holdings-bvble/" target="_blank">Food Safety Thermometer Industry 4.0 Adoption</a></p>

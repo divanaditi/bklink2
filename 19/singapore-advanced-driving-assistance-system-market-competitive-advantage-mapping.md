@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-advanced-driving-assistance-system-ggljf/" target="_blank">Singapore Advanced Driving Assistance System Market Competitive Advantage Mapping</a></p>

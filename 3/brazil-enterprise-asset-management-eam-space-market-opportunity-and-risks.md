@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-enterprise-asset-management-eam-space-market-opportunity-iydrf/" target="_blank">Brazil Enterprise Asset Management (EAM) Space Market Opportunity and Risks</a></p>

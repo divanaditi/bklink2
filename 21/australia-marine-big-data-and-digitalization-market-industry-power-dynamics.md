@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-marine-big-data-digitalization-market-f30xe/" target="_blank">Australia Marine Big Data and Digitalization Market Industry Power Dynamics</a></p>

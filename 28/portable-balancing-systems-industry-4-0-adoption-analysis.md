@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-balancing-systems-industry-40-adoption-hzjxf/" target="_blank">Portable Balancing Systems Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-cancer-drug-industry-40-adoption-trends-marketiqminds-y2j6f/" target="_blank">Anti-cancer Drug Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reed-woodwind-instrument-industry-40-adoption-snapshot-xm2yf/" target="_blank">Reed Woodwind Instrument Industry 4.0 Adoption Snapshot</a></p>

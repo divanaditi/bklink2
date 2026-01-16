@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-healthcare-barcode-printer-market-competitive-9dgyf/" target="_blank">Australia Healthcare Barcode Printer Market Competitive Landscape Snapshot</a></p>

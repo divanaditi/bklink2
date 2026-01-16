@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-evse-industry-market-ai-automation-landscape-wxnhe/" target="_blank">Malaysia EVSE Industry Market AI & Automation Landscape</a></p>

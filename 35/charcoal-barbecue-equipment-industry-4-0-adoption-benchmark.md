@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/charcoal-barbecue-equipment-industry-40-adoption-j3cqe/" target="_blank">Charcoal Barbecue Equipment Industry 4.0 Adoption Benchmark</a></p>

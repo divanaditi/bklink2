@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-institutional-i-cleaning-industry-40-adoption-pe7mf/" target="_blank">Industrial And Institutional (i And I) Cleaning Industry 4.0 Adoption Benchmark</a></p>

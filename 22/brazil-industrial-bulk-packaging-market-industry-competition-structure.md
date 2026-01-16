@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-bulk-packaging-market-industry-pd0bf/" target="_blank">Brazil Industrial Bulk Packaging Market Industry Competition Structure</a></p>

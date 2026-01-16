@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/14-diamino-23-dihydroanthraquinone-cas-81-63-0-industry-2cesf/" target="_blank">1,4-diamino-2,3-dihydroanthraquinone Cas 81-63-0 Industry 4.0 Adoption Snapshot</a></p>

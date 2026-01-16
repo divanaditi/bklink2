@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-semi-rigid-foams-z2oof/" target="_blank">Middle East and Africa Semi Rigid Foams Market Performance Overview</a></p>

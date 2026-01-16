@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-venison-market-industry-rivalry-bdwsf/" target="_blank">Brazil Venison Market Industry Rivalry Dynamics</a></p>

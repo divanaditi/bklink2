@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-key-base-market-capital-flow-quanterr-dynamics-27dvf/" target="_blank">Europe Key Base Market Capital Flow</a></p>

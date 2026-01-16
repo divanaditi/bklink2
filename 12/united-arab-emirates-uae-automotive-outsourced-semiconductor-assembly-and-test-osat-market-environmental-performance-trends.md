@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-automotive-outsourced-ubwhf/" target="_blank">United Arab Emirates (UAE) Automotive Outsourced Semiconductor Assembly And Test (osat) Market Environmental Performance Trends</a></p>

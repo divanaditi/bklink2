@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-dash-cam-industry-40-adoption-benchmark-peyjf/" target="_blank">Wireless Dash Cam Industry 4.0 Adoption Benchmark</a></p>

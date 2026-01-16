@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-vascular-endothelial-growth-factor-vegf-inhibitors-88q7f/" target="_blank">Europe Vascular Endothelial Growth Factor (VEGF) Inhibitors Market Market Segments, Revenue & CAGR 2026-2033</a></p>

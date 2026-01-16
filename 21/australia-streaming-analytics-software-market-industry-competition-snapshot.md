@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-streaming-analytics-software-8cdme/" target="_blank">Australia Streaming Analytics Software Market Industry Competition Snapshot</a></p>

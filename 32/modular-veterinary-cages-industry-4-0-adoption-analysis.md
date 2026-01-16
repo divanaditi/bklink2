@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-veterinary-cages-industry-40-adoption-2a4nf/" target="_blank">Modular Veterinary Cages Industry 4.0 Adoption Analysis</a></p>

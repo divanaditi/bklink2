@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ibutilide-fumarate-industry-40-adoption-snapshot-surveytrail-qtvje/" target="_blank">Ibutilide Fumarate Industry 4.0 Adoption Snapshot</a></p>

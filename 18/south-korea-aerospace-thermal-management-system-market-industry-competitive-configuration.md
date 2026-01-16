@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aerospace-thermal-management-tkdyf/" target="_blank">South Korea Aerospace Thermal Management System Market Industry Competitive Configuration</a></p>

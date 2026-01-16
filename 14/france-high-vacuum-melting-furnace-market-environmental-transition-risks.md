@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-high-vacuum-melting-furnace-market-czkqe/" target="_blank">France High Vacuum Melting Furnace Market Environmental Transition Risks</a></p>

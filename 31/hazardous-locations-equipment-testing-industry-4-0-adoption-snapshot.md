@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hazardous-locations-equipment-testing-industry-koe0e/" target="_blank">Hazardous Locations Equipment Testing Industry 4.0 Adoption Snapshot</a></p>

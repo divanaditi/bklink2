@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-resin-market-size-2026-leaders-reyuf/" target="_blank">High-Temperature Resin Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

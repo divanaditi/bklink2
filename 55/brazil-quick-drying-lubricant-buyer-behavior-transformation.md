@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-quick-drying-lubricant-buyer-behavior-transformation-z0lwf/" target="_blank">Brazil Quick-drying Lubricant Buyer Behavior Transformation</a></p>

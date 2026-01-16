@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-open-path-infrared-gas-detector-market-xg2zf/" target="_blank">North America Open Path Infrared Gas Detector Market Sustainability Readiness</a></p>

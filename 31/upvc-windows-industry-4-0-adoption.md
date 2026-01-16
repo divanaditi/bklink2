@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/upvc-windows-industry-40-adoption-lexexd-holdings-d1lje/" target="_blank">Upvc Windows Industry 4.0 Adoption</a></p>

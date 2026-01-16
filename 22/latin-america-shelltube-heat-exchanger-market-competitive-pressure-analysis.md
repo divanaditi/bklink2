@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shelltube-heat-exchanger-market-siepf/" target="_blank">Latin America Shelltube Heat Exchanger Market Competitive Pressure Analysis</a></p>

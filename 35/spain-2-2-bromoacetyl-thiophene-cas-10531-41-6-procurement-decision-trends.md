@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-2-2-bromoacetylthiophene-cas-10531-41-6-procurement-lstrf/" target="_blank">Spain 2-(2-bromoacetyl)thiophene Cas 10531-41-6 Procurement Decision Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-anorthoclase-market-global-outlook-datapulsemarketiq-mhcyf/" target="_blank">United States Anorthoclase Market Global Outlook</a></p>

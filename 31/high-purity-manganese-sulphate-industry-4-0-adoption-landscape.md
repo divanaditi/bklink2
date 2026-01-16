@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-manganese-sulphate-industry-40-adoption-landscape-icw5e/" target="_blank">High-purity Manganese Sulphate Industry 4.0 Adoption Landscape</a></p>

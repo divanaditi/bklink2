@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-cancer-therapeutics-industry-40-adoption-hwinf/" target="_blank">Pet Cancer Therapeutics Industry 4.0 Adoption Benchmark</a></p>

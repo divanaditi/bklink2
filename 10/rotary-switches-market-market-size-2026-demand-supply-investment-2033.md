@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-switches-market-size-2026-demand-e8dbf/" target="_blank">Rotary Switches Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

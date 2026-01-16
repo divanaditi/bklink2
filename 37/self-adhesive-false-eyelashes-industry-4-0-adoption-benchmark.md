@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-adhesive-false-eyelashes-industry-40-adoption-528nf/" target="_blank">Self-adhesive False Eyelashes Industry 4.0 Adoption Benchmark</a></p>

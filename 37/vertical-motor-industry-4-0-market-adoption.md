@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-motor-industry-40-market-adoption-zvdof/" target="_blank">Vertical Motor Industry 4.0 Market Adoption</a></p>

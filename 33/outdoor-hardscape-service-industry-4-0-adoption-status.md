@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-hardscape-service-industry-40-adoption-status-vsmhf/" target="_blank">Outdoor Hardscape Service Industry 4.0 Adoption Status</a></p>

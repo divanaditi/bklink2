@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-internet-things-iot-networks-market-growth-7uuqf/" target="_blank">Singapore Internet of Things (IoT) Networks Market Growth and Outlook</a></p>

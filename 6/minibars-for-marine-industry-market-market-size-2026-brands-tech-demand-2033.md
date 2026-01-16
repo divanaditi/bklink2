@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minibars-marine-industry-market-size-2026-brands-okpff/" target="_blank">Minibars for Marine Industry Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

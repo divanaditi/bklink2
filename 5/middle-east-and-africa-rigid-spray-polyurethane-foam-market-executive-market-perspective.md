@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-rigid-spray-polyurethane-foam-yhzbf/" target="_blank">Middle East and Africa Rigid Spray Polyurethane Foam Market Executive Market Perspective</a></p>

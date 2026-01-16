@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-video-game-streaming-services-market-sw9ge/" target="_blank">South Korea Video Game Streaming Services Market Automation Adoption Trends</a></p>

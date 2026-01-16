@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connected-gym-equipment-professional-industry-iahrf/" target="_blank">Connected Gym Equipment Professional Industry 4.0 Adoption Trends</a></p>

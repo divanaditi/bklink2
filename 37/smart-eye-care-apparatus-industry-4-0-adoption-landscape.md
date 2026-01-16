@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-eye-care-apparatus-industry-40-adoption-m1w8f/" target="_blank">Smart Eye Care Apparatus Industry 4.0 Adoption Landscape</a></p>

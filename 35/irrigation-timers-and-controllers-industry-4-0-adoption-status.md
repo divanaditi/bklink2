@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/irrigation-timers-controllers-industry-40-adoption-7ixyf/" target="_blank">Irrigation Timers And Controllers Industry 4.0 Adoption Status</a></p>

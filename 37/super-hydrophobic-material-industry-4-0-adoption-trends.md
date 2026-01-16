@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-hydrophobic-material-industry-40-adoption-xys1f/" target="_blank">Super-hydrophobic Material Industry 4.0 Adoption Trends</a></p>

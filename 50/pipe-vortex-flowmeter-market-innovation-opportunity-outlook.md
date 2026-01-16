@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pipe-vortex-flowmeter-market-innovation-opportunity-outlook-yrpte/" target="_blank">Pipe Vortex Flowmeter Market Innovation Opportunity Outlook</a></p>

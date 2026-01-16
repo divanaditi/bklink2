@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/function-generator-market-innovation-assessment-arfpf/" target="_blank">Function Generator Market Innovation Assessment</a></p>

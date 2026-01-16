@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-operating-theatre-management-iwqqe/" target="_blank">Australia Operating Theatre Management System (OTMS) Market Competitive Positioning Review</a></p>

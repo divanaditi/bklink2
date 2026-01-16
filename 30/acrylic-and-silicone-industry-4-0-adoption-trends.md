@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-silicone-industry-40-adoption-trends-ngzqf/" target="_blank">Acrylic And Silicone Industry 4.0 Adoption Trends</a></p>

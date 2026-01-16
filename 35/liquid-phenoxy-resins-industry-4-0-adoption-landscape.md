@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-phenoxy-resins-industry-40-adoption-landscape-tswhe/" target="_blank">Liquid Phenoxy Resins Industry 4.0 Adoption Landscape</a></p>

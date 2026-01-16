@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bio-based-polyethylene-terephthalate-gqd5e/" target="_blank">Singapore Bio based Polyethylene Terephthalate PET Market Strategic Landscape</a></p>

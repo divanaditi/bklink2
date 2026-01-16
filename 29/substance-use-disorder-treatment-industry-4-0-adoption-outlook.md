@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/substance-use-disorder-treatment-industry-40-adoption-outlook-jfzhf/" target="_blank">Substance Use Disorder Treatment Industry 4.0 Adoption Outlook</a></p>

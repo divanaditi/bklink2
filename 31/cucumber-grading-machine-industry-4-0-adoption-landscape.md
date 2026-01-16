@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cucumber-grading-machine-industry-40-adoption-oclze/" target="_blank">Cucumber Grading Machine Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/faraday-rotator-industry-40-adoption-benchmark-axixr-lexus-partners-nrk1e/" target="_blank">Faraday Rotator Industry 4.0 Adoption Benchmark</a></p>

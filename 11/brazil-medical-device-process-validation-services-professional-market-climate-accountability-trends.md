@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-device-process-validation-services-professional-ff3xf/" target="_blank">Brazil Medical Device Process Validation Services Professional Market Climate Accountability Trends</a></p>

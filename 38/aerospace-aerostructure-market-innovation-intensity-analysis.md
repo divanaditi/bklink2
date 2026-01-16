@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-aerostructure-market-innovation-intensity-muuaf/" target="_blank">Aerospace Aerostructure Market Innovation Intensity Analysis</a></p>

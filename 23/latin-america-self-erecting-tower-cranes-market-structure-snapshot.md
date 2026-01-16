@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-self-erecting-tower-cranes-market-ocepf/" target="_blank">Latin America Self-erecting Tower Cranes Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-transaction-banking-market-resource-efficiency-tno4f/" target="_blank">Spain Transaction Banking Market Resource Efficiency Trends</a></p>

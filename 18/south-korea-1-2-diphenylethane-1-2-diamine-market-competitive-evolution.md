@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-12-diphenylethane-12-diamine-market-competitive-hi7ff/" target="_blank">South Korea 1,2-diphenylethane-1,2-diamine Market Competitive Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-canned-pet-snacks-market-esg-strategy-8gdof/" target="_blank">Middle East and Africa Canned Pet Snacks Market ESG Strategy Landscape</a></p>

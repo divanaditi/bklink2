@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propynole-industry-40-adoption-insights-insightmatrix-solutions-02ncf/" target="_blank">Propynole Industry 4.0 Adoption Insights</a></p>

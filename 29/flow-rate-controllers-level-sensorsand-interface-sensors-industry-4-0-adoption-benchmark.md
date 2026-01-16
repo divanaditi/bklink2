@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flow-rate-controllers-level-sensorsand-interface-sensors-bwdqf/" target="_blank">Flow Rate Controllers Level Sensorsand Interface Sensors Industry 4.0 Adoption Benchmark</a></p>

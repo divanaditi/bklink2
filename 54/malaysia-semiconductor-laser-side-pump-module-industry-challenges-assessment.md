@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-semiconductor-laser-side-pump-module-87sdc/" target="_blank">Malaysia Semiconductor Laser Side Pump Module Industry Challenges Assessment</a></p>

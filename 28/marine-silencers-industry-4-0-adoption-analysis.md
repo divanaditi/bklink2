@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-silencers-industry-40-adoption-analysis-novaviewstrategic-0potf/" target="_blank">Marine Silencers Industry 4.0 Adoption Analysis</a></p>

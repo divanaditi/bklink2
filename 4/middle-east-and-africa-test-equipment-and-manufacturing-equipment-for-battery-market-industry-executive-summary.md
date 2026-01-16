@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-test-equipment-manufacturing-battery-fekjf/" target="_blank">Middle East and Africa Test Equipment and Manufacturing Equipment for Battery Market Industry Executive Summary</a></p>

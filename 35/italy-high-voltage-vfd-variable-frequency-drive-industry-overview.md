@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-high-voltage-vfd-variable-frequency-xycze/" target="_blank">Italy High Voltage Vfd (variable-frequency Drive) Industry Overview</a></p>

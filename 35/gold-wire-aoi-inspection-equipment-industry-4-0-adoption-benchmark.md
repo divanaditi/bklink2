@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gold-wire-aoi-inspection-equipment-industry-ym6be/" target="_blank">Gold Wire Aoi Inspection Equipment Industry 4.0 Adoption Benchmark</a></p>

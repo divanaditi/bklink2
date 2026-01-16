@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerated-candy-professional-industry-40-market-adoption-xyrhf/" target="_blank">Aerated Candy Professional Industry 4.0 Market Adoption</a></p>

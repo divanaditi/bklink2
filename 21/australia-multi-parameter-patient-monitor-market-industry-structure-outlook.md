@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-multi-parameter-patient-monitor-market-industry-mrfle/" target="_blank">Australia Multi-parameter Patient Monitor Market Industry Structure Outlook</a></p>

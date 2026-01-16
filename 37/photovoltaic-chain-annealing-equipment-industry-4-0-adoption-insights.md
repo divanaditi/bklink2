@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-chain-annealing-equipment-industry-mfruf/" target="_blank">Photovoltaic Chain Annealing Equipment Industry 4.0 Adoption Insights</a></p>

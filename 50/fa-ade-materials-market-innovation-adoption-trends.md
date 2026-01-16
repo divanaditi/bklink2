@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fa%C3%A3ade-materials-market-innovation-adoption-trends-researchgrove-3gkte/" target="_blank">Faã§ade Materials Market Innovation Adoption Trends</a></p>

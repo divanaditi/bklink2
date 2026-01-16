@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-wireless-backhaul-market-size-2026-supply-xkygf/" target="_blank">Mobile and Wireless Backhaul Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

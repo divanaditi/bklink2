@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motorized-door-pulsating-vacuum-sterilizer-industry-lra7f/" target="_blank">Motorized Door Pulsating Vacuum Sterilizer Industry 4.0 Adoption Snapshot</a></p>

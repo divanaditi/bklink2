@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-submersible-effluent-pumps-i6jrf/" target="_blank">Middle East and Africa Submersible Effluent Pumps Market Industry Executive Summary</a></p>

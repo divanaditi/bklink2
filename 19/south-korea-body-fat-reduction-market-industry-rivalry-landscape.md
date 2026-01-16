@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-body-fat-reduction-market-industry-9mryf/" target="_blank">South Korea Body Fat Reduction Market Industry Rivalry Landscape</a></p>

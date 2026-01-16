@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lead-metal-foil-industry-40-adoption-optialj-group-eqtff/" target="_blank">Lead Metal Foil Industry 4.0 Adoption</a></p>

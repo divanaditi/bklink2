@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iam-professional-service-market-innovation-intensity-stnxe/" target="_blank">Iam Professional Service Market Innovation Intensity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semagacestat-industry-40-adoption-benchmark-vnsrf/" target="_blank">Semagacestat Industry 4.0 Adoption Benchmark</a></p>

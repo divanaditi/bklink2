@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-thermal-ribbons-market-c-suite-vy45f/" target="_blank">North America Thermal Ribbons Market C-Suite Brief</a></p>

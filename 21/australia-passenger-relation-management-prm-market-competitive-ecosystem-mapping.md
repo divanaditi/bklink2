@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-passenger-relation-management-prm-market-competitive-hjgce/" target="_blank">Australia Passenger Relation Management (PRM) Market Competitive Ecosystem Mapping</a></p>

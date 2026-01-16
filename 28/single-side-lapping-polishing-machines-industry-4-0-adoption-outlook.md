@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-side-lapping-polishing-machines-industry-40-adoption-how4f/" target="_blank">Single-side Lapping Polishing Machines Industry 4.0 Adoption Outlook</a></p>

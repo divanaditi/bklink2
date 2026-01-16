@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vinyl-pipe-market-industry-competitive-intensity-yajye/" target="_blank">Singapore Vinyl Pipe Market Industry Competitive Intensity</a></p>

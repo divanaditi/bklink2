@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-service-equipment-control-industry-40-adoption-lalyf/" target="_blank">Food Service Equipment Control Industry 4.0 Adoption Trends</a></p>

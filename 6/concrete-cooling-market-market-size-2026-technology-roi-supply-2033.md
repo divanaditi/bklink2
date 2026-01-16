@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concrete-cooling-market-size-2026-technology-kqflf/" target="_blank">Concrete Cooling Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

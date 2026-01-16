@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-learning-software-platform-industry-40-adoption-ggg8f/" target="_blank">Online Learning Software And Platform Industry 4.0 Adoption</a></p>

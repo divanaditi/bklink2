@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-generative-design-market-segments-revenue-lkxtf/" target="_blank">Europe Generative Design Market Market Segments, Revenue & CAGR 2026-2033</a></p>

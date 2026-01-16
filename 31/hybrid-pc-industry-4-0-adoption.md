@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-pc-industry-40-adoption-lexexw-group-vglxe/" target="_blank">Hybrid Pc Industry 4.0 Adoption</a></p>

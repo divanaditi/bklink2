@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-home-lightings-industry-40-adoption-cgtcf/" target="_blank">Solar Home Lightings Industry 4.0 Adoption Snapshot</a></p>

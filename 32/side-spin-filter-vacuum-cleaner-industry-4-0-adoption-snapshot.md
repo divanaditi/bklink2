@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/side-spin-filter-vacuum-cleaner-industry-40-adoption-cdwlf/" target="_blank">Side Spin Filter Vacuum Cleaner Industry 4.0 Adoption Snapshot</a></p>

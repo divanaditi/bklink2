@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cleaning-cloths-industry-40-adoption-snapshot-ngi7e/" target="_blank">Cleaning Cloths Industry 4.0 Adoption Snapshot</a></p>

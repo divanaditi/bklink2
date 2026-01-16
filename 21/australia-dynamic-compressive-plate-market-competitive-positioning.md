@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-dynamic-compressive-plate-market-competitive-wyffe/" target="_blank">Australia Dynamic Compressive Plate Market Competitive Positioning</a></p>

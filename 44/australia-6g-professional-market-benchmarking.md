@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-6g-professional-market-benchmarking-7fwuf/" target="_blank">Australia 6g Professional Market Benchmarking</a></p>

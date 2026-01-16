@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-automation-oil-gas-market-kb87e/" target="_blank">Industrial Automation For Oil And Gas Market Innovation Integration Outlook</a></p>

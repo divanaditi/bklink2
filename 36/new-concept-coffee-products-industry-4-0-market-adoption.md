@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-concept-coffee-products-industry-40-market-adoption-2jtvf/" target="_blank">New Concept Coffee Products Industry 4.0 Market Adoption</a></p>

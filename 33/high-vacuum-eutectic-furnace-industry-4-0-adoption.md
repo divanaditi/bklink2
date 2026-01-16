@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-vacuum-eutectic-furnace-industry-40-adoption-xfzaf/" target="_blank">High Vacuum Eutectic Furnace Industry 4.0 Adoption</a></p>

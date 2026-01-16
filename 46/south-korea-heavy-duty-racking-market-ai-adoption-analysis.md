@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-heavy-duty-racking-market-ai-adoption-0ffpf/" target="_blank">South Korea Heavy Duty Racking Market AI Adoption Analysis</a></p>

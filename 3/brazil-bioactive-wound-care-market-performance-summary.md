@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bioactive-wound-care-market-performance-6rquf/" target="_blank">Brazil Bioactive Wound Care Market Performance Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mini-travel-irons-market-competitive-rjcof/" target="_blank">South Korea Mini Travel Irons Market Competitive Pressure Landscape</a></p>

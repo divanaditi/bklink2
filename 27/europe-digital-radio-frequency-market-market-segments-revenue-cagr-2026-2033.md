@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-radio-frequency-market-segments-nzjyf/" target="_blank">Europe Digital Radio Frequency Market Market Segments, Revenue & CAGR 2026-2033</a></p>

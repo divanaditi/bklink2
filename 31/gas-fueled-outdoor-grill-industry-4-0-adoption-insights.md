@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-fueled-outdoor-grill-industry-40-adoption-insights-intelsurvey-oazze/" target="_blank">Gas-fueled Outdoor Grill Industry 4.0 Adoption Insights</a></p>

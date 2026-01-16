@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-band-transceiver-market-innovation-challenges-dkhkf/" target="_blank">L-band Transceiver Market Innovation Challenges</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manned-submersible-vehicle-industry-40-adoption-cc3of/" target="_blank">Manned Submersible Vehicle Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collaboration-tools-software-industry-40-adoption-vtg3f/" target="_blank">Collaboration Tools Software Industry 4.0 Adoption Trends</a></p>

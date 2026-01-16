@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-legal-operations-software-market-opportunity-risks-zj2zf/" target="_blank">Brazil Legal Operations Software Market Opportunity and Risks</a></p>

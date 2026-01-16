@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-protein-based-food-industry-40-oynnf/" target="_blank">Plant Protein-based Food Industry 4.0 Adoption Analysis</a></p>

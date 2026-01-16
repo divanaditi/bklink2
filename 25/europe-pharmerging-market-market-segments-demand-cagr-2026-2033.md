@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-pharmerging-market-segments-demand-cagr-2026-2033-as1ef/" target="_blank">Europe Pharmerging Market Market Segments, Demand & CAGR 2026-2033</a></p>

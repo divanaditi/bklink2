@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poly-propylene-carbonate-polyols-industry-40-adoption-lvtpf/" target="_blank">Poly Propylene Carbonate Polyols Industry 4.0 Adoption Analysis</a></p>

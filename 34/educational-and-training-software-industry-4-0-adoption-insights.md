@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/educational-training-software-industry-40-adoption-hlz7e/" target="_blank">Educational And Training Software Industry 4.0 Adoption Insights</a></p>

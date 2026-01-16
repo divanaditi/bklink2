@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/signage-market-innovation-assessment-buyermind-research-voj2f/" target="_blank">Signage Market Innovation Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/feed-conditioners-industry-40-adoption-analysis-am7xf/" target="_blank">Feed Conditioners Industry 4.0 Adoption Analysis</a></p>

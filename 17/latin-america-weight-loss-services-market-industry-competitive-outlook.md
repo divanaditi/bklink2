@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-weight-loss-services-market-industry-competitive-yarfe/" target="_blank">Latin America Weight Loss Services Market Industry Competitive Outlook</a></p>

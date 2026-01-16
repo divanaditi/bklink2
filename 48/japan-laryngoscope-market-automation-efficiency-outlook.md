@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-laryngoscope-market-automation-efficiency-outlook-f4foe/" target="_blank">Japan Laryngoscope Market Automation Efficiency Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cap-nail-gun-revenue-model-evolution-5dzqf/" target="_blank">Australia Cap Nail Gun Revenue Model Evolution</a></p>

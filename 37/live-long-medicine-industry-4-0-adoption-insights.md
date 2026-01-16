@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/live-long-medicine-industry-40-adoption-insights-visiomega-research-fgczc/" target="_blank">Live-long Medicine Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-telecom-crm-market-industry-power-balance-pillar-insights-juq0f/" target="_blank">Singapore Telecom CRM Market Industry Power Balance</a></p>

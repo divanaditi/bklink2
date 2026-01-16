@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-press-hot-stamping-industry-40-adoption-hft8f/" target="_blank">Hydraulic Press And Hot Stamping Industry 4.0 Adoption Outlook</a></p>

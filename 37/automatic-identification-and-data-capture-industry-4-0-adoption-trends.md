@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-identification-data-capture-industry-40-adoption-8h2uf/" target="_blank">Automatic Identification And Data Capture Industry 4.0 Adoption Trends</a></p>

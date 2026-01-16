@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-biaxially-oriented-nylon-eg7pe/" target="_blank">Singapore Biaxially Oriented Nylon Film Market Share Environment</a></p>

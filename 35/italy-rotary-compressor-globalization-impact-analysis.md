@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-rotary-compressor-globalization-impact-analysis-jn6le/" target="_blank">Italy Rotary Compressor Globalization Impact Analysis</a></p>

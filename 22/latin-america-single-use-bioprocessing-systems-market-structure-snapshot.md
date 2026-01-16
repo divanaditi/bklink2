@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-use-bioprocessing-systems-xc1af/" target="_blank">Latin America Single use Bioprocessing Systems Market Structure Snapshot</a></p>

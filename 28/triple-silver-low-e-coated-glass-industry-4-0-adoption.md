@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/triple-silver-low-e-coated-glass-industry-40-gaqsf/" target="_blank">Triple Silver Low-e Coated Glass Industry 4.0 Adoption</a></p>

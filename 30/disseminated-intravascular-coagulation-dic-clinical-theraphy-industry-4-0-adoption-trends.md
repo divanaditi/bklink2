@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disseminated-intravascular-coagulation-dic-clinical-ryrvf/" target="_blank">Disseminated Intravascular Coagulation (dic) Clinical Theraphy Industry 4.0 Adoption Trends</a></p>

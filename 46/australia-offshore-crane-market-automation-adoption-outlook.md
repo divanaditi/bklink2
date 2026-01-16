@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-offshore-crane-market-automation-adoption-outlook-kxtpe/" target="_blank">Australia Offshore Crane Market Automation Adoption Outlook</a></p>

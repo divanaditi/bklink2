@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-drawers-industry-40-adoption-insights-brands-burst-hni8c/" target="_blank">Wood Drawers Industry 4.0 Adoption Insights</a></p>

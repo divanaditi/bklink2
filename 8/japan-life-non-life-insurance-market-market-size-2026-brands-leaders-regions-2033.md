@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-life-non-life-insurance-market-pnawf/" target="_blank">Japan Life & Non-Life Insurance Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

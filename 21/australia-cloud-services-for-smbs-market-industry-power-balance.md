@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-services-smbs-market-industry-power-balance-s1pue/" target="_blank">Australia Cloud Services for SMBs Market Industry Power Balance</a></p>

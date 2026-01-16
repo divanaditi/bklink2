@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/document-shipping-industry-40-market-adoption-lexexu-holdings-uljee/" target="_blank">Document Shipping Industry 4.0 Market Adoption</a></p>

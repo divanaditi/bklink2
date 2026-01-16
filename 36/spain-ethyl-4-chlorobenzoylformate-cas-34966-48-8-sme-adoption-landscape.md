@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-ethyl-4-chlorobenzoylformate-cas-vi2nf/" target="_blank">Spain Ethyl 4-chlorobenzoylformate Cas 34966-48-8 SME Adoption Landscape</a></p>

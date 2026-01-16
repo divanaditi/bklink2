@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ffs-helicopters-market-sustainability-cost-implications-ixvfe/" target="_blank">Germany Ffs For Helicopters Market Sustainability Cost Implications</a></p>

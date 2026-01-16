@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ultra-portable-internet-devices-hoghf/" target="_blank">Singapore Ultra-Portable Internet Devices Market Power Structure</a></p>

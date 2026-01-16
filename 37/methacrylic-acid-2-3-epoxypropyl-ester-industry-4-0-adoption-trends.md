@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methacrylic-acid-23-epoxypropyl-ester-industry-40-s1qzc/" target="_blank">Methacrylic Acid 2,3-epoxypropyl Ester Industry 4.0 Adoption Trends</a></p>

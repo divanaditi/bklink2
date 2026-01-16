@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pipe-hangers-supports-market-snapshot-69b3f/" target="_blank">Singapore Pipe Hangers & Supports Market Snapshot and Highlights</a></p>

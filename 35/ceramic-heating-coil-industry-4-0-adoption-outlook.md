@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-heating-coil-industry-40-adoption-outlook-4y3ie/" target="_blank">Ceramic Heating Coil Industry 4.0 Adoption Outlook</a></p>

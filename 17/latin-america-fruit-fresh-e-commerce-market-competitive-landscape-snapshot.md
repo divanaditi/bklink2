@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fruit-fresh-e-commerce-market-competitive-6o9ke/" target="_blank">Latin America Fruit Fresh E-Commerce Market Competitive Landscape Snapshot</a></p>

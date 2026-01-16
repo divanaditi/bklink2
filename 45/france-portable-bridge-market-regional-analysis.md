@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-portable-bridge-market-regional-analysis-0ktef/" target="_blank">France Portable Bridge Market Regional Analysis</a></p>

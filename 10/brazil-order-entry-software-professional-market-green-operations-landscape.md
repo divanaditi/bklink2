@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-order-entry-software-professional-market-qzrxf/" target="_blank">Brazil Order Entry Software Professional Market Green Operations Landscape</a></p>

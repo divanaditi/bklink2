@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-velocity-meter-market-strategic-competitive-environment-ixz4e/" target="_blank">Brazil Velocity Meter Market Strategic Competitive Environment</a></p>

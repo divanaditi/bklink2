@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-vanadium-alloys-market-innovation-acceleration-sr4ee/" target="_blank">Nickel-vanadium Alloys Market Innovation Acceleration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coil-fed-punching-cutting-machines-market-innovation-myugf/" target="_blank">Coil Fed Punching And Cutting Machines Market Innovation Intensity Analysis</a></p>

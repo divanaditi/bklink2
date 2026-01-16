@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ribbed-knit-fabrics-industry-40-adoption-landscape-te9af/" target="_blank">Ribbed Knit Fabrics Industry 4.0 Adoption Landscape</a></p>

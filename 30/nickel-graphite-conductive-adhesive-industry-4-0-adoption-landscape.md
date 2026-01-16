@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-graphite-conductive-adhesive-industry-40-adoption-roaqf/" target="_blank">Nickel Graphite Conductive Adhesive Industry 4.0 Adoption Landscape</a></p>

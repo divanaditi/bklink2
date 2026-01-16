@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-ballistic-protection-material-industry-40-market-lstpf/" target="_blank">Soft Ballistic Protection Material Industry 4.0 Market Adoption</a></p>

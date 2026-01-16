@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/live-streaming-services-professional-industry-40-adoption-alowf/" target="_blank">Live Streaming Services Professional Industry 4.0 Adoption Benchmark</a></p>

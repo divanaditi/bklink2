@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-pu-artificial-leather-automotive-market-esg-kertf/" target="_blank">Saudi Arabia Pu Artificial Leather For Automotive Market ESG Impact Overview</a></p>

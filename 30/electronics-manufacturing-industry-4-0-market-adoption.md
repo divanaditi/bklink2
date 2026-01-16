@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronics-manufacturing-industry-40-market-iwtnf/" target="_blank">Electronics Manufacturing Industry 4.0 Market Adoption</a></p>

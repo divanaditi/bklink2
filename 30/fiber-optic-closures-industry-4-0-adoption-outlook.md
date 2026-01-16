@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-optic-closures-industry-40-adoption-outlook-lexers-labs-mjf8f/" target="_blank">Fiber Optic Closures Industry 4.0 Adoption Outlook</a></p>

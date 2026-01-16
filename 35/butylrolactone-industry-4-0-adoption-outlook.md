@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/%C3%AE-butylrolactone-industry-40-adoption-outlook-lexiqn-truer-labs-olx5e/" target="_blank">î³-butylrolactone Industry 4.0 Adoption Outlook</a></p>

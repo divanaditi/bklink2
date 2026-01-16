@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retainer-industry-40-adoption-outlook-quantixr-group-ik6zf/" target="_blank">Retainer Industry 4.0 Adoption Outlook</a></p>

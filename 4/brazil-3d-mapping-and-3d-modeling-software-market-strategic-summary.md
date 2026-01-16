@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3d-mapping-modeling-software-market-xudnf/" target="_blank">Brazil 3D Mapping and 3D Modeling Software Market Strategic Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-enterprise-a2p-sms-market-competitive-ecosystem-lvtge/" target="_blank">Australia Enterprise A2P SMS Market Competitive Ecosystem Review</a></p>

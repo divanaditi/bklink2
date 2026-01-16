@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-power-optimizer-market-structure-overview-zlqtf/" target="_blank">Australia Power Optimizer Market Structure Overview</a></p>

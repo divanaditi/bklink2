@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shuttle-roto-molding-machine-industry-40-i5okf/" target="_blank">Shuttle Roto-molding Machine Industry 4.0 Adoption Analysis</a></p>

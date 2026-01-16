@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-housekeeping-platform-market-forces-overview-isqxf/" target="_blank">Brazil Housekeeping Platform Market Forces Overview</a></p>

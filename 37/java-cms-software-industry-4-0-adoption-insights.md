@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/java-cms-software-industry-40-adoption-insights-lexora-analytics-0el5f/" target="_blank">Java Cms Software Industry 4.0 Adoption Insights</a></p>

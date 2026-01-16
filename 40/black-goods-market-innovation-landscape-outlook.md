@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/black-goods-market-innovation-landscape-outlook-4h85e/" target="_blank">Black Goods Market Innovation Landscape Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-impregnated-phenolic-resin-market-environmental-ehyzf/" target="_blank">China Impregnated With Phenolic Resin Market Environmental Cost Dynamics</a></p>

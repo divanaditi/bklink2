@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crops-market-environmental-value-chain-impact-dqtfe/" target="_blank">Europe Crops Market Environmental Value Chain Impact</a></p>

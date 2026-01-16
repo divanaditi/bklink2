@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/root-canal-preparation-machine-industry-40-adoption-benchmark-dq9kf/" target="_blank">Root Canal Preparation Machine Industry 4.0 Adoption Benchmark</a></p>

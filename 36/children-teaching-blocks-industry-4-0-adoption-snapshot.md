@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/children-teaching-blocks-industry-40-adoption-snapshot-7mlwf/" target="_blank">Children Teaching Blocks Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-digital-x-ray-devices-market-size-2026-brands-kgt7e/" target="_blank">Canada Digital X-Ray Devices Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

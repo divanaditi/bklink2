@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-2-bromoacetylpyridine-hydrobromide-cas-17694-68-7-tlgef/" target="_blank">3-(2-bromoacetyl)pyridine Hydrobromide Cas 17694-68-7 Market Innovation Capability Assessment</a></p>

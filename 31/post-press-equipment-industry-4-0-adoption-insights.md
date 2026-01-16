@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/post-press-equipment-industry-40-adoption-insights-sm0ue/" target="_blank">Post-press Equipment Industry 4.0 Adoption Insights</a></p>

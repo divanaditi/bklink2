@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dipeptide-peptidase-4-inhibitors-industry-udq1c/" target="_blank">Singapore Dipeptide Peptidase 4 Inhibitors Industry Key Trends</a></p>

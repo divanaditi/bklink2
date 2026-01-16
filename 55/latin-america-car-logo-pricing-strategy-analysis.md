@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-car-logo-pricing-strategy-cmhmf/" target="_blank">Latin America Car Logo Pricing Strategy Analysis</a></p>

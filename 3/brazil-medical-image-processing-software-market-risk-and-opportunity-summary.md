@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-image-processing-software-market-risk-opportunity-axxcf/" target="_blank">Brazil Medical Image Processing Software Market Risk and Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tinned-copper-tape-industry-40-adoption-snapshot-live-updates-2024-4bvzf/" target="_blank">Tinned Copper Tape Industry 4.0 Adoption Snapshot</a></p>

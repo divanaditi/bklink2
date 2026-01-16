@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engine-oil-sensor-industry-40-adoption-trends-ggj2f/" target="_blank">Engine Oil Sensor Industry 4.0 Adoption Trends</a></p>

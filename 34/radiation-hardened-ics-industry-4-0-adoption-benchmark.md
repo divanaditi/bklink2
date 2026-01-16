@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-hardened-ics-industry-40-adoption-benchmark-c9h7e/" target="_blank">Radiation Hardened Ics Industry 4.0 Adoption Benchmark</a></p>

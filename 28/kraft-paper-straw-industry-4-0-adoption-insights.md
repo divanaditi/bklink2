@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kraft-paper-straw-industry-40-adoption-insights-jxfnf/" target="_blank">Kraft Paper Straw Industry 4.0 Adoption Insights</a></p>

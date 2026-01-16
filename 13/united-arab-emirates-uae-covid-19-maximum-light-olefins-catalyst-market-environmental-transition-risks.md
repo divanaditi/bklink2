@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-maximum-light-olefins-vjcwf/" target="_blank">United Arab Emirates (UAE) Covid-19 Maximum Light Olefins Catalyst Market Environmental Transition Risks</a></p>

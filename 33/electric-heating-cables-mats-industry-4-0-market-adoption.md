@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-heating-cables-mats-industry-40-market-adoption-kqy0f/" target="_blank">Electric Heating Cables Mats Industry 4.0 Market Adoption</a></p>

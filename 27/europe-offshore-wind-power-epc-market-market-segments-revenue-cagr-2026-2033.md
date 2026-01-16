@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-offshore-wind-power-epc-market-segments-revenue-knfbf/" target="_blank">Europe Offshore Wind Power EPC Market Market Segments, Revenue & CAGR 2026-2033</a></p>

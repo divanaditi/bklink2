@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-supply-chain-market-size-2026-demand-investment-kafaf/" target="_blank">Blockchain Supply Chain Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

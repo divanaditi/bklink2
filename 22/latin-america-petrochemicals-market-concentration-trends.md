@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-petrochemicals-market-concentration-fs5nf/" target="_blank">Latin America Petrochemicals Market Concentration Trends</a></p>

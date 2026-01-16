@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-counter-ied-equipments-market-sustainability-transformation-oimte/" target="_blank">Europe Counter-ied Equipments Market Sustainability Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gravity-purifiers-market-innovation-readiness-assessment-vxvje/" target="_blank">Gravity Purifiers Market Innovation Readiness Assessment</a></p>

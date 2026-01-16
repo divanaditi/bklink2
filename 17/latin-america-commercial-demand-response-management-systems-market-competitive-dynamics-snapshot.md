@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-demand-response-management-jfkke/" target="_blank">Latin America Commercial Demand Response Management Systems Market Competitive Dynamics Snapshot</a></p>

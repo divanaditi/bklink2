@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/head-up-display-hud-market-innovation-dynamics-egrnf/" target="_blank">Head-up Display (hud) Market Innovation Dynamics Overview</a></p>

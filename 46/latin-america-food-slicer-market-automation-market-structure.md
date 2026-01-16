@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-food-slicer-market-automation-structure-uctof/" target="_blank">Latin America Food Slicer Market Automation Market Structure</a></p>

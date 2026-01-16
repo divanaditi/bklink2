@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epitaxial-equipment-industry-40-market-adoption-cf8ee/" target="_blank">Epitaxial Equipment Industry 4.0 Market Adoption</a></p>

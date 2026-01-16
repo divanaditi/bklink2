@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butt-welder-industry-40-adoption-outlook-growths-genius-sxble/" target="_blank">Butt Welder Industry 4.0 Adoption Outlook</a></p>

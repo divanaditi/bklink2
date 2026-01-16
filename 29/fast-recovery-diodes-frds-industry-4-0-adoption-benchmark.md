@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-recovery-diodes-frds-industry-40-adoption-benchmark-sdakf/" target="_blank">Fast Recovery Diodes (frds) Industry 4.0 Adoption Benchmark</a></p>

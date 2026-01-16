@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glow-discharge-spectrometer-industry-40-adoption-qc31e/" target="_blank">Glow Discharge Spectrometer Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hardstyle-kettlebell-industry-40-adoption-o1ere/" target="_blank">Hardstyle Kettlebell Industry 4.0 Adoption Status</a></p>

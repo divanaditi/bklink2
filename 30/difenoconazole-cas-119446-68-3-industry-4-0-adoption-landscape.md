@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/difenoconazole-cas-119446-68-3-industry-40-adoption-olmkf/" target="_blank">Difenoconazole Cas 119446-68-3 Industry 4.0 Adoption Landscape</a></p>

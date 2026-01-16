@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thin-film-solar-cell-professional-market-figvf/" target="_blank">Latin America Thin Film Solar Cell Professional Market Industry Outlook</a></p>

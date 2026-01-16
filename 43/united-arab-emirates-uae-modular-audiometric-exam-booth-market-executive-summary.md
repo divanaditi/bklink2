@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-modular-audiometric-exam-tgo0f/" target="_blank">United Arab Emirates (UAE) Modular Audiometric Exam Booth Market Executive Summary</a></p>

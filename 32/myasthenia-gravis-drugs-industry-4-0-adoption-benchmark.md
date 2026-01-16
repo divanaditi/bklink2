@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/myasthenia-gravis-drugs-industry-40-adoption-benchmark-r6s7f/" target="_blank">Myasthenia Gravis Drugs Industry 4.0 Adoption Benchmark</a></p>

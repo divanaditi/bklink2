@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-endoscopes-consumption-market-innovation-cost-gpdff/" target="_blank">Flexible Endoscopes Consumption Market Innovation Cost Optimization</a></p>

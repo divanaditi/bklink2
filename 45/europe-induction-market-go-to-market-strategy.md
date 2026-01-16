@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-induction-market-go-to-market-strategy-enerlytics-research-aivtf/" target="_blank">Europe Induction Market Go-To-Market Strategy</a></p>

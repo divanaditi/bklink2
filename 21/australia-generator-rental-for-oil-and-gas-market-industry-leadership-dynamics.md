@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-generator-rental-oil-gas-market-industry-491me/" target="_blank">Australia Generator Rental for Oil and Gas Market Industry Leadership Dynamics</a></p>

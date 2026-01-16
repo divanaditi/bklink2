@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connected-cars-technology-market-innovation-ih3tf/" target="_blank">Connected Cars Technology Market Innovation Forces</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tripod-turnstile-market-structure-assessment-9kwke/" target="_blank">Brazil Tripod Turnstile Market Structure Assessment</a></p>

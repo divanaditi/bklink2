@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sewing-needles-market-projections-electrointel-research-dq2kc/" target="_blank">Singapore Sewing Needles Market Projections</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-anaesthesia-devices-market-strategic-takeaways-iw1tf/" target="_blank">Brazil Anaesthesia Devices Market Strategic Takeaways</a></p>

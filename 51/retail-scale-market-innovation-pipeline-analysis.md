@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-scale-market-innovation-pipeline-analysis-26ykf/" target="_blank">Retail Scale Market Innovation Pipeline Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-operation-business-process-service-market-ai-adoption-cynue/" target="_blank">Malaysia Operation Business Process as a Service Market AI Adoption Analysis</a></p>

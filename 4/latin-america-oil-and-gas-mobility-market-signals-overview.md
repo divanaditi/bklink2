@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oil-gas-mobility-market-signals-overview-mza8f/" target="_blank">Latin America Oil and Gas Mobility Market Signals Overview</a></p>

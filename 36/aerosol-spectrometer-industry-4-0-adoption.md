@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerosol-spectrometer-industry-40-adoption-knowledge-insight-hub-bmeof/" target="_blank">Aerosol Spectrometer Industry 4.0 Adoption</a></p>

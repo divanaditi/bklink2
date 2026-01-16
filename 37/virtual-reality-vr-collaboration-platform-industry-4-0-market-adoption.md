@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-reality-vr-collaboration-platform-industry-rzzkf/" target="_blank">Virtual Reality (vr) Collaboration Platform Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pure-wool-industry-40-adoption-benchmark-zq8fe/" target="_blank">Pure Wool Industry 4.0 Adoption Benchmark</a></p>

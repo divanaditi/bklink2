@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-laser-therapy-devices-market-strategic-nzwge/" target="_blank">Latin America Laser Therapy Devices Market Strategic Industry Competition</a></p>

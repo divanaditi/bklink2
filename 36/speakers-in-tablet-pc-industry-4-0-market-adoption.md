@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/speakers-tablet-pc-industry-40-market-adoption-bboxe/" target="_blank">Speakers In Tablet Pc Industry 4.0 Market Adoption</a></p>

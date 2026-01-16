@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ev-charging-analyzer-collaboration-yozrf/" target="_blank">Latin America Ev Charging Analyzer Collaboration Models</a></p>

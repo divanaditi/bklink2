@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-plastic-containers-industry-40-adoption-zjezf/" target="_blank">Battery Plastic Containers Industry 4.0 Adoption Status</a></p>

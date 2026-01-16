@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thermal-tape-market-strategic-rivalry-landscape-g7u6f/" target="_blank">Brazil Thermal Tape Market Strategic Rivalry Landscape</a></p>

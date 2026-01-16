@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-erucic-acid-rapeseed-market-business-models-8p4uf/" target="_blank">Europe High Erucic Acid Rapeseed Market Business Models</a></p>

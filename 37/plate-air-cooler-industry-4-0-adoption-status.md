@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plate-air-cooler-industry-40-adoption-status-the-market-playbook-l4ckf/" target="_blank">Plate Air Cooler Industry 4.0 Adoption Status</a></p>

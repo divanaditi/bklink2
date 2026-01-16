@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-packaging-materials-industry-40-market-adoption-vekoe/" target="_blank">Biodegradable Packaging Materials Industry 4.0 Market Adoption</a></p>

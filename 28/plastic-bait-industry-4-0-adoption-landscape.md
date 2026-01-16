@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-bait-industry-40-adoption-landscape-trendvistapulse-mqbrf/" target="_blank">Plastic Bait Industry 4.0 Adoption Landscape</a></p>

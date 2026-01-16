@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environment-real-time-reflection-software-hid5e/" target="_blank">Environment Real-time Reflection Software Industry 4.0 Adoption Insights</a></p>

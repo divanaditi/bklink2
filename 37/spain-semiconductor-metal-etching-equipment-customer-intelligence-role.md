@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-semiconductor-metal-etching-equipment-customer-intelligence-phoyf/" target="_blank">Spain Semiconductor Metal Etching Equipment Customer Intelligence Role</a></p>

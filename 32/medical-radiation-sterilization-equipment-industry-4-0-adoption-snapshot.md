@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-radiation-sterilization-equipment-industry-40-vghzf/" target="_blank">Medical Radiation Sterilization Equipment Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-hanging-conveying-sorting-system-industry-40-adoption-pzwte/" target="_blank">Intelligent Hanging Conveying Sorting System Industry 4.0 Adoption Landscape</a></p>

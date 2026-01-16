@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-burn-care-market-ai-data-driven-operations-2t11f/" target="_blank">Singapore Burn Care Market AI Data-Driven Operations</a></p>

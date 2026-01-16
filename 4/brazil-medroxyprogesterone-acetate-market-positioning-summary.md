@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medroxyprogesterone-acetate-market-positioning-pzu0f/" target="_blank">Brazil Medroxyprogesterone Acetate Market Positioning Summary</a></p>

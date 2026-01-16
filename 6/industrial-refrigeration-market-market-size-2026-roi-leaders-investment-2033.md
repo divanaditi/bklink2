@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-refrigeration-market-size-2026-roi-kgurf/" target="_blank">Industrial Refrigeration Market Market Size 2026 | ROI, Leaders & Investment 2033</a></p>

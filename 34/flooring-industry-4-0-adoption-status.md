@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flooring-industry-40-adoption-status-optierj-holdings-gdraf/" target="_blank">Flooring Industry 4.0 Adoption Status</a></p>

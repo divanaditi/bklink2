@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-non-contact-infrared-thermometers-j9mlf/" target="_blank">Latin America Portable Non-Contact Infrared Thermometers Market Structure Insights</a></p>

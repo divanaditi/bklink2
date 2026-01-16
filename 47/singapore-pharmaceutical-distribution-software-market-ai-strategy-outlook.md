@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pharmaceutical-distribution-software-07cxe/" target="_blank">Singapore Pharmaceutical Distribution Software Market AI Strategy Outlook</a></p>

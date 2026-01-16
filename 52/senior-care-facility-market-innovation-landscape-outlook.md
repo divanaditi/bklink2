@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/senior-care-facility-market-innovation-landscape-outlook-witwe/" target="_blank">Senior Care Facility Market Innovation Landscape Outlook</a></p>

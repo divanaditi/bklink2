@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-thermography-software-market-demand-iqfpf/" target="_blank">Europe Thermography Software Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threat-intelligence-platform-industry-40-adoption-outlook-gxlnf/" target="_blank">Threat Intelligence Platform Industry 4.0 Adoption Outlook</a></p>

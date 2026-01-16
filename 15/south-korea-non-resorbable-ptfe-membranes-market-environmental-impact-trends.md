@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-non-resorbable-ptfe-membranes-market-nfclf/" target="_blank">South Korea Non-resorbable Ptfe Membranes Market Environmental Impact Trends</a></p>

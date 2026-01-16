@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digestive-health-market-revenue-future-i4bff/" target="_blank">Europe Digestive Health Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

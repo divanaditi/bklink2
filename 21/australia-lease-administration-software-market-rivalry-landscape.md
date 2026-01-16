@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lease-administration-software-market-rivalry-landscape-4leze/" target="_blank">Australia Lease Administration Software Market Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spending-energy-market-size-2026-supply-tech-assessment-9eidf/" target="_blank">IT Spending in Energy Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

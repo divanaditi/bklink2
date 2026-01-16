@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hot-rolled-pipeline-steel-long-term-vision-deepgaze-insights-m8tjf/" target="_blank">Brazil Hot Rolled Pipeline Steel Long-Term Vision</a></p>

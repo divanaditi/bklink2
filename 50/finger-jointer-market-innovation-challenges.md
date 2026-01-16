@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/finger-jointer-market-innovation-challenges-lexiqn-truer-labs-itvre/" target="_blank">Finger Jointer Market Innovation Challenges</a></p>

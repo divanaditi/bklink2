@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lactic-acid-mixture-industry-40-adoption-rnure/" target="_blank">Lactic Acid Mixture Industry 4.0 Adoption Analysis</a></p>

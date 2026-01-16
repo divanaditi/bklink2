@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trademark-label-paper-market-innovation-trajectory-yh94f/" target="_blank">Trademark, Label Paper Market Innovation Trajectory Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-pedestrian-simulation-software-market-segments-revenue-ztn0f/" target="_blank">Europe Pedestrian Simulation Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

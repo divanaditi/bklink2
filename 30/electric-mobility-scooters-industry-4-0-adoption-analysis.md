@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-mobility-scooters-industry-40-adoption-analysis-r1wsf/" target="_blank">Electric Mobility Scooters Industry 4.0 Adoption Analysis</a></p>

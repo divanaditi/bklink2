@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-magnetic-stirring-equipment-industry-40-adoption-m08ze/" target="_blank">Disposable Magnetic Stirring Equipment Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-briquetted-iron-hbi-industry-40-adoption-trends-e8ojf/" target="_blank">Hot Briquetted Iron (hbi) Industry 4.0 Adoption Trends</a></p>

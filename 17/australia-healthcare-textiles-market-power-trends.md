@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-healthcare-textiles-market-power-trends-qijcf/" target="_blank">Australia Healthcare Textiles Market Power Trends</a></p>

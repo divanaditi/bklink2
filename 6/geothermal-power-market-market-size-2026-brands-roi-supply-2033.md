@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/geothermal-power-market-size-2026-brands-roi-supply-5438f/" target="_blank">Geothermal Power Market Market Size 2026 | Brands, ROI & Supply 2033</a></p>

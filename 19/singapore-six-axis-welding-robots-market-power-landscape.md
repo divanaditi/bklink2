@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-six-axis-welding-robots-market-power-landscape-pajrf/" target="_blank">Singapore Six Axis Welding Robots Market Power Landscape</a></p>

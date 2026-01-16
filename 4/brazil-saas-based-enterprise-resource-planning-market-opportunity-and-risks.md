@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-saas-based-enterprise-resource-planning-qwy9f/" target="_blank">Brazil Saas based Enterprise Resource Planning Market Opportunity and Risks</a></p>

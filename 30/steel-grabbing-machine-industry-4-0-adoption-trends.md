@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-grabbing-machine-industry-40-adoption-trends-lhrwf/" target="_blank">Steel Grabbing Machine Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-sickbed-market-automation-quality-improvement-vmfne/" target="_blank">South Korea Sickbed Market Automation Quality Improvement</a></p>

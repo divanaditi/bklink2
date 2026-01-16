@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-machinery-industry-40-adoption-outlook-growths-genius-f2use/" target="_blank">Rubber Machinery Industry 4.0 Adoption Outlook</a></p>

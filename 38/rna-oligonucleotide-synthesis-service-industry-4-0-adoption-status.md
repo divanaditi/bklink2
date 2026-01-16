@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rna-oligonucleotide-synthesis-service-industry-40-adoption-wg2sf/" target="_blank">Rna Oligonucleotide Synthesis Service Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-prepreg-market-competitive-positioning-outlook-s2a9f/" target="_blank">Latin America Prepreg Market Competitive Positioning Outlook</a></p>

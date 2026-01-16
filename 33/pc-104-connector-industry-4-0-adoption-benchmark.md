@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pc104-connector-industry-40-adoption-benchmark-xallf/" target="_blank">Pc/104 Connector Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-laser-diode-chips-industry-40-adoption-sl8if/" target="_blank">Semiconductor Laser Diode Chips Industry 4.0 Adoption Snapshot</a></p>

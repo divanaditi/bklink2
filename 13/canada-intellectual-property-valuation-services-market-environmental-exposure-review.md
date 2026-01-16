@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-intellectual-property-valuation-hbyjf/" target="_blank">Canada Intellectual Property Valuation Services Market Environmental Exposure Review</a></p>

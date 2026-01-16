@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bubble-wrapping-industry-40-adoption-snapshot-lexerv-optiex-group-tae6e/" target="_blank">Bubble Wrapping Industry 4.0 Adoption Snapshot</a></p>

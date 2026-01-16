@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eva-sheet-solar-panel-industry-40-adoption-tmwae/" target="_blank">Eva Sheet For Solar Panel Industry 4.0 Adoption Trends</a></p>

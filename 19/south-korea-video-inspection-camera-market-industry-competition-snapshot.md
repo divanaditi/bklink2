@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-video-inspection-camera-market-industry-competition-723qf/" target="_blank">South Korea Video Inspection Camera Market Industry Competition Snapshot</a></p>

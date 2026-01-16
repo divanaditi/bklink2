@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pitch-based-cfrp-market-trajectory-1twsf/" target="_blank">Middle East and Africa Pitch-Based CFRP Market Trajectory and Insights</a></p>

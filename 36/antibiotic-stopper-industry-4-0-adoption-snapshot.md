@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibiotic-stopper-industry-40-adoption-snapshot-axuse-partners-mde6f/" target="_blank">Antibiotic Stopper Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desssert-industry-40-adoption-benchmark-quanterf-dynamics-hjzaf/" target="_blank">Desssert Industry 4.0 Adoption Benchmark</a></p>

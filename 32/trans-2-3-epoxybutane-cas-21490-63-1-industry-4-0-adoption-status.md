@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-23-epoxybutane-cas-21490-63-1-industry-40-adoption-2jstf/" target="_blank">Trans-2,3-epoxybutane Cas 21490-63-1 Industry 4.0 Adoption Status</a></p>

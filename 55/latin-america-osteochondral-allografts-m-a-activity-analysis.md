@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-osteochondral-allografts-ma-activity-analysis-kbcdf/" target="_blank">Latin America Osteochondral Allografts M&A Activity Analysis</a></p>

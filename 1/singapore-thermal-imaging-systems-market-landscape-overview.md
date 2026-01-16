@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermal-imaging-systems-market-landscape-yqd6f/" target="_blank">Singapore Thermal Imaging Systems Market Landscape Overview</a></p>

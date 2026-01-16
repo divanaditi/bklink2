@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mobile-application-development-service-yqkpf/" target="_blank">Latin America Mobile Application Development Service Innovation Potential Analysis</a></p>

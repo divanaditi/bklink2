@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wearable-payments-devices-market-share-wawgf/" target="_blank">Singapore Wearable Payments Devices Market Share Environment</a></p>

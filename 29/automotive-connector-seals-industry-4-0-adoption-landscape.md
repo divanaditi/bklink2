@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-connector-seals-industry-40-adoption-landscape-ksq1f/" target="_blank">Automotive Connector Seals Industry 4.0 Adoption Landscape</a></p>

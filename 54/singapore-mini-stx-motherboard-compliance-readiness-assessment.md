@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mini-stx-motherboard-compliance-irkjc/" target="_blank">Singapore Mini-stx Motherboard Compliance Readiness Assessment</a></p>

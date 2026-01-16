@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-sillicon-carbide-industry-market-partnership-zcjde/" target="_blank">China Sillicon Carbide Industry Market Partnership Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mono-potassium-phosphate-mkp-market-industry-n2ede/" target="_blank">Singapore Mono Potassium Phosphate (MKP) Market Industry Competitive Outlook</a></p>

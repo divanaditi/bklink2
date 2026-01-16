@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/testing-inspection-certification-tic-agriculture-professional-gjmff/" target="_blank">Testing, Inspection, And Certification Tic For Agriculture Professional Market Innovation Stability</a></p>

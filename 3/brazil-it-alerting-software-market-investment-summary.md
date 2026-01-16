@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-alerting-software-market-investment-summary-ptxsf/" target="_blank">Brazil IT Alerting Software Market Investment Summary</a></p>

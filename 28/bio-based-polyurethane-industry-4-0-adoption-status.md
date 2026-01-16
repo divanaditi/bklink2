@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-polyurethane-industry-40-adoption-status-osjxf/" target="_blank">Bio-based Polyurethane Industry 4.0 Adoption Status</a></p>

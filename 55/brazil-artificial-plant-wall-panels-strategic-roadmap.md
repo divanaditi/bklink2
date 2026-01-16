@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-artificial-plant-wall-panels-strategic-e60zf/" target="_blank">Brazil Artificial Plant Wall Panels Strategic Roadmap</a></p>

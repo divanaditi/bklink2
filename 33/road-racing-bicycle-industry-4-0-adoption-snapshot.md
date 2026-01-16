@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/road-racing-bicycle-industry-40-adoption-snapshot-erjhf/" target="_blank">Road Racing Bicycle Industry 4.0 Adoption Snapshot</a></p>

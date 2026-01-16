@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corporater-bi-analytics-software-industry-40-wosjf/" target="_blank">Corporater Bi And Analytics Software Industry 4.0 Adoption Outlook</a></p>

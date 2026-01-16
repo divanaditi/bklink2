@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-graphite-sputtering-target-industry-40-adoption-atioe/" target="_blank">Carbon (graphite) Sputtering Target Industry 4.0 Adoption Outlook</a></p>

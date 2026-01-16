@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pemf-therapy-device-market-ai-adoption-outlook-zqzse/" target="_blank">South Korea PEMF Therapy Device Market AI Adoption Outlook</a></p>

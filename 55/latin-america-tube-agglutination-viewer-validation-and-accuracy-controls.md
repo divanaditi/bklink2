@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tube-agglutination-viewer-validation-nwbef/" target="_blank">Latin America Tube Agglutination Viewer Validation and Accuracy Controls</a></p>

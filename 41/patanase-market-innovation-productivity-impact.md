@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patanase-market-innovation-productivity-impact-ffuqf/" target="_blank">Patanase Market Innovation Productivity Impact</a></p>

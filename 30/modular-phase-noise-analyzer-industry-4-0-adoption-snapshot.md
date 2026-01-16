@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-phase-noise-analyzer-industry-40-adoption-snapshot-m0x7f/" target="_blank">Modular Phase Noise Analyzer Industry 4.0 Adoption Snapshot</a></p>

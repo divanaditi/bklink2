@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-smart-3d-bin-picking-system-industry-40-market-upalf/" target="_blank">Automotive Smart 3d Bin Picking System Industry 4.0 Market Adoption</a></p>

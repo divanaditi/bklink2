@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-methylbenzobthiophene-cas-1195-14-8-industry-40-adoption-lkqbf/" target="_blank">2-methylbenzo[b]thiophene Cas 1195-14-8 Industry 4.0 Adoption Landscape</a></p>

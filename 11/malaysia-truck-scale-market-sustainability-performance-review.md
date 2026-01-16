@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-truck-scale-market-sustainability-performance-r2qff/" target="_blank">Malaysia Truck Scale Market Sustainability Performance Review</a></p>

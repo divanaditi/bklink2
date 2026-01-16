@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-area-flat-panel-x-ray-detectors-b7wbf/" target="_blank">Small-area Flat-panel X-ray Detectors Industry 4.0 Adoption Landscape</a></p>

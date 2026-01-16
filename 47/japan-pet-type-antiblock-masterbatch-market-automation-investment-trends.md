@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-pet-type-antiblock-masterbatch-market-automation-m6chf/" target="_blank">Japan PET Type Antiblock Masterbatch Market Automation Investment Trends</a></p>

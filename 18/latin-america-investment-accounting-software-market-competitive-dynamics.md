@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-investment-accounting-software-market-mxhce/" target="_blank">Latin America Investment Accounting Software Market Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-diagnostic-ent-devices-market-ai-transformation-u4qdf/" target="_blank">Singapore Diagnostic ENT Devices Market AI Transformation Outlook</a></p>

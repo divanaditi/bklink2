@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-b-type-ultrasound-diagnostic-system-7ye0f/" target="_blank">Singapore B-type Ultrasound Diagnostic System Market Automation Efficiency Outlook</a></p>

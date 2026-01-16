@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pla-film-industry-40-adoption-landscape-echo-lantern-labs-lnfqf/" target="_blank">Pla Film Industry 4.0 Adoption Landscape</a></p>

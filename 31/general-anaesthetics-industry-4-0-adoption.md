@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/general-anaesthetics-industry-40-adoption-lexiqm-lexex-dynamics-jedfe/" target="_blank">General Anaesthetics Industry 4.0 Adoption</a></p>

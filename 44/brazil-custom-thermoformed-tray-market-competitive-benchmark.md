@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-custom-thermoformed-tray-market-competitive-lbpkf/" target="_blank">Brazil Custom Thermoformed Tray Market Competitive Benchmark</a></p>

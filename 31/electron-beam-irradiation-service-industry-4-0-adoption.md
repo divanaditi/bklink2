@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electron-beam-irradiation-service-industry-cb5le/" target="_blank">Electron Beam Irradiation Service Industry 4.0 Adoption</a></p>

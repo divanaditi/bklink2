@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mine-dewatering-solutions-industry-40-adoption-insighthorizonpulse-dq58f/" target="_blank">Mine Dewatering Solutions Industry 4.0 Adoption</a></p>

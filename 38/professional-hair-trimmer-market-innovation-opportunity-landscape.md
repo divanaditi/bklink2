@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/professional-hair-trimmer-market-innovation-opportunity-cwoif/" target="_blank">Professional Hair Trimmer Market Innovation Opportunity Landscape</a></p>

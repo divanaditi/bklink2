@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-oxygen-monocrystal-growth-furnace-industry-40-adoption-qh0zf/" target="_blank">Low Oxygen Monocrystal Growth Furnace Industry 4.0 Adoption Landscape</a></p>

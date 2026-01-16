@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/custom-online-cnc-machining-service-industry-9eiqe/" target="_blank">Custom Online Cnc Machining Service Industry 4.0 Adoption Status</a></p>

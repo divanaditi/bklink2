@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/12-dibromo-4-fluorobenzene-cas-2369-37-1-industry-isb8f/" target="_blank">1,2-dibromo-4-fluorobenzene Cas 2369-37-1 Industry 4.0 Adoption Benchmark</a></p>

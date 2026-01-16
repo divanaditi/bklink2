@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-copper-based-shape-memory-alloys-market-yqzee/" target="_blank">Singapore Copper Based Shape Memory Alloys Market Strategic Industry Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-altitude-aeronautical-platform-stations-professional-sz5nf/" target="_blank">Brazil High Altitude Aeronautical Platform Stations Professional Market Climate Transition Trends</a></p>

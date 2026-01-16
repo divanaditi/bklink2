@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-identification-rfid-ic-market-innovation-long-term-llwfe/" target="_blank">Radio Frequency Identification (rfid) Ic Market Innovation Long-Term Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-programmable-logic-controller-industry-40-cgunf/" target="_blank">Large Programmable Logic Controller Industry 4.0 Market Adoption</a></p>

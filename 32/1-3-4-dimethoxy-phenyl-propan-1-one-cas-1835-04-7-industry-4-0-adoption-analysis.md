@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-34-dimethoxy-phenyl-propan-1-one-cas-1835-04-7-industry-warpf/" target="_blank">1-(3,4-dimethoxy-phenyl)-propan-1-one Cas 1835-04-7 Industry 4.0 Adoption Analysis</a></p>

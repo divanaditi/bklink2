@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shell-tube-heat-exchanger-elements-industry-40-nhrbf/" target="_blank">Shell And Tube Heat Exchanger Elements Industry 4.0 Market Adoption</a></p>

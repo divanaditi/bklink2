@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-egrc-market-competitive-positioning-outlook-dkjke/" target="_blank">Australia eGRC Market Competitive Positioning Outlook</a></p>

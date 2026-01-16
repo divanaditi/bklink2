@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-polyamide-market-innovation-oswpf/" target="_blank">High Performance Polyamide Market Innovation Strategic Assessment</a></p>

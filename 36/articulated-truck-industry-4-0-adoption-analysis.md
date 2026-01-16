@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/articulated-truck-industry-40-adoption-analysis-egqpf/" target="_blank">Articulated Truck Industry 4.0 Adoption Analysis</a></p>

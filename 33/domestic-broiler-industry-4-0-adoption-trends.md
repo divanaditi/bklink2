@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/domestic-broiler-industry-40-adoption-trends-henxf/" target="_blank">Domestic Broiler Industry 4.0 Adoption Trends</a></p>

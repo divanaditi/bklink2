@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-saving-compressed-air-filters-industry-qhm7f/" target="_blank">Energy Saving Compressed Air Filters Industry 4.0 Adoption Landscape</a></p>

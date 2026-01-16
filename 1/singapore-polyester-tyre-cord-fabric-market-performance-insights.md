@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-polyester-tyre-cord-fabric-fv5yf/" target="_blank">Singapore Polyester Tyre Cord Fabric Market Performance Insights</a></p>

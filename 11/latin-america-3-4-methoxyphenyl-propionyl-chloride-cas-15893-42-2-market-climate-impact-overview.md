@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3-4-methoxyphenylpropionyl-chloride-cas-8sfqf/" target="_blank">Latin America 3-(4-methoxyphenyl)propionyl Chloride Cas 15893-42-2 Market Climate Impact Overview</a></p>

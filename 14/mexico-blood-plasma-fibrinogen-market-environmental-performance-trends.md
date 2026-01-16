@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-blood-plasma-fibrinogen-market-environmental-x08ge/" target="_blank">Mexico Blood Plasma Fibrinogen Market Environmental Performance Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-agitators-industry-40-adoption-quantixr-group-0qdyf/" target="_blank">Industrial Agitators Industry 4.0 Adoption</a></p>

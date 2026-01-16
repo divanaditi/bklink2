@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ict-investment-market-innovation-technology-outlook-connection-hub-jb4yf/" target="_blank">Ict Investment Market Innovation Technology Outlook</a></p>

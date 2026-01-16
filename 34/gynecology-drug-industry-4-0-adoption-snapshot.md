@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gynecology-drug-industry-40-adoption-snapshot-quantixz-systems-ssi6f/" target="_blank">Gynecology Drug Industry 4.0 Adoption Snapshot</a></p>

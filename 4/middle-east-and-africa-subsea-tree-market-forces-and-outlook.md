@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-subsea-tree-market-forces-outlook-strategictrack-31ijf/" target="_blank">Middle East and Africa Subsea Tree Market Forces and Outlook</a></p>

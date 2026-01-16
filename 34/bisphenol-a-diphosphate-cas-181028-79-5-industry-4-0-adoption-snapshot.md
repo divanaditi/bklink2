@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bisphenol-diphosphate-cas-181028-79-5-industry-40-ztbzc/" target="_blank">Bisphenol A Diphosphate Cas 181028-79-5 Industry 4.0 Adoption Snapshot</a></p>

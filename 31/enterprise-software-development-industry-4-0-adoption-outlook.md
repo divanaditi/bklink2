@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-software-development-industry-40-adoption-outlook-uhaqf/" target="_blank">Enterprise Software Development Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-automotive-eps-brushless-motor-market-climate-g78qf/" target="_blank">United States Automotive Eps Brushless Motor Market Climate Impact Overview</a></p>

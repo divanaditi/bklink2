@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-building-material-market-innovation-industry-xt4sf/" target="_blank">Green Building Material Market Innovation Industry Evolution</a></p>

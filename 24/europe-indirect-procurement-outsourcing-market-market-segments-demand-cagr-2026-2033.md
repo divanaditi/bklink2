@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-indirect-procurement-outsourcing-market-segments-ifbhf/" target="_blank">Europe Indirect Procurement Outsourcing Market Market Segments, Demand & CAGR 2026-2033</a></p>

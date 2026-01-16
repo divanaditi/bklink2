@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wagyuf1-wagyu-professional-market-performance-exvwf/" target="_blank">Latin America Wagyu/f1 Wagyu Professional Market Performance</a></p>

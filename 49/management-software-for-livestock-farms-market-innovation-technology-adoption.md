@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/management-software-livestock-farms-market-innovation-y5vhf/" target="_blank">Management Software For Livestock Farms Market Innovation Technology Adoption</a></p>

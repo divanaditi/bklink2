@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/miniature-permanent-magnet-stepping-motor-industry-q5unf/" target="_blank">Miniature Permanent Magnet Stepping Motor Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-2-methyl-444-trifluoroacetoacetate-cas-344-00-3-otppc/" target="_blank">Ethyl 2-methyl-4,4,4-trifluoroacetoacetate Cas 344-00-3 Industry 4.0 Adoption</a></p>

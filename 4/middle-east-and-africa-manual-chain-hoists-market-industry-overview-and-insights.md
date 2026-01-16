@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-manual-chain-hoists-market-industry-ymoxf/" target="_blank">Middle East and Africa Manual Chain Hoists Market Industry Overview and Insights</a></p>

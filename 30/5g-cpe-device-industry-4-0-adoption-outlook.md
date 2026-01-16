@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-cpe-device-industry-40-adoption-outlook-quantiql-solutions-nbmwf/" target="_blank">5g Cpe Device Industry 4.0 Adoption Outlook</a></p>

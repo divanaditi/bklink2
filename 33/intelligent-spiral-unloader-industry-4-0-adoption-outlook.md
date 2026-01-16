@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-spiral-unloader-industry-40-adoption-outlook-xkpdf/" target="_blank">Intelligent Spiral Unloader Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-rated-steel-doors-industry-40-market-adoption-nexa-pulse-media-mm2jf/" target="_blank">Fire Rated Steel Doors Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-nitro-1h-indazole-cas-2942-40-7-industry-40-vkypf/" target="_blank">4-nitro-1h-indazole Cas 2942-40-7 Industry 4.0 Adoption Snapshot</a></p>

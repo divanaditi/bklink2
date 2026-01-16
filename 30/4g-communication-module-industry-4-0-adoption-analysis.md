@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4g-communication-module-industry-40-adoption-analysis-ak2yf/" target="_blank">4g Communication Module Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-nmea-network-gateway-market-revenue-future-scope-6leqf/" target="_blank">Europe NMEA Network Gateway Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-palm-fatty-acid-distillate-market-strategic-mpxwf/" target="_blank">Latin America Palm Fatty Acid Distillate Market Strategic Market Rivalry</a></p>

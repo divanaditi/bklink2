@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/municipal-accounting-software-industry-40-adoption-hpmyf/" target="_blank">Municipal Accounting Software Industry 4.0 Adoption Benchmark</a></p>

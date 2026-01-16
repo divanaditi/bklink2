@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-marking-labeling-system-market-intelligence-prsqf/" target="_blank">Brazil Industrial Marking and Labeling System Market Intelligence Snapshot</a></p>

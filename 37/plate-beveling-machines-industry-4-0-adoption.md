@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plate-beveling-machines-industry-40-adoption-ibfaf/" target="_blank">Plate Beveling Machines Industry 4.0 Adoption</a></p>

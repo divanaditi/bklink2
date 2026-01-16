@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-gasoline-direct-injection-systems-icoof/" target="_blank">Automotive Gasoline Direct Injection Systems Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-luxury-footwear-professional-market-esg-gbvpf/" target="_blank">Saudi Arabia Luxury Footwear Professional Market ESG Maturity Trends</a></p>

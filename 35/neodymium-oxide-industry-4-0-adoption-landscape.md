@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neodymium-oxide-industry-40-adoption-landscape-insightcam-pro-7jzle/" target="_blank">Neodymium Oxide Industry 4.0 Adoption Landscape</a></p>

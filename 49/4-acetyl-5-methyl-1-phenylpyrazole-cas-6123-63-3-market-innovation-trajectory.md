@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-acetyl-5-methyl-1-phenylpyrazole-cas-6123-63-3-qnikf/" target="_blank">4-acetyl-5-methyl-1-phenylpyrazole Cas 6123-63-3 Market Innovation Trajectory</a></p>

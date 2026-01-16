@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lifting-straps-industry-40-adoption-outlook-lexusi-group-fea1f/" target="_blank">Lifting Straps Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epicyclic-gear-reducer-industry-40-adoption-3yjoe/" target="_blank">Epicyclic Gear Reducer Industry 4.0 Adoption Benchmark</a></p>

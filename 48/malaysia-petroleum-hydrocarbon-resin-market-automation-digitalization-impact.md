@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-petroleum-hydrocarbon-resin-market-automation-digitalization-py5ne/" target="_blank">Malaysia Petroleum Hydrocarbon Resin Market Automation Digitalization Impact</a></p>

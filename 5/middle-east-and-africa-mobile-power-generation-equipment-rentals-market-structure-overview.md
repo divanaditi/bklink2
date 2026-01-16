@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-mobile-power-generation-tyaqf/" target="_blank">Middle East and Africa Mobile Power Generation Equipment Rentals Market Structure Overview</a></p>

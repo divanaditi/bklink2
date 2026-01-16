@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floppy-drives-market-innovation-opportunity-landscape-2xeke/" target="_blank">Floppy Drives Market Innovation Opportunity Landscape</a></p>

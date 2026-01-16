@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-conversion-service-industry-40-adoption-trends-bke0f/" target="_blank">Data Conversion Service Industry 4.0 Adoption Trends</a></p>

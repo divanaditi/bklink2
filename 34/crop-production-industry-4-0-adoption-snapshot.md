@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crop-production-industry-40-adoption-snapshot-lexexp-network-qn0we/" target="_blank">Crop Production Industry 4.0 Adoption Snapshot</a></p>

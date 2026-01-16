@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tripod-cloud-deck-stakeholder-perspectives-hoi6c/" target="_blank">Singapore Tripod Cloud Deck Stakeholder Perspectives</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/firewire-cables-ieee-1394-market-innovation-structural-sstkf/" target="_blank">Firewire Cables (ieee 1394) Market Innovation Structural Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-communication-gateways-industry-40-adoption-s91ne/" target="_blank">Industrial Communication Gateways Industry 4.0 Adoption Trends</a></p>

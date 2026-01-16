@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-repellant-agent-industry-40-adoption-trend-research-analysts-zrd7e/" target="_blank">Water Repellant Agent Industry 4.0 Adoption</a></p>

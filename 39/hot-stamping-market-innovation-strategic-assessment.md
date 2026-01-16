@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-stamping-market-innovation-strategic-assessment-zxscf/" target="_blank">Hot Stamping Market Innovation Strategic Assessment</a></p>

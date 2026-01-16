@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemp-infused-oral-care-industry-40-adoption-smartinsight-labs-dxgze/" target="_blank">Hemp-infused Oral Care Industry 4.0 Adoption</a></p>

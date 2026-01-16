@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-architecture-service-market-3nelf/" target="_blank">Latin America Healthcare Architecture Service Market Intelligence Overview</a></p>

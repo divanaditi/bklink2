@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-tool-management-system-market-decarbonization-yz2af/" target="_blank">Canada Tool Management System Market Decarbonization Pathways</a></p>

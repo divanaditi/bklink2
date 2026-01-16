@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quinaldic-acid-cas-93-10-7-industry-40-market-adoption-aa8kc/" target="_blank">Quinaldic Acid Cas 93-10-7 Industry 4.0 Market Adoption</a></p>

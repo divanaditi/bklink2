@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-yield-management-service-software-market-sustainability-k0kcf/" target="_blank">Canada Yield Management Service Software Market Sustainability Compliance Outlook</a></p>

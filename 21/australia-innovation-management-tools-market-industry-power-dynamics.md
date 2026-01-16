@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-innovation-management-tools-8ivge/" target="_blank">Australia Innovation Management Tools Market Industry Power Dynamics</a></p>

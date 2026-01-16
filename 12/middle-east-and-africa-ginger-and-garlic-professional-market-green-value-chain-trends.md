@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ginger-garlic-professional-8okkf/" target="_blank">Middle East and Africa Ginger And Garlic Professional Market Green Value Chain Trends</a></p>

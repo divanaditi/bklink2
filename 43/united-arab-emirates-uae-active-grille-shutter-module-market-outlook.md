@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-active-grille-shutter-xdpzf/" target="_blank">United Arab Emirates (UAE) Active Grille Shutter Module Market Outlook</a></p>

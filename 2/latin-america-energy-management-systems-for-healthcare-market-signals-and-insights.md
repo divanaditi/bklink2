@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-energy-management-systems-healthcare-wmngf/" target="_blank">Latin America Energy Management Systems for Healthcare Market Signals and Insights</a></p>

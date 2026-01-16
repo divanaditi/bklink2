@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-biomass-market-revenue-future-scope-r35ff/" target="_blank">Europe Biomass Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

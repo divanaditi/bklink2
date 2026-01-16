@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-conference-tablet-all-one-machine-market-environmental-rnywe/" target="_blank">Europe Conference Tablet All In One Machine Market Environmental Sustainability Outlook</a></p>

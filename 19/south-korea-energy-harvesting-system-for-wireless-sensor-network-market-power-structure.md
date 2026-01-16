@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-energy-harvesting-system-wireless-sensor-zfmhf/" target="_blank">South Korea Energy Harvesting System for Wireless Sensor Network Market Power Structure</a></p>

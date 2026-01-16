@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-carbon-bearing-steel-tubes-industry-40-adoption-nt2ge/" target="_blank">High Carbon Bearing Steel Tubes Industry 4.0 Adoption Benchmark</a></p>

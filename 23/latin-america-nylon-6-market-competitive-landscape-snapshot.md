@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nylon-6-market-competitive-landscape-snapshot-oyb1f/" target="_blank">Latin America Nylon 6 Market Competitive Landscape Snapshot</a></p>

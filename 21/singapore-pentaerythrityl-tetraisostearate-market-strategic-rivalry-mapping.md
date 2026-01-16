@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pentaerythrityl-tetraisostearate-market-kl8ge/" target="_blank">Singapore Pentaerythrityl Tetraisostearate Market Strategic Rivalry Mapping</a></p>

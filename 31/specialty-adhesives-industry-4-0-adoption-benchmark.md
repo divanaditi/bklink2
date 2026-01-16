@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specialty-adhesives-industry-40-adoption-benchmark-bqcte/" target="_blank">Specialty Adhesives Industry 4.0 Adoption Benchmark</a></p>

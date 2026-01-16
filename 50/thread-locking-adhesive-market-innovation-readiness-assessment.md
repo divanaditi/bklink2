@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thread-locking-adhesive-market-innovation-e3bge/" target="_blank">Thread-locking Adhesive Market Innovation Readiness Assessment</a></p>

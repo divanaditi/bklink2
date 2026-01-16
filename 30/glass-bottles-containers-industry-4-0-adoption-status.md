@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-bottlescontainers-industry-40-adoption-status-optialj-group-0wk4f/" target="_blank">Glass Bottles/containers Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waveplates-industry-40-adoption-status-datastream-analytics-yh4xe/" target="_blank">Waveplates Industry 4.0 Adoption Status</a></p>

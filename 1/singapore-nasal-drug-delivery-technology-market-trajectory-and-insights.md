@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-nasal-drug-delivery-technology-market-tdavf/" target="_blank">Singapore Nasal Drug Delivery Technology Market Trajectory and Insights</a></p>

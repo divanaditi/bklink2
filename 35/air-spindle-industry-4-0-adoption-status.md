@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-spindle-industry-40-adoption-status-targeted-trends-8tzqf/" target="_blank">Air Spindle Industry 4.0 Adoption Status</a></p>

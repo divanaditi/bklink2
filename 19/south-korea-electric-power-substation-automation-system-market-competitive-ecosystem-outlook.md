@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-electric-power-substation-automation-dbsnf/" target="_blank">South Korea Electric Power Substation Automation System Market Competitive Ecosystem Outlook</a></p>

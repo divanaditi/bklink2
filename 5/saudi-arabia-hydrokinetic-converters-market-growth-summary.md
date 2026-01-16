@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-hydrokinetic-converters-market-growth-a3r0f/" target="_blank">Saudi Arabia Hydrokinetic Converters Market Growth Summary</a></p>

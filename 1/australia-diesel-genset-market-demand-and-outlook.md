@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-diesel-genset-market-demand-outlook-ejtef/" target="_blank">Australia Diesel Genset Market Demand and Outlook</a></p>

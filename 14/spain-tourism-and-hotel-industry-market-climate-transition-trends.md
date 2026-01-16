@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tourism-hotel-industry-market-climate-wopqf/" target="_blank">Spain Tourism And Hotel Industry Market Climate Transition Trends</a></p>

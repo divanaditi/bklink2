@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airport-noise-automatic-monitoring-system-industry-lphwf/" target="_blank">Airport Noise Automatic Monitoring System Industry 4.0 Adoption Status</a></p>

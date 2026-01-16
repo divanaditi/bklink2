@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/revolution-speed-transducer-industry-40-adoption-landscape-druuf/" target="_blank">Revolution Speed Transducer Industry 4.0 Adoption Landscape</a></p>

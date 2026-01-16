@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wavelength-division-multiplexer-module-industry-nj0gf/" target="_blank">Wavelength Division Multiplexer Module Industry 4.0 Adoption Analysis</a></p>

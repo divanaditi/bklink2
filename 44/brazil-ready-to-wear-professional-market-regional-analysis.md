@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ready-to-wear-professional-market-regional-9xmsf/" target="_blank">Brazil Ready-to-wear Professional Market Regional Analysis</a></p>

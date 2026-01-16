@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-direct-oral-anticoagulant-market-segments-5g1re/" target="_blank">Europe Direct Oral Anticoagulant Market Market Segments, Revenue & CAGR 2026-2033</a></p>

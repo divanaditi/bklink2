@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-self-piercing-rivets-market-innovation-fundamentals-r7s2e/" target="_blank">Automatic Self-piercing Rivets Market Innovation Fundamentals</a></p>

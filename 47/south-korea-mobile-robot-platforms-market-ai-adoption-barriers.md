@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-robot-platforms-market-n9foe/" target="_blank">South Korea Mobile Robot Platforms Market AI Adoption Barriers</a></p>

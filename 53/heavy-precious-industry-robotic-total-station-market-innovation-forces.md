@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavyprecious-industry-robotic-total-station-t0dwf/" target="_blank">Heavy/precious Industry Robotic Total Station Market Innovation Forces</a></p>

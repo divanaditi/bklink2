@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-i-o-modules-industrial-market-innovation-cypaf/" target="_blank">Wireless I-o Modules For Industrial Market Innovation Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electron-beam-welding-machinery-industry-40-adoption-outlook-dphhf/" target="_blank">Electron Beam Welding Machinery Industry 4.0 Adoption Outlook</a></p>

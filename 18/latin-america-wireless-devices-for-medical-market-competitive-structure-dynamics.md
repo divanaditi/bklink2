@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wireless-devices-medical-market-sinte/" target="_blank">Latin America Wireless Devices for Medical Market Competitive Structure Dynamics</a></p>

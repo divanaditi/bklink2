@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-3d-modeling-software-architecture-market-ai-k6aye/" target="_blank">Singapore 3D Modeling Software for Architecture Market AI Transformation Outlook</a></p>

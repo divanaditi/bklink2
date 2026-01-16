@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wave-modems-market-technology-advancement-outlook-researchifyscope-pnmsf/" target="_blank">Wave Modems Market Technology Advancement Outlook</a></p>

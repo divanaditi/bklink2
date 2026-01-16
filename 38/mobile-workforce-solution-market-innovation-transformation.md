@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-workforce-solution-market-innovation-transformation-wnyhf/" target="_blank">Mobile Workforce Solution Market Innovation Transformation</a></p>

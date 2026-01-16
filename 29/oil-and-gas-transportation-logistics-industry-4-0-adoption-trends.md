@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-transportation-logistics-industry-40-adoption-zipmf/" target="_blank">Oil And Gas Transportation Logistics Industry 4.0 Adoption Trends</a></p>

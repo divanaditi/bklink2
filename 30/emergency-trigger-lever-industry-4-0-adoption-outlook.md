@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-trigger-lever-industry-40-adoption-vvrxf/" target="_blank">Emergency Trigger Lever Industry 4.0 Adoption Outlook</a></p>

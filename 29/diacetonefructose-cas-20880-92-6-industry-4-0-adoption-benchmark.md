@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diacetonefructose-cas-20880-92-6-industry-40-adoption-vusif/" target="_blank">Diacetonefructose Cas 20880-92-6 Industry 4.0 Adoption Benchmark</a></p>

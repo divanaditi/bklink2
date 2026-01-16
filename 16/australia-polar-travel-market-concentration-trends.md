@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polar-travel-market-concentration-trends-sl7wf/" target="_blank">Australia Polar Travel Market Concentration Trends</a></p>

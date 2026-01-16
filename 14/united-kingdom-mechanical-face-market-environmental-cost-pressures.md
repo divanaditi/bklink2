@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-mechanical-face-market-environmental-fywxe/" target="_blank">United Kingdom Mechanical Face Market Environmental Cost Pressures</a></p>

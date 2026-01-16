@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fungal-infections-diagnosis-market-climate-3lfwf/" target="_blank">Latin America Fungal Infections Diagnosis Market Climate Impact Dynamics</a></p>

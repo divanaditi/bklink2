@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethyl-acetoacetamide-industry-40-adoption-smarttrend-insights-rfqre/" target="_blank">Diethyl Acetoacetamide Industry 4.0 Adoption</a></p>

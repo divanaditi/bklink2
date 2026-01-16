@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cloud-to-cloud-backup-solutions-market-environmental-aww6f/" target="_blank">Brazil Cloud-to-cloud Backup Solutions Market Environmental Operating Risks</a></p>

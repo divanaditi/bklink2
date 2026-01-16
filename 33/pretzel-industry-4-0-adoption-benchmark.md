@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pretzel-industry-40-adoption-benchmark-neolearn-systems-ucvmf/" target="_blank">Pretzel Industry 4.0 Adoption Benchmark</a></p>

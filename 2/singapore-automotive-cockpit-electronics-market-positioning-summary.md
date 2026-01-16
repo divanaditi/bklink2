@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-cockpit-electronics-market-positioning-yvtaf/" target="_blank">Singapore Automotive Cockpit Electronics Market Positioning Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-rules-management-software-industry-40-rmyff/" target="_blank">Business Rules Management Software Industry 4.0 Adoption Status</a></p>

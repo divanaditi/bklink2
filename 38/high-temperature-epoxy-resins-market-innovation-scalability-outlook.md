@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-epoxy-resins-market-innovation-wuidf/" target="_blank">High Temperature Epoxy Resins Market Innovation Scalability Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/holiday-cottages-market-innovation-opportunity-0x38f/" target="_blank">Holiday Cottages Market Innovation Opportunity Landscape</a></p>

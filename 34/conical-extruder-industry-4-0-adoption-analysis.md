@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conical-extruder-industry-40-adoption-analysis-consumer-patterns-n1rxe/" target="_blank">Conical Extruder Industry 4.0 Adoption Analysis</a></p>

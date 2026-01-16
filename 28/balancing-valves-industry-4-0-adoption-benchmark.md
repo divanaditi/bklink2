@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/balancing-valves-industry-40-adoption-benchmark-8fdtf/" target="_blank">Balancing Valves Industry 4.0 Adoption Benchmark</a></p>

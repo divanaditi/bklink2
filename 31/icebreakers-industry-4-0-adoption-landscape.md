@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/icebreakers-industry-40-adoption-landscape-lexiqn-holdings-drsse/" target="_blank">Icebreakers Industry 4.0 Adoption Landscape</a></p>

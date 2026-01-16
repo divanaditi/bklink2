@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-quality-online-monitoring-system-industry-y6wxf/" target="_blank">Power Quality Online Monitoring System Industry 4.0 Adoption</a></p>

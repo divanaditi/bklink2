@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-glucose-meters-devices-market-innovation-regulatory-ahnge/" target="_blank">Blood Glucose Meters Devices Market Innovation Regulatory Impact</a></p>

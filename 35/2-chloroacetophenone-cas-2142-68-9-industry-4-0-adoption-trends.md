@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chloroacetophenone-cas-2142-68-9-industry-40-onmkf/" target="_blank">2'-chloroacetophenone Cas 2142-68-9 Industry 4.0 Adoption Trends</a></p>

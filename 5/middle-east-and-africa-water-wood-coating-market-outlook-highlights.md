@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-water-wood-coating-market-cmfvf/" target="_blank">Middle East and Africa Water Wood Coating Market Outlook Highlights</a></p>

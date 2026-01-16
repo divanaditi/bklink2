@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/file-repair-software-industry-40-adoption-trends-lexiqi-systems-da6ae/" target="_blank">File Repair Software Industry 4.0 Adoption Trends</a></p>

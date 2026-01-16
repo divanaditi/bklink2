@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pos-restaurant-management-system-market-fadce/" target="_blank">Latin America POS Restaurant Management System Market Competitive Positioning</a></p>

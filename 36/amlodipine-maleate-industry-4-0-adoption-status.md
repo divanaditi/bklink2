@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amlodipine-maleate-industry-40-adoption-acumf/" target="_blank">Amlodipine Maleate Industry 4.0 Adoption Status</a></p>

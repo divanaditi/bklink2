@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vision-testing-equipment-industry-40-adoption-status-eluof/" target="_blank">Vision Testing Equipment Industry 4.0 Adoption Status</a></p>

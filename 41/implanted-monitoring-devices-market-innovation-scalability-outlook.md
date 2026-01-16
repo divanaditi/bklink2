@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implanted-monitoring-devices-market-innovation-of5zf/" target="_blank">Implanted Monitoring Devices Market Innovation Scalability Outlook</a></p>

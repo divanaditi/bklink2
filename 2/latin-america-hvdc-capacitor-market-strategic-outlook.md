@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hvdc-capacitor-market-strategic-outlook-temef/" target="_blank">Latin America HVDC Capacitor Market Strategic Outlook</a></p>

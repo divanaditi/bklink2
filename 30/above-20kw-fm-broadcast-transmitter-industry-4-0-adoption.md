@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/above-20kw-fm-broadcast-transmitter-industry-40-adoption-6rp9e/" target="_blank">Above 20kw Fm Broadcast Transmitter Industry 4.0 Adoption</a></p>

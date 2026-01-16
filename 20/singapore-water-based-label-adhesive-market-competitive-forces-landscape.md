@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-water-based-label-adhesive-market-competitive-wrahf/" target="_blank">Singapore Water-based Label Adhesive Market Competitive Forces Landscape</a></p>

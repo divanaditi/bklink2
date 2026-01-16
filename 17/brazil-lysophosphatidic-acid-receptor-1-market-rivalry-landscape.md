@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lysophosphatidic-acid-receptor-1-market-rivalry-bgn2e/" target="_blank">Brazil Lysophosphatidic Acid Receptor 1 Market Rivalry Landscape</a></p>

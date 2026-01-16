@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oriented-strand-board-osbe-market-innovation-6jode/" target="_blank">Oriented Strand Board (osb)e Market Innovation Competitive Landscape</a></p>

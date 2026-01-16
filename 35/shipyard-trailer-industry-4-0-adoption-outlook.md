@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shipyard-trailer-industry-40-adoption-outlook-insightworx-research-fav2e/" target="_blank">Shipyard Trailer Industry 4.0 Adoption Outlook</a></p>

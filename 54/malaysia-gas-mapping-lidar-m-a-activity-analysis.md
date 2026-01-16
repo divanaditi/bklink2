@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-gas-mapping-lidar-ma-activity-analysis-8klmc/" target="_blank">Malaysia Gas Mapping Lidar M&A Activity Analysis</a></p>

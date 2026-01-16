@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stem-cell-banking-outsourcing-industry-40-adoption-zwi8f/" target="_blank">Stem Cell Banking Outsourcing Industry 4.0 Adoption Landscape</a></p>

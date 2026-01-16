@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-standing-desk-b2c-industry-40-adoption-trends-qiwmf/" target="_blank">Electric Standing Desk For B2c Industry 4.0 Adoption Trends</a></p>

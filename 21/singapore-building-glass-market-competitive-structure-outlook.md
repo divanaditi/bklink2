@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-building-glass-market-competitive-structure-7apte/" target="_blank">Singapore Building Glass Market Competitive Structure Outlook</a></p>

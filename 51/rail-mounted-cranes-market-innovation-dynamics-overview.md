@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rail-mounted-cranes-market-innovation-dynamics-overview-wqf4f/" target="_blank">Rail-mounted Cranes Market Innovation Dynamics Overview</a></p>

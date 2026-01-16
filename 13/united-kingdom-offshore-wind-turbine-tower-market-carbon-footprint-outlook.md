@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-offshore-wind-turbine-tower-market-mfjhe/" target="_blank">United Kingdom Offshore Wind Turbine Tower Market Carbon Footprint Outlook</a></p>

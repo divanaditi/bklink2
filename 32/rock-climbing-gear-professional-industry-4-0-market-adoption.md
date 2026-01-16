@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rock-climbing-gear-professional-industry-40-market-fuf8f/" target="_blank">Rock Climbing Gear Professional Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robot-food-beverage-industry-40-adoption-snapshot-n8tyf/" target="_blank">Robot For Food And Beverage Industry 4.0 Adoption Snapshot</a></p>

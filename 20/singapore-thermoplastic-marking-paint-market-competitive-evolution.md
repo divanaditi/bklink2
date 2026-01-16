@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermoplastic-marking-paint-market-tjyke/" target="_blank">Singapore Thermoplastic Marking Paint Market Competitive Evolution</a></p>

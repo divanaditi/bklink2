@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/activated-carbon-capsules-market-innovation-1skbe/" target="_blank">Activated Carbon Capsules Market Innovation Trends</a></p>

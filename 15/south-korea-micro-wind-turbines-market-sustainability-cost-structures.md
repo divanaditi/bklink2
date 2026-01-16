@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-micro-wind-turbines-market-sustainability-hq7qf/" target="_blank">South Korea Micro Wind Turbines Market Sustainability Cost Structures</a></p>

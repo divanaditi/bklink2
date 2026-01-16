@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shade-devices-market-strategic-r2ctf/" target="_blank">Latin America Shade Devices Market Strategic Market Rivalry</a></p>

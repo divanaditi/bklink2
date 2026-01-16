@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-urethane-adhesives-market-industry-lvtke/" target="_blank">Singapore Urethane Adhesives Market Industry Competition Structure</a></p>

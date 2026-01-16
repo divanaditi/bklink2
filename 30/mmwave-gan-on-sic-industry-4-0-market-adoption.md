@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mmwave-gan-sic-industry-40-market-adoption-data-navigators-market-djtrf/" target="_blank">Mmwave Gan On Sic Industry 4.0 Market Adoption</a></p>

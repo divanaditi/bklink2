@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recreational-skates-industry-40-adoption-lfisf/" target="_blank">Recreational Skates Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-helicopter-rotor-blades-market-sustainability-k2fhf/" target="_blank">Malaysia Helicopter Rotor Blades Market Sustainability Adoption Trends</a></p>

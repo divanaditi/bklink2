@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-counterfiet-packaging-industry-40-adoption-insights-nuoqe/" target="_blank">Anti-counterfiet Packaging Industry 4.0 Adoption Insights</a></p>

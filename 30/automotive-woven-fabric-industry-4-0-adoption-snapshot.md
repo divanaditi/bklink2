@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-woven-fabric-industry-40-adoption-snapshot-tfpjf/" target="_blank">Automotive Woven Fabric Industry 4.0 Adoption Snapshot</a></p>

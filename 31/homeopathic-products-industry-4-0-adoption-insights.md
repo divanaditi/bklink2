@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/homeopathic-products-industry-40-adoption-insights-lfmve/" target="_blank">Homeopathic Products Industry 4.0 Adoption Insights</a></p>

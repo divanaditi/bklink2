@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-devices-technologies-woundcare-gs80e/" target="_blank">Latin America Medical Devices Technologies Woundcare Market AI Innovation Impact</a></p>

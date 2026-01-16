@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-single-leaf-smoke-vents-market-sustainability-tgtgf/" target="_blank">North America Single Leaf Smoke Vents Market Sustainability Performance Review</a></p>

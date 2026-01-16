@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cinnamon-oil-sales-industry-40-adoption-snapshot-nzvle/" target="_blank">Cinnamon Oil Sales Industry 4.0 Adoption Snapshot</a></p>

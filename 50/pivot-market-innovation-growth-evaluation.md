@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pivot-market-innovation-growth-evaluation-lexexg-group-rawae/" target="_blank">Pivot Market Innovation Growth Evaluation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-grid-market-industry-competitive-balance-xnkte/" target="_blank">Latin America Smart Grid Market Industry Competitive Balance</a></p>

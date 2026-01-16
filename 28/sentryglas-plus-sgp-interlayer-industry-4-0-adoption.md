@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sentryglas-plussgp-interlayer-industry-40-adoption-fyzff/" target="_blank">Sentryglas Plus(sgp) Interlayer Industry 4.0 Adoption</a></p>

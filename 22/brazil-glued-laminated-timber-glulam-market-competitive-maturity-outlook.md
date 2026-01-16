@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-glued-laminated-timber-glulam-market-competitive-ntdaf/" target="_blank">Brazil Glued Laminated Timber Glulam Market Competitive Maturity Outlook</a></p>

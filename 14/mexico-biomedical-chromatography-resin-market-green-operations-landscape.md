@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-biomedical-chromatography-resin-3tjze/" target="_blank">Mexico Biomedical Chromatography Resin Market Green Operations Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-automotive-electric-motorcycle-scooter-wnwbf/" target="_blank">Middle East and Africa Automotive Electric Motorcycle And Scooter Market Sustainability Governance Trends</a></p>

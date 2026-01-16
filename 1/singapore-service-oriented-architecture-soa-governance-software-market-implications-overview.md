@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-service-oriented-architecture-soa-governance-qprpf/" target="_blank">Singapore Service-Oriented Architecture (SOA) Governance Software Market Implications Overview</a></p>

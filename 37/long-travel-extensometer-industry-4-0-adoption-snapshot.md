@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-travel-extensometer-industry-40-adoption-sktvc/" target="_blank">Long Travel Extensometer Industry 4.0 Adoption Snapshot</a></p>

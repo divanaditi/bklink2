@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hardwood-pulp-market-industry-structure-auo6f/" target="_blank">Brazil Hardwood Pulp Market Industry Structure Trends</a></p>

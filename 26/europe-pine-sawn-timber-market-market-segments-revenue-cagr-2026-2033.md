@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-pine-sawn-timber-market-segments-revenue-cagr-gkdre/" target="_blank">Europe Pine Sawn Timber Market Market Segments, Revenue & CAGR 2026-2033</a></p>

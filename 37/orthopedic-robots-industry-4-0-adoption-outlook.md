@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-robots-industry-40-adoption-outlook-truetrends-analytics-2ayxf/" target="_blank">Orthopedic Robots Industry 4.0 Adoption Outlook</a></p>

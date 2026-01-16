@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-smd-wire-wound-inductors-market-ai-data-driven-nt5ne/" target="_blank">South Korea SMD Wire-Wound Inductors Market AI Data-Driven Operations</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-anaesthesia-monitoring-devices-market-revenue-ov09f/" target="_blank">Europe Anaesthesia Monitoring Devices Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

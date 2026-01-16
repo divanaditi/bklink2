@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-power-tools-market-strategic-wotrf/" target="_blank">Latin America Portable Power Tools Market Strategic Market Landscape</a></p>

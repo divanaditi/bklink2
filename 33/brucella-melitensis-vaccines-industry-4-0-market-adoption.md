@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brucella-melitensis-vaccines-industry-40-market-adoption-oabuf/" target="_blank">Brucella Melitensis Vaccines Industry 4.0 Market Adoption</a></p>

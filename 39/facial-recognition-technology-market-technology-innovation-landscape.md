@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-recognition-technology-market-innovation-iguwf/" target="_blank">Facial Recognition Technology Market Technology Innovation Landscape</a></p>

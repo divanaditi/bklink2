@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cationic-cure-epoxy-industry-40-adoption-analysis-wvvrf/" target="_blank">Cationic Cure Epoxy Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-serdes-automotive-market-strategic-takeaways-researchohub-hnjpf/" target="_blank">Singapore SerDes for Automotive Market Strategic Market Takeaways</a></p>

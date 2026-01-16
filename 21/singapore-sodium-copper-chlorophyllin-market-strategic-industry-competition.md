@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sodium-copper-chlorophyllin-market-strategic-ca4de/" target="_blank">Singapore Sodium Copper Chlorophyllin Market Strategic Industry Competition</a></p>

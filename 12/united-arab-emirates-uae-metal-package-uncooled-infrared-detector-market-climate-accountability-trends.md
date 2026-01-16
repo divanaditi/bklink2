@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-metal-package-uncooled-infrared-oee5f/" target="_blank">United Arab Emirates (UAE) Metal Package Uncooled Infrared Detector Market Climate Accountability Trends</a></p>

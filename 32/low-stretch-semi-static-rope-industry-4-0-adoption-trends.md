@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-stretch-semi-static-rope-industry-40-adoption-m3upf/" target="_blank">Low Stretch Semi-static Rope Industry 4.0 Adoption Trends</a></p>

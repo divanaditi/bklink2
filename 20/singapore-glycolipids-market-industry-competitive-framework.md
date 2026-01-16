@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-glycolipids-market-industry-competitive-framework-552wf/" target="_blank">Singapore Glycolipids Market Industry Competitive Framework</a></p>

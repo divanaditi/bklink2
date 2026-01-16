@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-hexagon-head-cap-screw-7ccjf/" target="_blank">United Arab Emirates (UAE) Hexagon Head Cap Screw Market Revenue Forecast</a></p>

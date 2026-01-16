@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/box-culvert-industry-40-adoption-status-peakintel-pro-ygmff/" target="_blank">Box Culvert Industry 4.0 Adoption Status</a></p>

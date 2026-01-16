@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-5g-mobile-phone-insurance-ecosystem-enhkf/" target="_blank">Brazil 5g Mobile Phone Insurance Ecosystem Professional Market Sustainability Compliance Outlook</a></p>

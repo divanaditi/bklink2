@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thermographic-camera-market-competitive-ae7ye/" target="_blank">Brazil Thermographic Camera Market Competitive Forces Analysis</a></p>

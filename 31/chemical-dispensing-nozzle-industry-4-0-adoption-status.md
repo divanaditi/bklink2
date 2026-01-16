@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-dispensing-nozzle-industry-40-adoption-status-n2kae/" target="_blank">Chemical Dispensing Nozzle Industry 4.0 Adoption Status</a></p>

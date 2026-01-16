@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-resort-planning-market-revenue-brands-qc9te/" target="_blank">Europe Resort Planning Market Market Revenue, Brands & CAGR 2026-2033</a></p>

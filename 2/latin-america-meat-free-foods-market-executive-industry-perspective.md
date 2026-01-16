@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-meat-free-foods-market-executive-industry-ixfuf/" target="_blank">Latin America Meat-Free Foods Market Executive Industry Perspective</a></p>

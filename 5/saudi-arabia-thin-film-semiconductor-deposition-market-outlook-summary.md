@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-thin-film-semiconductor-deposition-qy5hf/" target="_blank">Saudi Arabia Thin-Film Semiconductor Deposition Market Outlook Summary</a></p>

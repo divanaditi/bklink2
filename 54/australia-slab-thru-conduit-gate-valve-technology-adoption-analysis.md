@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-slab-thru-conduit-gate-valve-technology-xglrf/" target="_blank">Australia Slab Thru Conduit Gate Valve Technology Adoption Analysis</a></p>

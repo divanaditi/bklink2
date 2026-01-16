@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-driven-healthcare-industry-40-adoption-analysis-bxf0f/" target="_blank">Data-driven Healthcare Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clipless-vertical-pouches-industry-40-adoption-hzo4e/" target="_blank">Clipless Vertical Pouches Industry 4.0 Adoption Landscape</a></p>

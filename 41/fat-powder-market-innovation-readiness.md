@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fat-powder-market-innovation-readiness-trendora-analytics-ofref/" target="_blank">Fat Powder Market Innovation Readiness</a></p>

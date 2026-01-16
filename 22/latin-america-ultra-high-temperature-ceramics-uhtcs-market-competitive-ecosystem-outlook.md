@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ultra-high-temperature-ceramics-uhtcs-xhcff/" target="_blank">Latin America Ultra-high-temperature Ceramics (UHTCs) Market Competitive Ecosystem Outlook</a></p>

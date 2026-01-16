@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/panic-emergency-escape-device-industry-40-adoption-landscape-z7dtf/" target="_blank">Panic And Emergency Escape Device Industry 4.0 Adoption Landscape</a></p>

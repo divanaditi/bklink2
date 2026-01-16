@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-radiology-market-industry-competitive-zvqfe/" target="_blank">Latin America AI for Radiology Market Industry Competitive Behavior</a></p>

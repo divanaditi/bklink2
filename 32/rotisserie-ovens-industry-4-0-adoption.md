@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotisserie-ovens-industry-40-adoption-research-vaultdata-strive-zs0lf/" target="_blank">Rotisserie Ovens Industry 4.0 Adoption</a></p>

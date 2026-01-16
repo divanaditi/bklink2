@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-farming-market-size-2026-leaders-tech-supply-3xeof/" target="_blank">Digital Farming Market Market Size 2026 | Leaders, Tech & Supply 2033</a></p>

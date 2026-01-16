@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dvd-professional-industry-40-adoption-analysis-dive-intelligence-nwwtf/" target="_blank">Dvd Professional Industry 4.0 Adoption Analysis</a></p>

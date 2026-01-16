@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuel-retail-terminal-industry-40-adoption-7ippe/" target="_blank">Fuel Retail Terminal Industry 4.0 Adoption Snapshot</a></p>

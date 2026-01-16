@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-multi-busbar-mbb-market-segments-dpywf/" target="_blank">Europe Multi-Busbar (MBB) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

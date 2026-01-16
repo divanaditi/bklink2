@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-platform-carts-market-demand-summary-quantexr-solutions-ybqif/" target="_blank">Australia Platform Carts Market Demand Summary</a></p>

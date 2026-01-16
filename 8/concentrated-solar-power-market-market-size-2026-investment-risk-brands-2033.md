@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concentrated-solar-power-market-size-2026-investment-azlpe/" target="_blank">Concentrated Solar Power Market Market Size 2026 | Investment, Risk & Brands 2033</a></p>

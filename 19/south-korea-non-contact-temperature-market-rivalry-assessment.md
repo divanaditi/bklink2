@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-non-contact-temperature-market-rivalry-assessment-16qef/" target="_blank">South Korea Non-Contact Temperature Market Rivalry Assessment</a></p>

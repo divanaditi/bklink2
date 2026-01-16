@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-blasting-cap-industry-40-adoption-landscape-iqskf/" target="_blank">Wireless Blasting Cap Industry 4.0 Adoption Landscape</a></p>

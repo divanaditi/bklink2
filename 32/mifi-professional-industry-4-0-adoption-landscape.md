@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mifi-professional-industry-40-adoption-landscape-p13zf/" target="_blank">Mifi Professional Industry 4.0 Adoption Landscape</a></p>

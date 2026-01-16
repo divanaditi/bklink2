@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-hardware-glue-market-sustainability-ivydf/" target="_blank">Japan Hardware Glue Market Sustainability Roadmap</a></p>

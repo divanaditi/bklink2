@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aqueous-film-forming-foam-afff-rrdsf/" target="_blank">Europe Aqueous Film Forming Foam (AFFF) Fire Extinguish Agent Market Market Segments, Revenue & CAGR 2026-2033</a></p>

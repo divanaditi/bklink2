@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-standalone-ophthalmic-ultrasound-9ldfe/" target="_blank">Latin America Standalone Ophthalmic Ultrasound Systems Market Industry Power Dynamics</a></p>

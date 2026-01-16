@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/equestrian-insurance-industry-40-adoption-landscape-research-hub-x-uglvf/" target="_blank">Equestrian Insurance Industry 4.0 Adoption Landscape</a></p>

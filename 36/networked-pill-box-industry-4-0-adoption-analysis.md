@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/networked-pill-box-industry-40-adoption-analysis-krief/" target="_blank">Networked Pill Box Industry 4.0 Adoption Analysis</a></p>

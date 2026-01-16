@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bottling-line-machinery-industry-40-adoption-zz4of/" target="_blank">Bottling Line Machinery Industry 4.0 Adoption Benchmark</a></p>

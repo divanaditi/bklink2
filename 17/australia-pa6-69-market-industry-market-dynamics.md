@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-pa6-69-market-industry-dynamics-quanterf-dynamics-okikf/" target="_blank">Australia PA6 69 Market Industry Market Dynamics</a></p>

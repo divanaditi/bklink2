@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wireless-receipt-printers-market-outlook-summary-npizf/" target="_blank">Singapore Wireless Receipt Printers Market Outlook Summary</a></p>

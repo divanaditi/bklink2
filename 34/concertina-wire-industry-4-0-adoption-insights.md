@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concertina-wire-industry-40-adoption-insights-researchxplorereports-yshye/" target="_blank">Concertina Wire Industry 4.0 Adoption Insights</a></p>

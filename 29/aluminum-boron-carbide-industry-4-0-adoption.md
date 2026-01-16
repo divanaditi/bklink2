@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-boron-carbide-industry-40-adoption-powersphere-data-x0iaf/" target="_blank">Aluminum Boron Carbide Industry 4.0 Adoption</a></p>

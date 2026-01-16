@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hybrid-solar-wind-market-intelligence-eaytf/" target="_blank">Australia Hybrid Solar Wind Market Intelligence Snapshot</a></p>

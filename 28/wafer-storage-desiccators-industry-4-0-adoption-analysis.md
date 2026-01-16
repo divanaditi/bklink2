@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-storage-desiccators-industry-40-adoption-analysis-s9d7f/" target="_blank">Wafer Storage Desiccators Industry 4.0 Adoption Analysis</a></p>

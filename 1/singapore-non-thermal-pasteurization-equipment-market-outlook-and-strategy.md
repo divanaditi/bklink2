@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-non-thermal-pasteurization-equipment-0wpvf/" target="_blank">Singapore Non-Thermal Pasteurization Equipment Market Outlook and Strategy</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-citric-acid-industry-40-adoption-insights-aoa5f/" target="_blank">Bio-based Citric Acid Industry 4.0 Adoption Insights</a></p>

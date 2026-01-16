@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-potassium-bitartrate-market-ybv1f/" target="_blank">Middle East and Africa Potassium Bitartrate Market Executive Market Intelligence</a></p>

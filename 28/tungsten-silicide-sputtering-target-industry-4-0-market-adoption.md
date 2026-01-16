@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tungsten-silicide-sputtering-target-industry-blbcf/" target="_blank">Tungsten Silicide Sputtering Target Industry 4.0 Market Adoption</a></p>

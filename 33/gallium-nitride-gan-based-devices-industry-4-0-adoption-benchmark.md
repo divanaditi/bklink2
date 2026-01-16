@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gallium-nitridegan-based-devices-industry-40-adoption-grirc/" target="_blank">Gallium Nitride(gan) Based Devices Industry 4.0 Adoption Benchmark</a></p>

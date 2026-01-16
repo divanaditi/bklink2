@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-cosmetic-products-industry-40-adoption-kfsfe/" target="_blank">Organic Cosmetic Products Industry 4.0 Adoption</a></p>

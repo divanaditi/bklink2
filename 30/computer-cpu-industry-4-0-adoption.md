@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computer-cpu-industry-40-adoption-the-analysis-zone-jacpe/" target="_blank">Computer Cpu Industry 4.0 Adoption</a></p>

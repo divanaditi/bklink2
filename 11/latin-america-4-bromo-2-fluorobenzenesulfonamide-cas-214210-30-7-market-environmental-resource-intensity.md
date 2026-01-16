@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-4-bromo-2-fluorobenzenesulfonamide-ticrf/" target="_blank">Latin America 4-bromo-2-fluorobenzenesulfonamide Cas 214210-30-7 Market Environmental Resource Intensity</a></p>

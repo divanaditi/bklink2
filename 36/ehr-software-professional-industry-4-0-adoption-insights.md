@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ehr-software-professional-industry-40-adoption-insights-anwmf/" target="_blank">Ehr Software Professional Industry 4.0 Adoption Insights</a></p>

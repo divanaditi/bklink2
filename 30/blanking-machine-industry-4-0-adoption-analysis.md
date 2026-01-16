@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blanking-machine-industry-40-adoption-analysis-clairvista-insights-n0ocf/" target="_blank">Blanking Machine Industry 4.0 Adoption Analysis</a></p>

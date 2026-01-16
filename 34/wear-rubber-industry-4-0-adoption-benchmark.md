@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wear-rubber-industry-40-adoption-benchmark-44ldf/" target="_blank">Wear Rubber Industry 4.0 Adoption Benchmark</a></p>

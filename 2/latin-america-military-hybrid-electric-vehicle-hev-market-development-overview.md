@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-military-hybrid-electric-vehicle-hev-t3mmf/" target="_blank">Latin America Military Hybrid Electric Vehicle (HEV) Market Development Overview</a></p>

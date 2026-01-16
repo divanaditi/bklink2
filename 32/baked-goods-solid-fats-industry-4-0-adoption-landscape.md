@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baked-goods-solid-fats-industry-40-adoption-hp69f/" target="_blank">Baked Goods Solid Fats Industry 4.0 Adoption Landscape</a></p>

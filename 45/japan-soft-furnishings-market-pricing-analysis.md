@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-soft-furnishings-market-pricing-analysis-b0x2f/" target="_blank">Japan Soft Furnishings Market Pricing Analysis</a></p>

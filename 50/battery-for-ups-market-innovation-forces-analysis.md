@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-ups-market-innovation-forces-analysis-ibale/" target="_blank">Battery For Ups Market Innovation Forces Analysis</a></p>

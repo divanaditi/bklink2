@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-veterinary-healthcare-livestock-animals-nqiuf/" target="_blank">Singapore Veterinary Healthcare for Livestock Animals Market Structure Evolution</a></p>

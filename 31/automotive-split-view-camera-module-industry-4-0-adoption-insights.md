@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-split-view-camera-module-industry-40-adoption-jcmmf/" target="_blank">Automotive Split-view Camera Module Industry 4.0 Adoption Insights</a></p>

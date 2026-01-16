@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-animal-transportation-market-industry-executive-g5bkf/" target="_blank">Brazil Animal Transportation Market Industry Executive Summary</a></p>

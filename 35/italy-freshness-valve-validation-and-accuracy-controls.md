@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-freshness-valve-validation-accuracy-controls-q4vwe/" target="_blank">Italy Freshness Valve Validation and Accuracy Controls</a></p>

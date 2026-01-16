@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-nylon-6-filament-yarn-market-power-analysis-trendvistae-bimmf/" target="_blank">Australia Nylon 6 Filament Yarn Market Power Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lung-cancer-screening-industry-40-market-adoption-brands-burst-n9umf/" target="_blank">Lung Cancer Screening Industry 4.0 Market Adoption</a></p>

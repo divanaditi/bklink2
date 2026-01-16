@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometric-sensors-industry-40-adoption-status-perceptra-insights-qljof/" target="_blank">Biometric Sensors Industry 4.0 Adoption Status</a></p>

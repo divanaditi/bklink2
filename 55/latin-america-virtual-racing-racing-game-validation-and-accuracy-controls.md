@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-virtual-racing-game-validation-8hknf/" target="_blank">Latin America Virtual Racing Racing Game Validation and Accuracy Controls</a></p>

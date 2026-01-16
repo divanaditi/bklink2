@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/standard-gases-environmental-measuring-evgff/" target="_blank">Standard Gases For Environmental Measuring Industry 4.0 Adoption Landscape</a></p>

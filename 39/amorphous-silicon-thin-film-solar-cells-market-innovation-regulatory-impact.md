@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amorphous-silicon-thin-film-solar-cells-market-innovation-mqsof/" target="_blank">Amorphous Silicon Thin Film Solar Cells Market Innovation Regulatory Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-risk-management-software-market-cc8sf/" target="_blank">Japan IT Risk Management Software Market AI Integration Outlook</a></p>

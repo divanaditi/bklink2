@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-pharmaceutical-granulators-data-quality-constraints-fbxxf/" target="_blank">Spain Pharmaceutical Granulators Data Quality Constraints</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-diesel-gas-generator-margin-pressure-bhf8c/" target="_blank">Singapore Diesel And Gas Generator Margin Pressure Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vci-emitters-market-demand-outlook-be5if/" target="_blank">Middle East and Africa VCI Emitters Market Demand and Outlook</a></p>

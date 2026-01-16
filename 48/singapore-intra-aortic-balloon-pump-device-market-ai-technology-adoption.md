@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intra-aortic-balloon-pump-device-market-guapf/" target="_blank">Singapore Intra aortic Balloon Pump Device Market AI Technology Adoption</a></p>

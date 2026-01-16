@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-military-helicopters-market-size-2026-brands-vr6ce/" target="_blank">Europe Military Helicopters Market Market Size 2026 | Brands, ROI & Supply 2033</a></p>

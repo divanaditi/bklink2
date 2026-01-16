@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cylindrical-lithium-ion-secondary-battery-1n67c/" target="_blank">Malaysia Cylindrical Lithium-ion Secondary Battery For Electric Vehicles M&A Activity Analysis</a></p>

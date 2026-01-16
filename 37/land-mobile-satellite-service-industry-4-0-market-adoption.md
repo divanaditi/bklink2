@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/land-mobile-satellite-service-industry-40-market-adoption-jsjcf/" target="_blank">Land Mobile Satellite Service Industry 4.0 Market Adoption</a></p>

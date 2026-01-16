@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-cannons-industry-40-adoption-trends-data-mining-maestro-market-gl60f/" target="_blank">Air Cannons Industry 4.0 Adoption Trends</a></p>

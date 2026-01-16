@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-bed-hardware-market-buyer-cvs2f/" target="_blank">Asia Pacific Bed Hardware Market Buyer Analysis</a></p>

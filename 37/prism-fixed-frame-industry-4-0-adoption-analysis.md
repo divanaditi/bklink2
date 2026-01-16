@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prism-fixed-frame-industry-40-adoption-analysis-trendgeniusresearch-ejv0f/" target="_blank">Prism Fixed Frame Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bopp-films-industry-40-adoption-lexiqf-truex-labs-h2ute/" target="_blank">Bopp Films Industry 4.0 Adoption</a></p>

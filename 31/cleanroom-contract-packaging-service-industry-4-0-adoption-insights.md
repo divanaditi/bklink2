@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cleanroom-contract-packaging-service-industry-40-adoption-j4fpe/" target="_blank">Cleanroom Contract Packaging Service Industry 4.0 Adoption Insights</a></p>

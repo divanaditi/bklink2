@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coaling-trunk-market-innovation-dynamics-overview-r0aqf/" target="_blank">Coaling Trunk Market Innovation Dynamics Overview</a></p>

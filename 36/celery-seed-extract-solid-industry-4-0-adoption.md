@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/celery-seed-extract-solid-industry-40-adoption-mdvvf/" target="_blank">Celery Seed Extract Solid Industry 4.0 Adoption</a></p>

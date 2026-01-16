@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-unmanned-aerial-vehicle-battery-market-nkv4f/" target="_blank">Singapore Unmanned Aerial Vehicle Battery Market Strategic Market Power</a></p>

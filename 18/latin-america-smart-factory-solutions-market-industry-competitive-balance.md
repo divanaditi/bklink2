@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-factory-solutions-market-industry-b4aze/" target="_blank">Latin America Smart Factory Solutions Market Industry Competitive Balance</a></p>

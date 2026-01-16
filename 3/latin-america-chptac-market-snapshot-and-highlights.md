@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-chptac-market-snapshot-highlights-xydyf/" target="_blank">Latin America CHPTAC Market Snapshot and Highlights</a></p>

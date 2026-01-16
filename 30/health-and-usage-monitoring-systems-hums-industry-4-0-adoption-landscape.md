@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/health-usage-monitoring-systems-hums-industry-llrpf/" target="_blank">Health And Usage Monitoring Systems (hums) Industry 4.0 Adoption Landscape</a></p>

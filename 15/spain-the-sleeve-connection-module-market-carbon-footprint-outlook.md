@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-sleeve-connection-module-market-carbon-footprint-5tfif/" target="_blank">Spain The Sleeve Connection Module Market Carbon Footprint Outlook</a></p>

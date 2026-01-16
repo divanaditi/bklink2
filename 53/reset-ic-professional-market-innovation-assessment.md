@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reset-ic-professional-market-innovation-assessment-ye55f/" target="_blank">Reset Ic Professional Market Innovation Assessment</a></p>

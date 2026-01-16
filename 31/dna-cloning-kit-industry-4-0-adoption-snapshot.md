@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dna-cloning-kit-industry-40-adoption-snapshot-wz5re/" target="_blank">Dna Cloning Kit Industry 4.0 Adoption Snapshot</a></p>

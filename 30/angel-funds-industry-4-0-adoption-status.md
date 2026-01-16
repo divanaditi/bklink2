@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/angel-funds-industry-40-adoption-status-quantiqt-dynamics-l5rtf/" target="_blank">Angel Funds Industry 4.0 Adoption Status</a></p>

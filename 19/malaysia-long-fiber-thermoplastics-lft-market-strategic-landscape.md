@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-long-fiber-thermoplastics-lft-market-strategic-okbyf/" target="_blank">Malaysia Long-Fiber Thermoplastics (LFT) Market Strategic Landscape</a></p>

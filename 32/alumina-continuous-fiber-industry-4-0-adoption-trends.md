@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alumina-continuous-fiber-industry-40-adoption-vb4yf/" target="_blank">Alumina Continuous Fiber Industry 4.0 Adoption Trends</a></p>

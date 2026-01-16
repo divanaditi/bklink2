@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-resins-gum-base-market-profitability-nfd8f/" target="_blank">Middle East and Africa Resins In Gum Base Market Profitability</a></p>

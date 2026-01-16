@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eco-friendly-bitumen-industry-40-adoption-snapshot-ex78e/" target="_blank">Eco-friendly Bitumen Industry 4.0 Adoption Snapshot</a></p>

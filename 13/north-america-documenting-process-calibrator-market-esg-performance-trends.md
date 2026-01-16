@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-documenting-process-calibrator-market-bj6tf/" target="_blank">North America Documenting Process Calibrator Market ESG Performance Trends</a></p>

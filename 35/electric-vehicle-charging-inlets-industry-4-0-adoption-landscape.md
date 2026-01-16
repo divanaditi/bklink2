@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-charging-inlets-industry-40-adoption-landscape-ohf8e/" target="_blank">Electric Vehicle Charging Inlets Industry 4.0 Adoption Landscape</a></p>

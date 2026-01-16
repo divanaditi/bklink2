@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-generator-oil-gas-equipment-market-innovation-uzlef/" target="_blank">High Speed Generator For Oil & Gas Equipment Market Innovation Technology Impact</a></p>

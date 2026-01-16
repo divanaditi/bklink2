@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rigid-epoxy-resin-market-innovation-risk-landscape-vkrqf/" target="_blank">Rigid Epoxy Resin Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mower-conditioner-industry-40-adoption-analysis-quantusd-group-m8e5f/" target="_blank">Mower-conditioner Industry 4.0 Adoption Analysis</a></p>

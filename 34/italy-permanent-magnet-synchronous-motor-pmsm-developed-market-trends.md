@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-permanent-magnet-synchronous-motor-pmsm-developed-jq3se/" target="_blank">Italy Permanent Magnet Synchronous Motor (pmsm) Developed Market Trends</a></p>

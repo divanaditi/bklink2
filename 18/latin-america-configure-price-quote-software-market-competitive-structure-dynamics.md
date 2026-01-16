@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-configure-price-quote-software-uruye/" target="_blank">Latin America Configure Price Quote Software Market Competitive Structure Dynamics</a></p>

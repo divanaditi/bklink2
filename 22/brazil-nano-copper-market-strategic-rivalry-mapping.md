@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-nano-copper-market-strategic-rivalry-mapping-kytmf/" target="_blank">Brazil Nano-Copper Market Strategic Rivalry Mapping</a></p>

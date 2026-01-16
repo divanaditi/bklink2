@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/till-drill-industry-40-adoption-landscape-web-wave-trends-apr8f/" target="_blank">No Till Drill Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-wheeler-upside-down-forks-industry-wikff/" target="_blank">Two Wheeler Upside Down Forks Industry 4.0 Adoption Analysis</a></p>

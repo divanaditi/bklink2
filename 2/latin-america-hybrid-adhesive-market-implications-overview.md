@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hybrid-adhesive-market-implications-sinyf/" target="_blank">Latin America Hybrid Adhesive Market Implications Overview</a></p>

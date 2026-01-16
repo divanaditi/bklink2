@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whetstone-market-innovation-opportunity-landscape-web-wave-trends-lxkhf/" target="_blank">Whetstone Market Innovation Opportunity Landscape</a></p>

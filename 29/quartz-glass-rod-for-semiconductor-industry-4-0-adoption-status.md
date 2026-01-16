@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quartz-glass-rod-semiconductor-industry-40-adoption-status-dl1of/" target="_blank">Quartz Glass Rod For Semiconductor Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zoonotic-disease-treatments-industry-40-adoption-ahgif/" target="_blank">Zoonotic Disease Treatments Industry 4.0 Adoption Landscape</a></p>

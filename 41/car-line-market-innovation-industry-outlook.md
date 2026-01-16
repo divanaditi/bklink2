@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-line-market-innovation-industry-outlook-truiqr-partners-4dbgf/" target="_blank">Car Line Market Innovation Industry Outlook</a></p>

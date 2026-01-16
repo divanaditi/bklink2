@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/utility-scale-electricity-storage-market-innovation-evolution-dly6f/" target="_blank">Utility-scale Electricity Storage Market Innovation Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-deepfake-ai-market-segments-revenue-cagr-2026-2033-b2wpe/" target="_blank">Europe Deepfake AI Market Market Segments, Revenue & CAGR 2026-2033</a></p>

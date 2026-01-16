@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-disperser-lithium-battery-industry-40-8cmaf/" target="_blank">High-speed Disperser For Lithium Battery Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-catheter-stabilization-devices-industry-2rkef/" target="_blank">Medical Catheter Stabilization Devices Industry 4.0 Adoption Benchmark</a></p>

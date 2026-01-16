@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mud-standpipe-manifolds-industry-40-adoption-benchmark-edqqf/" target="_blank">Mud Standpipe Manifolds Industry 4.0 Adoption Benchmark</a></p>

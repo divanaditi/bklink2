@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-luxury-goods-industry-40-adoption-status-insightcam-pro-jlfue/" target="_blank">Hard Luxury Goods Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fine-wine-beer-industry-40-adoption-lexerp-nexex-partners-kgcuf/" target="_blank">Fine Wine And Beer Industry 4.0 Adoption</a></p>

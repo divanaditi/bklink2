@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contact-center-operations-software-professional-b5sjf/" target="_blank">Contact Center Operations Software Professional Market Innovation Differentiation Trends</a></p>

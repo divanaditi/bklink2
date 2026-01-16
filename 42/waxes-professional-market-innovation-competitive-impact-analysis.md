@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waxes-professional-market-innovation-competitive-nh8tf/" target="_blank">Waxes Professional Market Innovation Competitive Impact Analysis</a></p>

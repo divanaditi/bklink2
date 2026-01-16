@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fabrics-north-america-industry-trends-b02bc/" target="_blank">Singapore Fabrics North America Industry Trends</a></p>

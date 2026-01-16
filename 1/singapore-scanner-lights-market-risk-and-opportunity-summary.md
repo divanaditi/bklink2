@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-scanner-lights-market-risk-opportunity-heelf/" target="_blank">Singapore Scanner Lights Market Risk and Opportunity Summary</a></p>

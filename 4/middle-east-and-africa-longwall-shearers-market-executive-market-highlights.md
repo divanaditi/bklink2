@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-longwall-shearers-market-executive-uaubf/" target="_blank">Middle East and Africa Longwall Shearers Market Executive Market Highlights</a></p>

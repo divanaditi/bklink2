@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-water-based-floor-coating-market-industry-tdbhf/" target="_blank">Latin America Water-Based Floor Coating Market Industry Competitive Behavior</a></p>

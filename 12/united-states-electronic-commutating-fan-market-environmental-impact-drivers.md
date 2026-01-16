@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-electronic-commutating-fan-market-environmental-nxllf/" target="_blank">United States Electronic Commutating Fan Market Environmental Impact Drivers</a></p>

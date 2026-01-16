@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-bionic-eye-industry-40-adoption-insights-hqa4e/" target="_blank">Electronic Bionic Eye Industry 4.0 Adoption Insights</a></p>

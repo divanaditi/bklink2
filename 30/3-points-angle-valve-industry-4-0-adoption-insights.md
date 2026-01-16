@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-points-angle-valve-industry-40-adoption-insights-ilkhf/" target="_blank">3 Points Angle Valve Industry 4.0 Adoption Insights</a></p>

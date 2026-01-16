@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oral-medicine-training-uz1pf/" target="_blank">Latin America Oral Medicine Training Model Thought Leadership Perspective</a></p>

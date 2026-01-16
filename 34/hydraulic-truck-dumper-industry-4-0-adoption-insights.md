@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-truck-dumper-industry-40-adoption-insights-lexert-labs-n5z1e/" target="_blank">Hydraulic Truck Dumper Industry 4.0 Adoption Insights</a></p>

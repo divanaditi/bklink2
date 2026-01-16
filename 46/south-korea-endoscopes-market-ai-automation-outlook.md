@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-endoscopes-market-ai-automation-outlook-lexers-partners-fpaqe/" target="_blank">South Korea Endoscopes Market AI & Automation Outlook</a></p>

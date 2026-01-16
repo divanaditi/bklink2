@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-propane-lp-barbecues-industry-5musf/" target="_blank">Liquid Propane Lp Barbecues Industry 4.0 Adoption Landscape</a></p>

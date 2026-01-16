@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invar-36-market-size-2026-risk-leaders-demand-2033-alphawave-market-8h8fe/" target="_blank">Invar 36 Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

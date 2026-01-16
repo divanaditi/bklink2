@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hanfu-industry-40-adoption-market-research-data-partners-g6que/" target="_blank">Hanfu Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-capacity-laser-cutting-machine-industry-40-gdigf/" target="_blank">Large Capacity Laser Cutting Machine Industry 4.0 Adoption Snapshot</a></p>

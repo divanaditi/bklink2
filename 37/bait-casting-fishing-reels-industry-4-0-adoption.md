@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bait-casting-fishing-reels-industry-40-adoption-advef/" target="_blank">Bait Casting Fishing Reels Industry 4.0 Adoption</a></p>

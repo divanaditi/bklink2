@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-transportation-market-innovation-pipeline-analysis-suddf/" target="_blank">Auto Transportation Market Innovation Pipeline Analysis</a></p>

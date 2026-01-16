@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-standby-generator-sets-industry-40-adoption-xhcmf/" target="_blank">Commercial Standby Generator Sets Industry 4.0 Adoption Status</a></p>

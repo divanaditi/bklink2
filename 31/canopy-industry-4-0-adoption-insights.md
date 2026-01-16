@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canopy-industry-40-adoption-insights-lexiqf-dynamics-wjple/" target="_blank">Canopy Industry 4.0 Adoption Insights</a></p>

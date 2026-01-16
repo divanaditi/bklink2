@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-casual-wear-fabric-market-competitive-environment-pahif/" target="_blank">Malaysia Casual Wear Fabric Market Competitive Environment Snapshot</a></p>

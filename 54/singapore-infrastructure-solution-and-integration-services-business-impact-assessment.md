@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-infrastructure-solution-integration-s0roc/" target="_blank">Singapore Infrastructure Solution And Integration Services Business Impact Assessment</a></p>

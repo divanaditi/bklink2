@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-shape-memory-materials-market-demand-future-scope-ck6ff/" target="_blank">Europe Shape Memory Materials Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

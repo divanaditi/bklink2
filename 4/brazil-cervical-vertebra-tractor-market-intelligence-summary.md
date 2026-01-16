@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cervical-vertebra-tractor-market-intelligence-r2iyf/" target="_blank">Brazil Cervical Vertebra Tractor Market Intelligence Summary</a></p>

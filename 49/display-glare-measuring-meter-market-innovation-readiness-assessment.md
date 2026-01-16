@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/display-glare-measuring-meter-market-innovation-jrdxf/" target="_blank">Display Glare Measuring Meter Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-artificial-intelligence-ai-drug-discovery-egnwe/" target="_blank">Latin America Artificial Intelligence (AI) in Drug Discovery Market Industry Competition Snapshot</a></p>

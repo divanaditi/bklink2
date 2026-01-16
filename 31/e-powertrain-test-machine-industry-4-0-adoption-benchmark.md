@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-powertrain-test-machine-industry-40-adoption-benchmark-fncyf/" target="_blank">E-powertrain Test Machine Industry 4.0 Adoption Benchmark</a></p>

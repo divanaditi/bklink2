@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gravity-blanket-market-resource-efficiency-trends-7vnbe/" target="_blank">Germany Gravity Blanket Market Resource Efficiency Trends</a></p>

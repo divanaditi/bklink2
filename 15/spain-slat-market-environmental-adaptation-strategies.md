@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-slat-market-environmental-adaptation-strategies-tpdvf/" target="_blank">Spain Slat Market Environmental Adaptation Strategies</a></p>

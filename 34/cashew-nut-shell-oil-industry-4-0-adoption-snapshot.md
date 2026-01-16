@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cashew-nut-shell-oil-industry-40-adoption-snapshot-4sx3e/" target="_blank">Cashew Nut Shell Oil Industry 4.0 Adoption Snapshot</a></p>

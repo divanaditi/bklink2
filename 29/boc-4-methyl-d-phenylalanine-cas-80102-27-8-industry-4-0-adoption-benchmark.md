@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boc-4-methyl-d-phenylalanine-cas-80102-27-8-industry-40-adoption-hkfmf/" target="_blank">Boc-4-methyl-d-phenylalanine Cas 80102-27-8 Industry 4.0 Adoption Benchmark</a></p>

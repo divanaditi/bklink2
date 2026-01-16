@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-community-development-regulation-tp30e/" target="_blank">Australia Community Development and Regulation Application Market Industry Power Dynamics</a></p>

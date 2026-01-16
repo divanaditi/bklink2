@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propeller-shaft-mechanical-market-innovation-strategy-efxxe/" target="_blank">Propeller Shaft Mechanical Market Innovation Strategy Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dispensary-point-of-sale-software-industry-40-adoption-w6luf/" target="_blank">Dispensary Point-of-sale Software Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-submersible-market-industry-competitive-dynamics-4nx0e/" target="_blank">Brazil Submersible Market Industry Competitive Dynamics</a></p>

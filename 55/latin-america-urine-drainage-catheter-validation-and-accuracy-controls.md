@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-urine-drainage-catheter-validation-accuracy-4b3if/" target="_blank">Latin America Urine Drainage Catheter Validation and Accuracy Controls</a></p>

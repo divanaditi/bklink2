@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-ski-carrier-market-sustainability-f2zzf/" target="_blank">United Arab Emirates (UAE) Ski Carrier Market Sustainability Risk Exposure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-bio-based-aromatics-market-revenue-future-rf3wf/" target="_blank">Europe Bio Based Aromatics Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

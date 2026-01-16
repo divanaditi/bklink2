@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-transporter-industry-40-adoption-insights-newwave-research-u9f2c/" target="_blank">Medical Transporter Industry 4.0 Adoption Insights</a></p>

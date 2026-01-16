@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lumpectomy-device-professional-market-innovation-capability-ldtde/" target="_blank">Lumpectomy Device Professional Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-truck-industry-40-adoption-analysis-velvet-canyon-works-7lyhf/" target="_blank">Heavy Truck Industry 4.0 Adoption Analysis</a></p>

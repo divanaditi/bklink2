@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smb-sme-used-accounting-software-market-innovation-wi9kf/" target="_blank">Smb & Sme Used Accounting Software Market Innovation Competitive Impact Analysis</a></p>

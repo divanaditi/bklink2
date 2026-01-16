@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-pressure-sensor-industry-40-adoption-olnjf/" target="_blank">Precision Pressure Sensor Industry 4.0 Adoption Trends</a></p>

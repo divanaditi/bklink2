@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-spiral-freezer-market-opportunity-oukcf/" target="_blank">Middle East and Africa Spiral Freezer Market Opportunity Landscape</a></p>

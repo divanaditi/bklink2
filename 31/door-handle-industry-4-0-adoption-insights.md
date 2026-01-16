@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/door-handle-industry-40-adoption-insights-mindscale-insights-ihqxe/" target="_blank">Door Handle Industry 4.0 Adoption Insights</a></p>

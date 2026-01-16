@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-shoe-gait-analysis-system-market-innovation-dynamics-nm03f/" target="_blank">In-shoe Gait Analysis System Market Innovation Dynamics</a></p>

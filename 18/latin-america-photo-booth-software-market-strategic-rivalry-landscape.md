@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-photo-booth-software-market-strategic-rivalry-qnhne/" target="_blank">Latin America Photo Booth Software Market Strategic Rivalry Landscape</a></p>

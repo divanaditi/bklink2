@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-flooring-sales-market-intelligence-ffpsf/" target="_blank">Latin America Healthcare Flooring Sales Market Intelligence Overview</a></p>

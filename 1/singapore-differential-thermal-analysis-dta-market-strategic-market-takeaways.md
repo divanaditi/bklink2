@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-differential-thermal-analysis-dta-market-ngh7f/" target="_blank">Singapore Differential Thermal Analysis DTA Market Strategic Market Takeaways</a></p>

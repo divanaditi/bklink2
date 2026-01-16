@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-trunk-lid-seals-professional-vkx7f/" target="_blank">https://www.linkedin.com/pulse/automotive-trunk-lid-seals-professional-vkx7f/</a></p>

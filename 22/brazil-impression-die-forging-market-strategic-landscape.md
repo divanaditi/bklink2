@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-impression-die-forging-market-strategic-sgz1f/" target="_blank">Brazil Impression Die Forging Market Strategic Landscape</a></p>

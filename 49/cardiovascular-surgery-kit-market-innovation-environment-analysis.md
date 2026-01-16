@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiovascular-surgery-kit-market-innovation-environment-exsrf/" target="_blank">Cardiovascular Surgery Kit Market Innovation Environment Analysis</a></p>

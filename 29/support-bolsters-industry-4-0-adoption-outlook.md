@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/support-bolsters-industry-40-adoption-outlook-analomiq-atzcf/" target="_blank">Support Bolsters Industry 4.0 Adoption Outlook</a></p>

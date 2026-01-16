@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sport-goods-zipper-market-competitive-intensity-pvhrf/" target="_blank">Brazil Sport Goods Zipper Market Competitive Intensity Evaluation</a></p>

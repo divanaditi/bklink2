@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-enterprise-information-portal-rjbhe/" target="_blank">Singapore Enterprise Information Portal (EIP) Market AI Differentiation Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interlayer-films-industry-40-adoption-benchmark-ng00f/" target="_blank">Interlayer Films Industry 4.0 Adoption Benchmark</a></p>

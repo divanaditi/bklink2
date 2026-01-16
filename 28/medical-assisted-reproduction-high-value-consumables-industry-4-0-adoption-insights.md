@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-assisted-reproduction-high-value-consumables-ohzcf/" target="_blank">Medical Assisted Reproduction High-value Consumables Industry 4.0 Adoption Insights</a></p>

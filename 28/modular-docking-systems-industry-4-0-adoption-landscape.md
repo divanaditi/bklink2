@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-docking-systems-industry-40-adoption-5is7f/" target="_blank">Modular Docking Systems Industry 4.0 Adoption Landscape</a></p>

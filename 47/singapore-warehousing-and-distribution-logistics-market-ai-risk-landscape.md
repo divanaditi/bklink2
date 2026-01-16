@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-warehousing-distribution-logistics-market-ai-qhsge/" target="_blank">Singapore Warehousing and Distribution Logistics Market AI Risk Landscape</a></p>

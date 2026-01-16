@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-crutch-market-technology-advancement-outlook-zlaif/" target="_blank">Medical Crutch Market Technology Advancement Outlook</a></p>

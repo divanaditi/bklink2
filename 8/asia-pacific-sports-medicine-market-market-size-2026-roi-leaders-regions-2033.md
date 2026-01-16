@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-sports-medicine-market-size-2026-vha6f/" target="_blank">Asia- Pacific Sports Medicine Market Market Size 2026 | ROI, Leaders & Regions 2033</a></p>

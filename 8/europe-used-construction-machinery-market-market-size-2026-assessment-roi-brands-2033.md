@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-used-construction-machinery-market-size-if72e/" target="_blank">Europe Used Construction Machinery Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

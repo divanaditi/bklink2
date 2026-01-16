@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-4c-superfast-charging-battery-cells-end-user-biedc/" target="_blank">Malaysia 4c Superfast Charging Battery Cells End-User Analysis</a></p>

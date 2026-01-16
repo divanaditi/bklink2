@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-2-naphthyl-d-alanine-cas-76985-09-6-market-pvsbe/" target="_blank">3-(2-naphthyl)-d-alanine Cas 76985-09-6 Market Innovation Forces</a></p>

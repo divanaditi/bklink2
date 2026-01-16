@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-automotive-space-market-innovation-landscape-phppf/" target="_blank">Embedded Automotive Space Market Innovation Landscape</a></p>

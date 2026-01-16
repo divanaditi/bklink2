@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-active-smart-glass-industry-40-adoption-benchmark-rw0yf/" target="_blank">Automotive Active Smart Glass Industry 4.0 Adoption Benchmark</a></p>

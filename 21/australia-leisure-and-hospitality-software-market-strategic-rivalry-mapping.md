@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-leisure-hospitality-software-market-strategic-1ir2e/" target="_blank">Australia Leisure and Hospitality Software Market Strategic Rivalry Mapping</a></p>

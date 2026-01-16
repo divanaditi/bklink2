@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-extravascular-implantable-cardioverter-6lvbf/" target="_blank">Latin America Extravascular Implantable Cardioverter Defibrillator System M&A Activity Analysis</a></p>

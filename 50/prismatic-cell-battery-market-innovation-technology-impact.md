@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prismatic-cell-battery-market-innovation-technology-impact-qhkee/" target="_blank">Prismatic Cell Battery Market Innovation Technology Impact</a></p>

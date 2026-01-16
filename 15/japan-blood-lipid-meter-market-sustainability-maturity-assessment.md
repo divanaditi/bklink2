@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-blood-lipid-meter-market-sustainability-maturity-exkpf/" target="_blank">Japan Blood Lipid Meter Market Sustainability Maturity Assessment</a></p>

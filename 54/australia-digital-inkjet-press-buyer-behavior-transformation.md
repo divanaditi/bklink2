@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-digital-inkjet-press-buyer-behavior-transformation-1hqtf/" target="_blank">Australia Digital Inkjet Press Buyer Behavior Transformation</a></p>

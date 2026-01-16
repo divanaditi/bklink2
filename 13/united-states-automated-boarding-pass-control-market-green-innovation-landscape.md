@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-automated-boarding-pass-control-market-oji2f/" target="_blank">United States Automated Boarding Pass Control Market Green Innovation Landscape</a></p>

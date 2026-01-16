@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/on-premise-laundry-opl-healthcare-market-innovation-e6dee/" target="_blank">On-premise-laundry (opl) In Healthcare Market Innovation Fundamentals</a></p>

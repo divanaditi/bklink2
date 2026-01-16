@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-oral-tranexamic-acid-software-penetration-2imnf/" target="_blank">Brazil Oral Tranexamic Acid Software Penetration Levels</a></p>

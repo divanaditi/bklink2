@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-body-worn-temperature-sensor-analyst-ijnce/" target="_blank">Italy Body-worn Temperature Sensor Analyst Insights</a></p>

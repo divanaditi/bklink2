@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbide-seat-industry-40-adoption-landscape-growths-genius-hwdge/" target="_blank">Carbide Seat Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-inorganic-insulating-board-market-consumer-behavior-mtokf/" target="_blank">Europe Inorganic Insulating Board Market Consumer Behavior</a></p>

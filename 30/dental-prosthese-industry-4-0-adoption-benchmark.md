@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-prosthese-industry-40-adoption-benchmark-quantusj-global-ybiyf/" target="_blank">Dental Prosthese Industry 4.0 Adoption Benchmark</a></p>

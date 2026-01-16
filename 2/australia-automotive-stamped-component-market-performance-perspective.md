@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-stamped-component-market-performance-dnnef/" target="_blank">Australia Automotive Stamped Component Market Performance Perspective</a></p>

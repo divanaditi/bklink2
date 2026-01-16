@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-vehicle-wiring-harness-market-competitive-wwhof/" target="_blank">Australia Electric Vehicle Wiring Harness Market Competitive Dynamics Snapshot</a></p>

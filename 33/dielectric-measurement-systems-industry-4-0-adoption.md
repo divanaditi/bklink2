@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dielectric-measurement-systems-industry-40-adoption-ww7uf/" target="_blank">Dielectric Measurement Systems Industry 4.0 Adoption</a></p>

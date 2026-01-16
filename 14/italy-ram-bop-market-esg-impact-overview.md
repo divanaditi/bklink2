@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-ram-bop-market-esg-impact-overview-impact-chroniclesmasters-tux5f/" target="_blank">Italy Ram Bop Market ESG Impact Overview</a></p>

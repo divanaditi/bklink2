@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-white-suede-glass-industry-40-adoption-trends-2z8kf/" target="_blank">Super White Suede Glass Industry 4.0 Adoption Trends</a></p>

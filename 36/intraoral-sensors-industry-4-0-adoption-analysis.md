@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intraoral-sensors-industry-40-adoption-analysis-axusa-holdings-m3vlf/" target="_blank">Intraoral Sensors Industry 4.0 Adoption Analysis</a></p>

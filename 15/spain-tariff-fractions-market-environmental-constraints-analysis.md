@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tariff-fractions-market-environmental-constraints-l4gff/" target="_blank">Spain Tariff Fractions Market Environmental Constraints Analysis</a></p>

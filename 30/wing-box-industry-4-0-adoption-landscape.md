@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wing-box-industry-40-adoption-landscape-quantyna-truex-dynamics-buqef/" target="_blank">Wing Box Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/active-pharmaceutical-ingredient-industry-40-adoption-b8ftf/" target="_blank">Active Pharmaceutical Ingredient Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-truck-fastening-assembly-equipment-market-342ve/" target="_blank">Australia Truck Fastening and Assembly Equipment Market Competitive Structure Dynamics</a></p>

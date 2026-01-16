@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/performance-testing-software-professional-industry-zkouf/" target="_blank">Performance Testing Software Professional Industry 4.0 Adoption</a></p>

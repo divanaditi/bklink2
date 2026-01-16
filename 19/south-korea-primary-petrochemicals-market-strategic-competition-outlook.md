@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-primary-petrochemicals-market-strategic-competition-uq66f/" target="_blank">South Korea Primary Petrochemicals Market Strategic Competition Outlook</a></p>

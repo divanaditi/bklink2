@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-shotcrete-robot-industry-40-adoption-analysis-ykevf/" target="_blank">Automated Shotcrete Robot Industry 4.0 Adoption Analysis</a></p>

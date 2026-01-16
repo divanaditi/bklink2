@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbide-inserts-market-innovation-roadmap-tqcke/" target="_blank">Carbide Inserts Market Innovation Roadmap Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-2-chloro-5-methoxypyrimidine-market-strategic-x0ftf/" target="_blank">Singapore 2-chloro-5-methoxypyrimidine Market Strategic Perspective</a></p>

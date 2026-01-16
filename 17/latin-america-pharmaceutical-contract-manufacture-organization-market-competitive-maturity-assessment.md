@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-contract-manufacture-organization-3to3e/" target="_blank">Latin America Pharmaceutical Contract Manufacture Organization Market Competitive Maturity Assessment</a></p>

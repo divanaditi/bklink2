@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-medium-industry-40-adoption-status-rvu4f/" target="_blank">Solid Medium Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-mobile-phone-infrared-thermal-imager-rl4qf/" target="_blank">United States Mobile Phone Infrared Thermal Imager Market Environmental Impact Intelligence</a></p>

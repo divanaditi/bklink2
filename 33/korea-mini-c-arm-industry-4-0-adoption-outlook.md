@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-mini-c-arm-industry-40-adoption-outlook-c8zyf/" target="_blank">Korea Mini C-arm Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cladding-materials-industry-40-adoption-snapshot-lexers-partners-erqee/" target="_blank">Cladding Materials Industry 4.0 Adoption Snapshot</a></p>

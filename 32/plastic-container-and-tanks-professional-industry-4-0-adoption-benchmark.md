@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-container-tanks-professional-industry-40-dwjbf/" target="_blank">Plastic Container And Tanks Professional Industry 4.0 Adoption Benchmark</a></p>

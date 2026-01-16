@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-bronchus-anatomical-model-market-green-transition-cjzrf/" target="_blank">United States Bronchus Anatomical Model Market Green Transition Dynamics</a></p>

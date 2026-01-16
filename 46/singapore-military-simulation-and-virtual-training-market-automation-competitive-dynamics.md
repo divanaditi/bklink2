@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-military-simulation-virtual-training-3xnce/" target="_blank">Singapore Military Simulation and Virtual Training Market Automation Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/condensing-boiler-industry-40-adoption-insights-r97je/" target="_blank">Condensing Boiler Industry 4.0 Adoption Insights</a></p>

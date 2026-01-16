@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-trawler-boat-market-trajectory-insights-nvyuf/" target="_blank">Latin America Trawler Boat Market Trajectory and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrostatic-level-monitoring-systems-industry-40-q801e/" target="_blank">Hydrostatic Level Monitoring Systems Industry 4.0 Adoption</a></p>

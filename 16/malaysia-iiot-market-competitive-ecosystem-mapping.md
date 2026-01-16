@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-iiot-market-competitive-ecosystem-g3huf/" target="_blank">Malaysia IIOT Market Competitive Ecosystem Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-open-ran-tester-market-sustainability-investment-oiwbf/" target="_blank">North America Open Ran Tester Market Sustainability Investment Trends</a></p>

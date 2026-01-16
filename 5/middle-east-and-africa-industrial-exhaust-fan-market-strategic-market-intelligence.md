@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-exhaust-fan-market-strategic-aovaf/" target="_blank">Middle East and Africa Industrial Exhaust Fan Market Strategic Market Intelligence</a></p>

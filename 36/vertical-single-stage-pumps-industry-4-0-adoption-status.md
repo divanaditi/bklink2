@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-single-stage-pumps-industry-40-oiftf/" target="_blank">Vertical Single-stage Pumps Industry 4.0 Adoption Status</a></p>

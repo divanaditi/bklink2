@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/security-isolation-gateway-industry-40-adoption-insights-vjwdf/" target="_blank">Security Isolation Gateway Industry 4.0 Adoption Insights</a></p>

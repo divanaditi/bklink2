@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rtls-healthcare-market-innovation-opportunities-qzd7e/" target="_blank">Rtls In Healthcare Market Innovation Opportunities</a></p>

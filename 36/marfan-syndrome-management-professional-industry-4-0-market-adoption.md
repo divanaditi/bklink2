@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marfan-syndrome-management-professional-poauf/" target="_blank">Marfan Syndrome Management Professional Industry 4.0 Market Adoption</a></p>

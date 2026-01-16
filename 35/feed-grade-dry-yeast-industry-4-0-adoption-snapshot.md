@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/feed-grade-dry-yeast-industry-40-adoption-snapshot-owjke/" target="_blank">Feed Grade Dry Yeast Industry 4.0 Adoption Snapshot</a></p>

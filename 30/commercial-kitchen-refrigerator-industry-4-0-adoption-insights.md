@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-kitchen-refrigerator-industry-40-adoption-insights-9dzce/" target="_blank">Commercial Kitchen Refrigerator Industry 4.0 Adoption Insights</a></p>

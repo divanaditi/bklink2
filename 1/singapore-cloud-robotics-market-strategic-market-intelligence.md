@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cloud-robotics-market-strategic-intelligence-rcayf/" target="_blank">Singapore Cloud Robotics Market Strategic Market Intelligence</a></p>

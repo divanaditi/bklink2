@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peripheral-ultrasound-catheter-industry-40-l92mf/" target="_blank">Peripheral Ultrasound Catheter Industry 4.0 Adoption Insights</a></p>

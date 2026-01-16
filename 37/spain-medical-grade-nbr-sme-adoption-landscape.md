@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-medical-grade-nbr-sme-adoption-landscape-buyermind-research-f8rkf/" target="_blank">Spain Medical Grade Nbr SME Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/private-lte-emergency-services-industry-40-n6hmf/" target="_blank">Private Lte For Emergency Services Industry 4.0 Adoption Insights</a></p>

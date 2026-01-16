@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pentaerythrityl-hydrogenated-rosinate-g7jef/" target="_blank">South Korea Pentaerythrityl Hydrogenated Rosinate (CAS 64365-17-9) Market AI Strategy Outlook</a></p>

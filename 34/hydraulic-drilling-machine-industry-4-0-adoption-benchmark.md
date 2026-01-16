@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-drilling-machine-industry-40-adoption-l4tge/" target="_blank">Hydraulic Drilling Machine Industry 4.0 Adoption Benchmark</a></p>

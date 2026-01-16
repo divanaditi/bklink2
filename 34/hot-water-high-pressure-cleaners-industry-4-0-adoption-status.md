@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-water-high-pressure-cleaners-industry-40-adoption-2olqe/" target="_blank">Hot Water High-pressure Cleaners Industry 4.0 Adoption Status</a></p>

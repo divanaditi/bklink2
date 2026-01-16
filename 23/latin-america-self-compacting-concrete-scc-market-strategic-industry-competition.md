@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-self-compacting-concrete-scc-market-cawbf/" target="_blank">Latin America Self-compacting Concrete (SCC) Market Strategic Industry Competition</a></p>

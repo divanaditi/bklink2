@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apac-medical-tourism-market-size-2026-technology-demand-brands-cdfce/" target="_blank">APAC Medical Tourism Market Market Size 2026 | Technology, Demand & Brands 2033</a></p>

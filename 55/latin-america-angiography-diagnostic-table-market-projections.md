@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-angiography-diagnostic-table-market-projections-uo4cf/" target="_blank">Latin America Angiography Diagnostic Table Market Projections</a></p>

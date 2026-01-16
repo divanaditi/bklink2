@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/novel-drug-delivery-systems-industry-40-adoption-9444f/" target="_blank">Novel Drug Delivery Systems Industry 4.0 Adoption Outlook</a></p>

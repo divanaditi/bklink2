@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-steel-strips-industry-40-adoption-outlook-m2w7e/" target="_blank">Electrical Steel Strips Industry 4.0 Adoption Outlook</a></p>

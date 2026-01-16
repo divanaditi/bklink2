@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vision-sensors-professional-industry-40-adoption-trends-eu18e/" target="_blank">Vision Sensors Professional Industry 4.0 Adoption Trends</a></p>

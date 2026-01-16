@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-inspection-specimen-collection-7mxae/" target="_blank">France Inspection Specimen Collection Market Environmental Strategy Mapping</a></p>

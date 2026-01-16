@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amorphous-pet-industry-40-adoption-lm1ee/" target="_blank">Amorphous Pet Industry 4.0 Adoption Status</a></p>

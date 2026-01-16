@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electrical-electronics-adhesives-market-competitive-4jube/" target="_blank">Singapore Electrical and Electronics Adhesives Market Competitive Maturity Outlook</a></p>

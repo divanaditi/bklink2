@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refined-meteorological-services-industry-40-adoption-gq38f/" target="_blank">Refined Meteorological Services Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cereal-high-fiber-food-industry-40-adoption-benchmark-jnx8e/" target="_blank">Cereal And High Fiber Food Industry 4.0 Adoption Benchmark</a></p>

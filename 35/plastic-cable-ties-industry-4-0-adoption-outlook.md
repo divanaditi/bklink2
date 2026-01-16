@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-cable-ties-industry-40-adoption-outlook-jxz5e/" target="_blank">Plastic Cable Ties Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-transdermal-absorption-patch-market-industry-mu5te/" target="_blank">Australia Transdermal Absorption Patch Market Industry Competition Mapping</a></p>

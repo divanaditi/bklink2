@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-grade-nylon-conduit-industry-40-adoption-oen9f/" target="_blank">Automotive Grade Nylon Conduit Industry 4.0 Adoption Trends</a></p>

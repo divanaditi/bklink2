@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antimicrobial-coated-vascular-access-tube-industry-40-adoption-am6lf/" target="_blank">Antimicrobial Coated Vascular Access Tube Industry 4.0 Adoption Status</a></p>

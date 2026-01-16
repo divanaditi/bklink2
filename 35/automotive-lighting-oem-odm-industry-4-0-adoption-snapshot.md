@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-lighting-oemodm-industry-40-adoption-k45pe/" target="_blank">Automotive Lighting Oem/odm Industry 4.0 Adoption Snapshot</a></p>

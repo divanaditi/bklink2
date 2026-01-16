@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethyl-adipate-market-innovation-readiness-cn6xf/" target="_blank">Diethyl Adipate Market Innovation Readiness Assessment</a></p>

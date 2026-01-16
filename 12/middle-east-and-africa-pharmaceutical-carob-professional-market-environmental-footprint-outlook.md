@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pharmaceutical-carob-professional-k5eef/" target="_blank">Middle East and Africa Pharmaceutical Carob Professional Market Environmental Footprint Outlook</a></p>

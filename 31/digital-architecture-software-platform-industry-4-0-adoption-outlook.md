@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-architecture-software-platform-industry-40-adoption-hompe/" target="_blank">Digital Architecture Software Platform Industry 4.0 Adoption Outlook</a></p>

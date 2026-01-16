@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-inkjet-ink-market-innovation-outlook-dataspectrum-market-lyswe/" target="_blank">Thermal Inkjet Ink Market Innovation Outlook</a></p>

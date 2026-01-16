@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-hemagglutination-meter-industry-40-adoption-insights-pfjyf/" target="_blank">Veterinary Hemagglutination Meter Industry 4.0 Adoption Insights</a></p>

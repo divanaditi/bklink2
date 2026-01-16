@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-veterinary-scales-market-evolution-outlook-trend-ai-lab-vijpf/" target="_blank">Brazil Veterinary Scales Market Evolution and Outlook</a></p>

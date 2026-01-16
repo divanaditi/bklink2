@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-fiber-premises-market-entry-strategy-x0xgf/" target="_blank">Mexico Fiber To The Premises Market Entry Strategy</a></p>

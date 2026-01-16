@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-patrol-vessel-industry-40-adoption-insights-bridge-market-ozwuf/" target="_blank">Offshore Patrol Vessel Industry 4.0 Adoption Insights</a></p>

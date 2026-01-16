@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sport-touchscreen-gloves-market-direction-aefxf/" target="_blank">Latin America Sport Touchscreen Gloves Market Direction and Outlook</a></p>

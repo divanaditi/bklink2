@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-slewing-ring-bearings-market-outlook-k6jsf/" target="_blank">Middle East and Africa Slewing Ring Bearings Market Outlook Highlights</a></p>

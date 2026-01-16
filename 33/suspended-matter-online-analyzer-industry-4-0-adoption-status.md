@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/suspended-matter-online-analyzer-industry-40-adoption-1bkef/" target="_blank">Suspended Matter Online Analyzer Industry 4.0 Adoption Status</a></p>

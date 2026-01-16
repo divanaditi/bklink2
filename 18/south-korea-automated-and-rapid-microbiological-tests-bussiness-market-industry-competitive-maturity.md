@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automated-rapid-microbiological-tests-bussiness-en8xf/" target="_blank">South Korea Automated and Rapid Microbiological Tests Bussiness Market Industry Competitive Maturity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-world-deg-market-sustainability-4vnhf/" target="_blank">United Arab Emirates (UAE) World Deg Market Sustainability Cost Implications</a></p>

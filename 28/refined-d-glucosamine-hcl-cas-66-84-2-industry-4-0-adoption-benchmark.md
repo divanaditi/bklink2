@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refined-d-glucosamine-hcl-cas-66-84-2-industry-40-oo2jf/" target="_blank">Refined D-glucosamine Hcl (cas 66-84-2) Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-construction-lifters-enterprise-demand-patterns-odcye/" target="_blank">Italy Construction Lifters Enterprise Demand Patterns</a></p>

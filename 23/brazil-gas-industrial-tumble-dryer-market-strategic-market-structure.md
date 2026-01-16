@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gas-industrial-tumble-dryer-market-strategic-lr0lf/" target="_blank">Brazil Gas Industrial Tumble Dryer Market Strategic Market Structure</a></p>

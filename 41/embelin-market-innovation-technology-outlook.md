@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embelin-market-innovation-technology-yvvgf/" target="_blank">Embelin Market Innovation Technology Outlook</a></p>

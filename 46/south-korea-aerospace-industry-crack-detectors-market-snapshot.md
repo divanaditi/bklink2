@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aerospace-industry-crack-detectors-h6gzf/" target="_blank">South Korea Aerospace Industry Crack Detectors Market Snapshot</a></p>

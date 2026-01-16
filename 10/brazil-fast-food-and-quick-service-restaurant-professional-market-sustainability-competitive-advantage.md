@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fast-food-quick-service-restaurant-professional-iec0f/" target="_blank">Brazil Fast Food And Quick Service Restaurant Professional Market Sustainability Competitive Advantage</a></p>

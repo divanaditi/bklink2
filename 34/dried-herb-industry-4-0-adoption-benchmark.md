@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dried-herb-industry-40-adoption-benchmark-lexexo-synus-dynamics-vquse/" target="_blank">Dried Herb Industry 4.0 Adoption Benchmark</a></p>

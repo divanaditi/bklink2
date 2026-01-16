@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-inorganic-gel-market-environmental-impact-tkqve/" target="_blank">France Inorganic Gel Market Environmental Impact Intelligence</a></p>

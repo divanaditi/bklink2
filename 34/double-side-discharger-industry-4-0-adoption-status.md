@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-side-discharger-industry-40-adoption-status-lexexq-solutions-fwmse/" target="_blank">Double Side Discharger Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mine-dispatch-system-industry-40-adoption-rm8if/" target="_blank">Mine Dispatch System Industry 4.0 Adoption Status</a></p>

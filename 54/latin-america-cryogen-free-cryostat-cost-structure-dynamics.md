@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cryogen-free-cryostat-cost-structure-dynamics-rah1f/" target="_blank">Latin America Cryogen Free Cryostat Cost Structure Dynamics</a></p>

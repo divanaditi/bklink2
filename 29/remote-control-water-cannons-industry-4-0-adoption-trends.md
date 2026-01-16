@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-control-water-cannons-industry-40-adoption-pbvpf/" target="_blank">Remote Control Water Cannons Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vestibular-testing-system-market-gxp3f/" target="_blank">Brazil Vestibular Testing System Market Momentum Summary</a></p>

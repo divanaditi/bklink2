@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-segment-market-innovation-assessment-smartinsight-labs-nz8ze/" target="_blank">Aerospace Segment Market Innovation Assessment</a></p>

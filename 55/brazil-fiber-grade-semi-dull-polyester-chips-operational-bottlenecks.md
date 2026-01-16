@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fiber-grade-semi-dull-polyester-chips-operational-hc92f/" target="_blank">Brazil Fiber Grade Semi-dull Polyester Chips Operational Bottlenecks</a></p>

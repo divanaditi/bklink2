@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gallium-oxide-power-electronics-industry-40-adoption-swiwe/" target="_blank">Gallium Oxide Power Electronics Industry 4.0 Adoption Insights</a></p>

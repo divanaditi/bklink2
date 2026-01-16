@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-glucometers-industry-40-adoption-insights-p9aif/" target="_blank">Veterinary Glucometers Industry 4.0 Adoption Insights</a></p>

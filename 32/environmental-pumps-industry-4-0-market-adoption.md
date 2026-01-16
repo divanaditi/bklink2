@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-pumps-industry-40-market-adoption-targeted-trends-emwef/" target="_blank">Environmental Pumps Industry 4.0 Market Adoption</a></p>

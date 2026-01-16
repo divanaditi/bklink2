@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-purifier-bottle-industry-40-adoption-virdf/" target="_blank">Water Purifier Bottle Industry 4.0 Adoption Benchmark</a></p>

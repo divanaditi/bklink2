@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hydro-chlorofluorocarbonhcfc-market-climate-9ruge/" target="_blank">France Hydro Chlorofluorocarbon(hcfc) Market Climate Impact Dynamics</a></p>

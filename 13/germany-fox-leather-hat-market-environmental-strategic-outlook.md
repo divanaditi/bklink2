@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fox-leather-hat-market-environmental-strategic-ascoe/" target="_blank">Germany Fox Leather Hat Market Environmental Strategic Outlook</a></p>

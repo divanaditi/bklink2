@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/edible-vinegar-market-innovation-technology-adoption-cim2f/" target="_blank">Edible Vinegar Market Innovation Technology Adoption</a></p>

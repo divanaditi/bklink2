@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horticulture-green-maintenance-industry-ukqje/" target="_blank">Horticulture Green Maintenance Industry 4.0 Adoption Benchmark</a></p>

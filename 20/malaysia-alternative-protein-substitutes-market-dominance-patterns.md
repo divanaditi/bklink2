@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-alternative-protein-substitutes-market-ac0zf/" target="_blank">Malaysia Alternative Protein Substitutes Market Dominance Patterns</a></p>

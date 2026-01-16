@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1s2r-1-phenyl-2-1-pyrrolidinylpropan-1-ol-cas-123620-80-4-fwsvf/" target="_blank">(1s,2r)-1-phenyl-2-(1-pyrrolidinyl)propan-1-ol Cas 123620-80-4 Industry 4.0 Adoption Status</a></p>

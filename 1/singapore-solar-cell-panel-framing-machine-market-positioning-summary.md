@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solar-cell-panel-framing-machine-market-kajcf/" target="_blank">Singapore Solar Cell Panel Framing Machine Market Positioning Summary</a></p>

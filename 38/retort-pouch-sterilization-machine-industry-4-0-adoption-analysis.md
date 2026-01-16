@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retort-pouch-sterilization-machine-industry-0tgcf/" target="_blank">Retort Pouch Sterilization Machine Industry 4.0 Adoption Analysis</a></p>

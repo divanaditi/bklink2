@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-propiolate-cas-623-47-2-industry-40-adoption-eg3xf/" target="_blank">Ethyl Propiolate Cas 623-47-2 Industry 4.0 Adoption Snapshot</a></p>

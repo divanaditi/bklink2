@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-home-smart-kitchen-robot-market-wivxe/" target="_blank">France Home Smart Kitchen Robot Market Environmental Cost Pressures</a></p>

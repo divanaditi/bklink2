@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-medical-heat-pumps-market-business-models-5vvkf/" target="_blank">Singapore Medical Heat Pumps Market Business Models</a></p>

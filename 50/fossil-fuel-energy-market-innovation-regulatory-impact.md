@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fossil-fuel-energy-market-innovation-regulatory-impact-gacie/" target="_blank">Fossil Fuel Energy Market Innovation Regulatory Impact</a></p>

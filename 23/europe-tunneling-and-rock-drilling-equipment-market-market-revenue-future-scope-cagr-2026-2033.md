@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tunneling-rock-drilling-equipment-sbkif/" target="_blank">Europe Tunneling And Rock Drilling Equipment Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

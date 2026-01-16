@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rhenium-scrap-market-competitive-intensity-evaluation-mlb8e/" target="_blank">Singapore Rhenium Scrap Market Competitive Intensity Evaluation</a></p>

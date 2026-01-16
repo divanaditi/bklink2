@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-memory-seat-market-competitive-t2nwf/" target="_blank">South Korea Automotive Memory Seat Market Competitive Ecosystem Mapping</a></p>

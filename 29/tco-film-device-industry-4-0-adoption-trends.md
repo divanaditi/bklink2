@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tco-film-device-industry-40-adoption-trends-2dmof/" target="_blank">Tco Film Device Industry 4.0 Adoption Trends</a></p>

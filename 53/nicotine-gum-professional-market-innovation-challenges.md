@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nicotine-gum-professional-market-innovation-w94df/" target="_blank">Nicotine Gum Professional Market Innovation Challenges</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/allergen-extract-industry-40-adoption-insights-1qvwf/" target="_blank">Allergen Extract Industry 4.0 Adoption Insights</a></p>

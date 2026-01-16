@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-surfboards-market-innovation-technology-uzxif/" target="_blank">Electric Surfboards Market Innovation Technology Roadmap</a></p>

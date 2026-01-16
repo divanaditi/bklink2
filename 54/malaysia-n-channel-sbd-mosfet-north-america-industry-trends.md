@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-n-channel-sbd-mosfet-north-america-fjbxc/" target="_blank">Malaysia N-channel, Sbd Mosfet North America Industry Trends</a></p>

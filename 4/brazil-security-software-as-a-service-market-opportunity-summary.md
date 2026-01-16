@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-security-software-service-market-opportunity-summary-z8jlf/" target="_blank">Brazil Security Software as a Service Market Opportunity Summary</a></p>

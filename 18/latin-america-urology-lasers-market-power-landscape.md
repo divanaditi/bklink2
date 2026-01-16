@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-urology-lasers-market-power-landscape-hsxke/" target="_blank">Latin America Urology Lasers Market Power Landscape</a></p>

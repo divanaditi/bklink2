@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reconstruction-mesh-industry-40-adoption-outlook-optiiqc-dynamics-t3rsf/" target="_blank">Reconstruction Mesh Industry 4.0 Adoption Outlook</a></p>

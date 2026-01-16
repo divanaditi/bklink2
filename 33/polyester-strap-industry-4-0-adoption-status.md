@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-strap-industry-40-adoption-sd2mf/" target="_blank">Polyester Strap Industry 4.0 Adoption Status</a></p>

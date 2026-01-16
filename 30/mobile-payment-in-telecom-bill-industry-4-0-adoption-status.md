@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-payment-telecom-bill-industry-40-adoption-status-y1u6f/" target="_blank">Mobile Payment In Telecom Bill Industry 4.0 Adoption Status</a></p>

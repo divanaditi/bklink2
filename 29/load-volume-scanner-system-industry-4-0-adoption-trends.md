@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/load-volume-scanner-system-industry-40-adoption-ijwdf/" target="_blank">Load Volume Scanner System Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pentaerythritol-cas-115-77-5-industry-40-adoption-status-stratalens-9kpcf/" target="_blank">Pentaerythritol Cas 115-77-5 Industry 4.0 Adoption Status</a></p>

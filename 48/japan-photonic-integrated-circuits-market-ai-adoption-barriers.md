@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-photonic-integrated-circuits-market-fqgtf/" target="_blank">Japan Photonic Integrated Circuits Market AI Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluorescent-label-tape-industry-40-adoption-analysis-lexext-network-yw8xe/" target="_blank">Fluorescent Label Tape Industry 4.0 Adoption Analysis</a></p>

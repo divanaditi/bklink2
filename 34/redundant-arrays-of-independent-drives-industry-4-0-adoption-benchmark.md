@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/redundant-arrays-independent-drives-bqmuf/" target="_blank">Redundant Arrays Of Independent Drives Industry 4.0 Adoption Benchmark</a></p>

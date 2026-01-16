@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-carrier-looms-market-intelligence-bright-sky-market-t2e8f/" target="_blank">Canada Carrier Looms Market Intelligence</a></p>

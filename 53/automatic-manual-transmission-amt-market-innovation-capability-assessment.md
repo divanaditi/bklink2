@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-manual-transmission-amt-market-innovation-56n4f/" target="_blank">Automatic Manual Transmission Amt Market Innovation Capability Assessment</a></p>

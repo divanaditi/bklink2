@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-medical-drones-market-segments-demand-kzfuf/" target="_blank">Europe Medical Drones Market Market Segments, Demand & CAGR 2026-2033</a></p>

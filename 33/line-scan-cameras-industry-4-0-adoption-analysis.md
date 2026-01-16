@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/line-scan-cameras-industry-40-adoption-analysis-tphrf/" target="_blank">Line Scan Cameras Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colorectal-cancer-industry-40-adoption-benchmark-thl8e/" target="_blank">Colorectal Cancer Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-cooling-fans-industry-40-market-adoption-2gcze/" target="_blank">Industrial Cooling Fans Industry 4.0 Market Adoption</a></p>

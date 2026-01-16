@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoaging-test-industry-40-adoption-insights-quanterf-dynamics-eliff/" target="_blank">Photoaging Test Industry 4.0 Adoption Insights</a></p>

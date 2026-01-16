@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-3nm-process-chip-foundry-margin-pressure-assessment-5rscc/" target="_blank">Malaysia 3nm Process Chip Foundry Margin Pressure Assessment</a></p>

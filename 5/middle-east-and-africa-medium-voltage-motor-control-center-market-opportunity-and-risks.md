@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-medium-voltage-motor-control-center-4fdbf/" target="_blank">Middle East and Africa Medium Voltage Motor Control Center Market Opportunity and Risks</a></p>

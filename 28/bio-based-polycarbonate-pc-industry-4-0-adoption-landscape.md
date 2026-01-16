@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-polycarbonate-pc-industry-40-adoption-bbtkf/" target="_blank">Bio-based Polycarbonate (pc) Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-helicopter-avionics-market-competitive-53bkf/" target="_blank">Singapore Helicopter Avionics Market Competitive Configuration</a></p>

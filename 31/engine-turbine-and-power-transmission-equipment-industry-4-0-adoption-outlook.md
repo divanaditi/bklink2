@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engine-turbine-power-transmission-equipment-industry-dogue/" target="_blank">Engine Turbine And Power Transmission Equipment Industry 4.0 Adoption Outlook</a></p>

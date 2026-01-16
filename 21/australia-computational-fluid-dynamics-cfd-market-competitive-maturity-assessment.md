@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-computational-fluid-dynamics-cfd-market-dpyhe/" target="_blank">Australia Computational Fluid Dynamics (CFD) Market Competitive Maturity Assessment</a></p>

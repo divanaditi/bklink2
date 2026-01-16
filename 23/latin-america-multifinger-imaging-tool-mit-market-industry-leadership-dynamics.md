@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-multifinger-imaging-toolmit-market-industry-jlywf/" target="_blank">Latin America Multifinger Imaging Tool(MIT) Market Industry Leadership Dynamics</a></p>

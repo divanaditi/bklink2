@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-magnesium-die-casting-industry-40-adoption-xjc4f/" target="_blank">Aluminum And Magnesium Die Casting Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sand-aggregate-market-technology-innovation-landscape-z3aqf/" target="_blank">Sand Aggregate Market Technology Innovation Landscape</a></p>

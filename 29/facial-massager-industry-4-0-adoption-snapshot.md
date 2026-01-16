@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-massager-industry-40-adoption-snapshot-smartpath-edtech-cg3yf/" target="_blank">Facial Massager Industry 4.0 Adoption Snapshot</a></p>

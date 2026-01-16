@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-electrostatic-sensor-market-ai-transformation-ynsye/" target="_blank">South Korea Electrostatic Sensor Market AI Transformation Outlook</a></p>

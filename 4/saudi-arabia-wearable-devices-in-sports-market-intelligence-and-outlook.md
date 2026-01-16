@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-wearable-devices-sports-market-intelligence-ksmpf/" target="_blank">Saudi Arabia Wearable Devices in Sports Market Intelligence and Outlook</a></p>

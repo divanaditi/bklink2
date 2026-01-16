@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-last-mile-delivery-market-size-2026-brands-supply-sivxe/" target="_blank">Singapore Last Mile Delivery Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

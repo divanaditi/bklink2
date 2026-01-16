@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ints3-antibody-industry-40-adoption-trends-lexusi-group-u96yf/" target="_blank">Ints3 Antibody Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inert-gas-generating-systems-industry-40-adoption-trends-dt66e/" target="_blank">Inert-gas Generating Systems Industry 4.0 Adoption Trends</a></p>

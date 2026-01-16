@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-surgical-video-imaging-technology-market-ai-d6zlf/" target="_blank">Singapore Surgical Video and Imaging Technology Market AI Scalability Analysis</a></p>

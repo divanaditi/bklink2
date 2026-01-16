@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-chlorothiophenol-industry-40-market-adoption-quantixr-group-93sqf/" target="_blank">4-chlorothiophenol Industry 4.0 Market Adoption</a></p>

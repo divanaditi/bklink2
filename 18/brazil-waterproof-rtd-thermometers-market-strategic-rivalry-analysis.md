@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-waterproof-rtd-thermometers-market-strategic-rivalry-pw5ue/" target="_blank">Brazil Waterproof RTD Thermometers Market Strategic Rivalry Analysis</a></p>

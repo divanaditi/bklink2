@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amenity-kits-professional-industry-40-adoption-kkrkf/" target="_blank">Amenity Kits Professional Industry 4.0 Adoption</a></p>

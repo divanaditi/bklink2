@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-artificial-intelligence-security-market-executive-xlxof/" target="_blank">Brazil Artificial Intelligence in Security Market Executive Market Direction</a></p>

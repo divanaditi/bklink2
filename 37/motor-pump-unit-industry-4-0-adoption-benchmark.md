@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-pump-unit-industry-40-adoption-benchmark-marketinsights360-xkqjf/" target="_blank">Motor Pump Unit Industry 4.0 Adoption Benchmark</a></p>

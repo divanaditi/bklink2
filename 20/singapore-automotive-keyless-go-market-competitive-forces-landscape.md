@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-keyless-go-market-competitive-forces-ynejf/" target="_blank">Singapore Automotive Keyless Go Market Competitive Forces Landscape</a></p>

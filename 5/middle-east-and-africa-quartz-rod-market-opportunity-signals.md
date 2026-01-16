@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-quartz-rod-market-opportunity-signals-1k44f/" target="_blank">Middle East and Africa Quartz Rod Market Opportunity Signals</a></p>

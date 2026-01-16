@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-wiper-component-aftermarket-uwiae/" target="_blank">Singapore Automotive Wiper Component Aftermarket Service Market Automation Digitalization Impact</a></p>

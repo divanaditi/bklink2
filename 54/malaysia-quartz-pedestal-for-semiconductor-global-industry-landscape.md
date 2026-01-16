@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-quartz-pedestal-semiconductor-global-industry-uvygc/" target="_blank">Malaysia Quartz Pedestal For Semiconductor Global Industry Landscape</a></p>

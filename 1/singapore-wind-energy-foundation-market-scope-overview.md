@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-energy-foundation-market-scope-i1buf/" target="_blank">Singapore Wind Energy Foundation Market Scope Overview</a></p>

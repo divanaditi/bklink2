@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acid-catcher-industry-40-adoption-quantum-growth-strategies-gfjhf/" target="_blank">Acid Catcher Industry 4.0 Adoption</a></p>

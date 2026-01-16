@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/speciality-starch-industry-40-adoption-status-datascape-reasearch-1phme/" target="_blank">Speciality Starch Industry 4.0 Adoption Status</a></p>

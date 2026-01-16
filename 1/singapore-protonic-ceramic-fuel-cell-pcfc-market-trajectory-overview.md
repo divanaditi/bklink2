@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-protonic-ceramic-fuel-cell-pcfc-btsbf/" target="_blank">Singapore Protonic Ceramic Fuel Cell (PCFC) Market Trajectory Overview</a></p>

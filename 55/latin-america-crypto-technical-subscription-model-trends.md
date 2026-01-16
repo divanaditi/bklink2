@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-crypto-technical-subscription-model-esc1f/" target="_blank">Latin America Crypto Technical Subscription Model Trends</a></p>

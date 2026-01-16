@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-antibody-test-kits-industry-40-adoption-nit4e/" target="_blank">Covid-19 Antibody Test Kits Industry 4.0 Adoption</a></p>

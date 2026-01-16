@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wifi-thermostats-market-competitive-positioning-vg6sf/" target="_blank">South Korea WiFi Thermostats Market Competitive Positioning Review</a></p>

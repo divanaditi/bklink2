@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/menstrual-heat-patches-industry-40-adoption-outlook-miwjc/" target="_blank">Menstrual Heat Patches Industry 4.0 Adoption Outlook</a></p>

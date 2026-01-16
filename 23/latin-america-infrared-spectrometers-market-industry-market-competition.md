@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-infrared-spectrometers-market-industry-vuxhf/" target="_blank">Latin America Infrared Spectrometers Market Industry Market Competition</a></p>

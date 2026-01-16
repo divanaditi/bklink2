@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-embedded-system-market-vudtf/" target="_blank">Australia Automotive Embedded System Market Structure Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleep-diagnostics-therapy-devices-industry-40-adoption-xpxxf/" target="_blank">Sleep Diagnostics And Therapy Devices Industry 4.0 Adoption Benchmark</a></p>

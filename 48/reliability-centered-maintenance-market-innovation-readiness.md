@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reliability-centered-maintenance-market-innovation-wqv7f/" target="_blank">Reliability-centered Maintenance Market Innovation Readiness</a></p>

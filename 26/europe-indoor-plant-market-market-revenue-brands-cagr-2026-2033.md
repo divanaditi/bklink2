@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-indoor-plant-market-revenue-brands-cagr-2026-2033-eqoxe/" target="_blank">Europe Indoor Plant Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anthraquinone-derivative-market-innovation-technology-lahce/" target="_blank">Anthraquinone Derivative Market Innovation Technology Adoption</a></p>

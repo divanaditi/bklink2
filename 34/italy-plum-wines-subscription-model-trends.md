@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-plum-wines-subscription-model-trends-consumer-trendline-ruwbe/" target="_blank">Italy Plum Wines Subscription Model Trends</a></p>

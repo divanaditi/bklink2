@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dive-watch-industry-40-adoption-insights-lexexv-viroora-systems-zs9oe/" target="_blank">Dive Watch Industry 4.0 Adoption Insights</a></p>

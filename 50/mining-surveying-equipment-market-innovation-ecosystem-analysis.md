@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-surveying-equipment-market-innovation-9zlge/" target="_blank">Mining Surveying Equipment Market Innovation Ecosystem Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multipole-connector-industry-40-adoption-cvwmf/" target="_blank">Multipole Connector Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-optical-gunfire-locator-homeland-4mhdf/" target="_blank">Latin America Optical Gunfire Locator for Homeland Market Competitive Intensity Evaluation</a></p>

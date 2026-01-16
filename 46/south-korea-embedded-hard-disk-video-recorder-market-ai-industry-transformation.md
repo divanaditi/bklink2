@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-embedded-hard-disk-video-recorder-market-ai-wu9ff/" target="_blank">South Korea Embedded Hard Disk Video Recorder Market AI Industry Transformation</a></p>

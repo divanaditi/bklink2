@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/health-safety-service-industry-40-adoption-kxsme/" target="_blank">Health & Safety Service Industry 4.0 Adoption Insights</a></p>

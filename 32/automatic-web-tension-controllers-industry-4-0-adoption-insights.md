@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-web-tension-controllers-industry-zl9nf/" target="_blank">Automatic Web Tension Controllers Industry 4.0 Adoption Insights</a></p>

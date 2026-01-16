@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-pumped-type-gas-detector-market-esg-impact-qbjof/" target="_blank">North America Pumped Type Gas Detector Market ESG Impact Dynamics</a></p>

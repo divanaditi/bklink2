@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-elektromotive-market-industry-competitive-landscape-odd0f/" target="_blank">Singapore Elektromotive Market Industry Competitive Landscape</a></p>

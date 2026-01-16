@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ventilation-system-industry-40-adoption-benchmark-insightcam-pro-sj0pe/" target="_blank">Ventilation System Industry 4.0 Adoption Benchmark</a></p>

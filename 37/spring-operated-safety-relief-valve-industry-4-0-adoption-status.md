@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spring-operated-safety-relief-valve-industry-40-adoption-o0smf/" target="_blank">Spring Operated Safety Relief Valve Industry 4.0 Adoption Status</a></p>

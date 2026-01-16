@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-portable-id-card-reader-market-environmental-vzirf/" target="_blank">North America Portable Id Card Reader Market Environmental Impact Evolution</a></p>

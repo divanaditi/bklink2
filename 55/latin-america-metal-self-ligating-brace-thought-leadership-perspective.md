@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metal-self-ligating-brace-thought-leadership-otaof/" target="_blank">Latin America Metal Self-ligating Brace Thought Leadership Perspective</a></p>

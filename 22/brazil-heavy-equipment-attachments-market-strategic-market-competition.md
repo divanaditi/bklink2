@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-heavy-equipment-attachments-market-jyujf/" target="_blank">Brazil Heavy Equipment Attachments Market Strategic Market Competition</a></p>

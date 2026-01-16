@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vagus-nerve-stimulation-implantable-device-industry-7tybf/" target="_blank">Vagus Nerve Stimulation Implantable Device Industry 4.0 Adoption Status</a></p>

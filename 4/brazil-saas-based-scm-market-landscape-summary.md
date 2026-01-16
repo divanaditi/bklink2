@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-saas-based-scm-market-landscape-summary-xgstf/" target="_blank">Brazil SaaS Based SCM Market Landscape Summary</a></p>

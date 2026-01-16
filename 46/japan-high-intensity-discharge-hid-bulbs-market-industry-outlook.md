@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-high-intensity-discharge-hid-bulbs-market-eynqf/" target="_blank">Japan High Intensity Discharge (hid) Bulbs Market Industry Outlook</a></p>

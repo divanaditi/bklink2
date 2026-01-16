@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-advanced-driving-assistant-systemadas-mm4wf/" target="_blank">South Korea Advanced Driving Assistant System(ADAS) Market Competitive Positioning</a></p>

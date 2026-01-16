@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-laser-etching-machines-industry-40-adoption-bradf/" target="_blank">Automated Laser Etching Machines Industry 4.0 Adoption Benchmark</a></p>

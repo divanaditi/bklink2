@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-fat-reduction-industry-40-adoption-uod7f/" target="_blank">Non-invasive Fat Reduction Industry 4.0 Adoption Insights</a></p>

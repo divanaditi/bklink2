@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dc-axial-cooling-fans-industry-40-adoption-irmoe/" target="_blank">Dc Axial Cooling Fans Industry 4.0 Adoption Status</a></p>

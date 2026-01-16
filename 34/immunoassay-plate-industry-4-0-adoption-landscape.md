@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/immunoassay-plate-industry-40-adoption-landscape-sectorlenshub-61b6e/" target="_blank">Immunoassay Plate Industry 4.0 Adoption Landscape</a></p>

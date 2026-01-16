@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-concrete-mixer-market-esg-performance-trends-pdfke/" target="_blank">Europe Concrete Mixer Market ESG Performance Trends</a></p>

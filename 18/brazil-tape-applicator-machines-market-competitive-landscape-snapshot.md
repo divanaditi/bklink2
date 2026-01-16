@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tape-applicator-machines-market-competitive-3zete/" target="_blank">Brazil Tape Applicator Machines Market Competitive Landscape Snapshot</a></p>

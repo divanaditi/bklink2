@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interactive-video-wall-industry-40-adoption-umjxf/" target="_blank">Interactive Video Wall Industry 4.0 Adoption Outlook</a></p>

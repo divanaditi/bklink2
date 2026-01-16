@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-casual-dining-restaurant-chains-yvqqf/" target="_blank">Canada Casual Dining Restaurant Chains Market Country Analysis</a></p>

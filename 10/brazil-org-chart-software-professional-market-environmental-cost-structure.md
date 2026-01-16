@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-org-chart-software-professional-market-environmental-cvccf/" target="_blank">Brazil Org Chart Software Professional Market Environmental Cost Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noninvasive-medical-sensor-industry-40-ngajf/" target="_blank">Noninvasive Medical Sensor Industry 4.0 Adoption Benchmark</a></p>

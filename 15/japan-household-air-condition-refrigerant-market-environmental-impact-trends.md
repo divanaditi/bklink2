@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-household-air-condition-refrigerant-market-nfjkf/" target="_blank">Japan Household Air Condition Refrigerant Market Environmental Impact Trends</a></p>

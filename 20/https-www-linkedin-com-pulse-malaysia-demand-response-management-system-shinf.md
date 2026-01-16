@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-demand-response-management-system-shinf/" target="_blank">https://www.linkedin.com/pulse/malaysia-demand-response-management-system-shinf/</a></p>

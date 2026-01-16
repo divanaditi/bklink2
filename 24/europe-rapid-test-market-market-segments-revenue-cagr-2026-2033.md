@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-rapid-test-market-segments-revenue-cagr-4uovf/" target="_blank">Europe Rapid Test Market Market Segments, Revenue & CAGR 2026-2033</a></p>

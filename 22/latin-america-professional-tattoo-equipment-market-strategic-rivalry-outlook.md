@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-professional-tattoo-equipment-market-vxv3f/" target="_blank">Latin America Professional Tattoo Equipment Market Strategic Rivalry Outlook</a></p>

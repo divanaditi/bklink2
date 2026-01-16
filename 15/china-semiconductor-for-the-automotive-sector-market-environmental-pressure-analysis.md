@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-semiconductor-automotive-sector-market-cczmf/" target="_blank">China Semiconductor For The Automotive Sector Market Environmental Pressure Analysis</a></p>

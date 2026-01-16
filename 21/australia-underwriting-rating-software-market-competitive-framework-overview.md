@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-underwriting-rating-software-market-competitive-inete/" target="_blank">Australia Underwriting & Rating Software Market Competitive Framework Overview</a></p>

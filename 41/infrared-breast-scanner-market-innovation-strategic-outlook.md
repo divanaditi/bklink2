@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-breast-scanner-market-innovation-strategic-kidwf/" target="_blank">Infrared Breast Scanner Market Innovation Strategic Outlook</a></p>

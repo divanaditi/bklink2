@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hips-resin-market-environmental-qc6ce/" target="_blank">France Hips Resin Market Environmental Cost Dynamics</a></p>

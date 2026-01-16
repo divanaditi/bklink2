@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-silicon-material-industry-40-adoption-xzwrf/" target="_blank">Photovoltaic Silicon Material Industry 4.0 Adoption</a></p>

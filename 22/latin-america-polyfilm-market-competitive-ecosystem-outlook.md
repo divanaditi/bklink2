@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polyfilm-market-competitive-ecosystem-huwxf/" target="_blank">Latin America Polyfilm Market Competitive Ecosystem Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-antanna-industry-40-market-kco7c/" target="_blank">Commercial Vehicle Antanna Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-medical-staff-scheduling-software-market-ai-automation-oezse/" target="_blank">Singapore Medical Staff Scheduling Software Market AI & Automation Industry Outlook</a></p>

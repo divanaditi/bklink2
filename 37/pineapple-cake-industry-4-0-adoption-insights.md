@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pineapple-cake-industry-40-adoption-insights-evotrendmarketmatrics-9ctwf/" target="_blank">Pineapple Cake Industry 4.0 Adoption Insights</a></p>

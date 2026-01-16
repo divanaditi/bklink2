@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desiccant-wheels-industry-40-adoption-insights-deepsignal-insights-l3k8f/" target="_blank">Desiccant Wheels Industry 4.0 Adoption Insights</a></p>

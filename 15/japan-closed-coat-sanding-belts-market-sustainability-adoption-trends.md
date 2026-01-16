@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-closed-coat-sanding-belts-market-sustainability-majjf/" target="_blank">Japan Closed Coat Sanding Belts Market Sustainability Adoption Trends</a></p>

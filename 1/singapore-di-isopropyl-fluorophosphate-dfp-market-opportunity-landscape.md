@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-di-isopropyl-fluorophosphate-dfp-04uzf/" target="_blank">Singapore Di-Isopropyl Fluorophosphate (Dfp) Market Opportunity Landscape</a></p>

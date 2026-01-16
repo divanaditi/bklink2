@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-x-ray-apparatus-market-innovation-evolution-qpyqe/" target="_blank">Portable X-ray Apparatus Market Innovation Evolution</a></p>

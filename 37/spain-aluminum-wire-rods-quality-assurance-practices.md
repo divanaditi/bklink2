@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-aluminum-wire-rods-quality-assurance-practices-m09uf/" target="_blank">Spain Aluminum Wire Rods Quality Assurance Practices</a></p>

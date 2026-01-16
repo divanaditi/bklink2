@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-service-invoice-printing-terminals-industry-40-m91zf/" target="_blank">Self-service Invoice Printing Terminals Industry 4.0 Adoption Outlook</a></p>

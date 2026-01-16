@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-solar-thermal-spray-coatings-0duhf/" target="_blank">Middle East and Africa Solar Thermal Spray Coatings Market Trends</a></p>

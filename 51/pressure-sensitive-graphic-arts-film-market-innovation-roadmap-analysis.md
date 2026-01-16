@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pressure-sensitive-graphic-arts-film-market-innovation-w9ocf/" target="_blank">Pressure-sensitive Graphic Arts Film Market Innovation Roadmap Analysis</a></p>

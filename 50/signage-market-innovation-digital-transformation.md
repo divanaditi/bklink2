@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/signage-market-innovation-digital-transformation-xitwe/" target="_blank">Signage Market Innovation Digital Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mrp-softwarexa0-market-innovation-acceleration-data-insightx-360-6synf/" target="_blank">Mrp Softwarexa0 Market Innovation Acceleration</a></p>

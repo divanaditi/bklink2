@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concrete-sealing-mateials-industry-40-adoption-outlook-may7e/" target="_blank">Concrete Sealing Mateials Industry 4.0 Adoption Outlook</a></p>

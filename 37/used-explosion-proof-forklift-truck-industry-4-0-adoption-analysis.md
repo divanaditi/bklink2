@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/used-explosion-proof-forklift-truck-industry-40-adoption-quizf/" target="_blank">Used Explosion-proof Forklift Truck Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-thermostats-industry-40-market-adoption-ndbwf/" target="_blank">Digital Thermostats Industry 4.0 Market Adoption</a></p>

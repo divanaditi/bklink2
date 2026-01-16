@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-optical-coating-systems-market-ftc1f/" target="_blank">Middle East and Africa Optical Coating Systems Market Intelligence Summary</a></p>

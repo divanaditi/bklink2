@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rail-transit-pantograph-carbon-skateboard-industry-qhqwf/" target="_blank">Rail Transit Pantograph Carbon Skateboard Industry 4.0 Adoption Landscape</a></p>

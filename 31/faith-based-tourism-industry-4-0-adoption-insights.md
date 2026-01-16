@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/faith-based-tourism-industry-40-adoption-insights-lexexg-group-behhf/" target="_blank">Faith Based Tourism Industry 4.0 Adoption Insights</a></p>

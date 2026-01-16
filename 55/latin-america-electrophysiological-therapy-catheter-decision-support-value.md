@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electrophysiological-therapy-catheter-qdagf/" target="_blank">Latin America Electrophysiological Therapy Catheter Decision Support Value</a></p>

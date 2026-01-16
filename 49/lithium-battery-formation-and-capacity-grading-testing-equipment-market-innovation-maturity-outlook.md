@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-battery-formation-capacity-grading-testing-60tff/" target="_blank">Lithium Battery Formation And Capacity-grading Testing Equipment Market Innovation Maturity Outlook</a></p>

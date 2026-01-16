@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/egg-candler-industry-40-adoption-benchmark-lexert-stratent-systems-ukrde/" target="_blank">Egg Candler Industry 4.0 Adoption Benchmark</a></p>

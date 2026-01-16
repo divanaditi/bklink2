@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eucalyptus-essential-oils-industry-40-adoption-9hdxc/" target="_blank">Eucalyptus Essential Oils Industry 4.0 Adoption Outlook</a></p>

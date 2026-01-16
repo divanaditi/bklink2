@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-welding-horns-industry-40-adoption-landscape-ymdcf/" target="_blank">Ultrasonic Welding Horns Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-nanosatellite-microsatellite-market-bdene/" target="_blank">Europe Nanosatellite And Microsatellite Market Market Segments, Revenue & CAGR 2026-2033</a></p>

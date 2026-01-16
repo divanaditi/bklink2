@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-baby-hair-brush-industry-40-adoption-trends-pil6f/" target="_blank">Natural Baby Hair Brush Industry 4.0 Adoption Trends</a></p>

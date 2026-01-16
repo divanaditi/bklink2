@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-glucose-meters-bgm-devices-industry-40-adoption-analysis-faraf/" target="_blank">Blood Glucose Meters Bgm Devices Industry 4.0 Adoption Analysis</a></p>

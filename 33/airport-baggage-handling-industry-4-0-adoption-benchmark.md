@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airport-baggage-handling-industry-40-adoption-y21ef/" target="_blank">Airport Baggage Handling Industry 4.0 Adoption Benchmark</a></p>

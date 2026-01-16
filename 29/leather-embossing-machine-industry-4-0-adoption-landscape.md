@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leather-embossing-machine-industry-40-adoption-jmnvf/" target="_blank">Leather Embossing Machine Industry 4.0 Adoption Landscape</a></p>

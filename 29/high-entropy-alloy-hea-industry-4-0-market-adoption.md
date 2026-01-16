@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-entropy-alloy-hea-industry-40-market-adoption-efg1f/" target="_blank">High-entropy Alloy (hea) Industry 4.0 Market Adoption</a></p>

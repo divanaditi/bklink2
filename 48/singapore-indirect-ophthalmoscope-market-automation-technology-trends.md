@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indirect-ophthalmoscope-market-automation-p0vhf/" target="_blank">Singapore Indirect Ophthalmoscope Market Automation Technology Trends</a></p>

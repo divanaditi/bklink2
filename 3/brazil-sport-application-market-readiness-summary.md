@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sport-application-market-readiness-summary-lexiqh-network-eqljf/" target="_blank">Brazil Sport Application Market Readiness Summary</a></p>

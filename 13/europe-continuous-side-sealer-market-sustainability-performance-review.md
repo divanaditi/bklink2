@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-continuous-side-sealer-market-sustainability-performance-2avje/" target="_blank">Europe Continuous Side-sealer Market Sustainability Performance Review</a></p>

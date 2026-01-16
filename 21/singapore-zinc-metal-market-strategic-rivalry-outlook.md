@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-zinc-metal-market-strategic-rivalry-outlook-rjjle/" target="_blank">Singapore Zinc Metal Market Strategic Rivalry Outlook</a></p>

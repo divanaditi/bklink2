@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-industrial-aluminum-composite-panels-advanced-3udwf/" target="_blank">Italy Industrial Aluminum Composite Panels Advanced Analytics Adoption</a></p>

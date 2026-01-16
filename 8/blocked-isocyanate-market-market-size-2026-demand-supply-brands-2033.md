@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blocked-isocyanate-market-size-2026-gku4f/" target="_blank">Blocked Isocyanate Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

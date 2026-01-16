@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inertial-navigation-systems-industry-40-adoption-98ukf/" target="_blank">Inertial Navigation Systems Industry 4.0 Adoption Outlook</a></p>

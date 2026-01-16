@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-chronic-idiopathic-constipation-market-segments-vo21e/" target="_blank">Europe Chronic Idiopathic Constipation Market Market Segments, Demand & CAGR 2026-2033</a></p>

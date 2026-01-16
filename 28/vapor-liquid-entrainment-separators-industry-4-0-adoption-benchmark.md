@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vapor-liquid-entrainment-separators-industry-40-adoption-mxjpf/" target="_blank">Vapor-liquid Entrainment Separators Industry 4.0 Adoption Benchmark</a></p>

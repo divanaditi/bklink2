@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-drafting-film-market-readiness-summary-h4c4f/" target="_blank">Australia Drafting Film Market Readiness Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internal-combustion-pneumatic-tire-forklifts-industry-vqioe/" target="_blank">Internal Combustion Pneumatic Tire Forklifts Industry 4.0 Adoption Insights</a></p>

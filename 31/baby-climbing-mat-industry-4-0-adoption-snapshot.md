@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-climbing-mat-industry-40-adoption-snapshot-g2bpe/" target="_blank">Baby Climbing Mat Industry 4.0 Adoption Snapshot</a></p>

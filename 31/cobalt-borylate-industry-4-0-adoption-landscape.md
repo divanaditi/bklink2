@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cobalt-borylate-industry-40-adoption-landscape-hosge/" target="_blank">Cobalt Borylate Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-temperature-calibration-equipment-tjeqf/" target="_blank">Singapore Temperature Calibration Equipment Market Outlook Summary</a></p>

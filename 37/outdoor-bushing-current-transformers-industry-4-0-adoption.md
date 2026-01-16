@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-bushing-current-transformers-industry-tensf/" target="_blank">Outdoor Bushing Current Transformers Industry 4.0 Adoption</a></p>

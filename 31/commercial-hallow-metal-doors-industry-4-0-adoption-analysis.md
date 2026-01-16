@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-hallow-metal-doors-industry-40-adoption-l3qvf/" target="_blank">Commercial Hallow Metal Doors Industry 4.0 Adoption Analysis</a></p>

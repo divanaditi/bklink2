@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contactless-regulated-power-supply-market-innovation-tou9f/" target="_blank">Contactless Regulated Power Supply Market Innovation Operational Impact</a></p>

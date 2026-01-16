@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crude-sulfate-turpentine-industry-40-adoption-outlook-mosuf/" target="_blank">Crude Sulfate Turpentine Industry 4.0 Adoption Outlook</a></p>

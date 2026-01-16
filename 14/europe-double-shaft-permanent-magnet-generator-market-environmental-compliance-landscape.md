@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-double-shaft-permanent-magnet-generator-23r2e/" target="_blank">Europe Double Shaft Permanent Magnet Generator Market Environmental Compliance Landscape</a></p>

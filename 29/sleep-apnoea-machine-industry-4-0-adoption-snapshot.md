@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleep-apnoea-machine-industry-40-adoption-snapshot-ybebf/" target="_blank">Sleep Apnoea Machine Industry 4.0 Adoption Snapshot</a></p>

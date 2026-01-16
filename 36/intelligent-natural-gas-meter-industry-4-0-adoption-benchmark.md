@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-natural-gas-meter-industry-40-adoption-wpncf/" target="_blank">Intelligent Natural Gas Meter Industry 4.0 Adoption Benchmark</a></p>

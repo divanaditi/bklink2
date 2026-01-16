@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distillery-inspection-service-industry-40-adoption-42juf/" target="_blank">Distillery Inspection Service Industry 4.0 Adoption Insights</a></p>

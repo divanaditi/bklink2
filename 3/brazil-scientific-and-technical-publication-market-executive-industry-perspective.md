@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-scientific-technical-publication-market-h52nf/" target="_blank">Brazil Scientific and Technical Publication Market Executive Industry Perspective</a></p>

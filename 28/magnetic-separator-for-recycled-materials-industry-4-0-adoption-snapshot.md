@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-separator-recycled-materials-industry-gogrf/" target="_blank">Magnetic Separator For Recycled Materials Industry 4.0 Adoption Snapshot</a></p>

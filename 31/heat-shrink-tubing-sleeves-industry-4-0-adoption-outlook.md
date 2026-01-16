@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-shrink-tubing-sleeves-industry-40-adoption-bajse/" target="_blank">Heat Shrink Tubing & Sleeves Industry 4.0 Adoption Outlook</a></p>

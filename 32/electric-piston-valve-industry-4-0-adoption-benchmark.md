@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-piston-valve-industry-40-adoption-benchmark-strategictrack-dxbhf/" target="_blank">Electric Piston Valve Industry 4.0 Adoption Benchmark</a></p>

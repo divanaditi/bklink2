@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-countertop-microwaves-rfqnf/" target="_blank">United Arab Emirates (UAE) Covid-19 Countertop Microwaves Market Green Supply Chain Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-bundle-optic-cable-professional-industry-4tpvf/" target="_blank">Fiber Bundle Fiber Optic Cable Professional Industry 4.0 Adoption Landscape</a></p>

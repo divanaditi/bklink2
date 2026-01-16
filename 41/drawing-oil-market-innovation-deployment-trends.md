@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drawing-oil-market-innovation-deployment-trends-tiixf/" target="_blank">Drawing Oil Market Innovation Deployment Trends</a></p>

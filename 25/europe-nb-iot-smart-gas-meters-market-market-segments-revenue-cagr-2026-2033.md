@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-nb-iot-smart-gas-meters-market-segments-revenue-9lenf/" target="_blank">Europe NB-IoT Smart Gas Meters Market Market Segments, Revenue & CAGR 2026-2033</a></p>

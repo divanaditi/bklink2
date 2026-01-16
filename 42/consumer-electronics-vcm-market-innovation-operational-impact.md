@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-electronics-vcm-market-innovation-operational-impact-gbvrf/" target="_blank">Consumer Electronics Vcm Market Innovation Operational Impact</a></p>

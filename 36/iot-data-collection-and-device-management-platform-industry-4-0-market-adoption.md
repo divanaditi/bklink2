@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-data-collection-device-management-cyfaf/" target="_blank">Iot Data Collection And Device Management Platform Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-infrared-target-detection-tracking-system-market-ns51e/" target="_blank">France Infrared Target Detection And Tracking System Market Environmental Impact Drivers</a></p>

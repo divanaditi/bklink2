@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-antarctic-krills-euphausia-superba-market-segments-1gtif/" target="_blank">Europe Antarctic Krills (Euphausia superba) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

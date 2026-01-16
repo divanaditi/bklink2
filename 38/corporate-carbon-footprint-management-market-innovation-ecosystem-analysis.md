@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corporate-carbon-footprint-management-market-innovation-qixuf/" target="_blank">Corporate Carbon Footprint Management Market Innovation Ecosystem Analysis</a></p>

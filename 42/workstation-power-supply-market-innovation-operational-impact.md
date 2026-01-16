@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/workstation-power-supply-market-innovation-operational-mvmtf/" target="_blank">Workstation Power Supply Market Innovation Operational Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-liquified-natural-gas-market-strategic-insights-xpbwf/" target="_blank">Europe Liquified Natural Gas Market Strategic Insights</a></p>

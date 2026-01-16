@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/restaurant-inventory-management-purchasing-software-professional-53mve/" target="_blank">Restaurant Inventory Management & Purchasing Software Professional Market Technology Advancement Outlook</a></p>

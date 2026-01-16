@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-improvement-software-industry-40-adoption-landscape-bm7cf/" target="_blank">Continuous Improvement Software Industry 4.0 Adoption Landscape</a></p>

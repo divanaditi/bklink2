@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-inflight-internet-system-market-structure-sxtef/" target="_blank">Australia Inflight Internet System Market Structure & Competition</a></p>

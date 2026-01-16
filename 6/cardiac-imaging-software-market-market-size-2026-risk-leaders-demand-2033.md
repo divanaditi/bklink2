@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiac-imaging-software-market-size-2026-risk-leaders-aqzff/" target="_blank">Cardiac Imaging Software Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

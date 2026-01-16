@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/viral-clearance-services-industry-40-ikbcf/" target="_blank">Viral Clearance Services Industry 4.0 Adoption Benchmark</a></p>

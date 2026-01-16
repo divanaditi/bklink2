@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gene-panel-market-revenue-brands-cagr-2026-2033-n648f/" target="_blank">Europe Gene Panel Market Market Revenue, Brands & CAGR 2026-2033</a></p>

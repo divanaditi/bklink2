@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/color-led-chips-industry-40-adoption-status-lexery-dynamics-kevue/" target="_blank">Color Led Chips Industry 4.0 Adoption Status</a></p>

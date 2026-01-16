@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-convection-ranges-industry-40-adoption-snapshot-hoqif/" target="_blank">Gas Convection Ranges Industry 4.0 Adoption Snapshot</a></p>

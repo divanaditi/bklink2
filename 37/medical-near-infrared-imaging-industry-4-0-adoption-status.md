@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-near-infrared-imaging-industry-40-adoption-rc0wc/" target="_blank">Medical Near Infrared Imaging Industry 4.0 Adoption Status</a></p>

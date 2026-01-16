@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pressure-altimeters-industry-40-adoption-benchmark-lexiqj-solutions-4jabe/" target="_blank">Pressure Altimeters Industry 4.0 Adoption Benchmark</a></p>

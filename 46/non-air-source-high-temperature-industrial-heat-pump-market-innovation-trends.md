@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-air-source-high-temperature-industrial-heat-pump-abgif/" target="_blank">Non-air Source High Temperature Industrial Heat Pump Market Innovation Trends</a></p>

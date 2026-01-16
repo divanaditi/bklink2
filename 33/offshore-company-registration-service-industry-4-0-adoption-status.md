@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/offshore-company-registration-service-industry-40-adoption-qijcf/" target="_blank">Offshore Company Registration Service Industry 4.0 Adoption Status</a></p>

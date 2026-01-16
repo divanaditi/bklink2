@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connected-aircraft-market-size-2026-demand-leaders-j0dqf/" target="_blank">Connected Aircraft Market Market Size 2026 | Demand, Leaders & Risk 2033</a></p>

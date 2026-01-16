@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veno-artrial-ecmo-system-industry-40-adoption-analysis-epivf/" target="_blank">Veno-artrial Ecmo System Industry 4.0 Adoption Analysis</a></p>

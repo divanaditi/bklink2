@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-power-drill-industry-40-market-adoption-oxwhf/" target="_blank">Handheld Power Drill Industry 4.0 Market Adoption</a></p>

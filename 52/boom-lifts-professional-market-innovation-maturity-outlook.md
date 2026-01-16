@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boom-lifts-professional-market-innovation-maturity-outlook-ypyae/" target="_blank">Boom Lifts Professional Market Innovation Maturity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-automated-parcel-locker-market-use-case-sbhff/" target="_blank">United States Automated Parcel Locker Market Use-Case Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-120-growth-wireless-module-market-jaeef/" target="_blank">Singapore 12.0% Growth In Wireless Module Market Circular Economy Trends</a></p>

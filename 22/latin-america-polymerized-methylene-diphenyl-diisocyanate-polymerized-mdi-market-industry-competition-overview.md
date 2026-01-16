@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polymerized-methylene-diphenyl-diisocyanatepolymerized-hhvbf/" target="_blank">Latin America Polymerized Methylene Diphenyl Diisocyanate(Polymerized MDI) Market Industry Competition Overview</a></p>

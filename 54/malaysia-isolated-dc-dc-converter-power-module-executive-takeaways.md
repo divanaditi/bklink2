@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-isolated-dc-dc-converter-power-module-executive-bpq6c/" target="_blank">Malaysia Isolated Dc-dc Converter Power Module Executive Takeaways</a></p>

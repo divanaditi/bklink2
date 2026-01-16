@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-bar-market-innovation-technology-adoption-ty05f/" target="_blank">Horizontal Bar Market Innovation Technology Adoption</a></p>

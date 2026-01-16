@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/windshield-wiper-blades-aftermarket-industry-vde0f/" target="_blank">Windshield Wiper Blades Aftermarket Industry 4.0 Adoption Analysis</a></p>

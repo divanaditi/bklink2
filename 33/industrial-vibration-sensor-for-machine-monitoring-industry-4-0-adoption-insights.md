@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-vibration-sensor-machine-monitoring-industry-cxfsf/" target="_blank">Industrial Vibration Sensor For Machine Monitoring Industry 4.0 Adoption Insights</a></p>

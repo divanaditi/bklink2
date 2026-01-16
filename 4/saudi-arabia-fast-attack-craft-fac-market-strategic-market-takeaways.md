@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-fast-attack-craft-fac-market-strategic-on1nf/" target="_blank">Saudi Arabia Fast Attack Craft FAC Market Strategic Market Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-labelling-machine-industry-40-0jhcf/" target="_blank">Pharmaceutical Labelling Machine Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-drop-demand-dod-inkjet-market-evolution-xyswf/" target="_blank">Mexico Drop On Demand (dod) Inkjet Market Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-marine-diesel-engines-market-environmental-veljf/" target="_blank">Singapore Marine Diesel Engines Market Environmental Transition Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uterine-leiomyomata-medication-industry-40-adoption-0q5jf/" target="_blank">Uterine Leiomyomata Medication Industry 4.0 Adoption Analysis</a></p>

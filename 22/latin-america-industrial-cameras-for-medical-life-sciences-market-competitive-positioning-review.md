@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-cameras-medical-life-sciences-gmtnf/" target="_blank">Latin America Industrial Cameras for Medical & Life Sciences Market Competitive Positioning Review</a></p>

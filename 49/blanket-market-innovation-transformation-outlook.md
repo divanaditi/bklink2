@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blanket-market-innovation-transformation-outlook-propulse-research-wmbvf/" target="_blank">Blanket Market Innovation Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/human-ffpe-tissue-sections-industry-40-market-3yqzf/" target="_blank">Human Ffpe Tissue Sections Industry 4.0 Market Adoption</a></p>

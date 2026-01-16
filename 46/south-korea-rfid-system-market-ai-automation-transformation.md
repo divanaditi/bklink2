@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-rfid-system-market-ai-automation-transformation-hgipe/" target="_blank">South Korea RFID System Market AI & Automation Transformation</a></p>

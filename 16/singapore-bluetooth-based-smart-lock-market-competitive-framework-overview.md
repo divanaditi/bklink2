@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bluetooth-based-smart-lock-market-competitive-nrdmf/" target="_blank">Singapore Bluetooth-Based Smart Lock Market Competitive Framework Overview</a></p>

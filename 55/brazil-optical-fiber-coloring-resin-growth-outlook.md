@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-optical-fiber-coloring-resin-n932f/" target="_blank">Brazil Optical Fiber Coloring Resin Growth Outlook</a></p>

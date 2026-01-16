@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-armor-industry-40-market-adoption-powersphere-data-xeduf/" target="_blank">Hard Armor Industry 4.0 Market Adoption</a></p>

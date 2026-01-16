@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-small-mining-truck50-tons-market-l83yf/" target="_blank">United Arab Emirates (UAE) Small Mining Truck(?50 Tons) Market Industry Outlook</a></p>

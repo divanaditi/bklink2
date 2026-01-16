@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclic-trimethylolpropane-formal-acrylate-industry-40-market-wulyf/" target="_blank">Cyclic Trimethylolpropane Formal Acrylate Industry 4.0 Market Adoption</a></p>

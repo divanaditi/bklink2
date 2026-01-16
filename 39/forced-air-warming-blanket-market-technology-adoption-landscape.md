@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forced-air-warming-blanket-market-technology-adoption-landscape-qvsuf/" target="_blank">Forced-air Warming Blanket Market Technology Adoption Landscape</a></p>

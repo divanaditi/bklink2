@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-harmonic-oscillator-market-competitive-environment-onujf/" target="_blank">Brazil Harmonic Oscillator Market Competitive Environment Snapshot</a></p>

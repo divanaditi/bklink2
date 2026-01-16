@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2r3s2s3r-3-4-chloro-5-fluoro-6-pyrimidinyl-2-24-difluorophenylbutan-2-ol-mkdzf/" target="_blank">Latin America (2r,3s/2s,3r)-3-(4-chloro-5-fluoro-6-pyrimidinyl)-2-(2,4-difluorophenyl)butan-2-ol Hydrochloride Cas 188416-35-5 Market Environmental Ac</a></p>

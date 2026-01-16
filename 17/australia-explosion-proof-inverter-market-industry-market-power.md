@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-explosion-proof-inverter-market-industry-ym23f/" target="_blank">Australia Explosion Proof Inverter Market Industry Market Power</a></p>

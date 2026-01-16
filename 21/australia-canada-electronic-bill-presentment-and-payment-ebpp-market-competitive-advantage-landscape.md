@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-canada-electronic-bill-presentment-payment-mxd6e/" target="_blank">Australia Canada Electronic Bill Presentment and Payment (EBPP) Market Competitive Advantage Landscape</a></p>

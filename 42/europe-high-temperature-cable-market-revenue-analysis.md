@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-temperature-cable-market-revenue-analysis-ygtbf/" target="_blank">Europe High Temperature Cable Market Revenue Analysis</a></p>

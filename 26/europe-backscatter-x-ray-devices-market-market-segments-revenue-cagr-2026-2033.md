@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-backscatter-x-ray-devices-market-segments-ag9qe/" target="_blank">Europe Backscatter X-ray Devices Market Market Segments, Revenue & CAGR 2026-2033</a></p>

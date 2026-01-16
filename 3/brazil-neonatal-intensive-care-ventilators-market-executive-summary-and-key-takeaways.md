@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-neonatal-intensive-care-ventilators-market-1ek2f/" target="_blank">Brazil Neonatal Intensive Care Ventilators Market Executive Summary and Key Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-residential-land-planning-development-whtne/" target="_blank">Singapore Residential Land Planning And Development Market AI Market Readiness</a></p>

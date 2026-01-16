@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-agritourism-market-opportunity-signals-sqctf/" target="_blank">Singapore Agritourism Market Opportunity Signals</a></p>

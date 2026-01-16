@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-metaphosphate-kmp-industry-40-adoption-b3u4e/" target="_blank">Potassium Metaphosphate (kmp) Industry 4.0 Adoption Analysis</a></p>

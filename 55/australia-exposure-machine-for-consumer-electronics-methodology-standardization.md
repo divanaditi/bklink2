@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-exposure-machine-consumer-wwl2f/" target="_blank">Australia Exposure Machine For Consumer Electronics Methodology Standardization</a></p>

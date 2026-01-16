@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microfluidic-glass-devices-industry-40-adoption-4zasf/" target="_blank">Microfluidic Glass Devices Industry 4.0 Adoption Status</a></p>

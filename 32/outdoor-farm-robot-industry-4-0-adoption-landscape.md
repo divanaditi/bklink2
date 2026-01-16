@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-farm-robot-industry-40-adoption-landscape-ds3yf/" target="_blank">Outdoor Farm Robot Industry 4.0 Adoption Landscape</a></p>

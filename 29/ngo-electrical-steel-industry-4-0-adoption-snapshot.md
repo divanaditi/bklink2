@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ngo-electrical-steel-industry-40-adoption-snapshot-dxpff/" target="_blank">Ngo Electrical Steel Industry 4.0 Adoption Snapshot</a></p>

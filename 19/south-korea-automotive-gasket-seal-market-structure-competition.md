@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-gasket-seal-market-structure-gr6of/" target="_blank">South Korea Automotive Gasket & Seal Market Structure & Competition</a></p>

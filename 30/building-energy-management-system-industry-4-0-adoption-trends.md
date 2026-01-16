@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-energy-management-system-industry-40-adoption-fsd2f/" target="_blank">Building Energy Management System Industry 4.0 Adoption Trends</a></p>

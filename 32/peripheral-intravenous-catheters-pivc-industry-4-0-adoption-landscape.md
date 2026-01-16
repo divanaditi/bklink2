@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peripheral-intravenous-catheters-pivc-industry-4qtif/" target="_blank">Peripheral Intravenous Catheters Pivc Industry 4.0 Adoption Landscape</a></p>

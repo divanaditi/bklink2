@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-gate-operator-market-innovation-competitive-zcwif/" target="_blank">Korea Gate Operator Market Innovation Competitive Impact Analysis</a></p>

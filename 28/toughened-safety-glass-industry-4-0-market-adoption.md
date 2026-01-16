@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toughened-safety-glass-industry-40-market-adoption-exv9f/" target="_blank">Toughened Safety Glass Industry 4.0 Market Adoption</a></p>

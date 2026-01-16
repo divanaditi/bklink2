@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-biochip-covid-19-detection-market-pipeline-chavan-bml0f/" target="_blank">United States Biochip For Covid-19 Detection Market Innovation Pipeline</a></p>

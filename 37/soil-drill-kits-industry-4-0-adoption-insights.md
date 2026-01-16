@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soil-drill-kits-industry-40-adoption-insights-business-trend-radar-xqwkf/" target="_blank">Soil Drill Kits Industry 4.0 Adoption Insights</a></p>

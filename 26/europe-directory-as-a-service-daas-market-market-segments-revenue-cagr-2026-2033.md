@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-directory-as-a-service-daas-market-segments-revenue-po03e/" target="_blank">Europe Directory-As-a-Service (DaaS) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

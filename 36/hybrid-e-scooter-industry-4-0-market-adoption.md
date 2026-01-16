@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-e-scooter-industry-40-market-adoption-axusl-nexora-solutions-zvj2f/" target="_blank">Hybrid E-scooter Industry 4.0 Market Adoption</a></p>

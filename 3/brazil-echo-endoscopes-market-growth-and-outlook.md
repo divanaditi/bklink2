@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-echo-endoscopes-market-growth-outlook-lexexo-synus-dynamics-vyncf/" target="_blank">Brazil Echo endoscopes Market Growth and Outlook</a></p>

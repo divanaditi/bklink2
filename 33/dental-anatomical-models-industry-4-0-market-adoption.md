@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-anatomical-models-industry-40-market-adoption-f0kfc/" target="_blank">Dental Anatomical Models Industry 4.0 Market Adoption</a></p>

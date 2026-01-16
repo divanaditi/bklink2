@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-solar-powered-mobile-lighting-gc4cf/" target="_blank">Spain Solar Powered Mobile Lighting Tower Market ESG Strategy Landscape</a></p>

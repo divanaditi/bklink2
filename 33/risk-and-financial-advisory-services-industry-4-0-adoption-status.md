@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/risk-financial-advisory-services-industry-jpc8f/" target="_blank">Risk And Financial Advisory Services Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-psychological-experiment-design-software-u5o1f/" target="_blank">Latin America Psychological Experiment Design Software Emerging Market Expansion</a></p>

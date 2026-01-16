@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metallic-wear-debris-sensor-industry-40-adoption-yhaqc/" target="_blank">Metallic Wear Debris Sensor Industry 4.0 Adoption Snapshot</a></p>

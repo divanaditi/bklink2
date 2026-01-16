@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/end-face-fiber-inspector-market-innovation-ob8xe/" target="_blank">End-face Fiber Inspector Market Innovation Opportunity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-vitro-diagnostics-tests-industry-40-adoption-mavyf/" target="_blank">In-vitro Diagnostics Tests Industry 4.0 Adoption</a></p>

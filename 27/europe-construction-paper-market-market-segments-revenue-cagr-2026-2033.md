@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-construction-paper-market-segments-revenue-zrxhf/" target="_blank">Europe Construction Paper Market Market Segments, Revenue & CAGR 2026-2033</a></p>

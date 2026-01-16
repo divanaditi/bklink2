@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-car-entertainment-infotainment-ice-systems-industry-18faf/" target="_blank">In-car Entertainment (infotainment) (ice) Systems Industry 4.0 Market Adoption</a></p>

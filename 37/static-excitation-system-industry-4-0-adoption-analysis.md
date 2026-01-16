@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/static-excitation-system-industry-40-adoption-analysis-wmgnf/" target="_blank">Static Excitation System Industry 4.0 Adoption Analysis</a></p>

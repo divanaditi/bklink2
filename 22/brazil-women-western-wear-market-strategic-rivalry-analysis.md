@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-women-western-wear-market-strategic-rivalry-gl77f/" target="_blank">Brazil Women Western Wear Market Strategic Rivalry Analysis</a></p>

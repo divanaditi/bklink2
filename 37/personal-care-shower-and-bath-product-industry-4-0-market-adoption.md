@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-care-shower-bath-product-industry-40-tbamf/" target="_blank">Personal Care Shower And Bath Product Industry 4.0 Market Adoption</a></p>

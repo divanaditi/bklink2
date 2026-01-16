@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-data-center-colocation-market-size-2026-technology-dv5uf/" target="_blank">Singapore Data Center Colocation Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

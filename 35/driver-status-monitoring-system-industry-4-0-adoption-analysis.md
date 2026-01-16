@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/driver-status-monitoring-system-industry-jz3de/" target="_blank">Driver Status Monitoring System Industry 4.0 Adoption Analysis</a></p>

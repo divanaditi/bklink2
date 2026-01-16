@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-5g-market-competitive-ecosystem-sfubf/" target="_blank">Malaysia Industrial 5G Market Competitive Ecosystem Review</a></p>

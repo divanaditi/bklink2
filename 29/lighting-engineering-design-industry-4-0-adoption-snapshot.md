@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lighting-engineering-design-industry-40-adoption-oyc0f/" target="_blank">Lighting Engineering Design Industry 4.0 Adoption Snapshot</a></p>

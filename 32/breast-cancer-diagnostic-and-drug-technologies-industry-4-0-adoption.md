@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breast-cancer-diagnostic-drug-technologies-industry-uccpf/" target="_blank">Breast Cancer Diagnostic And Drug Technologies Industry 4.0 Adoption</a></p>

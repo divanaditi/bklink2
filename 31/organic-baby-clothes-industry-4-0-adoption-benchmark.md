@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-baby-clothes-industry-40-adoption-benchmark-p0qwe/" target="_blank">Organic Baby Clothes Industry 4.0 Adoption Benchmark</a></p>

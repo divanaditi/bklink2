@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-inspection-equipment-industry-40-adoption-roe8e/" target="_blank">Vehicle Inspection Equipment Industry 4.0 Adoption</a></p>

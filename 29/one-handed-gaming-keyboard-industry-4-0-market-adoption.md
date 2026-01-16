@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-handed-gaming-keyboard-industry-40-market-adoption-analomiq-cjaqf/" target="_blank">One-handed Gaming Keyboard Industry 4.0 Market Adoption</a></p>

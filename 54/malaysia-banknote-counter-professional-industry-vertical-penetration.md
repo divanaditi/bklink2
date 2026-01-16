@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-banknote-counter-professional-industry-vertical-vbxgc/" target="_blank">Malaysia Banknote Counter Professional Industry Vertical Penetration</a></p>

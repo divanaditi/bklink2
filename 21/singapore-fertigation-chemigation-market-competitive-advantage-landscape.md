@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fertigation-chemigation-market-4xoxe/" target="_blank">Singapore Fertigation & Chemigation Market Competitive Advantage Landscape</a></p>

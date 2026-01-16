@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-anastomosis-devices-market-direction-summary-9vwuf/" target="_blank">Brazil Anastomosis Devices Market Direction Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tactical-inertial-systems-dcrff/" target="_blank">Middle East and Africa Tactical Inertial Systems Market Snapshot and Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-sous-vide-meat-market-opportunity-5torf/" target="_blank">Saudi Arabia Sous Vide Meat Market Opportunity Snapshot</a></p>

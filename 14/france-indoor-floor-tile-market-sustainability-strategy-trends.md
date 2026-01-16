@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-indoor-floor-tile-market-sustainability-strategy-lgzce/" target="_blank">France Indoor Floor Tile Market Sustainability Strategy Trends</a></p>

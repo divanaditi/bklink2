@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freight-tech-market-innovation-value-creation-lexerl-truix-dynamics-lvihf/" target="_blank">Freight Tech Market Innovation Value Creation</a></p>

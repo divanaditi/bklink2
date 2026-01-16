@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-system-modeling-tools-professional-market-innovation-g2dne/" target="_blank">Software & System Modeling Tools Professional Market Innovation Dynamics Overview</a></p>

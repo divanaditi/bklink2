@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-laser-vibrometer-thought-leadership-kiiaf/" target="_blank">Australia Automotive Laser Vibrometer Thought Leadership Perspective</a></p>

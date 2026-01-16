@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-push-to-talk-over-lte-professional-europe-kliac/" target="_blank">Malaysia Push-to-talk Over Lte Professional Europe Market Dynamics</a></p>

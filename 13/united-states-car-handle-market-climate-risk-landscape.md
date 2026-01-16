@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-car-handle-market-climate-risk-7aosf/" target="_blank">United States Car Handle Market Climate Risk Landscape</a></p>

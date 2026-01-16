@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-cart-trolley-based-ultrasound-equipment-5emcf/" target="_blank">Covid-19 Cart-/trolley-based Ultrasound Equipment Market Innovation Investment Outlook</a></p>

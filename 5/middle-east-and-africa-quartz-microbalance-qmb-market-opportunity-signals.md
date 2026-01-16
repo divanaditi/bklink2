@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-quartz-microbalance-qmb-market-wxcbf/" target="_blank">Middle East and Africa Quartz Microbalance (QMB) Market Opportunity Signals</a></p>

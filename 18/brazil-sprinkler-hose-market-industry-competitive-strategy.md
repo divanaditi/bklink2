@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sprinkler-hose-market-industry-competitive-dzbde/" target="_blank">Brazil Sprinkler Hose Market Industry Competitive Strategy</a></p>

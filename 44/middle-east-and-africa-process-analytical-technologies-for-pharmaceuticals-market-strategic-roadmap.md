@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-process-analytical-technologies-xiv1f/" target="_blank">Middle East and Africa Process Analytical Technologies For Pharmaceuticals Market Strategic Roadmap</a></p>

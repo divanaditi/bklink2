@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-soft-ferrite-core-market-industry-rbthf/" target="_blank">Latin America Soft Ferrite Core Market Industry Competitive Outlook</a></p>

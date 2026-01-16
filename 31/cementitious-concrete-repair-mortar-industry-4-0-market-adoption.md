@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cementitious-concrete-repair-mortar-industry-40-market-tjote/" target="_blank">Cementitious Concrete Repair Mortar Industry 4.0 Market Adoption</a></p>

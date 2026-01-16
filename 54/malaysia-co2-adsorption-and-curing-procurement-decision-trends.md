@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-co2-adsorption-curing-procurement-decision-egptc/" target="_blank">Malaysia Co2 Adsorption And Curing Procurement Decision Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-automobile-semiconductor-market-innovation-86w1f/" target="_blank">New Energy Automobile Semiconductor Market Innovation Intensity Analysis</a></p>

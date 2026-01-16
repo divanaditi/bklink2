@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ezetimibe-simvastatin-market-strategic-zfw4e/" target="_blank">Latin America Ezetimibe and Simvastatin Market Strategic Industry Rivalry</a></p>

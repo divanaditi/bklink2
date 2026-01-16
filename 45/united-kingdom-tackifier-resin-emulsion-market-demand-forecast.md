@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-tackifier-resin-emulsion-market-demand-w1xyf/" target="_blank">United Kingdom Tackifier Resin Emulsion Market Demand Forecast</a></p>

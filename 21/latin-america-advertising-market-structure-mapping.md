@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-advertising-market-structure-mapping-digitals-dynamos-3j2me/" target="_blank">Latin America Advertising Market Structure Mapping</a></p>

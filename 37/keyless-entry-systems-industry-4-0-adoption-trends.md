@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/keyless-entry-systems-industry-40-adoption-trends-jedyf/" target="_blank">Keyless Entry Systems Industry 4.0 Adoption Trends</a></p>

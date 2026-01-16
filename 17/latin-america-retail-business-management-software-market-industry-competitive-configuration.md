@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-retail-business-management-software-market-xy7ce/" target="_blank">Latin America Retail Business Management Software Market Industry Competitive Configuration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-pump-chamber-industry-40-adoption-trends-k1p3f/" target="_blank">Laser Pump Chamber Industry 4.0 Adoption Trends</a></p>

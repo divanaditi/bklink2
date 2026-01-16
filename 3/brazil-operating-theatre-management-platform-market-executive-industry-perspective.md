@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-operating-theatre-management-platform-market-executive-hqcxf/" target="_blank">Brazil Operating Theatre Management Platform Market Executive Industry Perspective</a></p>

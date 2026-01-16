@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-marine-tourism-market-revenue-brands-cagr-2026-2033-tmi3e/" target="_blank">Europe Marine Tourism Market Market Revenue, Brands & CAGR 2026-2033</a></p>

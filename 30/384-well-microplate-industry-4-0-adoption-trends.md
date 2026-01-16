@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/384-well-microplate-industry-40-adoption-trends-brandvibe-digital-x-lwwrf/" target="_blank">384-well Microplate Industry 4.0 Adoption Trends</a></p>

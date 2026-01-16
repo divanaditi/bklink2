@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-touch-display-market-innovation-acceleration-nexusy-analytics-xfsjf/" target="_blank">Multi-touch Display Market Innovation Acceleration</a></p>

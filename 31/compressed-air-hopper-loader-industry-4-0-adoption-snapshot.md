@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compressed-air-hopper-loader-industry-40-adoption-rhuve/" target="_blank">Compressed Air Hopper Loader Industry 4.0 Adoption Snapshot</a></p>

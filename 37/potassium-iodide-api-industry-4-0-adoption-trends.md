@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-iodide-api-industry-40-adoption-trends-93l7f/" target="_blank">Potassium Iodide Api Industry 4.0 Adoption Trends</a></p>

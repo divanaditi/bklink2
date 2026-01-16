@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-air-knife-coating-machine-market-ma-activity-ho8if/" target="_blank">Malaysia Air Knife Coating Machine Market M&A Activity</a></p>

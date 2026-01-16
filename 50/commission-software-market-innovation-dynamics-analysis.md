@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commission-software-market-innovation-dynamics-cu1be/" target="_blank">Commission Software Market Innovation Dynamics Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/loupes-industry-40-adoption-insights-lexexp-network-bf7je/" target="_blank">Loupes Industry 4.0 Adoption Insights</a></p>

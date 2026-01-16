@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-power-meter-procurement-decision-trends-marketscope360-qxqce/" target="_blank">Italy Power Meter Procurement Decision Trends</a></p>

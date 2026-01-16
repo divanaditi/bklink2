@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-recruiting-software-market-snapshot-highlights-vzclf/" target="_blank">Brazil Recruiting Software Market Snapshot and Highlights</a></p>

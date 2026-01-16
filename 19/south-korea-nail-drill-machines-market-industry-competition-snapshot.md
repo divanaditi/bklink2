@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-nail-drill-machines-market-industry-competition-4yaof/" target="_blank">South Korea Nail Drill Machines Market Industry Competition Snapshot</a></p>

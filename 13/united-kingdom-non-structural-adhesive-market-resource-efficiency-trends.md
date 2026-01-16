@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-non-structural-adhesive-market-resource-rmcte/" target="_blank">United Kingdom Non-structural Adhesive Market Resource Efficiency Trends</a></p>

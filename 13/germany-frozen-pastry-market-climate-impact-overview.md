@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-frozen-pastry-market-climate-impact-overview-mckje/" target="_blank">Germany Frozen Pastry Market Climate Impact Overview</a></p>

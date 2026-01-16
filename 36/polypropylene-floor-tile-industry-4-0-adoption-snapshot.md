@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polypropylene-floor-tile-industry-40-adoption-snapshot-zpz8f/" target="_blank">Polypropylene Floor Tile Industry 4.0 Adoption Snapshot</a></p>

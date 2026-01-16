@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infant-feeding-complementary-food-industry-40-adoption-gee2f/" target="_blank">Infant Feeding Complementary Food Industry 4.0 Adoption Outlook</a></p>

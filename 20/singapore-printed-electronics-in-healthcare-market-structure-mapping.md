@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-printed-electronics-healthcare-market-gkcyf/" target="_blank">Singapore Printed Electronics in Healthcare Market Structure Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-human-coagulation-factor-ix-market-ucg3e/" target="_blank">Latin America Human Coagulation Factor IX Market Competitive Advantage Landscape</a></p>

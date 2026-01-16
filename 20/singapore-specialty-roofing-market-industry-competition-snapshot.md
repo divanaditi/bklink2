@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-specialty-roofing-market-industry-competition-acp0f/" target="_blank">Singapore Specialty Roofing Market Industry Competition Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-portable-lighting-market-power-trends-qvtaf/" target="_blank">Malaysia Portable Lighting Market Power Trends</a></p>

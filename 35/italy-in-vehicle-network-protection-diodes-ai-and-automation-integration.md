@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-in-vehicle-network-protection-diodes-uncme/" target="_blank">Italy In-vehicle Network Protection Diodes AI and Automation Integration</a></p>

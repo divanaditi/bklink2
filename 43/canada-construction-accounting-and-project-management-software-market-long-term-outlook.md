@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-construction-accounting-project-management-guyzf/" target="_blank">Canada Construction Accounting And Project Management Software Market Long-Term Outlook</a></p>

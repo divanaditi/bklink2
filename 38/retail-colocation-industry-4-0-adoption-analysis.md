@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-colocation-industry-40-adoption-analysis-jvbtf/" target="_blank">Retail Colocation Industry 4.0 Adoption Analysis</a></p>

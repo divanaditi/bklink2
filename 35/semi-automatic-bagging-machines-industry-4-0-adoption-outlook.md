@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-automatic-bagging-machines-industry-40-adoption-lhghe/" target="_blank">Semi-automatic Bagging Machines Industry 4.0 Adoption Outlook</a></p>

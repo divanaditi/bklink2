@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-generic-biosimilar-pharmaceuticals-mclle/" target="_blank">Latin America Generic and Biosimilar Pharmaceuticals Market Competitive Forces Analysis</a></p>

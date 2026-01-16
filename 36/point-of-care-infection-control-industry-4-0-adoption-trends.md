@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/point-care-infection-control-industry-40-adoption-fejmf/" target="_blank">Point Of Care Infection Control Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-heaters-industry-40-adoption-snapshot-clearview-research-market-ah17e/" target="_blank">Air Heaters Industry 4.0 Adoption Snapshot</a></p>

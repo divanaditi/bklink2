@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-injection-molding-powder-industry-40-adoption-a4pfc/" target="_blank">Metal Injection Molding Powder Industry 4.0 Adoption Snapshot</a></p>

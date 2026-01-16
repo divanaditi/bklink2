@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-helicopter-rotors-market-ai-adoption-outlook-tlmpe/" target="_blank">Latin America Helicopter Rotors Market AI Adoption Outlook</a></p>

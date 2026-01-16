@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-investment-accounting-as-a-service-market-chtve/" target="_blank">Europe Investment Accounting-as-a-Service Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

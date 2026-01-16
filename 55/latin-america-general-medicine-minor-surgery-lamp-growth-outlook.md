@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-general-medicine-minor-surgery-05fsf/" target="_blank">Latin America General Medicine Minor Surgery Lamp Growth Outlook</a></p>

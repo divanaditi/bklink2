@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-polyquaternium-market-competitive-environment-x6bzf/" target="_blank">Malaysia Polyquaternium Market Competitive Environment Snapshot</a></p>

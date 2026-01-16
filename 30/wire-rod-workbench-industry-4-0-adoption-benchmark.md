@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wire-rod-workbench-industry-40-adoption-g58yf/" target="_blank">Wire Rod Workbench Industry 4.0 Adoption Benchmark</a></p>

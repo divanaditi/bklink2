@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-gasoline-engine-market-6eqhf/" target="_blank">Japan Automotive Gasoline Engine Market Decarbonization Pathways</a></p>

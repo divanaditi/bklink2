@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/musical-beat-keeper-industry-40-adoption-insights-oouif/" target="_blank">Musical Beat Keeper Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-nitric-oxide-therapy-device-talent-skill-gaps-quantixr-group-jvq6f/" target="_blank">Brazil Nitric Oxide Therapy Device Talent and Skill Gaps</a></p>

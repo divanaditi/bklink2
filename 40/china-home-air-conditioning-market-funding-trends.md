@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-home-air-conditioning-market-funding-trends-the-startup-radar-h6dke/" target="_blank">China Home Air Conditioning Market Funding Trends</a></p>

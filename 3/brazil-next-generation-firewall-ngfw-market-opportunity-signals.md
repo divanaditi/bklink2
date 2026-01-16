@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-next-generation-firewall-ngfw-market-opportunity-xxzwf/" target="_blank">Brazil Next Generation Firewall NGFW Market Opportunity Signals</a></p>

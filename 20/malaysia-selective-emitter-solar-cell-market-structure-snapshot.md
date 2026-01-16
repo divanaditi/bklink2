@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-selective-emitter-solar-cell-market-structure-pvxsf/" target="_blank">Malaysia Selective Emitter Solar Cell Market Structure Snapshot</a></p>

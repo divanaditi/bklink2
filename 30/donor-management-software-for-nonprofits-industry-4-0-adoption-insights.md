@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/donor-management-software-nonprofits-industry-40-bu0lf/" target="_blank">Donor Management Software For Nonprofits Industry 4.0 Adoption Insights</a></p>

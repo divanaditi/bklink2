@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-grade-all-solid-state-lithium-6akte/" target="_blank">Automotive Grade All-solid-state Lithium Battery Market Innovation Readiness</a></p>

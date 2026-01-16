@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-materials-professional-industry-40-adoption-giute/" target="_blank">Electrical Materials Professional Industry 4.0 Adoption Trends</a></p>

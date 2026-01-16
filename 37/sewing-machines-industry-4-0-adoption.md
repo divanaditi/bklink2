@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sewing-machines-industry-40-adoption-datafusion-insights-market-nt6wf/" target="_blank">Sewing Machines Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ateautomatic-test-equipment-market-innovation-c3l6f/" target="_blank">Ate(automatic Test Equipment) Market Innovation Landscape</a></p>

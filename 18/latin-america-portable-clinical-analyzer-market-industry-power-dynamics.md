@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-clinical-analyzer-market-industry-66b1e/" target="_blank">Latin America Portable Clinical Analyzer Market Industry Power Dynamics</a></p>

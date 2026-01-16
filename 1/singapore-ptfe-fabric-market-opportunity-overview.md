@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ptfe-fabric-market-opportunity-overview-intelleflashpoint-l9dyf/" target="_blank">Singapore PTFE FABRIC Market Opportunity Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lng-floating-storage-regasification-unit-fsru-mcfef/" target="_blank">LNG Floating Storage Regasification Unit (FSRU) Market Market Size 2026 | Demand, ROI & Brands 2033</a></p>

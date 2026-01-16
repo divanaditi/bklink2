@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-life-science-tools-reagents-market-industry-gnmzf/" target="_blank">South Korea Life Science Tools & Reagents Market Industry Structure Outlook</a></p>

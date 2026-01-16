@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plug-graphite-bearing-industry-40-adoption-status-yuwhf/" target="_blank">Plug Graphite Bearing Industry 4.0 Adoption Status</a></p>

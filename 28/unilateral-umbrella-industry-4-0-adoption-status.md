@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unilateral-umbrella-industry-40-adoption-status-trendhorizon-market-tyrxf/" target="_blank">Unilateral Umbrella Industry 4.0 Adoption Status</a></p>

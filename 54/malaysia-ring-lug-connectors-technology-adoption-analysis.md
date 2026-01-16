@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ring-lug-connectors-technology-adoption-akr6c/" target="_blank">Malaysia Ring Lug Connectors Technology Adoption Analysis</a></p>

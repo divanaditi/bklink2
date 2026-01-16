@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-reinforced-concrete-frc-market-innovation-acceleration-wbvre/" target="_blank">Fiber-reinforced Concrete (frc) Market Innovation Acceleration</a></p>

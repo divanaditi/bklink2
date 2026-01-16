@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-salmonella-testings-professional-market-jfwyf/" target="_blank">Brazil Salmonella Testings Professional Market Environmental Resource Intensity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-surgical-power-system-market-xf6nf/" target="_blank">United Arab Emirates (UAE) Surgical Power System Market Opportunity Matrix</a></p>

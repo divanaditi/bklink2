@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/voice-payment-industry-40-adoption-trends-market-updates-strategies-onecf/" target="_blank">Voice Payment Industry 4.0 Adoption Trends</a></p>

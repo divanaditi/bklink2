@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patients-entrance-industry-40-adoption-byeaf/" target="_blank">Patients Entrance Industry 4.0 Adoption</a></p>

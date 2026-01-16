@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-diagnostic-equipment-industry-40-adoption-axusb-synent-labs-qgnuf/" target="_blank">Skin Diagnostic Equipment Industry 4.0 Adoption</a></p>

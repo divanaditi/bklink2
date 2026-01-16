@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-emergency-splint-end-user-analysis-lexiqc-network-yxrje/" target="_blank">Italy Emergency Splint End-User Analysis</a></p>

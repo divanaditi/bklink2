@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tile-adhesives-stone-industry-40-adoption-full-funnel-experts-05lpe/" target="_blank">Tile Adhesives & Stone Adhesives Industry 4.0 Adoption</a></p>

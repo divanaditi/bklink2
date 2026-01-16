@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smartphone-tablet-case-covers-market-competitive-bopgf/" target="_blank">Brazil Smartphone and Tablet Case and Covers Market Competitive Pressure Landscape</a></p>

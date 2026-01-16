@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-biomarker-testing-industry-40-adoption-2ksoe/" target="_blank">Clinical Biomarker Testing Industry 4.0 Adoption Insights</a></p>

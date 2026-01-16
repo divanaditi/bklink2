@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-digital-copyright-management-market-ma-4juof/" target="_blank">Canada Digital Copyright Management Market M&A Activity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tamper-resistant-labels-market-strategic-4saof/" target="_blank">Latin America Tamper Resistant Labels Market Strategic Industry Rivalry</a></p>

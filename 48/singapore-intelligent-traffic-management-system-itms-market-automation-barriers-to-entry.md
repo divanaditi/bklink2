@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intelligent-traffic-management-system-itms-njsse/" target="_blank">Singapore Intelligent Traffic Management System ITMS Market Automation Barriers to Entry</a></p>

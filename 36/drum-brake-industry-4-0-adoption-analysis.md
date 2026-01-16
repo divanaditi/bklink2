@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drum-brake-industry-40-adoption-analysis-intuify-market-analytics-12wxf/" target="_blank">Drum Brake Industry 4.0 Adoption Analysis</a></p>

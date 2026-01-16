@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-automotive-adhesive-tapes-specialty-product-industry-3kcnf/" target="_blank">World Automotive Adhesive Tapes (specialty Product) Industry 4.0 Adoption Outlook</a></p>

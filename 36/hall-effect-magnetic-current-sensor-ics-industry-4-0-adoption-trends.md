@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hall-effect-magnetic-current-sensor-ics-industry-dalme/" target="_blank">Hall Effect Magnetic Current Sensor Ics Industry 4.0 Adoption Trends</a></p>

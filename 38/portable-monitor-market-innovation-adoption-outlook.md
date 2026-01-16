@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-monitor-market-innovation-adoption-outlook-swzgf/" target="_blank">Portable Monitor Market Innovation Adoption Outlook</a></p>

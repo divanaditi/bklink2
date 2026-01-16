@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-transabdominal-doppler-ultrasound-dllse/" target="_blank">Latin America Transabdominal Doppler Ultrasound Device Market Competitive Dynamics Outlook</a></p>

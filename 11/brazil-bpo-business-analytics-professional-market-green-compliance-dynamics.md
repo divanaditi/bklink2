@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bpo-business-analytics-professional-market-ptxbf/" target="_blank">Brazil Bpo Business Analytics Professional Market Green Compliance Dynamics</a></p>

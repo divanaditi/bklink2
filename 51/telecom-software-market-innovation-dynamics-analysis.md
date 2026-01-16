@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telecom-software-market-innovation-dynamics-analysis-yimkf/" target="_blank">Telecom Software Market Innovation Dynamics Analysis</a></p>

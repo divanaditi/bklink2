@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skincare-products-industry-40-adoption-analysis-lnryf/" target="_blank">Skincare Products Industry 4.0 Adoption Analysis</a></p>

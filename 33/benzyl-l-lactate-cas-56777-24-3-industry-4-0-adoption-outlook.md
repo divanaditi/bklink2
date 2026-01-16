@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/benzyl-l-lactate-cas-56777-24-3-industry-40-adoption-jdggf/" target="_blank">Benzyl L-lactate Cas 56777-24-3 Industry 4.0 Adoption Outlook</a></p>

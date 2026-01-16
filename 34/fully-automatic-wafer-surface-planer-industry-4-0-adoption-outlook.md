@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-wafer-surface-planer-industry-40-adoption-sggee/" target="_blank">Fully-automatic Wafer Surface Planer Industry 4.0 Adoption Outlook</a></p>

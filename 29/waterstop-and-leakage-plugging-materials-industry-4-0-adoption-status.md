@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waterstop-leakage-plugging-materials-industry-40-adoption-0q3lf/" target="_blank">Waterstop And Leakage Plugging Materials Industry 4.0 Adoption Status</a></p>

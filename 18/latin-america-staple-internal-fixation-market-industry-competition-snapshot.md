@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-staple-internal-fixation-market-industry-q9mpe/" target="_blank">Latin America Staple Internal Fixation Market Industry Competition Snapshot</a></p>

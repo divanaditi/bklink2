@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-forestry-software-market-competitive-lqjoe/" target="_blank">Latin America Forestry Software Market Competitive Pressure Analysis</a></p>

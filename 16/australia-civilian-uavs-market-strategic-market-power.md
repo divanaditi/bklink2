@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-civilian-uavs-market-strategic-power-jj3vf/" target="_blank">Australia Civilian UAVs Market Strategic Market Power</a></p>

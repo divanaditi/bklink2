@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-advanced-photomasks-market-strategic-m3qnf/" target="_blank">Latin America Advanced Photomasks Market Strategic Summary</a></p>

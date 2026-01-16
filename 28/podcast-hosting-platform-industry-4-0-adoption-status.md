@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/podcast-hosting-platform-industry-40-adoption-syknf/" target="_blank">Podcast Hosting Platform Industry 4.0 Adoption Status</a></p>

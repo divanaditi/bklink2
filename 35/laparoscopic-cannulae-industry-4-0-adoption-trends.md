@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laparoscopic-cannulae-industry-40-adoption-iyzif/" target="_blank">Laparoscopic Cannulae Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butyl-reclaim-rubber-industry-40-adoption-kbm6f/" target="_blank">Butyl Reclaim Rubber Industry 4.0 Adoption Snapshot</a></p>

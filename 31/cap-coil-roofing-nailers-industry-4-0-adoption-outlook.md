@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cap-coil-roofing-nailers-industry-40-adoption-outlook-j2kle/" target="_blank">Cap Coil Roofing Nailers Industry 4.0 Adoption Outlook</a></p>

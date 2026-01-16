@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-absorptive-type-noise-barrier-market-kfhhf/" target="_blank">South Korea Absorptive Type Noise Barrier Market Industry Competitive Configuration</a></p>

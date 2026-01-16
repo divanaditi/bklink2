@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-consumer-grade-3d-scanner-market-faydf/" target="_blank">Middle East and Africa Consumer Grade 3d Scanner Market Sustainability Strategy Trends</a></p>

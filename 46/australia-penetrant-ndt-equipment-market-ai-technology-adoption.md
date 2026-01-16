@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-penetrant-ndt-equipment-market-rcr7e/" target="_blank">Australia Penetrant NDT Equipment Market AI Technology Adoption</a></p>

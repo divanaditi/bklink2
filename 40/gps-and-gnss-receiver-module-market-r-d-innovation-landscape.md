@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gps-gnss-receiver-module-market-rd-innovation-landscape-1trqf/" target="_blank">Gps And Gnss Receiver Module Market R&D Innovation Landscape</a></p>

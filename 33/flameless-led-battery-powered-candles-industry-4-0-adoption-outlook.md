@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flameless-led-battery-powered-candles-industry-40-w2a2f/" target="_blank">Flameless Led Battery-powered Candles Industry 4.0 Adoption Outlook</a></p>

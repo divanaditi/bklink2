@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-swim-diapers-market-innovation-readiness-eoe4f/" target="_blank">Brazil Swim Diapers Market Innovation Readiness Assessment</a></p>

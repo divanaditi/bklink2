@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anaerobic-membrane-bioreactor-anmbr-system-industry-lkanf/" target="_blank">Anaerobic Membrane Bioreactor (anmbr) System Industry 4.0 Adoption Insights</a></p>

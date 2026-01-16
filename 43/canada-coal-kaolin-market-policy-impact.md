@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-coal-kaolin-market-policy-impact-wjwof/" target="_blank">Canada Coal Kaolin Market Policy Impact</a></p>

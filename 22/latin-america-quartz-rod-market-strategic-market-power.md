@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-quartz-rod-market-strategic-power-gwiqf/" target="_blank">Latin America Quartz Rod Market Strategic Market Power</a></p>

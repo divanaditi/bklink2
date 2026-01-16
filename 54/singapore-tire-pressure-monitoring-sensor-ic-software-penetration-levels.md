@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tire-pressure-monitoring-sensor-la9lc/" target="_blank">Singapore Tire Pressure Monitoring Sensor Ic Software Penetration Levels</a></p>

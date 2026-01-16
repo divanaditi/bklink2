@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-sporting-goods-water-play-industry-40-adoption-9hpvf/" target="_blank">Outdoor Sporting Goods For Water Play Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-microbiology-market-competitive-6cm8e/" target="_blank">Latin America Industrial Microbiology Market Competitive Balance Outlook</a></p>

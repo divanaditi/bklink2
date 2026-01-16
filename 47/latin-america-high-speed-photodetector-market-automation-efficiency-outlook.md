@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-speed-photodetector-market-automation-zvo7e/" target="_blank">Latin America High Speed Photodetector Market Automation Efficiency Outlook</a></p>

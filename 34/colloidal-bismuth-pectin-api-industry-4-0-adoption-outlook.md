@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colloidal-bismuth-pectin-api-industry-40-adoption-zrhne/" target="_blank">Colloidal Bismuth Pectin Api Industry 4.0 Adoption Outlook</a></p>

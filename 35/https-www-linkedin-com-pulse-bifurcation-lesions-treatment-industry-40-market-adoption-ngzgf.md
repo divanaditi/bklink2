@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bifurcation-lesions-treatment-industry-40-market-adoption-ngzgf/" target="_blank">https://www.linkedin.com/pulse/bifurcation-lesions-treatment-industry-40-market-adoption-ngzgf/</a></p>

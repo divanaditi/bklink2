@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/removable-complete-denture-industry-40-adoption-adukf/" target="_blank">Removable Complete Denture Industry 4.0 Adoption Snapshot</a></p>

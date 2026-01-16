@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-banking-solutions-industry-40-adoption-nsywf/" target="_blank">Smart Banking Solutions Industry 4.0 Adoption Snapshot</a></p>

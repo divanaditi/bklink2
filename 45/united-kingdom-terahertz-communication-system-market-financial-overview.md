@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-terahertz-communication-system-market-financial-qlysf/" target="_blank">United Kingdom Terahertz Communication System Market Financial Overview</a></p>

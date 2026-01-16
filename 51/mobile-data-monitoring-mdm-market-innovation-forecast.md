@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-data-monitoringmdm-market-innovation-forecast-1zobf/" target="_blank">Mobile Data Monitoring(mdm) Market Innovation Forecast</a></p>

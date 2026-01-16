@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lube-free-small-size-conveyor-chain-industry-40-adoption-1ryjc/" target="_blank">Lube Free Small Size Conveyor Chain Industry 4.0 Adoption Snapshot</a></p>

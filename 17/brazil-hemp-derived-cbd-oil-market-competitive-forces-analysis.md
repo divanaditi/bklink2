@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hemp-derived-cbd-oil-market-competitive-forces-analysis-6cn7e/" target="_blank">Brazil Hemp derived CBD Oil Market Competitive Forces Analysis</a></p>

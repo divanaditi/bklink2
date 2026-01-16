@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-powder-market-innovation-technology-adoption-y7omf/" target="_blank">Resin Powder Market Innovation Technology Adoption</a></p>

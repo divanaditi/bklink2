@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-mechanical-polishing-system-industry-40-adoption-x3kze/" target="_blank">Chemical Mechanical Polishing System Industry 4.0 Adoption Snapshot</a></p>

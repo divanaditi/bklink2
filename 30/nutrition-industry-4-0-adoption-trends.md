@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nutrition-industry-40-adoption-trends-ylhqf/" target="_blank">Nutrition Industry 4.0 Adoption Trends</a></p>

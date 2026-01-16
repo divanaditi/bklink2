@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tactical-optical-surveillance-market-bwuzf/" target="_blank">Latin America Tactical Optical Surveillance Market Competition</a></p>

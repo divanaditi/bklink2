@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-alternative-investments-professional-wxrwf/" target="_blank">Brazil Online Alternative Investments Professional Market Environmental Innovation Pathways</a></p>

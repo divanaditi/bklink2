@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-inductor-voltage-regulator-inductors-market-zfnff/" target="_blank">Trans-inductor Voltage Regulator Inductors Market Innovation Opportunity Outlook</a></p>

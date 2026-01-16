@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-asphaltene-paraffin-inhibitors-uhjnf/" target="_blank">Singapore Asphaltene and Paraffin Inhibitors Market Vision and Outlook</a></p>

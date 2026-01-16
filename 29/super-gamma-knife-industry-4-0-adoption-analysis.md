@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-gamma-knife-industry-40-adoption-analysis-lexora-analytics-5jdhf/" target="_blank">Super Gamma Knife Industry 4.0 Adoption Analysis</a></p>

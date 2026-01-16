@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-surgical-medical-device-market-g7hme/" target="_blank">Latin America Surgical and Medical Device Market Competitive Advantage Landscape</a></p>

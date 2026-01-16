@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ipl-device-market-strategic-positioning-v8cbe/" target="_blank">Australia IPL Device Market Strategic Positioning Trends</a></p>

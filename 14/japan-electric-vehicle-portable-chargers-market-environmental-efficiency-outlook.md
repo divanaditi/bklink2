@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-electric-vehicle-portable-chargers-cmypf/" target="_blank">Japan Electric Vehicle Portable Chargers Market Environmental Efficiency Outlook</a></p>

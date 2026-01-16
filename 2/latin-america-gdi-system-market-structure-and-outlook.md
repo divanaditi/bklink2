@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gdi-system-market-structure-outlook-r6edf/" target="_blank">Latin America GDI System Market Structure and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tem-mode-dielectric-resonator-industry-40-adoption-analysis-748wf/" target="_blank">Tem Mode Dielectric Resonator Industry 4.0 Adoption Analysis</a></p>

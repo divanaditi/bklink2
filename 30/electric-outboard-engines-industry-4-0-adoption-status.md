@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-outboard-engines-industry-40-adoption-cxdlf/" target="_blank">Electric Outboard Engines Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-cake-model-market-innovation-trailblaze-marketing-trends-jvunf/" target="_blank">Canada Cake Model Market Innovation</a></p>

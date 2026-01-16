@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-keyboard-industry-40-adoption-pulselogic-research-w8i7e/" target="_blank">Digital Keyboard Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waste-heat-utilization-equipment-industry-40-adoption-fepvc/" target="_blank">Waste Heat Utilization Equipment Industry 4.0 Adoption Trends</a></p>

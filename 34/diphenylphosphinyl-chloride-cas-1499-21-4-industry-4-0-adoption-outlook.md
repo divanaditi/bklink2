@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diphenylphosphinyl-chloride-cas-1499-21-4-industry-nm93c/" target="_blank">Diphenylphosphinyl Chloride Cas 1499-21-4 Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dock-landing-ship-industry-40-adoption-benchmark-datasense-ideas-ctpmf/" target="_blank">Dock Landing Ship Industry 4.0 Adoption Benchmark</a></p>

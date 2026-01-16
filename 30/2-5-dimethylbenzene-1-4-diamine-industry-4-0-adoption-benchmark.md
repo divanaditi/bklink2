@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-5-dimethylbenzene-1-4-diamine-industry-40-adoption-benchmark-2anbf/" target="_blank">2, 5-dimethylbenzene-1, 4-diamine Industry 4.0 Adoption Benchmark</a></p>

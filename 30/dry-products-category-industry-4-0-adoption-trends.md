@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dry-products-category-industry-40-adoption-trends-560of/" target="_blank">Dry Products Category Industry 4.0 Adoption Trends</a></p>

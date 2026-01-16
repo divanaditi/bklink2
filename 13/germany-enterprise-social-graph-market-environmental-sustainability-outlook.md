@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-enterprise-social-graph-market-environmental-sbfze/" target="_blank">Germany Enterprise Social Graph Market Environmental Sustainability Outlook</a></p>

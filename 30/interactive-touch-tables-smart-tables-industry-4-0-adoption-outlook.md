@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interactive-touch-tables-smart-industry-oka5e/" target="_blank">Interactive Touch Tables (smart Tables) Industry 4.0 Adoption Outlook</a></p>

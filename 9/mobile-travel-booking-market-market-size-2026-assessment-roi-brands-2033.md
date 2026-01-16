@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-travel-booking-market-size-2026-assessment-hw82f/" target="_blank">Mobile Travel Booking Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

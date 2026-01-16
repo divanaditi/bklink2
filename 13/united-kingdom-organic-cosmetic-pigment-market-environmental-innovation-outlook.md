@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-organic-cosmetic-pigment-market-environmental-fwf0e/" target="_blank">United Kingdom Organic Cosmetic Pigment Market Environmental Innovation Outlook</a></p>

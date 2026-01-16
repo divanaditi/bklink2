@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiac-catheterization-industry-40-adoption-snapshot-fi9ie/" target="_blank">Cardiac Catheterization Industry 4.0 Adoption Snapshot</a></p>

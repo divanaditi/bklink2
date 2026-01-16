@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-phoropters-industry-40-adoption-landscape-peak-brand-growth-2axme/" target="_blank">Manual Phoropters Industry 4.0 Adoption Landscape</a></p>

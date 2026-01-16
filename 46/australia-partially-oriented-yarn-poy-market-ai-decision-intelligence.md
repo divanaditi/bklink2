@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-partially-oriented-yarn-poy-market-ai-vqmee/" target="_blank">Australia Partially Oriented Yarn (POY) Market AI Decision Intelligence</a></p>

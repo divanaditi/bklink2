@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-carbide-wafer-slicing-machine-industry-40-gqvwf/" target="_blank">Silicon Carbide Wafer Slicing Machine Industry 4.0 Adoption Landscape</a></p>

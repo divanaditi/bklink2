@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cnc-electric-spindle-risk-management-unojf/" target="_blank">Latin America Cnc Electric Spindle Risk Management Frameworks</a></p>

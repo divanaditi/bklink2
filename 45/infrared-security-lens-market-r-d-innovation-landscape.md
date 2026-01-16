@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-security-lens-market-rd-innovation-0ncpf/" target="_blank">Infrared Security Lens Market R&D Innovation Landscape</a></p>

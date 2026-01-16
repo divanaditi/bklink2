@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/audio-routing-industry-40-adoption-landscape-trendspherecrafthub-xgcmf/" target="_blank">Audio Routing Industry 4.0 Adoption Landscape</a></p>

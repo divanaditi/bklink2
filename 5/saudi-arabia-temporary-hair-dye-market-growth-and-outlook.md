@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-temporary-hair-dye-market-growth-yheif/" target="_blank">Saudi Arabia Temporary Hair Dye Market Growth and Outlook</a></p>

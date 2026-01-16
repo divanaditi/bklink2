@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-stainless-putty-industry-c513f/" target="_blank">High Temperature Stainless Putty Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-html5-games-market-revenue-future-zrkrf/" target="_blank">Europe HTML5 Games Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

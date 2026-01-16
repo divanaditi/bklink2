@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/milk-meter-sensors-industry-40-adoption-landscape-marketwireinsight-k07ef/" target="_blank">Milk Meter Sensors Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-spending-bfsi-market-competition-yt2se/" target="_blank">Australia IT Spending in BFSI Market Competition Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telecommunications-cable-industry-40-adoption-trends-h3lnf/" target="_blank">Telecommunications Cable Industry 4.0 Adoption Trends</a></p>

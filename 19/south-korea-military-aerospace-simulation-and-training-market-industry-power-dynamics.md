@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-military-aerospace-simulation-training-ebdbf/" target="_blank">South Korea Military Aerospace Simulation and Training Market Industry Power Dynamics</a></p>

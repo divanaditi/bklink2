@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-iqf-banana-market-positioning-1hxwf/" target="_blank">Australia IQF Banana Market Positioning Summary</a></p>

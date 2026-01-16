@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-payment-cards-market-strategic-bnxqe/" target="_blank">Latin America Commercial Payment Cards Market Strategic Rivalry Mapping</a></p>

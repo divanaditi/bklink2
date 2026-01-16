@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-management-systems-market-innovation-8lhpf/" target="_blank">Environmental Management Systems Market Innovation Scalability Outlook</a></p>

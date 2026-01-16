@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rdimm-memory-chips-industry-40-adoption-snapshot-b34of/" target="_blank">Rdimm Memory Chips Industry 4.0 Adoption Snapshot</a></p>

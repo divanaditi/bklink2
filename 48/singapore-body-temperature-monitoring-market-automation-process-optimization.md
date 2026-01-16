@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-body-temperature-monitoring-market-automation-cowzf/" target="_blank">Singapore Body Temperature Monitoring Market Automation Process Optimization</a></p>

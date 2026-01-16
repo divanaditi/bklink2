@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amorphous-silica-alumina-cracking-catalyst-industry-tyxdf/" target="_blank">Amorphous Silica-alumina Cracking Catalyst Industry 4.0 Adoption Snapshot</a></p>

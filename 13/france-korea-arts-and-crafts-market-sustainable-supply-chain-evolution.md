@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-arts-crafts-market-sustainable-supply-chain-evolution-ofgqe/" target="_blank">France Korea Arts And Crafts Market Sustainable Supply Chain Evolution</a></p>

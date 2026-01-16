@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-soc-memory-tester-market-sustainability-governance-mpcyf/" target="_blank">North America Soc And Memory Tester Market Sustainability Governance Trends</a></p>

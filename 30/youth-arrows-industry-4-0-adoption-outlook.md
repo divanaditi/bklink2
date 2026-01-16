@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/youth-arrows-industry-40-adoption-outlook-quantusl-stratiq-labs-2acpf/" target="_blank">Youth Arrows Industry 4.0 Adoption Outlook</a></p>

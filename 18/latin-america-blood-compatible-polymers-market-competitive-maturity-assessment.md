@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-blood-compatible-polymers-market-competitive-kne8e/" target="_blank">Latin America Blood Compatible Polymers Market Competitive Maturity Assessment</a></p>

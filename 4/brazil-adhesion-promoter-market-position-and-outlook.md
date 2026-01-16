@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adhesion-promoter-market-position-outlook-suqyf/" target="_blank">Brazil Adhesion Promoter Market Position and Outlook</a></p>

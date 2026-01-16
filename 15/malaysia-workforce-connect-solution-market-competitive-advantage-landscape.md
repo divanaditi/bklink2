@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-workforce-connect-solution-market-competitive-abvgf/" target="_blank">Malaysia Workforce Connect Solution Market Competitive Advantage Landscape</a></p>

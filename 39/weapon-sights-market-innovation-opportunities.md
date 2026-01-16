@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weapon-sights-market-innovation-opportunities-lexert-labs-cynpe/" target="_blank">Weapon Sights Market Innovation Opportunities</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shortwave-infrared-swir-market-maturity-overview-8nksf/" target="_blank">Latin America Shortwave Infrared SWIR Market Maturity Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-equipment-riding-horse-market-sustainable-supply-e0fee/" target="_blank">Germany Equipment For Riding Horse Market Sustainable Supply Chain Evolution</a></p>

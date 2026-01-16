@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-relays-market-competitive-dynamics-n80ef/" target="_blank">Singapore Automotive Relays Market Competitive Dynamics Snapshot</a></p>

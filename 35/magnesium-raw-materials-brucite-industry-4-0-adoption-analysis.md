@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnesium-raw-materials-brucite-industry-40-adoption-i6kbe/" target="_blank">Magnesium Raw Materials (brucite) Industry 4.0 Adoption Analysis</a></p>

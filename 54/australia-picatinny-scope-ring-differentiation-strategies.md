@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-picatinny-scope-ring-differentiation-strategies-kjypf/" target="_blank">Australia Picatinny Scope Ring Differentiation Strategies</a></p>

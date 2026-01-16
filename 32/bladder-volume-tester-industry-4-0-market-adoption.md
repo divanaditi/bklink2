@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bladder-volume-tester-industry-40-market-adoption-market-planning-xvuef/" target="_blank">Bladder Volume Tester Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiopulmonary-exercise-testing-cpet-systems-rdime/" target="_blank">Cardiopulmonary Exercise Testing (cpet) Systems Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-l-glutamine-cas-56-85-9-market-sustainability-r2cgf/" target="_blank">South Korea L-glutamine Cas 56-85-9 Market Sustainability & Environmental Trends</a></p>

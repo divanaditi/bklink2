@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tyrosine-protein-kinase-itk-industry-mslzf/" target="_blank">Tyrosine Protein Kinase Itk Industry 4.0 Adoption Insights</a></p>

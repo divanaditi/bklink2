@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oleoresinous-sealants-industry-40-adoption-landscape-qiehf/" target="_blank">Oleoresinous Sealants Industry 4.0 Adoption Landscape</a></p>

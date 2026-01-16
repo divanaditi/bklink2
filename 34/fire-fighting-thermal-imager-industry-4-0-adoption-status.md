@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-fighting-thermal-imager-industry-40-adoption-status-41vme/" target="_blank">Fire Fighting Thermal Imager Industry 4.0 Adoption Status</a></p>

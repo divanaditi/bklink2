@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recyclable-multi-material-flexible-packaging-industry-asjdf/" target="_blank">Recyclable Multi-material Flexible Packaging Industry 4.0 Adoption Trends</a></p>

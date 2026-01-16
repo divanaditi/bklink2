@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-elevator-control-system-industry-40-adoption-ikqvf/" target="_blank">Intelligent Elevator Control System Industry 4.0 Adoption Trends</a></p>

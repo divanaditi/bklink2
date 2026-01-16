@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-rental-leasing-industry-40-adoption-benchmark-mx5zf/" target="_blank">Automotive Rental And Leasing Industry 4.0 Adoption Benchmark</a></p>

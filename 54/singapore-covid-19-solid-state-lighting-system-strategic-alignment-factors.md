@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-solid-state-lighting-fkumc/" target="_blank">Singapore Covid-19 Solid State Lighting System Strategic Alignment Factors</a></p>

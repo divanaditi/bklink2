@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wifiinternetiot-testing-security-solutions-r2zze/" target="_blank">Wifi/internet/iot Testing And Security Solutions Market Innovation Adoption Trends</a></p>

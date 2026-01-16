@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-bank-loyalty-programs-industry-wlkaf/" target="_blank">Retail Bank Loyalty Programs Industry 4.0 Adoption Landscape</a></p>

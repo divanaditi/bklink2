@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-bus-ticketing-service-industry-40-adoption-landscape-lgjpf/" target="_blank">Online Bus Ticketing Service Industry 4.0 Adoption Landscape</a></p>

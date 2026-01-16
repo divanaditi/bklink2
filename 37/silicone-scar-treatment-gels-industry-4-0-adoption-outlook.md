@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-scar-treatment-gels-industry-40-5192f/" target="_blank">Silicone Scar Treatment Gels Industry 4.0 Adoption Outlook</a></p>

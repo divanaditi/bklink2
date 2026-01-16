@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plasma-arc-welding-torches-industry-40-adoption-f5fif/" target="_blank">Plasma Arc Welding Torches Industry 4.0 Adoption Benchmark</a></p>

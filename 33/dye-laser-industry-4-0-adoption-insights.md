@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dye-laser-industry-40-adoption-insights-cx-champions-insights-ajmvf/" target="_blank">Dye Laser Industry 4.0 Adoption Insights</a></p>

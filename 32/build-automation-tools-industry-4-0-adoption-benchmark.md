@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/build-automation-tools-industry-40-adoption-benchmark-6rsqf/" target="_blank">Build Automation Tools Industry 4.0 Adoption Benchmark</a></p>

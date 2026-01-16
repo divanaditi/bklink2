@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-rotary-engine-market-competitive-positioning-bwq0f/" target="_blank">Malaysia Automotive Rotary Engine Market Competitive Positioning Outlook</a></p>

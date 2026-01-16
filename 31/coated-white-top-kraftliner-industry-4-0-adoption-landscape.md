@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coated-white-top-kraftliner-industry-40-adoption-landscape-zqqye/" target="_blank">Coated White-top Kraftliner Industry 4.0 Adoption Landscape</a></p>

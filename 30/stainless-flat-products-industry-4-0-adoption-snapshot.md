@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-flat-products-industry-40-adoption-4tqsf/" target="_blank">Stainless Flat Products Industry 4.0 Adoption Snapshot</a></p>

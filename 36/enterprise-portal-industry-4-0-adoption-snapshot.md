@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-portal-industry-40-adoption-lrt7f/" target="_blank">Enterprise Portal Industry 4.0 Adoption Snapshot</a></p>

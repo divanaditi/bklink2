@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1r2s5r-5-methyl-2-1-methylethylcyc-c5kuf/" target="_blank">(1r,2s,5r)-5-methyl-2-(1-methylethyl)cyclohexyl Dihydroxy-acetate Cas 111969-64-3 Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wearables-pets-market-structure-j4tuf/" target="_blank">Brazil Wearables for Pets Market Structure Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/winter-footwear-market-innovation-technology-roadmap-eeage/" target="_blank">Winter Footwear Market Innovation Technology Roadmap</a></p>

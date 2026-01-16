@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-solar-usb-chargers-market-strategic-rivalry-c77lf/" target="_blank">Brazil Solar USB Chargers Market Strategic Rivalry Outlook</a></p>

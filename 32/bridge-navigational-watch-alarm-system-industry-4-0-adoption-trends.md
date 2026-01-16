@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bridge-navigational-watch-alarm-system-industry-40-adoption-s6bjf/" target="_blank">Bridge Navigational Watch Alarm System Industry 4.0 Adoption Trends</a></p>

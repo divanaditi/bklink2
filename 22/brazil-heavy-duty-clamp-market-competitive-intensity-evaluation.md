@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-heavy-duty-clamp-market-competitive-wp2df/" target="_blank">Brazil Heavy Duty Clamp Market Competitive Intensity Evaluation</a></p>

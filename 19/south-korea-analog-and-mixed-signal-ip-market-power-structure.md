@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-analog-mixed-signal-ip-market-power-structure-exnnf/" target="_blank">South Korea Analog and Mixed Signal IP Market Power Structure</a></p>

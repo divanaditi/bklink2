@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-connected-autonomous-vehicles-market-growth-7ofuf/" target="_blank">Canada Connected & Autonomous Vehicles Market Growth Projections</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terminal-automation-system-industry-40-market-adoption-oibue/" target="_blank">Terminal Automation System Industry 4.0 Market Adoption</a></p>

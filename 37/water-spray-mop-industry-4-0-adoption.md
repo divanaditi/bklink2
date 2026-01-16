@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-spray-mop-industry-40-adoption-synergy-works-strategy-qugmf/" target="_blank">Water Spray Mop Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vinyl-adhesive-market-highlights-insights-xnpaf/" target="_blank">Singapore Vinyl Adhesive Market Highlights and Insights</a></p>

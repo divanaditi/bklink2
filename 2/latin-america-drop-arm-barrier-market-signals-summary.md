@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-drop-arm-barrier-market-signals-summary-3lgpf/" target="_blank">Latin America Drop Arm Barrier Market Signals Summary</a></p>

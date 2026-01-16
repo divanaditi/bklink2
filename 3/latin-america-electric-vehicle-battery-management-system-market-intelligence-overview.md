@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-vehicle-battery-management-ssn3f/" target="_blank">Latin America Electric Vehicle Battery Management System Market Intelligence Overview</a></p>

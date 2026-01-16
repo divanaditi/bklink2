@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bulk-industrial-rock-salt-client-expectations-5giaf/" target="_blank">Brazil Bulk Industrial Rock Salt Client Expectations Shift</a></p>

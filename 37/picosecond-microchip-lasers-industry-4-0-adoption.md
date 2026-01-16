@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/picosecond-microchip-lasers-industry-40-adoption-iumnf/" target="_blank">Picosecond Microchip Lasers Industry 4.0 Adoption</a></p>

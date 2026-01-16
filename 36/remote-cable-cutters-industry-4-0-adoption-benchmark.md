@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-cable-cutters-industry-40-adoption-benchmark-connection-hub-xsqdf/" target="_blank">Remote Cable Cutters Industry 4.0 Adoption Benchmark</a></p>

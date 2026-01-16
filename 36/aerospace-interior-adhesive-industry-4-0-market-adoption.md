@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-interior-adhesive-industry-40-market-esgzf/" target="_blank">Aerospace Interior Adhesive Industry 4.0 Market Adoption</a></p>

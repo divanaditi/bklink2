@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/triuranium-octoxide-u3o8-industry-40-adoption-tw47f/" target="_blank">Triuranium Octoxide (u3o8) Industry 4.0 Adoption Benchmark</a></p>

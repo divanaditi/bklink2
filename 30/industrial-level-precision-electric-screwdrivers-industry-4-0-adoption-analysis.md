@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-level-precision-electric-screwdrivers-industry-jzhdf/" target="_blank">Industrial-level Precision Electric Screwdrivers Industry 4.0 Adoption Analysis</a></p>

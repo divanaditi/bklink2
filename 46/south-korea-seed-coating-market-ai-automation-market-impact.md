@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-seed-coating-market-ai-automation-kgqvf/" target="_blank">South Korea Seed Coating Market AI & Automation Market Impact</a></p>

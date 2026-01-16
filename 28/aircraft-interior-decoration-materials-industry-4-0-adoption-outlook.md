@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-interior-decoration-materials-industry-40-gw31f/" target="_blank">Aircraft Interior Decoration Materials Industry 4.0 Adoption Outlook</a></p>

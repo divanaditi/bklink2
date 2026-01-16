@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-commercial-healthcare-distribution-subscription-n6crf/" target="_blank">Brazil Commercial Healthcare Distribution Subscription Model Trends</a></p>

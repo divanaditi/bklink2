@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/combustible-gas-lel-detector-industry-40-adoption-xnrue/" target="_blank">Combustible Gas Lel Detector Industry 4.0 Adoption Insights</a></p>

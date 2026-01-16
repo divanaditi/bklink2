@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internal-thread-comparator-market-innovation-z3jue/" target="_blank">Internal Thread Comparator Market Innovation Readiness Assessment</a></p>

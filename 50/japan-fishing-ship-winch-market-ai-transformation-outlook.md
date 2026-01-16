@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-fishing-ship-winch-market-ai-transformation-7uzte/" target="_blank">Japan Fishing Ship Winch Market AI Transformation Outlook</a></p>

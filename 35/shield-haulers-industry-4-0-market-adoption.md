@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shield-haulers-industry-40-market-adoption-6nyfe/" target="_blank">Shield Haulers Industry 4.0 Market Adoption</a></p>

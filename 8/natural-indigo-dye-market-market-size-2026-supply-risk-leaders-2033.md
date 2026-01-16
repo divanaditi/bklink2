@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-indigo-dye-market-size-2026-supply-risk-leaders-g2pse/" target="_blank">Natural Indigo Dye Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

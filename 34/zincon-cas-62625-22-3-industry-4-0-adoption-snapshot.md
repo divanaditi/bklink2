@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zincon-cas-62625-22-3-industry-40-adoption-s1l1f/" target="_blank">Zincon Cas 62625-22-3 Industry 4.0 Adoption Snapshot</a></p>

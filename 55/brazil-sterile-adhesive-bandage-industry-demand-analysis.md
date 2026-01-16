@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sterile-adhesive-bandage-industry-demand-analysis-yssdf/" target="_blank">Brazil Sterile Adhesive Bandage Industry Demand Analysis</a></p>

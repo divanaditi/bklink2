@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-conditioning-installation-services-industry-xfupf/" target="_blank">Air Conditioning Installation Services Industry 4.0 Adoption Analysis</a></p>

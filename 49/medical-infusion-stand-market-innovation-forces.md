@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-infusion-stand-market-innovation-forces-wndyf/" target="_blank">Medical Infusion Stand Market Innovation Forces</a></p>

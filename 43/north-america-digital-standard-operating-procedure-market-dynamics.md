@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-digital-standard-operating-procedure-market-ekppf/" target="_blank">North America Digital Standard Operating Procedure Market Dynamics</a></p>

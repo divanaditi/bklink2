@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-aluminum-alloy-welding-rods-data-intelligence-cx8ef/" target="_blank">Latin America Aluminum Alloy Welding Rods Data Intelligence Evolution</a></p>

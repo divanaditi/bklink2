@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cocamide-diethanolamine-cdea-market-revenue-brands-jpzle/" target="_blank">Europe Cocamide Diethanolamine (CDEA) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

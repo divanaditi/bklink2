@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quote-to-cash-q2c-software-market-innovation-ckadf/" target="_blank">Quote-to-cash (q2c) Software Market Innovation Technology Roadmap</a></p>

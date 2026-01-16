@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turbine-flow-meters-industry-40-adoption-outlook-ovgoe/" target="_blank">Turbine Flow Meters Industry 4.0 Adoption Outlook</a></p>

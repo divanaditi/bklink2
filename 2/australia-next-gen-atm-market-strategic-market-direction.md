@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-next-gen-atm-market-strategic-erkmf/" target="_blank">Australia Next-Gen ATM Market Strategic Market Direction</a></p>

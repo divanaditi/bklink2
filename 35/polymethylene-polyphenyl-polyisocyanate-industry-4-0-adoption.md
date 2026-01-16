@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymethylene-polyphenyl-polyisocyanate-industry-40-puwff/" target="_blank">Polymethylene Polyphenyl Polyisocyanate Industry 4.0 Adoption</a></p>

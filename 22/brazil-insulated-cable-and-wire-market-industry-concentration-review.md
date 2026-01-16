@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-insulated-cable-wire-market-industry-concentration-fvwxf/" target="_blank">Brazil Insulated Cable and Wire Market Industry Concentration Review</a></p>

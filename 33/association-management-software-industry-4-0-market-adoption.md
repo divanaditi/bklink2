@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/association-management-software-industry-40-market-adoption-ld0of/" target="_blank">Association Management Software Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-security-appliances-professional-market-environmental-gultf/" target="_blank">Brazil Security Appliances Professional Market Environmental Transition Pathways</a></p>

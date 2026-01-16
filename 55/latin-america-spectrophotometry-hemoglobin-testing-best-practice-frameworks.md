@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-spectrophotometry-hemoglobin-testing-rcktf/" target="_blank">Latin America Spectrophotometry Hemoglobin Testing Best Practice Frameworks</a></p>

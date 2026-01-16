@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/life-science-analytic-software-industry-40-adoption-7tcif/" target="_blank">Life Science Analytic Software Industry 4.0 Adoption Status</a></p>

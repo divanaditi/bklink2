@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-soft-touch-lamination-films-market-mrdxf/" target="_blank">Singapore Soft Touch Lamination Films Market Trends Summary</a></p>

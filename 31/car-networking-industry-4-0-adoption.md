@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-networking-industry-40-adoption-insightful-data-driven-hub-auese/" target="_blank">Car Networking Industry 4.0 Adoption</a></p>

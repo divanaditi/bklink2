@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-organic-coatings-market-industry-competition-hpcif/" target="_blank">Malaysia Organic Coatings Market Industry Competition Overview</a></p>

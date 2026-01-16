@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoresist-radiometer-industry-40-adoption-landscape-r2fnf/" target="_blank">Photoresist Radiometer Industry 4.0 Adoption Landscape</a></p>

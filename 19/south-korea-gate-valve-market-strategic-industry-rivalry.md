@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gate-valve-market-strategic-industry-wb6gf/" target="_blank">South Korea Gate Valve Market Strategic Industry Rivalry</a></p>

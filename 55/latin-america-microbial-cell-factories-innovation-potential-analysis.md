@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-microbial-cell-factories-innovation-8jgcf/" target="_blank">Latin America Microbial Cell Factories Innovation Potential Analysis</a></p>

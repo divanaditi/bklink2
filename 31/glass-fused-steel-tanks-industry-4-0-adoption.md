@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-fused-steel-tanks-industry-40-adoption-lexiqg-systems-d95we/" target="_blank">Glass Fused Steel Tanks Industry 4.0 Adoption</a></p>

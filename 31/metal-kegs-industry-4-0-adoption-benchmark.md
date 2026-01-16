@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-kegs-industry-40-adoption-benchmark-brightfutures-energy-data-y1mge/" target="_blank">Metal Kegs Industry 4.0 Adoption Benchmark</a></p>

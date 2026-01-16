@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bromobenzene-industry-40-adoption-benchmark-lexexn-nexal-network-0ibbe/" target="_blank">Bromobenzene Industry 4.0 Adoption Benchmark</a></p>

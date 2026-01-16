@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wind-turbine-nose-cones-market-service-analysis-ja4nf/" target="_blank">South Korea Wind Turbine Nose Cones Market Service Analysis</a></p>

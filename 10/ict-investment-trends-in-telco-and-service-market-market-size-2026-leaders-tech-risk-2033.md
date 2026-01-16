@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ict-investment-trends-telco-service-market-size-2026-leaders-8qs5f/" target="_blank">ICT Investment Trends in Telco and Service Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-carts-industry-40-adoption-jmsbe/" target="_blank">Industrial Carts Industry 4.0 Adoption</a></p>

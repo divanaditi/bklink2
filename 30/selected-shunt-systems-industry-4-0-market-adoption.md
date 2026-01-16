@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/selected-shunt-systems-industry-40-market-13rwf/" target="_blank">Selected Shunt Systems Industry 4.0 Market Adoption</a></p>

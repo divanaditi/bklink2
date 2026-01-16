@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-power-system-industry-40-adoption-benchmark-rn6bf/" target="_blank">Electric Power System Industry 4.0 Adoption Benchmark</a></p>

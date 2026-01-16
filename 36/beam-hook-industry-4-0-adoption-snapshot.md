@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beam-hook-industry-40-adoption-snapshot-insightful-analyst-trends-iqc1f/" target="_blank">Beam Hook Industry 4.0 Adoption Snapshot</a></p>

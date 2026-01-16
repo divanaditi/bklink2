@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-kd-pharma-marine-ingredients-market-segments-revenue-jrxfe/" target="_blank">Europe KD Pharma (Marine Ingredients) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stannous-sulfate-industry-40-adoption-analysis-strategictrack-cloof/" target="_blank">Stannous Sulfate Industry 4.0 Adoption Analysis</a></p>

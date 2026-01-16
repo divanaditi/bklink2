@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mice-meetings-incentives-conferences-exhibitions-f8eqf/" target="_blank">Mice (meetings, Incentives, Conferences, Exhibitions) Industry 4.0 Adoption Insights</a></p>

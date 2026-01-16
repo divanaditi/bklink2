@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-synthetic-polymer-thickener-market-environmental-kzwaf/" target="_blank">Japan Synthetic Polymer Thickener Market Environmental Impact Assessment</a></p>

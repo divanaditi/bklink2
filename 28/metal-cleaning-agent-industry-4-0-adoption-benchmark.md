@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-cleaning-agent-industry-40-adoption-benchmark-noonf/" target="_blank">Metal Cleaning Agent Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-united-states-european-union-china-hydrolysed-wjuyf/" target="_blank">Australia (United States, European Union and China) Hydrolysed Vegetable Protein (HVP) Market Investment Summary</a></p>

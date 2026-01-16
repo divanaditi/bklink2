@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peritoneal-dialysis-fluid-bag-industry-40-adoption-3k9hf/" target="_blank">Peritoneal Dialysis Fluid Bag Industry 4.0 Adoption Insights</a></p>

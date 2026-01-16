@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-navigation-site-market-ai-adoption-barriers-lexiqg-labs-wwsue/" target="_blank">South Korea Navigation Site Market AI Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-zener-diodes-industry-40-adoption-90hpf/" target="_blank">Automotive Zener Diodes Industry 4.0 Adoption</a></p>

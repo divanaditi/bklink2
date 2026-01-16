@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scotch-whisky-market-size-2026-leaders-tech-jhc7f/" target="_blank">Scotch Whisky Market Market Size 2026 | Leaders, Tech & Supply 2033</a></p>

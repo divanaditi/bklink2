@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-low-temperature-laminated-glass-market-nermf/" target="_blank">Brazil Low Temperature Laminated Glass Market Industry Competitive Dynamics</a></p>

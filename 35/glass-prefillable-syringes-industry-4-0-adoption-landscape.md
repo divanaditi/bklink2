@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-prefillable-syringes-industry-40-adoption-landscape-rduke/" target="_blank">Glass Prefillable Syringes Industry 4.0 Adoption Landscape</a></p>

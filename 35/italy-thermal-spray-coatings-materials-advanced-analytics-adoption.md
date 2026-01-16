@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-thermal-spray-coatings-materials-o0hse/" target="_blank">Italy Thermal Spray Coatings Materials Advanced Analytics Adoption</a></p>

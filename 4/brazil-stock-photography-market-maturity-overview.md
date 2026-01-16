@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stock-photography-market-maturity-overview-intelsurvey-gqllf/" target="_blank">Brazil Stock Photography Market Maturity Overview</a></p>

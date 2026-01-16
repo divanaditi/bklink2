@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-projector-industry-40-adoption-benchmark-5dine/" target="_blank">Commercial Projector Industry 4.0 Adoption Benchmark</a></p>

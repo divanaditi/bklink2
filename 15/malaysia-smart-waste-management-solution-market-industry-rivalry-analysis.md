@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-smart-waste-management-solution-market-industry-oqy9f/" target="_blank">Malaysia Smart Waste Management Solution Market Industry Rivalry Analysis</a></p>

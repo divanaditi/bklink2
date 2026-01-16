@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphene-electric-heating-film-industry-fcjue/" target="_blank">Graphene Electric Heating Film Industry 4.0 Adoption Outlook</a></p>

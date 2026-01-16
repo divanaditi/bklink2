@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-implants-fillers-industry-40-adoption-txg8f/" target="_blank">Facial Implants And Fillers Industry 4.0 Adoption Landscape</a></p>

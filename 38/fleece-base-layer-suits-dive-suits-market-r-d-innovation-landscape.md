@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fleece-base-layer-suits-dive-market-rd-innovation-zl6nf/" target="_blank">Fleece Base Layer Suits (dive Suits) Market R&D Innovation Landscape</a></p>

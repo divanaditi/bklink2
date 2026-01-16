@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryogenic-turboexpanders-industry-40-adoption-gtise/" target="_blank">Cryogenic Turboexpanders Industry 4.0 Adoption</a></p>

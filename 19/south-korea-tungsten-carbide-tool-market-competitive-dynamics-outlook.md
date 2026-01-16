@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-tungsten-carbide-tool-market-competitive-7lxcf/" target="_blank">South Korea Tungsten Carbide Tool Market Competitive Dynamics Outlook</a></p>

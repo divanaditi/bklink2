@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-optic-outlet-box-industry-40-adoption-trends-v6czf/" target="_blank">Fiber Optic Outlet Box Industry 4.0 Adoption Trends</a></p>

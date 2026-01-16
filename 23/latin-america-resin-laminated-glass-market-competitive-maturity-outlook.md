@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-resin-laminated-glass-market-competitive-vt52f/" target="_blank">Latin America Resin Laminated Glass Market Competitive Maturity Outlook</a></p>

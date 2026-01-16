@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kids-winter-clothing-industry-40-market-adoption-axusq-synix-group-lje7f/" target="_blank">Kids Winter Clothing Industry 4.0 Market Adoption</a></p>

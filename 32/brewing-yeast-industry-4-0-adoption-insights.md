@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brewing-yeast-industry-40-adoption-insights-consumeredge-analytics-qbggf/" target="_blank">Brewing Yeast Industry 4.0 Adoption Insights</a></p>

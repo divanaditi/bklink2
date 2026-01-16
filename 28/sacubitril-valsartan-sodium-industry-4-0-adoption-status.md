@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sacubitril-valsartan-sodium-industry-40-adoption-6qz7f/" target="_blank">Sacubitril Valsartan Sodium Industry 4.0 Adoption Status</a></p>

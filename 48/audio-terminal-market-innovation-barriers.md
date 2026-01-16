@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/audio-terminal-market-innovation-barriers-technology-research-trend-bo3bf/" target="_blank">Audio Terminal Market Innovation Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tanned-leather-market-innovation-trends-audience-compass-fzvpe/" target="_blank">Tanned Leather Market Innovation Trends</a></p>

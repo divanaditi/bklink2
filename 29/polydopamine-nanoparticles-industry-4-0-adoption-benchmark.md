@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polydopamine-nanoparticles-industry-40-adoption-benchmark-inr8f/" target="_blank">Polydopamine Nanoparticles Industry 4.0 Adoption Benchmark</a></p>

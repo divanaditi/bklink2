@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-mold-steel-industry-40-adoption-dox0f/" target="_blank">High Temperature Mold Steel Industry 4.0 Adoption</a></p>

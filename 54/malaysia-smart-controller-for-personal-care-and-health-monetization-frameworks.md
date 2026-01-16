@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-smart-controller-personal-care-health-monetization-ij5zc/" target="_blank">Malaysia Smart Controller For Personal Care And Health Monetization Frameworks</a></p>

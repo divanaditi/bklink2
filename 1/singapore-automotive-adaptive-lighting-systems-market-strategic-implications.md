@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-adaptive-lighting-systems-market-strategic-ldrcf/" target="_blank">Singapore Automotive Adaptive Lighting Systems Market Strategic Implications</a></p>

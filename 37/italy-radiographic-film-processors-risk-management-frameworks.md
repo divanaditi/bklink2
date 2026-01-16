@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-radiographic-film-processors-risk-management-frameworks-lko0f/" target="_blank">Italy Radiographic Film Processors Risk Management Frameworks</a></p>

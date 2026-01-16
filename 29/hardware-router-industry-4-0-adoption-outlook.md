@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hardware-router-industry-40-adoption-pxlhf/" target="_blank">Hardware Router Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-oxygen-based-tunable-diode-laser-analyzer-sme-9r3mf/" target="_blank">Spain Oxygen-based Tunable Diode Laser Analyzer SME Adoption Landscape</a></p>

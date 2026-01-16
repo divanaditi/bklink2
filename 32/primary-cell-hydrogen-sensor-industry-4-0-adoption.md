@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-cell-hydrogen-sensor-industry-40-adoption-nhm9f/" target="_blank">Primary Cell Hydrogen Sensor Industry 4.0 Adoption</a></p>

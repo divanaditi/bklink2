@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-outdoor-gas-insulated-switchgear-6qdnf/" target="_blank">Latin America Outdoor Gas Insulated Switchgear Market Competitive Landscape Overview</a></p>

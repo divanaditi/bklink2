@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-dynamic-creative-optimization-dco-market-n0mfe/" target="_blank">Latin America Dynamic Creative Optimization (DCO) Market Industry Competition Snapshot</a></p>

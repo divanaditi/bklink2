@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-solar-photovoltaic-sound-barrier-operational-wgqpf/" target="_blank">Brazil Solar Photovoltaic Sound Barrier Operational Bottlenecks</a></p>

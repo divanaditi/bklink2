@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-low-energy-microcontroller-industry-40-market-rajwf/" target="_blank">Bluetooth Low Energy Microcontroller Industry 4.0 Market Adoption</a></p>

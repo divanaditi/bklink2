@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-outdoor-resistance-thermometers-xs4ce/" target="_blank">Australia Outdoor Resistance Thermometers Market Automation Scalability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/web-based-real-time-communication-market-innovation-ilrdf/" target="_blank">Web-based Real-time Communication Market Innovation Deployment Trends</a></p>

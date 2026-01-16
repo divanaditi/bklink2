@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-gaming-keyboard-industry-40-adoption-pzh7f/" target="_blank">Bluetooth Gaming Keyboard Industry 4.0 Adoption Analysis</a></p>

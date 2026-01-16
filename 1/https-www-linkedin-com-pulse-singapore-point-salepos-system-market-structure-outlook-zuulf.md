@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-point-salepos-system-market-structure-outlook-zuulf/" target="_blank">https://www.linkedin.com/pulse/singapore-point-salepos-system-market-structure-outlook-zuulf/</a></p>

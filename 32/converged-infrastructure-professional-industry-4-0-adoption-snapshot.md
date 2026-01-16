@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/converged-infrastructure-professional-gkcdf/" target="_blank">Converged Infrastructure Professional Industry 4.0 Adoption Snapshot</a></p>

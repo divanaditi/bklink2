@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermoluminescent-instrument-industry-40-adoption-6pbvf/" target="_blank">Thermoluminescent Instrument Industry 4.0 Adoption Benchmark</a></p>

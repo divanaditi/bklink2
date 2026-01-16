@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tibial-nailing-system-industry-40-adoption-7cyhf/" target="_blank">Tibial Nailing System Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ship-deck-market-strategic-9p7bf/" target="_blank">Middle East and Africa Ship Deck Market Strategic Market Snapshot</a></p>

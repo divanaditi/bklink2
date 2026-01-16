@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/active-rfid-tags-industry-40-market-adoption-ziuyf/" target="_blank">Active Rfid Tags Industry 4.0 Market Adoption</a></p>

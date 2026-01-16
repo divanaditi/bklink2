@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-sorbate-solution-40-industry-adoption-vf3cf/" target="_blank">Potassium Sorbate Solution 40% Industry 4.0 Adoption Status</a></p>

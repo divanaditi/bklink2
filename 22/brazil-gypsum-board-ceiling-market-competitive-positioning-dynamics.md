@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gypsum-board-ceiling-market-competitive-tnlbf/" target="_blank">Brazil Gypsum Board Ceiling Market Competitive Positioning Dynamics</a></p>

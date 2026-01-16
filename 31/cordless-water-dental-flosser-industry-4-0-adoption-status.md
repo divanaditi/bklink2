@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cordless-water-dental-flosser-industry-40-adoption-crape/" target="_blank">Cordless Water Dental Flosser Industry 4.0 Adoption Status</a></p>

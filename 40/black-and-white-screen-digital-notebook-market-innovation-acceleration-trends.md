@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/black-white-screen-digital-notebook-market-innovation-xafte/" target="_blank">Black And White Screen Digital Notebook Market Innovation Acceleration Trends</a></p>

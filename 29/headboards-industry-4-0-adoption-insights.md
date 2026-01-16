@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/headboards-industry-40-adoption-insights-visionary-data-architects-bfwcf/" target="_blank">Headboards Industry 4.0 Adoption Insights</a></p>

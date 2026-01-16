@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chloramphenicol-palmitate-cas-530-43-8-industry-wiulf/" target="_blank">Chloramphenicol Palmitate Cas 530-43-8 Industry 4.0 Adoption Insights</a></p>

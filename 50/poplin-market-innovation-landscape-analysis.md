@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poplin-market-innovation-landscape-analysis-lexext-network-zly4e/" target="_blank">Poplin Market Innovation Landscape Analysis</a></p>

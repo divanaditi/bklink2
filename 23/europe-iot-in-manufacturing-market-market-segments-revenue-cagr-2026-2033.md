@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-iot-manufacturing-market-segments-revenue-pjjrf/" target="_blank">Europe IoT In Manufacturing Market Market Segments, Revenue & CAGR 2026-2033</a></p>

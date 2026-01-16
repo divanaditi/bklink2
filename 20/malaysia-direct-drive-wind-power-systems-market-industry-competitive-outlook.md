@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-direct-drive-wind-power-systems-market-industry-ypwaf/" target="_blank">Malaysia Direct-Drive Wind Power Systems Market Industry Competitive Outlook</a></p>

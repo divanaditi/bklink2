@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spermidine-trihydrochloride-industry-40-adoption-outlook-qpetf/" target="_blank">Spermidine Trihydrochloride Industry 4.0 Adoption Outlook</a></p>

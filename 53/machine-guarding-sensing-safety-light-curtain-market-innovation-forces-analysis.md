@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/machine-guarding-sensing-safety-light-curtain-market-cjx4e/" target="_blank">Machine Guarding Sensing Safety Light Curtain Market Innovation Forces Analysis</a></p>

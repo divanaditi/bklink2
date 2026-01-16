@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/powder-metallurgy-soft-magnetic-alloys-industry-kylcf/" target="_blank">Powder Metallurgy Soft-magnetic Alloys Industry 4.0 Adoption Outlook</a></p>

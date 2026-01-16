@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solar-cell-materials-market-strategic-r62ff/" target="_blank">Singapore Solar Cell Materials Market Strategic Market Competition</a></p>

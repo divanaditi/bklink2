@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-medical-cart-industry-40-adoption-benchmark-2f8ae/" target="_blank">Dental Medical Cart Industry 4.0 Adoption Benchmark</a></p>

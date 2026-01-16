@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rose-essence-industry-40-adoption-outlook-yqtpf/" target="_blank">Rose Essence Industry 4.0 Adoption Outlook</a></p>

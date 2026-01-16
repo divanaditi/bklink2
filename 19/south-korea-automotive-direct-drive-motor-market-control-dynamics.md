@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-direct-drive-motor-market-control-9ctff/" target="_blank">South Korea Automotive Direct Drive Motor Market Control Dynamics</a></p>

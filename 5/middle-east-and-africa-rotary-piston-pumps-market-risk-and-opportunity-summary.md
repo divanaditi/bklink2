@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-rotary-piston-pumps-market-f4y3f/" target="_blank">Middle East and Africa Rotary Piston Pumps Market Risk and Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-legal-management-software-market-environmental-ofd8f/" target="_blank">Singapore Legal Management Software Market Environmental Impact Intelligence</a></p>

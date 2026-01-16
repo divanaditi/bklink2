@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/combined-angiography-industry-40-adoption-nexyns-holdings-ppxkf/" target="_blank">Combined Angiography Industry 4.0 Adoption</a></p>

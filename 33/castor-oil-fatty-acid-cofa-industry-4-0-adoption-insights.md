@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/castor-oil-fatty-acid-cofa-industry-40-adoption-u4wqf/" target="_blank">Castor Oil Fatty Acid (cofa) Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palm-kernel-oill-based-natural-fatty-acid-market-innovation-sl3pf/" target="_blank">Palm Kernel Oill Based Natural Fatty Acid Market Innovation Value Creation</a></p>

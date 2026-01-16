@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-coolant-hose-market-direction-is6mf/" target="_blank">Singapore Automotive Coolant Hose Market Direction Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-hockey-products-industry-40-adoption-snapshot-pcqnf/" target="_blank">Ice Hockey Products Industry 4.0 Adoption Snapshot</a></p>

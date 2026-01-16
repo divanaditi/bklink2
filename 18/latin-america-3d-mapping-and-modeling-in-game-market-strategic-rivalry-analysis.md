@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3d-mapping-modeling-game-market-strategic-jcble/" target="_blank">Latin America 3D Mapping and Modeling in Game Market Strategic Rivalry Analysis</a></p>

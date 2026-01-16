@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/material-identification-positioning-technology-ygarf/" target="_blank">Material Identification And Positioning Technology Industry 4.0 Adoption Snapshot</a></p>

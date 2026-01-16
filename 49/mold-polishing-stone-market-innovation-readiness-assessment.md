@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mold-polishing-stone-market-innovation-readiness-pkyaf/" target="_blank">Mold Polishing Stone Market Innovation Readiness Assessment</a></p>

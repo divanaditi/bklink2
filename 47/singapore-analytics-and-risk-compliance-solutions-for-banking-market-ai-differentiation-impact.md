@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-analytics-risk-compliance-solutions-yxqqe/" target="_blank">Singapore Analytics and Risk Compliance Solutions for Banking Market AI Differentiation Impact</a></p>

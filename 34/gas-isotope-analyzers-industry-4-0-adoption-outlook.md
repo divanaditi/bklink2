@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-isotope-analyzers-industry-40-adoption-outlook-datasage-market-5icse/" target="_blank">Gas Isotope Analyzers Industry 4.0 Adoption Outlook</a></p>

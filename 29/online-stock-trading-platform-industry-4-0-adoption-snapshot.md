@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-stock-trading-platform-industry-40-adoption-mfyrf/" target="_blank">Online Stock Trading Platform Industry 4.0 Adoption Snapshot</a></p>

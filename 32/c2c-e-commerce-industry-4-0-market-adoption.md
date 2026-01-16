@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/c2c-e-commerce-industry-40-market-adoption-targeted-trends-e9ppf/" target="_blank">C2c E-commerce Industry 4.0 Market Adoption</a></p>

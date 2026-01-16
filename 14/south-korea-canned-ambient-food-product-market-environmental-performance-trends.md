@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cannedambient-food-product-market-environmental-ffmxf/" target="_blank">South Korea Canned/ambient Food Product Market Environmental Performance Trends</a></p>

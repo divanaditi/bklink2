@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-modular-plc-marine-market-innovation-investment-ypine/" target="_blank">Compact And Modular Plc For Marine Market Innovation Investment Outlook</a></p>

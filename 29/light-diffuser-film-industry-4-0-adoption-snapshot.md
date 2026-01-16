@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-diffuser-film-industry-40-adoption-snapshot-web-wave-trends-dtxef/" target="_blank">Light Diffuser Film Industry 4.0 Adoption Snapshot</a></p>

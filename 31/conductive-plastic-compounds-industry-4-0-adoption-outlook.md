@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conductive-plastic-compounds-industry-8b1qe/" target="_blank">Conductive Plastic Compounds Industry 4.0 Adoption Outlook</a></p>

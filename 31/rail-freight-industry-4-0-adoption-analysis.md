@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rail-freight-industry-40-adoption-analysis-pulselogic-research-om9ue/" target="_blank">Rail Freight Industry 4.0 Adoption Analysis</a></p>

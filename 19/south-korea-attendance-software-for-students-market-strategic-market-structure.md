@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-attendance-software-students-market-strategic-rmlxf/" target="_blank">South Korea Attendance Software for Students Market Strategic Market Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3d-x-ray-baggage-scanner-future-readiness-yl8uf/" target="_blank">Latin America 3d X-ray Baggage Scanner Future Readiness Index</a></p>

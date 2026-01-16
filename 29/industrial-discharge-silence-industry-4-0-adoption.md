@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-discharge-silence-industry-40-adoption-viscora-research-wtr7f/" target="_blank">Industrial Discharge Silence Industry 4.0 Adoption</a></p>

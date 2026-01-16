@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rooftop-grease-containment-system-industry-40-adoption-nnulf/" target="_blank">Rooftop Grease Containment System Industry 4.0 Adoption Status</a></p>

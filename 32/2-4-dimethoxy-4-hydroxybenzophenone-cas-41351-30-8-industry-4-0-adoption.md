@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/24-dimethoxy-4-hydroxybenzophenone-cas-41351-30-8-ne1pf/" target="_blank">2,4-dimethoxy-4'-hydroxybenzophenone Cas 41351-30-8 Industry 4.0 Adoption</a></p>

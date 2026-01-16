@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refractory-ramming-material-industry-p5kdf/" target="_blank">Refractory Ramming Material Industry 4.0 Adoption Trends</a></p>

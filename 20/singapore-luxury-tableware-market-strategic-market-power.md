@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-luxury-tableware-market-strategic-power-pillar-insights-ztcqf/" target="_blank">Singapore Luxury Tableware Market Strategic Market Power</a></p>

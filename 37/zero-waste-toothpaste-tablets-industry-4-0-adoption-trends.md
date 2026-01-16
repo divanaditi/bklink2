@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zero-waste-toothpaste-tablets-industry-40-adoption-1fwaf/" target="_blank">Zero Waste Toothpaste Tablets Industry 4.0 Adoption Trends</a></p>

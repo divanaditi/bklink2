@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transformer-oil-testers-industry-40-adoption-landscape-osulf/" target="_blank">Transformer Oil Testers Industry 4.0 Adoption Landscape</a></p>

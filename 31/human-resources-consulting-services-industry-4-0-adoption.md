@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/human-resources-consulting-services-industry-ug0te/" target="_blank">Human Resources Consulting Services Industry 4.0 Adoption</a></p>

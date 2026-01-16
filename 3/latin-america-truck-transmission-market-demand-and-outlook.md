@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-truck-transmission-market-demand-osbbf/" target="_blank">Latin America Truck Transmission Market Demand and Outlook</a></p>

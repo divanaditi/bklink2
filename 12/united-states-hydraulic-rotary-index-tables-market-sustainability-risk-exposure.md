@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-hydraulic-rotary-index-tables-market-uypof/" target="_blank">United States Hydraulic Rotary Index Tables Market Sustainability Risk Exposure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-weather-surveillance-radar-market-industry-power-vfg5e/" target="_blank">Brazil Weather Surveillance Radar Market Industry Power Balance</a></p>

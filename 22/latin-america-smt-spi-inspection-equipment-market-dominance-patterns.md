@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smt-spi-inspection-equipment-jsl9f/" target="_blank">Latin America SMT SPI Inspection Equipment Market Dominance Patterns</a></p>

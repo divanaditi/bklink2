@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-drilling-completion-fluids-market-competitive-26jof/" target="_blank">Malaysia Drilling & Completion Fluids Market Competitive Dynamics Snapshot</a></p>

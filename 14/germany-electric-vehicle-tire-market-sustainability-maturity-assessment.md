@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electric-vehicle-tire-market-sustainability-erane/" target="_blank">Germany Electric Vehicle Tire Market Sustainability Maturity Assessment</a></p>

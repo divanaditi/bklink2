@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tomato-concentrate-industry-40-market-adoption-qww0f/" target="_blank">Tomato Concentrate Industry 4.0 Market Adoption</a></p>

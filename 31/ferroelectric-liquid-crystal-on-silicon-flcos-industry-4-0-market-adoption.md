@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferroelectric-liquid-crystal-silicon-flcos-industry-5pdxf/" target="_blank">Ferroelectric Liquid Crystal On Silicon (flcos) Industry 4.0 Market Adoption</a></p>

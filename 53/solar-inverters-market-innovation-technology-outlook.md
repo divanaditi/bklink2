@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-inverters-market-innovation-technology-outlook-axeru-labs-twhqf/" target="_blank">Solar Inverters Market Innovation Technology Outlook</a></p>

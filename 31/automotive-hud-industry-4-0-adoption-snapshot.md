@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-hud-industry-40-adoption-snapshot-lexexy-partners-0dref/" target="_blank">Automotive Hud Industry 4.0 Adoption Snapshot</a></p>

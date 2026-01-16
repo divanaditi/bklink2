@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-mode-rgb-keyboard-industry-40-adoption-x8myf/" target="_blank">Multi-mode Rgb Keyboard Industry 4.0 Adoption Outlook</a></p>

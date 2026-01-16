@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/walnut-peel-extract-industry-40-adoption-benchmark-onfyf/" target="_blank">Walnut Peel Extract Industry 4.0 Adoption Benchmark</a></p>

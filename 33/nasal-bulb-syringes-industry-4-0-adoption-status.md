@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nasal-bulb-syringes-industry-40-adoption-status-2e2wf/" target="_blank">Nasal Bulb Syringes Industry 4.0 Adoption Status</a></p>

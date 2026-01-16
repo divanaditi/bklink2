@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switch-circuit-breaker-market-innovation-hhttf/" target="_blank">Switch Circuit Breaker Market Innovation Capability Assessment</a></p>

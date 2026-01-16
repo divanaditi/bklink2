@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-doorway-threshold-ramps-wheelchair-sme-adoption-tcbtf/" target="_blank">Australia Doorway Threshold Ramps For Wheelchair SME Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vinyl-composition-flooring-industry-40-adoption-uvwve/" target="_blank">Vinyl Composition Flooring Industry 4.0 Adoption Snapshot</a></p>

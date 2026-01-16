@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kayak-paddles-market-strategic-rivalry-1s4hf/" target="_blank">Latin America Kayak Paddles Market Strategic Rivalry Landscape</a></p>

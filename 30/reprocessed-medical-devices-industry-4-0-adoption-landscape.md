@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reprocessed-medical-devices-industry-40-adoption-erkkf/" target="_blank">Reprocessed Medical Devices Industry 4.0 Adoption Landscape</a></p>

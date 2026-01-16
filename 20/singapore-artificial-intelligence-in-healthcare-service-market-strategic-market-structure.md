@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-artificial-intelligence-healthcare-u8wyf/" target="_blank">Singapore Artificial Intelligence In Healthcare Service Market Strategic Market Structure</a></p>

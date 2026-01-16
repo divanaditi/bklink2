@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-speed-cnc-turning-center-compliance-e0vgf/" target="_blank">Australia High Speed Cnc Turning Center Compliance Readiness Assessment</a></p>

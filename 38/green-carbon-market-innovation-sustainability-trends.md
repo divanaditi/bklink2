@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-carbon-market-innovation-sustainability-trends-dfv1f/" target="_blank">Green Carbon Market Innovation Sustainability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seafood-traceability-softwares-professional-market-innovation-ctrve/" target="_blank">Seafood Traceability Softwares Professional Market Innovation Competitive Impact</a></p>

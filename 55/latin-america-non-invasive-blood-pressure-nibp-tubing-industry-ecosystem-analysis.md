@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-invasive-blood-pressure-nibp-tubing-industry-zchff/" target="_blank">Latin America Non-invasive Blood Pressure (nibp) Tubing Industry Ecosystem Analysis</a></p>

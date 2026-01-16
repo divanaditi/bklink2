@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-naphtha-catalyst-strategic-alignment-nstaf/" target="_blank">Brazil Naphtha Catalyst Strategic Alignment Factors</a></p>

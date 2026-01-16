@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-airway-devices-industry-40-adoption-status-vdfqf/" target="_blank">Artificial Airway Devices Industry 4.0 Adoption Status</a></p>

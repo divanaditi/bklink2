@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stack-vended-tumble-dryers-industry-40-adoption-xipjf/" target="_blank">Stack Vended Tumble Dryers Industry 4.0 Adoption Landscape</a></p>

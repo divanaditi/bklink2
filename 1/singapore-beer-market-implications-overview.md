@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-beer-market-implications-overview-saas-industry-research-jshsf/" target="_blank">Singapore Beer Market Implications Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blue-laser-diodes-lds-processing-market-innovation-yegve/" target="_blank">Blue Laser Diodes (blue Lds) For Laser Processing Market Innovation Adoption Barriers</a></p>

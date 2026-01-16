@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-aseptic-transfer-system-industry-40-adoption-lysqf/" target="_blank">Liquid Aseptic Transfer System Industry 4.0 Adoption Snapshot</a></p>

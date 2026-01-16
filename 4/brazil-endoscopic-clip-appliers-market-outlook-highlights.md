@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-endoscopic-clip-appliers-market-outlook-highlights-kylsf/" target="_blank">Brazil Endoscopic Clip Appliers Market Outlook Highlights</a></p>

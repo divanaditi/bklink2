@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capitalmarkets-globalmarkets-emergingmarkets-dn3se/" target="_blank">#CapitalMarkets #GlobalMarkets #EmergingMarkets #EconomicOutlook #IndustryGrowth #MarketOutlook #SupplyChain #TradeAnalysis #ArtificialIntelligence #A</a></p>

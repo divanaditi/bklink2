@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-cable-industry-40-adoption-outlook-axixl-global-reports-qoksf/" target="_blank">Power Cable Industry 4.0 Adoption Outlook</a></p>

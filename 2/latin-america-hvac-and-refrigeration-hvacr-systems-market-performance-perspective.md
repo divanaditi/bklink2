@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hvac-refrigeration-hvacr-systems-market-qv02f/" target="_blank">Latin America HVAC and Refrigeration (HVACR) Systems Market Performance Perspective</a></p>

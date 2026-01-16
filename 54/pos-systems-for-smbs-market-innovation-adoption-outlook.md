@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pos-systems-smbs-market-innovation-adoption-outlook-7s3pf/" target="_blank">Pos Systems For Smbs Market Innovation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-sigmoidoscope-industry-40-adoption-landscape-lwaof/" target="_blank">Flexible Sigmoidoscope Industry 4.0 Adoption Landscape</a></p>

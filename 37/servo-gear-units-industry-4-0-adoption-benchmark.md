@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/servo-gear-units-industry-40-adoption-benchmark-xcbmf/" target="_blank">Servo Gear Units Industry 4.0 Adoption Benchmark</a></p>

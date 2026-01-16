@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-2-cyanopyrazine-cas-19847-12-2-tool-modernization-8nmxf/" target="_blank">Spain 2-cyanopyrazine (cas 19847-12-2) Tool Modernization Landscape</a></p>

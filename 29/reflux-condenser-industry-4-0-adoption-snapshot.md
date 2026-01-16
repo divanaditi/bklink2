@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reflux-condenser-industry-40-adoption-snapshot-stratalc-dynamics-v7fif/" target="_blank">Reflux Condenser Industry 4.0 Adoption Snapshot</a></p>

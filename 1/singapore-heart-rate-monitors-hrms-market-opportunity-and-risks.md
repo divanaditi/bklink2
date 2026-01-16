@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-heart-rate-monitors-hrms-market-opportunity-d5dxf/" target="_blank">Singapore Heart Rate Monitors (HRMs) Market Opportunity and Risks</a></p>

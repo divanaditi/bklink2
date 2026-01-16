@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-layn-antibody-platform-integration-c2tkf/" target="_blank">Singapore Covid-19 Layn Antibody Platform Integration Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switch-guard-market-innovation-outlook-quantynk-stratiq-group-yfpwf/" target="_blank">Switch Guard Market Innovation Outlook</a></p>

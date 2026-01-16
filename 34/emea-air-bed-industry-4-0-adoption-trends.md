@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emea-air-bed-industry-40-adoption-trends-innovations-horizon-market-bk53f/" target="_blank">Emea Air Bed Industry 4.0 Adoption Trends</a></p>

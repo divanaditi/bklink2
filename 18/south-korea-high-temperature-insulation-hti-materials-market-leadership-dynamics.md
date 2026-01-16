@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-high-temperature-insulation-hti-ouwkf/" target="_blank">South Korea High Temperature Insulation (HTI) Materials Market Leadership Dynamics</a></p>

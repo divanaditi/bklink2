@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermal-analysis-equipment-zvstf/" target="_blank">Latin America Thermal Analysis Equipment Market Strategic Rivalry Landscape</a></p>

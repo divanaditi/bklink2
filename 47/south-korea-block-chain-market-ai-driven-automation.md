@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-block-chain-market-ai-driven-automation-7ysfe/" target="_blank">South Korea Block Chain Market AI-Driven Automation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrochemical-valve-industry-40-adoption-benchmark-sxh6f/" target="_blank">Electrochemical Valve Industry 4.0 Adoption Benchmark</a></p>

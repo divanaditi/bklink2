@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-acute-intermittent-porphyria-treatment-fv5ff/" target="_blank">Europe Acute Intermittent Porphyria Treatment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

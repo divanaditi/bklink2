@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-internet-things-healthcare-market-competitive-pekwf/" target="_blank">Australia Internet of Things in Healthcare Market Competitive Dynamics</a></p>

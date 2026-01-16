@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-financing-platform-smbs-market-landscape-vxokf/" target="_blank">Brazil Online Financing Platform for SMBs Market Landscape Overview</a></p>

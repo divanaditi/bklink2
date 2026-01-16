@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spacecraft-professional-market-innovation-industry-s1ekf/" target="_blank">Spacecraft Professional Market Innovation Industry Outlook</a></p>

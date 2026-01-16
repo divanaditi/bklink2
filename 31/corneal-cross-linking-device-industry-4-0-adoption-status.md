@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corneal-cross-linking-device-industry-40-adoption-status-a7que/" target="_blank">Corneal Cross Linking Device Industry 4.0 Adoption Status</a></p>

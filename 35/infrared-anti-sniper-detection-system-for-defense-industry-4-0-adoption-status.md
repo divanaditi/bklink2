@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-anti-sniper-detection-system-defense-industry-ahdfe/" target="_blank">Infrared Anti Sniper Detection System For Defense Industry 4.0 Adoption Status</a></p>

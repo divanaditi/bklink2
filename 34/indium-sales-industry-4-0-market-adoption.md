@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indium-sales-industry-40-market-adoption-lexiqc-labs-ebxee/" target="_blank">Indium Sales Industry 4.0 Market Adoption</a></p>

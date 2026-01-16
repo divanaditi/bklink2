@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-dhqd2phal-cas-140853-10-7-strategic-recommendations-luc4f/" target="_blank">Spain (dhqd)2phal Cas 140853-10-7 Strategic Recommendations</a></p>

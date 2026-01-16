@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fghp-laminated-substrate-industry-40-market-adoption-mogbe/" target="_blank">Fghp Laminated Substrate Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-getters-market-sustainability-evolution-lexiqp-axix-group-jxdne/" target="_blank">Germany Getters Market Sustainability Evolution</a></p>

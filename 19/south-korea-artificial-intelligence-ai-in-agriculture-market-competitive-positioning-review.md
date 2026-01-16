@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-artificial-intelligence-ai-agriculture-0qm3f/" target="_blank">South Korea Artificial Intelligence (AI) in Agriculture Market Competitive Positioning Review</a></p>

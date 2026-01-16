@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-plasma-feed-market-power-landscape-global-data-compass-fmspf/" target="_blank">Brazil Plasma Feed Market Power Landscape</a></p>

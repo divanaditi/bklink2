@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shoe-wax-polish-industry-40-market-adoption-consumer-trend-watch-2408e/" target="_blank">Shoe Wax Polish Industry 4.0 Market Adoption</a></p>

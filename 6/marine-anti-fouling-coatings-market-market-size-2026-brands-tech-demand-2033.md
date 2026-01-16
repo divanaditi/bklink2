@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-anti-fouling-coatings-market-zrvkf/" target="_blank">Marine Anti Fouling Coatings Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

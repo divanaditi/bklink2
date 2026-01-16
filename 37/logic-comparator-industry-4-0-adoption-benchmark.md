@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/logic-comparator-industry-40-adoption-benchmark-wsqjf/" target="_blank">Logic Comparator Industry 4.0 Adoption Benchmark</a></p>

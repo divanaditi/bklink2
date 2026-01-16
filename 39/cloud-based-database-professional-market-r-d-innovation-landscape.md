@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-database-professional-market-rd-innovation-tclie/" target="_blank">Cloud-based Database Professional Market R&D Innovation Landscape</a></p>

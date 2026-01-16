@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-plastic-dinnerware-market-ma-1mpkf/" target="_blank">France Plastic Dinnerware Market M&A Activity</a></p>

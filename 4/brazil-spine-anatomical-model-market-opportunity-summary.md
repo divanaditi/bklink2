@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-spine-anatomical-model-market-opportunity-czxqf/" target="_blank">Brazil Spine Anatomical Model Market Opportunity Summary</a></p>

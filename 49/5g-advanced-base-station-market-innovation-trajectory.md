@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-advanced-base-station-market-innovation-gersf/" target="_blank">5g-advanced Base Station Market Innovation Trajectory</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-crystal-filter-industry-40-adoption-landscape-researchohub-3gklf/" target="_blank">Military Crystal Filter Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-padlock-industry-40-market-adoption-4vqpf/" target="_blank">Smart Padlock Industry 4.0 Market Adoption</a></p>

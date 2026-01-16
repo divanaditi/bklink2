@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cod-fish-oil-industry-40-market-adoption-cleryn-business-solutions-s5khf/" target="_blank">Cod Fish Oil Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-blood-group-typing-market-segments-revenue-xbe7f/" target="_blank">Europe Blood Group Typing Market Market Segments, Revenue & CAGR 2026-2033</a></p>

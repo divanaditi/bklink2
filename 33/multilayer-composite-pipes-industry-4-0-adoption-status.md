@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multilayer-composite-pipes-industry-40-adoption-status-xfibf/" target="_blank">Multilayer Composite Pipes Industry 4.0 Adoption Status</a></p>

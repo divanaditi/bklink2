@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polyurethane-coating-market-automation-oekre/" target="_blank">Australia Polyurethane Coating Market Automation Adoption Outlook</a></p>

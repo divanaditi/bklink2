@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuel-cell-boat-industry-40-adoption-outlook-lexerp-nexex-partners-nkake/" target="_blank">Fuel Cell Boat Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-air-source-heat-pump-drying-6lm0f/" target="_blank">Australia Air Source Heat Pump For Drying Funding and Capital Trends</a></p>

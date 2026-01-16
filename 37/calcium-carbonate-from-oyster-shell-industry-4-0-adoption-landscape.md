@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calcium-carbonate-from-oyster-shell-industry-40-adoption-laief/" target="_blank">Calcium Carbonate From Oyster Shell Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isobutyl-2-butenoate-cas-589-66-2-market-technology-ty3af/" target="_blank">Isobutyl 2-butenoate Cas 589-66-2 Market Technology Adoption Landscape</a></p>

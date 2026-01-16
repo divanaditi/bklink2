@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-obstetrics-gynecology-stretchers-madhf/" target="_blank">Singapore Obstetrics and Gynecology Stretchers Market Demand Summary</a></p>

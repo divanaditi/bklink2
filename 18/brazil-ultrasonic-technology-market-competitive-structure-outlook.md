@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ultrasonic-technology-market-competitive-structure-tli6e/" target="_blank">Brazil Ultrasonic Technology Market Competitive Structure Outlook</a></p>

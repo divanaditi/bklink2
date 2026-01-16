@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-5g-healthcare-industry-professional-market-supply-fdtyf/" target="_blank">Brazil 5g In Healthcare Industry Professional Market Supply</a></p>

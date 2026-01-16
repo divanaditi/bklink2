@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-supply-chain-solutions-industry-40-adoption-wihhf/" target="_blank">Integrated Supply Chain Solutions Industry 4.0 Adoption Outlook</a></p>

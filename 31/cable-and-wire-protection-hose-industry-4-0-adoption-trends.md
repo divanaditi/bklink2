@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-wire-protection-hose-industry-40-adoption-trends-yhk8f/" target="_blank">Cable And Wire Protection Hose Industry 4.0 Adoption Trends</a></p>

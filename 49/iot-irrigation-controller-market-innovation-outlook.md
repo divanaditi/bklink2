@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-irrigation-controller-market-innovation-outlook-gqsvf/" target="_blank">Iot Irrigation Controller Market Innovation Outlook</a></p>

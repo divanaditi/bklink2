@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-sprayed-in-place-polyurethane-foam-spf-market-sustainability-8k8wf/" target="_blank">Canada Sprayed-in-place Polyurethane Foam (spf) Market Sustainability Investment Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/7-chloro-4-hydroxy-2-trifluoromethylquinoline-cas-r7rnf/" target="_blank">7-chloro-4-hydroxy-2-(trifluoromethyl)quinoline Cas 57124-20-6 Market Innovation Assessment Overview</a></p>

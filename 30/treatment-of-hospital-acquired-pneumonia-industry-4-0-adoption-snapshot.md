@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/treatment-hospital-acquired-pneumonia-industry-g1aif/" target="_blank">Treatment Of Hospital Acquired Pneumonia Industry 4.0 Adoption Snapshot</a></p>

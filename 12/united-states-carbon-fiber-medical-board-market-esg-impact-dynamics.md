@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-carbon-fiber-medical-board-market-td4cf/" target="_blank">United States Carbon Fiber Medical Board Market ESG Impact Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/railway-power-connectors-industry-40-adoption-landscape-juj0f/" target="_blank">Railway Power Connectors Industry 4.0 Adoption Landscape</a></p>

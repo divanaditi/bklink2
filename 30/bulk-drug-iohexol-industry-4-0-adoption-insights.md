@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bulk-drug-iohexol-industry-40-adoption-insights-jwrxf/" target="_blank">Bulk Drug (iohexol) Industry 4.0 Adoption Insights</a></p>

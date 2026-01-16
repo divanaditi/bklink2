@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-healthcare-connected-devices-compliance-gvc7c/" target="_blank">Singapore Healthcare Connected Devices Compliance Readiness Assessment</a></p>

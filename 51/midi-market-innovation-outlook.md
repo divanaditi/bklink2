@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/midi-market-innovation-outlook-insightforgebeaconscraft-mp8nf/" target="_blank">Midi Market Innovation Outlook</a></p>

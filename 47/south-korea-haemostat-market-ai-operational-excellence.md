@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-haemostat-market-ai-operational-excellence-fteqe/" target="_blank">South Korea Haemostat Market AI Operational Excellence</a></p>

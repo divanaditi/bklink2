@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-epedigree-software-market-outlook-implications-lexers-labs-ynclf/" target="_blank">Brazil ePedigree Software Market Outlook and Implications</a></p>

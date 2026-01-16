@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-speed-operational-amplifiers-consumer-electronics-uuu3f/" target="_blank">Brazil High Speed Operational Amplifiers For Consumer Electronics Market Future Intelligence</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-small-pitch-industry-40-adoption-trends-qi7df/" target="_blank">Outdoor Small Pitch Industry 4.0 Adoption Trends</a></p>

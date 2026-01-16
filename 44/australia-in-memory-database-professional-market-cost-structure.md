@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-in-memory-database-professional-market-cost-structure-ow4if/" target="_blank">Australia In-memory Database Professional Market Cost Structure</a></p>

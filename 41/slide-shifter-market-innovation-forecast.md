@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slide-shifter-market-innovation-forecast-insightiq-research-market-jmgvf/" target="_blank">Slide Shifter Market Innovation Forecast</a></p>

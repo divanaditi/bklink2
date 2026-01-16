@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-mobile-exploration-drilling-rig-9ehsf/" target="_blank">Middle East and Africa Mobile Exploration Drilling Rig Market Executive Market Highlights</a></p>

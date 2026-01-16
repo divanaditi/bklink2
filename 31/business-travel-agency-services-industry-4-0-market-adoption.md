@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-travel-agency-services-industry-40-market-l8ejf/" target="_blank">Business Travel Agency Services Industry 4.0 Market Adoption</a></p>

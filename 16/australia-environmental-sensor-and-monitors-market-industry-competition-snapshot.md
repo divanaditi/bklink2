@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-environmental-sensor-monitors-market-industry-u1bgf/" target="_blank">Australia Environmental Sensor and Monitors Market Industry Competition Snapshot</a></p>

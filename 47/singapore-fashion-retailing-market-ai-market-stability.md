@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fashion-retailing-market-ai-stability-f5ghe/" target="_blank">Singapore Fashion Retailing Market AI Market Stability</a></p>

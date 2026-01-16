@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interventional-cardiology-peripheral-vascular-device-industry-mhnef/" target="_blank">Interventional Cardiology And Peripheral Vascular Device Industry 4.0 Adoption Status</a></p>

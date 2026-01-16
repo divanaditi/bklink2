@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hotel-booking-market-competitive-positioning-onbee/" target="_blank">Australia Hotel Booking Market Competitive Positioning Review</a></p>

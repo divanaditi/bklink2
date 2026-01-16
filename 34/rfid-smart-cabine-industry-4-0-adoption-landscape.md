@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-smart-cabine-industry-40-adoption-landscape-6ihkf/" target="_blank">Rfid Smart Cabine Industry 4.0 Adoption Landscape</a></p>

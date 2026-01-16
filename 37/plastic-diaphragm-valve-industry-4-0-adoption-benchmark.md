@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-diaphragm-valve-industry-40-adoption-benchmark-y1hhf/" target="_blank">Plastic Diaphragm Valve Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-oil-gas-supporting-activities-market-ai-hyble/" target="_blank">South Korea Oil And Gas Supporting Activities Market AI Adoption Barriers</a></p>

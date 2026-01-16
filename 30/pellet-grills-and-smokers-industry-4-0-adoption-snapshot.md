@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pellet-grills-smokers-industry-40-adoption-snapshot-5xyzf/" target="_blank">Pellet Grills And Smokers Industry 4.0 Adoption Snapshot</a></p>

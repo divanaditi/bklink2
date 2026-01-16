@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-heat-pumps-0iwvf/" target="_blank">Middle East and Africa Industrial Heat Pumps Market Readiness Summary</a></p>

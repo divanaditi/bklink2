@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/financial-accounting-suite-industry-40-adoption-trends-5ugae/" target="_blank">Financial Accounting Suite Industry 4.0 Adoption Trends</a></p>

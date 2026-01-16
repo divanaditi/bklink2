@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plastic-wrap-market-industry-j5xcf/" target="_blank">Latin America Plastic Wrap Market Industry Market Competition</a></p>

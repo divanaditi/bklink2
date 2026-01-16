@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluorine-chemical-industry-40-adoption-landscape-bridge-market-tgs9f/" target="_blank">Fluorine Chemical Industry 4.0 Adoption Landscape</a></p>

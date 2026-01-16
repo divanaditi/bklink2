@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-medical-anesthetic-gas-monitor-market-fca9f/" target="_blank">United States Medical Anesthetic Gas Monitor Market Environmental Innovation Pathways</a></p>

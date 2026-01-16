@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oxygen-compressor-industry-40-adoption-outlook-smart-market-data-24-7lt8f/" target="_blank">Oxygen Compressor Industry 4.0 Adoption Outlook</a></p>

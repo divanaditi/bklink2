@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-logic-gates-industry-40-adoption-landscape-ka6ve/" target="_blank">Digital Logic Gates Industry 4.0 Adoption Landscape</a></p>

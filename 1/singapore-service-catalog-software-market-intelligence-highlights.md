@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-service-catalog-software-market-intelligence-fh4yf/" target="_blank">Singapore Service Catalog Software Market Intelligence Highlights</a></p>

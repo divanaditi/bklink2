@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuously-variable-transmissions-cvts-ecvts-ovksf/" target="_blank">Continuously Variable Transmissions (cvts, Ecvts) Market Innovation Expansion Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diesel-engines-non-automotive-industry-40-lkeaf/" target="_blank">Diesel Engines For Non-automotive Industry 4.0 Adoption Analysis</a></p>

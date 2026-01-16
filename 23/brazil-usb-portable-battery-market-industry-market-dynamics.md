@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-usb-portable-battery-market-industry-dynamics-5ovkf/" target="_blank">Brazil USB Portable Battery Market Industry Market Dynamics</a></p>

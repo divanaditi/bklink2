@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alumina-zirconia-abrasive-grains-industry-40-plnpf/" target="_blank">Alumina Zirconia Abrasive Grains Industry 4.0 Adoption Status</a></p>

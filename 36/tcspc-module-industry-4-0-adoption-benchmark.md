@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tcspc-module-industry-40-adoption-benchmark-tzwlf/" target="_blank">Tcspc Module Industry 4.0 Adoption Benchmark</a></p>

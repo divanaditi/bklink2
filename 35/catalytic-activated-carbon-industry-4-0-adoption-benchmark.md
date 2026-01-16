@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/catalytic-activated-carbon-industry-40-adoption-bv7qe/" target="_blank">Catalytic Activated Carbon Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-drinking-water-purification-machines-industry-q2hef/" target="_blank">Direct Drinking Water Purification Machines Industry 4.0 Adoption Analysis</a></p>

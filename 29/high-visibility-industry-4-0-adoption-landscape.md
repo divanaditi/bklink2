@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-visibility-industry-40-adoption-landscape-xli8f/" target="_blank">High-visibility Industry 4.0 Adoption Landscape</a></p>

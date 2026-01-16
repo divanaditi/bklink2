@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semitrailer-market-opportunity-2jztf/" target="_blank">Latin America Semitrailer Market Opportunity Landscape</a></p>

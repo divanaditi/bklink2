@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-pressing-inlaying-machine-industry-gxtwe/" target="_blank">Hot-pressing Inlaying Machine Industry 4.0 Adoption Trends</a></p>

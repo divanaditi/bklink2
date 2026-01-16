@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-ink-waterborne-market-innovation-technology-usq5f/" target="_blank">Water-based Ink (waterborne Ink) Market Innovation Technology Outlook</a></p>

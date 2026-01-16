@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotation-stages-industry-40-adoption-outlook-insight-unlocked-500-u0o5f/" target="_blank">Rotation Stages Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microscopy-illumination-source-industry-40-adoption-wxhhf/" target="_blank">Microscopy Illumination Source Industry 4.0 Adoption Trends</a></p>

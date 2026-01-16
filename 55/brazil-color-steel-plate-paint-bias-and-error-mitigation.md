@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-color-steel-plate-paint-bias-error-mitigation-wukmf/" target="_blank">Brazil Color Steel Plate Paint Bias and Error Mitigation</a></p>

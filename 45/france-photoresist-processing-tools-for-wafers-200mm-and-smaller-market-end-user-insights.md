@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-photoresist-processing-tools-wafers-200mm-smaller-46hbf/" target="_blank">France Photoresist Processing Tools For Wafers 200mm And Smaller Market End-User Insights</a></p>

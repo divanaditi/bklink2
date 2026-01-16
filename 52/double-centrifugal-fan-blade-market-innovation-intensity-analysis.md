@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-centrifugal-fan-blade-market-innovation-miywe/" target="_blank">Double Centrifugal Fan Blade Market Innovation Intensity Analysis</a></p>

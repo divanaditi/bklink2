@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-beard-growth-products-market-consumption-wxtrf/" target="_blank">United States Beard Growth Products Market Consumption</a></p>

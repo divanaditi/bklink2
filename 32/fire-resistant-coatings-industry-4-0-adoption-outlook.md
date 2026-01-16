@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-resistant-coatings-industry-40-adoption-outlook-lri2f/" target="_blank">Fire-resistant Coatings Industry 4.0 Adoption Outlook</a></p>

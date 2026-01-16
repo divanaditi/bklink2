@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/huntington%C3%A2s-disease-genetic-testing-industry-40-adoption-zvauf/" target="_blank">Huntingtonâ€™s Disease Genetic Testing Industry 4.0 Adoption Status</a></p>

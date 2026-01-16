@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forage-wagons-industry-40-adoption-outlook-evolvedgecraft-bfaof/" target="_blank">Forage Wagons Industry 4.0 Adoption Outlook</a></p>

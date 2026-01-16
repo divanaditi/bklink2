@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/egg-handling-pachaging-machines-industry-40-adoption-zmlef/" target="_blank">Egg Handling And Pachaging Machines Industry 4.0 Adoption Status</a></p>

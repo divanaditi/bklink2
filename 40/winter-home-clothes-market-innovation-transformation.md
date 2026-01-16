@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/winter-home-clothes-market-innovation-transformation-tdcke/" target="_blank">Winter Home Clothes Market Innovation Transformation</a></p>

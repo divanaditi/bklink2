@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cable-transceivers-market-industry-power-quantynr-global-gccif/" target="_blank">Singapore Cable Transceivers Market Industry Market Power</a></p>

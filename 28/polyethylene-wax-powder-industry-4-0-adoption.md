@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-wax-powder-industry-40-adoption-uf2df/" target="_blank">Polyethylene Wax Powder Industry 4.0 Adoption</a></p>

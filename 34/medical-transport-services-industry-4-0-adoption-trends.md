@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-transport-services-industry-40-adoption-ni5ue/" target="_blank">Medical Transport Services Industry 4.0 Adoption Trends</a></p>

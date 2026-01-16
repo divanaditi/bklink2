@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electronic-latches-market-industry-concentration-sr09f/" target="_blank">Brazil Electronic Latches Market Industry Concentration Review</a></p>

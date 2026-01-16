@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-coolant-driven-high-speed-spindle-market-value-3pskf/" target="_blank">Canada Coolant Driven High Speed Spindle Market Value Chain</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-amorphous-core-transformers-market-executive-hms2f/" target="_blank">Singapore Amorphous Core Transformers Market Executive Overview</a></p>

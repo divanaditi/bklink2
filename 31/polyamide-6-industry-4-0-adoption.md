@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyamide-6-industry-40-adoption-lexexh-labs-ch0be/" target="_blank">Polyamide-6 Industry 4.0 Adoption</a></p>

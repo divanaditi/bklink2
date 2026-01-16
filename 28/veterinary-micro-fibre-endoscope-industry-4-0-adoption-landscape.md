@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-micro-fibre-endoscope-industry-40-khcwf/" target="_blank">Veterinary Micro-fibre Endoscope Industry 4.0 Adoption Landscape</a></p>

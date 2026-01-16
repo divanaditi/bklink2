@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-satellite-communication-market-size-2026-g1t2e/" target="_blank">5G Satellite Communication Market Market Size 2026 | Leaders, Demand & ROI 2033</a></p>

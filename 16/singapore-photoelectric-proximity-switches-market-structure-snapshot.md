@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-photoelectric-proximity-switches-market-kzpwf/" target="_blank">Singapore Photoelectric Proximity Switches Market Structure Snapshot</a></p>

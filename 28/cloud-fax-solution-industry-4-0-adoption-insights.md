@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-fax-solution-industry-40-adoption-insights-trendlytichub-kqq1f/" target="_blank">Cloud Fax Solution Industry 4.0 Adoption Insights</a></p>

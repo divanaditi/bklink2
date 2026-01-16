@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-horizontal-shaft-impact-crusher-market-revenue-brands-gdype/" target="_blank">Europe Horizontal Shaft Impact Crusher Market Market Revenue, Brands & CAGR 2026-2033</a></p>

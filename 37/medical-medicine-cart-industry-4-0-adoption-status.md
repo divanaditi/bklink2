@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-medicine-cart-industry-40-adoption-tshfc/" target="_blank">Medical Medicine Cart Industry 4.0 Adoption Status</a></p>

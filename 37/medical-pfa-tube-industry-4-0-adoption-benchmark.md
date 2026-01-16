@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-pfa-tube-industry-40-adoption-benchmark-the-trend-radar-kqncc/" target="_blank">Medical Pfa Tube Industry 4.0 Adoption Benchmark</a></p>

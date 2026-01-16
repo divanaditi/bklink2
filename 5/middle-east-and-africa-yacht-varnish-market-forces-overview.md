@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-yacht-varnish-market-forces-rk0bf/" target="_blank">Middle East and Africa Yacht Varnish Market Forces Overview</a></p>

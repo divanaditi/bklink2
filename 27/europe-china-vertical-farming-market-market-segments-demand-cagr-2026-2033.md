@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-china-vertical-farming-market-segments-whu1f/" target="_blank">Europe China Vertical Farming Market Market Segments, Demand & CAGR 2026-2033</a></p>

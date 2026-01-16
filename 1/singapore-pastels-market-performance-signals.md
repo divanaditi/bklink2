@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pastels-market-performance-signals-u6zzf/" target="_blank">Singapore Pastels Market Performance Signals</a></p>

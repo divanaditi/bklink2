@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cushioned-pipe-clamp-long-term-vision-emanc/" target="_blank">Singapore Cushioned Pipe Clamp Long-Term Vision</a></p>

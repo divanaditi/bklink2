@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-in-vitro-diagnostics-market-size-2026-risk-demand-hyobf/" target="_blank">Japan In-Vitro Diagnostics Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

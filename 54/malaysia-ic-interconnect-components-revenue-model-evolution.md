@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ic-interconnect-components-revenue-model-evolution-vu5cc/" target="_blank">Malaysia Ic Interconnect Components Revenue Model Evolution</a></p>

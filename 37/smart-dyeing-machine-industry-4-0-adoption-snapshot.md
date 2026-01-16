@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-dyeing-machine-industry-40-adoption-3uy1f/" target="_blank">Smart Dyeing Machine Industry 4.0 Adoption Snapshot</a></p>

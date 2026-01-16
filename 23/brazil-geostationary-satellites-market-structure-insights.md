@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-geostationary-satellites-market-structure-fvz7f/" target="_blank">Brazil Geostationary Satellites Market Structure Insights</a></p>

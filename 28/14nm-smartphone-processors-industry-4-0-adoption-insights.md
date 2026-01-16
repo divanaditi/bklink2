@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/14nm-smartphone-processors-industry-40-adoption-insights-o7glf/" target="_blank">14nm Smartphone Processors Industry 4.0 Adoption Insights</a></p>

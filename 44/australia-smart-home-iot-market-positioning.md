@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-home-iot-market-positioning-consumeredge-analytics-dmkhf/" target="_blank">Australia Smart Home Iot Market Positioning</a></p>

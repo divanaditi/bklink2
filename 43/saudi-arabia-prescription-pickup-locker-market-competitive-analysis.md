@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-prescription-pickup-locker-market-competitive-brxwf/" target="_blank">Saudi Arabia Prescription Pickup Locker Market Competitive Analysis</a></p>

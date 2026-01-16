@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-spray-coatings-materials-industry-40-adoption-uyppe/" target="_blank">Thermal Spray Coatings Materials Industry 4.0 Adoption Landscape</a></p>

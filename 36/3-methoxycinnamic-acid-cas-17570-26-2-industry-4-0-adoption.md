@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-methoxycinnamic-acid-cas-17570-26-2-industry-40-adoption-xu1zf/" target="_blank">3-methoxycinnamic Acid Cas 17570-26-2 Industry 4.0 Adoption</a></p>

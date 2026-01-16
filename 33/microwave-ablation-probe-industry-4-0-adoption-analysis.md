@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-ablation-probe-industry-40-adoption-analysis-vsqkc/" target="_blank">Microwave Ablation Probe Industry 4.0 Adoption Analysis</a></p>

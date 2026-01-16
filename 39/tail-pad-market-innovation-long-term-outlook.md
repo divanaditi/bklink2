@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tail-pad-market-innovation-long-term-outlook-quantynd-group-709nf/" target="_blank">Tail Pad Market Innovation Long-Term Outlook</a></p>

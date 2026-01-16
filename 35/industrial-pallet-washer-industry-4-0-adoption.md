@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-pallet-washer-industry-40-adoption-jd6qe/" target="_blank">Industrial Pallet Washer Industry 4.0 Adoption</a></p>

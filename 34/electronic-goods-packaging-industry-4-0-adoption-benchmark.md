@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-goods-packaging-industry-40-adoption-benchmark-7luwe/" target="_blank">Electronic Goods Packaging Industry 4.0 Adoption Benchmark</a></p>

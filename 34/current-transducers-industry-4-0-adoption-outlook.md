@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/current-transducers-industry-40-adoption-outlook-sectorlenshub-rgfye/" target="_blank">Current Transducers Industry 4.0 Adoption Outlook</a></p>

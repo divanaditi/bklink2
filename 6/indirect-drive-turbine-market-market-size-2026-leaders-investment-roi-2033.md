@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indirect-drive-turbine-market-size-2026-leaders-investment-mpnpf/" target="_blank">Indirect Drive Turbine Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

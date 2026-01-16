@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfluoro-2-butyltetrahydrofuran-cas-335-36-4-industry-uurgf/" target="_blank">Perfluoro-2-butyltetrahydrofuran Cas 335-36-4 Industry 4.0 Adoption</a></p>

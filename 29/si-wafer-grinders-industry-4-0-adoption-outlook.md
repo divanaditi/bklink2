@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/si-wafer-grinders-industry-40-adoption-outlook-trevalytix-1quhf/" target="_blank">Si Wafer Grinders Industry 4.0 Adoption Outlook</a></p>

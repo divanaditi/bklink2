@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-enterprise-intranet-solution-market-performance-summary-lttwf/" target="_blank">Brazil Enterprise Intranet Solution Market Performance Summary</a></p>

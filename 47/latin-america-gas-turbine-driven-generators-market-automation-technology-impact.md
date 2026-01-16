@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gas-turbine-driven-generators-market-automation-iutze/" target="_blank">Latin America Gas Turbine Driven Generators Market Automation Technology Impact</a></p>

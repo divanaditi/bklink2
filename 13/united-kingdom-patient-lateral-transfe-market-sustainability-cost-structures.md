@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-patient-lateral-transfe-market-sustainability-mzxie/" target="_blank">United Kingdom Patient Lateral Transfe Market Sustainability Cost Structures</a></p>

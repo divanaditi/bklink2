@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expense-tracker-apps-industry-40-adoption-analysis-ybrjf/" target="_blank">Expense Tracker Apps Industry 4.0 Adoption Analysis</a></p>

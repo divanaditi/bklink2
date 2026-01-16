@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-pyrene-cas-129-00-0-long-term-vision-trendsnap-analytics-jvsnf/" target="_blank">Spain Pyrene Cas 129-00-0 Long-Term Vision</a></p>

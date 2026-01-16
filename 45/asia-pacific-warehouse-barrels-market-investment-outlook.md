@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-warehouse-barrels-market-investment-outlook-xwjef/" target="_blank">Asia Pacific Warehouse Barrels Market Investment Outlook</a></p>

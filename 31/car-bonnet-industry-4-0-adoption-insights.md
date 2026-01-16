@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-bonnet-industry-40-adoption-insights-economic-insight-lab-jzake/" target="_blank">Car Bonnet Industry 4.0 Adoption Insights</a></p>

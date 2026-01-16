@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-motor-conveyor-industry-40-adoption-landscape-lyrzf/" target="_blank">Linear Motor Conveyor Industry 4.0 Adoption Landscape</a></p>

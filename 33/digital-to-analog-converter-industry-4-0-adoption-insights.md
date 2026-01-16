@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-analog-converter-industry-40-adoption-q62af/" target="_blank">Digital To Analog Converter Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-casing-industry-40-adoption-status-jmynf/" target="_blank">Metal Casing Industry 4.0 Adoption Status</a></p>

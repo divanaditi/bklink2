@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-packaging-filling-6ytjf/" target="_blank">Latin America Pharmaceutical Packaging and Filling Machines Market Competitive Maturity Outlook</a></p>

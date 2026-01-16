@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/active-mirror-lasers-industry-40-market-adoption-hpjzf/" target="_blank">Active-mirror Lasers Industry 4.0 Market Adoption</a></p>

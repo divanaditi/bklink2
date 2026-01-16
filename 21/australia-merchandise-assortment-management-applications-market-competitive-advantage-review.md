@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-merchandise-assortment-management-applications-5q7me/" target="_blank">Australia Merchandise Assortment Management Applications Market Competitive Advantage Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/track-geometry-measurement-systems-industry-40-adoption-cqauf/" target="_blank">Track Geometry Measurement Systems Industry 4.0 Adoption Benchmark</a></p>

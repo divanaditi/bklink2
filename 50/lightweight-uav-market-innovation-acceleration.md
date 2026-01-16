@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lightweight-uav-market-innovation-acceleration-qi7xe/" target="_blank">Lightweight Uav Market Innovation Acceleration</a></p>

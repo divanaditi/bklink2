@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-electrolysis-equipment-industry-40-adoption-t3e5f/" target="_blank">Water Electrolysis Equipment Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-casual-game-market-revenue-brands-z3mef/" target="_blank">Europe Casual Game Market Market Revenue, Brands & CAGR 2026-2033</a></p>

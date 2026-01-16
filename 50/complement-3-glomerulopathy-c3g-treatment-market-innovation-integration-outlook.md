@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/complement-3-glomerulopathy-c3g-treatment-market-o25ae/" target="_blank">Complement 3 Glomerulopathy (c3g) Treatment Market Innovation Integration Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-games-industry-40-adoption-outlook-deeptrack-analytics-mncbf/" target="_blank">Cloud Games Industry 4.0 Adoption Outlook</a></p>

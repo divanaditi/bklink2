@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-employee-feedback-software-market-strategic-hspbf/" target="_blank">Singapore Employee Feedback Software Market Strategic Takeaways</a></p>

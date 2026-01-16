@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-motors-inverters-off-highway-evs-industry-vvcic/" target="_blank">Electric Motors And Inverters For Off-highway Evs Industry 4.0 Adoption Trends</a></p>

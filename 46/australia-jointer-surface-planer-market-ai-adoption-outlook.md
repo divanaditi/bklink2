@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-jointer-surface-planer-market-ebcle/" target="_blank">Australia Jointer (Surface Planer) Market AI Adoption Outlook</a></p>

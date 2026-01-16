@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-laboratory-refrigerator-market-kk2hf/" target="_blank">South Korea Laboratory Refrigerator Market Competitive Configuration</a></p>

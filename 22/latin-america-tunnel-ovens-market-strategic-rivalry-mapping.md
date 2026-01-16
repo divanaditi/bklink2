@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tunnel-ovens-market-strategic-rivalry-rvfuf/" target="_blank">Latin America Tunnel Ovens Market Strategic Rivalry Mapping</a></p>

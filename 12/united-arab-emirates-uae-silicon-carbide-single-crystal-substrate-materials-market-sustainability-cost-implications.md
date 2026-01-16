@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-silicon-carbide-single-gminf/" target="_blank">United Arab Emirates (UAE) Silicon Carbide Single Crystal Substrate Materials Market Sustainability Cost Implications</a></p>

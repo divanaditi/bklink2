@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-personal-emergency-response-system-medical-alert-biw8f/" target="_blank">Brazil Personal Emergency Response System Medical Alert System Market Momentum Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xrf-core-scanner-industry-40-adoption-status-xxgsf/" target="_blank">Xrf Core Scanner Industry 4.0 Adoption Status</a></p>

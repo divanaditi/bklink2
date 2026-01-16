@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-bopp-films-packaging-market-climate-impact-9yqcf/" target="_blank">Malaysia Bopp Films Packaging Market Climate Impact Overview</a></p>

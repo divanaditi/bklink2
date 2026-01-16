@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-splint-industry-40-adoption-benchmark-rcfzf/" target="_blank">Polyester Splint Industry 4.0 Adoption Benchmark</a></p>

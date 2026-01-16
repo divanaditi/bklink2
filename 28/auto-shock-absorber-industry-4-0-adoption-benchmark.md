@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-shock-absorber-industry-40-adoption-benchmark-trendvistapulse-u8pdf/" target="_blank">Auto Shock Absorber Industry 4.0 Adoption Benchmark</a></p>

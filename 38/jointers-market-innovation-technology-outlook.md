@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jointers-market-innovation-technology-outlook-jqktf/" target="_blank">Jointers Market Innovation Technology Outlook</a></p>

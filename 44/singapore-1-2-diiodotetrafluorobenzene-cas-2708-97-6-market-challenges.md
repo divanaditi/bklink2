@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-12-diiodotetrafluorobenzene-cas-2708-97-6-5me1f/" target="_blank">Singapore 1,2-diiodotetrafluorobenzene Cas 2708-97-6 Market Challenges</a></p>

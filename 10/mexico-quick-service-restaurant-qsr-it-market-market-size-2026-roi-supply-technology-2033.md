@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-quick-service-restaurant-qsr-market-size-2026-lbahf/" target="_blank">Mexico Quick Service Restaurant (QSR) IT Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

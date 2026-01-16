@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-chemical-supply-systemschemical-management-oy2nf/" target="_blank">Singapore Chemical Supply Systems/Chemical Management Systems Market Industry Competitive Framework</a></p>

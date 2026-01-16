@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-integrated-circuit-packages-industry-zc0ae/" target="_blank">Hybrid Integrated Circuit Packages Industry 4.0 Adoption Landscape</a></p>

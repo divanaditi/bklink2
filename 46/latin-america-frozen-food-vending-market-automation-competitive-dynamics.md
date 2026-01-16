@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-frozen-food-vending-market-automation-competitive-6ifbf/" target="_blank">Latin America Frozen Food Vending Market Automation Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-road-cone-film-industry-40-adoption-benchmark-imagf/" target="_blank">Super Road Cone Film Industry 4.0 Adoption Benchmark</a></p>

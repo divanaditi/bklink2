@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-indigo-dyes-market-environmental-resilience-fkoke/" target="_blank">France Korea Indigo Dyes Market Environmental Resilience Trends</a></p>

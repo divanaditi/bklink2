@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pentetreotide-market-industry-competitive-kyx9e/" target="_blank">Latin America Pentetreotide Market Industry Competitive Framework</a></p>

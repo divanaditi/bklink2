@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-hammer-arrestors-industry-40-adoption-status-axert-solutions-o3jxf/" target="_blank">Water Hammer Arrestors Industry 4.0 Adoption Status</a></p>

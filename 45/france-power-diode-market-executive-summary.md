@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-power-diode-market-executive-summary-retail-radar-research-uwebf/" target="_blank">France Power Diode Market Executive Summary</a></p>

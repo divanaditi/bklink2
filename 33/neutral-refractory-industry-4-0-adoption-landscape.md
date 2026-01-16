@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neutral-refractory-industry-40-adoption-landscape-optiixq-partners-dusrc/" target="_blank">Neutral Refractory Industry 4.0 Adoption Landscape</a></p>

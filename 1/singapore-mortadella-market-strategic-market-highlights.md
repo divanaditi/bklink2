@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mortadella-market-strategic-highlights-shumf/" target="_blank">Singapore Mortadella Market Strategic Market Highlights</a></p>

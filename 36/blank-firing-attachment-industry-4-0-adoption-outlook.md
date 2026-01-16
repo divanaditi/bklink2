@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blank-firing-attachment-industry-40-adoption-outlook-axusn-partners-iaiof/" target="_blank">Blank-firing Attachment Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/qualitative-filter-market-innovation-conditions-the-data-discovery-mycwf/" target="_blank">Qualitative Filter Market Innovation Conditions</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/road-deflectometer-industry-40-adoption-status-quantyno-group-b2pff/" target="_blank">Road Deflectometer Industry 4.0 Adoption Status</a></p>

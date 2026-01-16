@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-rubber-oil-seal-industry-40-adoption-rozmf/" target="_blank">Automotive Rubber Oil Seal Industry 4.0 Adoption Snapshot</a></p>

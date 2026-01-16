@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-fungal-anti-bacterial-paints-industry-40-market-adoption-mf4ze/" target="_blank">Anti-fungal And Anti-bacterial Paints Industry 4.0 Market Adoption</a></p>

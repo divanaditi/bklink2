@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-flux-cored-wires-market-esg-strategy-landscape-4op4e/" target="_blank">Germany Flux Cored Wires Market ESG Strategy Landscape</a></p>

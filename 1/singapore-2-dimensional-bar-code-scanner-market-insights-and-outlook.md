@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-2-dimensional-bar-code-scanner-market-insights-segbf/" target="_blank">Singapore 2-Dimensional Bar Code Scanner Market Insights and Outlook</a></p>

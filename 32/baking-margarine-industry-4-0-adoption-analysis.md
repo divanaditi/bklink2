@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baking-margarine-industry-40-adoption-gwhaf/" target="_blank">Baking Margarine Industry 4.0 Adoption Analysis</a></p>

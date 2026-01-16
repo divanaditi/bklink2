@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-new-materials-laser-crystals-revkf/" target="_blank">Latin America New Materials for Laser Crystals Market Competitive Evolution</a></p>

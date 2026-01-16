@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-digital-18-lead-electrocardiograph-market-uozef/" target="_blank">United States Digital 18-lead Electrocardiograph Market Circular Economy Trends</a></p>

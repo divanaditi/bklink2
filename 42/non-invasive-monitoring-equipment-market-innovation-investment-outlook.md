@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-monitoring-equipment-market-innovation-nrmcf/" target="_blank">Non-invasive Monitoring Equipment Market Innovation Investment Outlook</a></p>

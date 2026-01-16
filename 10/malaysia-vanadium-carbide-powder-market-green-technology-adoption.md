@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-vanadium-carbide-powder-market-si59f/" target="_blank">Malaysia Vanadium Carbide Powder Market Green Technology Adoption</a></p>

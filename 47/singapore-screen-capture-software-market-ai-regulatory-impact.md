@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-screen-capture-software-market-ai-regulatory-ffpzf/" target="_blank">Singapore Screen Capture Software Market AI Regulatory Impact</a></p>

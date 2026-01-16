@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-language-processing-market-strategic-direction-mlqdf/" target="_blank">Brazil Language Processing Market Strategic Market Direction</a></p>

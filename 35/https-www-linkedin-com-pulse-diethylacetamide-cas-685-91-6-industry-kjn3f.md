@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethylacetamide-cas-685-91-6-industry-kjn3f/" target="_blank">https://www.linkedin.com/pulse/diethylacetamide-cas-685-91-6-industry-kjn3f/</a></p>

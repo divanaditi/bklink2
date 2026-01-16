@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-artificial-intelligence-ai-market-size-2026-hsrle/" target="_blank">Military Artificial Intelligence (AI) Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

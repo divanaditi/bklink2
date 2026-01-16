@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-sports-bra-professional-market-innovation-efficiency-idlle/" target="_blank">Women's Sports Bra Professional Market Innovation Efficiency Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-iot-operating-systems-market-competitive-ecosystem-an9uf/" target="_blank">Singapore IoT Operating Systems Market Competitive Ecosystem Mapping</a></p>

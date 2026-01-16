@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-m2m-cellular-wearable-market-environmental-strategic-2blif/" target="_blank">Brazil M2m And Cellular Wearable Market Environmental Strategic Outlook</a></p>

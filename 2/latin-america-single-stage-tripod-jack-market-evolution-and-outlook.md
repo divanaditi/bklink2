@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-stage-tripod-jack-market-61cyf/" target="_blank">Latin America Single Stage Tripod Jack Market Evolution and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-frame-grabber-market-competitive-structure-eidlf/" target="_blank">Brazil Frame Grabber Market Competitive Structure Outlook</a></p>

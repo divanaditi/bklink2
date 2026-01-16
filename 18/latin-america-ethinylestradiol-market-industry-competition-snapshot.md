@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ethinylestradiol-market-industry-competition-etohe/" target="_blank">Latin America Ethinylestradiol Market Industry Competition Snapshot</a></p>

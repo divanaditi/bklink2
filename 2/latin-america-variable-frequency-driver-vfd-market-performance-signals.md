@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-variable-frequency-drivervfd-market-ebpjf/" target="_blank">Latin America Variable Frequency Driver(VFD) Market Performance Signals</a></p>

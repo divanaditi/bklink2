@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-bio-based-biodegradable-plastics-industry-5zj4e/" target="_blank">Synthetic And Bio-based Biodegradable Plastics Industry 4.0 Adoption Snapshot</a></p>

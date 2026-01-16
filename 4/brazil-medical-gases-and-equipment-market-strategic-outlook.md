@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-gases-equipment-market-strategic-outlook-ml6ef/" target="_blank">Brazil Medical Gases and Equipment Market Strategic Outlook</a></p>

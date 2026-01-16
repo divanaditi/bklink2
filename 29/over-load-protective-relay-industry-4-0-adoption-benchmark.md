@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/over-load-protective-relay-industry-40-adoption-myqgf/" target="_blank">Over-load Protective Relay Industry 4.0 Adoption Benchmark</a></p>

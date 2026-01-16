@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-hardware-reconfigurable-devices-market-structure-avs7f/" target="_blank">Malaysia Hardware Reconfigurable Devices Market Structure Mapping</a></p>

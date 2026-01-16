@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prestressed-concrete-strand-steel-pc-industry-pqenf/" target="_blank">Prestressed Concrete Strand [prestressed Concrete Steel Strand; Pc Strand] Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ptc-resettable-devices-market-ai-enabled-yxdle/" target="_blank">South Korea PTC Resettable Devices Market AI-Enabled Operations</a></p>

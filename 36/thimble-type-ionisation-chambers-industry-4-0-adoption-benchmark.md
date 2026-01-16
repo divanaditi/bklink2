@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thimble-type-ionisation-chambers-industry-40-adoption-n85ff/" target="_blank">Thimble Type Ionisation Chambers Industry 4.0 Adoption Benchmark</a></p>

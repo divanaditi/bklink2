@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-molecular-weight-heparin-industry-40-market-uhbre/" target="_blank">Low Molecular Weight Heparin Industry 4.0 Market Adoption</a></p>

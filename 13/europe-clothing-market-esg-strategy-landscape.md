@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-clothing-market-esg-strategy-landscape-v2vpe/" target="_blank">Europe Clothing Market ESG Strategy Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-terminology-app-market-innovation-regulatory-ry1ge/" target="_blank">Medical Terminology App Market Innovation Regulatory Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rough-surface-woven-belt-roll-material-industry-lrx1f/" target="_blank">Rough Surface Woven Belt Roll Material Industry 4.0 Adoption Snapshot</a></p>

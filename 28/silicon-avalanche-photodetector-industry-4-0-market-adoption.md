@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-avalanche-photodetector-industry-40-market-ldlcf/" target="_blank">Silicon Avalanche Photodetector Industry 4.0 Market Adoption</a></p>

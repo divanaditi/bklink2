@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/puffed-grain-industry-40-adoption-status-elevana-market-vision-loigf/" target="_blank">Puffed Grain Industry 4.0 Adoption Status</a></p>

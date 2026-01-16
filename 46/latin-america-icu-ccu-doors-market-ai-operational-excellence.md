@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-icu-ccu-doors-market-ai-operational-excellence-8re5e/" target="_blank">Latin America ICU CCU Doors Market AI Operational Excellence</a></p>

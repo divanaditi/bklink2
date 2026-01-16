@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-image-exchange-software-industry-2tl4f/" target="_blank">Medical Image Exchange Software Industry 4.0 Adoption</a></p>

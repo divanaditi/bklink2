@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cookie-press-professional-market-innovation-jgxvf/" target="_blank">Cookie Press Professional Market Innovation Strategic Assessment</a></p>

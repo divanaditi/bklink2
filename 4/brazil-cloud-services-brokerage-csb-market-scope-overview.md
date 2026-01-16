@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cloud-services-brokerage-csb-market-scope-kedef/" target="_blank">Brazil Cloud Services Brokerage (CSB) Market Scope Overview</a></p>

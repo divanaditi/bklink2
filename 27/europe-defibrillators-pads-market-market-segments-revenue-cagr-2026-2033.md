@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-defibrillators-pads-market-segments-sgixf/" target="_blank">Europe Defibrillators Pads Market Market Segments, Revenue & CAGR 2026-2033</a></p>

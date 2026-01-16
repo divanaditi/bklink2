@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-165kw-three-in-one-electric-s3b1f/" target="_blank">Latin America 165kw Three-in-one Electric Drive System Scenario Planning Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetes-testing-kit-industry-40-adoption-yirze/" target="_blank">Diabetes Testing Kit Industry 4.0 Adoption Outlook</a></p>

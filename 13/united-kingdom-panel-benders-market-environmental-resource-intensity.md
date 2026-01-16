@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-panel-benders-market-environmental-resource-qdase/" target="_blank">United Kingdom Panel Benders Market Environmental Resource Intensity</a></p>

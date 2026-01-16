@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/raincoat-umbrella-industry-40-adoption-outlook-strategys-spheres-wmwce/" target="_blank">Raincoat Umbrella Industry 4.0 Adoption Outlook</a></p>

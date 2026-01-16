@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-thermal-receipt-printers-high-growth-ow4zf/" target="_blank">Latin America Intelligent Thermal Receipt Printers High-Growth Opportunities</a></p>

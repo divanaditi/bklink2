@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oled-packaging-material-industry-40-adoption-landscape-cnjcf/" target="_blank">Oled Packaging Material Industry 4.0 Adoption Landscape</a></p>

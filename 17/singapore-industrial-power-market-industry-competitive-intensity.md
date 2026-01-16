@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-power-market-industry-competitive-4hu8f/" target="_blank">Singapore Industrial Power Market Industry Competitive Intensity</a></p>

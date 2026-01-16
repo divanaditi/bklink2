@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tabletop-role-playing-game-ka6lf/" target="_blank">Middle East and Africa Tabletop Role-playing Game (trpg) Market Green Operations Landscape</a></p>

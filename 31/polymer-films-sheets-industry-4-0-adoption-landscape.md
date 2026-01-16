@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-films-sheets-industry-40-adoption-landscape-4gfye/" target="_blank">Polymer Films & Sheets Industry 4.0 Adoption Landscape</a></p>

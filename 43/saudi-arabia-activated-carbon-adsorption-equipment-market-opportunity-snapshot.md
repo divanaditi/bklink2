@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-activated-carbon-adsorption-equipment-uilif/" target="_blank">Saudi Arabia Activated Carbon Adsorption Equipment Market Opportunity Snapshot</a></p>

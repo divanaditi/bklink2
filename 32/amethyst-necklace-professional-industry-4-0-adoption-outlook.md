@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amethyst-necklace-professional-industry-40-adoption-40cvf/" target="_blank">Amethyst Necklace Professional Industry 4.0 Adoption Outlook</a></p>

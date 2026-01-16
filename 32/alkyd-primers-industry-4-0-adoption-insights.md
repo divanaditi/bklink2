@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alkyd-primers-industry-40-adoption-insights-wcknf/" target="_blank">Alkyd Primers Industry 4.0 Adoption Insights</a></p>

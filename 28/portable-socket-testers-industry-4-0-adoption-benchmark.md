@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-socket-testers-industry-40-adoption-xhtvf/" target="_blank">Portable Socket Testers Industry 4.0 Adoption Benchmark</a></p>

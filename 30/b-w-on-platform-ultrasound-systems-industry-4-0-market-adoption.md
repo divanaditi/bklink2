@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b-w-on-platform-ultrasound-systems-industry-40-market-adoption-t054f/" target="_blank">B-w On-platform Ultrasound Systems Industry 4.0 Market Adoption</a></p>

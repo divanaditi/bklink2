@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stationary-electric-compressor-market-txvwf/" target="_blank">Latin America Stationary Electric Compressor Market Dominance Patterns</a></p>

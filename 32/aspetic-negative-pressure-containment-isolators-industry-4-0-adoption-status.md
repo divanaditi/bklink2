@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aspetic-negative-pressure-containment-isolators-industry-ec3xf/" target="_blank">Aspetic Negative Pressure Containment Isolators Industry 4.0 Adoption Status</a></p>

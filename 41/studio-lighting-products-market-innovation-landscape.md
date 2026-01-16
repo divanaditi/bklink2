@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/studio-lighting-products-market-innovation-landscape-rlrof/" target="_blank">Studio Lighting Products Market Innovation Landscape</a></p>

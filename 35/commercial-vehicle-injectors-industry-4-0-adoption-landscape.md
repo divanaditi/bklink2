@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-injectors-industry-40-bemge/" target="_blank">Commercial Vehicle Injectors Industry 4.0 Adoption Landscape</a></p>

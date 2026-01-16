@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-nanoemulsion-food-beverage-market-owcpf/" target="_blank">Japan Nanoemulsion In Food & Beverage Market M&A Activity</a></p>

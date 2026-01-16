@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-connected-assets-operations-industry-40-adoption-benchmark-q46if/" target="_blank">Smart Connected Assets And Operations Industry 4.0 Adoption Benchmark</a></p>

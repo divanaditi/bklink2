@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-processor-market-innovation-maturity-outlook-lexiqh-group-0j8je/" target="_blank">Optical Processor Market Innovation Maturity Outlook</a></p>

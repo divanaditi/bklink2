@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/talent-assessment-professional-industry-40-market-adoption-nw6gf/" target="_blank">Talent Assessment Professional Industry 4.0 Market Adoption</a></p>

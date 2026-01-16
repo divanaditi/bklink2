@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-napkins-serviettes-industry-40-adoption-hs1cf/" target="_blank">Paper Napkins & Serviettes Industry 4.0 Adoption</a></p>

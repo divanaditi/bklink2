@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tile-roof-skylight-industry-40-adoption-2yrcf/" target="_blank">Tile Roof Skylight Industry 4.0 Adoption Status</a></p>

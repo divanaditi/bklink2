@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-internet-services-market-environmental-e9arf/" target="_blank">Malaysia Internet Services Market Environmental Resource Intensity</a></p>

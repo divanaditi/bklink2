@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mppt-unit-market-innovation-outlook-lead-qualification-8axhf/" target="_blank">https://www.linkedin.com/pulse/mppt-unit-market-innovation-outlook-lead-qualification-8axhf/</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-photovoltaic-pv-cables-market-landscape-summary-rlp3f/" target="_blank">Australia Photovoltaic (Pv) Cables Market Landscape Summary</a></p>

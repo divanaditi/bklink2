@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-3-piperidinecarboxylic-acid-9occf/" target="_blank">United States 3-piperidinecarboxylic Acid Market Competitive Benchmark</a></p>

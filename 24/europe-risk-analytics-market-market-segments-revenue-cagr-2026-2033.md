@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-risk-analytics-market-segments-revenue-cagr-ggkaf/" target="_blank">Europe Risk Analytics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

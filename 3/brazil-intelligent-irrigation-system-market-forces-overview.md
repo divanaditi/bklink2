@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-intelligent-irrigation-system-market-forces-mdcrf/" target="_blank">Brazil Intelligent Irrigation System Market Forces Overview</a></p>

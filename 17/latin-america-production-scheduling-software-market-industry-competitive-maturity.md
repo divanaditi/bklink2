@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-production-scheduling-software-market-industry-hiare/" target="_blank">Latin America Production Scheduling Software Market Industry Competitive Maturity</a></p>

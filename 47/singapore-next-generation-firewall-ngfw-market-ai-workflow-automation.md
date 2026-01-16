@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-next-generation-firewall-ngfw-market-92mke/" target="_blank">Singapore Next Generation Firewall NGFW Market AI Workflow Automation</a></p>

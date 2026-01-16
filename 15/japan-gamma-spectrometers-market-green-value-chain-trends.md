@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-gamma-spectrometers-market-green-value-chain-trends-w7zef/" target="_blank">Japan Gamma Spectrometers Market Green Value Chain Trends</a></p>

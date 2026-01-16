@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermostatic-water-heater-industry-40-adoption-insights-nerff/" target="_blank">Thermostatic Water Heater Industry 4.0 Adoption Insights</a></p>

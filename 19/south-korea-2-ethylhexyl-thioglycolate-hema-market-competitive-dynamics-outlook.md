@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-2-ethylhexyl-thioglycolate-hema-zostf/" target="_blank">South Korea 2-Ethylhexyl Thioglycolate (HEMA) Market Competitive Dynamics Outlook</a></p>

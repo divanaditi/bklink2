@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/satellite-antennas-microwave-equipment-96eqf/" target="_blank">Satellite Antennas And Microwave Equipment Industry 4.0 Adoption Status</a></p>

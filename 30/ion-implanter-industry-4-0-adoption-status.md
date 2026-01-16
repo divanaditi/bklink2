@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ion-implanter-industry-40-adoption-status-growth-genius-insigit-5fnmf/" target="_blank">Ion Implanter Industry 4.0 Adoption Status</a></p>

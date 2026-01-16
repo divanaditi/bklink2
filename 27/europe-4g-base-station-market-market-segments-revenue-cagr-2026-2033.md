@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-4g-base-station-market-segments-revenue-cagr-k4goe/" target="_blank">Europe 4G Base Station Market Market Segments, Revenue & CAGR 2026-2033</a></p>

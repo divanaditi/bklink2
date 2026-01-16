@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/burdock-root-liquid-extract-industry-40-market-adoption-f8xdf/" target="_blank">Burdock Root Liquid Extract Industry 4.0 Market Adoption</a></p>

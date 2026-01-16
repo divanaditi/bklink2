@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ecg-electrocardiogram-monitoring-equipment-c5dgf/" target="_blank">Brazil ECG (Electrocardiogram) Monitoring Equipment Market Growth Drivers Summary</a></p>

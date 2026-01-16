@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-marine-weather-fax-receiver-decision-making-rkghf/" target="_blank">Australia Marine Weather Fax Receiver Decision-Making Impact</a></p>

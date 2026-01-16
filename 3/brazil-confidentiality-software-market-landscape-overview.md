@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-confidentiality-software-market-landscape-overview-2geff/" target="_blank">Brazil Confidentiality Software Market Landscape Overview</a></p>

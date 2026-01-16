@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carrier-router-switch-industry-40-market-gm6pe/" target="_blank">Carrier Router Switch Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-amusements-market-automation-quality-improvement-cm4je/" target="_blank">Singapore Amusements Market Automation Quality Improvement</a></p>

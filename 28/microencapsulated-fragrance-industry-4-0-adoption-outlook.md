@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microencapsulated-fragrance-industry-40-adoption-pnqsf/" target="_blank">Microencapsulated Fragrance Industry 4.0 Adoption Outlook</a></p>

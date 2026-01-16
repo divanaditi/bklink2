@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-gate-turn-off-thyristors-gto-riskreward-lra2e/" target="_blank">Italy Gate Turn-off Thyristors (gto) Risk–Reward Evaluation</a></p>

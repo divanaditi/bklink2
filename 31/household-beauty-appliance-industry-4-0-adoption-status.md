@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-beauty-appliance-industry-40-adoption-status-bggne/" target="_blank">Household Beauty Appliance Industry 4.0 Adoption Status</a></p>

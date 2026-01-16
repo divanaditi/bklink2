@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fleet-management-solution-market-rd-innovation-landscape-zn7rf/" target="_blank">Fleet Management Solution Market R&D Innovation Landscape</a></p>

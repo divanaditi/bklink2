@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-black-tester-industry-40-adoption-outlook-cvrne/" target="_blank">Carbon Black Tester Industry 4.0 Adoption Outlook</a></p>

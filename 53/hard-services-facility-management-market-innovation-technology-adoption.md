@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-services-facility-management-market-innovation-qubcf/" target="_blank">Hard Services Facility Management Market Innovation Technology Adoption</a></p>

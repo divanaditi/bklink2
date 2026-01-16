@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-flexible-flat-cable-ffc-connectors-market-cuocf/" target="_blank">Malaysia Flexible Flat Cable (Ffc) Connectors Market Strategic Industry Competition</a></p>

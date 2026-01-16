@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/difluoromonochloroethane-industry-40-adoption-insights-dtw4e/" target="_blank">Difluoromonochloroethane Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulse-delay-generators-industry-40-adoption-rygkf/" target="_blank">Pulse And Delay Generators Industry 4.0 Adoption Landscape</a></p>

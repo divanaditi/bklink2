@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-density-foam-roller-industry-40-adoption-snapshot-adlae/" target="_blank">High Density Foam Roller Industry 4.0 Adoption Snapshot</a></p>

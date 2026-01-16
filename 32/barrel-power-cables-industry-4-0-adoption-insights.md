@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barrel-power-cables-industry-40-adoption-insights-insighthub-market-n0vsf/" target="_blank">Barrel-power Cables Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ring-scan-endoscopic-ultrasound-system-industry-l2xvf/" target="_blank">Ring Scan Endoscopic Ultrasound System Industry 4.0 Adoption Benchmark</a></p>

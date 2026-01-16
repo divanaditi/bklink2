@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/luxury-chocolate-industry-40-adoption-benchmark-zr8wc/" target="_blank">Luxury Chocolate Industry 4.0 Adoption Benchmark</a></p>

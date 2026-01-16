@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-finishing-powder-market-automation-maturity-outlook-xa6uf/" target="_blank">Japan Finishing Powder Market Automation Maturity Outlook</a></p>

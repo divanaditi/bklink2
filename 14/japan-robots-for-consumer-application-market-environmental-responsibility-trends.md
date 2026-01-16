@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-robots-consumer-application-market-environmental-lsyxf/" target="_blank">Japan Robots For Consumer Application Market Environmental Responsibility Trends</a></p>

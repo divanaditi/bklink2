@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-oxide-powder-skin-industry-40-adoption-outlook-sigbf/" target="_blank">Zinc Oxide Powder For Skin Industry 4.0 Adoption Outlook</a></p>

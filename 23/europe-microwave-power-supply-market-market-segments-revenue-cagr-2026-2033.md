@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-microwave-power-supply-market-segments-revenue-9obgf/" target="_blank">Europe Microwave Power Supply Market Market Segments, Revenue & CAGR 2026-2033</a></p>

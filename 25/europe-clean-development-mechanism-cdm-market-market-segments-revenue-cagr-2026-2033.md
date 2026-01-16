@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-clean-development-mechanism-cdm-market-segments-g09me/" target="_blank">Europe Clean Development Mechanism (CDM) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

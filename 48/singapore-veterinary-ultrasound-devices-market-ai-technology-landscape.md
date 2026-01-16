@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-veterinary-ultrasound-devices-market-ai-rr5jf/" target="_blank">Singapore Veterinary Ultrasound Devices Market AI Technology Landscape</a></p>

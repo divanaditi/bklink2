@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-handheld-temperature-calibrator-3kbnf/" target="_blank">Australia Handheld Temperature Calibrator Industry Market Dynamics</a></p>

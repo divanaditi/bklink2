@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-fastening-assembly-0imoe/" target="_blank">Latin America Pharmaceutical Fastening and Assembly Equipment Market Competitive Structure Outlook</a></p>

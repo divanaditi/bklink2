@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-magnetic-yokes-market-strategy-3kkff/" target="_blank">Middle East and Africa Magnetic Yokes Market Strategy Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-x-ray-market-innovation-readiness-assessment-k08vf/" target="_blank">Industrial X-ray Market Innovation Readiness Assessment</a></p>

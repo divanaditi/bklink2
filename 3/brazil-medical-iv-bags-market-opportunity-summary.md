@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-iv-bags-market-opportunity-summary-lexiqh-group-rg0lf/" target="_blank">Brazil Medical IV Bags Market Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-emergency-stretcher-market-green-transition-labue/" target="_blank">France Korea Emergency Stretcher Market Green Transition Outlook</a></p>

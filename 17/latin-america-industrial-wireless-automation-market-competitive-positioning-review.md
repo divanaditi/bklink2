@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-wireless-automation-market-wzkwe/" target="_blank">Latin America Industrial Wireless Automation Market Competitive Positioning Review</a></p>

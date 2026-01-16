@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermometer-market-industry-rivalry-dynamics-cw5af/" target="_blank">Singapore Thermometer Market Industry Rivalry Dynamics</a></p>

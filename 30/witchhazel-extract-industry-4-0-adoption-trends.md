@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/witchhazel-extract-industry-40-adoption-trends-rwakf/" target="_blank">Witchhazel Extract Industry 4.0 Adoption Trends</a></p>

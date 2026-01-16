@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flowable-hemostats-industry-40-adoption-analysis-pvscf/" target="_blank">Flowable Hemostats Industry 4.0 Adoption Analysis</a></p>

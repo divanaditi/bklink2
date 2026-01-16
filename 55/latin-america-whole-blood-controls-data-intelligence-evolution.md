@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-whole-blood-controls-data-intelligence-mxaxf/" target="_blank">Latin America Whole Blood Controls Data Intelligence Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-clean-shed-market-fngbf/" target="_blank">United Arab Emirates (UAE) Clean Shed Market Climate Transition Trends</a></p>

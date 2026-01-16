@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oleyl-alcohol-industry-40-market-adoption-lexexk-axyn-partners-7xkee/" target="_blank">Oleyl Alcohol Industry 4.0 Market Adoption</a></p>

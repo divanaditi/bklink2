@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-advanced-threat-detection-response-solution-hwq5f/" target="_blank">Latin America Advanced Threat Detection And Response Solution Partnership Ecosystem</a></p>

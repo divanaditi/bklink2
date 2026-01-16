@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-extensometer-industry-40-adoption-analysis-nkwzc/" target="_blank">Laser Extensometer Industry 4.0 Adoption Analysis</a></p>

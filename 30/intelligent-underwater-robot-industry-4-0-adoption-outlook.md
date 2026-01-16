@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-underwater-robot-industry-40-adoption-zxhke/" target="_blank">Intelligent Underwater Robot Industry 4.0 Adoption Outlook</a></p>

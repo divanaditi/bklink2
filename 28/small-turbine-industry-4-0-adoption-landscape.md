@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-turbine-industry-40-adoption-landscape-trendgeniusresearch-d0x8f/" target="_blank">Small Turbine Industry 4.0 Adoption Landscape</a></p>

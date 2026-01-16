@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-products-industry-40-adoption-benchmark-lexexp-systems-hjfee/" target="_blank">Software Products Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-heavy-precious-market-ai-enabled-operations-7nqze/" target="_blank">Latin America Heavy Precious Market AI-Enabled Operations</a></p>

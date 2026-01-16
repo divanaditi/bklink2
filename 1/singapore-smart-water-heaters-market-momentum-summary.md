@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-water-heaters-market-momentum-summary-ivwgf/" target="_blank">Singapore Smart Water Heaters Market Momentum Summary</a></p>

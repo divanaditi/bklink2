@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serial-extender-market-innovation-outlook-jqe6e/" target="_blank">Serial Extender Market Innovation Outlook</a></p>

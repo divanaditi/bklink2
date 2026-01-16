@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adult-stores-professional-market-innovation-8tzue/" target="_blank">Adult Stores Professional Market Innovation Landscape Analysis</a></p>

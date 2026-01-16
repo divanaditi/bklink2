@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wireless-healthcare-asset-management-c8c1f/" target="_blank">Latin America Wireless Healthcare Asset Management Market Position and Outlook</a></p>

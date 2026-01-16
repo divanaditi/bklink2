@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-business-process-management-bpm-tools-market-mtclf/" target="_blank">Brazil Business Process Management (BPM) Tools Market Positioning Summary</a></p>

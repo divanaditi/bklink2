@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biological-seed-industry-40-adoption-benchmark-innovametrics-ajfnf/" target="_blank">Biological Seed Industry 4.0 Adoption Benchmark</a></p>

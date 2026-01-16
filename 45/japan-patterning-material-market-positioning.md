@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-patterning-material-market-positioning-fvr4f/" target="_blank">Japan Patterning Material Market Positioning</a></p>

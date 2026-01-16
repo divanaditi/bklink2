@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pharmaceutical-testing-analytical-vexwf/" target="_blank">Brazil Pharmaceutical Testing and Analytical Services Market Outlook Summary</a></p>

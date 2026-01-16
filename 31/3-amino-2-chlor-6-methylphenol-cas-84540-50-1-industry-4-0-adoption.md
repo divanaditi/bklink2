@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-amino-2-chlor-6-methylphenol-cas-84540-50-1-industry-wrttf/" target="_blank">3-amino-2-chlor-6-methylphenol Cas 84540-50-1 Industry 4.0 Adoption</a></p>

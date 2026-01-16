@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/murexide-industry-40-adoption-insights-market-research-thought-hub-0vvof/" target="_blank">Murexide Industry 4.0 Adoption Insights</a></p>

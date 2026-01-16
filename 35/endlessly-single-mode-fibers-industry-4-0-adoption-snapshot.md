@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endlessly-single-mode-fibers-industry-40-adoption-8krje/" target="_blank">Endlessly Single Mode Fibers Industry 4.0 Adoption Snapshot</a></p>

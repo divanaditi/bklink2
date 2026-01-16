@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halogen-wall-mounted-spotlight-industry-40-aivme/" target="_blank">Halogen Wall-mounted Spotlight Industry 4.0 Market Adoption</a></p>

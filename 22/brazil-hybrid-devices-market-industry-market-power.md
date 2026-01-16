@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hybrid-devices-market-industry-power-gkusf/" target="_blank">Brazil Hybrid Devices Market Industry Market Power</a></p>

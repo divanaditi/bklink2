@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-banknote-grading-services-o054f/" target="_blank">Latin America Banknote Grading Services Industry Key Trends</a></p>

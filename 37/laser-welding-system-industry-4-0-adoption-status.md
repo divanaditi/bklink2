@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-welding-system-industry-40-adoption-status-1wihc/" target="_blank">Laser Welding System Industry 4.0 Adoption Status</a></p>

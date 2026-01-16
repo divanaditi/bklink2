@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycobiology-glycomics-industry-40-adoption-benchmark-w5u8f/" target="_blank">Glycobiology And Glycomics Industry 4.0 Adoption Benchmark</a></p>

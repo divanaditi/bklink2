@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitro-cold-brew-coffee-industry-40-adoption-benchmark-yc5wf/" target="_blank">Nitro Cold Brew Coffee Industry 4.0 Adoption Benchmark</a></p>

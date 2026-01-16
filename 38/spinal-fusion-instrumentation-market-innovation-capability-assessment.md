@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spinal-fusion-instrumentation-market-innovation-3obff/" target="_blank">Spinal Fusion Instrumentation Market Innovation Capability Assessment</a></p>

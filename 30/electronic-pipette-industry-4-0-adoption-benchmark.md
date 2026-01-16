@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-pipette-industry-40-adoption-benchmark-optiust-partners-ykuqf/" target="_blank">Electronic Pipette Industry 4.0 Adoption Benchmark</a></p>

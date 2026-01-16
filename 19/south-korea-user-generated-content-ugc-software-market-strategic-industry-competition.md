@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-user-generated-content-ugc-software-47wlf/" target="_blank">South Korea User Generated Content UGC Software Market Strategic Industry Competition</a></p>

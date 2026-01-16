@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tribromoethanol-industry-40-adoption-benchmark-optialt-dynamics-j703f/" target="_blank">Tribromoethanol Industry 4.0 Adoption Benchmark</a></p>

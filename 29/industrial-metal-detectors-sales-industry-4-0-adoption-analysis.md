@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-metal-detectors-sales-industry-40-adoption-analysis-bjgzf/" target="_blank">Industrial Metal Detectors Sales Industry 4.0 Adoption Analysis</a></p>

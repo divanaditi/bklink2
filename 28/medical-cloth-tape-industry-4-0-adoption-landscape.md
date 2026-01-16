@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-cloth-tape-industry-40-adoption-landscape-jndrf/" target="_blank">Medical Cloth Tape Industry 4.0 Adoption Landscape</a></p>

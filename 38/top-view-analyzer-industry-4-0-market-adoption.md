@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/top-view-analyzer-industry-40-market-adoption-sckbf/" target="_blank">Top View Analyzer Industry 4.0 Market Adoption</a></p>

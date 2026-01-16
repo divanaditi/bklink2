@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-computer-reservation-systemscrs-mb5qe/" target="_blank">Latin America Computer Reservation Systems(CRS) Market Strategic Industry Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pharmaceutical-rigid-packaging-professional-market-oz5nf/" target="_blank">Brazil Pharmaceutical Rigid Packaging Professional Market Automation Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-laser-energy-meters-industry-40-adoption-analysis-0o9ef/" target="_blank">Portable Laser Energy Meters Industry 4.0 Adoption Analysis</a></p>

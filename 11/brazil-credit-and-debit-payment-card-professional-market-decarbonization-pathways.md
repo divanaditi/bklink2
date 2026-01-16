@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-credit-debit-payment-card-professional-market-rr3ef/" target="_blank">Brazil Credit And Debit Payment Card Professional Market Decarbonization Pathways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cam-cnc-machining-industry-40-adoption-g4sce/" target="_blank">Cam For Cnc Machining Industry 4.0 Adoption</a></p>

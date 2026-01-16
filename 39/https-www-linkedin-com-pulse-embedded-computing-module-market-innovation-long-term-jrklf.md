@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-computing-module-market-innovation-long-term-jrklf/" target="_blank">https://www.linkedin.com/pulse/embedded-computing-module-market-innovation-long-term-jrklf/</a></p>

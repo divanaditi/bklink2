@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coating-agent-dye-industry-40-adoption-status-optiexl-virous-global-6kokf/" target="_blank">Coating Agent Dye Industry 4.0 Adoption Status</a></p>

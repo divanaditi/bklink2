@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mine-hoists-market-vision-outlook-analomiq-ijmxf/" target="_blank">Singapore Mine Hoists Market Vision and Outlook</a></p>

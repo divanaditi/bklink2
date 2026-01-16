@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cad-cam-welding-robot-system-industry-40-adoption-cso5f/" target="_blank">Cad Cam Welding Robot System Industry 4.0 Adoption Status</a></p>

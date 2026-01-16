@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-backend-service-baas-market-competitive-fa2mf/" target="_blank">South Korea Backend as a Service (BaaS) Market Competitive Framework Overview</a></p>

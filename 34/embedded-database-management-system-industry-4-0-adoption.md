@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-database-management-system-industry-effof/" target="_blank">Embedded Database Management System Industry 4.0 Adoption</a></p>

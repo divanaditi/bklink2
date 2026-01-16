@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-2-fluoro-l-phenylalanine-cas-19883-78-4-s6epf/" target="_blank">Asia Pacific 2-fluoro-l-phenylalanine Cas 19883-78-4 Decision Support Value</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fungal-pesticide-industry-40-adoption-analysis-9pfoe/" target="_blank">Fungal Pesticide Industry 4.0 Adoption Analysis</a></p>

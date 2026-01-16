@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ict-market-size-2026-technology-roi-supply-2033-k6p1e/" target="_blank">Malaysia ICT Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

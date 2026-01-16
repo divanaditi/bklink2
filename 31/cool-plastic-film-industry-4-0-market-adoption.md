@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cool-plastic-film-industry-40-market-adoption-gridwise-research-a215e/" target="_blank">Cool Plastic Film Industry 4.0 Market Adoption</a></p>

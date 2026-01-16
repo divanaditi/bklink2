@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hbn-market-innovation-growth-intellicasttrendhorizon-5pgwf/" target="_blank">Hbn Market Innovation Growth</a></p>

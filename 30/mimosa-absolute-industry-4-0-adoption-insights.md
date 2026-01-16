@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mimosa-absolute-industry-40-adoption-insights-clairvista-insights-edpbf/" target="_blank">Mimosa Absolute Industry 4.0 Adoption Insights</a></p>

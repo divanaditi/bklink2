@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-static-safe-tweezers-market-opportunity-overview-tu9nf/" target="_blank">Singapore Static Safe Tweezers Market Opportunity Overview</a></p>

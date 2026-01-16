@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-iot-blockchain-market-competitive-maturity-fzmje/" target="_blank">Australia IoT and Blockchain Market Competitive Maturity Assessment</a></p>

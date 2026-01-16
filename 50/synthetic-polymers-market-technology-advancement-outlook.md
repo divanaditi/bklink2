@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-polymers-market-technology-advancement-outlook-p2use/" target="_blank">Synthetic Polymers Market Technology Advancement Outlook</a></p>

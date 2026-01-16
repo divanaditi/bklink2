@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-financial-software-information-service-ygmte/" target="_blank">Singapore Financial Software and Financial Information Service Market Automation Implementation Challenges</a></p>

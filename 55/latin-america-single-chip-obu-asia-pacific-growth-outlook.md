@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-chip-obu-asia-pacific-eqsaf/" target="_blank">Latin America Single-chip Obu Asia-Pacific Growth Outlook</a></p>

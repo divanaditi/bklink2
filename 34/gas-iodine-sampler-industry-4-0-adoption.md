@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-iodine-sampler-industry-40-adoption-insightorbit-market-jwlhe/" target="_blank">Gas Iodine Sampler Industry 4.0 Adoption</a></p>

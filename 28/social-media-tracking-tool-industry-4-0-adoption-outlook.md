@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/social-media-tracking-tool-industry-40-adoption-0pj4f/" target="_blank">Social Media Tracking Tool Industry 4.0 Adoption Outlook</a></p>

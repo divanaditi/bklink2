@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/control-valve-industry-40-adoption-analysis-growth-insights-agency-5fwdf/" target="_blank">Control Valve Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-bisphenol-a-market-benchmarking-tow0f/" target="_blank">Europe Korea Bisphenol-a Market Benchmarking</a></p>

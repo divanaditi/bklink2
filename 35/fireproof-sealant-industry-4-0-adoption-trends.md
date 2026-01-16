@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fireproof-sealant-industry-40-adoption-trends-axixj-global-reports-vx7he/" target="_blank">Fireproof Sealant Industry 4.0 Adoption Trends</a></p>

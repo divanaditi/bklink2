@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/line-process-viscometer-ilpv-industry-40-adoption-insights-elike/" target="_blank">In Line Process Viscometer (ilpv) Industry 4.0 Adoption Insights</a></p>

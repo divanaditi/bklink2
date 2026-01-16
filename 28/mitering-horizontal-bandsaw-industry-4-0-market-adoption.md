@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mitering-horizontal-bandsaw-industry-40-market-nvfnf/" target="_blank">Mitering Horizontal Bandsaw Industry 4.0 Market Adoption</a></p>

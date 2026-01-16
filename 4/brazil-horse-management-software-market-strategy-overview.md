@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-horse-management-software-market-lrndf/" target="_blank">Brazil Horse Management Software Market Strategy Overview</a></p>

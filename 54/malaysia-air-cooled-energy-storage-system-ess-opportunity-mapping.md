@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-air-cooled-energy-storage-system-ess-v8mdc/" target="_blank">Malaysia Air-cooled Energy Storage System (ess) Opportunity Mapping</a></p>

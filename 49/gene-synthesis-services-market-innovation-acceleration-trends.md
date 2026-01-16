@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gene-synthesis-services-market-innovation-acceleration-laouf/" target="_blank">Gene Synthesis Services Market Innovation Acceleration Trends</a></p>

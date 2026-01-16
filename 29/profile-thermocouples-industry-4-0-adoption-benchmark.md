@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/profile-thermocouples-industry-40-adoption-benchmark-5axvf/" target="_blank">Profile Thermocouples Industry 4.0 Adoption Benchmark</a></p>

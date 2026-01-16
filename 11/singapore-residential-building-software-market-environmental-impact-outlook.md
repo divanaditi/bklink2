@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-residential-building-software-market-ro2gf/" target="_blank">Singapore Residential Building Software Market Environmental Impact Outlook</a></p>

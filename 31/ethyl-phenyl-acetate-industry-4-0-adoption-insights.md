@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-phenyl-acetate-industry-40-adoption-insights-lexiqg-systems-fpaxf/" target="_blank">Ethyl Phenyl Acetate Industry 4.0 Adoption Insights</a></p>

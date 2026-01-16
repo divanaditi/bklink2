@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dimeric-fatty-acid-market-revenue-v0yjf/" target="_blank">Europe Dimeric Fatty Acid Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

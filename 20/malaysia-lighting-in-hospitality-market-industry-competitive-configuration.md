@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-lighting-hospitality-market-industry-competitive-o3ykf/" target="_blank">Malaysia Lighting in Hospitality Market Industry Competitive Configuration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-virtual-realityvr-healthcare-market-2f3if/" target="_blank">Singapore Virtual Reality(VR) for Healthcare Market Industry Competition Structure</a></p>

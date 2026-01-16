@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-humectants-market-competitive-intensity-yyoee/" target="_blank">Singapore Humectants Market Competitive Intensity Evaluation</a></p>

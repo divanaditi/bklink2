@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vascular-access-catheter-industry-40-adoption-kkawf/" target="_blank">Vascular Access Catheter Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-thermally-conductive-plastics-market-segments-5apff/" target="_blank">Europe Thermally Conductive Plastics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

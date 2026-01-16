@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-emotion-recognition-market-opportunity-landscape-qkjgf/" target="_blank">Brazil Emotion Recognition Market Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/core-comperssion-tester-industry-40-adoption-status-ai-glow-capture-5bfke/" target="_blank">Core Comperssion Tester Industry 4.0 Adoption Status</a></p>

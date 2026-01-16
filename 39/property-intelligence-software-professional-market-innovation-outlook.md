@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/property-intelligence-software-professional-market-innovation-sasce/" target="_blank">Property Intelligence Software Professional Market Innovation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diaminodiphenylmethane-mda-market-size-2026-xi5ff/" target="_blank">Diaminodiphenylmethane MDA Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

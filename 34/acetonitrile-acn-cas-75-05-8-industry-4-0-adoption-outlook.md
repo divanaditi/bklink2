@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acetonitrile-acn-cas-75-05-8-industry-40-adoption-outlook-zatzf/" target="_blank">Acetonitrile (acn, Cas 75-05-8) Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gas-engine-driven-heat-pump-zvkde/" target="_blank">Latin America Gas Engine-driven Heat Pump (GEHP) Market Automation Efficiency Outlook</a></p>

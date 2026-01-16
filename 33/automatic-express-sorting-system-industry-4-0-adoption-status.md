@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-express-sorting-system-industry-40-adoption-4sjwf/" target="_blank">Automatic Express Sorting System Industry 4.0 Adoption Status</a></p>

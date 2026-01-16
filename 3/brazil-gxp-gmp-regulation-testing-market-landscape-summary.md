@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gxp-gmp-regulation-testing-market-landscape-uhhaf/" target="_blank">Brazil GxP (GMP) Regulation Testing Market Landscape Summary</a></p>

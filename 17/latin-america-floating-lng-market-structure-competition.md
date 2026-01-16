@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-floating-lng-market-structure-competition-uofte/" target="_blank">Latin America Floating LNG Market Structure & Competition</a></p>

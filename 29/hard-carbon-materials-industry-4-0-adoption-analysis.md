@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-carbon-materials-industry-40-adoption-analysis-gksyf/" target="_blank">Hard Carbon Materials Industry 4.0 Adoption Analysis</a></p>

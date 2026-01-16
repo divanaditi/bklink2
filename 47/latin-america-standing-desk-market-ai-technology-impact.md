@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-standing-desk-market-ai-technology-pgane/" target="_blank">Latin America Standing Desk Market AI Technology Impact</a></p>

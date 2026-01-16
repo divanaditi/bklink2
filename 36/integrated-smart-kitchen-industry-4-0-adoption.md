@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-smart-kitchen-industry-40-adoption-axusg-solutions-ndohf/" target="_blank">Integrated Smart Kitchen Industry 4.0 Adoption</a></p>

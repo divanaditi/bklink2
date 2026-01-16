@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gluten-free-oats-professional-industry-40-adoption-wyktf/" target="_blank">Gluten-free Oats Professional Industry 4.0 Adoption Status</a></p>

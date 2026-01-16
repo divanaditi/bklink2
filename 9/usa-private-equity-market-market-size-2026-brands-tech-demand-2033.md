@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usa-private-equity-market-size-2026-brands-tech-demand-rj0he/" target="_blank">USA Private Equity Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

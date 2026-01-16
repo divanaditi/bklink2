@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lcp-copper-clad-laminate-industry-40-adoption-uhyoe/" target="_blank">Lcp Copper Clad Laminate Industry 4.0 Adoption Benchmark</a></p>

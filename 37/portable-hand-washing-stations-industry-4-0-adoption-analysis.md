@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-hand-washing-stations-industry-40-adoption-srqof/" target="_blank">Portable Hand Washing Stations Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engine-driven-trailer-industry-40-adoption-insights-v28af/" target="_blank">Engine-driven Trailer Industry 4.0 Adoption Insights</a></p>

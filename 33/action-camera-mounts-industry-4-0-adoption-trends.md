@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/action-camera-mounts-industry-40-adoption-trends-axush-axiq-labs-kzh8f/" target="_blank">Action Camera Mounts Industry 4.0 Adoption Trends</a></p>

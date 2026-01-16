@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-cell-backhaul-equipment-industry-40-adoption-ktsqf/" target="_blank">Small Cell Backhaul Equipment Industry 4.0 Adoption Analysis</a></p>

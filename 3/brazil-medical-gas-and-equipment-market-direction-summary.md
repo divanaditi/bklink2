@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-gas-equipment-market-direction-summary-metricspro-wjitf/" target="_blank">Brazil Medical Gas and Equipment Market Direction Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-software-development-services-market-innovation-ozsgf/" target="_blank">Embedded Software Development Services Market Innovation Environment Analysis</a></p>

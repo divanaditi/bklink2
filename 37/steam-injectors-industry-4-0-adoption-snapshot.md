@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-injectors-industry-40-adoption-snapshot-dpl8f/" target="_blank">Steam Injectors Industry 4.0 Adoption Snapshot</a></p>

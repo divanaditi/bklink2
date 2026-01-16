@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cvd-pvd-coating-diamond-market-sustainability-djlxe/" target="_blank">Europe Cvd And Pvd Coating Diamond Market Sustainability Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-diabetic-foot-ulcer-dfu-therapy-market-acvpf/" target="_blank">Japan Diabetic Foot Ulcer (DFU) Therapy Market AI & Automation Outlook</a></p>

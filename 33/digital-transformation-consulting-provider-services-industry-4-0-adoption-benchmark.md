@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-transformation-consulting-provider-services-eqldf/" target="_blank">Digital Transformation Consulting Provider Services Industry 4.0 Adoption Benchmark</a></p>

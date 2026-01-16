@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-thermoelectric-assemblies-market-0nhwf/" target="_blank">Saudi Arabia Thermoelectric Assemblies Market Performance Signals</a></p>

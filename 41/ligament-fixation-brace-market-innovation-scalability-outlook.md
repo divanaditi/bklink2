@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ligament-fixation-brace-market-innovation-scalability-iigof/" target="_blank">Ligament Fixation Brace Market Innovation Scalability Outlook</a></p>

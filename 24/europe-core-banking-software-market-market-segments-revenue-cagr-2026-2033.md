@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-core-banking-software-market-segments-revenue-wj1df/" target="_blank">Europe Core Banking Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

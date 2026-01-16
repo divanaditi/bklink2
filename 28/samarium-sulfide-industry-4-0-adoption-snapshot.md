@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/samarium-sulfide-industry-40-adoption-snapshot-qatqf/" target="_blank">Samarium Sulfide Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-biometric-authentication-software-market-drivers-mn0gf/" target="_blank">Brazil Biometric Authentication Software Market Drivers and Insights</a></p>

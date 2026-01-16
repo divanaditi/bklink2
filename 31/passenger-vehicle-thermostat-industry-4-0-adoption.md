@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passenger-vehicle-thermostat-industry-40-adoption-lexexu-solutions-xrlmf/" target="_blank">Passenger Vehicle Thermostat Industry 4.0 Adoption</a></p>

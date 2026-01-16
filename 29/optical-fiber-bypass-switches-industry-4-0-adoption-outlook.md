@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-fiber-bypass-switches-industry-40-adoption-ecnef/" target="_blank">Optical Fiber Bypass Switches Industry 4.0 Adoption Outlook</a></p>

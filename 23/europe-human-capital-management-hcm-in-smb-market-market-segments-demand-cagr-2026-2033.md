@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-human-capital-management-hcm-smb-market-0nrif/" target="_blank">Europe Human Capital Management (HCM) In SMB Market Market Segments, Demand & CAGR 2026-2033</a></p>

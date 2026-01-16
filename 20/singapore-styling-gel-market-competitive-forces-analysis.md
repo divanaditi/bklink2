@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-styling-gel-market-competitive-forces-hfeof/" target="_blank">Singapore Styling Gel Market Competitive Forces Analysis</a></p>

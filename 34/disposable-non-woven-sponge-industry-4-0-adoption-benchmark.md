@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-non-woven-sponge-industry-40-adoption-benchmark-zchge/" target="_blank">Disposable Non Woven Sponge Industry 4.0 Adoption Benchmark</a></p>

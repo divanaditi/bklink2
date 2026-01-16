@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-versus-closed-cell-phenolic-foams-industry-40-adoption-epede/" target="_blank">Open Versus Closed Cell Phenolic Foams Industry 4.0 Adoption Trends</a></p>

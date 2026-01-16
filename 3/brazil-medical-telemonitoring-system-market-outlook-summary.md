@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-telemonitoring-system-market-outlook-summary-xvqaf/" target="_blank">Brazil Medical Telemonitoring System Market Outlook Summary</a></p>

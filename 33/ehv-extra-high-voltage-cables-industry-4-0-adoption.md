@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ehv-extra-high-voltage-cables-industry-40-adoption-stratalens-rpt8f/" target="_blank">Ehv (extra High Voltage) Cables Industry 4.0 Adoption</a></p>

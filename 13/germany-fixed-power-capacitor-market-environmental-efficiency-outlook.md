@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fixed-power-capacitor-market-environmental-adbke/" target="_blank">Germany Fixed Power Capacitor Market Environmental Efficiency Outlook</a></p>

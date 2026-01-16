@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-speed-aluminum-vessel-market-automation-fvqwe/" target="_blank">Malaysia High Speed Aluminum Vessel Market Automation Long-Term Trends</a></p>

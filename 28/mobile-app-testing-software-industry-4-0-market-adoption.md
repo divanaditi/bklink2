@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-app-testing-software-industry-40-market-adoption-3fuuf/" target="_blank">Mobile App Testing Software Industry 4.0 Market Adoption</a></p>

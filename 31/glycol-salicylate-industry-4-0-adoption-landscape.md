@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycol-salicylate-industry-40-adoption-landscape-lexexw-group-xbeve/" target="_blank">Glycol Salicylate Industry 4.0 Adoption Landscape</a></p>

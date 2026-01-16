@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/analog-rocker-industry-40-adoption-outlook-ckm2f/" target="_blank">Analog Rocker Industry 4.0 Adoption Outlook</a></p>

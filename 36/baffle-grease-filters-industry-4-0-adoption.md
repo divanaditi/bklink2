@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baffle-grease-filters-industry-40-adoption-nexapulse-media-hub-vvgcf/" target="_blank">Baffle Grease Filters Industry 4.0 Adoption</a></p>

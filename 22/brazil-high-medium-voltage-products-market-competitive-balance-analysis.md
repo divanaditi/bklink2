@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-medium-voltage-products-market-pizlf/" target="_blank">Brazil High & Medium Voltage Products Market Competitive Balance Analysis</a></p>

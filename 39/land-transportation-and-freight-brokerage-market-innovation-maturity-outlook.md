@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/land-transportation-freight-brokerage-market-innovation-qddkf/" target="_blank">Land Transportation And Freight Brokerage Market Innovation Maturity Outlook</a></p>

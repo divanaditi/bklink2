@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-drive-pluggable-optics-industry-40-egxpc/" target="_blank">Linear Drive Pluggable Optics Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-insecticide-market-capital-flow-quantum-redwood-ventures-kt1if/" target="_blank">Europe Insecticide Market Capital Flow</a></p>

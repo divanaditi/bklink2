@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-power-heat-exchanger-industry-40-adoption-usaef/" target="_blank">Marine Power Heat Exchanger Industry 4.0 Adoption Snapshot</a></p>

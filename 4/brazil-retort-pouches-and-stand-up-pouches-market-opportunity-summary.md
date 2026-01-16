@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-retort-pouches-stand-up-market-opportunity-kupvf/" target="_blank">Brazil Retort Pouches and Stand Up Pouches Market Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-manufacturing-operations-management-solution-abaaf/" target="_blank">Brazil Manufacturing Operations Management Solution Professional Market ESG Maturity Trends</a></p>

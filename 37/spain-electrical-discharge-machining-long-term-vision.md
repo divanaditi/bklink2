@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-electrical-discharge-machining-long-term-6vpef/" target="_blank">Spain Electrical Discharge Machining Long-Term Vision</a></p>

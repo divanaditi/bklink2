@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-amino-26-dibromophenol-cas-609-21-2-industry-40-x73rf/" target="_blank">4-amino-2,6-dibromophenol Cas 609-21-2 Industry 4.0 Adoption Snapshot</a></p>

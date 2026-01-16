@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-city-technologies-industry-40-adoption-zpluf/" target="_blank">Smart City Technologies Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terrestrial-trunked-radio-tetra-system-66lmf/" target="_blank">Terrestrial Trunked Radio (tetra) System For Railway Communication Professional Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/physical-intrusion-detection-prevention-systems-morvf/" target="_blank">Physical Intrusion Detection & Prevention Systems (pid&ps) Industry 4.0 Adoption Insights</a></p>

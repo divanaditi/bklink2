@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-protection-modular-building-material-l0jnf/" target="_blank">Environmental Protection Modular Building Material Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coated-papers-market-innovation-stability-quanterr-dynamics-3dmff/" target="_blank">Coated Papers Market Innovation Stability</a></p>

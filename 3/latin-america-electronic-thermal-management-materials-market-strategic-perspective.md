@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electronic-thermal-management-materials-lxdxf/" target="_blank">Latin America Electronic Thermal Management Materials Market Strategic Perspective</a></p>

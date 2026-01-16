@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computer-based-training-software-industry-40-adoption-zjeff/" target="_blank">Computer Based Training Software Industry 4.0 Adoption Snapshot</a></p>

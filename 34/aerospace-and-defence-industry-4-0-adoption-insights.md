@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-defence-industry-40-adoption-insights-wscff/" target="_blank">Aerospace And Defence Industry 4.0 Adoption Insights</a></p>

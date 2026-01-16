@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-caps-closures-packaging-market-ai-technology-4smge/" target="_blank">Singapore Caps & Closures Packaging Market AI Technology Impact</a></p>

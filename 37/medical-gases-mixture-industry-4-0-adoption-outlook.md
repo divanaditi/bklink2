@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-gases-mixture-industry-40-adoption-fpjnf/" target="_blank">Medical Gases Mixture Industry 4.0 Adoption Outlook</a></p>

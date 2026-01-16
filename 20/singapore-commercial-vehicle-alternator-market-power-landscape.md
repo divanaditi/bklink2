@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-vehicle-alternator-market-power-landscape-g4ycf/" target="_blank">Singapore Commercial Vehicle Alternator Market Power Landscape</a></p>

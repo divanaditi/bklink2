@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-intellectual-property-rights-royalty-qs0vf/" target="_blank">Asia Pacific Intellectual Property Rights And Royalty Market Cost Optimization</a></p>

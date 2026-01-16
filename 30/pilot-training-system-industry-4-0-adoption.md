@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pilot-training-system-industry-40-adoption-buzz-binary-jwyff/" target="_blank">Pilot Training System Industry 4.0 Adoption</a></p>

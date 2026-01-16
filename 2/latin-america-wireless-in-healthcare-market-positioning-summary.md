@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wireless-healthcare-market-positioning-8q6of/" target="_blank">Latin America Wireless in Healthcare Market Positioning Summary</a></p>

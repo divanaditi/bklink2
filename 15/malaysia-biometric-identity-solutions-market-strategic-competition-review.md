@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-biometric-identity-solutions-market-strategic-1af0f/" target="_blank">Malaysia Biometric Identity Solutions Market Strategic Competition Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connector-adapter-kits-industry-40-adoption-0jaze/" target="_blank">Connector Adapter Kits Industry 4.0 Adoption</a></p>

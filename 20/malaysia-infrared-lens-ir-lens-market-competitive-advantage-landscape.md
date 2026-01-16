@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-infrared-lens-ir-market-competitive-advantage-gbdlf/" target="_blank">Malaysia Infrared Lens (IR Lens) Market Competitive Advantage Landscape</a></p>

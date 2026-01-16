@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-lighting-service-industry-40-adoption-pfagf/" target="_blank">Electrical And Lighting Service Industry 4.0 Adoption</a></p>

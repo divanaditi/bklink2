@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coco-coir-industry-40-adoption-status-lexexk-axyn-partners-anlve/" target="_blank">Coco Coir Industry 4.0 Adoption Status</a></p>

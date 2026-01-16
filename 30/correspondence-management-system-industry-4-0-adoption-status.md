@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/correspondence-management-system-industry-40-adoption-2gosf/" target="_blank">Correspondence Management System Industry 4.0 Adoption Status</a></p>

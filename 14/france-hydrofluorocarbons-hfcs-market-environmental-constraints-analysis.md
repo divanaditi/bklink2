@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hydrofluorocarbons-hfcs-market-environmental-a2ife/" target="_blank">France Hydrofluorocarbons (hfcs) Market Environmental Constraints Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-3d-printing-oil-gas-market-intelligent-2iw3e/" target="_blank">South Korea 3D Printing in Oil & Gas Market Intelligent Automation Trends</a></p>

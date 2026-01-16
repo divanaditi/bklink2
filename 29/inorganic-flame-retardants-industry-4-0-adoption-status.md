@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inorganic-flame-retardants-industry-40-adoption-rffmf/" target="_blank">Inorganic Flame Retardants Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-warehouse-partitioning-5tanf/" target="_blank">Middle East and Africa Warehouse partitioning Mesh Market Opportunity Landscape</a></p>

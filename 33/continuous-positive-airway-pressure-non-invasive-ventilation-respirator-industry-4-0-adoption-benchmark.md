@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-positive-airway-pressure-non-invasive-pgdbf/" target="_blank">Continuous Positive Airway Pressure Non-invasive Ventilation Respirator Industry 4.0 Adoption Benchmark</a></p>

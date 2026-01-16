@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/costume-play-suits-industry-40-adoption-q2vxe/" target="_blank">Costume Play Suits Industry 4.0 Adoption Trends</a></p>

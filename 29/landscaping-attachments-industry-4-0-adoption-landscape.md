@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/landscaping-attachments-industry-40-adoption-landscape-nexyni-group-5m1cf/" target="_blank">Landscaping Attachments Industry 4.0 Adoption Landscape</a></p>

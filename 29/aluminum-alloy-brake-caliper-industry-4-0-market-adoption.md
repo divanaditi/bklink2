@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-alloy-brake-caliper-industry-40-market-adoption-fjq4f/" target="_blank">Aluminum Alloy Brake Caliper Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blind-box-toys-industry-40-market-adoption-echoresearch-market-mkrsf/" target="_blank">Blind Box Toys Industry 4.0 Market Adoption</a></p>

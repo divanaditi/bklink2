@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-ventilation-system-industry-gkrqf/" target="_blank">Industrial Ventilation System Industry 4.0 Adoption Trends</a></p>

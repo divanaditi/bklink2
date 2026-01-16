@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-multi-gear-winch-white-space-identification-stratalc-dynamics-wzdwf/" target="_blank">Spain Multi Gear Winch White-Space Identification</a></p>

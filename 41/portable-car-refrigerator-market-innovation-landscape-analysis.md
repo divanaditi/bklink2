@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-car-refrigerator-market-innovation-avxlf/" target="_blank">Portable Car Refrigerator Market Innovation Landscape Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-modified-rosin-ink-market-environmental-bfdee/" target="_blank">United Kingdom Modified Rosin For Ink Market Environmental Transition Risks</a></p>

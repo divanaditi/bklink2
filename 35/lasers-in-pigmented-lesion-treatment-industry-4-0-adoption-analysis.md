@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lasers-pigmented-lesion-treatment-industry-40-adoption-dumff/" target="_blank">Lasers In Pigmented Lesion Treatment Industry 4.0 Adoption Analysis</a></p>

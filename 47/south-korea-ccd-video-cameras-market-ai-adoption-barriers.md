@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ccd-video-cameras-market-ai-adoption-vlw1e/" target="_blank">South Korea CCD Video Cameras Market AI Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-oil-gas-cloud-applications-market-performance-summary-2ttjf/" target="_blank">Brazil Oil and Gas Cloud Applications Market Performance Summary</a></p>

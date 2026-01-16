@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-vacuum-belt-filters-hvbf-industry-nephe/" target="_blank">Horizontal Vacuum Belt Filters (hvbf) Industry 4.0 Adoption Status</a></p>

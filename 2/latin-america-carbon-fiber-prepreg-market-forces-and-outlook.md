@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbon-fiber-prepreg-market-k79nf/" target="_blank">Latin America Carbon Fiber Prepreg Market Forces and Outlook</a></p>

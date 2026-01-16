@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-home-energy-management-system-professional-4x8zf/" target="_blank">Brazil Smart Home Energy Management System Professional Market Sustainability Dynamics</a></p>

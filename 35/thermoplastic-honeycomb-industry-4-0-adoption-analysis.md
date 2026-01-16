@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermoplastic-honeycomb-industry-40-adoption-analysis-w7t2e/" target="_blank">Thermoplastic Honeycomb Industry 4.0 Adoption Analysis</a></p>

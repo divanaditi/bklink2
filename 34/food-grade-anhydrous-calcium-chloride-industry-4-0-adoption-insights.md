@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-anhydrous-calcium-chloride-industry-zk57e/" target="_blank">Food Grade Anhydrous Calcium Chloride Industry 4.0 Adoption Insights</a></p>

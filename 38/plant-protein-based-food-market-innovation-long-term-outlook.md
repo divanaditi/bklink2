@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-protein-based-food-market-innovation-long-term-x5myf/" target="_blank">Plant Protein-based Food Market Innovation Long-Term Outlook</a></p>

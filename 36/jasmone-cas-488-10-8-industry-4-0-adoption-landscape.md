@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jasmone-cas-488-10-8-industry-40-adoption-0ba4f/" target="_blank">Jasmone Cas 488-10-8 Industry 4.0 Adoption Landscape</a></p>

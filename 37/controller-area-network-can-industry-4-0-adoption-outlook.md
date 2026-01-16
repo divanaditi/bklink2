@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/controller-area-network-can-industry-40-adoption-8cdmf/" target="_blank">Controller Area Network Can Industry 4.0 Adoption Outlook</a></p>

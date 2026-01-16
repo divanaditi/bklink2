@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-battery-industry-40-adoption-outlook-quantalx-group-eng5f/" target="_blank">High Voltage Battery Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-performance-computing-hpc-professional-market-jt9gf/" target="_blank">Brazil High-performance Computing (hpc) Professional Market Environmental Strategy Mapping</a></p>

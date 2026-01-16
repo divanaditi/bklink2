@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-baropodometer-market-scope-overview-lexerx-zentix-holdings-b2g4f/" target="_blank">Brazil Baropodometer Market Scope Overview</a></p>

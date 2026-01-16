@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hypophosphite-industry-40-adoption-benchmark-flux-marketing-insight-vbdjf/" target="_blank">Hypophosphite Industry 4.0 Adoption Benchmark</a></p>

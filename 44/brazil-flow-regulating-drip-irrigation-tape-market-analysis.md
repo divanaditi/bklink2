@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-flow-regulating-drip-irrigation-tape-tqa2f/" target="_blank">Brazil Flow Regulating Drip Irrigation Tape Market Analysis</a></p>

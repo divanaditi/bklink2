@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-magnetic-mixers-industry-40-adoption-insights-e9qce/" target="_blank">Digital Magnetic Mixers Industry 4.0 Adoption Insights</a></p>

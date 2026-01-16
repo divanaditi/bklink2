@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lacidipine-industry-40-adoption-insights-dataverse-research-9cgme/" target="_blank">Lacidipine Industry 4.0 Adoption Insights</a></p>

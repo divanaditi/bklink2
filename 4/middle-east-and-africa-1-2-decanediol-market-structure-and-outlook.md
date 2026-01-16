@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-12-decanediol-market-structure-ctklf/" target="_blank">Middle East and Africa 1,2-Decanediol Market Structure and Outlook</a></p>

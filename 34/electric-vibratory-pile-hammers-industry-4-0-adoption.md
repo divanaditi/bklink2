@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vibratory-pile-hammers-industry-40-adoption-pibfe/" target="_blank">Electric Vibratory Pile Hammers Industry 4.0 Adoption</a></p>

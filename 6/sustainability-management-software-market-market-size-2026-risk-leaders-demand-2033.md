@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sustainability-management-software-market-size-2026-jkjaf/" target="_blank">Sustainability Management Software Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

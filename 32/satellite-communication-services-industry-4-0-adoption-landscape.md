@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/satellite-communication-services-industry-40-adoption-w0z7f/" target="_blank">Satellite Communication Services Industry 4.0 Adoption Landscape</a></p>

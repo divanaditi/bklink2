@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-alkaline-epoxy-curing-agents-validation-accuracy-5curf/" target="_blank">Brazil Alkaline Epoxy Curing Agents Validation and Accuracy Controls</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-governance-risk-compliance-egrc-professional-vfmmf/" target="_blank">Enterprise Governance, Risk, And Compliance (egrc) Professional Market Innovation Competitive Pressure</a></p>

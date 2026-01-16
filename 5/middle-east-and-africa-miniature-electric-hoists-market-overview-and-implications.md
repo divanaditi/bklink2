@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-miniature-electric-hoists-market-gqdgf/" target="_blank">Middle East and Africa Miniature Electric Hoists Market Overview and Implications</a></p>

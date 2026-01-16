@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-mining-platform-market-innovation-capability-orfyf/" target="_blank">Cloud Mining Platform Market Innovation Capability Assessment</a></p>

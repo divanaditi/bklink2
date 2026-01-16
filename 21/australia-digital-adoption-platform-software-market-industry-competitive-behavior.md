@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-digital-adoption-platform-software-market-vosme/" target="_blank">Australia Digital Adoption Platform Software Market Industry Competitive Behavior</a></p>

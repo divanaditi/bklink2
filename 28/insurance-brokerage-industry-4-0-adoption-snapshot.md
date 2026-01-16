@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insurance-brokerage-industry-40-adoption-snapshot-e1pcf/" target="_blank">Insurance Brokerage Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-airport-information-systems-ais-market-g1t6e/" target="_blank">Singapore Airport Information Systems (AIS) Market AI Adoption Analysis</a></p>

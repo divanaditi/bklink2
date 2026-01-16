@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-aircraft-upgrade-industry-40-adoption-landscape-9bojf/" target="_blank">Military Aircraft Upgrade Industry 4.0 Adoption Landscape</a></p>

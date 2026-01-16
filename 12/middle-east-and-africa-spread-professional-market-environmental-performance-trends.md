@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-spread-professional-market-h98uf/" target="_blank">Middle East and Africa Spread Professional Market Environmental Performance Trends</a></p>

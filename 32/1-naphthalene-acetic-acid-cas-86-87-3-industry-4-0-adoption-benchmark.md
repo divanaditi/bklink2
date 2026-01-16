@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-naphthalene-acetic-acid-cas-86-87-3-industry-40-k5fxf/" target="_blank">1-naphthalene Acetic Acid Cas 86-87-3 Industry 4.0 Adoption Benchmark</a></p>

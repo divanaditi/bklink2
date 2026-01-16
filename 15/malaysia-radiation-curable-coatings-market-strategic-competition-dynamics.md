@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-radiation-curable-coatings-market-strategic-competition-bf8qf/" target="_blank">Malaysia Radiation-Curable Coatings Market Strategic Competition Dynamics</a></p>

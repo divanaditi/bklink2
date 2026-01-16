@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-world-evidence-solutions-market-strategic-ny1yf/" target="_blank">Brazil Real World Evidence Solutions Market Strategic Industry Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dimethylacetamide-sales-industry-40-adoption-lexiqc-zenter-systems-10bje/" target="_blank">Dimethylacetamide Sales Industry 4.0 Adoption</a></p>

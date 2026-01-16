@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contact-lens-care-product-industry-40-adoption-trends-jvc7e/" target="_blank">Contact Lens Care Product Industry 4.0 Adoption Trends</a></p>

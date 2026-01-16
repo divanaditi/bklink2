@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/6%CE%BCm-lithium-battery-copper-foil-industry-40-adoption-lphef/" target="_blank">6μm Lithium Battery Copper Foil Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-coconut-shell-activated-carbon-powder-utcjf/" target="_blank">Brazil Coconut Shell Activated Carbon Powder Digital Maturity Assessment</a></p>

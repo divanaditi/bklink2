@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cd244-2b4-elisa-kit-industry-40-adoption-insights-ij3pe/" target="_blank">Cd244 (2b4) Elisa Kit Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-seat-recliner-motor-industry-40-rf8yf/" target="_blank">Automotive Seat Recliner Motor Industry 4.0 Adoption Trends</a></p>

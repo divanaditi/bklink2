@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-irrigation-software-industry-40-adoption-h5lrf/" target="_blank">Agricultural Irrigation Software Industry 4.0 Adoption Snapshot</a></p>

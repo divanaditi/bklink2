@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-elastomers-industry-40-xexwe/" target="_blank">High Temperature Elastomers Industry 4.0 Adoption Landscape</a></p>

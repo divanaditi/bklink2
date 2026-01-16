@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/safety-labels-industry-40-adoption-outlook-voy7e/" target="_blank">Safety Labels Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-aluminum-wheels-industry-nqgkf/" target="_blank">Commercial Vehicle Aluminum Wheels Industry 4.0 Market Adoption</a></p>

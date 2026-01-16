@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/volumetric-video-professional-industry-40-adoption-70qjf/" target="_blank">Volumetric Video Professional Industry 4.0 Adoption Trends</a></p>

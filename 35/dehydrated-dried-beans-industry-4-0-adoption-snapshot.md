@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dehydrated-dried-beans-industry-40-adoption-c0eze/" target="_blank">Dehydrated & Dried Beans Industry 4.0 Adoption Snapshot</a></p>

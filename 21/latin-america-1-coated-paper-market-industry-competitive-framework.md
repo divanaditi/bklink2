@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-1-coated-paper-market-industry-competitive-rvx8e/" target="_blank">Latin America #1 Coated Paper Market Industry Competitive Framework</a></p>

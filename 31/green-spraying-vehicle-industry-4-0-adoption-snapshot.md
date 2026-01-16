@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-spraying-vehicle-industry-40-adoption-snapshot-ew5ke/" target="_blank">Green Spraying Vehicle Industry 4.0 Adoption Snapshot</a></p>

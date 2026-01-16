@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-bracket-industry-40-market-adoption-spetf/" target="_blank">Automotive Bracket Industry 4.0 Market Adoption</a></p>

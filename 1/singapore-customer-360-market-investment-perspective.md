@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-customer-360-market-investment-perspective-wniwf/" target="_blank">Singapore Customer 360 Market Investment Perspective</a></p>

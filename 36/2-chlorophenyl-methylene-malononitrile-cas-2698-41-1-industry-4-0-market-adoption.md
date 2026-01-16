@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chlorophenylmethylenemalononitrile-cas-2698-41-1-industry-isypf/" target="_blank">[(2-chlorophenyl)methylene]malononitrile Cas 2698-41-1 Industry 4.0 Market Adoption</a></p>

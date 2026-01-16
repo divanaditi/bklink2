@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-imaging-information-industry-40-adoption-insights-xlhcf/" target="_blank">Medical Imaging Information Industry 4.0 Adoption Insights</a></p>

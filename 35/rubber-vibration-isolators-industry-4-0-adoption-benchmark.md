@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-vibration-isolators-industry-40-adoption-o8fje/" target="_blank">Rubber Vibration Isolators Industry 4.0 Adoption Benchmark</a></p>

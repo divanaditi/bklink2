@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-insulation-market-competitive-x541f/" target="_blank">South Korea Insulation Market Competitive Positioning Review</a></p>

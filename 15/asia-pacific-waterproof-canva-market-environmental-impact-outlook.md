@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-waterproof-canva-market-environmental-2xmef/" target="_blank">Asia Pacific Waterproof Canva Market Environmental Impact Outlook</a></p>

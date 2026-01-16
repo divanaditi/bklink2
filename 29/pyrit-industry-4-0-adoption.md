@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyrit-industry-40-adoption-media-rise-trends-7wwtf/" target="_blank">Pyrit Industry 4.0 Adoption</a></p>

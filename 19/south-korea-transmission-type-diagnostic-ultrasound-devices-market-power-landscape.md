@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-transmission-type-diagnostic-ultrasound-nh71f/" target="_blank">South Korea Transmission-Type Diagnostic Ultrasound Devices Market Power Landscape</a></p>

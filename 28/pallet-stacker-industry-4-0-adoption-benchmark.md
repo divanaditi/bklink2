@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pallet-stacker-industry-40-adoption-benchmark-esg-market-impact-lp23f/" target="_blank">Pallet Stacker Industry 4.0 Adoption Benchmark</a></p>

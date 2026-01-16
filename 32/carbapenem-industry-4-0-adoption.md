@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbapenem-industry-40-adoption-thinktank-market-analytics-go7af/" target="_blank">Carbapenem Industry 4.0 Adoption</a></p>

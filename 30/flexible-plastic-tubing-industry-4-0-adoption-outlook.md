@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-plastic-tubing-industry-40-adoption-outlook-rvpmf/" target="_blank">Flexible Plastic Tubing Industry 4.0 Adoption Outlook</a></p>

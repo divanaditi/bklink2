@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smart-weapons-market-industry-overview-hnbkf/" target="_blank">Middle East and Africa Smart Weapons Market Industry Overview and Insights</a></p>

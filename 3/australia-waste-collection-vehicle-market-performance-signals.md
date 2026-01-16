@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-waste-collection-vehicle-market-performance-hnzif/" target="_blank">Australia Waste Collection Vehicle Market Performance Signals</a></p>

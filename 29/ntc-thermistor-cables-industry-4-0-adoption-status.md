@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ntc-thermistor-cables-industry-40-adoption-status-epzdf/" target="_blank">Ntc Thermistor Cables Industry 4.0 Adoption Status</a></p>

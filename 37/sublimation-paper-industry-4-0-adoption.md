@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sublimation-paper-industry-40-adoption-stratedge-insights-g2hsf/" target="_blank">Sublimation Paper Industry 4.0 Adoption</a></p>

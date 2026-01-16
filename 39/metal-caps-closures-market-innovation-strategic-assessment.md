@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-caps-closures-market-innovation-strategic-hvnbf/" target="_blank">Metal Caps Closures Market Innovation Strategic Assessment</a></p>

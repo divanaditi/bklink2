@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/analog-ohmmeters-industry-40-adoption-status-knowledgetracks-gkuyf/" target="_blank">Analog Ohmmeters Industry 4.0 Adoption Status</a></p>

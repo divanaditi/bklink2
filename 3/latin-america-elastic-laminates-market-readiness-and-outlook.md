@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-elastic-laminates-market-readiness-outlook-jwabf/" target="_blank">Latin America Elastic Laminates Market Readiness and Outlook</a></p>

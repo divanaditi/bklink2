@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-truck-mounted-concrete-pump-market-s1hrf/" target="_blank">Europe Truck Mounted Concrete Pump Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

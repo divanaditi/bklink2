@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-thermal-management-market-yreqf/" target="_blank">South Korea Automotive Thermal Management Market Power Analysis</a></p>

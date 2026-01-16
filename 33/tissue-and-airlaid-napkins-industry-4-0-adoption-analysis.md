@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tissue-airlaid-napkins-industry-40-adoption-be1hc/" target="_blank">Tissue And Airlaid Napkins Industry 4.0 Adoption Analysis</a></p>

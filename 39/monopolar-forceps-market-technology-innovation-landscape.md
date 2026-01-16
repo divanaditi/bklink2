@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monopolar-forceps-market-technology-innovation-s4pkf/" target="_blank">Monopolar Forceps Market Technology Innovation Landscape</a></p>

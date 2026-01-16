@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/euv-photoresist-developer-industry-40-market-3fr0e/" target="_blank">Euv Photoresist Developer Industry 4.0 Market Adoption</a></p>

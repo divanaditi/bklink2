@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wildland-fire-software-market-innovation-czlje/" target="_blank">Wildland Fire Software Market Innovation Growth Framework</a></p>

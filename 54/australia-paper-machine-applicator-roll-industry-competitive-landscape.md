@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-paper-machine-applicator-roll-industry-xbbpf/" target="_blank">Australia Paper Machine Applicator Roll Industry Competitive Landscape</a></p>

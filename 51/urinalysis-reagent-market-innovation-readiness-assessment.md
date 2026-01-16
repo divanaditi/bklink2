@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urinalysis-reagent-market-innovation-readiness-aug7f/" target="_blank">Urinalysis Reagent Market Innovation Readiness Assessment</a></p>

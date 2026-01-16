@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bit-error-rate-analyzer-industry-40-adoption-benchmark-qmt2f/" target="_blank">Bit Error Rate Analyzer Industry 4.0 Adoption Benchmark</a></p>

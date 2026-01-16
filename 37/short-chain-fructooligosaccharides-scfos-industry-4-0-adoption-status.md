@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/short-chain-fructooligosaccharides-scfos-industry-2gyef/" target="_blank">Short-chain Fructooligosaccharides (scfos) Industry 4.0 Adoption Status</a></p>

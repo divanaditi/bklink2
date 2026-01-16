@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drying-equipment-industry-40-adoption-status-jbtnf/" target="_blank">Drying Equipment Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sequencing-synthesissbs-market-innovation-adoption-npcqf/" target="_blank">Sequencing By Synthesis(sbs) Market Innovation Adoption Outlook</a></p>

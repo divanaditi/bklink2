@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-2-methyl-1-4-phenyl2-morpholinopropan-1-one-38cgf/" target="_blank">United Arab Emirates (UAE) 2-methyl-1-[4- Phenyl]2-morpholinopropan-1-one Market Environmental Adaptation Strategies</a></p>

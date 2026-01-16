@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fashion-business-to-business-b2b-e-commerce-market-lmy2e/" target="_blank">Fashion Business-to-business (b2b) E-commerce Market Innovation Barriers</a></p>

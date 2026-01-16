@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eeg-diagnostic-equipment-industry-40-adoption-insights-vfqgf/" target="_blank">Eeg Diagnostic Equipment Industry 4.0 Adoption Insights</a></p>

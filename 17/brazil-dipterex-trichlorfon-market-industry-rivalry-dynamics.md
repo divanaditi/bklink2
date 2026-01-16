@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-dipterex-trichlorfon-market-industry-xfp7e/" target="_blank">Brazil Dipterex (Trichlorfon) Market Industry Rivalry Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adaptive-driving-beam-headlights-industry-t2npf/" target="_blank">Adaptive Driving Beam Headlights Industry 4.0 Adoption Benchmark</a></p>

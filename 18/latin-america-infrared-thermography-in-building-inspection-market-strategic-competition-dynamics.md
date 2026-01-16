@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-infrared-thermography-building-fwdce/" target="_blank">Latin America Infrared Thermography in Building Inspection Market Strategic Competition Dynamics</a></p>

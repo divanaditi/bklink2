@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-terephthalate-extrusion-coating-hszse/" target="_blank">Polyethylene Terephthalate Extrusion Coating Market Innovation Readiness</a></p>

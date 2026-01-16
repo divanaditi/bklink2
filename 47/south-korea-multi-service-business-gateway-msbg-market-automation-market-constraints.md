@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-multi-service-business-gateway-msbg-market-hdime/" target="_blank">South Korea Multi-Service Business Gateway (MSBG) Market Automation Market Constraints</a></p>

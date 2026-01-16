@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-weighing-terminal-market-signals-overview-lytdf/" target="_blank">Latin America Weighing terminal Market Signals Overview</a></p>

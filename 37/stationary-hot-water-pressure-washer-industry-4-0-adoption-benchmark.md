@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-hot-water-pressure-washer-industry-u2uof/" target="_blank">Stationary Hot Water Pressure Washer Industry 4.0 Adoption Benchmark</a></p>

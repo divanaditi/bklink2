@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-steroidal-anti-inflammatory-drugs-nsaids-vjakf/" target="_blank">Non-steroidal Anti-inflammatory Drugs (nsaids) Industry 4.0 Market Adoption</a></p>

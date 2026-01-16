@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-film-developing-service-market-power-c2hme/" target="_blank">Latin America Film Developing Service Market Power Trends</a></p>

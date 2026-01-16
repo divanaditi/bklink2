@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spike-aerators-industry-40-adoption-insights-factfinders-analytics-dbapf/" target="_blank">Spike Aerators Industry 4.0 Adoption Insights</a></p>

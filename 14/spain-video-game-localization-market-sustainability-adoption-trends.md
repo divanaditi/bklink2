@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-video-game-localization-market-sustainability-crgjf/" target="_blank">Spain Video Game Localization Market Sustainability Adoption Trends</a></p>

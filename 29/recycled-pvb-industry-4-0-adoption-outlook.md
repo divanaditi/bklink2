@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recycled-pvb-industry-40-adoption-outlook-nexusa-strater-global-yq1sf/" target="_blank">Recycled Pvb Industry 4.0 Adoption Outlook</a></p>

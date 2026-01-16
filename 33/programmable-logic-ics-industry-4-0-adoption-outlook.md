@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/programmable-logic-ics-industry-40-adoption-3b9fc/" target="_blank">Programmable Logic Ics Industry 4.0 Adoption Outlook</a></p>

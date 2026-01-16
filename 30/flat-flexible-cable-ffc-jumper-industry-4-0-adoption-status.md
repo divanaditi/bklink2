@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flat-flexible-cable-ffc-jumper-industry-40-adoption-36wwf/" target="_blank">Flat Flexible Cable (ffc) Jumper Industry 4.0 Adoption Status</a></p>

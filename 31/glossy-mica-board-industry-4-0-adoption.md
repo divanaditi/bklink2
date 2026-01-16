@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glossy-mica-board-industry-40-adoption-lexexy-zentex-group-y8lne/" target="_blank">Glossy Mica Board Industry 4.0 Adoption</a></p>

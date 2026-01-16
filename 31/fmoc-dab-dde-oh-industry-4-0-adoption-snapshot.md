@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fmoc-dabdde-oh-industry-40-adoption-snapshot-izw7e/" target="_blank">Fmoc-dab(dde)-oh Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/onshore-turbine-towers-industry-40-adoption-snapshot-ptpwf/" target="_blank">Onshore Turbine Towers Industry 4.0 Adoption Snapshot</a></p>

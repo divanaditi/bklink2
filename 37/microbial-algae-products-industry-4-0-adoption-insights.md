@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbial-algae-products-industry-40-adoption-insights-s799c/" target="_blank">Microbial Algae Products Industry 4.0 Adoption Insights</a></p>

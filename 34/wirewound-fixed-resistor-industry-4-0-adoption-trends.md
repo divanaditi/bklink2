@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wirewound-fixed-resistor-industry-40-adoption-trends-igtaf/" target="_blank">Wirewound Fixed Resistor Industry 4.0 Adoption Trends</a></p>

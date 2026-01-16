@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-gefitinib-market-intelligence-highlights-9v57f/" target="_blank">Singapore Gefitinib Market Intelligence Highlights</a></p>

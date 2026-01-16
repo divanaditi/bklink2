@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silica-nanomaterial-industry-40-adoption-igarf/" target="_blank">Silica Nanomaterial Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-waterproof-canvas-market-dynamics-ddpbf/" target="_blank">Middle East and Africa Waterproof Canvas Market Dynamics Overview</a></p>

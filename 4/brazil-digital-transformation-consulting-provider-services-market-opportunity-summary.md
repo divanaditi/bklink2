@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-transformation-consulting-fszkf/" target="_blank">Brazil Digital Transformation Consulting Provider Services Market Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-low-voltage-medium-ac-motor-drives-nb26c/" target="_blank">Singapore Low Voltage And Medium Voltage Ac Motor And Ac Drives Software Penetration Levels</a></p>

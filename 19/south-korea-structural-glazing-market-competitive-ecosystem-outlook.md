@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-structural-glazing-market-competitive-gyx4f/" target="_blank">South Korea Structural Glazing Market Competitive Ecosystem Outlook</a></p>

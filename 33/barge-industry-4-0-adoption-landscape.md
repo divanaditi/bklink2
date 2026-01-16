@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barge-industry-40-adoption-landscape-xqe2f/" target="_blank">Barge Industry 4.0 Adoption Landscape</a></p>

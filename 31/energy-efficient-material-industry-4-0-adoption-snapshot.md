@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-efficient-material-industry-40-adoption-snapshot-n9wee/" target="_blank">Energy Efficient Material Industry 4.0 Adoption Snapshot</a></p>

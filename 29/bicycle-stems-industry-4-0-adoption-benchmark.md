@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bicycle-stems-industry-40-adoption-benchmark-cwewf/" target="_blank">Bicycle Stems Industry 4.0 Adoption Benchmark</a></p>

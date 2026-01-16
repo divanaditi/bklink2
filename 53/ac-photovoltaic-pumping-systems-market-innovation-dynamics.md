@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-photovoltaic-pumping-systems-market-innovation-pmn9e/" target="_blank">Ac Photovoltaic Pumping Systems Market Innovation Dynamics</a></p>

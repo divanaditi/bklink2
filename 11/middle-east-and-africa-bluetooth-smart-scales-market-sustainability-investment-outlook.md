@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-bluetooth-smart-scales-market-sustainability-jx2tf/" target="_blank">Middle East and Africa Bluetooth Smart Scales Market Sustainability Investment Outlook</a></p>

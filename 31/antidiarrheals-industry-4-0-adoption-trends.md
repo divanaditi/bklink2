@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antidiarrheals-industry-40-adoption-trends-lexexj-lexent-solutions-5deje/" target="_blank">Antidiarrheals Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-pcr-system-industry-40-adoption-trends-uwrqe/" target="_blank">Real-time Pcr System Industry 4.0 Adoption Trends</a></p>

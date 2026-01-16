@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-batteries-rechargeable-secondary-market-partnership-oyy8f/" target="_blank">United States Batteries Rechargeable (secondary) Market Partnership Trends</a></p>

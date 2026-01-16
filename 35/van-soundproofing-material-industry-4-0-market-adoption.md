@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/van-soundproofing-material-industry-40-market-adoption-intelsurvey-ulive/" target="_blank">Van Soundproofing Material Industry 4.0 Market Adoption</a></p>

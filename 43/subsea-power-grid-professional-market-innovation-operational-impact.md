@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subsea-power-grid-professional-market-innovation-wesxf/" target="_blank">Subsea Power Grid Professional Market Innovation Operational Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alkane-market-innovation-digital-transformation-focus360-analytics-dbiqf/" target="_blank">Alkane Market Innovation Digital Transformation</a></p>

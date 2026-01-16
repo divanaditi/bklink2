@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-interleaving-paper-industry-40-plwff/" target="_blank">Stainless Steel Interleaving Paper Industry 4.0 Adoption Status</a></p>

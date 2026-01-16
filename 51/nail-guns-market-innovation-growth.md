@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nail-guns-market-innovation-growth-analomiq-fu8kf/" target="_blank">Nail Guns Market Innovation Growth</a></p>

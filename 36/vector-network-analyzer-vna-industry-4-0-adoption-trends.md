@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vector-network-analyzer-vna-industry-40-adoption-vanff/" target="_blank">Vector Network Analyzer (vna) Industry 4.0 Adoption Trends</a></p>

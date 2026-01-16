@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/irritable-bowel-syndrome-ibs-industry-40-adoption-60qof/" target="_blank">Irritable Bowel Syndrome (ibs) Industry 4.0 Adoption</a></p>

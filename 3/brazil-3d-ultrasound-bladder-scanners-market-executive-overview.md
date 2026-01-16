@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3d-ultrasound-bladder-scanners-market-executive-owxff/" target="_blank">Brazil 3D Ultrasound Bladder Scanners Market Executive Overview</a></p>

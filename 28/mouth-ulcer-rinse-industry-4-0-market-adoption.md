@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mouth-ulcer-rinse-industry-40-market-adoption-z4l5f/" target="_blank">Mouth Ulcer Rinse Industry 4.0 Market Adoption</a></p>

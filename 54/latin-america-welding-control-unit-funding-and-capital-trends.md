@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-welding-control-unit-reqxf/" target="_blank">Latin America Welding Control Unit Funding and Capital Trends</a></p>

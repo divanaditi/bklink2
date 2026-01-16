@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sim-racing-equipment-market-innovation-cost-dblme/" target="_blank">Sim Racing Equipment Market Innovation Cost Dynamics</a></p>

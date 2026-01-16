@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-short-oil-alkyd-resins-market-competition-lmwsf/" target="_blank">Latin America Short Oil Alkyd Resins Market Competition Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neonatal-neurosonography-industry-40-market-adoption-sqjkf/" target="_blank">Neonatal Neurosonography Industry 4.0 Market Adoption</a></p>

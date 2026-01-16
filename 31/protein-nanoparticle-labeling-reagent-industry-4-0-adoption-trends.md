@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/protein-nanoparticle-labeling-reagent-industry-u8wve/" target="_blank">Protein Nanoparticle Labeling Reagent Industry 4.0 Adoption Trends</a></p>

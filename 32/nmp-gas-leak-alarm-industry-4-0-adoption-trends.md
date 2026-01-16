@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nmp-gas-leak-alarm-industry-40-adoption-trends-hz9of/" target="_blank">Nmp Gas Leak Alarm Industry 4.0 Adoption Trends</a></p>

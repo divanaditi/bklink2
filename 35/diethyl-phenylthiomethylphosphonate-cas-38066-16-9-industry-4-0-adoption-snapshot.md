@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethyl-phenylthiomethylphosphonate-cas-38066-16-9-industry-vksaf/" target="_blank">Diethyl Phenylthiomethylphosphonate Cas 38066-16-9 Industry 4.0 Adoption Snapshot</a></p>

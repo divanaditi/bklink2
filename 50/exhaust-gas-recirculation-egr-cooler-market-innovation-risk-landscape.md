@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exhaust-gas-recirculation-egr-cooler-market-akxue/" target="_blank">Exhaust Gas Recirculation (egr) Cooler Market Innovation Risk Landscape</a></p>

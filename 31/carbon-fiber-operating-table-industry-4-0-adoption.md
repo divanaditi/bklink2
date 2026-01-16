@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-fiber-operating-table-industry-40-adoption-i8i6e/" target="_blank">Carbon Fiber Operating Table Industry 4.0 Adoption</a></p>

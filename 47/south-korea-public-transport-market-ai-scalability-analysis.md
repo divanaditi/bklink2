@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-public-transport-market-ai-scalability-p9hfe/" target="_blank">South Korea Public Transport Market AI Scalability Analysis</a></p>

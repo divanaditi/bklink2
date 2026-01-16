@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parking-detector-industry-40-adoption-trends-equityvista-research-ce7af/" target="_blank">Parking Detector Industry 4.0 Adoption Trends</a></p>

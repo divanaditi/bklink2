@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-power-module-electric-vehicle-market-ai-scalability-mkcne/" target="_blank">Malaysia Power Module for Electric Vehicle Market AI Scalability Analysis</a></p>

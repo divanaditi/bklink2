@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-phase-micro-inverters-industry-40-adoption-14ove/" target="_blank">Three Phase Micro Inverters Industry 4.0 Adoption</a></p>

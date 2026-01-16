@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ready-drink-cocktails-industry-40-market-adoption-zj1bf/" target="_blank">Ready To Drink Cocktails Industry 4.0 Market Adoption</a></p>

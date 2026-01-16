@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expanded-tpfe-suture-industry-40-adoption-l83ve/" target="_blank">Expanded Tpfe Suture Industry 4.0 Adoption Analysis</a></p>

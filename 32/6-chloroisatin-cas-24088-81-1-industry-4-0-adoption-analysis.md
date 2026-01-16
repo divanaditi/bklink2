@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/6-chloroisatin-cas-24088-81-1-industry-40-adoption-prb7f/" target="_blank">6-chloroisatin Cas 24088-81-1 Industry 4.0 Adoption Analysis</a></p>

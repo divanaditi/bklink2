@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-anemometer-industry-40-adoption-insights-w3rdf/" target="_blank">Explosion-proof Anemometer Industry 4.0 Adoption Insights</a></p>

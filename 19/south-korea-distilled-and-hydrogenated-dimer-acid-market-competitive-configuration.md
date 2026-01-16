@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-distilled-hydrogenated-dimer-acid-market-hleof/" target="_blank">South Korea Distilled and Hydrogenated Dimer Acid Market Competitive Configuration</a></p>

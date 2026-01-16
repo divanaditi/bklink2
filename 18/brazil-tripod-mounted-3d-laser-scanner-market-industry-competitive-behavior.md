@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tripod-mounted-3d-laser-scanner-axnae/" target="_blank">Brazil Tripod Mounted 3D Laser Scanner Market Industry Competitive Behavior</a></p>

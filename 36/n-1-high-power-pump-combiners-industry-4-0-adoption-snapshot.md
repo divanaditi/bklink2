@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n1-high-power-pump-combiners-industry-40-adoption-vozgf/" target="_blank">N?1 High Power Pump Combiners Industry 4.0 Adoption Snapshot</a></p>

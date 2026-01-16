@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-solutions-passive-active-systems-market-technology-eotbe/" target="_blank">Rfid Solutions, Passive And Active Systems Market Technology Advancement Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prescription-payment-kiosk-market-innovation-mf3ff/" target="_blank">Prescription Payment Kiosk Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steering-consoles-industry-40-adoption-ai-glow-capture-3yzke/" target="_blank">Steering Consoles Industry 4.0 Adoption</a></p>

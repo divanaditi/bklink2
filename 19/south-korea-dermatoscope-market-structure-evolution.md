@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-dermatoscope-market-structure-evolution-1ry2f/" target="_blank">South Korea Dermatoscope Market Structure Evolution</a></p>

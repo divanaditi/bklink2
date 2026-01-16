@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-induced-breakdown-spectrometer-libs-industry-40-b4q7f/" target="_blank">Laser Induced Breakdown Spectrometer (libs) Industry 4.0 Adoption Benchmark</a></p>

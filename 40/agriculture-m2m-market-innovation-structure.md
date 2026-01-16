@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agriculture-m2m-market-innovation-structure-autogenius-innovations-xw7if/" target="_blank">Agriculture M2m Market Innovation Structure</a></p>

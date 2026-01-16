@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferroalloys-silico-manganese-industry-40-adoption-lexexd-solutions-cs18e/" target="_blank">Ferroalloys (silico Manganese) Industry 4.0 Adoption</a></p>

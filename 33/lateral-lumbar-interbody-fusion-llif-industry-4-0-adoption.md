@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lateral-lumbar-interbody-fusion-llif-industry-40-fegqf/" target="_blank">Lateral Lumbar Interbody Fusion (llif) Industry 4.0 Adoption</a></p>

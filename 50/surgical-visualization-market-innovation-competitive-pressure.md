@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-visualization-market-innovation-4ydze/" target="_blank">Surgical Visualization Market Innovation Competitive Pressure</a></p>

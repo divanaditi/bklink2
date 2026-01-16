@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/d-carvone-cas-2244-16-8-industry-40-adoption-ghmrf/" target="_blank">D(+)-carvone Cas 2244-16-8 Industry 4.0 Adoption</a></p>

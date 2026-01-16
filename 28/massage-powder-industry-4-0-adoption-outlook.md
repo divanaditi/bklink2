@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/massage-powder-industry-40-adoption-outlook-pulseaxismarketcrux-aeumf/" target="_blank">Massage Powder Industry 4.0 Adoption Outlook</a></p>

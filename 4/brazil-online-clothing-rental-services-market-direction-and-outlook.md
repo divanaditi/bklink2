@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-clothing-rental-services-x7n7f/" target="_blank">Brazil Online Clothing Rental Services Market Direction and Outlook</a></p>

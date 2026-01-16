@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-paraffinum-liquidum-market-competitive-intensity-s7vrf/" target="_blank">Singapore Paraffinum Liquidum Market Competitive Intensity Evaluation</a></p>

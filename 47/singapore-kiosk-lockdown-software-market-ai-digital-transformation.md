@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-kiosk-lockdown-software-market-ai-digital-transformation-ldhce/" target="_blank">Singapore Kiosk Lockdown Software Market AI Digital Transformation</a></p>

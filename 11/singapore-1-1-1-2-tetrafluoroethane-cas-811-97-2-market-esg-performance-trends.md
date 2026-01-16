@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-1112-tetrafluoroethane-cas-811-97-2-market-qmjnf/" target="_blank">Singapore 1,1,1,2-tetrafluoroethane Cas 811-97-2 Market ESG Performance Trends</a></p>

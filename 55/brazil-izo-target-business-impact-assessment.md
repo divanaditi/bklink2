@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-izo-target-business-impact-assessment-ktakf/" target="_blank">Brazil Izo Target Business Impact Assessment</a></p>

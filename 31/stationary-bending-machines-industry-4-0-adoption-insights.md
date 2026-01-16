@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-bending-machines-industry-40-ylebe/" target="_blank">Stationary Bending Machines Industry 4.0 Adoption Insights</a></p>

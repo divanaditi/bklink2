@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-cups-industry-40-adoption-benchmark-datapulsemarketiq-ktxif/" target="_blank">Portable Cups Industry 4.0 Adoption Benchmark</a></p>

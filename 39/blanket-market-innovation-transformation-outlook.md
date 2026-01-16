@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blanket-market-innovation-transformation-outlook-audience-compass-b2vhe/" target="_blank">Blanket Market Innovation Transformation Outlook</a></p>

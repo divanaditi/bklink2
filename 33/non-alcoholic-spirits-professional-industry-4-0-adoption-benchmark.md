@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-alcoholic-spirits-professional-industry-40-adoption-07nnf/" target="_blank">Non-alcoholic Spirits Professional Industry 4.0 Adoption Benchmark</a></p>

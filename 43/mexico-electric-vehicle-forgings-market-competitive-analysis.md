@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-electric-vehicle-forgings-market-competitive-c5fqf/" target="_blank">Mexico Electric Vehicle Forgings Market Competitive Analysis</a></p>

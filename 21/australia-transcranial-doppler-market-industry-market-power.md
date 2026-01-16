@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-transcranial-doppler-market-industry-power-researchgrove-o5qre/" target="_blank">Australia Transcranial Doppler Market Industry Market Power</a></p>

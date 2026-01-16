@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hot-stamping-foils-market-strategic-rivalry-tlvvf/" target="_blank">South Korea Hot Stamping Foils Market Strategic Market Rivalry</a></p>

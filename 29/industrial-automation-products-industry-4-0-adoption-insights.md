@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-automation-products-industry-40-adoption-insights-gys0f/" target="_blank">Industrial Automation Products Industry 4.0 Adoption Insights</a></p>

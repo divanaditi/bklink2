@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-turbine-blade-coating-industry-40-adoption-vivid-velocity-8jo9f/" target="_blank">Wind Turbine Blade Coating Industry 4.0 Adoption</a></p>

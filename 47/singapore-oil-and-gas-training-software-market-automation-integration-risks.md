@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-oil-gas-training-software-market-brfve/" target="_blank">Singapore Oil and Gas Training Software Market Automation Integration Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-pan-covers-industry-40-adoption-analysis-3e3ce/" target="_blank">Food Pan Covers Industry 4.0 Adoption Analysis</a></p>

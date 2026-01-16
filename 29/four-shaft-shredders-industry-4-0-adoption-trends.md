@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/four-shaft-shredders-industry-40-adoption-trends-qdxjf/" target="_blank">Four-shaft Shredders Industry 4.0 Adoption Trends</a></p>

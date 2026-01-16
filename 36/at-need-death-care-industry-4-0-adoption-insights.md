@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/at-need-death-care-industry-40-adoption-b33hf/" target="_blank">At-need Death Care Industry 4.0 Adoption Insights</a></p>

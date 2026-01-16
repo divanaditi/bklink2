@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pad-printing-pads-plates-industry-40-adoption-snapshot-6ezwf/" target="_blank">Pad Printing Pads And Plates Industry 4.0 Adoption Snapshot</a></p>

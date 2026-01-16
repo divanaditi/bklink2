@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/israel-cybersecurity-market-size-2026-brands-supply-tech-2033-9goqe/" target="_blank">Israel Cybersecurity Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

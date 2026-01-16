@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthodontic-equipment-consumables-industry-40-adoption-5kizf/" target="_blank">Orthodontic Equipment And Consumables Industry 4.0 Adoption Trends</a></p>

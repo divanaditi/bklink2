@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/elderberry-industry-40-adoption-benchmark-primeedge-consulting-1w7pf/" target="_blank">Elderberry Industry 4.0 Adoption Benchmark</a></p>

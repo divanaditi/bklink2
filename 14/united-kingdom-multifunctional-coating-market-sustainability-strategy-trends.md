@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-multifunctional-coating-market-o1tte/" target="_blank">United Kingdom Multifunctional Coating Market Sustainability Strategy Trends</a></p>

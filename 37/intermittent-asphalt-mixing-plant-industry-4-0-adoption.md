@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intermittent-asphalt-mixing-plant-industry-40-adoption-8orzf/" target="_blank">Intermittent Asphalt Mixing Plant Industry 4.0 Adoption</a></p>

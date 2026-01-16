@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/off-focus-mirror-industry-40-adoption-landscape-rhnrf/" target="_blank">Off Focus Mirror Industry 4.0 Adoption Landscape</a></p>

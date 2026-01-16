@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/impactshock-recorders-industry-40-adoption-insights-3jkof/" target="_blank">Impact/shock Recorders Industry 4.0 Adoption Insights</a></p>

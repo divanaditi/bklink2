@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-radio-frequency-identification-rfid-smart-vmy4f/" target="_blank">Malaysia Radio Frequency Identification RFID Smart Label Market Competitive Differentiation</a></p>

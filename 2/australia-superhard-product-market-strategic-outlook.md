@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-superhard-product-market-strategic-outlook-7tvrf/" target="_blank">Australia Superhard Product Market Strategic Outlook</a></p>

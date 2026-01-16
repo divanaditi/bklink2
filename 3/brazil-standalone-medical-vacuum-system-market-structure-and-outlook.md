@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-standalone-medical-vacuum-system-market-structure-qoarf/" target="_blank">Brazil Standalone Medical Vacuum System Market Structure and Outlook</a></p>

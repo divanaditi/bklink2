@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-grade-cosmetics-market-innovation-structure-zd0nf/" target="_blank">High-grade Cosmetics Market Innovation Structure</a></p>

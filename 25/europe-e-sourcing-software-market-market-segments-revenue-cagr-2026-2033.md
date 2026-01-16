@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-e-sourcing-software-market-segments-revenue-cagr-2026-2033-woibf/" target="_blank">Europe E-Sourcing Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reactor-vfd-market-innovation-operational-cpi2f/" target="_blank">Reactor For Vfd Market Innovation Operational Impact</a></p>

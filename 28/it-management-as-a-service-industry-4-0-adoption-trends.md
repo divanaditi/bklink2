@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/management-service-industry-40-adoption-trends-cultureshifmind-yx0bf/" target="_blank">It Management As A Service Industry 4.0 Adoption Trends</a></p>

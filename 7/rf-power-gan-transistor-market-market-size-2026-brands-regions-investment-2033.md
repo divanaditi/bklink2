@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-power-gan-transistor-market-size-2026-brands-regions-l4fjf/" target="_blank">RF Power Gan Transistor Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-organic-soy-protein-market-competitive-ghixe/" target="_blank">Singapore Organic Soy Protein Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-growlers-market-segments-revenue-s7mof/" target="_blank">Europe Growlers Market Market Segments, Revenue & CAGR 2026-2033</a></p>

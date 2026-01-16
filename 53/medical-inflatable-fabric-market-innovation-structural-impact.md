@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-inflatable-fabric-market-innovation-nxqrf/" target="_blank">Medical Inflatable Fabric Market Innovation Structural Impact</a></p>

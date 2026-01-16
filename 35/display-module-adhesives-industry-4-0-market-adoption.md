@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/display-module-adhesives-industry-40-market-adoption-rqvke/" target="_blank">Display Module Adhesives Industry 4.0 Market Adoption</a></p>

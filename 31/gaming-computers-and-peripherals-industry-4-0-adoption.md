@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gaming-computers-peripherals-industry-40-adoption-z7pre/" target="_blank">Gaming Computers And Peripherals Industry 4.0 Adoption</a></p>

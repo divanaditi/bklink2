@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-vacuum-fridges-market-sustainability-investment-5rcsf/" target="_blank">Japan Vacuum Fridges Market Sustainability Investment Trends</a></p>

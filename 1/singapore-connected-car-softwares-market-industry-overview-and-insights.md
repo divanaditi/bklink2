@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-connected-car-softwares-market-industry-zqsif/" target="_blank">Singapore Connected Car Softwares Market Industry Overview and Insights</a></p>

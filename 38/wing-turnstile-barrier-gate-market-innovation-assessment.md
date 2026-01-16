@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wing-turnstile-barrier-gate-market-innovation-assessment-o4uqf/" target="_blank">Wing Turnstile Barrier Gate Market Innovation Assessment</a></p>

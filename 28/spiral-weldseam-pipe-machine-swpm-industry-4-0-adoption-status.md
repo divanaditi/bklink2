@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spiral-weldseam-pipe-machine-swpm-industry-40-adoption-e4edf/" target="_blank">Spiral Weldseam Pipe Machine (swpm) Industry 4.0 Adoption Status</a></p>

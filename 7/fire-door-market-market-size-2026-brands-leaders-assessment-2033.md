@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-door-market-size-2026-brands-leaders-assessment-dwgyf/" target="_blank">Fire Door Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

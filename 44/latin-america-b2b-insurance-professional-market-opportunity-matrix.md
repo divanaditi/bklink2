@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-b2b-insurance-professional-market-4pf2f/" target="_blank">Latin America B2b Insurance Professional Market Opportunity Matrix</a></p>

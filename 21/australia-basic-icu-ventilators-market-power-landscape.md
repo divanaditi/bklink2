@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-basic-icu-ventilators-market-power-landscape-ymrve/" target="_blank">Australia Basic ICU Ventilators Market Power Landscape</a></p>

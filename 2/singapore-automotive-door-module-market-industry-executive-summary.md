@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-door-module-market-industry-executive-8yrzf/" target="_blank">Singapore Automotive Door Module Market Industry Executive Summary</a></p>

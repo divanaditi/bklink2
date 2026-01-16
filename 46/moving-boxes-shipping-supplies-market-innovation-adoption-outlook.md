@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moving-boxes-shipping-supplies-market-innovation-adoption-ztv6f/" target="_blank">Moving Boxes & Shipping Supplies Market Innovation Adoption Outlook</a></p>

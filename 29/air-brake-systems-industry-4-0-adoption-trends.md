@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-brake-systems-industry-40-adoption-trends-growedge-learning-7fmqf/" target="_blank">Air Brake Systems Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-red-dot-riflescope-market-snapshot-czpbf/" target="_blank">Middle East and Africa Red Dot Riflescope Market Snapshot and Highlights</a></p>

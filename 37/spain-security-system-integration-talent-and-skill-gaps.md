@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-security-system-integration-talent-skill-zmllf/" target="_blank">Spain Security System Integration Talent and Skill Gaps</a></p>

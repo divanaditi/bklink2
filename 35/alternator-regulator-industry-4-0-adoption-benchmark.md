@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternator-regulator-industry-40-adoption-benchmark-meoof/" target="_blank">Alternator Regulator Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cellular-iot-gateways-market-industry-lcs6f/" target="_blank">Malaysia Cellular IoT Gateways Market Industry Competitive Behavior</a></p>

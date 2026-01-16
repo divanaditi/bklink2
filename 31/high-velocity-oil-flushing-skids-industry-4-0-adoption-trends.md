@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-velocity-oil-flushing-skids-industry-40-adoption-qcj5e/" target="_blank">High Velocity Oil Flushing Skids Industry 4.0 Adoption Trends</a></p>

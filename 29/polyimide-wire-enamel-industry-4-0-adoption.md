@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyimide-wire-enamel-industry-40-adoption-databloom-research-riokf/" target="_blank">Polyimide Wire Enamel Industry 4.0 Adoption</a></p>

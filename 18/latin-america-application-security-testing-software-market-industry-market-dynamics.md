@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-application-security-testing-gtlwe/" target="_blank">Latin America Application Security Testing Software Market Industry Market Dynamics</a></p>

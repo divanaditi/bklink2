@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-furler-industry-40-adoption-analysis-ixz2f/" target="_blank">Manual Furler Industry 4.0 Adoption Analysis</a></p>

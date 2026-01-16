@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/india-payment-gateway-market-size-2026-supply-tech-fduye/" target="_blank">India Payment Gateway Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-medical-aesthetics-market-segments-revenue-cagr-g172f/" target="_blank">Europe Medical Aesthetics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

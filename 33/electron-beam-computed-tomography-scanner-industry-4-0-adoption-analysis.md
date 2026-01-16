@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electron-beam-computed-tomography-scanner-industry-40-vq3bc/" target="_blank">Electron-beam Computed Tomography Scanner Industry 4.0 Adoption Analysis</a></p>

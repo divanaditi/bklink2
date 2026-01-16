@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wrist-worn-military-market-industry-ouhjf/" target="_blank">Brazil Wrist Worn for Military Market Industry Power Balance</a></p>

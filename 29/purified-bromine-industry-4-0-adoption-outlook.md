@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/purified-bromine-industry-40-adoption-outlook-innovametrics-pxi8f/" target="_blank">Purified Bromine Industry 4.0 Adoption Outlook</a></p>

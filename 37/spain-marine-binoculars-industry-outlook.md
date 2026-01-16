@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-marine-binoculars-industry-outlook-nexerd-zentyn-network-5hxef/" target="_blank">Spain Marine Binoculars Industry Outlook</a></p>

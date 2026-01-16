@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-blood-collection-processing-management-devices-4vrse/" target="_blank">South Korea Blood Collection, Processing, Management Devices, and Consumables Market AI Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gear-unit-pinion-market-automation-udbce/" target="_blank">Latin America Gear Unit Pinion Market Automation Maturity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/8-inch-sic-epitaxial-equipment-industry-40-adoption-rhdjf/" target="_blank">8-inch Sic Epitaxial Equipment Industry 4.0 Adoption Outlook</a></p>

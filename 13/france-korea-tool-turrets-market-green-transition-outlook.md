@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-tool-turrets-market-green-transition-outlook-68aoe/" target="_blank">France Korea Tool Turrets Market Green Transition Outlook</a></p>

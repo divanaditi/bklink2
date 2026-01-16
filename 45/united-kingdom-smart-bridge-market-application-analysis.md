@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smart-bridge-market-application-wzpif/" target="_blank">United Kingdom Smart Bridge Market Application Analysis</a></p>

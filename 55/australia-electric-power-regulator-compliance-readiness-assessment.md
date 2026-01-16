@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-power-regulator-compliance-readiness-ab7bf/" target="_blank">Australia Electric Power Regulator Compliance Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-sic-power-devices-market-strategic-5z0ef/" target="_blank">Middle East and Africa SiC Power Devices Market Strategic Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refrigerant-valve-actuators-industry-40-adoption-gz1vf/" target="_blank">Refrigerant Valve Actuators Industry 4.0 Adoption</a></p>

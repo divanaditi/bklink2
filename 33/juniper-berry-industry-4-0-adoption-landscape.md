@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/juniper-berry-industry-40-adoption-landscape-lftlf/" target="_blank">Juniper Berry Industry 4.0 Adoption Landscape</a></p>

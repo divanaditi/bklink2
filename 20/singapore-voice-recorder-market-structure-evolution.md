@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-voice-recorder-market-structure-evolution-krtqf/" target="_blank">Singapore Voice Recorder Market Structure Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/roll-clamps-industry-40-adoption-optierj-holdings-goegf/" target="_blank">Roll Clamps Industry 4.0 Adoption</a></p>

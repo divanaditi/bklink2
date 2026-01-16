@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuel-temperature-sensor-industry-40-market-qzgue/" target="_blank">Fuel Temperature Sensor Industry 4.0 Market Adoption</a></p>

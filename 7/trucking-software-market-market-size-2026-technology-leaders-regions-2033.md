@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trucking-software-market-size-2026-technology-leaders-w5cmf/" target="_blank">Trucking Software Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

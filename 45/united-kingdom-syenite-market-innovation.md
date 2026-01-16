@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-syenite-market-innovation-neurogauge-insights-xyehf/" target="_blank">United Kingdom Syenite Market Innovation</a></p>

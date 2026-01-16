@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-defect-review-sem-long-term-vision-innoveiw-research-dem4f/" target="_blank">Latin America Defect Review Sem Long-Term Vision</a></p>

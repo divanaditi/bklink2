@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wind-turbine-converters-market-0zyhf/" target="_blank">Latin America Wind Turbine Converters Market Strategic Market Competition</a></p>

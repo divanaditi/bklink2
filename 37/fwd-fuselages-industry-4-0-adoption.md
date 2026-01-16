@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fwd-fuselages-industry-40-adoption-the-analyst-s-desk-fnubf/" target="_blank">Fwd Fuselages Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pa66-engineering-plastics-industry-40-adoption-trends-qbc4e/" target="_blank">Pa66 Engineering Plastics Industry 4.0 Adoption Trends</a></p>

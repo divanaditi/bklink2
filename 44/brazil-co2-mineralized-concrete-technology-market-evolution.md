@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-co2-mineralized-concrete-technology-market-jjcef/" target="_blank">Brazil Co2 Mineralized Concrete Technology Market Evolution</a></p>

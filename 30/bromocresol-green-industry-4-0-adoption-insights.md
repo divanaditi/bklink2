@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bromocresol-green-industry-40-adoption-tifnf/" target="_blank">Bromocresol Green Industry 4.0 Adoption Insights</a></p>

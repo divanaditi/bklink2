@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mobile-commercem-commerce-xw4pf/" target="_blank">Australia Mobile Commerce(M-Commerce) Market Industry Competition Mapping</a></p>

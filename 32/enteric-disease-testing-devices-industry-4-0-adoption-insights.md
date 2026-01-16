@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enteric-disease-testing-devices-industry-40-adoption-insights-cnlhf/" target="_blank">Enteric Disease Testing Devices Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-twist-dispensing-closures-globalization-cj7rc/" target="_blank">Singapore Twist Dispensing Closures Globalization Impact Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pc-corrugated-tile-monetization-frameworks-optiiqc-dynamics-lcytf/" target="_blank">Brazil Pc Corrugated Tile Monetization Frameworks</a></p>

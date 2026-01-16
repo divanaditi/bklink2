@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bump-flattening-machine-industry-40-adoption-dz97f/" target="_blank">Bump Flattening Machine Industry 4.0 Adoption Landscape</a></p>

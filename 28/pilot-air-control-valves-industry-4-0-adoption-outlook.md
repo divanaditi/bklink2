@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pilot-air-control-valves-industry-40-adoption-ird9f/" target="_blank">Pilot Air Control Valves Industry 4.0 Adoption Outlook</a></p>

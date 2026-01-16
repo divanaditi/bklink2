@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-skim-organic-milk-powder-industry-40-adoption-lr2xe/" target="_blank">Semi Skim Organic Milk Powder Industry 4.0 Adoption Outlook</a></p>

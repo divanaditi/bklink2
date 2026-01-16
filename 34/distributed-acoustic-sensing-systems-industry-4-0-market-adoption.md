@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distributed-acoustic-sensing-systems-industry-40-market-adoption-zyvqe/" target="_blank">Distributed Acoustic Sensing Systems Industry 4.0 Market Adoption</a></p>

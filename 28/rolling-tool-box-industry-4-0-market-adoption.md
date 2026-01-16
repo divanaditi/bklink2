@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rolling-tool-box-industry-40-market-adoption-l6b5f/" target="_blank">Rolling Tool Box Industry 4.0 Market Adoption</a></p>

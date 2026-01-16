@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-electric-bed-industry-40-adoption-status-dj1jf/" target="_blank">Smart Electric Bed Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-board-management-systems-market-industry-nmypf/" target="_blank">Brazil Board Management Systems Market Industry Executive Summary</a></p>

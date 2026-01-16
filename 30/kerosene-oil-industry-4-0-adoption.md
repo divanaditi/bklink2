@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kerosene-oil-industry-40-adoption-quantexr-solutions-pynef/" target="_blank">Kerosene Oil Industry 4.0 Adoption</a></p>

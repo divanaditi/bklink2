@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-tacheometer-market-innovation-outlook-7osye/" target="_blank">Electronic Tacheometer Market Innovation Outlook</a></p>

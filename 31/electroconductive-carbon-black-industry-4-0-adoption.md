@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electroconductive-carbon-black-industry-40-adoption-ypvhe/" target="_blank">Electroconductive Carbon Black Industry 4.0 Adoption</a></p>

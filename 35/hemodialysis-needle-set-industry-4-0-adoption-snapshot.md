@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemodialysis-needle-set-industry-40-adoption-snapshot-zu9be/" target="_blank">Hemodialysis Needle Set Industry 4.0 Adoption Snapshot</a></p>

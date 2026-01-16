@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wall-thickness-gages-market-strategic-competition-uwqdf/" target="_blank">Singapore Wall Thickness Gages Market Strategic Competition Outlook</a></p>

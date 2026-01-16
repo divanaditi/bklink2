@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-media-production-software-professional-trukf/" target="_blank">Digital Media Production Software Professional Industry 4.0 Adoption Landscape</a></p>

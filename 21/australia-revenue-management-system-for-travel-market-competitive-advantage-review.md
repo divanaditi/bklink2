@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-revenue-management-system-travel-market-i1pte/" target="_blank">Australia Revenue Management System for Travel Market Competitive Advantage Review</a></p>

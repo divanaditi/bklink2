@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-satellite-tv-industry-40-adoption-tsk9e/" target="_blank">Mobile Satellite Tv Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recording-body-worn-camera-industry-40-adoption-outlook-wrkff/" target="_blank">Recording Body-worn Camera Industry 4.0 Adoption Outlook</a></p>

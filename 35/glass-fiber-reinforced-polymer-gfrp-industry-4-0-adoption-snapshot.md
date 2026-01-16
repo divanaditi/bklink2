@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-fiber-reinforced-polymer-gfrp-industry-40-adoption-vfgke/" target="_blank">Glass Fiber Reinforced Polymer (gfrp) Industry 4.0 Adoption Snapshot</a></p>

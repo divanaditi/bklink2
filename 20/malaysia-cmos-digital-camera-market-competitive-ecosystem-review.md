@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cmos-digital-camera-market-competitive-ecosystem-edbjf/" target="_blank">Malaysia CMOS Digital Camera Market Competitive Ecosystem Review</a></p>

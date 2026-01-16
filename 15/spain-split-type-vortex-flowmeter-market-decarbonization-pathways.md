@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-split-type-vortex-flowmeter-market-sqbkf/" target="_blank">Spain Split Type Vortex Flowmeter Market Decarbonization Pathways</a></p>

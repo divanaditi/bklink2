@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-managed-learning-services-professional-market-soruf/" target="_blank">Brazil Managed Learning Services Professional Market Environmental Accountability Trends</a></p>

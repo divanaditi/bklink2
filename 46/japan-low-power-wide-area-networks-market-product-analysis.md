@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-low-power-wide-area-networks-market-product-zplpf/" target="_blank">Japan Low-power Wide Area Networks Market Product Analysis</a></p>

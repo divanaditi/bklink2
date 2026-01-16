@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lamination-film-industry-40-adoption-insights-nextrendmarketminds-7xvqf/" target="_blank">Lamination Film Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-emissions-analyzer-market-ws2ef/" target="_blank">Latin America Industrial Emissions Analyzer Market Structure Overview</a></p>

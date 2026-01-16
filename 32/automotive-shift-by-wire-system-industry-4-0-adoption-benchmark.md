@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-shift-by-wire-system-industry-40-adoption-sixmf/" target="_blank">Automotive Shift-by-wire System Industry 4.0 Adoption Benchmark</a></p>

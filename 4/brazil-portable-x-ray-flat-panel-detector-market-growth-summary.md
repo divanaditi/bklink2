@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-portable-x-ray-flat-panel-detector-ntosf/" target="_blank">Brazil Portable X ray Flat Panel Detector Market Growth Summary</a></p>

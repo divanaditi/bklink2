@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-long-term-acute-care-market-ai-stability-aetqf/" target="_blank">Singapore Long-Term Acute Care Market AI Market Stability</a></p>

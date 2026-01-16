@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-bulk-calcium-carbonate-market-revenue-future-scope-16tgf/" target="_blank">Europe Bulk Calcium Carbonate Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

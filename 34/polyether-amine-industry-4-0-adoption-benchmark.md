@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyether-amine-industry-40-adoption-benchmark-lexexg-group-fdfbe/" target="_blank">Polyether Amine Industry 4.0 Adoption Benchmark</a></p>

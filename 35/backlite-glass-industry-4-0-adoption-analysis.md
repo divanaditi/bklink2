@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/backlite-glass-industry-40-adoption-analysis-smarttrend-insights-ldnae/" target="_blank">Backlite Glass Industry 4.0 Adoption Analysis</a></p>

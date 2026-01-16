@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-transcritical-co2-refrigeration-system-fcbyf/" target="_blank">Australia Transcritical Co2 Refrigeration System Business Impact Assessment</a></p>

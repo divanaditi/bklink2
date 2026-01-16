@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/filter-integrity-testing-industry-40-market-adoption-3dx9f/" target="_blank">Filter Integrity Testing Industry 4.0 Market Adoption</a></p>

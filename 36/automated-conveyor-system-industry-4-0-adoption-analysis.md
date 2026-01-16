@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-conveyor-system-industry-40-adoption-analysis-gg8uf/" target="_blank">Automated Conveyor System Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cloud-enterprise-content-management-zgodf/" target="_blank">Malaysia Cloud Enterprise Content Management Market Competitive Positioning Outlook</a></p>

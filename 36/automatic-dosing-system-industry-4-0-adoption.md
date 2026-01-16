@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-dosing-system-industry-40-adoption-analysisace-research-fv1qf/" target="_blank">Automatic Dosing System Industry 4.0 Adoption</a></p>

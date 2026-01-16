@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-light-truck-market-innovation-dynamics-analysis-zu0be/" target="_blank">Electric Light Truck Market Innovation Dynamics Analysis</a></p>

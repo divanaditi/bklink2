@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sintered-magnetic-alloy-market-innovation-cq9re/" target="_blank">Sintered Magnetic Alloy Market Innovation Readiness Assessment</a></p>

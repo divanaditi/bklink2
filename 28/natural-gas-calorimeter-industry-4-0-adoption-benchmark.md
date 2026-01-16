@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-gas-calorimeter-industry-40-adoption-benchmark-lrcgf/" target="_blank">Natural Gas Calorimeter Industry 4.0 Adoption Benchmark</a></p>

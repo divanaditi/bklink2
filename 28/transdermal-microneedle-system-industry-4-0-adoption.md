@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transdermal-microneedle-system-industry-40-adoption-evolvedgecraft-eot8f/" target="_blank">Transdermal Microneedle System Industry 4.0 Adoption</a></p>

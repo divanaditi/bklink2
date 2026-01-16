@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/centrifugal-chamfering-machine-industry-40-adoption-rcjge/" target="_blank">Centrifugal Chamfering Machine Industry 4.0 Adoption Insights</a></p>

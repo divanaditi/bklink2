@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-viewing-software-industry-40-adoption-zsoff/" target="_blank">3d Viewing Software Industry 4.0 Adoption Landscape</a></p>

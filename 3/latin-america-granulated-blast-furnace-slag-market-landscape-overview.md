@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-granulated-blast-furnace-slag-market-4va0f/" target="_blank">Latin America Granulated Blast-Furnace Slag Market Landscape Overview</a></p>

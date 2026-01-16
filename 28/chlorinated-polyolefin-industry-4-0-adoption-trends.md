@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chlorinated-polyolefin-industry-40-adoption-trends-4n9of/" target="_blank">Chlorinated Polyolefin Industry 4.0 Adoption Trends</a></p>

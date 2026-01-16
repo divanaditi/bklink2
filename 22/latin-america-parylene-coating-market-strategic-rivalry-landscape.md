@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-parylene-coating-market-strategic-ns7jf/" target="_blank">Latin America Parylene Coating Market Strategic Rivalry Landscape</a></p>

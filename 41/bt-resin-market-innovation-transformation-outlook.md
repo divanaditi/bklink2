@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bt-resin-market-innovation-transformation-outlook-zonrf/" target="_blank">Bt Resin Market Innovation Transformation Outlook</a></p>

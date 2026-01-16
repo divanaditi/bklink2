@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-immersion-cooling-market-industry-power-idcbe/" target="_blank">Latin America Immersion Cooling Market Industry Power Dynamics</a></p>

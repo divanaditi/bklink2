@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-textile-tester-market-industry-hejfe/" target="_blank">Brazil Textile Tester Market Industry Competition Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-injection-grade-nylon-66-advanced-analytics-adoption-vgbhf/" target="_blank">Brazil Injection Grade Nylon 66 Advanced Analytics Adoption</a></p>

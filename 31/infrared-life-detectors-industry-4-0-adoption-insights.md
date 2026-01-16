@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-life-detectors-industry-40-adoption-insights-yrlne/" target="_blank">Infrared Life Detectors Industry 4.0 Adoption Insights</a></p>

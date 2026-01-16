@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hepes-buffers-industry-40-adoption-landscape-thinkwave-analytics-s7rmf/" target="_blank">Hepes Buffers Industry 4.0 Adoption Landscape</a></p>

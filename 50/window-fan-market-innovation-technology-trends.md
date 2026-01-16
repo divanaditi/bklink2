@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/window-fan-market-innovation-technology-trends-lexexu-axal-group-bq7ee/" target="_blank">Window Fan Market Innovation Technology Trends</a></p>

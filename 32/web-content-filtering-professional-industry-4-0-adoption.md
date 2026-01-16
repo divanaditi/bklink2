@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/web-content-filtering-professional-industry-40-dpntf/" target="_blank">Web Content Filtering Professional Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hawthorn-fruit-extract-powder-industry-40-adoption-lj55f/" target="_blank">Hawthorn Fruit Extract Powder Industry 4.0 Adoption Analysis</a></p>

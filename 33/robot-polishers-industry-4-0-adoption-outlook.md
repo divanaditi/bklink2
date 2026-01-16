@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robot-polishers-industry-40-adoption-outlook-0gpbc/" target="_blank">Robot Polishers Industry 4.0 Adoption Outlook</a></p>

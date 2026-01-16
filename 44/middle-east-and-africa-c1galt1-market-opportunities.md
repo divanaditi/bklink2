@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-c1galt1-market-opportunities-0ekcf/" target="_blank">Middle East and Africa C1galt1 Market Opportunities</a></p>

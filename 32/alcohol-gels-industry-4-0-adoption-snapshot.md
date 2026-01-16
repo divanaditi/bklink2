@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alcohol-gels-industry-40-adoption-snapshot-xpksf/" target="_blank">Alcohol Gels Industry 4.0 Adoption Snapshot</a></p>

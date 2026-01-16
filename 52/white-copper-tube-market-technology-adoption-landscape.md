@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/white-copper-tube-market-technology-adoption-vb68e/" target="_blank">White Copper Tube Market Technology Adoption Landscape</a></p>

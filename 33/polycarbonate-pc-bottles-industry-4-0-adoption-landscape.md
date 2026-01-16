@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polycarbonate-pc-bottles-industry-40-adoption-landscape-8enwf/" target="_blank">Polycarbonate (pc) Bottles Industry 4.0 Adoption Landscape</a></p>

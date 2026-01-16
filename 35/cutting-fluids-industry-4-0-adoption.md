@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cutting-fluids-industry-40-adoption-crystal-graph-research-network-sjmke/" target="_blank">Cutting Fluids Industry 4.0 Adoption</a></p>

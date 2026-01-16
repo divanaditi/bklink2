@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-contact-center-quality-assurance-software-p44of/" target="_blank">Malaysia Contact Center Quality Assurance Software Market Industry Competitive Framework</a></p>

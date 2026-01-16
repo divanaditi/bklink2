@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bridge-crash-barrier-systems-industry-40-adoption-xn56f/" target="_blank">Bridge Crash Barrier Systems Industry 4.0 Adoption Status</a></p>

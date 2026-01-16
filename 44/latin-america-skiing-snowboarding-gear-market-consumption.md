@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-skiing-snowboarding-gear-market-consumption-v2ltf/" target="_blank">Latin America Skiing & Snowboarding Gear Market Consumption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ready-to-cook-food-market-nveaf/" target="_blank">Singapore Ready-to-Cook Food Market Rivalry Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-external-rotor-brushless-dc-qu16f/" target="_blank">United States External Rotor Brushless Dc Motor Market Environmental Transition Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-multifunctional-label-adhesive-market-rcudf/" target="_blank">South Korea Multifunctional Label Adhesive Market Competitive Positioning Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compression-garments-plastic-surgery-recovery-rig3f/" target="_blank">Compression Garments For Plastic Surgery Recovery Market Innovation Intensity Analysis</a></p>

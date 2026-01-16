@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/esophagoscopes-gastroscopes-industry-40-adoption-axeru-labs-ndrzf/" target="_blank">Esophagoscopes And Gastroscopes Industry 4.0 Adoption</a></p>

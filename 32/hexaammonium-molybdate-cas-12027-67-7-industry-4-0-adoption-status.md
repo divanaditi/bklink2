@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexaammonium-molybdate-cas-12027-67-7-industry-40-adoption-yoccf/" target="_blank">Hexaammonium Molybdate Cas 12027-67-7 Industry 4.0 Adoption Status</a></p>

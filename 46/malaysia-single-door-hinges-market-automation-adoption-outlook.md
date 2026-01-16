@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-single-door-hinges-market-automation-adoption-m3ncf/" target="_blank">Malaysia Single Door Hinges Market Automation Adoption Outlook</a></p>

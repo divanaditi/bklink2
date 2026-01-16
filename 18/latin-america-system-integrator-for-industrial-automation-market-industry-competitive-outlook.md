@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-system-integrator-industrial-automation-tyiue/" target="_blank">Latin America System Integrator for Industrial Automation Market Industry Competitive Outlook</a></p>

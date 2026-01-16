@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromoacrylic-acid-cas-10443-65-9-market-innovation-a6itf/" target="_blank">2-bromoacrylic Acid Cas 10443-65-9 Market Innovation Technology Adoption</a></p>

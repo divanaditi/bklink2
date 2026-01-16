@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mycological-testing-market-innovation-landscape-optiixq-partners-lh9vf/" target="_blank">Mycological Testing Market Innovation Landscape</a></p>

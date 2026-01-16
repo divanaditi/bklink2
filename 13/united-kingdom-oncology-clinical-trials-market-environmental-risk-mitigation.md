@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-oncology-clinical-trials-market-environmental-gq4je/" target="_blank">United Kingdom Oncology Clinical Trials Market Environmental Risk Mitigation</a></p>

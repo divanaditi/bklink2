@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemicals-cosmetic-market-innovation-landscape-analysis-dd0vf/" target="_blank">Chemicals For Cosmetic Market Innovation Landscape Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-home-building-market-industry-gvohe/" target="_blank">Latin America Smart Home and Smart Building Market Industry Competitive Configuration</a></p>

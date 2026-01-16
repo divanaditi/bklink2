@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bicycle-tire-industry-40-adoption-trends-intellisurvey-market-jihuf/" target="_blank">Bicycle Tire Industry 4.0 Adoption Trends</a></p>

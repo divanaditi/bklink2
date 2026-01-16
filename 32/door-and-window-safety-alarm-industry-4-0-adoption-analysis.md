@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/door-window-safety-alarm-industry-40-adoption-ngvyf/" target="_blank">Door And Window Safety Alarm Industry 4.0 Adoption Analysis</a></p>

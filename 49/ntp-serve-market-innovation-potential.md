@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ntp-serve-market-innovation-potential-insightwave-market-zgzhf/" target="_blank">Ntp Serve Market Innovation Potential</a></p>

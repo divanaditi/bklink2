@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synchronous-belts-industry-40-adoption-status-lexexu-holdings-nvyge/" target="_blank">Synchronous Belts Industry 4.0 Adoption Status</a></p>

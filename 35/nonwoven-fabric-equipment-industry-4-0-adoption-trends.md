@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nonwoven-fabric-equipment-industry-40-adoption-1dg3e/" target="_blank">Nonwoven Fabric Equipment Industry 4.0 Adoption Trends</a></p>

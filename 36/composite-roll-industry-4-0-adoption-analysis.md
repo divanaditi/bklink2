@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-roll-industry-40-adoption-analysis-kazef/" target="_blank">Composite Roll Industry 4.0 Adoption Analysis</a></p>

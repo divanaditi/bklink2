@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piezoelectric-ventricular-assist-device-market-innovation-tzgge/" target="_blank">Piezoelectric Ventricular Assist Device Market Innovation Risk Landscape</a></p>

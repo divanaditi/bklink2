@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-barrier-tube-packaging-market-investment-0ywnf/" target="_blank">Latin America Barrier Tube Packaging Market Investment Summary</a></p>

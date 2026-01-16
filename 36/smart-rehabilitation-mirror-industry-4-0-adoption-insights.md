@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-rehabilitation-mirror-industry-40-adoption-insights-gg8uf/" target="_blank">Smart Rehabilitation Mirror Industry 4.0 Adoption Insights</a></p>

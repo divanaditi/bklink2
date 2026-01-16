@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wall-mounted-baby-changing-station-industry-40-s1kzf/" target="_blank">Wall Mounted Baby Changing Station Industry 4.0 Market Adoption</a></p>

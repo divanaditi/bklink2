@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-garnet-necklace-market-structure-insights-laadf/" target="_blank">Singapore Garnet Necklace Market Structure Insights</a></p>

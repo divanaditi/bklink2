@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/di-n-pentyl-phthalate-d4-cas-131-18-0-industry-dak1f/" target="_blank">Di-n-pentyl Phthalate-d4 Cas 131-18-0 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-generative-ai-construction-sugif/" target="_blank">United Arab Emirates (UAE) Generative Ai In Construction Market Future Intelligence</a></p>

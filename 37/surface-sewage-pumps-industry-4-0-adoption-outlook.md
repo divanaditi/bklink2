@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-sewage-pumps-industry-40-adoption-bkmyf/" target="_blank">Surface Sewage Pumps Industry 4.0 Adoption Outlook</a></p>

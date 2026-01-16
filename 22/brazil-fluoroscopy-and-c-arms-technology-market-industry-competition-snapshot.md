@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fluoroscopy-c-arms-technology-market-industry-competition-lk52f/" target="_blank">Brazil Fluoroscopy and C-arms Technology Market Industry Competition Snapshot</a></p>

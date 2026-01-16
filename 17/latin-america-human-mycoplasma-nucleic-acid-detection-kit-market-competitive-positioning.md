@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-human-mycoplasma-nucleic-acid-detection-ivsge/" target="_blank">Latin America Human Mycoplasma Nucleic Acid Detection Kit Market Competitive Positioning</a></p>

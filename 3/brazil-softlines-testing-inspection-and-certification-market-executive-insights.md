@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-softlines-testing-inspection-certification-ciupf/" target="_blank">Brazil Softlines Testing Inspection and Certification Market Executive Insights</a></p>

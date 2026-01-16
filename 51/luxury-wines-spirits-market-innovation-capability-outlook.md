@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/luxury-wines-spirits-market-innovation-capability-outlook-thmof/" target="_blank">Luxury Wines & Spirits Market Innovation Capability Outlook</a></p>

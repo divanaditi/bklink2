@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-purity-silver-market-competitive-configuration-uhwdf/" target="_blank">Australia High Purity Silver Market Competitive Configuration</a></p>

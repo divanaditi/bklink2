@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-air-turbine-handpiece-industry-40-adoption-wj5fe/" target="_blank">High Speed Air Turbine Handpiece Industry 4.0 Adoption</a></p>

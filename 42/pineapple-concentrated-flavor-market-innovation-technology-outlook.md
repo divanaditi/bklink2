@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pineapple-concentrated-flavor-market-innovation-qrigf/" target="_blank">Pineapple Concentrated Flavor Market Innovation Technology Outlook</a></p>

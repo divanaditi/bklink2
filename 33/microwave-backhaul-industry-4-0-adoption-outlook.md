@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-backhaul-industry-40-adoption-outlook-bo2vf/" target="_blank">Microwave Backhaul Industry 4.0 Adoption Outlook</a></p>

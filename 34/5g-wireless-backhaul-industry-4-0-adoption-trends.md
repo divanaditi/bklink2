@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-wireless-backhaul-industry-40-adoption-trends-cvtrf/" target="_blank">5g Wireless Backhaul Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-beverage-carton-packaging-machinery-industry-jn2nf/" target="_blank">Automatic Beverage Carton Packaging Machinery Industry 4.0 Adoption Trends</a></p>

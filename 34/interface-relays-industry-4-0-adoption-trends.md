@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interface-relays-industry-40-adoption-trends-lexexo-analytics-hbole/" target="_blank">Interface Relays Industry 4.0 Adoption Trends</a></p>

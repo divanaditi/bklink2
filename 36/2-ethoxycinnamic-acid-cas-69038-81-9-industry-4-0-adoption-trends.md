@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-ethoxycinnamic-acid-cas-69038-81-9-industry-40-aukff/" target="_blank">2-ethoxycinnamic Acid Cas 69038-81-9 Industry 4.0 Adoption Trends</a></p>

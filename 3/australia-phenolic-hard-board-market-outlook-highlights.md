@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-phenolic-hard-board-market-outlook-highlights-qss2f/" target="_blank">Australia Phenolic Hard Board Market Outlook Highlights</a></p>

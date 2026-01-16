@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-ip-development-service-market-sustainable-rfcyf/" target="_blank">United States Ip Development Service Market Sustainable Value Creation</a></p>

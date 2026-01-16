@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bistable-relays-industry-40-adoption-trends-growth-gears-insights-7ot1f/" target="_blank">Bistable Relays Industry 4.0 Adoption Trends</a></p>

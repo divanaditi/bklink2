@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hoist-winch-market-positioning-summary-stratali-dynamics-qk3mf/" target="_blank">Australia Hoist and Winch Market Positioning Summary</a></p>

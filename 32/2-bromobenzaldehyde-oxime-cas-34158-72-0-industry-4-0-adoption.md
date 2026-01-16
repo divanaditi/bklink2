@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromobenzaldehyde-oxime-cas-34158-72-0-industry-0hw2f/" target="_blank">2-bromobenzaldehyde Oxime Cas 34158-72-0 Industry 4.0 Adoption</a></p>

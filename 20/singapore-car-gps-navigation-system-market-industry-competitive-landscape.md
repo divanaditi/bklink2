@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-car-gps-navigation-system-market-industry-competitive-jb1uf/" target="_blank">Singapore Car GPS Navigation System Market Industry Competitive Landscape</a></p>

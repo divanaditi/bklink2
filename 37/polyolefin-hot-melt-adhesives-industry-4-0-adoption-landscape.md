@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyolefin-hot-melt-adhesives-industry-40-adoption-jbvbf/" target="_blank">Polyolefin Hot Melt Adhesives Industry 4.0 Adoption Landscape</a></p>

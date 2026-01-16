@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gambling-mobile-games-market-segments-cas6e/" target="_blank">Europe Gambling Mobile Games Market Market Segments, Demand & CAGR 2026-2033</a></p>

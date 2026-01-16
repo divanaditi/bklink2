@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-yoga-studio-management-scheduling-software-market-2xshf/" target="_blank">Brazil Yoga Studio Management & Scheduling Software Market Industry Overview and Insights</a></p>

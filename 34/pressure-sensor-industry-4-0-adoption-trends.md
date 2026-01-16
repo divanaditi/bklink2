@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pressure-sensor-industry-40-adoption-trends-data-lens-consulting-br5qf/" target="_blank">Pressure Sensor Industry 4.0 Adoption Trends</a></p>

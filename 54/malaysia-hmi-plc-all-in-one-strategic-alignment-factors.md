@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-hmi-plc-all-in-one-strategic-alignment-factors-briic/" target="_blank">Malaysia Hmi Plc All-in-one Strategic Alignment Factors</a></p>

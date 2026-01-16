@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-logger-industry-40-market-adoption-trendclysm-petuf/" target="_blank">Wireless Logger Industry 4.0 Market Adoption</a></p>

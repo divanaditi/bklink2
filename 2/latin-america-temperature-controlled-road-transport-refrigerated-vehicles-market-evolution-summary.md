@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-temperature-controlled-road-transport-6iktf/" target="_blank">Latin America Temperature-controlled Road Transport Refrigerated Vehicles Market Evolution Summary</a></p>

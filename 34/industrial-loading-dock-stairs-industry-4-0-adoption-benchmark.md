@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-loading-dock-stairs-industry-40-adoption-rorge/" target="_blank">Industrial Loading Dock Stairs Industry 4.0 Adoption Benchmark</a></p>

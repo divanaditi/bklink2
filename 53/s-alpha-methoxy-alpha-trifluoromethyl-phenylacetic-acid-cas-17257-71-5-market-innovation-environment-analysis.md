@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/s-alpha-methoxy-alpha-trifluoromethylphenylacet-fne6f/" target="_blank">(s)-(-)-alpha-methoxy-alpha-(trifluoromethyl)phenylacetic Acid Cas 17257-71-5 Market Innovation Environment Analysis</a></p>

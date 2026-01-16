@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-wall-speakers-industry-40-adoption-benchmark-ie7nf/" target="_blank">In-wall Speakers Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-fixed-flange-metal-hose-future-investment-yuc0f/" target="_blank">Australia Fixed Flange Metal Hose Future Investment Priorities</a></p>

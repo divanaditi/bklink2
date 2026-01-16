@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tvs-thyristor-industry-40-adoption-analysis-business-insight-vault-kewde/" target="_blank">Tvs Thyristor Industry 4.0 Adoption Analysis</a></p>

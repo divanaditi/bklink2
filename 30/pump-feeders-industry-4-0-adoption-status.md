@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pump-feeders-industry-40-adoption-status-future-services-analysis-hdgwf/" target="_blank">Pump Feeders Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-container-ships-industry-40-1fftf/" target="_blank">Autonomous Container Ships Industry 4.0 Adoption Outlook</a></p>

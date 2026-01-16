@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cold-drawn-seamless-cds-steel-pipes-industry-40-dfxje/" target="_blank">Cold Drawn Seamless (cds) Steel Pipes Industry 4.0 Market Adoption</a></p>

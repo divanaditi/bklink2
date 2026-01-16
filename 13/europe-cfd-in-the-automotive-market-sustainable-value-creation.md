@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cfd-automotive-market-sustainable-tx2ie/" target="_blank">Europe Cfd In The Automotive Market Sustainable Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embroidery-cloth-industry-40-adoption-benchmark-insightzenith-2jkjf/" target="_blank">Embroidery Cloth Industry 4.0 Adoption Benchmark</a></p>

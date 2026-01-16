@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-48v-mild-hybrid-vehicle-end-user-analysis-klmnf/" target="_blank">Latin America 48v Mild Hybrid Vehicle End-User Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gossypium-herbaceum-cotton-seed-oil-market-innovation-u132e/" target="_blank">Gossypium Herbaceum (cotton) Seed Oil Market Innovation Barriers</a></p>

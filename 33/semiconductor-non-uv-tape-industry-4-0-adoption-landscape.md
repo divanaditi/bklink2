@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-non-uv-tape-industry-40-adoption-2lfaf/" target="_blank">Semiconductor Non-uv Tape Industry 4.0 Adoption Landscape</a></p>

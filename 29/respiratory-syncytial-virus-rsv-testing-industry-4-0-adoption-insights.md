@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/respiratory-syncytial-virus-rsv-testing-industry-hsnmf/" target="_blank">Respiratory Syncytial Virus (rsv) Testing Industry 4.0 Adoption Insights</a></p>

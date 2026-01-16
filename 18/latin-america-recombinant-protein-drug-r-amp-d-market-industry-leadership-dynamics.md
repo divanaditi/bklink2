@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recombinant-protein-drug-r-amp-d-cvpne/" target="_blank">Latin America Recombinant Protein Drug R amp D Market Industry Leadership Dynamics</a></p>

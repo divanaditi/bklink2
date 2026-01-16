@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/furcellaran-market-innovation-barriers-6foff/" target="_blank">Furcellaran Market Innovation Barriers</a></p>

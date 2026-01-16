@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interactive-projection-system-industry-40-adoption-benchmark-vltuf/" target="_blank">Interactive Projection System Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-gnss-anti-interference-system-industry-40-adoption-kc7ec/" target="_blank">Military Gnss Anti-interference System Industry 4.0 Adoption Status</a></p>

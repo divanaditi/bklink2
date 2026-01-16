@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bovine-insulin-industry-40-adoption-snapshot-pxtyf/" target="_blank">Bovine Insulin Industry 4.0 Adoption Snapshot</a></p>

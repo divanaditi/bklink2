@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-software-testing-tools-market-etsif/" target="_blank">South Korea Software Testing Tools Market Competitive Dynamics Snapshot</a></p>

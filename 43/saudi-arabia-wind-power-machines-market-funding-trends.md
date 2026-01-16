@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-wind-power-machines-market-funding-ptc3f/" target="_blank">Saudi Arabia Wind Power Machines Market Funding Trends</a></p>

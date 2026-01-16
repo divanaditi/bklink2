@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/riser-tensioner-system-industry-40-adoption-snapshot-masterybridge-pc8rf/" target="_blank">Riser Tensioner System Industry 4.0 Adoption Snapshot</a></p>

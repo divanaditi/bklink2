@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soda-makers-professional-industry-40-adoption-analysis-dwznf/" target="_blank">Soda Makers Professional Industry 4.0 Adoption Analysis</a></p>

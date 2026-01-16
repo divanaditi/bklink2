@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tabletop-multi-parameter-monitors-market-competitive-8o2je/" target="_blank">Brazil Tabletop Multi-Parameter Monitors Market Competitive Landscape Snapshot</a></p>

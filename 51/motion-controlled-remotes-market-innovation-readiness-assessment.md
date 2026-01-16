@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motion-controlled-remotes-market-innovation-readiness-df47f/" target="_blank">Motion Controlled Remotes Market Innovation Readiness Assessment</a></p>

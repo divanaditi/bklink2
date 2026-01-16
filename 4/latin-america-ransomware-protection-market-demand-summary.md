@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ransomware-protection-market-demand-txref/" target="_blank">Latin America Ransomware Protection Market Demand Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-consumption-scene-home-camera-ai-automation-2lojf/" target="_blank">Brazil Consumption Scene Home Camera AI and Automation Integration</a></p>

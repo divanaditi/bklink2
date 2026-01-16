@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ready-use-kitchen-food-product-market-innovation-operational-qr26e/" target="_blank">Ready To Use In The Kitchen Food Product Market Innovation Operational Impact</a></p>

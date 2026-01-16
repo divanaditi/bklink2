@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/55g-infrastructure-market-innovation-capability-outlook-tr9mf/" target="_blank">5.5g Infrastructure Market Innovation Capability Outlook</a></p>

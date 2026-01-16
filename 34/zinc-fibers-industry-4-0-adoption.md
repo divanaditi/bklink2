@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-fibers-industry-40-adoption-harmonic-horizon-market-zppcf/" target="_blank">Zinc Fibers Industry 4.0 Adoption</a></p>

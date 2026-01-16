@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/childrens-off-road-barefoot-shoes-industry-40-adoption-outlook-kfgje/" target="_blank">Children's Off-road Barefoot Shoes Industry 4.0 Adoption Outlook</a></p>

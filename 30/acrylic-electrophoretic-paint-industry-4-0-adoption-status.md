@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-electrophoretic-paint-industry-iywxf/" target="_blank">Acrylic Electrophoretic Paint Industry 4.0 Adoption Status</a></p>

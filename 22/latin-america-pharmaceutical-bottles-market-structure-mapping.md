@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-bottles-8wfuf/" target="_blank">Latin America Pharmaceutical Bottles Market Structure Mapping</a></p>

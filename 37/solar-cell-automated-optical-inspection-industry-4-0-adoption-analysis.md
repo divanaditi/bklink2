@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-cell-automated-optical-inspection-industry-su8zf/" target="_blank">Solar Cell Automated Optical Inspection Industry 4.0 Adoption Analysis</a></p>

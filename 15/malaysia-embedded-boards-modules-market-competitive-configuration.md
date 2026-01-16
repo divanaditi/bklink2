@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-embedded-boards-modules-market-competitive-oxlhf/" target="_blank">Malaysia Embedded Boards & Modules Market Competitive Configuration</a></p>

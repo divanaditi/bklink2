@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cellular-telephony-market-sustainability-transformation-zcvze/" target="_blank">Europe Cellular Telephony Market Sustainability Transformation Outlook</a></p>

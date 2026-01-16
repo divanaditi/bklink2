@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-radiator-fan-industry-40-adoption-outlook-qwsee/" target="_blank">Automotive Radiator Fan Industry 4.0 Adoption Outlook</a></p>

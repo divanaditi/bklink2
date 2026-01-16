@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-dimmer-switch-long-term-vision-g123c/" target="_blank">Singapore Covid-19 Dimmer Switch Long-Term Vision</a></p>

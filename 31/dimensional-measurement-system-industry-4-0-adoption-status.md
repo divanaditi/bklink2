@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dimensional-measurement-system-industry-40-adoption-status-zekce/" target="_blank">Dimensional Measurement System Industry 4.0 Adoption Status</a></p>

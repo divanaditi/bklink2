@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-thyroglobulin-antibody-test-kit-industry-40-2iq3f/" target="_blank">Anti Thyroglobulin Antibody Test Kit Industry 4.0 Adoption Status</a></p>

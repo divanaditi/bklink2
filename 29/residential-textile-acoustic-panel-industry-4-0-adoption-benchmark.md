@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-textile-acoustic-panel-industry-40-adoption-6pocf/" target="_blank">Residential Textile Acoustic Panel Industry 4.0 Adoption Benchmark</a></p>

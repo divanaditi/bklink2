@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dextrin-palmitate-market-intelligence-summary-b9b8f/" target="_blank">Singapore Dextrin Palmitate Market Intelligence Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-guided-vehicles-agv-industry-40-market-u3gjf/" target="_blank">Automated Guided Vehicles (agv) Industry 4.0 Market Adoption</a></p>

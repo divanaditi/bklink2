@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drug-ingredient-testing-service-industry-40-9jedf/" target="_blank">Drug Ingredient Testing Service Industry 4.0 Adoption Trends</a></p>

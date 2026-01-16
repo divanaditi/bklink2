@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-theme-park-vacation-market-readiness-summary-rszsf/" target="_blank">Brazil Theme Park Vacation Market Readiness Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-friction-stir-welding-machine-procurement-ubqqf/" target="_blank">Italy Friction Stir Welding Machine Procurement Decision Trends</a></p>

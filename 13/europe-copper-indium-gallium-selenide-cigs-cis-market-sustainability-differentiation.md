@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-copper-indium-gallium-selenide-cigscis-market-sustainability-ufvwe/" target="_blank">Europe Copper Indium Gallium Selenide (cigs/cis) Market Sustainability Differentiation</a></p>

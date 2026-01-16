@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-4k-computer-screen-market-esg-ye9yf/" target="_blank">Middle East and Africa 4k Computer Screen Market ESG Impact Overview</a></p>

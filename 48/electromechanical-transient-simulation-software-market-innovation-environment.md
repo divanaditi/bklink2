@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromechanical-transient-simulation-software-market-rnaif/" target="_blank">Electromechanical Transient Simulation Software Market Innovation Environment</a></p>

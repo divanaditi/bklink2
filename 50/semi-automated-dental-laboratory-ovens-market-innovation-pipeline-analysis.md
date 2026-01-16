@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-automated-dental-laboratory-ovens-market-innovation-zkpae/" target="_blank">Semi-automated Dental Laboratory Ovens Market Innovation Pipeline Analysis</a></p>

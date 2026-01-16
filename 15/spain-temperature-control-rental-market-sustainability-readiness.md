@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-temperature-control-rental-market-sustainability-sppbf/" target="_blank">Spain Temperature Control Rental Market Sustainability Readiness</a></p>

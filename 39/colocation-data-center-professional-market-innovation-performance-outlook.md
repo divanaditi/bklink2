@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colocation-data-center-professional-market-innovation-ljybe/" target="_blank">Colocation Data Center Professional Market Innovation Performance Outlook</a></p>

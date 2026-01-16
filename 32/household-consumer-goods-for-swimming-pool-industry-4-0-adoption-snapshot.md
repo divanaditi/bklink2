@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-consumer-goods-swimming-pool-industry-nn2lf/" target="_blank">Household Consumer Goods For Swimming Pool Industry 4.0 Adoption Snapshot</a></p>

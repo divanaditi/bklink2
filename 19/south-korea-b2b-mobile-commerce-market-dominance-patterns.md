@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-b2b-mobile-commerce-market-dominance-patterns-tko0f/" target="_blank">South Korea B2B Mobile Commerce Market Dominance Patterns</a></p>

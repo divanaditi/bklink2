@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cathode-material-lithium-battery-industry-40-adoption-trends-gnuze/" target="_blank">Cathode Material For Lithium Battery Industry 4.0 Adoption Trends</a></p>

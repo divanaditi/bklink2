@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-endovenous-radiofrequency-ablation-catheter-ncvaf/" target="_blank">Latin America Endovenous Radiofrequency Ablation Catheter Digital Maturity Assessment</a></p>

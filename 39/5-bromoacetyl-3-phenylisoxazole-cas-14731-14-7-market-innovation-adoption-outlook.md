@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-bromoacetyl-3-phenylisoxazole-cas-14731-14-7-market-dzzse/" target="_blank">5-(bromoacetyl)-3-phenylisoxazole Cas 14731-14-7 Market Innovation Adoption Outlook</a></p>

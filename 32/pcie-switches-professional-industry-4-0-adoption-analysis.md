@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcie-switches-professional-industry-40-adoption-eawqf/" target="_blank">Pcie Switches Professional Industry 4.0 Adoption Analysis</a></p>

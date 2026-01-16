@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-canada-electronic-bill-presentment-payment-oqtmf/" target="_blank">Brazil Canada Electronic Bill Presentment and Payment (EBPP) Market Executive Summary and Key Takeaways</a></p>

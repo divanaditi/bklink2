@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cbb-capacitors-market-readiness-summary-xmsyf/" target="_blank">Latin America CBB Capacitors Market Readiness Summary</a></p>

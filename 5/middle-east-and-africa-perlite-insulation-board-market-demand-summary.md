@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-perlite-insulation-board-hyamf/" target="_blank">Middle East and Africa Perlite Insulation Board Market Demand Summary</a></p>

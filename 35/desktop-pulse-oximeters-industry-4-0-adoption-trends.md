@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-pulse-oximeters-industry-40-adoption-c5lse/" target="_blank">Desktop Pulse Oximeters Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-high-protein-weight-loss-shake-market-sustainability-qc9sf/" target="_blank">North America High Protein Weight Loss Shake Market Sustainability Maturity Assessment</a></p>

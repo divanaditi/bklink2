@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-digital-transformation-maritime-freight-jkdoe/" target="_blank">Singapore Digital Transformation of Maritime Freight Market Automation Landscape Analysis</a></p>

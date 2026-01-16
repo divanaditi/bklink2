@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/permanent-magnet-motor-industry-40-market-adoption-ulnnf/" target="_blank">Permanent Magnet For Motor Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rpa-consulting-implementation-service-industry-40-adoption-ik87c/" target="_blank">Rpa Consulting And Implementation Service Industry 4.0 Adoption Trends</a></p>

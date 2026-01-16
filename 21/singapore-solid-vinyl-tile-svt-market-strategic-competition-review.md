@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solid-vinyl-tile-svt-market-strategic-competition-u48ee/" target="_blank">Singapore Solid Vinyl Tile (SVT) Market Strategic Competition Review</a></p>

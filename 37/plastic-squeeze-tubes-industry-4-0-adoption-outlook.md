@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-squeeze-tubes-industry-40-adoption-outlook-spfaf/" target="_blank">Plastic Squeeze Tubes Industry 4.0 Adoption Outlook</a></p>

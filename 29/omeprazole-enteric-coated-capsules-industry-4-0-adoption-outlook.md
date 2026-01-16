@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/omeprazole-enteric-coated-capsules-industry-40-0g92f/" target="_blank">Omeprazole Enteric-coated Capsules Industry 4.0 Adoption Outlook</a></p>

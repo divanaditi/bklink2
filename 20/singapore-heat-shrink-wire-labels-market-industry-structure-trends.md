@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-heat-shrink-wire-labels-market-prhif/" target="_blank">Singapore Heat Shrink Wire Labels Market Industry Structure Trends</a></p>

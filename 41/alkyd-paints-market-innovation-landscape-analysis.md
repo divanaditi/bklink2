@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alkyd-paints-market-innovation-landscape-analysis-cg96f/" target="_blank">Alkyd Paints Market Innovation Landscape Analysis</a></p>

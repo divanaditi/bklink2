@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-agricultural-grade-chitosan-oligosaccharide-qgu6f/" target="_blank">Brazil Agricultural Grade Chitosan Oligosaccharide Industry Outlook 2030+</a></p>

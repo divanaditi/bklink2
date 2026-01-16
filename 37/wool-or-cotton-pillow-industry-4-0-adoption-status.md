@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wool-cotton-pillow-industry-40-adoption-status-insightcore-research-mfesf/" target="_blank">Wool Or Cotton Pillow Industry 4.0 Adoption Status</a></p>

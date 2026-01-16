@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recruitment-automation-software-cg41e/" target="_blank">Latin America Recruitment Automation Software Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lamp-power-supply-digital-cinema-projectors-industry-40-jyy6f/" target="_blank">Lamp Power Supply For Digital Cinema Projectors Industry 4.0 Adoption Snapshot</a></p>

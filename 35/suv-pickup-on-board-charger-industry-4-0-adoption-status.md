@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/suv-pickup-board-charger-industry-40-adoption-status-p8fgf/" target="_blank">Suv Pickup On Board Charger Industry 4.0 Adoption Status</a></p>

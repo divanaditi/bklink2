@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bakelite-lampholder-industry-40-adoption-trends-deeptrend-labs-l2fcf/" target="_blank">Bakelite Lampholder Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aicraft-interior-protective-films-industry-40-adoption-oeeof/" target="_blank">Aicraft Interior Protective Films Industry 4.0 Adoption Trends</a></p>

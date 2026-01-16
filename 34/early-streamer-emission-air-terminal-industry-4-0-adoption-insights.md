@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/early-streamer-emission-air-terminal-industry-40-adoption-svtoe/" target="_blank">Early Streamer Emission Air Terminal Industry 4.0 Adoption Insights</a></p>

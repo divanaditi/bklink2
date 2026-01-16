@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/current-regulating-diode-market-innovation-3buaf/" target="_blank">Current Regulating Diode Market Innovation Capability Assessment</a></p>

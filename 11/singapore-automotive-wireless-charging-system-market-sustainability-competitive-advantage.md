@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-wireless-charging-system-market-1coyf/" target="_blank">Singapore Automotive Wireless Charging System Market Sustainability Competitive Advantage</a></p>

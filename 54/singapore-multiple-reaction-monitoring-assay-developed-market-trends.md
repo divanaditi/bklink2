@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-multiple-reaction-monitoring-assay-developed-islgc/" target="_blank">Singapore Multiple Reaction Monitoring Assay Developed Market Trends</a></p>

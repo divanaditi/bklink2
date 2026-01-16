@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pellet-dryer-market-evolution-uy69f/" target="_blank">Middle East and Africa Pellet Dryer Market Evolution Summary</a></p>

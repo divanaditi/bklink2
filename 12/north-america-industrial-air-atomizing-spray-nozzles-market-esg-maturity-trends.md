@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-industrial-air-atomizing-spray-nozzles-m7fkf/" target="_blank">North America Industrial Air Atomizing Spray Nozzles Market ESG Maturity Trends</a></p>

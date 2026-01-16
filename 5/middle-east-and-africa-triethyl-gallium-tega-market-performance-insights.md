@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-triethyl-gallium-tega-market-performance-x54yf/" target="_blank">Middle East and Africa Triethyl Gallium (TEGA) Market Performance Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/camera-cleaning-industry-40-adoption-status-verdant-pixel-foundry-cmf3f/" target="_blank">Camera Cleaning Industry 4.0 Adoption Status</a></p>

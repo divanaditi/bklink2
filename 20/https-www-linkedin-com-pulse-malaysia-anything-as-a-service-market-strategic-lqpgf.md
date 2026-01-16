@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-anything-as-a-service-market-strategic-lqpgf/" target="_blank">https://www.linkedin.com/pulse/malaysia-anything-as-a-service-market-strategic-lqpgf/</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-forestry-market-competitive-balance-47nqe/" target="_blank">Latin America Smart Forestry Market Competitive Balance Analysis</a></p>

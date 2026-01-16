@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-drilling-fluids-industry-40-adoption-status-62uwf/" target="_blank">Polymer Drilling Fluids Industry 4.0 Adoption Status</a></p>

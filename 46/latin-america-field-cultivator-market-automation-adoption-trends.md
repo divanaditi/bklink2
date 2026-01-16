@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-field-cultivator-market-automation-adoption-hfckf/" target="_blank">Latin America Field Cultivator Market Automation Adoption Trends</a></p>

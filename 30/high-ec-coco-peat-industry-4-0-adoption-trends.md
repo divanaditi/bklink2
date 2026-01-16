@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-ec-coco-peat-industry-40-adoption-trends-5bnue/" target="_blank">High Ec Coco Peat Industry 4.0 Adoption Trends</a></p>

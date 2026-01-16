@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-baseband-chip-market-industry-outlook-kbpff/" target="_blank">United States Baseband Chip Market Industry Outlook</a></p>

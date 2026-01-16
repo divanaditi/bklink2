@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-kelp-fertilizer-industry-40-market-ucmze/" target="_blank">Liquid Kelp Fertilizer Industry 4.0 Market Adoption</a></p>

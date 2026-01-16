@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-component-pc-carrier-tape-market-innovation-meb3f/" target="_blank">Electronic Component Pc Carrier Tape Market Innovation Data-Driven Trends</a></p>

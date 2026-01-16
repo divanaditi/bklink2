@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-window-gating-module-industry-40-adoption-gbubf/" target="_blank">Automotive Window Gating Module Industry 4.0 Adoption Trends</a></p>

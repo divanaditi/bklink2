@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enhance-shopping-industry-40-adoption-status-4cmbf/" target="_blank">Enhance Shopping Industry 4.0 Adoption Status</a></p>

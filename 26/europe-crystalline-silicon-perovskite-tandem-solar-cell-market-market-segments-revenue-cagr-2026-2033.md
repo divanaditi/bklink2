@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crystalline-silicon-perovskite-tandem-x4lme/" target="_blank">Europe Crystalline Silicon & Perovskite Tandem Solar Cell Market Market Segments, Revenue & CAGR 2026-2033</a></p>

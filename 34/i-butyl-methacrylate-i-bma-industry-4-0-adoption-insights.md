@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/i-butyl-methacrylate-i-bma-industry-40-t2tse/" target="_blank">I-butyl Methacrylate (i-bma) Industry 4.0 Adoption Insights</a></p>

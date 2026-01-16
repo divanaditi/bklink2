@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-asset-management-software-industry-40-adoption-bji9f/" target="_blank">Oil And Gas Asset Management Software Industry 4.0 Adoption Status</a></p>

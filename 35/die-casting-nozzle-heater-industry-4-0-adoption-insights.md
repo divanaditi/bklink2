@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/die-casting-nozzle-heater-industry-40-adoption-uylle/" target="_blank">Die-casting Nozzle Heater Industry 4.0 Adoption Insights</a></p>

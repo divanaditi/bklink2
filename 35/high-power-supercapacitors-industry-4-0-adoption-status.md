@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-power-supercapacitors-industry-40-adoption-1nzue/" target="_blank">High Power Supercapacitors Industry 4.0 Adoption Status</a></p>

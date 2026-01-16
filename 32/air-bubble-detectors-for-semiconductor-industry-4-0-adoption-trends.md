@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-bubble-detectors-semiconductor-industry-40-adoption-gchsf/" target="_blank">Air Bubble Detectors For Semiconductor Industry 4.0 Adoption Trends</a></p>

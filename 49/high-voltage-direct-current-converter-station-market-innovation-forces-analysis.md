@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-direct-current-converter-station-market-qnbwf/" target="_blank">High Voltage Direct Current Converter Station Market Innovation Forces Analysis</a></p>

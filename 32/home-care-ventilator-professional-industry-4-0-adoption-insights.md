@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-care-ventilator-professional-industry-40-wcf7f/" target="_blank">Home Care Ventilator Professional Industry 4.0 Adoption Insights</a></p>

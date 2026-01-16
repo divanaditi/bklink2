@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cloud-analytics-platform-jdvse/" target="_blank">Latin America Cloud Analytics Platform Market Industry Competition Overview</a></p>

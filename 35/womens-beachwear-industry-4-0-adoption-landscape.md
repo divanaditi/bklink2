@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-beachwear-industry-40-adoption-landscape-im6be/" target="_blank">Womens Beachwear Industry 4.0 Adoption Landscape</a></p>

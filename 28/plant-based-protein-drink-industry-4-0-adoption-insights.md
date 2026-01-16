@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-protein-drink-industry-40-adoption-insights-9xawf/" target="_blank">Plant Based Protein Drink Industry 4.0 Adoption Insights</a></p>

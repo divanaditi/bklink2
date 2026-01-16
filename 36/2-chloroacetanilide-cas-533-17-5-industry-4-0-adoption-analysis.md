@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chloroacetanilide-cas-533-17-5-industry-40-adoption-5xwlf/" target="_blank">2'-chloroacetanilide Cas 533-17-5 Industry 4.0 Adoption Analysis</a></p>

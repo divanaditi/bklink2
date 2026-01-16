@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parking-control-terminal-industry-40-ceuaf/" target="_blank">Parking Control Terminal Industry 4.0 Adoption</a></p>

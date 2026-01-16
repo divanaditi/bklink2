@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-egr-valve-industry-40-adoption-landscape-quantenty-labs-4ftkf/" target="_blank">Electric Egr Valve Industry 4.0 Adoption Landscape</a></p>

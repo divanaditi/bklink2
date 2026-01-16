@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-child-care-industry-40-adoption-status-velvet-harbor-studios-irpif/" target="_blank">Baby And Child Care Industry 4.0 Adoption Status</a></p>

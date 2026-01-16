@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diffuse-photoelectric-sensor-industry-40-adoption-hbcff/" target="_blank">Diffuse Photoelectric Sensor Industry 4.0 Adoption Snapshot</a></p>

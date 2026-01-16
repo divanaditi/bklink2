@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-ultrasonic-bubble-inspection-market-green-operations-w7zif/" target="_blank">Spain Ultrasonic Bubble Inspection Market Green Operations Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nbr-hoses-industry-40-adoption-synapse-metrics-8scnf/" target="_blank">Nbr Hoses Industry 4.0 Adoption</a></p>

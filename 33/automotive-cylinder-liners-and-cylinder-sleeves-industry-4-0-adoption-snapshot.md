@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-cylinder-liners-sleeves-industry-40-adoption-97aaf/" target="_blank">Automotive Cylinder Liners And Cylinder Sleeves Industry 4.0 Adoption Snapshot</a></p>

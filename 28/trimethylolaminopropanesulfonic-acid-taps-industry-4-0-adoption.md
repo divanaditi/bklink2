@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trimethylolaminopropanesulfonic-acid-taps-industry-spw8f/" target="_blank">Trimethylolaminopropanesulfonic Acid (taps) Industry 4.0 Adoption</a></p>

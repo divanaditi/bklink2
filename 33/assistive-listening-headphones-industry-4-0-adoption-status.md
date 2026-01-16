@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/assistive-listening-headphones-industry-40-adoption-z6wdf/" target="_blank">Assistive Listening Headphones Industry 4.0 Adoption Status</a></p>

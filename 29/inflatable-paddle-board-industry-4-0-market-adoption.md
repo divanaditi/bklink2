@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflatable-paddle-board-industry-40-market-adoption-trevalytix-xvbzf/" target="_blank">Inflatable Paddle Board Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-lockers-rental-service-market-rd-innovation-tevwe/" target="_blank">Smart Lockers Rental Service Market R&D Innovation Landscape</a></p>

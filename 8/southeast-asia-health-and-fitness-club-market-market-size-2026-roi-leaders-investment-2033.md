@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/southeast-asia-health-fitness-club-market-size-2026-nzbte/" target="_blank">Southeast Asia Health and Fitness Club Market Market Size 2026 | ROI, Leaders & Investment 2033</a></p>

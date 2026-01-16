@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-wire-wound-heater-industry-40-adoption-outlook-wydhf/" target="_blank">Silicone Wire Wound Heater Industry 4.0 Adoption Outlook</a></p>

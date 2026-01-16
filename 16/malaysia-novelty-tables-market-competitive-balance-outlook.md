@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-novelty-tables-market-competitive-balance-prxpf/" target="_blank">Malaysia Novelty Tables Market Competitive Balance Outlook</a></p>

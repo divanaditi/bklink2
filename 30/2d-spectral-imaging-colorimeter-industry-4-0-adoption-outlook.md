@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2d-spectral-imaging-colorimeter-industry-40-adoption-outlook-7e6of/" target="_blank">2d Spectral Imaging Colorimeter Industry 4.0 Adoption Outlook</a></p>

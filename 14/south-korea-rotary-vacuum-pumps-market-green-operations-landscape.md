@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-rotary-vacuum-pumps-market-green-sgdff/" target="_blank">South Korea Rotary Vacuum Pumps Market Green Operations Landscape</a></p>

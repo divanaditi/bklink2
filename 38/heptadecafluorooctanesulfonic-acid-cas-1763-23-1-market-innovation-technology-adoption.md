@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heptadecafluorooctanesulfonic-acid-cas-1763-23-1-h17tf/" target="_blank">Heptadecafluorooctanesulfonic Acid Cas 1763-23-1 Market Innovation Technology Adoption</a></p>

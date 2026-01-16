@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paperboard-container-industry-40-adoption-insights-powersphere-data-b8zgf/" target="_blank">Paperboard Container Industry 4.0 Adoption Insights</a></p>

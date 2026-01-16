@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glucose-biosensors-industry-40-adoption-outlook-ms4sf/" target="_blank">Glucose Biosensors Industry 4.0 Adoption Outlook</a></p>

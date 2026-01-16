@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-vacuum-contactor-industry-40-adoption-uxlfe/" target="_blank">High Voltage Vacuum Contactor Industry 4.0 Adoption Landscape</a></p>

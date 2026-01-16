@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-natural-food-drink-industry-40-adoption-landscape-vwrdf/" target="_blank">All Natural Food And Drink Industry 4.0 Adoption Landscape</a></p>

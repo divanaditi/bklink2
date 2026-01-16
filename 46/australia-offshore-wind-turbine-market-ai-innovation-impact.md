@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-offshore-wind-turbine-market-ai-innovation-oqfke/" target="_blank">Australia Offshore Wind Turbine Market AI Innovation Impact</a></p>

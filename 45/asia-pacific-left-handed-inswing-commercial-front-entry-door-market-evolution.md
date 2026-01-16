@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-left-handed-inswing-commercial-front-qk0kf/" target="_blank">Asia Pacific Left-handed Inswing Commercial Front Entry Door Market Evolution</a></p>

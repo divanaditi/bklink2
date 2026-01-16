@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inorganic-ceramic-filter-material-industry-40-un10f/" target="_blank">Inorganic Ceramic Filter Material Industry 4.0 Adoption Status</a></p>

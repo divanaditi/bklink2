@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steering-roll-connector-src-industry-40-adoption-trends-qmv6f/" target="_blank">Steering Roll Connector (src) Industry 4.0 Adoption Trends</a></p>

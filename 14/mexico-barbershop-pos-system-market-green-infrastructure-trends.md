@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-barbershop-pos-system-market-green-infrastructure-losne/" target="_blank">Mexico Barbershop Pos System Market Green Infrastructure Trends</a></p>

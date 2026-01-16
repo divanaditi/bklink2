@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-laboratory-furnace-industry-40-adoption-lnwee/" target="_blank">High Temperature Laboratory Furnace Industry 4.0 Adoption</a></p>

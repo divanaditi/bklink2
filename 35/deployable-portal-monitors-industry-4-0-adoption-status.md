@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deployable-portal-monitors-industry-40-adoption-8lnwe/" target="_blank">Deployable Portal Monitors Industry 4.0 Adoption Status</a></p>

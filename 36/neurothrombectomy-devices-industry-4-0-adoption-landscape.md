@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neurothrombectomy-devices-industry-40-adoption-landscape-esyqf/" target="_blank">Neurothrombectomy Devices Industry 4.0 Adoption Landscape</a></p>

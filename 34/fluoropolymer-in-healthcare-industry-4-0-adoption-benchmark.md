@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluoropolymer-healthcare-industry-40-adoption-benchmark-dywye/" target="_blank">Fluoropolymer In Healthcare Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-endoscope-reprocessors-market-innovation-cx9cf/" target="_blank">North Endoscope Reprocessors Market Innovation Technology Impact</a></p>

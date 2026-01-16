@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-sorting-machine-industry-40-adoption-benchmark-zqmof/" target="_blank">Mining Sorting Machine Industry 4.0 Adoption Benchmark</a></p>

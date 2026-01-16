@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-poker-market-segments-revenue-cagr-2026-2033-quantusd-group-pg4vf/" target="_blank">Europe Poker Market Market Segments, Revenue & CAGR 2026-2033</a></p>

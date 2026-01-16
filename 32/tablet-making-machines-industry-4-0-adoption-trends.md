@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tablet-making-machines-industry-40-xvq5f/" target="_blank">Tablet Making Machines Industry 4.0 Adoption Trends</a></p>

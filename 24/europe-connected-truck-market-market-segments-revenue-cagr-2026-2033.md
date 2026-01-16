@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-connected-truck-market-segments-revenue-ybwvf/" target="_blank">Europe Connected Truck Market Market Segments, Revenue & CAGR 2026-2033</a></p>

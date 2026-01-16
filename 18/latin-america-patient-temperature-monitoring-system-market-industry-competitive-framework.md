@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-patient-temperature-monitoring-oouue/" target="_blank">Latin America Patient Temperature Monitoring System Market Industry Competitive Framework</a></p>

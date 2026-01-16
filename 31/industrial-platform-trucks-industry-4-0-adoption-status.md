@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-platform-trucks-industry-40-adoption-status-rzpje/" target="_blank">Industrial Platform Trucks Industry 4.0 Adoption Status</a></p>

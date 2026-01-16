@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-multi-wheel-drive-systems-professional-98oef/" target="_blank">Automotive Multi-wheel Drive Systems Professional Industry 4.0 Adoption Status</a></p>

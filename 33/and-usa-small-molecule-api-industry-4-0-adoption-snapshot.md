@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usa-small-molecule-api-industry-40-adoption-snapshot-swtwf/" target="_blank">And Usa Small Molecule Api Industry 4.0 Adoption Snapshot</a></p>

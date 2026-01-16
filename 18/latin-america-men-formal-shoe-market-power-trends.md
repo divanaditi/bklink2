@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-men-formal-shoe-market-power-1ache/" target="_blank">Latin America Men Formal Shoe Market Power Trends</a></p>

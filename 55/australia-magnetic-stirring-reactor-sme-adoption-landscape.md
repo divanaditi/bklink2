@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-magnetic-stirring-reactor-sme-adoption-lyiqf/" target="_blank">Australia Magnetic Stirring Reactor SME Adoption Landscape</a></p>

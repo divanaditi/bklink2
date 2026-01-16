@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-molecule-api-intermediates-industry-40-adoption-jbjaf/" target="_blank">Small Molecule Api And Intermediates Industry 4.0 Adoption Insights</a></p>

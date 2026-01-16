@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gadget-insurance-market-innovation-growth-drivers-lakse/" target="_blank">Gadget Insurance Market Innovation Growth Drivers</a></p>

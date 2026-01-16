@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weight-control-supplements-industry-06r9e/" target="_blank">Weight Control Supplements Industry 4.0 Adoption Landscape</a></p>

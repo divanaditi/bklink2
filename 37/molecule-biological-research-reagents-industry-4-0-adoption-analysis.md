@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecule-biological-research-reagents-industry-4vwlf/" target="_blank">Molecule Biological Research Reagents Industry 4.0 Adoption Analysis</a></p>

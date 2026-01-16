@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vintage-cap-market-industry-competition-elyef/" target="_blank">South Korea Vintage Cap Market Industry Competition Trends</a></p>

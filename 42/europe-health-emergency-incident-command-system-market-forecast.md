@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-health-emergency-incident-command-system-market-vypwf/" target="_blank">Europe Health Emergency Incident Command System Market Forecast</a></p>

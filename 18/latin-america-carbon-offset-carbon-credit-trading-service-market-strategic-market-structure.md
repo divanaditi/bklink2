@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbon-offsetcarbon-credit-trading-service-vlpbe/" target="_blank">Latin America Carbon Offset/Carbon Credit Trading Service Market Strategic Market Structure</a></p>

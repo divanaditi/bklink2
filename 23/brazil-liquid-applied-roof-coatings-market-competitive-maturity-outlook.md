@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-liquid-applied-roof-coatings-market-competitive-9da1f/" target="_blank">Brazil Liquid Applied Roof Coatings Market Competitive Maturity Outlook</a></p>

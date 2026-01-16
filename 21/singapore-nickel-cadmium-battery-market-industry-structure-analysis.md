@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-nickel-cadmium-battery-market-industry-vgjje/" target="_blank">Singapore Nickel Cadmium Battery Market Industry Structure Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wax-based-thermal-transfer-ribbon-subscription-m5nkf/" target="_blank">Brazil Wax-based Thermal Transfer Ribbon Subscription Model Trends</a></p>

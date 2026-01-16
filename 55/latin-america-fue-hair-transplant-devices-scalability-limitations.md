@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fue-hair-transplant-devices-caihf/" target="_blank">Latin America Fue Hair Transplant Devices Scalability Limitations</a></p>

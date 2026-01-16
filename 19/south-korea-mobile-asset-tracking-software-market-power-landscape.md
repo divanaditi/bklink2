@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-asset-tracking-software-market-7chbf/" target="_blank">South Korea Mobile Asset Tracking Software Market Power Landscape</a></p>

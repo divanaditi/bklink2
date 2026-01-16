@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyimide-labels-industry-40-adoption-snapshot-ge19f/" target="_blank">Polyimide Labels Industry 4.0 Adoption Snapshot</a></p>

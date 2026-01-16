@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soy-based-gel-paint-removers-industry-40-adoption-uzthf/" target="_blank">Soy-based Gel Paint Removers Industry 4.0 Adoption Trends</a></p>

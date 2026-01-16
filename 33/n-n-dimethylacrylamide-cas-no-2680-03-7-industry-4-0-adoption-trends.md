@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-dimethylacrylamidecas-no2680-03-7-industry-40-adoption-9ykuf/" target="_blank">N,n-dimethylacrylamide(cas No.:2680-03-7) Industry 4.0 Adoption Trends</a></p>

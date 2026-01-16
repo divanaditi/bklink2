@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-headbands-industry-40-adoption-snapshot-nexono-zentyn-global-paspf/" target="_blank">Sports Headbands Industry 4.0 Adoption Snapshot</a></p>

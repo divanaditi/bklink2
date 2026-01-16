@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gold-ores-concentrates-market-environmental-pzume/" target="_blank">Germany Gold Ores And Concentrates Market Environmental Cost Dynamics</a></p>

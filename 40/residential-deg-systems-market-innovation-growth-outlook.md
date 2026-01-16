@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-deg-systems-market-innovation-growth-outlook-jblzf/" target="_blank">Residential Deg Systems Market Innovation Growth Outlook</a></p>

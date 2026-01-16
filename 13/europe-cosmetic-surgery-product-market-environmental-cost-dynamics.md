@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cosmetic-surgery-product-market-environmental-cost-jsmze/" target="_blank">Europe Cosmetic Surgery Product Market Environmental Cost Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-low-voltage-dc-electronic-zkgaf/" target="_blank">Middle East and Africa Low-Voltage DC Electronic Load Market Growth Summary</a></p>

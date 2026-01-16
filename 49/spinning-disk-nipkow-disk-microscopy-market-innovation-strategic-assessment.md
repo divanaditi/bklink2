@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spinning-disk-nipkow-microscopy-market-innovation-6itof/" target="_blank">Spinning Disk (nipkow Disk) Microscopy Market Innovation Strategic Assessment</a></p>

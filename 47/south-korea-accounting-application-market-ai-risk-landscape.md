@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-accounting-application-market-ai-skzge/" target="_blank">South Korea Accounting application Market AI Risk Landscape</a></p>

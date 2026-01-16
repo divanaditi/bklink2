@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-coating-market-strategic-rivalry-40cff/" target="_blank">Brazil Smart Coating Market Strategic Market Rivalry</a></p>

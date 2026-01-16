@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-covid-19-water-recirculating-zczof/" target="_blank">Middle East and Africa Covid-19 Water Recirculating Cooling System Market Risk Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extended-car-warranty-industry-40-adoption-lexexq-solutions-swjdf/" target="_blank">Extended Car Warranty Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-microwave-rf-components-industry-40-ab01f/" target="_blank">Precision Microwave And Rf Components Industry 4.0 Adoption Status</a></p>

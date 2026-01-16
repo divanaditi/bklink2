@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycerol-monolaurate-industry-40-market-glauf/" target="_blank">Glycerol Monolaurate Industry 4.0 Market Adoption</a></p>

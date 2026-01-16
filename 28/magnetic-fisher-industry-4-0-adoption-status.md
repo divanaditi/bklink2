@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-fisher-industry-40-adoption-status-gsknf/" target="_blank">Magnetic Fisher Industry 4.0 Adoption Status</a></p>

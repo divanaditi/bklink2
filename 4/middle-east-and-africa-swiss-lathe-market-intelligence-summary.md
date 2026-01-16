@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-swiss-lathe-market-intelligence-y3zsf/" target="_blank">Middle East and Africa Swiss Lathe Market Intelligence Summary</a></p>

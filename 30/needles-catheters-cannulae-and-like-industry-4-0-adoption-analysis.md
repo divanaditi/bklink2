@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/needles-catheters-cannulae-like-industry-40-adoption-78ktf/" target="_blank">Needles, Catheters, Cannulae And Like Industry 4.0 Adoption Analysis</a></p>

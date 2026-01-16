@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computer-aided-design-cad-software-market-innovation-mphde/" target="_blank">Computer Aided Design (cad) Software Market Innovation Readiness Assessment</a></p>

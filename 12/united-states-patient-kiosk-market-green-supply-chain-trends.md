@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-patient-kiosk-market-green-supply-3uqwf/" target="_blank">United States Patient Kiosk Market Green Supply Chain Trends</a></p>

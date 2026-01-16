@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cannabis-beverages-industry-40-adoption-fngge/" target="_blank">Cannabis Beverages Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-glass-actuator-market-innovation-tsbke/" target="_blank">Automotive Glass Actuator Market Innovation Competitive Impact Analysis</a></p>

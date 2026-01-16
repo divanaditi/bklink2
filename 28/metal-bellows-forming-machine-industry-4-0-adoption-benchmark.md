@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-bellows-forming-machine-industry-40-adoption-o7lef/" target="_blank">Metal Bellows Forming Machine Industry 4.0 Adoption Benchmark</a></p>

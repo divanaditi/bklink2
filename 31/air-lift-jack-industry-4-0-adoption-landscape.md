@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-lift-jack-industry-40-adoption-landscape-lexiqk-lexal-global-cxf7f/" target="_blank">Air Lift Jack Industry 4.0 Adoption Landscape</a></p>

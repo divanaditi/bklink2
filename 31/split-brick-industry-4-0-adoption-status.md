@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/split-brick-industry-40-adoption-status-market-radars-olr2e/" target="_blank">Split Brick Industry 4.0 Adoption Status</a></p>

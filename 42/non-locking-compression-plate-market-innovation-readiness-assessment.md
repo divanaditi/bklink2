@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-locking-compression-plate-market-innovation-skvtf/" target="_blank">Non-locking Compression Plate Market Innovation Readiness Assessment</a></p>

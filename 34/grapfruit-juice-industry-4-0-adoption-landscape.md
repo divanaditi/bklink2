@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grapfruit-juice-industry-40-adoption-landscape-data-lens-consulting-fbgff/" target="_blank">Grapfruit Juice Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-human-chorionic-gonadotropin-beq4f/" target="_blank">South Korea Human Chorionic Gonadotropin Market Competitive Environment Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-model-based-design-tools-sme-adoption-kn14f/" target="_blank">Latin America Model-based Design Tools SME Adoption Landscape</a></p>

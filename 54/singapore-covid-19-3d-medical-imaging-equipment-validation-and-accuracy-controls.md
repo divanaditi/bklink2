@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-3d-medical-imaging-equipment-fbloc/" target="_blank">Singapore Covid-19 3d Medical Imaging Equipment Validation and Accuracy Controls</a></p>

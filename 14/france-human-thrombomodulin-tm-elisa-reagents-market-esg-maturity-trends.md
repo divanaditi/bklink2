@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-human-thrombomodulin-tm-elisa-reagents-market-mwufe/" target="_blank">France Human Thrombomodulin (tm) Elisa Reagents Market ESG Maturity Trends</a></p>

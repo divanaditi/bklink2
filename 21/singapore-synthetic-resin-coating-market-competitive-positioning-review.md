@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-synthetic-resin-coating-market-ymrfe/" target="_blank">Singapore Synthetic Resin Coating Market Competitive Positioning Review</a></p>

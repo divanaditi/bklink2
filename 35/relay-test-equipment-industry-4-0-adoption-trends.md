@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/relay-test-equipment-industry-40-adoption-trends-wrjie/" target="_blank">Relay Test Equipment Industry 4.0 Adoption Trends</a></p>

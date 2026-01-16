@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lead-management-tracking-software-industry-40-adoption-8tyaf/" target="_blank">Lead Management And Tracking Software Industry 4.0 Adoption Trends</a></p>

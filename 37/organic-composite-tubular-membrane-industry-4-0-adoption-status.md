@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-composite-tubular-membrane-industry-40-gezkf/" target="_blank">Organic Composite Tubular Membrane Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-marine-magnetometer-market-environmental-qygse/" target="_blank">United Kingdom Marine Magnetometer Market Environmental Risk Assessment</a></p>

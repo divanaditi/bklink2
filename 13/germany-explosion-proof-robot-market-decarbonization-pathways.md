@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-explosion-proof-robot-market-decarbonization-pathways-8zete/" target="_blank">Germany Explosion-proof Robot Market Decarbonization Pathways</a></p>

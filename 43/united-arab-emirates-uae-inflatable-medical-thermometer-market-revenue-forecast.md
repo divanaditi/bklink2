@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-inflatable-medical-thermometer-rwa2f/" target="_blank">United Arab Emirates (UAE) Inflatable Medical Thermometer Market Revenue Forecast</a></p>

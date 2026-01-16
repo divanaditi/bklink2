@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-x-ray-protective-screens-market-ai-technology-she5f/" target="_blank">Japan X-Ray Protective Screens Market AI Technology Landscape</a></p>

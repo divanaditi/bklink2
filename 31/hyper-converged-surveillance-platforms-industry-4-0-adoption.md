@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hyper-converged-surveillance-platforms-industry-40-adoption-hlhee/" target="_blank">Hyper-converged Surveillance Platforms Industry 4.0 Adoption</a></p>

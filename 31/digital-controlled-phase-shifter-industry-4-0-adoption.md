@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-controlled-phase-shifter-industry-40-adoption-zrrze/" target="_blank">Digital Controlled Phase Shifter Industry 4.0 Adoption</a></p>

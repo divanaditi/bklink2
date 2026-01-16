@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-body-worn-videobwv-platform-integration-bfzce/" target="_blank">Italy Body Worn Video(bwv) Platform Integration Trends</a></p>

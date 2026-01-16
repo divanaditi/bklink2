@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-idler-rollers-industry-40-adoption-snapshot-le8zf/" target="_blank">Stainless Steel Idler Rollers Industry 4.0 Adoption Snapshot</a></p>

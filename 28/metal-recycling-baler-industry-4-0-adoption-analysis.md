@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-recycling-baler-industry-40-adoption-analysis-lgotf/" target="_blank">Metal Recycling Baler Industry 4.0 Adoption Analysis</a></p>

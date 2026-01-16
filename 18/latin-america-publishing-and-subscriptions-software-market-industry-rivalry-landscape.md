@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-publishing-subscriptions-software-market-industry-ancne/" target="_blank">Latin America Publishing and Subscriptions Software Market Industry Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-chloro-2-fluorobenzaldehyde-industry-40-5cf2f/" target="_blank">4-chloro-2-fluorobenzaldehyde Industry 4.0 Adoption Insights</a></p>

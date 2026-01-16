@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-traction-transformer-bjnif/" target="_blank">Middle East and Africa Traction Transformer of Locomotive Market Positioning Summary</a></p>

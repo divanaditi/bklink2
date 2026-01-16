@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-free-space-optics-professional-market-innovation-egtye/" target="_blank">Outdoor Free Space Optics Professional Market Innovation Integration Outlook</a></p>

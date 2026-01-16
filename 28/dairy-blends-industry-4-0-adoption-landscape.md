@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dairy-blends-industry-40-adoption-landscape-connection-hub-adhhf/" target="_blank">Dairy Blends Industry 4.0 Adoption Landscape</a></p>

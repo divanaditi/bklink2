@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-torque-transducers-market-size-2026-supply-ilsuf/" target="_blank">Rotary Torque Transducers Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

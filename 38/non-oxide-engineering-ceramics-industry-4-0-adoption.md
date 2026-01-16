@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-oxide-engineering-ceramics-industry-40-adoption-qtgbf/" target="_blank">Non-oxide Engineering Ceramics Industry 4.0 Adoption</a></p>

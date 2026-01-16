@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-closed-end-oilfield-thread-protector-market-ep2af/" target="_blank">Canada Closed End Oilfield Thread Protector Market Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-high-purity-propylene-glycol-methyl-pvfse/" target="_blank">France High Purity Propylene Glycol Methyl Ether (pgme) Market Sustainability Maturity Assessment</a></p>

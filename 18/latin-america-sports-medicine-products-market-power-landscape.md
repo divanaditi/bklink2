@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sports-medicine-products-market-power-bj8be/" target="_blank">Latin America Sports Medicine Products Market Power Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-embedded-automotive-space-bias-error-mitigation-hqxxc/" target="_blank">Singapore Embedded Automotive Space Bias and Error Mitigation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stone-renovation-service-industry-40-adoption-aai3f/" target="_blank">Stone Renovation Service Industry 4.0 Adoption Trends</a></p>

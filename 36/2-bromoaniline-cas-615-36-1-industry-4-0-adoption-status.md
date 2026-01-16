@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromoaniline-cas-615-36-1-industry-40-adoption-status-jo82f/" target="_blank">2-bromoaniline Cas 615-36-1 Industry 4.0 Adoption Status</a></p>

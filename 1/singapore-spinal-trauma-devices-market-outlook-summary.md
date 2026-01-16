@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-spinal-trauma-devices-market-outlook-avswf/" target="_blank">Singapore Spinal Trauma Devices Market Outlook Summary</a></p>

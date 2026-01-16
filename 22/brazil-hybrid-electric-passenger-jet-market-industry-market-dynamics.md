@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hybrid-electric-passenger-jet-market-industry-xn2pf/" target="_blank">Brazil Hybrid-Electric Passenger Jet Market Industry Market Dynamics</a></p>

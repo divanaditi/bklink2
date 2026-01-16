@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-surface-protective-films-market-9cnuf/" target="_blank">Middle East and Africa Surface Protective Films Market Forces and Outlook</a></p>

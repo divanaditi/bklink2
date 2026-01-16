@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-beverages-rigid-plastic-packaging-industry-40-adoption-ssgle/" target="_blank">Food And Beverages Rigid Plastic Packaging Industry 4.0 Adoption Landscape</a></p>

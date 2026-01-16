@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/%CE%B1-squalane-industry-40-adoption-outlook-lexora-analytics-1gavf/" target="_blank">α-squalane Industry 4.0 Adoption Outlook</a></p>

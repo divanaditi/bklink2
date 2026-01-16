@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-battery-grade-dimethyl-carbonate-industry-7ocde/" target="_blank">High Purity Battery Grade Dimethyl Carbonate Industry 4.0 Adoption Trends</a></p>

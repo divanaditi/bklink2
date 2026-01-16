@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-satellite-remote-sensing-market-innovation-pezpf/" target="_blank">Korea Satellite Remote Sensing Market Innovation Fundamentals</a></p>

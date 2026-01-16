@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-tub-market-size-2026-regions-demand-leaders-7wsif/" target="_blank">Hot Tub Market Market Size 2026 | Regions, Demand & Leaders 2033</a></p>

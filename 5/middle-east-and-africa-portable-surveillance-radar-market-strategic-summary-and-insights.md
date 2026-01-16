@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-surveillance-radar-market-strategic-7lqaf/" target="_blank">Middle East and Africa Portable Surveillance Radar Market Strategic Summary and Insights</a></p>

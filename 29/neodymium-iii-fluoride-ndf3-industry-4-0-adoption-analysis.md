@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neodymiumiii-fluoride-ndf3-industry-40-adoption-analysis-0uztf/" target="_blank">Neodymium(iii) Fluoride (ndf3) Industry 4.0 Adoption Analysis</a></p>

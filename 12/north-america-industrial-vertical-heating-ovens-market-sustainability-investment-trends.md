@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-industrial-vertical-heating-ovens-uhrsf/" target="_blank">North America Industrial Vertical Heating Ovens Market Sustainability Investment Trends</a></p>

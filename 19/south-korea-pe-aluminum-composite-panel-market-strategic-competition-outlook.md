@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pe-aluminum-composite-panel-market-x2t0f/" target="_blank">South Korea PE Aluminum Composite Panel Market Strategic Competition Outlook</a></p>

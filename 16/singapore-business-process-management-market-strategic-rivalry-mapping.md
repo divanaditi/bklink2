@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-business-process-management-market-strategic-joivf/" target="_blank">Singapore Business Process Management Market Strategic Rivalry Mapping</a></p>

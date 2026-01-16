@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-walk-refrigerator-market-competitive-positioning-wnyyf/" target="_blank">Brazil Walk In Refrigerator Market Competitive Positioning</a></p>

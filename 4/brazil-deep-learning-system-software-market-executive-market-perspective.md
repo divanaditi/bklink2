@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-deep-learning-system-software-market-executive-u1vzf/" target="_blank">Brazil Deep Learning System Software Market Executive Market Perspective</a></p>

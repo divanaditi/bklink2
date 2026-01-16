@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-defense-aluminum-plate-market-innovation-strategic-etm6e/" target="_blank">Aerospace And Defense Aluminum Plate Market Innovation Strategic Assessment</a></p>

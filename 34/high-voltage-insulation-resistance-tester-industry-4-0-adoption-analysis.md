@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-insulation-resistance-tester-industry-xrqsf/" target="_blank">High Voltage Insulation Resistance Tester Industry 4.0 Adoption Analysis</a></p>

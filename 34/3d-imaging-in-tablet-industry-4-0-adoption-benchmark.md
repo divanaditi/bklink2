@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-imaging-tablet-industry-40-adoption-benchmark-eiwoe/" target="_blank">3d Imaging In Tablet Industry 4.0 Adoption Benchmark</a></p>

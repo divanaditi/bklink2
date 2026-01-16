@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ultrasonic-phased-array-frege/" target="_blank">Latin America Ultrasonic Phased Array Probe Market Competitive Dynamics Outlook</a></p>

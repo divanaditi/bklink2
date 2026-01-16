@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manhole-covers-industry-40-adoption-trends-dsbzf/" target="_blank">Manhole Covers Industry 4.0 Adoption Trends</a></p>

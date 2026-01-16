@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beam-diagnostics-systems-industry-40-market-bactf/" target="_blank">Beam Diagnostics Systems Industry 4.0 Market Adoption</a></p>

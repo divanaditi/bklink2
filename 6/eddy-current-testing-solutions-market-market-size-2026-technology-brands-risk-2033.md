@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eddy-current-testing-solutions-market-size-2026-technology-chvef/" target="_blank">Eddy Current Testing Solutions Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

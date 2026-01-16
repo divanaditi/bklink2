@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-li-ion-battery-market-rd-innovation-adyyf/" target="_blank">Stationary Li-ion Battery Market R&D Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermography-machine-market-competitive-9fh1f/" target="_blank">Latin America Thermography Machine Market Competitive Positioning Review</a></p>

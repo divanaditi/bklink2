@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-hot-dip-galvanizing-sheet-market-automation-9vate/" target="_blank">Japan Hot Dip Galvanizing Sheet Market Automation Growth Drivers</a></p>

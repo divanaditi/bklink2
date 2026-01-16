@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-diabetic-foot-ulcer-therapeutic-market-jxpte/" target="_blank">Latin America Diabetic Foot Ulcer Therapeutic Market Industry Structure Analysis</a></p>

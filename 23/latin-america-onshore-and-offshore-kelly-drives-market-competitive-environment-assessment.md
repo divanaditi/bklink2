@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-onshore-offshore-kelly-drives-market-b7bsf/" target="_blank">Latin America Onshore and Offshore Kelly Drives Market Competitive Environment Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-industry-equipment-transportation-c61ae/" target="_blank">Latin America Solar Industry Equipment Transportation Market Strategic Market Structure</a></p>

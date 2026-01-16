@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-magnetoresistive-mr-sensor-market-w3ksf/" target="_blank">South Korea Magnetoresistive (MR) Sensor Market Strategic Industry Rivalry</a></p>

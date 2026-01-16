@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heart-health-functional-food-market-size-2026-supply-apkef/" target="_blank">Heart Health Functional Food Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

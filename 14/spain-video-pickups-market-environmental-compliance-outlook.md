@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-video-pickups-market-environmental-compliance-outlook-kig4f/" target="_blank">Spain Video Pickups Market Environmental Compliance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-robotics-heavy-industries-industry-40-market-jrlpe/" target="_blank">Industrial Robotics In Heavy Industries Industry 4.0 Market Adoption</a></p>

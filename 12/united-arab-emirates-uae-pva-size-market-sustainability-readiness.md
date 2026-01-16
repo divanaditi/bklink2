@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-pva-size-market-sustainability-hdz5f/" target="_blank">United Arab Emirates (UAE) Pva Size Market Sustainability Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-property-management-market-performance-1qejf/" target="_blank">Australia Property Management Market Performance Perspective</a></p>

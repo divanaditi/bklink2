@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/back-straight-device-industry-40-adoption-outlook-oey7f/" target="_blank">Back Straight Device Industry 4.0 Adoption Outlook</a></p>

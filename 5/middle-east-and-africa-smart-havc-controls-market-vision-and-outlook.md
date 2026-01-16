@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smart-havc-controls-market-vision-4g0wf/" target="_blank">Middle East and Africa Smart HAVC Controls Market Vision and Outlook</a></p>

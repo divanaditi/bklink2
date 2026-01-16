@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-money-laundering-monitoring-system-industry-gbb5f/" target="_blank">Anti-money Laundering Monitoring System Industry 4.0 Market Adoption</a></p>

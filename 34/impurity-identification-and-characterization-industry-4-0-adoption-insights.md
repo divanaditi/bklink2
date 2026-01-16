@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/impurity-identification-characterization-industry-6t3he/" target="_blank">Impurity Identification And Characterization Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-thermal-conductivity-9s7xf/" target="_blank">Singapore High Thermal Conductivity Copper Foil Market Forces Overview</a></p>

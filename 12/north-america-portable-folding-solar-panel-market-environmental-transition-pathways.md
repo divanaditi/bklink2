@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-portable-folding-solar-panel-ibfvf/" target="_blank">North America Portable Folding Solar Panel Market Environmental Transition Pathways</a></p>

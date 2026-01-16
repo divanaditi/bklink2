@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-metal-caps-closures-market-disruption-trendvistae-hhxbf/" target="_blank">Asia Pacific Metal Caps Closures Market Disruption</a></p>

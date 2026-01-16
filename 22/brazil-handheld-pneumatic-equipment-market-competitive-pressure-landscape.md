@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-handheld-pneumatic-equipment-market-competitive-g4emf/" target="_blank">Brazil Handheld Pneumatic Equipment Market Competitive Pressure Landscape</a></p>

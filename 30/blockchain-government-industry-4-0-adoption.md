@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-government-industry-40-adoption-online-odyssey-insights-znsvf/" target="_blank">Blockchain Government Industry 4.0 Adoption</a></p>

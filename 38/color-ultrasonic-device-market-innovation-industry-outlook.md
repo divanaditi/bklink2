@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/color-ultrasonic-device-market-innovation-industry-s0dmf/" target="_blank">Color Ultrasonic Device Market Innovation Industry Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-loan-origination-systems-market-environmental-clire/" target="_blank">Europe Commercial Loan Origination Systems Market Environmental Benchmarking</a></p>

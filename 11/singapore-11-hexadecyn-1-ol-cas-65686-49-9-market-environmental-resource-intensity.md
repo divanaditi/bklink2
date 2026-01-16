@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-11-hexadecyn-1-ol-cas-65686-49-9-market-environmental-jnn4f/" target="_blank">Singapore 11-hexadecyn-1-ol Cas 65686-49-9 Market Environmental Resource Intensity</a></p>

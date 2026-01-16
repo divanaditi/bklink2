@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-machinery-industry-40-adoption-lzryf/" target="_blank">Industrial Machinery Industry 4.0 Adoption Snapshot</a></p>

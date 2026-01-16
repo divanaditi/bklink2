@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glow-plugs-industry-40-adoption-trends-brandvibe-digital-x-gatmf/" target="_blank">Glow Plugs Industry 4.0 Adoption Trends</a></p>

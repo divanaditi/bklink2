@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/finger-vein-recognition-device-industry-40-adoption-outlook-euo2e/" target="_blank">Finger Vein Recognition Device Industry 4.0 Adoption Outlook</a></p>

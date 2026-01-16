@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/odb2-color-former-industry-40-adoption-outlook-ijltf/" target="_blank">Odb2 Color Former Industry 4.0 Adoption Outlook</a></p>

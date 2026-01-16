@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vacuum-coating-machines-market-industry-m3ode/" target="_blank">Brazil Vacuum Coating Machines Market Industry Competition Snapshot</a></p>

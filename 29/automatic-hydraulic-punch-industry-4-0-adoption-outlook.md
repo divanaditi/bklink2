@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-hydraulic-punch-industry-40-adoption-outlook-qs2nf/" target="_blank">Automatic Hydraulic Punch Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-remote-signing-service-market-carbon-footprint-pdsyf/" target="_blank">Canada Remote Signing Service Market Carbon Footprint Outlook</a></p>

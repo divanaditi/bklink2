@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-photovoltaic-solar-panel-recycling-tnk6f/" target="_blank">Brazil Photovoltaic Solar Panel Recycling Market Competition</a></p>

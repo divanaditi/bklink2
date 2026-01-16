@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryogenic-personal-protective-equipmentppe-krl3f/" target="_blank">Cryogenic Personal Protective Equipment(ppe) Market Innovation Adoption Barriers</a></p>

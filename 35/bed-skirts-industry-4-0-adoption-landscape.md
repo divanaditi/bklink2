@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bed-skirts-industry-40-adoption-landscape-data-insightx-360-avibe/" target="_blank">Bed Skirts Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-layer-ceramic-capacitorsmlcc-industry-40-adoption-ixmtc/" target="_blank">Multi-layer Ceramic Capacitors(mlcc) Industry 4.0 Adoption Outlook</a></p>

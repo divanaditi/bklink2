@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-trimming-market-innovation-cost-dynamics-lead-qualification-eugkf/" target="_blank">https://www.linkedin.com/pulse/laser-trimming-market-innovation-cost-dynamics-lead-qualification-eugkf/</a></p>

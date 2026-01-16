@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-rough-terrain-lift-trucks-market-revenue-future-9so3f/" target="_blank">Europe Rough Terrain Lift Trucks Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

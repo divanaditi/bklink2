@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ferrite-multilayer-power-inductor-market-ipqme/" target="_blank">Germany Ferrite Multilayer Power Inductor Market Sustainability Cost Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-heat-detector-cable-industry-40-market-adoption-uipgf/" target="_blank">Linear Heat Detector Cable Industry 4.0 Market Adoption</a></p>

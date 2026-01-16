@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-military-multi-function-display-v7f6f/" target="_blank">North America Military Multi-function Display Market Green Operations Landscape</a></p>

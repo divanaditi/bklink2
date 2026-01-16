@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/athletic-gloves-market-innovation-assessment-ukdaf/" target="_blank">Athletic Gloves Market Innovation Assessment</a></p>

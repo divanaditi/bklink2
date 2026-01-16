@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-execution-software-food-beverage-industry-vkhwf/" target="_blank">Retail Execution Software In Food & Beverage Industry 4.0 Adoption Outlook</a></p>

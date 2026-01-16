@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-electric-commercial-vehicle-p0zmf/" target="_blank">Middle East and Africa Electric Commercial Vehicle (ecv) Professional Market Sustainability Transformation Outlook</a></p>

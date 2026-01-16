@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-application-specific-integrated-gncoc/" target="_blank">Malaysia Application-specific Integrated Circuit Design Services Operational Bottlenecks</a></p>

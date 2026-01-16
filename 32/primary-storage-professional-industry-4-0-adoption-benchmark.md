@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/primary-storage-professional-industry-40-adoption-ohw4f/" target="_blank">Primary Storage Professional Industry 4.0 Adoption Benchmark</a></p>

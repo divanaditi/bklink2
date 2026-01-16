@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-laser-soldering-machine-industry-0y2of/" target="_blank">Automatic Laser Soldering Machine Industry 4.0 Adoption Analysis</a></p>

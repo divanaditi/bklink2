@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-particle-accelerators-professional-market-innovation-nvcae/" target="_blank">Linear Particle Accelerators Professional Market Innovation Trends Analysis</a></p>

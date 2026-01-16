@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-surgery-instrument-sterilization-box-goswf/" target="_blank">Plastic Surgery Instrument Sterilization Box Industry 4.0 Adoption Analysis</a></p>

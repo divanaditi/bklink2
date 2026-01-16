@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-taping-machine-industry-40-adoption-analysis-optientx-holdings-jwsof/" target="_blank">Led Taping Machine Industry 4.0 Adoption Analysis</a></p>

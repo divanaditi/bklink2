@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bushings-industry-40-adoption-outlook-quantmind-insights-dobyf/" target="_blank">Bushings Industry 4.0 Adoption Outlook</a></p>

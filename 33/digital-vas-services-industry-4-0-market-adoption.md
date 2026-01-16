@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-vas-services-industry-40-market-adoption-vgjhf/" target="_blank">Digital Vas Services Industry 4.0 Market Adoption</a></p>

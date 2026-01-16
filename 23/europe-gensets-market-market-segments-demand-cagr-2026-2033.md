@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gensets-market-segments-demand-cagr-2026-2033-p77yf/" target="_blank">Europe Gensets Market Market Segments, Demand & CAGR 2026-2033</a></p>

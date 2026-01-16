@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpha-24-dichlorophenyl-1h-imidazole-1-ethanol-cas-x3t7f/" target="_blank">Alpha-(2,4-dichlorophenyl)-1h-imidazole-1-ethanol Cas 24155-42-8 Industry 4.0 Adoption</a></p>

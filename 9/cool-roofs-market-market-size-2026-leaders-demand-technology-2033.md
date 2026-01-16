@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cool-roofs-market-size-2026-leaders-demand-technology-v61be/" target="_blank">Cool Roofs Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

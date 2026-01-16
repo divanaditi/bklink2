@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-smart-static-elimination-wsj8f/" target="_blank">Saudi Arabia Smart Static Elimination Stick Market Startup Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminium-scandium-consumption-market-size-2026-tech-30vwf/" target="_blank">Aluminium-Scandium Consumption Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

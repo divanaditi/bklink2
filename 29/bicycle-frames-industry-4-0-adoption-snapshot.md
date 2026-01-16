@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bicycle-frames-industry-40-adoption-snapshot-horizonmetrics-pro-xjfzf/" target="_blank">Bicycle Frames Industry 4.0 Adoption Snapshot</a></p>

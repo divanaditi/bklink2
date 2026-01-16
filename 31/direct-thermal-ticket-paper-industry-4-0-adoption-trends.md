@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-thermal-ticket-paper-industry-40-adoption-5cegf/" target="_blank">Direct Thermal Ticket Paper Industry 4.0 Adoption Trends</a></p>

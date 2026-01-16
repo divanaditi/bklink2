@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-touch-sensor-market-competitive-landscape-2urlf/" target="_blank">Brazil Touch Sensor Market Competitive Landscape Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wireless-communication-technologies-market-competitive-bon3f/" target="_blank">Malaysia Wireless Communication Technologies Market Competitive Environment Snapshot</a></p>

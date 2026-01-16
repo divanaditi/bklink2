@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-non-lethal-weapons-market-size-nfjaf/" target="_blank">North America Non-Lethal Weapons Market Market Size 2026 | Regions, Supply & Leaders 2033</a></p>

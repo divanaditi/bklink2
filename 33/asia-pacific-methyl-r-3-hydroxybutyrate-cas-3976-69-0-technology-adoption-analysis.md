@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-methyl-r-3-hydroxybutyrate-cas-3976-69-0-67uqf/" target="_blank">Asia Pacific Methyl (r)-(-)-3-hydroxybutyrate Cas 3976-69-0 Technology Adoption Analysis</a></p>

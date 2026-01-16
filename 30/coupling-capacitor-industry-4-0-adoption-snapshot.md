@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coupling-capacitor-industry-40-adoption-snapshot-n0hcf/" target="_blank">Coupling Capacitor Industry 4.0 Adoption Snapshot</a></p>

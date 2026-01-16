@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/accent-lights-industry-40-adoption-landscape-dk4nf/" target="_blank">Accent Lights Industry 4.0 Adoption Landscape</a></p>

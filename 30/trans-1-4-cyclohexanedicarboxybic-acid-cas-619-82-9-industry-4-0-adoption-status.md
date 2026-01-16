@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-14-cyclohexanedicarboxybic-acid-cas-619-82-9-hsdaf/" target="_blank">Trans-1,4-cyclohexanedicarboxybic Acid Cas 619-82-9 Industry 4.0 Adoption Status</a></p>

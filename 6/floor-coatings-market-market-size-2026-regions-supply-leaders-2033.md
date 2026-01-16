@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floor-coatings-market-size-2026-regions-supply-leaders-d35if/" target="_blank">Floor Coatings Market Market Size 2026 | Regions, Supply & Leaders 2033</a></p>

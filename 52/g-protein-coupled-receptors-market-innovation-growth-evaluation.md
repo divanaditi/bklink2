@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/g-protein-coupled-receptors-market-innovation-growth-gpcoe/" target="_blank">G Protein-coupled Receptors Market Innovation Growth Evaluation</a></p>

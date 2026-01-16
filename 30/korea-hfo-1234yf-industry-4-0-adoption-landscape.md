@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-hfo-1234yf-industry-40-adoption-landscape-fmqrf/" target="_blank">Korea Hfo-1234yf Industry 4.0 Adoption Landscape</a></p>

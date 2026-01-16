@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-workspace-service-waas-market-industry-icz1e/" target="_blank">Latin America Workspace as a Service (WaaS) Market Industry Structure Analysis</a></p>

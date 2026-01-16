@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-crystal-oscilators-industry-40-nzcqf/" target="_blank">Automotive Crystal And Oscilators Industry 4.0 Adoption Outlook</a></p>

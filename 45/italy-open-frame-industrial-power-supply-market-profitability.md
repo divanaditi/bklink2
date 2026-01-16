@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-open-frame-industrial-power-supply-nwiif/" target="_blank">Italy Open Frame Industrial Power Supply Market Profitability</a></p>

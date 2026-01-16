@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/varnishing-sandpaper-industry-40-adoption-benchmark-v36cf/" target="_blank">Varnishing Sandpaper Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-cleanroom-consumables-market-f6mcf/" target="_blank">Latin America Healthcare Cleanroom Consumables Market Executive Market Perspective</a></p>

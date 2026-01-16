@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phono-preamps-industry-40-adoption-insights-lexerx-partners-spt8e/" target="_blank">Phono Preamps Industry 4.0 Adoption Insights</a></p>

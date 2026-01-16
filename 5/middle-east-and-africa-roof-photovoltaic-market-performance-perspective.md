@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-roof-photovoltaic-market-performance-vhwpf/" target="_blank">Middle East and Africa Roof Photovoltaic Market Performance Perspective</a></p>

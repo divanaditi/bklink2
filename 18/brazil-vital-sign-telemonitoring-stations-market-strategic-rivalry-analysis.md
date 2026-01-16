@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vital-sign-telemonitoring-stations-market-strategic-uisoe/" target="_blank">Brazil Vital Sign Telemonitoring Stations Market Strategic Rivalry Analysis</a></p>

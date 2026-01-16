@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/casing-centralizer-professional-industry-40-market-f1fsf/" target="_blank">Casing Centralizer Professional Industry 4.0 Market Adoption</a></p>

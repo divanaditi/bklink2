@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-visible-spectrum-image-bq9cf/" target="_blank">Latin America Non visible Spectrum Image Sensor Market Risk and Opportunity Summary</a></p>

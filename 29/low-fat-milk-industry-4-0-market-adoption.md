@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-fat-milk-industry-40-market-adoption-nexusy-analytics-skoef/" target="_blank">Low Fat Milk Industry 4.0 Market Adoption</a></p>

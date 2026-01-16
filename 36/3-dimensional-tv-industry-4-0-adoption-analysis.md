@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-dimensional-tv-industry-40-adoption-analysis-a2dff/" target="_blank">3 Dimensional Tv Industry 4.0 Adoption Analysis</a></p>

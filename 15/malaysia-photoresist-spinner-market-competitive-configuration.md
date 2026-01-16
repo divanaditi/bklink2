@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-photoresist-spinner-market-competitive-v4rwf/" target="_blank">Malaysia Photoresist Spinner Market Competitive Configuration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-collagen-hydrolysate-operational-bottlenecks-8brye/" target="_blank">Italy Collagen Hydrolysate Operational Bottlenecks</a></p>

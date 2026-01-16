@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-big-data-professional-services-market-kl7jf/" target="_blank">Brazil Big Data Professional Services Market Forces Overview</a></p>

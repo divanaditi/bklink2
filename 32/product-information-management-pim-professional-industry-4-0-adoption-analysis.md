@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/product-information-management-pim-professional-industry-maemf/" target="_blank">Product Information Management (pim) Professional Industry 4.0 Adoption Analysis</a></p>

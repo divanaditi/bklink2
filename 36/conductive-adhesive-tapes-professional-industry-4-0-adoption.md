@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conductive-adhesive-tapes-professional-industry-8hujf/" target="_blank">Conductive Adhesive Tapes Professional Industry 4.0 Adoption</a></p>

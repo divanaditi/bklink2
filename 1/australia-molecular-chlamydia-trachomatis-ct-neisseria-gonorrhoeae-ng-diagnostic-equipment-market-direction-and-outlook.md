@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-molecular-chlamydia-trachomatis-ctneisseria-0xk7f/" target="_blank">Australia Molecular Chlamydia Trachomatis (CT)/Neisseria Gonorrhoeae (NG) Diagnostic Equipment Market Direction and Outlook</a></p>

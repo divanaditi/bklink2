@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-loop-hall-current-sensor-industry-40-adoption-lgf7e/" target="_blank">Closed Loop Hall Current Sensor Industry 4.0 Adoption Benchmark</a></p>

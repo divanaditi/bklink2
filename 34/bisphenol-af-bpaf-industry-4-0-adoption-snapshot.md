@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bisphenol-af-bpaf-industry-40-adoption-snapshot-lexert-partners-9yy0e/" target="_blank">Bisphenol Af Bpaf Industry 4.0 Adoption Snapshot</a></p>

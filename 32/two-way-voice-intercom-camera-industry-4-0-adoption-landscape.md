@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-way-voice-intercom-camera-industry-40-adoption-a1alf/" target="_blank">Two-way Voice Intercom Camera Industry 4.0 Adoption Landscape</a></p>

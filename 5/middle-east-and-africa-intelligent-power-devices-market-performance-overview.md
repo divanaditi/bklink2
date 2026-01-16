@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-intelligent-power-jbref/" target="_blank">Middle East and Africa Intelligent Power Devices Market Performance Overview</a></p>

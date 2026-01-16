@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halogenerator-industry-40-adoption-status-lexexd-holdings-ypvqe/" target="_blank">Halogenerator Industry 4.0 Adoption Status</a></p>

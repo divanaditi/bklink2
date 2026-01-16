@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hard-ice-cream-production-line-market-green-xzq6e/" target="_blank">France Hard Ice Cream Production Line Market Green Operations Landscape</a></p>

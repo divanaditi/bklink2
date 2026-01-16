@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-small-business-loyalty-program-software-fwnyf/" target="_blank">Brazil Small Business Loyalty Program Software Market Outlook and Key Insights</a></p>

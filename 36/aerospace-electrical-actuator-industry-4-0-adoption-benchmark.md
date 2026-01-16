@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-electrical-actuator-industry-40-adoption-dxhwf/" target="_blank">Aerospace Electrical Actuator Industry 4.0 Adoption Benchmark</a></p>

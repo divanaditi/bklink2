@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-gastroenterology-emr-software-market-ai-decision-tlkve/" target="_blank">Singapore Gastroenterology EMR Software Market AI Decision Intelligence</a></p>

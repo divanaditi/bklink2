@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-clamp-industry-40-adoption-landscape-transfer-ideas-qvcze/" target="_blank">Battery Clamp Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automatic-bean-cup-coffee-machine-market-ai-enevf/" target="_blank">Japan Automatic Bean to Cup Coffee Machine Market AI Capital Deployment</a></p>

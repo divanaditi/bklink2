@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-retorts-industry-40-adoption-status-quantyno-group-aeowf/" target="_blank">Steam Retorts Industry 4.0 Adoption Status</a></p>

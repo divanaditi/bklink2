@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wet-type-concrete-mixer-truck-market-qjmgf/" target="_blank">Wet Type Concrete Mixer Truck Market Innovation Trends Analysis</a></p>

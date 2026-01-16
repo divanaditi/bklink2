@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shrink-packaging-market-structure-assessment-4wfif/" target="_blank">Latin America Shrink Packaging Market Structure Assessment</a></p>

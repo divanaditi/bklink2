@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-flex-pack-coatings-market-industry-competition-5nrof/" target="_blank">Singapore Flex Pack Coatings Market Industry Competition Trends</a></p>

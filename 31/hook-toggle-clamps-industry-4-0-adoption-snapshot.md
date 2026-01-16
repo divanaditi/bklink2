@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hook-toggle-clamps-industry-40-adoption-snapshot-0nwle/" target="_blank">Hook Toggle Clamps Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-fault-monitoring-tools-industry-40-adoption-7vgzf/" target="_blank">Network Fault Monitoring Tools Industry 4.0 Adoption</a></p>

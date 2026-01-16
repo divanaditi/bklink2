@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sterile-gauze-sponges-platform-innovation-4f15f/" target="_blank">Latin America Sterile Gauze Sponges Platform Innovation Trends</a></p>

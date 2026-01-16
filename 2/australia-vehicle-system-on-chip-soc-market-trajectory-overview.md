@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vehicle-system-on-chip-soc-market-trajectory-overview-2haxf/" target="_blank">Australia Vehicle System-on-Chip (SoC) Market Trajectory Overview</a></p>

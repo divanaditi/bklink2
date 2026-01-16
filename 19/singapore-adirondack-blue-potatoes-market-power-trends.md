@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-adirondack-blue-potatoes-market-power-trends-75djf/" target="_blank">Singapore Adirondack Blue Potatoes Market Power Trends</a></p>

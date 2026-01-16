@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cell-transfection-technology-7yjif/" target="_blank">Latin America Cell Transfection Technology Globalization Impact Analysis</a></p>

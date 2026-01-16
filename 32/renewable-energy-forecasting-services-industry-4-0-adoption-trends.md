@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/renewable-energy-forecasting-services-industry-40-adoption-pgw4f/" target="_blank">Renewable Energy Forecasting Services Industry 4.0 Adoption Trends</a></p>

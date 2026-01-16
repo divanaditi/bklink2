@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-pressure-transducers-industry-40-qd8mf/" target="_blank">Disposable Pressure Transducers Industry 4.0 Adoption Benchmark</a></p>

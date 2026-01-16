@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-telescoping-boom-lifts-market-industry-structure-ga8kf/" target="_blank">Latin America Telescoping Boom Lifts Market Industry Structure Trends</a></p>

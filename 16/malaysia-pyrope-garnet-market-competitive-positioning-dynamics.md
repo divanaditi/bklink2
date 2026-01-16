@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-pyrope-garnet-market-competitive-positioning-kpytf/" target="_blank">Malaysia Pyrope Garnet Market Competitive Positioning Dynamics</a></p>

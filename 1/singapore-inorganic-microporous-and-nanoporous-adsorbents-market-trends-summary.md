@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-inorganic-microporous-nanoporous-adsorbents-cdgrf/" target="_blank">Singapore Inorganic Microporous and Nanoporous Adsorbents Market Trends Summary</a></p>

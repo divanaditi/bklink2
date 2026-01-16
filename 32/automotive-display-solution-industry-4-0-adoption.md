@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-display-solution-industry-40-adoption-fwtxf/" target="_blank">Automotive Display Solution Industry 4.0 Adoption</a></p>

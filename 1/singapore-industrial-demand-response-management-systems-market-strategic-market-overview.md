@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-demand-response-management-mz0yf/" target="_blank">Singapore Industrial Demand Response Management Systems Market Strategic Market Overview</a></p>

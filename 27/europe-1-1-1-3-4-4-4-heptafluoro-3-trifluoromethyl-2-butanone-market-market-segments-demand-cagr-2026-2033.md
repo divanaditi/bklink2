@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-1113444-heptafluoro-3-trifluoromethyl-2-butanone-1s2ee/" target="_blank">Europe 1,1,1,3,4,4,4-Heptafluoro-3-(trifluoromethyl)-2-butanone Market Market Segments, Demand & CAGR 2026-2033</a></p>

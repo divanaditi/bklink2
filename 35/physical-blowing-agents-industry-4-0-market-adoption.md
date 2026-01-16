@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/physical-blowing-agents-industry-40-market-5dm6e/" target="_blank">Physical Blowing Agents Industry 4.0 Market Adoption</a></p>

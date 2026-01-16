@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/co2-sampling-cannula-industry-40-adoption-insights-lexexm-solutions-r4nue/" target="_blank">Co2 Sampling Cannula Industry 4.0 Adoption Insights</a></p>

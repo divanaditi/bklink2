@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-since-hard-type-phenolic-resin-market-sustainability-ewggf/" target="_blank">Spain Since The Hard Type Phenolic Resin Market Sustainability Readiness</a></p>

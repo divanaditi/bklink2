@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-alloy-market-innovation-outlook-7ah2f/" target="_blank">High Temperature Alloy Market Innovation Outlook</a></p>

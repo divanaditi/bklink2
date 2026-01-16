@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-healthcare-services-market-segments-revenue-cagr-ipmqe/" target="_blank">Europe Healthcare Services Market Market Segments, Revenue & CAGR 2026-2033</a></p>

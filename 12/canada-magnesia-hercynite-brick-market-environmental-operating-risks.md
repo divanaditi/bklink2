@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-magnesia-hercynite-brick-market-environmental-wvtaf/" target="_blank">Canada Magnesia Hercynite Brick Market Environmental Operating Risks</a></p>

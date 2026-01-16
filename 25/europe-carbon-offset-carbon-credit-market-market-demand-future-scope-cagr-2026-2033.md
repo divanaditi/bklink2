@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carbon-offsetcarbon-credit-market-demand-future-gfopf/" target="_blank">Europe Carbon Offset/Carbon Credit Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

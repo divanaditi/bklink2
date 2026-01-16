@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-light-well-intervention-service-cloud-infrastructure-p5awc/" target="_blank">Malaysia Light Well Intervention Service Cloud Infrastructure Adoption</a></p>

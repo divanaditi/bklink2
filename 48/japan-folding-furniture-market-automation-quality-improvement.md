@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-folding-furniture-market-automation-quality-icake/" target="_blank">Japan Folding Furniture Market Automation Quality Improvement</a></p>

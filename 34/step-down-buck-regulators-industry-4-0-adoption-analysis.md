@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/step-down-buck-regulators-industry-40-adoption-analysis-gdbge/" target="_blank">Step-down (buck) Regulators Industry 4.0 Adoption Analysis</a></p>

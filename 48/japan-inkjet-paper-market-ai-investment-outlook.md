@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-inkjet-paper-market-ai-investment-outlook-lexexg-viroent-labs-lolae/" target="_blank">Japan Inkjet Paper Market AI Investment Outlook</a></p>

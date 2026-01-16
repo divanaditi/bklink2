@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tufted-carpet-market-strategic-3gvjf/" target="_blank">Brazil Tufted Carpet Market Strategic Market Structure</a></p>

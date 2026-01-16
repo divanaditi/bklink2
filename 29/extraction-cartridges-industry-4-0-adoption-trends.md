@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extraction-cartridges-industry-40-adoption-d7haf/" target="_blank">Extraction Cartridges Industry 4.0 Adoption Trends</a></p>

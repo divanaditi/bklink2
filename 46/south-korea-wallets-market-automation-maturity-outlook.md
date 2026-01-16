@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wallets-market-automation-sql3e/" target="_blank">South Korea Wallets Market Automation Maturity Outlook</a></p>

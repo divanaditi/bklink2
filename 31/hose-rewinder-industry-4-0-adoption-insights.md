@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hose-rewinder-industry-40-adoption-rx7ye/" target="_blank">Hose Rewinder Industry 4.0 Adoption Insights</a></p>

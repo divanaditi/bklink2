@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-online-ordering-systems-market-zsqee/" target="_blank">Australia Online Ordering Systems Market Industry Rivalry Analysis</a></p>

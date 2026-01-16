@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-embedded-finance-professional-market-orp7f/" target="_blank">Brazil Embedded Finance Professional Market Environmental Risk Mitigation</a></p>

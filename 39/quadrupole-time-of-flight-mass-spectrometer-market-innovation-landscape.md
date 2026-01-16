@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quadrupole-time-of-flight-mass-spectrometer-market-innovation-pseqe/" target="_blank">Quadrupole Time-of-flight Mass Spectrometer Market Innovation Landscape</a></p>

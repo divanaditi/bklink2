@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pos-terminals-hospitality-market-overview-y5t6f/" target="_blank">Brazil POS Terminals in Hospitality Market Overview and Implications</a></p>

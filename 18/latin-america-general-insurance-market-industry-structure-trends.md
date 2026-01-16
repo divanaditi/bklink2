@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-general-insurance-market-industry-structure-wyqle/" target="_blank">Latin America General insurance Market Industry Structure Trends</a></p>

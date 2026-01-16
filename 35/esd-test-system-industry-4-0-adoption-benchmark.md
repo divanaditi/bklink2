@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/esd-test-system-industry-40-adoption-benchmark-crjte/" target="_blank">Esd Test System Industry 4.0 Adoption Benchmark</a></p>

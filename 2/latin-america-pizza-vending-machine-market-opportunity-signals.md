@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pizza-vending-machine-market-opportunity-2cdff/" target="_blank">Latin America Pizza Vending Machine Market Opportunity Signals</a></p>

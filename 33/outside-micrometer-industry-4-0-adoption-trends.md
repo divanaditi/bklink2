@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outside-micrometer-industry-40-adoption-trends-percepta-labs-a3spf/" target="_blank">Outside Micrometer Industry 4.0 Adoption Trends</a></p>

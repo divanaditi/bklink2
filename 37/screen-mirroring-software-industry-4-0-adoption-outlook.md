@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screen-mirroring-software-industry-40-adoption-outlook-zmtxf/" target="_blank">Screen Mirroring Software Industry 4.0 Adoption Outlook</a></p>

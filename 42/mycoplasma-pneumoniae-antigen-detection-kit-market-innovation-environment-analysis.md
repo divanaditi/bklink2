@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mycoplasma-pneumoniae-antigen-detection-tcs2f/" target="_blank">Mycoplasma Pneumoniae Antigen Detection Kit Market Innovation Environment Analysis</a></p>

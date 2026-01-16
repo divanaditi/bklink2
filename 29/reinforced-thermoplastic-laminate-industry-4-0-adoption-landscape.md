@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reinforced-thermoplastic-laminate-industry-40-adoption-landscape-kf5zf/" target="_blank">Reinforced Thermoplastic Laminate Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-regulators-industry-40-adoption-analysis-qaz9f/" target="_blank">Electronic Regulators Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-potassium-tetrachloroplatinate-opportunity-abuic/" target="_blank">Singapore Potassium Tetrachloroplatinate Opportunity Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-5-dimethylaminomethylfurfuryl-alcohol-bvc6f/" target="_blank">Asia Pacific 5-(dimethylaminomethyl)furfuryl Alcohol Hydrochloride Cas 81074-81-9 Industry Market Dynamics</a></p>

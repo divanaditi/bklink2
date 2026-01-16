@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-door-system-market-innovation-trajectory-qtf9f/" target="_blank">Hospital Door System Market Innovation Trajectory Outlook</a></p>

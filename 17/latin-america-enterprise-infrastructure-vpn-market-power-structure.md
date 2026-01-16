@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-enterprise-infrastructure-vpn-market-power-5iwre/" target="_blank">Latin America Enterprise Infrastructure VPN Market Power Structure</a></p>

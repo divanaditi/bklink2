@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/encoder-modulator-industry-40-adoption-5wzff/" target="_blank">Encoder Modulator Industry 4.0 Adoption Status</a></p>

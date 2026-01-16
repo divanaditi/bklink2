@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-emea-automotive-solar-control-glass-market-environmental-bfw8e/" target="_blank">Germany Emea Automotive Solar Control Glass Market Environmental Resource Intensity</a></p>

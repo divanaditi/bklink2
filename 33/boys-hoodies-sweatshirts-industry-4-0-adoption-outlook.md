@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boys-hoodies-sweatshirts-industry-40-adoption-2k8pf/" target="_blank">Boys Hoodies & Sweatshirts Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-shingles-treatments-market-automation-efficiency-zy4se/" target="_blank">South Korea Shingles Treatments Market Automation Efficiency Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-lunch-box-industry-40-adoption-benchmark-xq4vf/" target="_blank">Silicone Lunch Box Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/galvanized-steel-wire-industry-40-adoption-uwrie/" target="_blank">Galvanized Steel Wire Industry 4.0 Adoption Outlook</a></p>

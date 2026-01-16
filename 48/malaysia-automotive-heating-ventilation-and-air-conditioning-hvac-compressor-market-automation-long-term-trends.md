@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-heating-ventilation-air-conditioning-pfx4e/" target="_blank">Malaysia Automotive Heating, Ventilation, and Air Conditioning (HVAC) Compressor Market Automation Long-Term Trends</a></p>

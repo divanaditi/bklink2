@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garments-textile-testing-industry-40-fyuje/" target="_blank">Garments And Textile Testing Industry 4.0 Adoption Snapshot</a></p>

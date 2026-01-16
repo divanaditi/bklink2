@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handbag-cleaning-repair-service-industry-40-adoption-9zwqf/" target="_blank">Handbag Cleaning And Repair Service Industry 4.0 Adoption Outlook</a></p>

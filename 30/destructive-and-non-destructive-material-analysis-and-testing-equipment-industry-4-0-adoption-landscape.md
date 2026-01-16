@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/destructive-non-material-analysis-testing-equipment-umlif/" target="_blank">Destructive And Non Destructive Material Analysis And Testing Equipment Industry 4.0 Adoption Landscape</a></p>

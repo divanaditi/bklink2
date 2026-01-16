@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cng-cylinders-vehicles-industry-40-adoption-trends-lexexo-analytics-oln8e/" target="_blank">Cng Cylinders For Vehicles Industry 4.0 Adoption Trends</a></p>

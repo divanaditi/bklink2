@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-parallel-weld-heads-market-ai-competitive-vvy7f/" target="_blank">South Korea Parallel Weld Heads Market AI Competitive Landscape</a></p>

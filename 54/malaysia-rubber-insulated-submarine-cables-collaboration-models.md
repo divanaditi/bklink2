@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-rubber-insulated-submarine-cables-collaboration-2hg7c/" target="_blank">Malaysia Rubber Insulated Submarine Cables Collaboration Models</a></p>

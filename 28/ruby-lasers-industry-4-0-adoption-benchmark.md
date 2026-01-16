@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ruby-lasers-industry-40-adoption-benchmark-pulseaxismarketcrux-our8f/" target="_blank">Ruby Lasers Industry 4.0 Adoption Benchmark</a></p>

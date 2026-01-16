@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cochlear-implant-battery-industry-40-adoption-z6gxf/" target="_blank">Cochlear Implant Battery Industry 4.0 Adoption Analysis</a></p>

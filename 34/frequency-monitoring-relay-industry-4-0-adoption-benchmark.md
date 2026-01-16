@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frequency-monitoring-relay-industry-40-adoption-bnbbe/" target="_blank">Frequency Monitoring Relay Industry 4.0 Adoption Benchmark</a></p>

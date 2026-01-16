@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-qr-code-generator-market-segments-revenue-cagr-2026-2033-qd4ge/" target="_blank">Europe QR Code Generator Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fistulous-needle-market-innovation-readiness-assessment-zidkf/" target="_blank">Fistulous Needle Market Innovation Readiness Assessment</a></p>

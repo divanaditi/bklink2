@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halal-liquid-foundation-professional-market-innovation-9pp7f/" target="_blank">Halal Liquid Foundation Professional Market Innovation Integration Outlook</a></p>

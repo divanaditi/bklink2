@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-patterning-material-market-green-growth-viglf/" target="_blank">Malaysia Patterning Material Market Green Growth Trajectory</a></p>

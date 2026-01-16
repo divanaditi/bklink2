@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-wrist-worn-pulse-oximetry-market-power-trends-pdcte/" target="_blank">Australia Wrist worn Pulse Oximetry Market Power Trends</a></p>

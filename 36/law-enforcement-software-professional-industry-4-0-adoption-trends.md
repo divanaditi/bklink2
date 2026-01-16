@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/law-enforcement-software-professional-industry-40-pbv2f/" target="_blank">Law Enforcement Software Professional Industry 4.0 Adoption Trends</a></p>

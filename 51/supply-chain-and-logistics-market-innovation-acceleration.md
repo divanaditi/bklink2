@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supply-chain-logistics-market-innovation-t61vf/" target="_blank">Supply Chain And Logistics Market Innovation Acceleration</a></p>

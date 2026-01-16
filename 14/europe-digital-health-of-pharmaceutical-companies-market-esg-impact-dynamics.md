@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-health-pharmaceutical-companies-mtfse/" target="_blank">Europe Digital Health Of Pharmaceutical Companies Market ESG Impact Dynamics</a></p>

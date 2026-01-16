@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-hospital-supplies-industry-40-adoption-xobkf/" target="_blank">Disposable Hospital Supplies Industry 4.0 Adoption Trends</a></p>

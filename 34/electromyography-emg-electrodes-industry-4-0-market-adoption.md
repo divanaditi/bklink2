@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromyography-emg-electrodes-industry-40-market-adoption-au9hf/" target="_blank">Electromyography (emg) Electrodes Industry 4.0 Market Adoption</a></p>

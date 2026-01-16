@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-high-pressure-vessel-thought-leadership-uh5re/" target="_blank">Italy High Pressure Vessel Thought Leadership Perspective</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/botulinum-toxin-injections-industry-40-adoption-insights-hw3tc/" target="_blank">Botulinum Toxin Injections Industry 4.0 Adoption Insights</a></p>

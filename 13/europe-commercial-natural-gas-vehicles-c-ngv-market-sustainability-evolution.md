@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-natural-gas-vehicles-c-ngv-market-2u30e/" target="_blank">Europe Commercial Natural Gas Vehicles (c-ngv) Market Sustainability Evolution</a></p>

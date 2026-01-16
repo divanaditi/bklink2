@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-beauty-product-industry-40-adoption-mzirf/" target="_blank">Facial Beauty Product Industry 4.0 Adoption Status</a></p>

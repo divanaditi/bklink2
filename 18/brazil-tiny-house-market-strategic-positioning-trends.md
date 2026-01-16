@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tiny-house-market-strategic-positioning-lvsse/" target="_blank">Brazil Tiny House Market Strategic Positioning Trends</a></p>

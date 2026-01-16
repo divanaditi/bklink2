@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chain-catering-industry-40-market-adoption-axusj-quantiq-analytics-1f8tf/" target="_blank">Chain Catering Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cloudmobile-backend-service-baas-market-industry-rl6ve/" target="_blank">Singapore Cloud/Mobile Backend as a Service (BaaS) Market Industry Rivalry Dynamics</a></p>

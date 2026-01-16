@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/side-card-edge-connector-market-innovation-fundamentals-zwqze/" target="_blank">Side Card Edge Connector Market Innovation Fundamentals</a></p>

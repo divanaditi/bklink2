@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-instrument-calibration-software-market-xogpf/" target="_blank">Brazil Instrument Calibration Software Market Structure and Outlook</a></p>

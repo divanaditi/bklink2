@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-carnitine-powder-market-innovation-environment-lexert-labs-xsnge/" target="_blank">L-carnitine Powder Market Innovation Environment</a></p>

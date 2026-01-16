@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-methylpyrrolidone-life-scien-market-innovation-ipg9e/" target="_blank">N-methylpyrrolidone Life Scien Market Innovation Technology Adoption</a></p>

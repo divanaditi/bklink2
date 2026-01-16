@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-grade-2-perfluorohexylethanol-industry-40-adoption-fkole/" target="_blank">Industrial Grade 2-(perfluorohexyl)ethanol Industry 4.0 Adoption Landscape</a></p>

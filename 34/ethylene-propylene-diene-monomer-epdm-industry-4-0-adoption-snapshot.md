@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethylene-propylene-diene-monomer-epdm-industry-40-adoption-fhade/" target="_blank">Ethylene-propylene-diene Monomer (epdm) Industry 4.0 Adoption Snapshot</a></p>

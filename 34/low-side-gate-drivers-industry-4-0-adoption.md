@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-side-gate-drivers-industry-40-adoption-ffnvf/" target="_blank">Low Side Gate Drivers Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diphenolic-acid-industry-40-market-adoption-quantusl-stratiq-labs-cjljf/" target="_blank">Diphenolic Acid Industry 4.0 Market Adoption</a></p>

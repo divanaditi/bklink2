@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-distributed-control-systems-market-q5uoe/" target="_blank">Singapore Distributed Control Systems Market Strategic Rivalry Outlook</a></p>

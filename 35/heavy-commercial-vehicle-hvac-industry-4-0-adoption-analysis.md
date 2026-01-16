@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-commercial-vehicle-hvac-industry-4xr6e/" target="_blank">Heavy Commercial Vehicle Hvac Industry 4.0 Adoption Analysis</a></p>

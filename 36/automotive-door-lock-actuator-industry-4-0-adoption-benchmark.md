@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-door-lock-actuator-industry-40-adoption-g507f/" target="_blank">Automotive Door Lock Actuator Industry 4.0 Adoption Benchmark</a></p>

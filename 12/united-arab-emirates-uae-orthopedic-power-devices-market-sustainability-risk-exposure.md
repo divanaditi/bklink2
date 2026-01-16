@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-orthopedic-power-devices-gerwf/" target="_blank">United Arab Emirates (UAE) Orthopedic Power Devices Market Sustainability Risk Exposure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-microvillus-inclusion-disease-mvid-market-zixfe/" target="_blank">Europe Microvillus Inclusion Disease (MVID) Market Market Segments, Demand & CAGR 2026-2033</a></p>

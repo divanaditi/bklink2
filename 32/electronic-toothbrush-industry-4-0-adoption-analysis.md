@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-toothbrush-industry-40-adoption-9uz1f/" target="_blank">Electronic Toothbrush Industry 4.0 Adoption Analysis</a></p>

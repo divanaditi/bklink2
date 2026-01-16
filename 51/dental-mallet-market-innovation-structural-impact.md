@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-mallet-market-innovation-structural-impact-quantyns-dynamics-kip4f/" target="_blank">Dental Mallet Market Innovation Structural Impact</a></p>

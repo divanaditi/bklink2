@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whetstone-market-innovation-opportunity-landscape-mgd1f/" target="_blank">Whetstone Market Innovation Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-coding-bootcamps-market-opportunity-snapshot-6hk7f/" target="_blank">Japan Coding Bootcamps Market Opportunity Snapshot</a></p>

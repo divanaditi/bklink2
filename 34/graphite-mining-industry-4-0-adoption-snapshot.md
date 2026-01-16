@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphite-mining-industry-40-adoption-snapshot-viral-vortexes-xy3rf/" target="_blank">Graphite Mining Industry 4.0 Adoption Snapshot</a></p>

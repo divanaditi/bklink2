@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-nickel-vanadium-alloys-platform-integration-m9xdc/" target="_blank">Singapore Nickel-vanadium Alloys Platform Integration Trends</a></p>

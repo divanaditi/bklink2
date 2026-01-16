@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ink-resins-market-revenue-future-scope-cagr-4gt5e/" target="_blank">Europe Ink Resins Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

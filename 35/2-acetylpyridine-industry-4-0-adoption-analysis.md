@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-acetylpyridine-industry-40-adoption-analysis-techtrek-insights-jamae/" target="_blank">2 Acetylpyridine Industry 4.0 Adoption Analysis</a></p>

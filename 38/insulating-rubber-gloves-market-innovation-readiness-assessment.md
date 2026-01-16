@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulating-rubber-gloves-market-innovation-readiness-jdalf/" target="_blank">Insulating Rubber Gloves Market Innovation Readiness Assessment</a></p>

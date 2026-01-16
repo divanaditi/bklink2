@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-5-methylisoxazole-4-carboxylic-acid-cas-3919-76-4-fyfzf/" target="_blank">3- -5-methylisoxazole-4-carboxylic Acid Cas 3919-76-4 Industry 4.0 Adoption Outlook</a></p>

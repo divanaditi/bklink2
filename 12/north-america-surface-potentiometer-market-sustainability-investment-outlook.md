@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-surface-potentiometer-market-sustainability-xlk4f/" target="_blank">North America Surface Potentiometer Market Sustainability Investment Outlook</a></p>

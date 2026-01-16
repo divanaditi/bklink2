@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/processed-snacks-professional-industry-95qhf/" target="_blank">Processed Snacks Professional Industry 4.0 Adoption Outlook</a></p>

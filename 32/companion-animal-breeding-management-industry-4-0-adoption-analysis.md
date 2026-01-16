@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/companion-animal-breeding-management-industry-rmyxf/" target="_blank">Companion Animal Breeding Management Industry 4.0 Adoption Analysis</a></p>

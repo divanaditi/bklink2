@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-medical-based-sensor-market-eiyfe/" target="_blank">United Kingdom Medical Based Sensor Market Environmental Adaptation Strategies</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-electrical-household-appliances-last-mile-hsujf/" target="_blank">Large Electrical Household Appliances Last Mile Delivery Industry 4.0 Adoption Status</a></p>

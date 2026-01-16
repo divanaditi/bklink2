@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/occupational-medicines-industry-40-adoption-analysis-awk5e/" target="_blank">Occupational Medicines Industry 4.0 Adoption Analysis</a></p>

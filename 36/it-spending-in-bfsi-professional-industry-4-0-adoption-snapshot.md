@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spending-bfsi-professional-industry-40-taw5f/" target="_blank">It Spending In Bfsi Professional Industry 4.0 Adoption Snapshot</a></p>

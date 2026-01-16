@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-quality-management-software-professional-q0xuf/" target="_blank">Enterprise Quality Management Software Professional Industry 4.0 Adoption Trends</a></p>

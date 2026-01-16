@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ha-tannin-resin-industry-40-market-adoption-pegof/" target="_blank">Ha Tannin Resin Industry 4.0 Market Adoption</a></p>

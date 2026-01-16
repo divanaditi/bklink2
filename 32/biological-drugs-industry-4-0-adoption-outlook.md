@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biological-drugs-industry-40-adoption-outlook-geomarket-insights-ownzf/" target="_blank">Biological Drugs Industry 4.0 Adoption Outlook</a></p>

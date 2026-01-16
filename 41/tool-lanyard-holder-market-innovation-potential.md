@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tool-lanyard-holder-market-innovation-potential-y9ggf/" target="_blank">Tool Lanyard Holder Market Innovation Potential</a></p>

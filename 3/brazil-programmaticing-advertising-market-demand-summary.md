@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-programmaticingadvertising-market-demand-summary-lexiqb-labs-exfwf/" target="_blank">Brazil Programmaticing/Advertising Market Demand Summary</a></p>

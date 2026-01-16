@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-spending-aviation-market-segments-xjiwe/" target="_blank">Europe IT Spending in Aviation Market Market Segments, Demand & CAGR 2026-2033</a></p>

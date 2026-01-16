@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pets-breeding-management-industry-40-adoption-4fdrf/" target="_blank">Pets Breeding Management Industry 4.0 Adoption Outlook</a></p>

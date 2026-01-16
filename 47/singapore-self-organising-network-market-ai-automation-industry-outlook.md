@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-self-organising-network-market-ai-automation-4fuge/" target="_blank">Singapore Self Organising Network Market AI & Automation Industry Outlook</a></p>

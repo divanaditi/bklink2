@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bolted-tank-industry-40-market-adoption-horizonmetrics-pro-9smwf/" target="_blank">Bolted Tank Industry 4.0 Market Adoption</a></p>

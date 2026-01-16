@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-search-rescue-sar-equipment-market-ai-data-driven-yfpbf/" target="_blank">South Korea Search and Rescue (SAR) Equipment Market AI Data-Driven Operations</a></p>

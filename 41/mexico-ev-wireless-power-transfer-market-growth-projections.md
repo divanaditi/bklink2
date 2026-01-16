@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-ev-wireless-power-transfer-market-oblwf/" target="_blank">Mexico Ev Wireless Power Transfer Market Growth Projections</a></p>

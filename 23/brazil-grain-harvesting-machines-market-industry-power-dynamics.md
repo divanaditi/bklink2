@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-grain-harvesting-machines-market-industry-power-1kblf/" target="_blank">Brazil Grain Harvesting Machines Market Industry Power Dynamics</a></p>

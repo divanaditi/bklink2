@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-multi-bin-cotton-blending-machine-h1guf/" target="_blank">Australia Multi-bin Cotton Blending Machine Collaboration Models</a></p>

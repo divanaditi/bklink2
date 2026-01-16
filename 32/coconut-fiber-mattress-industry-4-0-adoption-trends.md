@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coconut-fiber-mattress-industry-40-adoption-z0vhf/" target="_blank">Coconut Fiber Mattress Industry 4.0 Adoption Trends</a></p>

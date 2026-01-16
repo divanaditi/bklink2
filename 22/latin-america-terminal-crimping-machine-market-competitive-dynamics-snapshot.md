@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-terminal-crimping-machine-market-competitive-nf45f/" target="_blank">Latin America Terminal Crimping Machine Market Competitive Dynamics Snapshot</a></p>

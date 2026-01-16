@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ms-resin-smma-market-size-2026-leaders-investment-roi-bjfkf/" target="_blank">MS Resin (SMMA) Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

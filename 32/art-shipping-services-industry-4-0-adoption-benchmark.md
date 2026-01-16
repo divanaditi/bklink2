@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/art-shipping-services-industry-40-adoption-benchmark-azvff/" target="_blank">Art Shipping Services Industry 4.0 Adoption Benchmark</a></p>

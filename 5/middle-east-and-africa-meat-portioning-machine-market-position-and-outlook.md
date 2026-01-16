@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-meat-portioning-machine-market-position-aesnf/" target="_blank">Middle East and Africa Meat Portioning Machine Market Position and Outlook</a></p>

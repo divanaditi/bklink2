@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-high-frequency-switching-dc-power-supply-eybff/" target="_blank">Intelligent High-frequency Switching Dc Power Supply Device Industry 4.0 Adoption</a></p>

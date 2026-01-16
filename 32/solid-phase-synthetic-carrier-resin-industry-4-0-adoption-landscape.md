@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-phase-synthetic-carrier-resin-industry-40-adoption-eqpaf/" target="_blank">Solid Phase Synthetic Carrier Resin Industry 4.0 Adoption Landscape</a></p>

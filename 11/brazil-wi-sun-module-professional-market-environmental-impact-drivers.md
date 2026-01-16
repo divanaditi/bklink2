@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wi-sun-module-professional-market-environmental-7g0jf/" target="_blank">Brazil Wi-sun Module Professional Market Environmental Impact Drivers</a></p>

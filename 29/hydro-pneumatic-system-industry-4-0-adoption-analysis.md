@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydro-pneumatic-system-industry-40-adoption-analysis-p216f/" target="_blank">Hydro Pneumatic System Industry 4.0 Adoption Analysis</a></p>

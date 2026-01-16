@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/external-rotor-brushless-dc-motor-market-innovation-ccsjf/" target="_blank">External Rotor Brushless Dc Motor Market Innovation Technology Roadmap</a></p>

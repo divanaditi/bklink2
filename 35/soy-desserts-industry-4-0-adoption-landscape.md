@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soy-desserts-industry-40-adoption-landscape-lexiqo-viroiq-global-qs5pe/" target="_blank">Soy Desserts Industry 4.0 Adoption Landscape</a></p>

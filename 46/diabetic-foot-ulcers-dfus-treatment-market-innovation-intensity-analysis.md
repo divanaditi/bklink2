@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetic-foot-ulcers-dfus-treatment-market-zlpff/" target="_blank">Diabetic Foot Ulcers (dfus) Treatment Market Innovation Intensity Analysis</a></p>

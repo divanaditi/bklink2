@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-resistance-glass-market-innovation-stability-inw9f/" target="_blank">High Resistance Glass Market Innovation Stability</a></p>

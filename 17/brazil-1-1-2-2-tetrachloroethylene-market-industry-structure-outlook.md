@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-1122-tetrachloroethylene-market-industry-5uhue/" target="_blank">Brazil 1,1,2,2-Tetrachloroethylene Market Industry Structure Outlook</a></p>

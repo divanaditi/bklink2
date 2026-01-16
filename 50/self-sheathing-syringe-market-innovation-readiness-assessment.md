@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-sheathing-syringe-market-innovation-readiness-9pexe/" target="_blank">Self-sheathing Syringe Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mini-crawler-crane-industry-40-adoption-intelleflashpoint-sv5nf/" target="_blank">Mini Crawler Crane Industry 4.0 Adoption</a></p>

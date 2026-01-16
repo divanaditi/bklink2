@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-cushion-packaging-equipment-industry-40-adoption-tlnjf/" target="_blank">Air Cushion Packaging Equipment Industry 4.0 Adoption Analysis</a></p>

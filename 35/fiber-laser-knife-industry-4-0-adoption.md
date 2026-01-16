@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-laser-knife-industry-40-adoption-lexiqk-quantyn-network-drnye/" target="_blank">Fiber Laser Knife Industry 4.0 Adoption</a></p>

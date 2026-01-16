@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-vehicle-home-v2h-bidirectional-charging-umdec/" target="_blank">Malaysia Vehicle To Home (v2h) Bidirectional Charging System End-User Analysis</a></p>

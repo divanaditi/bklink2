@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fishing-box-industry-40-adoption-landscape-peakevolvedgehub-ck0lf/" target="_blank">Fishing Box Industry 4.0 Adoption Landscape</a></p>

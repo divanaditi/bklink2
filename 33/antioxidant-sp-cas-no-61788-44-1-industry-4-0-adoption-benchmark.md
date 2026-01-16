@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antioxidant-sp-cas-61788-44-1-industry-40-adoption-9qulf/" target="_blank">Antioxidant Sp (cas No. 61788-44-1) Industry 4.0 Adoption Benchmark</a></p>

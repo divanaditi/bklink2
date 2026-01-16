@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/narrow-aisle-truck-industry-40-adoption-buzz-binary-cfg8f/" target="_blank">Narrow Aisle Truck Industry 4.0 Adoption</a></p>

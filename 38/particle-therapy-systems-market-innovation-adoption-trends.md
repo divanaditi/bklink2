@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/particle-therapy-systems-market-innovation-adoption-vdtgf/" target="_blank">Particle Therapy Systems Market Innovation Adoption Trends</a></p>

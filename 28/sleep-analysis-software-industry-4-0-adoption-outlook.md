@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleep-analysis-software-industry-40-adoption-outlook-v26ef/" target="_blank">Sleep Analysis Software Industry 4.0 Adoption Outlook</a></p>

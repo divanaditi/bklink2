@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-automated-clearing-house-professional-market-g7hgf/" target="_blank">Brazil Automated Clearing House Professional Market Environmental Cost Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/impedance-tester-market-innovation-drivers-myp8f/" target="_blank">Impedance Tester Market Innovation Drivers</a></p>

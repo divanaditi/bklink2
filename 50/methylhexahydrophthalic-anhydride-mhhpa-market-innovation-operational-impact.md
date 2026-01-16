@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methylhexahydrophthalic-anhydridemhhpa-market-innovation-8ya8e/" target="_blank">Methylhexahydrophthalic Anhydride(mhhpa) Market Innovation Operational Impact</a></p>

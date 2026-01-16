@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whole-fish-grader-market-technology-adoption-landscape-pao1f/" target="_blank">Whole Fish Grader Market Technology Adoption Landscape</a></p>

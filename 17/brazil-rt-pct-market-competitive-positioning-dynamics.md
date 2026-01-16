@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rt-pct-market-competitive-positioning-dynamics-j6ige/" target="_blank">Brazil RT PCT Market Competitive Positioning Dynamics</a></p>

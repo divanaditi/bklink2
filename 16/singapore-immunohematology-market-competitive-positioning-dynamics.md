@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-immunohematology-market-competitive-positioning-swlgf/" target="_blank">Singapore Immunohematology Market Competitive Positioning Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vein-visualization-device-industry-40-adoption-n4tmf/" target="_blank">Vein Visualization Device Industry 4.0 Adoption Trends</a></p>

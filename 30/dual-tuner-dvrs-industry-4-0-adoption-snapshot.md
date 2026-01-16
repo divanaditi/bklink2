@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dual-tuner-dvrs-industry-40-adoption-snapshot-nextlevel-clicks-x-lcuhf/" target="_blank">Dual-tuner Dvrs Industry 4.0 Adoption Snapshot</a></p>

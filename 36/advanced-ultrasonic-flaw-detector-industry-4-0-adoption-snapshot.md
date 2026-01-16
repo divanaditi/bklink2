@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advanced-ultrasonic-flaw-detector-industry-40-qqnde/" target="_blank">Advanced Ultrasonic Flaw Detector Industry 4.0 Adoption Snapshot</a></p>

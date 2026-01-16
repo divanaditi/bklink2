@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grass-finished-beef-market-innovation-challenges-echo-lantern-labs-ft8pf/" target="_blank">Grass-finished Beef Market Innovation Challenges</a></p>

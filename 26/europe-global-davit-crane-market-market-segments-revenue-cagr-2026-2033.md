@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-global-davit-crane-market-segments-revenue-cagr-ao2ee/" target="_blank">Europe Global Davit Crane Market Market Segments, Revenue & CAGR 2026-2033</a></p>

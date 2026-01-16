@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-bleached-sulfate-sbs-paperboard-industry-11o5f/" target="_blank">Solid Bleached Sulfate (sbs) Paperboard Industry 4.0 Adoption Analysis</a></p>

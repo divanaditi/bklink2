@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hotel-channel-management-systems-market-cdohe/" target="_blank">Australia Hotel Channel Management Systems Market Competitive Environment Snapshot</a></p>

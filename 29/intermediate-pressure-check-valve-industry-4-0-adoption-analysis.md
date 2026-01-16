@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intermediate-pressure-check-valve-industry-40-adoption-m1uxf/" target="_blank">Intermediate Pressure Check Valve Industry 4.0 Adoption Analysis</a></p>

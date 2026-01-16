@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-travelers-vaccines-sales-market-automation-kwhye/" target="_blank">South Korea Travelers Vaccines Sales Market Automation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/picosatellites-market-innovation-stability-thryve-research-3rprf/" target="_blank">Picosatellites Market Innovation Stability</a></p>

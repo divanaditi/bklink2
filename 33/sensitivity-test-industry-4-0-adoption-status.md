@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensitivity-test-industry-40-adoption-status-sentient-metrics-c2ztf/" target="_blank">Sensitivity Test Industry 4.0 Adoption Status</a></p>

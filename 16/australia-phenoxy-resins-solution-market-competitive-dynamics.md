@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-phenoxy-resins-solution-market-competitive-b9pwf/" target="_blank">Australia Phenoxy Resins Solution Market Competitive Dynamics</a></p>

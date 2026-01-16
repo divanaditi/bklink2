@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-coartem-industry-outlook-2030-echo-strand-solutions-vpwcf/" target="_blank">Singapore Coartem Industry Outlook 2030+</a></p>

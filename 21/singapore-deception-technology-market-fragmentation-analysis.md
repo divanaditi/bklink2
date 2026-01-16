@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-deception-technology-market-fragmentation-yk3se/" target="_blank">Singapore Deception Technology Market Fragmentation Analysis</a></p>

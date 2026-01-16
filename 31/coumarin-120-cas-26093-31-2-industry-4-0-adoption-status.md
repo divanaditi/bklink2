@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coumarin-120-cas-26093-31-2-industry-40-adoption-status-blvwf/" target="_blank">Coumarin 120 Cas 26093-31-2 Industry 4.0 Adoption Status</a></p>

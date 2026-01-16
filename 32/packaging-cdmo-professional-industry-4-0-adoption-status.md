@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-cdmo-professional-industry-40-adoption-status-ptl9f/" target="_blank">Packaging Cdmo Professional Industry 4.0 Adoption Status</a></p>

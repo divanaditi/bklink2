@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-low-voc-adhesive-industry-40-adoption-status-nrocf/" target="_blank">Korea Low Voc Adhesive Industry 4.0 Adoption Status</a></p>

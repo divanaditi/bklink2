@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/icatibatide-acetate-industry-40-market-adoption-powerintel-research-goiie/" target="_blank">Icatibatide Acetate Industry 4.0 Market Adoption</a></p>

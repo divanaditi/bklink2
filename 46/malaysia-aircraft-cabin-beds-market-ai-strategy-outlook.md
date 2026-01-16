@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-aircraft-cabin-beds-market-ai-strategy-hldsf/" target="_blank">Malaysia Aircraft Cabin Beds Market AI Strategy Outlook</a></p>

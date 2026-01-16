@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-filter-industry-40-adoption-insights-moyjf/" target="_blank">Stainless Steel Filter Industry 4.0 Adoption Insights</a></p>

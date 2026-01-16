@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-surgical-tools-market-competitive-s0aue/" target="_blank">Latin America Medical Surgical Tools Market Competitive Positioning</a></p>

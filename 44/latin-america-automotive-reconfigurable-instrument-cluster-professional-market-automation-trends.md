@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-reconfigurable-instrument-f0khf/" target="_blank">Latin America Automotive Reconfigurable Instrument Cluster Professional Market Automation Trends</a></p>

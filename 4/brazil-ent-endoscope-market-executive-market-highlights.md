@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ent-endoscope-market-executive-highlights-027jf/" target="_blank">Brazil ENT Endoscope Market Executive Market Highlights</a></p>

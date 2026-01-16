@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-retirement-communities-market-segments-revenue-pbcgf/" target="_blank">Europe Retirement Communities Market Market Segments, Revenue & CAGR 2026-2033</a></p>

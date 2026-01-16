@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/student-admissions-software-professional-market-innovation-hnjie/" target="_blank">Student Admissions Software Professional Market Innovation Capability Outlook</a></p>

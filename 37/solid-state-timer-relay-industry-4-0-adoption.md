@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-state-timer-relay-industry-40-adoption-a0wwf/" target="_blank">Solid State Timer Relay Industry 4.0 Adoption</a></p>

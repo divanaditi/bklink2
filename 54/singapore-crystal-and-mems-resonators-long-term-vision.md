@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-crystal-mems-resonators-long-term-vision-aathc/" target="_blank">Singapore Crystal And Mems Resonators Long-Term Vision</a></p>

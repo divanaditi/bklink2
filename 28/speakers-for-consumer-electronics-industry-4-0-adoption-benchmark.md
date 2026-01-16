@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/speakers-consumer-electronics-industry-40-adoption-iiqof/" target="_blank">Speakers For Consumer Electronics Industry 4.0 Adoption Benchmark</a></p>

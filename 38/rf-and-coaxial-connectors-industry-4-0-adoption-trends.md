@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-coaxial-connectors-industry-40-adoption-trends-innodata-insights-tzjyf/" target="_blank">Rf And Coaxial Connectors Industry 4.0 Adoption Trends</a></p>

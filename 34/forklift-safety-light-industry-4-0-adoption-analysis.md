@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forklift-safety-light-industry-40-adoption-analysis-ecvse/" target="_blank">Forklift Safety Light Industry 4.0 Adoption Analysis</a></p>

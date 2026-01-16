@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-periscope-zoom-lens-operational-bottlenecks-3cevc/" target="_blank">Singapore Periscope Zoom Lens Operational Bottlenecks</a></p>

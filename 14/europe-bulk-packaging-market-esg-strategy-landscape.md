@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-bulk-packaging-market-esg-strategy-ptude/" target="_blank">Europe Bulk Packaging Market ESG Strategy Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eva-masterbatch-industry-40-adoption-analysis-4ktqe/" target="_blank">Eva Masterbatch Industry 4.0 Adoption Analysis</a></p>

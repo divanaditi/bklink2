@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-airfuel-management-industry-40-adoption-insights-zaorf/" target="_blank">Automotive Air/fuel Management Industry 4.0 Adoption Insights</a></p>

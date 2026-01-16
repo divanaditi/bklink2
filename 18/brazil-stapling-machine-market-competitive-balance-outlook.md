@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stapling-machine-market-competitive-balance-nokhe/" target="_blank">Brazil Stapling Machine Market Competitive Balance Outlook</a></p>

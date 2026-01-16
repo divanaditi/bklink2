@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-vertical-farming-plant-factory-market-segments-0vjge/" target="_blank">Europe Vertical Farming And Plant Factory Market Market Segments, Revenue & CAGR 2026-2033</a></p>

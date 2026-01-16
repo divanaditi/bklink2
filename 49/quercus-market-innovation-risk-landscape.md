@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quercus-market-innovation-risk-landscape-nexentk-synus-holdings-q025f/" target="_blank">Quercus Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heptahydrate-epsom-salt-industry-40-adoption-benchmark-wlbbe/" target="_blank">Heptahydrate (epsom Salt) Industry 4.0 Adoption Benchmark</a></p>

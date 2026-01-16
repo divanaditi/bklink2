@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-custom-power-supply-client-expectations-xvyvc/" target="_blank">Malaysia Custom Power Supply Client Expectations Shift</a></p>

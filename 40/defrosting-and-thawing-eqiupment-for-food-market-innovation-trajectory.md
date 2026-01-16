@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/defrosting-thawing-eqiupment-food-market-innovation-dx9cf/" target="_blank">Defrosting And Thawing Eqiupment For Food Market Innovation Trajectory</a></p>

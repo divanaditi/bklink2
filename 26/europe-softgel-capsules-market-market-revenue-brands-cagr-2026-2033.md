@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-softgel-capsules-market-revenue-brands-cagr-2026-2033-cye2e/" target="_blank">Europe Softgel Capsules Market Market Revenue, Brands & CAGR 2026-2033</a></p>

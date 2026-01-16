@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/impact-covid-19-digital-agriculture-industry-0xoxf/" target="_blank">Impact Of Covid-19 On Digital Agriculture Industry 4.0 Adoption Analysis</a></p>

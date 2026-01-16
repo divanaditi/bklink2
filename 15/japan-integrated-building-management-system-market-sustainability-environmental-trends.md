@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-integrated-building-management-system-97lvf/" target="_blank">Japan Integrated Building Management System Market Sustainability & Environmental Trends</a></p>

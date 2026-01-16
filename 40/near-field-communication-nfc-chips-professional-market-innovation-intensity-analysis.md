@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/near-field-communication-nfc-chips-professional-market-0sjte/" target="_blank">Near Field Communication (nfc) Chips Professional Market Innovation Intensity Analysis</a></p>

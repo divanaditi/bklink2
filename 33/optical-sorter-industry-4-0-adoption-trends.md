@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-sorter-industry-40-adoption-trends-arbor-vista-collective-wquhf/" target="_blank">Optical Sorter Industry 4.0 Adoption Trends</a></p>

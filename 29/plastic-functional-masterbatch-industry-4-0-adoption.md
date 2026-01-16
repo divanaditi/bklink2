@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-functional-masterbatch-industry-40-adoption-lzmrf/" target="_blank">Plastic Functional Masterbatch Industry 4.0 Adoption</a></p>

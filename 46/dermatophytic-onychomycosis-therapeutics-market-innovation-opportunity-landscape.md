@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermatophytic-onychomycosis-therapeutics-market-innovation-wc5if/" target="_blank">Dermatophytic Onychomycosis Therapeutics Market Innovation Opportunity Landscape</a></p>

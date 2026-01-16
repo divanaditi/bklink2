@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-laminate-trimmer-market-signals-qxoef/" target="_blank">Middle East and Africa Laminate Trimmer Market Signals Summary</a></p>

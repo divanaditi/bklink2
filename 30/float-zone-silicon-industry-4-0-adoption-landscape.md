@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/float-zone-silicon-industry-40-adoption-landscape-consumer-patterns-rabqf/" target="_blank">Float-zone Silicon Industry 4.0 Adoption Landscape</a></p>

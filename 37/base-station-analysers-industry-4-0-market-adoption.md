@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/base-station-analysers-industry-40-market-adoption-mewxf/" target="_blank">Base Station Analysers Industry 4.0 Market Adoption</a></p>

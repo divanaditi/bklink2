@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermal-breaks-market-strategic-snapshot-cullf/" target="_blank">Singapore Thermal Breaks Market Strategic Market Snapshot</a></p>

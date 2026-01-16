@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/petrochemical-natural-gas-adsorbents-industry-40-adoption-a5nge/" target="_blank">Petrochemical And Natural Gas Adsorbents Industry 4.0 Adoption Insights</a></p>

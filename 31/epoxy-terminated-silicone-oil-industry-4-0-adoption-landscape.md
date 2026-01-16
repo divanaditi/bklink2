@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epoxy-terminated-silicone-oil-industry-40-adoption-landscape-5va4f/" target="_blank">Epoxy Terminated Silicone Oil Industry 4.0 Adoption Landscape</a></p>

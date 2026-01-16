@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-center-network-management-software-industry-40-adoption-haqkf/" target="_blank">Data Center Network Management Software Industry 4.0 Adoption Outlook</a></p>

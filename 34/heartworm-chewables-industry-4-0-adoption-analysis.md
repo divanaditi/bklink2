@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heartworm-chewables-industry-40-adoption-analysis-optiiqn-group-3trjf/" target="_blank">Heartworm Chewables Industry 4.0 Adoption Analysis</a></p>

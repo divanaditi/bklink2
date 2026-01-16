@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-farm-insurance-market-competitive-23cme/" target="_blank">Australia Farm Insurance Market Competitive Environment Snapshot</a></p>

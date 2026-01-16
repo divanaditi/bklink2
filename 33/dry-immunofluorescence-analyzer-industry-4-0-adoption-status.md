@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dry-immunofluorescence-analyzer-industry-twrnf/" target="_blank">Dry Immunofluorescence Analyzer Industry 4.0 Adoption Status</a></p>

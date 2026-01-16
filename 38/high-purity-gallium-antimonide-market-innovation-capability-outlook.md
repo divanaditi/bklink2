@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-gallium-antimonide-market-innovation-capability-hjlnf/" target="_blank">High Purity Gallium Antimonide Market Innovation Capability Outlook</a></p>

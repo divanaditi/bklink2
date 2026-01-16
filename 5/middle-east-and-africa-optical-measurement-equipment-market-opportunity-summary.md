@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-optical-measurement-equipment-htnyf/" target="_blank">Middle East and Africa Optical Measurement Equipment Market Opportunity Summary</a></p>

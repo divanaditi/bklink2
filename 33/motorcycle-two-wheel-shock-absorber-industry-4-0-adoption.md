@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motorcycle-two-wheel-shock-absorber-industry-40-3d9nf/" target="_blank">Motorcycle Two Wheel Shock Absorber Industry 4.0 Adoption</a></p>

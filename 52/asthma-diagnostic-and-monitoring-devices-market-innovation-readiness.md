@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asthma-diagnostic-monitoring-devices-market-innovation-bchpe/" target="_blank">Asthma Diagnostic And Monitoring Devices Market Innovation Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-inductive-position-sensors-market-sne6f/" target="_blank">South Korea Inductive Position Sensors Market Industry Competitive Framework</a></p>

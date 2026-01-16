@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-alcoholic-steatohepatitis-nash-market-innovation-a8ive/" target="_blank">Non-alcoholic Steatohepatitis (nash) Market Innovation Competitive Impact Analysis</a></p>

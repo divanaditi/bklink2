@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cloud-api-professional-market-climate-impact-wa6df/" target="_blank">Brazil Cloud Api Professional Market Climate Impact Overview</a></p>

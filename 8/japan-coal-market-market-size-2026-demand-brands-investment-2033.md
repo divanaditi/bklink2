@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-coal-market-size-2026-demand-brands-investment-ysxte/" target="_blank">Japan Coal Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

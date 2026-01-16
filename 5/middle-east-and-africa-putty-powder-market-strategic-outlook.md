@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-putty-powder-market-strategic-dpqaf/" target="_blank">Middle East and Africa Putty Powder Market Strategic Outlook</a></p>

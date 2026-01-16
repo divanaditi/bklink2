@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intravascular-ultrasound-diagnostic-1tqjf/" target="_blank">Latin America Intravascular Ultrasound Diagnostic Instrument Operational Bottlenecks</a></p>

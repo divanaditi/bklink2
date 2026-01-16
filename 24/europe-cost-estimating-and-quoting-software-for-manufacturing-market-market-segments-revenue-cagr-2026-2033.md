@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cost-estimating-quoting-software-manufacturing-v9fgf/" target="_blank">Europe Cost Estimating And Quoting Software For Manufacturing Market Market Segments, Revenue & CAGR 2026-2033</a></p>

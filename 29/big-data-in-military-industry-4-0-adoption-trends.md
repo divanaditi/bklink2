@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/big-data-military-industry-40-adoption-trends-jisvf/" target="_blank">Big Data In Military Industry 4.0 Adoption Trends</a></p>

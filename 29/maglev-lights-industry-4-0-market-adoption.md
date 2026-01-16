@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maglev-lights-industry-40-market-adoption-stellar-systems-trends-u0imf/" target="_blank">Maglev Lights Industry 4.0 Market Adoption</a></p>

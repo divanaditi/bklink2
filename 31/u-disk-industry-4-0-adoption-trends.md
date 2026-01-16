@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/u-disk-industry-40-adoption-trends-lexexd-global-1w1qe/" target="_blank">U Disk Industry 4.0 Adoption Trends</a></p>

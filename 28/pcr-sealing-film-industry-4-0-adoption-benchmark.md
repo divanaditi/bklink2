@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcr-sealing-film-industry-40-adoption-benchmark-amybf/" target="_blank">Pcr Sealing Film Industry 4.0 Adoption Benchmark</a></p>

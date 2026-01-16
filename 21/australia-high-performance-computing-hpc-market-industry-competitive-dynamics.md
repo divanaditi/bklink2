@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-performance-computing-hpc-market-industry-4pgae/" target="_blank">Australia High-performance Computing (HPC) Market Industry Competitive Dynamics</a></p>

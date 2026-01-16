@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-camper-van-portable-air-conditioner-market-kpumf/" target="_blank">Canada Camper Van Portable Air Conditioner Market Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-kayaking-equipment-market-segments-revenue-ey5af/" target="_blank">Europe Kayaking Equipment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

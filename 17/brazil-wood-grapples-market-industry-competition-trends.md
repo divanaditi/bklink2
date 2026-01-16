@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wood-grapples-market-industry-competition-trends-vrhee/" target="_blank">Brazil Wood Grapples Market Industry Competition Trends</a></p>

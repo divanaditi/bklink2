@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seaweed-products-industry-40-adoption-landscape-deep-data-insights-xvcgf/" target="_blank">Seaweed Products Industry 4.0 Adoption Landscape</a></p>

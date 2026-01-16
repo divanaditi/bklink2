@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-retirement-home-rentals-sales-pd0qf/" target="_blank">North America Retirement Home Rentals And Sales Market Dynamics</a></p>

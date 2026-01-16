@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boc-lysac-oh-hcl-cas-55757-60-3-industry-40-adoption-ulgbf/" target="_blank">Boc-lys(ac)-oh Hcl Cas 55757-60-3 Industry 4.0 Adoption Snapshot</a></p>

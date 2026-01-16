@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-diapers-elderly-people-market-partnership-m4avf/" target="_blank">Brazil Diapers For Elderly People Market Partnership Trends</a></p>

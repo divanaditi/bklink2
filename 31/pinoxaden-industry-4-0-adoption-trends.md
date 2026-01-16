@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pinoxaden-industry-40-adoption-trends-strategys-spheres-rui4e/" target="_blank">Pinoxaden Industry 4.0 Adoption Trends</a></p>

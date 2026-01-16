@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-skillet-industry-40-adoption-status-2kv8e/" target="_blank">Electric Skillet Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pe-protective-film-market-x2vbf/" target="_blank">Latin America PE Protective Film Market Power Analysis</a></p>

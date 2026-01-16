@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-acidulants-industry-40-adoption-analysis-veqbe/" target="_blank">Food Grade Acidulants Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noise-control-services-industry-40-adoption-trends-49buf/" target="_blank">Noise Control Services Industry 4.0 Adoption Trends</a></p>

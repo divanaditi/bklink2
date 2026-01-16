@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pocket-printer-market-direction-q40jf/" target="_blank">Middle East and Africa Pocket printer Market Direction and Outlook</a></p>

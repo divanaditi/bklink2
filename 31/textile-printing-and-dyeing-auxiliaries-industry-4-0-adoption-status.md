@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/textile-printing-dyeing-auxiliaries-industry-40-adoption-r4vye/" target="_blank">Textile Printing And Dyeing Auxiliaries Industry 4.0 Adoption Status</a></p>

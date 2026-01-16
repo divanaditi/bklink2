@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/convective-warming-system-industry-40-adoption-dataverse-research-4tyge/" target="_blank">Convective Warming System Industry 4.0 Adoption</a></p>

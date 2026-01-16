@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-antifouling-coating-market-innovation-q1hyf/" target="_blank">Marine Antifouling Coating Market Innovation Investment Trends</a></p>

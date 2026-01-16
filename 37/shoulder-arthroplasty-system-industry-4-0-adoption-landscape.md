@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shoulder-arthroplasty-system-industry-40-gphif/" target="_blank">Shoulder Arthroplasty System Industry 4.0 Adoption Landscape</a></p>

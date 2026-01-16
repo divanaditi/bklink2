@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermochromic-pigments-market-structure-u3m4f/" target="_blank">Singapore Thermochromic Pigments Market Structure Snapshot</a></p>

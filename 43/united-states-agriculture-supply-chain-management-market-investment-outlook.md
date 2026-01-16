@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-agriculture-supply-chain-management-hr0kf/" target="_blank">United States Agriculture Supply Chain Management Market Investment Outlook</a></p>

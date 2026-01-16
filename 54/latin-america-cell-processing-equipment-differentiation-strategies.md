@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cell-processing-equipment-differentiation-xn5bf/" target="_blank">Latin America Cell Processing Equipment Differentiation Strategies</a></p>

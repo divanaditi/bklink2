@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/location-analytics-industry-40-market-adoption-buildmasters-pro-92xbf/" target="_blank">Location Analytics Industry 4.0 Market Adoption</a></p>

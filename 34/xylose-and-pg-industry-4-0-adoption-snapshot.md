@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xylose-pg-industry-40-adoption-snapshot-nexalo-group-tqmkf/" target="_blank">Xylose And Pg Industry 4.0 Adoption Snapshot</a></p>

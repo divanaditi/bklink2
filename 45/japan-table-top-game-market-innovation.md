@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-table-top-game-market-innovation-quantumtrend-insights-hqlqf/" target="_blank">Japan Table-top Game Market Innovation</a></p>

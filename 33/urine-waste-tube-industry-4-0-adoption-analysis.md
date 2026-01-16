@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urine-waste-tube-industry-40-adoption-analysis-0p6tf/" target="_blank">Urine Waste Tube Industry 4.0 Adoption Analysis</a></p>

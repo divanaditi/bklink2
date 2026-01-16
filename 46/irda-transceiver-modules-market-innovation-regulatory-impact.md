@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/irda-transceiver-modules-market-innovation-qt9pf/" target="_blank">Irda Transceiver Modules Market Innovation Regulatory Impact</a></p>

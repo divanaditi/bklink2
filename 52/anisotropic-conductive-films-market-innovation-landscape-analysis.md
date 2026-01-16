@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anisotropic-conductive-films-market-innovation-676re/" target="_blank">Anisotropic Conductive Films Market Innovation Landscape Analysis</a></p>

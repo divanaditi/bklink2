@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-tents-industry-40-adoption-insights-truetrends-analytics-nfqef/" target="_blank">Portable Tents Industry 4.0 Adoption Insights</a></p>

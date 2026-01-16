@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-galley-cart-industry-40-adoption-landscape-gf9uf/" target="_blank">Mobile Galley Cart Industry 4.0 Adoption Landscape</a></p>

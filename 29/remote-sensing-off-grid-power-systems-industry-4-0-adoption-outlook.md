@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-sensing-off-grid-power-systems-industry-40-adoption-wfbgf/" target="_blank">Remote Sensing Off-grid Power Systems Industry 4.0 Adoption Outlook</a></p>

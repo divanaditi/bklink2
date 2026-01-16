@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-biodegradable-pharmaceutical-packaging-vjonf/" target="_blank">Singapore Covid-19 Biodegradable Pharmaceutical Packaging Investment Landscape Overview</a></p>

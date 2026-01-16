@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-manufactured-other-cellulose-fiber-industry-40-nuk4f/" target="_blank">Natural, Manufactured And Other Cellulose Fiber Industry 4.0 Adoption Trends</a></p>

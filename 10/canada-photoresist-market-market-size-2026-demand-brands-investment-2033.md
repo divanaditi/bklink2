@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-photoresist-market-size-2026-demand-brands-investment-aa5kf/" target="_blank">Canada Photoresist Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

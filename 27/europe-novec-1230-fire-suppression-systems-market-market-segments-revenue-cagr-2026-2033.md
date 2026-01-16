@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-novec-1230-fire-suppression-systems-market-cd0ef/" target="_blank">Europe Novec 1230 Fire Suppression Systems Market Market Segments, Revenue & CAGR 2026-2033</a></p>

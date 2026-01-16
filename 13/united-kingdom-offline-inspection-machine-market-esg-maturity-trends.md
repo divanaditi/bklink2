@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-offline-inspection-machine-market-hrb8e/" target="_blank">United Kingdom Offline Inspection Machine Market ESG Maturity Trends</a></p>

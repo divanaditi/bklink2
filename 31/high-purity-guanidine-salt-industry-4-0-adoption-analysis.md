@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-guanidine-salt-industry-40-adoption-analysis-x36we/" target="_blank">High-purity Guanidine Salt Industry 4.0 Adoption Analysis</a></p>

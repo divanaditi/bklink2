@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-gas-consumption-meter-industry-40-adoption-status-hal2f/" target="_blank">Natural Gas Consumption Meter Industry 4.0 Adoption Status</a></p>

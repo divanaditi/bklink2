@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patent-analysis-software-industry-40-market-adoption-kou3f/" target="_blank">Patent Analysis Software Industry 4.0 Market Adoption</a></p>

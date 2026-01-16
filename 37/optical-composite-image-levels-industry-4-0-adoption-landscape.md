@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-composite-image-levels-industry-40-adoption-landscape-9vk9f/" target="_blank">Optical Composite Image Levels Industry 4.0 Adoption Landscape</a></p>

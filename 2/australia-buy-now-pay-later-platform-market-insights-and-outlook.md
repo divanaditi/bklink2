@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-buy-now-pay-later-platform-market-insights-outlook-z8a5f/" target="_blank">Australia Buy Now Pay Later Platform Market Insights and Outlook</a></p>

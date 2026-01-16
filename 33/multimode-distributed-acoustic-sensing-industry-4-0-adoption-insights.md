@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multimode-distributed-acoustic-sensing-industry-rxdic/" target="_blank">Multimode Distributed Acoustic Sensing Industry 4.0 Adoption Insights</a></p>

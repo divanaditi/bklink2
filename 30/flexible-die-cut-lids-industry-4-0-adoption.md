@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-die-cut-lids-industry-40-adoption-sectorlenshub-et1pf/" target="_blank">Flexible Die Cut Lids Industry 4.0 Adoption</a></p>

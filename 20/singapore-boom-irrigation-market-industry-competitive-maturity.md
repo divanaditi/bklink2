@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-boom-irrigation-market-industry-competitive-maturity-7qwnf/" target="_blank">Singapore Boom Irrigation Market Industry Competitive Maturity</a></p>

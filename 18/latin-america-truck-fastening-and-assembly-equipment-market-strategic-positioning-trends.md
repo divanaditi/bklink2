@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-truck-fastening-assembly-equipment-i5jve/" target="_blank">Latin America Truck Fastening and Assembly Equipment Market Strategic Positioning Trends</a></p>

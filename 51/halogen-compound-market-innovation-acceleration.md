@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halogen-compound-market-innovation-acceleration-zml1f/" target="_blank">Halogen Compound Market Innovation Acceleration</a></p>

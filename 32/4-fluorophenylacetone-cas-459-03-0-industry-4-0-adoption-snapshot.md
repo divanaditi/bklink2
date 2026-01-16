@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-fluorophenylacetone-cas-459-03-0-industry-bukrf/" target="_blank">4-fluorophenylacetone Cas 459-03-0 Industry 4.0 Adoption Snapshot</a></p>

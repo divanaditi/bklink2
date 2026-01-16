@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-consent-management-software-market-competitive-4nfce/" target="_blank">Latin America Consent Management Software Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-msp-software-market-investment-summary-lexiqn-truer-labs-3jnif/" target="_blank">Brazil MSP Software Market Investment Summary</a></p>

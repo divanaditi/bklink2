@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-world-phenoxy-resin-market-penetration-8h0sc/" target="_blank">Singapore World Phenoxy Resin Market Penetration Trends</a></p>

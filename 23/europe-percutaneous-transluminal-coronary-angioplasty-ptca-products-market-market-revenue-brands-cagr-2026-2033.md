@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-percutaneous-transluminal-coronary-angioplasty-qukpf/" target="_blank">Europe Percutaneous Transluminal Coronary Angioplasty (PTCA) Products Market Market Revenue, Brands & CAGR 2026-2033</a></p>

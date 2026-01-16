@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nano-mechanical-testing-instruments-spp0f/" target="_blank">Middle East and Africa Nano-Mechanical Testing Instruments Market Risk and Opportunity Summary</a></p>

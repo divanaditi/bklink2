@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-hybrid-electric-marine-propulsion-iyy0f/" target="_blank">Saudi Arabia Hybrid Electric Marine Propulsion Engine Market Investment Perspective</a></p>

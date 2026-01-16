@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-bio-based-asphalt-binder-market-segments-etnqf/" target="_blank">Europe Bio-Based Asphalt Binder Market Market Segments, Demand & CAGR 2026-2033</a></p>

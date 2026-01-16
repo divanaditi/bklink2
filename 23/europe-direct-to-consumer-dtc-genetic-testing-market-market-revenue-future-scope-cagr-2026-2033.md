@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-direct-to-consumer-dtc-genetic-testing-moz4f/" target="_blank">Europe Direct-To-Consumer (DTC) Genetic Testing Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

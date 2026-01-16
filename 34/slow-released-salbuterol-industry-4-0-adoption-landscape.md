@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slow-released-salbuterol-industry-40-adoption-m9kdf/" target="_blank">Slow-released Salbuterol Industry 4.0 Adoption Landscape</a></p>

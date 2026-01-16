@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baffle-filter-market-innovation-readiness-ln1qe/" target="_blank">https://www.linkedin.com/pulse/baffle-filter-market-innovation-readiness-ln1qe/</a></p>

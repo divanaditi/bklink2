@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-industrial-services-market-circular-economy-usfve/" target="_blank">France Industrial (industrial Services) Market Circular Economy Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aspat-test-industry-40-adoption-status-nova-catalyst-solutions-rpitf/" target="_blank">Aspat Test Industry 4.0 Adoption Status</a></p>

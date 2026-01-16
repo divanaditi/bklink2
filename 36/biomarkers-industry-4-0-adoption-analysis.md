@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomarkers-industry-40-adoption-analysis-market-research-right-7rbvf/" target="_blank">Biomarkers Industry 4.0 Adoption Analysis</a></p>

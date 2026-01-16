@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-full-size-mobile-c-arms-market-competitive-eqiae/" target="_blank">Latin America Full-size Mobile C-arms Market Competitive Structure Dynamics</a></p>

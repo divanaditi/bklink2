@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-cooling-systems-market-innovation-productivity-bjfce/" target="_blank">Electric Vehicle Cooling Systems Market Innovation Productivity Impact</a></p>

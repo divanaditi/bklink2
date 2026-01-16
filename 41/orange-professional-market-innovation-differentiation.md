@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orange-professional-market-innovation-differentiation-fik2f/" target="_blank">Orange Professional Market Innovation Differentiation</a></p>

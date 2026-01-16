@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-satellite-machine-to-machine-m2m-communications-e5plf/" target="_blank">Brazil Satellite Machine-to-Machine (M2M) Communications Market Key Market Insights</a></p>

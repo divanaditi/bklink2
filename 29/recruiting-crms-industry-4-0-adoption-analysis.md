@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recruiting-crms-industry-40-adoption-analysis-quantynr-global-q9vcf/" target="_blank">Recruiting Crms Industry 4.0 Adoption Analysis</a></p>

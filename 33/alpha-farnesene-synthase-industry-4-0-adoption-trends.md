@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpha-farnesene-synthase-industry-40-adoption-trends-vynnf/" target="_blank">Alpha-farnesene Synthase Industry 4.0 Adoption Trends</a></p>

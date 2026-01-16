@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rail-clamp-workforce-transformation-buzz-binary-ke9rf/" target="_blank">Latin America Rail Clamp Workforce Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-whole-exome-sequencing-market-revenue-brands-33vqf/" target="_blank">Europe Whole Exome Sequencing Market Market Revenue, Brands & CAGR 2026-2033</a></p>

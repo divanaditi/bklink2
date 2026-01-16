@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/betavoltaic-battery-industry-40-adoption-urban-solutions-market-ldkpf/" target="_blank">Betavoltaic Battery Industry 4.0 Adoption</a></p>

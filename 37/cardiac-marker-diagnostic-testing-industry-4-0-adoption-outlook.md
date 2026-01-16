@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiac-marker-diagnostic-testing-industry-40-adoption-o4lwf/" target="_blank">Cardiac Marker Diagnostic Testing Industry 4.0 Adoption Outlook</a></p>

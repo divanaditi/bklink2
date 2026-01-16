@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-soldering-equipment-industry-ahqof/" target="_blank">Automatic Soldering Equipment Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-fecal-calprotectin-test-market-mbg0f/" target="_blank">Europe Fecal Calprotectin Test Market Market Segments, Revenue & CAGR 2026-2033</a></p>

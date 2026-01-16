@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecular-sieve-activated-powder-industry-40-adoption-analysis-fqkqf/" target="_blank">Molecular Sieve Activated Powder Industry 4.0 Adoption Analysis</a></p>

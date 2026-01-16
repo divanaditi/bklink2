@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-electricity-generation-market-competitive-yf17f/" target="_blank">Malaysia Electricity Generation Market Competitive Structure Review</a></p>

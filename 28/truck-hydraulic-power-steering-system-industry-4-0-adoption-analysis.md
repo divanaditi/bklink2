@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-hydraulic-power-steering-system-industry-40-8hnuf/" target="_blank">Truck Hydraulic Power Steering System Industry 4.0 Adoption Analysis</a></p>

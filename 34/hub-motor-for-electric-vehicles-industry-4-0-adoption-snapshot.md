@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hub-motor-electric-vehicles-industry-40-adoption-anm9f/" target="_blank">Hub Motor For Electric Vehicles Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bed-mattress-industry-40-adoption-outlook-synthmarket-analysis-gqmqf/" target="_blank">Bed Mattress Industry 4.0 Adoption Outlook</a></p>

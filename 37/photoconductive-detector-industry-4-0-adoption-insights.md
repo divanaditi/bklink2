@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoconductive-detector-industry-40-adoption-insights-ovfaf/" target="_blank">Photoconductive Detector Industry 4.0 Adoption Insights</a></p>

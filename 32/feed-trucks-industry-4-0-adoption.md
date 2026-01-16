@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/feed-trucks-industry-40-adoption-optravision-market-research-tucof/" target="_blank">Feed Trucks Industry 4.0 Adoption</a></p>

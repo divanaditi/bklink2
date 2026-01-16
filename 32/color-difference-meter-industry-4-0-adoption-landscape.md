@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/color-difference-meter-industry-40-adoption-landscape-kyz9f/" target="_blank">Color Difference Meter Industry 4.0 Adoption Landscape</a></p>

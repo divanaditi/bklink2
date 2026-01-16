@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-smart-water-heaters-market-competitive-nmnff/" target="_blank">South Korea Smart Water Heaters Market Competitive Positioning Dynamics</a></p>

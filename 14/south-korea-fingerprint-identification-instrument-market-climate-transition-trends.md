@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fingerprint-identification-instrument-market-od1sf/" target="_blank">South Korea Fingerprint Identification Instrument Market Climate Transition Trends</a></p>

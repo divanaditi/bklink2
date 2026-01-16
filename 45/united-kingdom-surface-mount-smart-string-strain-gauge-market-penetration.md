@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-surface-mount-smart-string-strain-hjx7f/" target="_blank">United Kingdom Surface Mount Smart String Strain Gauge Market Penetration</a></p>

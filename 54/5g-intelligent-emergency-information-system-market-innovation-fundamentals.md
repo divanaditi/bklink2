@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-intelligent-emergency-information-system-market-innovation-muqqf/" target="_blank">5g Intelligent Emergency Information System Market Innovation Fundamentals</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-iot-construction-market-demand-future-scope-cagr-v5mxf/" target="_blank">Europe IoT in Construction Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

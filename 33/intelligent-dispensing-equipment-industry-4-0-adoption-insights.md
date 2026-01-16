@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-dispensing-equipment-industry-40-adoption-omwaf/" target="_blank">Intelligent Dispensing Equipment Industry 4.0 Adoption Insights</a></p>

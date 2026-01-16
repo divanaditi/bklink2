@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-two-dimensional-diagnostic-ultrasound-devices-yx9be/" target="_blank">Brazil Two dimensional Diagnostic Ultrasound Devices Market Competitive Positioning Outlook</a></p>

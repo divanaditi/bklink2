@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-vehicle-battery-recycling-kbpgf/" target="_blank">Singapore Electric Vehicle Battery Recycling Market Industry Rivalry Landscape</a></p>

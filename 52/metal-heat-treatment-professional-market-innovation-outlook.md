@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-heat-treatment-professional-market-innovation-zqgwe/" target="_blank">Metal Heat Treatment Professional Market Innovation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wet-desiccation-atmospheric-water-generator-nyipf/" target="_blank">South Korea Wet Desiccation Atmospheric Water Generator (AWG) Market Structure Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-thin-sheet-glass-industry-40-adoption-benchmark-zyfpe/" target="_blank">Ultra-thin Sheet Glass Industry 4.0 Adoption Benchmark</a></p>

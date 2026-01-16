@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-cooking-appliance-industry-40-adoption-analysis-gdjxf/" target="_blank">Home Cooking Appliance Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-plated-stainless-steel-strip-industry-40-adoption-benchmark-q2uhf/" target="_blank">Nickel Plated Stainless Steel Strip Industry 4.0 Adoption Benchmark</a></p>

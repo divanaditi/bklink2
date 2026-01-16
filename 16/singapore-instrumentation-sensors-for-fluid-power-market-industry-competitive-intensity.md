@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-instrumentation-sensors-fluid-power-market-zmkwf/" target="_blank">Singapore Instrumentation Sensors for Fluid Power Market Industry Competitive Intensity</a></p>

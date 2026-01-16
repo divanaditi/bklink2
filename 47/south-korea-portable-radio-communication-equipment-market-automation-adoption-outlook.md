@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-portable-radio-communication-equipment-market-rtuue/" target="_blank">South Korea Portable Radio Communication Equipment Market Automation Adoption Outlook</a></p>

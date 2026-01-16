@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-laser-target-designator-industry-40-adoption-wacrf/" target="_blank">Military Laser Target Designator Industry 4.0 Adoption Outlook</a></p>

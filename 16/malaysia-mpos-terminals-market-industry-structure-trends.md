@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-mpos-terminals-market-industry-structure-vst0f/" target="_blank">Malaysia mPoS Terminals Market Industry Structure Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-complex-medical-disinfection-iodine-isoge/" target="_blank">Brazil Complex Medical Disinfection Iodine Swab Market Power Landscape</a></p>

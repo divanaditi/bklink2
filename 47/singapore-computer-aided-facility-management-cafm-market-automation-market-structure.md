@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-computer-aided-facility-management-cafm-otxle/" target="_blank">Singapore Computer-aided Facility Management (CAFM) Market Automation Market Structure</a></p>

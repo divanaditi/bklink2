@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/security-as-a-service-industry-40-adoption-landscape-ujpif/" target="_blank">It Security-as-a-service Industry 4.0 Adoption Landscape</a></p>

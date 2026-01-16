@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-rotary-encoder-stakeholder-6jxdf/" target="_blank">Australia Industrial Rotary Encoder Stakeholder Perspectives</a></p>

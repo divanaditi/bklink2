@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mixer-market-innovation-technology-outlook-novaviewstrategic-5zquf/" target="_blank">Mixer Market Innovation Technology Outlook</a></p>

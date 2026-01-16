@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-connected-car-services-market-automation-j5jve/" target="_blank">South Korea Connected Car Services Market Automation Technology Impact</a></p>

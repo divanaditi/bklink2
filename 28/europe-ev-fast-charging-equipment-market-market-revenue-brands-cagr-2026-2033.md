@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ev-fast-charging-equipment-market-revenue-brands-gmalf/" target="_blank">Europe EV Fast Charging Equipment Market Market Revenue, Brands & CAGR 2026-2033</a></p>

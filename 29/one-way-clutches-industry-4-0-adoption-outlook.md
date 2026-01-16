@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-way-clutches-industry-40-adoption-outlook-l9ixf/" target="_blank">One-way Clutches Industry 4.0 Adoption Outlook</a></p>

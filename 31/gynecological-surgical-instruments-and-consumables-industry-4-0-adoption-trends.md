@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gynecological-surgical-instruments-consumables-industry-bbafe/" target="_blank">Gynecological Surgical Instruments And Consumables Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-fuel-battery-industry-40-adoption-1nofe/" target="_blank">Hydrogen Fuel Battery Industry 4.0 Adoption Benchmark</a></p>

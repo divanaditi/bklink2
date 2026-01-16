@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eisenmenger-complex-management-industry-40-adoption-trends-mcqbe/" target="_blank">Eisenmenger Complex Management Industry 4.0 Adoption Trends</a></p>

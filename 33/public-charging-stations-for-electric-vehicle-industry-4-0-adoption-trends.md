@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-charging-stations-electric-vehicle-industry-fsqcf/" target="_blank">Public Charging Stations For Electric Vehicle Industry 4.0 Adoption Trends</a></p>

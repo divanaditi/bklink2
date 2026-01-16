@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-renewable-naphtha-market-segments-revenue-uktwf/" target="_blank">Europe Renewable Naphtha Market Market Segments, Revenue & CAGR 2026-2033</a></p>

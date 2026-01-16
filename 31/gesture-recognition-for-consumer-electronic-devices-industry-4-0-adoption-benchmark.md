@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gesture-recognition-consumer-electronic-devices-industry-gqn7e/" target="_blank">Gesture Recognition For Consumer Electronic Devices Industry 4.0 Adoption Benchmark</a></p>

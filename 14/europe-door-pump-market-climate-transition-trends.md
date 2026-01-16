@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-door-pump-market-climate-transition-fkfqe/" target="_blank">Europe Door Pump Market Climate Transition Trends</a></p>

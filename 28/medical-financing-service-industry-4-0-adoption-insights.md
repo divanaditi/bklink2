@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-financing-service-industry-40-adoption-r5qsf/" target="_blank">Medical Financing Service Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stamped-lead-frame-industry-40-adoption-analysis-quantusv-partners-y3paf/" target="_blank">Stamped Lead Frame Industry 4.0 Adoption Analysis</a></p>

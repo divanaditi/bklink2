@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-manufacturing-lines-pharma-industry-40-pau7f/" target="_blank">Continuous Manufacturing Lines For Pharma Industry 4.0 Adoption Landscape</a></p>

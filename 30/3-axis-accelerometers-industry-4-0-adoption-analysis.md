@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-axis-accelerometers-industry-40-adoption-analysis-metriclair-9cjvf/" target="_blank">3-axis Accelerometers Industry 4.0 Adoption Analysis</a></p>

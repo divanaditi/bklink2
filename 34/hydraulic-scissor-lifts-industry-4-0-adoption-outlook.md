@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-scissor-lifts-industry-40-adoption-outlook-xhzpf/" target="_blank">Hydraulic Scissor Lifts Industry 4.0 Adoption Outlook</a></p>

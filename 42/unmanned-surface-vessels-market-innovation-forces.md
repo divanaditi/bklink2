@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unmanned-surface-vessels-market-innovation-forces-thryve-research-cgmnf/" target="_blank">Unmanned Surface Vessels Market Innovation Forces</a></p>

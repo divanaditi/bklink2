@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-wholesale-distribution-market-innovation-uzzmf/" target="_blank">Pharmaceutical Wholesale And Distribution Market Innovation Readiness Assessment</a></p>

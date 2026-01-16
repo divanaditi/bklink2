@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dodecyl-alcohols-cas-112-53-8-industry-40-market-s4lif/" target="_blank">Dodecyl Alcohols (cas 112-53-8) Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-situational-awareness-market-innovation-ebghf/" target="_blank">Mobile Situational Awareness Market Innovation Capability Assessment</a></p>

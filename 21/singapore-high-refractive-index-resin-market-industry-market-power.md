@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-refractive-index-resin-market-industry-ou8ue/" target="_blank">Singapore High Refractive Index Resin Market Industry Market Power</a></p>

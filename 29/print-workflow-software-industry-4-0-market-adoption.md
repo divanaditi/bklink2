@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/print-workflow-software-industry-40-market-adoption-s208f/" target="_blank">Print Workflow Software Industry 4.0 Market Adoption</a></p>

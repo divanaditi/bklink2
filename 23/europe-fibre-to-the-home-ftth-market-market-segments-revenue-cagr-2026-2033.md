@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-fibre-home-ftth-market-segments-revenue-tblnf/" target="_blank">Europe Fibre To The Home (FTTH) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

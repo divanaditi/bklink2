@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-dws-sorting-equipment-zbo5f/" target="_blank">North America Dws Sorting Equipment Market Carbon Footprint Outlook</a></p>

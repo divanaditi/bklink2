@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-gas-fireplace-industry-40-adoption-trends-ssitf/" target="_blank">Smart Gas Fireplace Industry 4.0 Adoption Trends</a></p>

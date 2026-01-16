@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-loop-hall-effect-current-sensor-industry-40-uomwf/" target="_blank">Open-loop Hall-effect Current Sensor Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-segment-market-innovation-assessment-rq2lf/" target="_blank">Aerospace Segment Market Innovation Assessment</a></p>

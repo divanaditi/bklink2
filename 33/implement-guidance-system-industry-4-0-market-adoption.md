@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implement-guidance-system-industry-40-market-adoption-ysjqf/" target="_blank">Implement Guidance System Industry 4.0 Market Adoption</a></p>

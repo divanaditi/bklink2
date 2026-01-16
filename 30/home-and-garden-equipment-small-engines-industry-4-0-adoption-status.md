@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-garden-equipment-small-engines-industry-40-adoption-juqaf/" target="_blank">Home And Garden Equipment Small Engines Industry 4.0 Adoption Status</a></p>

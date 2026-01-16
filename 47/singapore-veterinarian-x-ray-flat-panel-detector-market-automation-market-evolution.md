@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-veterinarian-x-ray-flat-panel-detector-v3raf/" target="_blank">Singapore Veterinarian X ray Flat Panel Detector Market Automation Market Evolution</a></p>

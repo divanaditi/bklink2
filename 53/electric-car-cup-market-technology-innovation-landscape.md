@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-car-cup-market-technology-innovation-landscape-2vyhf/" target="_blank">Electric Car Cup Market Technology Innovation Landscape</a></p>

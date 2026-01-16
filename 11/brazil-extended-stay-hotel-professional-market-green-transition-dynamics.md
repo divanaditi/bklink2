@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-extended-stay-hotel-professional-market-green-cfv7f/" target="_blank">Brazil Extended Stay Hotel Professional Market Green Transition Dynamics</a></p>

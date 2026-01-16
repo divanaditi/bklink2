@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/9999-above-aluminium-industry-40-adoption-snapshot-5isgf/" target="_blank">99.99 % Or Above Aluminium Industry 4.0 Adoption Snapshot</a></p>

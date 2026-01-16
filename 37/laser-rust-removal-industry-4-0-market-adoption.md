@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-rust-removal-industry-40-market-adoption-lehyc/" target="_blank">Laser Rust Removal Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-grid-communications-industry-40-market-4a0if/" target="_blank">Smart Grid Communications Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-x-ray-system-market-innovation-risk-landscape-lexexg-group-ykwpe/" target="_blank">Mobile X-ray System Market Innovation Risk Landscape</a></p>

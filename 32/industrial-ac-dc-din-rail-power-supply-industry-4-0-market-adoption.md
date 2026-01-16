@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-ac-dc-din-rail-power-supply-industry-40-market-n9hpf/" target="_blank">Industrial Ac-dc Din Rail Power Supply Industry 4.0 Market Adoption</a></p>

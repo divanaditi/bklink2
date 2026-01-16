@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitor-tantalum-wet-market-innovation-capability-olwdf/" target="_blank">Capacitor Tantalum Wet Market Innovation Capability Assessment</a></p>

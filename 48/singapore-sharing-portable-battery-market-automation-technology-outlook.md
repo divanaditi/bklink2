@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sharing-portable-battery-market-automation-fskae/" target="_blank">Singapore Sharing Portable Battery Market Automation Technology Outlook</a></p>

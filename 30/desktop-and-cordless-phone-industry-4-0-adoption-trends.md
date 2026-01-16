@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-cordless-phone-industry-40-adoption-trends-f47cf/" target="_blank">Desktop And Cordless Phone Industry 4.0 Adoption Trends</a></p>

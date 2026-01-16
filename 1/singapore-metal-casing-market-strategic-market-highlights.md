@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-metal-casing-market-strategic-highlights-1bk3f/" target="_blank">Singapore Metal Casing Market Strategic Market Highlights</a></p>

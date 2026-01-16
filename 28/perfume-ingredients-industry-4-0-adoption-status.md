@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfume-ingredients-industry-40-adoption-status-researchifyscope-gvhof/" target="_blank">Perfume Ingredients Industry 4.0 Adoption Status</a></p>

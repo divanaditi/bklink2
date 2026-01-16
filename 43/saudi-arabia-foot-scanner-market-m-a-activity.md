@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-foot-scanner-market-ma-activity-truetrends-analytics-wcprf/" target="_blank">Saudi Arabia Foot Scanner Market M&A Activity</a></p>

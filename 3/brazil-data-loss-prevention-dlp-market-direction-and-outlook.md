@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-data-loss-prevention-dlp-market-direction-outlook-4gr5f/" target="_blank">Brazil Data-Loss Prevention (DLP) Market Direction and Outlook</a></p>

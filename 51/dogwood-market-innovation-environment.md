@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dogwood-market-innovation-environment-the-social-strategy-marketa-kzbnf/" target="_blank">Dogwood Market Innovation Environment</a></p>

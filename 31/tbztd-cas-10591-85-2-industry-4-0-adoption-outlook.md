@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tbztd-cas-10591-85-2-industry-40-adoption-outlook-teqfe/" target="_blank">Tbztd (cas 10591-85-2) Industry 4.0 Adoption Outlook</a></p>

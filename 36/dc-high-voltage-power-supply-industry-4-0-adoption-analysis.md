@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dc-high-voltage-power-supply-industry-40-adoption-analysis-bqn1f/" target="_blank">Dc High Voltage Power Supply Industry 4.0 Adoption Analysis</a></p>

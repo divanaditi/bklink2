@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/starch-empty-capsules-industry-40-adoption-status-ek9kf/" target="_blank">Starch Empty Capsules Industry 4.0 Adoption Status</a></p>

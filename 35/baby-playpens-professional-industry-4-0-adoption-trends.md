@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-playpens-professional-industry-40-adoption-trends-jtnse/" target="_blank">Baby Playpens Professional Industry 4.0 Adoption Trends</a></p>

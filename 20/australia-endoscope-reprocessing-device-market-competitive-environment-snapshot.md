@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-endoscope-reprocessing-device-market-competitive-ppl7e/" target="_blank">Australia Endoscope Reprocessing Device Market Competitive Environment Snapshot</a></p>

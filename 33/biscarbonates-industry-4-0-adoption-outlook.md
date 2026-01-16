@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biscarbonates-industry-40-adoption-outlook-quantalo-axex-global-2vb1f/" target="_blank">Biscarbonates Industry 4.0 Adoption Outlook</a></p>

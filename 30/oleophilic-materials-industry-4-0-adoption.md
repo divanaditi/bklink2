@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oleophilic-materials-industry-40-adoption-optierj-holdings-n5izf/" target="_blank">Oleophilic Materials Industry 4.0 Adoption</a></p>

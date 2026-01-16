@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-multi-deck-refrigerated-eq1ne/" target="_blank">Commercial Multi-deck Refrigerated Display Cases Industry 4.0 Adoption Landscape</a></p>

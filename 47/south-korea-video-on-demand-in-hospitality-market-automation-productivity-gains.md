@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-video-demand-hospitality-market-automation-vcyze/" target="_blank">South Korea Video on Demand in Hospitality Market Automation Productivity Gains</a></p>

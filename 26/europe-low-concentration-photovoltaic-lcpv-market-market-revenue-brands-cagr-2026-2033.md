@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-low-concentration-photovoltaic-lcpv-market-bapbe/" target="_blank">Europe Low Concentration Photovoltaic (LCPV) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

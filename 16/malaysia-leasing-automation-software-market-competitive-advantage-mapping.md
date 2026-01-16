@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-leasing-automation-software-market-competitive-8vbcf/" target="_blank">Malaysia Leasing Automation Software Market Competitive Advantage Mapping</a></p>

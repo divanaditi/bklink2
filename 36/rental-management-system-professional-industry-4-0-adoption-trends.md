@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rental-management-system-professional-industry-5mjwf/" target="_blank">Rental Management System Professional Industry 4.0 Adoption Trends</a></p>

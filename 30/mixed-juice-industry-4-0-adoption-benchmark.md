@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mixed-juice-industry-40-adoption-benchmark-quantixg-partners-gwxhf/" target="_blank">Mixed Juice Industry 4.0 Adoption Benchmark</a></p>

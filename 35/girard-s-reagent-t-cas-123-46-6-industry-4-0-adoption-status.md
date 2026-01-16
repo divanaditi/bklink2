@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/girards-reagent-cas-123-46-6-industry-40-adoption-8gttf/" target="_blank">Girard's Reagent T Cas 123-46-6 Industry 4.0 Adoption Status</a></p>

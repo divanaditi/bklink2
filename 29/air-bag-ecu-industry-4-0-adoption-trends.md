@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-bag-ecu-industry-40-adoption-trends-infinity-consulting-insight-ghiaf/" target="_blank">Air Bag Ecu Industry 4.0 Adoption Trends</a></p>

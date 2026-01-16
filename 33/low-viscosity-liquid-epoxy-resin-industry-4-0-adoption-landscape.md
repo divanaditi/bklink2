@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-viscosity-liquid-epoxy-resin-industry-40-897if/" target="_blank">Low Viscosity Liquid Epoxy Resin Industry 4.0 Adoption Landscape</a></p>

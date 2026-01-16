@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-industry-balancing-machine-40-adoption-insights-g2ogf/" target="_blank">Heavy Industry Balancing Machine Industry 4.0 Adoption Insights</a></p>

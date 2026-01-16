@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-crushers-screeners-equipment-industry-40-adoption-joaof/" target="_blank">Mobile Crushers And Screeners Equipment Industry 4.0 Adoption Trends</a></p>

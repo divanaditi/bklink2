@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-fuel-cells-uavs-industry-40-adoption-kttnf/" target="_blank">Hydrogen Fuel Cells For Uavs Industry 4.0 Adoption Snapshot</a></p>

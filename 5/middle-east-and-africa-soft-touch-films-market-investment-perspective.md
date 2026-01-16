@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-soft-touch-films-market-investment-wqaef/" target="_blank">Middle East and Africa Soft Touch Films Market Investment Perspective</a></p>

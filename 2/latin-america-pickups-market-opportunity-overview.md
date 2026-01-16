@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pickups-market-opportunity-overview-gecef/" target="_blank">Latin America Pickups Market Opportunity Overview</a></p>

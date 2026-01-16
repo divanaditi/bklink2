@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alcohol-market-size-2026-leaders-demand-roi-2033-f3tvf/" target="_blank">Alcohol Market Market Size 2026 | Leaders, Demand & ROI 2033</a></p>

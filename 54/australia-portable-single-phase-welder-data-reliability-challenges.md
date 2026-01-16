@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-portable-single-phase-welder-data-reliability-wygxf/" target="_blank">Australia Portable Single Phase Welder Data Reliability Challenges</a></p>

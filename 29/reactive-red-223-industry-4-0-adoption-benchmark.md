@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reactive-red-223-industry-40-adoption-benchmark-thryve-research-s1wwf/" target="_blank">Reactive Red 223 Industry 4.0 Adoption Benchmark</a></p>

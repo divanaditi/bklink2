@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-equipment-leasing-software-market-revenue-1qdtf/" target="_blank">Europe Equipment Leasing Software Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

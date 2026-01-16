@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-new-energy-mixer-transport-vehicle-stakeholder-gszgf/" target="_blank">Latin America New Energy Mixer Transport Vehicle Stakeholder Perspectives</a></p>

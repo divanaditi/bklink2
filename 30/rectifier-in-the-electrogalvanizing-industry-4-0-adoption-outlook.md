@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rectifier-electrogalvanizing-industry-40-adoption-outlook-0ovef/" target="_blank">Rectifier In The Electrogalvanizing Industry 4.0 Adoption Outlook</a></p>

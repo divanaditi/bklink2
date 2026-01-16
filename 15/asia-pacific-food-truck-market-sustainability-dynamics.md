@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-food-truck-market-sustainability-dynamics-qtfnf/" target="_blank">Asia Pacific Food Truck Market Sustainability Dynamics</a></p>

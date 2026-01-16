@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-confidentiality-shredder-industry-40-adoption-l2isf/" target="_blank">High Confidentiality Shredder Industry 4.0 Adoption Snapshot</a></p>

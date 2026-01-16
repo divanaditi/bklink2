@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-operation-box-market-climate-impact-bcb1e/" target="_blank">United Kingdom Operation Box Market Climate Impact Overview</a></p>

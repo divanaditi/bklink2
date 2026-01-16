@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-sustainability-software-tools-market-industry-xgs2e/" target="_blank">Australia Sustainability Software Tools Market Industry Competitive Dynamics</a></p>

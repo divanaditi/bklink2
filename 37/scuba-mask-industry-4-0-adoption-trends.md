@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scuba-mask-industry-40-adoption-trends-deepmarketmetrics-klotf/" target="_blank">Scuba Mask Industry 4.0 Adoption Trends</a></p>

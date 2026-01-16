@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lounge-chairs-industry-40-adoption-landscape-b3k5e/" target="_blank">Lounge Chairs Industry 4.0 Adoption Landscape</a></p>

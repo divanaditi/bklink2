@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sales-force-management-sfm-system-professional-3gplf/" target="_blank">Brazil Sales Force Management (sfm) System Professional Market Sustainability Roadmap</a></p>

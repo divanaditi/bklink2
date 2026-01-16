@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-world-eddy-current-sensor-market-environmental-9qo8f/" target="_blank">Brazil World Eddy-current Sensor Market Environmental Risk Landscape</a></p>

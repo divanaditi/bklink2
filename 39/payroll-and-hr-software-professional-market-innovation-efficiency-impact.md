@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/payroll-hr-software-professional-market-innovation-efficiency-r0ace/" target="_blank">Payroll And Hr Software Professional Market Innovation Efficiency Impact</a></p>

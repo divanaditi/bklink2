@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-poe-camera-market-momentum-robgf/" target="_blank">Latin America POE Camera Market Momentum Summary</a></p>

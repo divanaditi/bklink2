@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyrolysis-plant-industry-40-adoption-the-growth-hack-hub-media-uaksf/" target="_blank">Pyrolysis Plant Industry 4.0 Adoption</a></p>

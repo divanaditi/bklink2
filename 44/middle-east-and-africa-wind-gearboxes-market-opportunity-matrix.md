@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wind-gearboxes-market-opportunity-zstnf/" target="_blank">Middle East and Africa Wind Gearboxes Market Opportunity Matrix</a></p>

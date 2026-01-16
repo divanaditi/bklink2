@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-special-electric-vehicles-construction-agriculture-phghe/" target="_blank">Brazil Special Electric Vehicles Construction Agriculture and Mining Market Competitive Dynamics Snapshot</a></p>

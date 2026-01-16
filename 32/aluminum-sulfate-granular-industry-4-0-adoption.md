@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-sulfate-granular-industry-40-adoption-ua0pf/" target="_blank">Aluminum Sulfate Granular Industry 4.0 Adoption</a></p>

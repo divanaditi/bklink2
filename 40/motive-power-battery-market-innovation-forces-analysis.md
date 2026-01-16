@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motive-power-battery-market-innovation-forces-ymzef/" target="_blank">Motive Power Battery Market Innovation Forces Analysis</a></p>

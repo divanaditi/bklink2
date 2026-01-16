@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-legal-risk-compliance-solution-health-medicine-market-igm5f/" target="_blank">Europe Legal, Risk And Compliance Solution For Health And Medicine Market Benchmarking</a></p>

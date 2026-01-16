@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-furnace-building-machine-industry-sv9nf/" target="_blank">Pneumatic Furnace Building Machine Industry 4.0 Adoption Analysis</a></p>

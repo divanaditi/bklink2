@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ro-membrane-module-industry-40-adoption-insights-gridwise-research-x8cte/" target="_blank">Ro Membrane Module Industry 4.0 Adoption Insights</a></p>

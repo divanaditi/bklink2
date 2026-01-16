@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-global-asia-pacific-diamond-like-pbkve/" target="_blank">Europe Global And Asia Pacific Diamond-Like Carbon (DLC) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

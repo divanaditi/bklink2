@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bioinspired-nanoengineered-surfaces-market-qjxtf/" target="_blank">South Korea Bioinspired and Nanoengineered Surfaces Market Industry Market Power</a></p>

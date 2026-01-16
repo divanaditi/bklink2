@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-oilfield-market-innovation-acceleration-2gfgf/" target="_blank">Intelligent Oilfield Market Innovation Acceleration</a></p>

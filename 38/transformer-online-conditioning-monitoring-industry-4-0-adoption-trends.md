@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transformer-online-conditioning-monitoring-industry-2ybaf/" target="_blank">Transformer Online Conditioning Monitoring Industry 4.0 Adoption Trends</a></p>

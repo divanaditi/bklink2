@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eco-friendly-rfid-tags-industry-40-adoption-trends-i1wre/" target="_blank">Eco-friendly Rfid Tags Industry 4.0 Adoption Trends</a></p>

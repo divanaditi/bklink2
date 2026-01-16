@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tackifiers-hot-melt-adhesive-market-competitive-rxdne/" target="_blank">Singapore Tackifiers for Hot Melt Adhesive Market Competitive Positioning Review</a></p>

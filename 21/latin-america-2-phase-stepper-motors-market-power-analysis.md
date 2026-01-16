@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2-phase-stepper-motors-market-qqg5e/" target="_blank">Latin America 2-Phase Stepper Motors Market Power Analysis</a></p>

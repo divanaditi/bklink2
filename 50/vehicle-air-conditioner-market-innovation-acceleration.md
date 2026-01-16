@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-air-conditioner-market-innovation-acceleration-iogye/" target="_blank">Vehicle Air Conditioner Market Innovation Acceleration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-smart-meat-thermometer-industry-40-adoption-kfpkf/" target="_blank">Wireless Smart Meat Thermometer Industry 4.0 Adoption Outlook</a></p>

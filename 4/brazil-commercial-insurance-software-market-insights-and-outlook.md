@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-commercial-insurance-software-market-insights-afz7f/" target="_blank">Brazil Commercial Insurance Software Market Insights and Outlook</a></p>

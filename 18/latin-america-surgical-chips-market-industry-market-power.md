@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-surgical-chips-market-industry-power-hqahe/" target="_blank">Latin America Surgical Chips Market Industry Market Power</a></p>

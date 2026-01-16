@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pro-stand-on-mowers-industry-40-market-adoption-quantusv-partners-nzs9f/" target="_blank">Pro Stand-on Mowers Industry 4.0 Market Adoption</a></p>

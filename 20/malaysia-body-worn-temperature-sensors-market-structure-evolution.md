@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-body-worn-temperature-sensors-market-structure-akdzf/" target="_blank">Malaysia Body-Worn Temperature Sensors Market Structure Evolution</a></p>

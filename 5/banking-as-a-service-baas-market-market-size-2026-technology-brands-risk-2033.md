@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/banking-as-a-service-baas-market-size-2026-nxnif/" target="_blank">Banking As-A-Service (BaaS) Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

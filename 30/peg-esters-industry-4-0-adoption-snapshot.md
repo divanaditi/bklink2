@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peg-esters-industry-40-adoption-snapshot-elevate-echoes-a4pdf/" target="_blank">Peg Esters Industry 4.0 Adoption Snapshot</a></p>

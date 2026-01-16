@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-sensor-market-roi-analysis-7x1xf/" target="_blank">Europe Industrial Sensor Market ROI Analysis</a></p>

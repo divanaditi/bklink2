@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-thermally-driven-heat-pump-market-revenue-kahxf/" target="_blank">Europe Thermally Driven Heat Pump Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

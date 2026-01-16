@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-crown-cap-secure-seal-tester-uznwf/" target="_blank">Australia Crown Cap Secure Seal Tester Revenue Model Evolution</a></p>

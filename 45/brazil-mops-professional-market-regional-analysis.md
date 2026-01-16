@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mops-professional-market-regional-analysis-axale-partners-hkggf/" target="_blank">Brazil Mops Professional Market Regional Analysis</a></p>

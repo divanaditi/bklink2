@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automated-iv-pumps-client-3zxdf/" target="_blank">Latin America Automated Iv Pumps Client Expectations Shift</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ginkgetin-market-industry-power-p7fpf/" target="_blank">South Korea Ginkgetin Market Industry Power Balance</a></p>

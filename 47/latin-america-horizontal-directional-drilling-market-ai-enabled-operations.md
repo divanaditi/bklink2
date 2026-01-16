@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-horizontal-directional-drilling-market-ai-enabled-eo6oe/" target="_blank">Latin America Horizontal Directional Drilling Market AI-Enabled Operations</a></p>

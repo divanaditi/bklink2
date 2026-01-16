@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrile-powder-free-examination-gloves-industry-1pkrf/" target="_blank">Nitrile Powder Free Examination Gloves Industry 4.0 Adoption</a></p>

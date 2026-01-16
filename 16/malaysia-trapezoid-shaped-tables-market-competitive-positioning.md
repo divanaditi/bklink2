@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-trapezoid-shaped-tables-market-competitive-feh5f/" target="_blank">Malaysia Trapezoid Shaped Tables Market Competitive Positioning</a></p>

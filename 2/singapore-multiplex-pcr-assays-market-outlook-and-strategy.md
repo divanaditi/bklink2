@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-multiplex-pcr-assays-market-outlook-strategy-nexyni-group-74twf/" target="_blank">Singapore Multiplex PCR Assays Market Outlook and Strategy</a></p>

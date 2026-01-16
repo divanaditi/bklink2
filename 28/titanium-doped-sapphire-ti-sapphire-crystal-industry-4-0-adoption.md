@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-doped-sapphire-tisapphire-crystal-industry-vzwbf/" target="_blank">Titanium-doped Sapphire (ti:sapphire) Crystal Industry 4.0 Adoption</a></p>

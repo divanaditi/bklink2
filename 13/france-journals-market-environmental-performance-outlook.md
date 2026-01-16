@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-journals-market-environmental-performance-d6oye/" target="_blank">France Journals Market Environmental Performance Outlook</a></p>

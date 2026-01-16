@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-nitrobenzyl-bromide-industry-40-adoption-status-fmtkf/" target="_blank">4-nitrobenzyl Bromide Industry 4.0 Adoption Status</a></p>

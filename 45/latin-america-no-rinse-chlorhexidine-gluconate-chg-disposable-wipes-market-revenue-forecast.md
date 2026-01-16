@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-no-rinse-chlorhexidine-gluconate-chg-asjzf/" target="_blank">Latin America No-rinse Chlorhexidine Gluconate (chg) Disposable Wipes Market Revenue Forecast</a></p>

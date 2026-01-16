@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-finger-gripper-industry-40-adoption-status-fsxjc/" target="_blank">Two-finger Gripper Industry 4.0 Adoption Status</a></p>

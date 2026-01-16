@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mycobacterium-tuberculosis-testing-industry-40-adoption-0rt7f/" target="_blank">Mycobacterium Tuberculosis Testing Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temocapril-hydrochloride-api-industry-40-adoption-6jzaf/" target="_blank">Temocapril Hydrochloride Api Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-cloud-pbx-voip-phone-system-industry-5zpmf/" target="_blank">Enterprise Cloud Pbx And Voip Phone System Industry 4.0 Market Adoption</a></p>

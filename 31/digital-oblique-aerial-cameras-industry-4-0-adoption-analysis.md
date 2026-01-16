@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-oblique-aerial-cameras-industry-40-adoption-kbwle/" target="_blank">Digital Oblique Aerial Cameras Industry 4.0 Adoption Analysis</a></p>

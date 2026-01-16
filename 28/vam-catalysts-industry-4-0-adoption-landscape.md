@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vam-catalysts-industry-40-adoption-landscape-cultureshifmind-hmq0f/" target="_blank">Vam Catalysts Industry 4.0 Adoption Landscape</a></p>

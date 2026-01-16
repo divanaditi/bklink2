@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-professional-service-automation-psa-innovation-amnkf/" target="_blank">Italy Professional Service Automation (psa) Innovation Potential Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-3d-concrete-printings-north-america-industry-ebcgf/" target="_blank">Spain 3d Concrete Printings North America Industry Trends</a></p>

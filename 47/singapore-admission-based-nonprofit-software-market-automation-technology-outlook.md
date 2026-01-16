@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-admission-based-nonprofit-software-it6me/" target="_blank">Singapore Admission-Based Nonprofit Software Market Automation Technology Outlook</a></p>

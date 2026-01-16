@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garlic-press-industry-40-adoption-status-ohtxe/" target="_blank">Garlic Press Industry 4.0 Adoption Status</a></p>

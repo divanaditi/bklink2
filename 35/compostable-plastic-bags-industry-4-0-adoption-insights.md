@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compostable-plastic-bags-industry-40-adoption-4wrbe/" target="_blank">Compostable Plastic Bags Industry 4.0 Adoption Insights</a></p>

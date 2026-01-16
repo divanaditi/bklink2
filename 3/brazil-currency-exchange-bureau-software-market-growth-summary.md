@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-currency-exchange-bureau-software-market-growth-fuelf/" target="_blank">Brazil Currency Exchange Bureau Software Market Growth Summary</a></p>

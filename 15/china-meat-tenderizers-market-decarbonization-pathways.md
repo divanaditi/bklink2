@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-meat-tenderizers-market-decarbonization-pathways-4xtuf/" target="_blank">China Meat Tenderizers Market Decarbonization Pathways</a></p>

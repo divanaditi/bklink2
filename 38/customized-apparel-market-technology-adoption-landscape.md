@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customized-apparel-market-technology-adoption-rif6f/" target="_blank">Customized Apparel Market Technology Adoption Landscape</a></p>

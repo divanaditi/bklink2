@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-water-based-pressure-labels-market-vbovf/" target="_blank">Asia Pacific Water-based Pressure Labels Market Environmental Innovation Outlook</a></p>

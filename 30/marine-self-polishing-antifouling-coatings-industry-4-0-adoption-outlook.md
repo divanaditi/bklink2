@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-self-polishing-antifouling-coatings-dnvmf/" target="_blank">Marine Self Polishing Antifouling Coatings Industry 4.0 Adoption Outlook</a></p>

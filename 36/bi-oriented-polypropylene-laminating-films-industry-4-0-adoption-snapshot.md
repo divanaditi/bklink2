@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bi-oriented-polypropylene-laminating-films-industry-1w1of/" target="_blank">Bi-oriented Polypropylene Laminating Films Industry 4.0 Adoption Snapshot</a></p>

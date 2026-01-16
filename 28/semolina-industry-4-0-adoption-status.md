@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semolina-industry-40-adoption-status-market-disruption-reports-1r2mf/" target="_blank">Semolina Industry 4.0 Adoption Status</a></p>

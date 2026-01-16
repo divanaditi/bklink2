@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-insulation-resistance-aekcf/" target="_blank">Middle East and Africa Insulation Resistance Meters Market Investment Summary</a></p>

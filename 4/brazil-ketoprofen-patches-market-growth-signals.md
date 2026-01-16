@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ketoprofen-patches-market-growth-signals-5d3kf/" target="_blank">Brazil Ketoprofen Patches Market Growth Signals</a></p>

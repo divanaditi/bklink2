@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kelly-drives-market-power-analysis-gcqxf/" target="_blank">Latin America Kelly Drives Market Power Analysis</a></p>

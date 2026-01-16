@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-light-whitening-instrument-industry-40-8kzrf/" target="_blank">E-light Whitening Instrument Industry 4.0 Adoption Status</a></p>

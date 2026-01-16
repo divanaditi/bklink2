@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-ski-gear-equipment-market-opportunity-lic5f/" target="_blank">Europe Korea Ski Gear & Equipment Market Opportunity Matrix</a></p>

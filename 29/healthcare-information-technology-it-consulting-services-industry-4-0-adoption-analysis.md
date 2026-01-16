@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-information-technology-consulting-services-ftw7f/" target="_blank">Healthcare Information Technology (it) Consulting Services Industry 4.0 Adoption Analysis</a></p>

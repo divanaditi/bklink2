@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specialty-polymer-films-market-innovation-dyxsf/" target="_blank">Specialty Polymer Films Market Innovation Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exterior-architectural-coatings-market-size-hwmof/" target="_blank">Exterior Architectural Coatings Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

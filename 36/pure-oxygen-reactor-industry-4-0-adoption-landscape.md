@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pure-oxygen-reactor-industry-40-adoption-landscape-7ahce/" target="_blank">Pure Oxygen Reactor Industry 4.0 Adoption Landscape</a></p>

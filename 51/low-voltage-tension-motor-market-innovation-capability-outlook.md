@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-voltage-tension-motor-market-innovation-jg2bf/" target="_blank">Low Voltage Tension Motor Market Innovation Capability Outlook</a></p>

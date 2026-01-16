@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-system-automotive-seat-industry-40-adoption-tg5df/" target="_blank">Pneumatic System For Automotive Seat Industry 4.0 Adoption Status</a></p>

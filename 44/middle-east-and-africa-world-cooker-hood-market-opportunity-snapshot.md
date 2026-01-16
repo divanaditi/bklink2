@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-world-cooker-hood-market-opportunity-ejozf/" target="_blank">Middle East and Africa World Cooker Hood Market Opportunity Snapshot</a></p>

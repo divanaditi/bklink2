@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-handbike-market-trajectory-overview-synapse-metrics-yemsf/" target="_blank">Latin America Handbike Market Trajectory Overview</a></p>

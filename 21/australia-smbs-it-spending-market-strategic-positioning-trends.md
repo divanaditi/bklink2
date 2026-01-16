@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smbs-spending-market-strategic-positioning-trends-xef3e/" target="_blank">Australia SMBs IT Spending Market Strategic Positioning Trends</a></p>

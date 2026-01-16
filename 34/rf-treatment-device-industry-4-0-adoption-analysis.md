@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-treatment-device-industry-40-adoption-analysis-wm38f/" target="_blank">Rf Treatment Device Industry 4.0 Adoption Analysis</a></p>

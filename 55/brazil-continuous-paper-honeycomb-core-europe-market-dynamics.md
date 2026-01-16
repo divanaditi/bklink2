@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-continuous-paper-honeycomb-core-vpidf/" target="_blank">Brazil Continuous Paper Honeycomb Core Europe Market Dynamics</a></p>

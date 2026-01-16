@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tpu-film-composite-fabric-industry-ecosystem-6oalf/" target="_blank">Brazil Tpu Film Composite Fabric Industry Ecosystem Analysis</a></p>

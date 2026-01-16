@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vision-chart-market-competitive-environment-ndize/" target="_blank">Australia Vision Chart Market Competitive Environment Assessment</a></p>

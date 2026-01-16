@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/circuit-breakers-industry-40-adoption-benchmark-lexiqg-systems-act9e/" target="_blank">Circuit Breakers Industry 4.0 Adoption Benchmark</a></p>

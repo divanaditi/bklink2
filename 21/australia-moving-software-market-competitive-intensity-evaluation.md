@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-moving-software-market-competitive-intensity-lidje/" target="_blank">Australia Moving Software Market Competitive Intensity Evaluation</a></p>

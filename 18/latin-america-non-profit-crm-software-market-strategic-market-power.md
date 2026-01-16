@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-profit-crm-software-market-strategic-heuhe/" target="_blank">Latin America Non-profit CRM Software Market Strategic Market Power</a></p>

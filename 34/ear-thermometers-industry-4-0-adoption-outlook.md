@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ear-thermometers-industry-40-adoption-outlook-pwhje/" target="_blank">Ear Thermometers Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-fully-oriented-yarn-foy-market-7to8f/" target="_blank">Saudi Arabia Fully Oriented Yarn (FOY) Market Executive Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-marketing-automation-consulting-services-market-2jpif/" target="_blank">South Korea Marketing Automation Consulting Services Market Strategic Landscape</a></p>

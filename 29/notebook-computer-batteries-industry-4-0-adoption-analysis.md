@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/notebook-computer-batteries-industry-40-adoption-analysis-oiixf/" target="_blank">Notebook Computer Batteries Industry 4.0 Adoption Analysis</a></p>

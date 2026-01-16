@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palm-pulse-oximeter-market-innovation-trajectory-outlook-vso9f/" target="_blank">Palm Pulse Oximeter Market Innovation Trajectory Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lv-piercing-connector-industry-40-adoption-outlook-q8gzf/" target="_blank">Lv Piercing Connector Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-industrial-butt-fusion-machine-market-6dr9e/" target="_blank">France Korea Industrial Butt Fusion Machine Market Sustainability Cost Structures</a></p>

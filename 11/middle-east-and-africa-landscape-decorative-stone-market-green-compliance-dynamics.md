@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-landscape-decorative-stone-z3vof/" target="_blank">Middle East and Africa Landscape Decorative Stone Market Green Compliance Dynamics</a></p>

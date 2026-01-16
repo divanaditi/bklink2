@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-blood-monitoring-cardiac-devices-ykflf/" target="_blank">United States Blood Monitoring & Cardiac Monitoring Devices Market Go-To-Market Strategy</a></p>

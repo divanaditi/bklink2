@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-trocars-industry-40-adoption-outlook-nvy4f/" target="_blank">Disposable Trocars Industry 4.0 Adoption Outlook</a></p>

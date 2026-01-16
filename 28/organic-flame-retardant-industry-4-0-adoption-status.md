@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-flame-retardant-industry-40-adoption-status-b1zxf/" target="_blank">Organic Flame Retardant Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-work-barges-market-competitive-positioning-uqp4f/" target="_blank">Australia Work Barges Market Competitive Positioning</a></p>

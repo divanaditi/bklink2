@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-emission-testing-market-innovation-adoption-dmz9e/" target="_blank">Acoustic Emission Testing Market Innovation Adoption Trends</a></p>

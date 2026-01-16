@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-fourier-infrared-spectrometer-industry-uslbf/" target="_blank">Handheld Fourier Infrared Spectrometer Industry 4.0 Adoption Status</a></p>

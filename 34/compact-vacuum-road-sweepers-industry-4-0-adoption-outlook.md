@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-vacuum-road-sweepers-industry-40-adoption-outlook-viose/" target="_blank">Compact Vacuum Road Sweepers Industry 4.0 Adoption Outlook</a></p>

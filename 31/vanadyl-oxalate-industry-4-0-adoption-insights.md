@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vanadyl-oxalate-industry-40-adoption-insights-9kz1e/" target="_blank">Vanadyl Oxalate Industry 4.0 Adoption Insights</a></p>

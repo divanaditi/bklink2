@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-polyethylene-terephthalate-pet-blow-moulder-bxmgf/" target="_blank">France Polyethylene Terephthalate (pet) Blow Moulder Market Digital Transformation</a></p>

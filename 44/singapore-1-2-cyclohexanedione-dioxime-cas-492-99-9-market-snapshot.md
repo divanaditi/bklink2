@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-12-cyclohexanedione-dioxime-cas-492-99-9-market-b5o1f/" target="_blank">Singapore 1,2-cyclohexanedione Dioxime Cas 492-99-9 Market Snapshot</a></p>

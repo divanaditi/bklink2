@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-scavenging-system-industry-40-adoption-insights-xiikf/" target="_blank">Medical Scavenging System Industry 4.0 Adoption Insights</a></p>

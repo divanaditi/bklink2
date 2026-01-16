@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-platinum-resistance-thermometers-xckuf/" target="_blank">Latin America Platinum Resistance Thermometers Market Structure Insights</a></p>

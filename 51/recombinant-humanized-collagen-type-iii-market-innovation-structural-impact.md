@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recombinant-humanized-collagen-type-iii-market-innovation-8xbif/" target="_blank">Recombinant Humanized Collagen Type Iii Market Innovation Structural Impact</a></p>

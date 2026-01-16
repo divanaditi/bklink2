@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quantitative-nuclear-magnetic-resonance-qnmr-market-size-s8rqf/" target="_blank">Quantitative Nuclear Magnetic Resonance (QNMR) Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

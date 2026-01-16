@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/powder-face-cleanser-professional-industry-40-c7dlf/" target="_blank">Powder Face Cleanser Professional Industry 4.0 Adoption Landscape</a></p>

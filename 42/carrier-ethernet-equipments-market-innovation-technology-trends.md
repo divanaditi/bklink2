@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carrier-ethernet-equipments-market-innovation-technology-n5npf/" target="_blank">Carrier Ethernet Equipments Market Innovation Technology Trends</a></p>

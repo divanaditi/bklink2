@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-aminopropyltrimethoxysilane-industry-40-adoption-ysybf/" target="_blank">3 Aminopropyltrimethoxysilane Industry 4.0 Adoption Status</a></p>

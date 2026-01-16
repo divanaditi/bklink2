@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-traffic-controlatc-devices-market-innovation-3083f/" target="_blank">Air Traffic Control(atc) Devices Market Innovation Adoption Barriers</a></p>

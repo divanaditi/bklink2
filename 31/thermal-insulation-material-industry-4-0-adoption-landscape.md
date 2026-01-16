@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-insulation-material-industry-40-adoption-wgste/" target="_blank">Thermal Insulation Material Industry 4.0 Adoption Landscape</a></p>

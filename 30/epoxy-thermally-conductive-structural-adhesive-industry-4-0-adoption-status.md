@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epoxy-thermally-conductive-structural-adhesive-industry-j4rdf/" target="_blank">Epoxy Thermally Conductive Structural Adhesive Industry 4.0 Adoption Status</a></p>

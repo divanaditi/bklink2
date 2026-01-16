@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ammonium-glycyrrhizate-future-readiness-index-1d6gf/" target="_blank">Brazil Ammonium Glycyrrhizate Future Readiness Index</a></p>

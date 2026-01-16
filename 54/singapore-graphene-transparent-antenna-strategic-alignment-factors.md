@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-graphene-transparent-antenna-strategic-hy8uc/" target="_blank">Singapore Graphene Transparent Antenna Strategic Alignment Factors</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-liquid-metal-pumps-industry-40-yy7ee/" target="_blank">High Temperature Liquid Metal Pumps Industry 4.0 Market Adoption</a></p>

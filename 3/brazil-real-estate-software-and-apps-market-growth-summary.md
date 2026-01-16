@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-estate-software-apps-market-growth-v2ydf/" target="_blank">Brazil Real Estate Software and Apps Market Growth Summary</a></p>

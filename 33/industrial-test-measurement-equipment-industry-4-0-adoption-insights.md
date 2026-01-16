@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-test-measurement-equipment-industry-40-adoption-dt3ff/" target="_blank">Industrial Test & Measurement Equipment Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-d-glucose-6-phosphate-dipotassium-salt-cas-5996-17-8-lqobe/" target="_blank">Europe D-glucose-6-phosphate Dipotassium Salt Cas 5996-17-8 Market Green Value Chain Trends</a></p>

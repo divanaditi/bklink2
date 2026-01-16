@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-diethyldodecanamide-cas-3352-87-2-industry-40-adoption-jgeif/" target="_blank">N,n-diethyldodecanamide Cas 3352-87-2 Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vietnam-structural-steel-fabrication-market-dazte/" target="_blank">Vietnam Structural Steel Fabrication Market Market Size 2026 | Leaders, Brands & Supply 2033</a></p>

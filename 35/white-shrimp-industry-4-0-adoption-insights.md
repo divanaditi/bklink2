@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/white-shrimp-industry-40-adoption-insights-axixr-lexus-partners-62gde/" target="_blank">White Shrimp Industry 4.0 Adoption Insights</a></p>

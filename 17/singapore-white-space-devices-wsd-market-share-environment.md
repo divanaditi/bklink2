@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-white-space-devices-wsd-market-share-environment-agozf/" target="_blank">Singapore White Space Devices (WSD) Market Share Environment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-energy-equipment-market-competitive-8okxf/" target="_blank">Singapore Wind Energy Equipment Market Competitive Configuration</a></p>

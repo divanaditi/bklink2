@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-concrete-masonry-unit-cmu-market-segments-revenue-pqbqf/" target="_blank">Europe Concrete Masonry Unit (CMU) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-healthcare-products-market-competitive-qmg7f/" target="_blank">Australia Smart Healthcare Products Market Competitive Environment Snapshot</a></p>

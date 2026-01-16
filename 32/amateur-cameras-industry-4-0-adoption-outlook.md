@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amateur-cameras-industry-40-adoption-outlook-nexa-pulse-media-zznhf/" target="_blank">Amateur Cameras Industry 4.0 Adoption Outlook</a></p>

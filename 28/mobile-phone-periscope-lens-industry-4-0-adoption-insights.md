@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-phone-periscope-lens-industry-40-adoption-9lnzf/" target="_blank">Mobile Phone Periscope Lens Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-casino-equipment-market-readiness-summary-trendvistae-xwevf/" target="_blank">Latin America Casino Equipment Market Readiness Summary</a></p>

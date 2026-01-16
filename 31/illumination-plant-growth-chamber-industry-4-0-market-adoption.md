@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/illumination-plant-growth-chamber-industry-40-market-adoption-vsp7e/" target="_blank">Illumination Plant Growth Chamber Industry 4.0 Market Adoption</a></p>

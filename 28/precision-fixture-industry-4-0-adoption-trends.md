@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-fixture-industry-40-adoption-trends-sxref/" target="_blank">Precision Fixture Industry 4.0 Adoption Trends</a></p>

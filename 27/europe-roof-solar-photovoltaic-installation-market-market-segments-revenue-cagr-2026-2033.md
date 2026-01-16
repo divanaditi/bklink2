@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-roof-solar-photovoltaic-installation-market-luo2f/" target="_blank">Europe Roof Solar Photovoltaic Installation Market Market Segments, Revenue & CAGR 2026-2033</a></p>

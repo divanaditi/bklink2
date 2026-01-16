@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bioresorbable-scaffold-industry-40-adoption-snapshot-strategictrack-tkt8f/" target="_blank">Bioresorbable Scaffold Industry 4.0 Adoption Snapshot</a></p>

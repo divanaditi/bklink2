@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/service-scheduling-software-industry-40-adoption-byywf/" target="_blank">Service Scheduling Software Industry 4.0 Adoption Analysis</a></p>

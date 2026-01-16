@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kaolin-coated-release-paper-industry-40-adoption-nexixe-solutions-wf0ff/" target="_blank">Kaolin Coated Release Paper Industry 4.0 Adoption</a></p>

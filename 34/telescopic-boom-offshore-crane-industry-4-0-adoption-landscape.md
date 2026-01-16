@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telescopic-boom-offshore-crane-industry-40-adoption-landscape-jxrie/" target="_blank">Telescopic Boom Offshore Crane Industry 4.0 Adoption Landscape</a></p>

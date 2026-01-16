@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-specialty-connectors-market-competitive-rtbif/" target="_blank">United Kingdom Specialty Connectors Market Competitive Analysis</a></p>

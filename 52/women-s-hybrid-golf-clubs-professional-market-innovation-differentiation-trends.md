@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-hybrid-golf-clubs-professional-market-innovation-differentiation-noa6e/" target="_blank">Women's Hybrid Golf Clubs Professional Market Innovation Differentiation Trends</a></p>

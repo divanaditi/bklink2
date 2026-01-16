@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pelvic-floor-diagnostic-testing-market-technology-p0nff/" target="_blank">Pelvic Floor Diagnostic Testing Market Technology Adoption Landscape</a></p>

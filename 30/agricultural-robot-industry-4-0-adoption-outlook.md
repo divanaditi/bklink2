@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-robot-industry-40-adoption-outlook-audience-compass-oryie/" target="_blank">Agricultural Robot Industry 4.0 Adoption Outlook</a></p>

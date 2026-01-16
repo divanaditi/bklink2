@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recycled-down-feather-industry-40-adoption-benchmark-co31f/" target="_blank">Recycled Down And Feather Industry 4.0 Adoption Benchmark</a></p>

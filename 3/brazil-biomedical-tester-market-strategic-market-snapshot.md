@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-biomedical-tester-market-strategic-snapshot-lexiqh-holdings-psxmf/" target="_blank">Brazil Biomedical Tester Market Strategic Market Snapshot</a></p>

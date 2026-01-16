@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-red-blue-light-therapy-device-market-innovation-jagff/" target="_blank">Medical Red And Blue Light Therapy Device Market Innovation Landscape</a></p>

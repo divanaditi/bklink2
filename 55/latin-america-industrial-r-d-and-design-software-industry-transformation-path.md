@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-rd-design-software-industry-anlsf/" target="_blank">Latin America Industrial R&d And Design Software Industry Transformation Path</a></p>

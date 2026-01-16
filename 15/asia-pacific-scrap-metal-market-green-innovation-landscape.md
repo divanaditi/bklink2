@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-scrap-metal-market-green-innovation-bedlf/" target="_blank">Asia Pacific Scrap Metal Market Green Innovation Landscape</a></p>

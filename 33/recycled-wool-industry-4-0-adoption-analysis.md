@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recycled-wool-industry-40-adoption-analysis-cip2f/" target="_blank">Recycled Wool Industry 4.0 Adoption Analysis</a></p>

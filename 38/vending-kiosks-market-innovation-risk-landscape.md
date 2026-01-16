@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vending-kiosks-market-innovation-risk-landscape-y70pf/" target="_blank">Vending Kiosks Market Innovation Risk Landscape</a></p>

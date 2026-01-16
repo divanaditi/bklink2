@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-low-temperature-co-fired-ceramics-vvnvf/" target="_blank">Brazil Low Temperature Co fired Ceramics LTCC Market Structure Evolution</a></p>

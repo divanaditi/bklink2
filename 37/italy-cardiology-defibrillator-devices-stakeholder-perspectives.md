@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-cardiology-defibrillator-devices-stakeholder-5uruf/" target="_blank">Italy Cardiology Defibrillator Devices Stakeholder Perspectives</a></p>

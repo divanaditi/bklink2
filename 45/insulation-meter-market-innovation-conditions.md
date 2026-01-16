@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulation-meter-market-innovation-conditions-dtvtf/" target="_blank">Insulation Meter Market Innovation Conditions</a></p>

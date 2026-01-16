@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-end-cellomics-industry-40-adoption-benchmark-oxk0e/" target="_blank">High-end Cellomics Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-deep-learning-machine-vision-market-segments-revenue-vginf/" target="_blank">Europe Deep Learning In Machine Vision Market Market Segments, Revenue & CAGR 2026-2033</a></p>

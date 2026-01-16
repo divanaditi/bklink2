@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-marine-data-recorder-industry-40-adoption-1npkf/" target="_blank">Aerospace And Marine Data Recorder Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uv-curable-resins-market-size-2026-supply-tech-assessment-cjkbe/" target="_blank">UV-Curable Resins Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

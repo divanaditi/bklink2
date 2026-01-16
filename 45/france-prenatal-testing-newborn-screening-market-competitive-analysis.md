@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-prenatal-testing-newborn-screening-market-competitive-obhuf/" target="_blank">France Prenatal Testing & Newborn Screening Market Competitive Analysis</a></p>

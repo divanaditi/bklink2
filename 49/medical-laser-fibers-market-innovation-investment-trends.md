@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-laser-fibers-market-innovation-investment-7ptuf/" target="_blank">Medical Laser Fibers Market Innovation Investment Trends</a></p>

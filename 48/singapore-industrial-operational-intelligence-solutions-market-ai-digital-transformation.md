@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-operational-intelligence-solutions-abqne/" target="_blank">Singapore Industrial Operational Intelligence Solutions Market AI Digital Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-size-c-arm-market-innovation-acceleration-hxkue/" target="_blank">Full Size C-arm Market Innovation Acceleration Trends</a></p>

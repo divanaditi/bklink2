@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/managed-print-services-b2b-professional-kzo7f/" target="_blank">Managed Print Services And B2b Managed Services Professional Industry 4.0 Adoption Trends</a></p>

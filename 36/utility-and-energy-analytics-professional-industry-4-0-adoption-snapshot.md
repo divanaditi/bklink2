@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/utility-energy-analytics-professional-industry-ujjif/" target="_blank">Utility And Energy Analytics Professional Industry 4.0 Adoption Snapshot</a></p>

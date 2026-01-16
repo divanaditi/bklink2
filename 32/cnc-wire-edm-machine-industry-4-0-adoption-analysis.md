@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cnc-wire-edm-machine-industry-40-adoption-analysis-mzuhf/" target="_blank">Cnc Wire Edm Machine Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bluetooth-modules-market-forces-outlook-tl1mf/" target="_blank">Singapore Bluetooth Modules Market Forces and Outlook</a></p>

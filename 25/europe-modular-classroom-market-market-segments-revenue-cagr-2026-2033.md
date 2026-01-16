@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-modular-classroom-market-segments-revenue-cagr-2026-2033-09zzf/" target="_blank">Europe Modular Classroom Market Market Segments, Revenue & CAGR 2026-2033</a></p>

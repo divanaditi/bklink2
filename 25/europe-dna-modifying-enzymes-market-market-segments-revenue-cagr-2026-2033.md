@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dna-modifying-enzymes-market-segments-revenue-cagr-7kdaf/" target="_blank">Europe DNA Modifying Enzymes Market Market Segments, Revenue & CAGR 2026-2033</a></p>

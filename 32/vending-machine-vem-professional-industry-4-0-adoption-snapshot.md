@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vending-machine-vem-professional-industry-40-scjnf/" target="_blank">Vending Machine (vem) Professional Industry 4.0 Adoption Snapshot</a></p>

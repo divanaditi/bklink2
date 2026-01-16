@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-homeland-security-emergency-management-4n2je/" target="_blank">Latin America Homeland Security and Emergency Management Market Power Structure</a></p>

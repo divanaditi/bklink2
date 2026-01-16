@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-outdoor-power-equipment-industry-40-adoption-zg74f/" target="_blank">Smart Outdoor Power Equipment Industry 4.0 Adoption Insights</a></p>

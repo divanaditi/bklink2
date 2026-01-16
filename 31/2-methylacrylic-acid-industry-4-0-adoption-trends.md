@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-methylacrylic-acid-industry-40-adoption-ap28e/" target="_blank">2-methylacrylic Acid Industry 4.0 Adoption Trends</a></p>

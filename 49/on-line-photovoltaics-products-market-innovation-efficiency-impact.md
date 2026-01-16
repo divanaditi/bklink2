@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/on-line-photovoltaics-products-market-innovation-lsixf/" target="_blank">On-line Photovoltaics Products Market Innovation Efficiency Impact</a></p>

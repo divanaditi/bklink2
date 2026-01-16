@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supermarkets-online-market-innovation-dynamics-q6cje/" target="_blank">Supermarkets And Online Supermarkets Market Innovation Dynamics</a></p>

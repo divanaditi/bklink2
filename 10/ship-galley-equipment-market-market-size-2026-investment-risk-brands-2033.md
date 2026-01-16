@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ship-galley-equipment-market-size-2026-investment-octsf/" target="_blank">Ship Galley Equipment Market Market Size 2026 | Investment, Risk & Brands 2033</a></p>

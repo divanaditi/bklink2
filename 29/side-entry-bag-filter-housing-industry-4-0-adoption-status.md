@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/side-entry-bag-filter-housing-industry-40-adoption-svukf/" target="_blank">Side Entry Bag Filter Housing Industry 4.0 Adoption Status</a></p>

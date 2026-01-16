@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sheet-lamination-industry-40-market-adoption-0quxe/" target="_blank">Sheet Lamination Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-colloidal-pectin-bismuth-market-xkw3f/" target="_blank">South Korea Colloidal Pectin Bismuth Market Industry Power Balance</a></p>

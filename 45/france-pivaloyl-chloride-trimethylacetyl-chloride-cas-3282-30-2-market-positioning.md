@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pivaloyl-chloride-trimethylacetyl-cas-3282-30-2-pid0f/" target="_blank">France Pivaloyl Chloride (trimethylacetyl Chloride, Cas 3282-30-2) Market Positioning</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-glasses-frame-industry-40-adoption-landscape-cltif/" target="_blank">Titanium Glasses Frame Industry 4.0 Adoption Landscape</a></p>

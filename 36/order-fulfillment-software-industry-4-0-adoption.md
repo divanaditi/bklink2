@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/order-fulfillment-software-industry-40-adoption-niaof/" target="_blank">Order Fulfillment Software Industry 4.0 Adoption</a></p>

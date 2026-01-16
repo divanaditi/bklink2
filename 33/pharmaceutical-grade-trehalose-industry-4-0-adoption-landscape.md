@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-grade-trehalose-industry-f4j8f/" target="_blank">Pharmaceutical Grade Trehalose Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ptfe-seals-industry-40-adoption-outlook-wuinf/" target="_blank">Ptfe Seals Industry 4.0 Adoption Outlook</a></p>

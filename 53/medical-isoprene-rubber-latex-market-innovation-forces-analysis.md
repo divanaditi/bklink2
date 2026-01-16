@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-isoprene-rubber-latex-market-innovation-9vhaf/" target="_blank">Medical Isoprene Rubber Latex Market Innovation Forces Analysis</a></p>

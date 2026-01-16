@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-earthquake-resistant-building-materials-9djgf/" target="_blank">North America Earthquake-resistant Building Materials Market Executive Summary</a></p>

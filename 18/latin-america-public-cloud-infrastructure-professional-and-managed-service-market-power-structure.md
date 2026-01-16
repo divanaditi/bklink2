@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-public-cloud-infrastructure-professional-ra6ye/" target="_blank">Latin America Public Cloud Infrastructure Professional and Managed Service Market Power Structure</a></p>

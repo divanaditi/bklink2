@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tele-dermatology-industry-40-adoption-trendora-analytics-bg5df/" target="_blank">Tele Dermatology Industry 4.0 Adoption</a></p>

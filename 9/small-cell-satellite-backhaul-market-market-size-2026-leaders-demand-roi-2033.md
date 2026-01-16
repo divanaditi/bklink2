@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-cell-satellite-backhaul-market-size-2026-esnoe/" target="_blank">Small Cell Satellite Backhaul Market Market Size 2026 | Leaders, Demand & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-non-destructive-testing-equipment-ndt-urvee/" target="_blank">Europe Non-Destructive Testing Equipment (NDT) for Concrete Market Market Segments, Revenue & CAGR 2026-2033</a></p>

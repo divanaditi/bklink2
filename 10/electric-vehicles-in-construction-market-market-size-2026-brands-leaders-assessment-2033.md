@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicles-construction-market-size-2026-brands-qnrlf/" target="_blank">Electric Vehicles in Construction Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-natural-colorant-pigment-market-ai-technology-4zv0f/" target="_blank">Japan Natural Colorant (Natural Pigment) Market AI Technology Impact</a></p>

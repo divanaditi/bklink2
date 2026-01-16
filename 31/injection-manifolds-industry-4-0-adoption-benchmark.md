@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/injection-manifolds-industry-40-adoption-benchmark-bbzoe/" target="_blank">Injection Manifolds Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-wheel-coating-industry-40-market-adoption-mpisf/" target="_blank">Automotive Wheel Coating Industry 4.0 Market Adoption</a></p>

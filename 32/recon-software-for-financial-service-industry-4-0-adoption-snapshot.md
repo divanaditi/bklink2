@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recon-software-financial-service-industry-40-adoption-7yiqf/" target="_blank">Recon Software For Financial Service Industry 4.0 Adoption Snapshot</a></p>

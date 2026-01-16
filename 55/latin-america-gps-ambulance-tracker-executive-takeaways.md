@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gps-ambulance-tracker-executive-takeaways-w8rhf/" target="_blank">Latin America Gps Ambulance Tracker Executive Takeaways</a></p>

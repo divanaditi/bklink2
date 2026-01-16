@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-infection-advanced-wound-dressings-industry-qwzrf/" target="_blank">Anti-infection Advanced Wound Dressings Industry 4.0 Adoption Status</a></p>

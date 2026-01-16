@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-travel-agencies-market-ai-long-term-outlook-gmxme/" target="_blank">Singapore Travel Agencies Market AI Long-Term Outlook</a></p>

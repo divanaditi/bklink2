@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-generation-memory-industry-40-adoption-analysis-iw4pf/" target="_blank">Next Generation Memory Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gravel-bike-industry-40-adoption-analysis-circuitscope-analytics-ybuff/" target="_blank">Gravel Bike Industry 4.0 Adoption Analysis</a></p>

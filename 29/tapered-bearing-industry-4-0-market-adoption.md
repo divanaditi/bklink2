@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tapered-bearing-industry-40-market-adoption-optiusf-group-dtmwf/" target="_blank">Tapered Bearing Industry 4.0 Market Adoption</a></p>

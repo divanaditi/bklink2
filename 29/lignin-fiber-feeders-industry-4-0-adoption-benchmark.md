@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lignin-fiber-feeders-industry-40-adoption-benchmark-cb5sf/" target="_blank">Lignin Fiber Feeders Industry 4.0 Adoption Benchmark</a></p>

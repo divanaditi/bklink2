@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-small-grain-sputtering-target-rve1f/" target="_blank">United Kingdom Small Grain Sputtering Target Market End-User Insights</a></p>

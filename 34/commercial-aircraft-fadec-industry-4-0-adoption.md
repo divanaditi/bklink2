@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-aircraft-fadec-industry-40-adoption-mhole/" target="_blank">Commercial Aircraft Fadec Industry 4.0 Adoption</a></p>

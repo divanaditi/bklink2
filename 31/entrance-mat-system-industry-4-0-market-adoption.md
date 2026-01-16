@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/entrance-mat-system-industry-40-market-adoption-decision-dynamic-yvi2f/" target="_blank">Entrance Mat System Industry 4.0 Market Adoption</a></p>

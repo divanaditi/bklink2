@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-therapeutic-drug-monitoring-qteff/" target="_blank">Latin America Therapeutic Drug Monitoring Kit North America Industry Trends</a></p>

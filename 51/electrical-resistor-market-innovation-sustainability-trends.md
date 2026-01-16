@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-resistor-market-innovation-np8rf/" target="_blank">Electrical Resistor Market Innovation Sustainability Trends</a></p>

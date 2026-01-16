@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-function-calibrator-market-innovation-rdxce/" target="_blank">Multi Function Calibrator Market Innovation Readiness Assessment</a></p>

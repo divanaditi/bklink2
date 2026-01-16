@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/image-inspection-machine-industry-40-puh2f/" target="_blank">Image Inspection Machine Industry 4.0 Adoption Snapshot</a></p>

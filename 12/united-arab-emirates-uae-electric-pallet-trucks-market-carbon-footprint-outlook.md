@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-electric-pallet-trucks-kdhkf/" target="_blank">United Arab Emirates (UAE) Electric Pallet Trucks Market Carbon Footprint Outlook</a></p>

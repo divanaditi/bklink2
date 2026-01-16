@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-cell-analysis-software-industry-40-adoption-insights-ovopf/" target="_blank">Single Cell Analysis Software Industry 4.0 Adoption Insights</a></p>

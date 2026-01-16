@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-warehouse-freight-elevators-dl73f/" target="_blank">United Arab Emirates (UAE) Warehouse Freight Elevators Market Environmental Efficiency Outlook</a></p>

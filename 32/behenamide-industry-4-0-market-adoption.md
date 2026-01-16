@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/behenamide-industry-40-market-adoption-perceptix-market-solutions-j67wf/" target="_blank">Behenamide Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-digital-transformation-spending-logistics-nhqqe/" target="_blank">Australia Digital Transformation Spending in Logistics Market Power Structure</a></p>

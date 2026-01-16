@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-database-automation-market-competitive-fhwme/" target="_blank">Latin America Database Automation Market Competitive Positioning Outlook</a></p>

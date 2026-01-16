@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-filtration-membrane-industry-40-adoption-a4qje/" target="_blank">Ceramic Filtration Membrane Industry 4.0 Adoption Landscape</a></p>

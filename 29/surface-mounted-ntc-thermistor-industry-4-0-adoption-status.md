@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-mounted-ntc-thermistor-industry-40-adoption-hzq2f/" target="_blank">Surface Mounted Ntc Thermistor Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnesium-fluoride-cas-7783-40-6-industry-40-adoption-ve2of/" target="_blank">Magnesium Fluoride Cas 7783-40-6 Industry 4.0 Adoption Landscape</a></p>

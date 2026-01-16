@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beryllium-oxide-beo-powder-industry-40-adoption-insights-oduke/" target="_blank">Beryllium Oxide (beo) Powder Industry 4.0 Adoption Insights</a></p>

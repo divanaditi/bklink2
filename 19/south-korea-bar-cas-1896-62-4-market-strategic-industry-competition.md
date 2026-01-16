@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bar-cas-1896-62-4-market-strategic-industry-4othf/" target="_blank">South Korea BAR (CAS 1896-62-4) Market Strategic Industry Competition</a></p>

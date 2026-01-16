@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-rotor-ultralight-helicopter-industry-40-ikewf/" target="_blank">Single-rotor Ultralight Helicopter Industry 4.0 Adoption</a></p>

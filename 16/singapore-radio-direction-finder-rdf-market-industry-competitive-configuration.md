@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-radio-direction-finder-rdf-market-8egqf/" target="_blank">Singapore Radio Direction Finder (RDF) Market Industry Competitive Configuration</a></p>

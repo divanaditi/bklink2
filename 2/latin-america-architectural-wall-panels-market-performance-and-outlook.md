@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-architectural-wall-panels-market-performance-vezef/" target="_blank">Latin America Architectural Wall Panels Market Performance and Outlook</a></p>

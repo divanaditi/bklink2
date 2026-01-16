@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-scotch-yoke-pneumatic-actuators-partnership-gprle/" target="_blank">Italy Scotch-yoke Pneumatic Actuators Partnership Ecosystem</a></p>

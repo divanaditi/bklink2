@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-vegetable-detoxification-cleaning-machines-gs7ne/" target="_blank">Fruit And Vegetable Detoxification Cleaning Machines Industry 4.0 Adoption Landscape</a></p>

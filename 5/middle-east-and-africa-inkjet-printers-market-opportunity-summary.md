@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-inkjet-printers-d23yf/" target="_blank">Middle East and Africa Inkjet Printers Market Opportunity Summary</a></p>

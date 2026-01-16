@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insect-growth-regulator-market-size-2026-demand-ufydf/" target="_blank">Insect Growth Regulator Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

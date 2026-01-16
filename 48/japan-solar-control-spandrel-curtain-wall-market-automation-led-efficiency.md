@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-solar-control-spandrel-curtain-wall-market-automation-led-cy6pf/" target="_blank">Japan Solar Control Spandrel Curtain Wall Market Automation-Led Efficiency</a></p>

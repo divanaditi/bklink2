@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-gas-onsite-generator-industry-tg9ne/" target="_blank">Hydrogen Gas Onsite Generator Industry 4.0 Adoption Landscape</a></p>

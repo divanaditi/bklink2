@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-cv-axles-industry-40-adoption-outlook-viscora-research-fwplf/" target="_blank">Automotive Cv Axles Industry 4.0 Adoption Outlook</a></p>

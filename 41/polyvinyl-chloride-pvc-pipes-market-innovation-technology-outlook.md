@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyvinyl-chloride-pvc-pipes-market-innovation-qlauf/" target="_blank">Polyvinyl Chloride (pvc) Pipes Market Innovation Technology Outlook</a></p>

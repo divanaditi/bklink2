@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isoquinoline-carboxylic-acid-industry-40-adoption-tqu2f/" target="_blank">Isoquinoline Carboxylic Acid Industry 4.0 Adoption Analysis</a></p>

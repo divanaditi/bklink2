@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-emergency-bag-market-ai-automation-outlook-cgttf/" target="_blank">Singapore Emergency Bag Market AI & Automation Outlook</a></p>

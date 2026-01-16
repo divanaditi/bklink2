@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-general-gasoline-generator-set-market-y7xif/" target="_blank">North America General Gasoline Generator Set Market Climate Risk Landscape</a></p>

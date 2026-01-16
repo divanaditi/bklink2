@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-consumer-goods-marketing-software-market-oxqsf/" target="_blank">Canada Consumer Goods Marketing Software Market Buyer Analysis</a></p>

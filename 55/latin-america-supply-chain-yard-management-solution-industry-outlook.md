@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-supply-chain-yard-management-solution-industry-ji9ef/" target="_blank">Latin America Supply Chain Yard Management Solution Industry Outlook</a></p>

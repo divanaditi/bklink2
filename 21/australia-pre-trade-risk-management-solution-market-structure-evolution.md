@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-pre-trade-risk-management-solution-market-tybme/" target="_blank">Australia Pre Trade Risk Management Solution Market Structure Evolution</a></p>

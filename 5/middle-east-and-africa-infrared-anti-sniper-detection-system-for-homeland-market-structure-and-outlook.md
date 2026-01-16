@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-infrared-anti-sniper-bcxdf/" target="_blank">Middle East and Africa Infrared Anti sniper Detection System For Homeland Market Structure and Outlook</a></p>

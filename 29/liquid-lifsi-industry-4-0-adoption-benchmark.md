@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-lifsi-industry-40-adoption-benchmark-lexoni-solutions-vbjtf/" target="_blank">Liquid Lifsi Industry 4.0 Adoption Benchmark</a></p>

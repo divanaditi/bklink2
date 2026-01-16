@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-emc-testing-market-power-analysis-lexiqf-truex-labs-ygsze/" target="_blank">Australia EMC testing Market Power Analysis</a></p>

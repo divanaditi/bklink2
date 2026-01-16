@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-powerful-data-services-market-innovation-pipeline-lbjnf/" target="_blank">France Powerful Data Services Market Innovation Pipeline</a></p>

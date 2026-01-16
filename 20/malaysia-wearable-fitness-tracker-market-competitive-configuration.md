@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wearable-fitness-tracker-market-competitive-or0yf/" target="_blank">Malaysia Wearable Fitness Tracker Market Competitive Configuration</a></p>

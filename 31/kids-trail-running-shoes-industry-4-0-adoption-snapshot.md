@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kids-trail-running-shoes-industry-40-adoption-snapshot-yfsye/" target="_blank">Kids Trail Running Shoes Industry 4.0 Adoption Snapshot</a></p>

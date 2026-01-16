@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nordics-road-freight-transport-market-size-y6kye/" target="_blank">Nordics Road Freight Transport Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

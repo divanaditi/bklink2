@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-power-microwave-hpm-weapon-market-innovation-zsepe/" target="_blank">High-power Microwave (hpm) Weapon Market Innovation Strategy Outlook</a></p>

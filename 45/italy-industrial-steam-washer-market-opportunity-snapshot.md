@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-industrial-steam-washer-market-opportunity-esbvf/" target="_blank">Italy Industrial Steam Washer Market Opportunity Snapshot</a></p>

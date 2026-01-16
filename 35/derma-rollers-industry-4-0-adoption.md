@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/derma-rollers-industry-40-adoption-lexiqk-quantyn-network-xyihe/" target="_blank">Derma Rollers Industry 4.0 Adoption</a></p>

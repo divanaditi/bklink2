@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ibudilast-industry-40-adoption-snapshot-datastream-analytics-wvmwe/" target="_blank">Ibudilast Industry 4.0 Adoption Snapshot</a></p>

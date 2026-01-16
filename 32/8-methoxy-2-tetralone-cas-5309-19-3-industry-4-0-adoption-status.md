@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/8-methoxy-2-tetralone-cas-5309-19-3-industry-bhewf/" target="_blank">8-methoxy-2-tetralone Cas 5309-19-3 Industry 4.0 Adoption Status</a></p>

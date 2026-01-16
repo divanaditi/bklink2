@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2n-dimethyl-n-33-diphenylpropyl-1-amino-2-propan-k74sf/" target="_blank">2,n-dimethyl-n-(3,3-diphenylpropyl)-1-amino-2-propanol Cas 100442-33-9 Market Innovation Structural Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-bacterial-fermentation-extracts-market-innovation-mbeuf/" target="_blank">Korea Bacterial Fermentation Extracts Market Innovation Competitive Impact</a></p>

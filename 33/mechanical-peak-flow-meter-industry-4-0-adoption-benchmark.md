@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanical-peak-flow-meter-industry-40-adoption-benchmark-i6iqf/" target="_blank">Mechanical Peak Flow Meter Industry 4.0 Adoption Benchmark</a></p>

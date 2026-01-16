@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-commodity-trading-transaction-risk-management-ctrm-q8foe/" target="_blank">Australia Commodity Trading, Transaction, and Risk Management (CTRM) Software Market Competitive Environment Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-industrial-ct-system-market-esg-performance-8ogze/" target="_blank">France Korea Industrial Ct System Market ESG Performance Trends</a></p>

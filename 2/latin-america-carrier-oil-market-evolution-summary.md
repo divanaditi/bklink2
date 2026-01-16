@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carrier-oil-market-evolution-vpsef/" target="_blank">Latin America Carrier Oil Market Evolution Summary</a></p>

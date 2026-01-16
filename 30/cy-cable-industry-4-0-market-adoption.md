@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cy-cable-industry-40-market-adoption-leap-quantum-finance-ghwyf/" target="_blank">Cy Cable Industry 4.0 Market Adoption</a></p>

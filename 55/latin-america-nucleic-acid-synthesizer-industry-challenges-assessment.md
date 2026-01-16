@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nucleic-acid-synthesizer-industry-challenges-ra6of/" target="_blank">Latin America Nucleic Acid Synthesizer Industry Challenges Assessment</a></p>

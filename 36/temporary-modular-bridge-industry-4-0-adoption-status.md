@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temporary-modular-bridge-industry-40-adoption-uygjf/" target="_blank">Temporary Modular Bridge Industry 4.0 Adoption Status</a></p>

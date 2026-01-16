@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-c-band-satellite-transponders-market-fk6sf/" target="_blank">Singapore C-Band Satellite Transponders Market Strategic Competition Outlook</a></p>

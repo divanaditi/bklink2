@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-serializer-deserializer-market-environmental-iz5if/" target="_blank">Japan Serializer And Deserializer Market Environmental Impact Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-portable-dermatoscope-market-competitive-k9kce/" target="_blank">Australia Portable Dermatoscope Market Competitive Maturity Outlook</a></p>

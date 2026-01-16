@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-masonry-coating-market-competitive-intensity-5mh3f/" target="_blank">Singapore Masonry Coating Market Competitive Intensity Evaluation</a></p>

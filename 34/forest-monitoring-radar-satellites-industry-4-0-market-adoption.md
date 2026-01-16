@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forest-monitoring-radar-satellites-industry-40-market-7s08e/" target="_blank">Forest Monitoring Radar Satellites Industry 4.0 Market Adoption</a></p>

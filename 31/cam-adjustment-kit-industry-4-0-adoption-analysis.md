@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cam-adjustment-kit-industry-40-adoption-analysis-q6pye/" target="_blank">Cam Adjustment Kit Industry 4.0 Adoption Analysis</a></p>

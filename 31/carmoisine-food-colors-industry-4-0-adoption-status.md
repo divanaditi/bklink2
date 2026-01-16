@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carmoisine-food-colors-industry-40-adoption-vd6ie/" target="_blank">Carmoisine Food Colors Industry 4.0 Adoption Status</a></p>

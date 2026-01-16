@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-cad-industry-40-adoption-insights-gud5f/" target="_blank">Industrial Cad Industry 4.0 Adoption Insights</a></p>

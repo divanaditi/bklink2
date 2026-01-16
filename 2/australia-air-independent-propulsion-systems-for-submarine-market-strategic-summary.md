@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-air-independent-propulsion-systems-k8w5f/" target="_blank">Australia Air Independent Propulsion Systems for Submarine Market Strategic Summary</a></p>

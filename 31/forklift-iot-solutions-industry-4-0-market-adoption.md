@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/forklift-iot-solutions-industry-40-market-adoption-0lgne/" target="_blank">Forklift Iot Solutions Industry 4.0 Market Adoption</a></p>

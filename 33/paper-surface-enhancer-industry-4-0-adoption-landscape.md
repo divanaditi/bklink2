@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-surface-enhancer-industry-40-adoption-envgf/" target="_blank">Paper Surface Enhancer Industry 4.0 Adoption Landscape</a></p>

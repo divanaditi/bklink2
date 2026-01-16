@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sanitary-pad-tampon-period-cup-professional-sfqef/" target="_blank">Sanitary Pad, Tampon And Period Cup Professional Industry 4.0 Adoption Snapshot</a></p>

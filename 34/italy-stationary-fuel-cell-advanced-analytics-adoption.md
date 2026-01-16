@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-stationary-fuel-cell-advanced-analytics-adoption-skaee/" target="_blank">Italy Stationary Fuel Cell Advanced Analytics Adoption</a></p>

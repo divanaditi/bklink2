@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-bean-bag-industry-40-adoption-benchmark-growedge-learning-rkprf/" target="_blank">Outdoor Bean Bag Industry 4.0 Adoption Benchmark</a></p>

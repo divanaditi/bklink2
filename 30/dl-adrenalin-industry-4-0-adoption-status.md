@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dl-adrenalin-industry-40-adoption-status-innovations-horizon-market-u27gf/" target="_blank">Dl-adrenalin Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-infrastructure-capacity-planning-tools-market-tokne/" target="_blank">Europe Infrastructure Capacity Planning Tools Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

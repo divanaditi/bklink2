@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/global-non-residential-building-construction-market-size-vgqxe/" target="_blank">Global Non-residential Building Construction Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

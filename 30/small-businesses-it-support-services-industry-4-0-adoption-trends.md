@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-businesses-support-services-industry-40-adoption-iwbaf/" target="_blank">Small Businesses It Support Services Industry 4.0 Adoption Trends</a></p>

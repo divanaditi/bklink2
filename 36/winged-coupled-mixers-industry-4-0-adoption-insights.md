@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/winged-coupled-mixers-industry-40-adoption-insights-xf69f/" target="_blank">Winged Coupled Mixers Industry 4.0 Adoption Insights</a></p>

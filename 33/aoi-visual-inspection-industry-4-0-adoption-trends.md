@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aoi-visual-inspection-industry-40-adoption-trends-optionc-partners-waihf/" target="_blank">Aoi Visual Inspection Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/varicose-vein-treatment-laser-industry-40-adoption-9qnjf/" target="_blank">Varicose Vein Treatment Laser Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mirrorless-lenses-market-competition-assessment-3ybif/" target="_blank">Singapore Mirrorless Lenses Market Competition Assessment</a></p>

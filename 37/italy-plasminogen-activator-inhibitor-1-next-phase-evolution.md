@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-plasminogen-activator-inhibitor-1-next-phase-jocgf/" target="_blank">Italy Plasminogen Activator Inhibitor 1 Next-Phase Evolution</a></p>

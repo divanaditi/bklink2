@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rimexolone-api-industry-40-adoption-retail-vista-research-zjahf/" target="_blank">Rimexolone Api Industry 4.0 Adoption</a></p>

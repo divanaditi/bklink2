@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monofocal-iol-market-innovation-forces-analysis-t6h3f/" target="_blank">Monofocal Iol Market Innovation Forces Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-halal-eye-shadow-industry-40-adoption-trends-relzf/" target="_blank">Covid-19 Halal Eye Shadow Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-emissions-management-software-market-automation-ilspe/" target="_blank">Singapore Emissions Management Software Market Automation Market Evolution</a></p>

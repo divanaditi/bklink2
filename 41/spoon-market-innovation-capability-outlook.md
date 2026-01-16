@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spoon-market-innovation-capability-outlook-lltef/" target="_blank">Spoon Market Innovation Capability Outlook</a></p>

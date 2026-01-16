@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-sewing-machine-industry-40-adoption-outlook-cmt8e/" target="_blank">Electric Sewing Machine Industry 4.0 Adoption Outlook</a></p>

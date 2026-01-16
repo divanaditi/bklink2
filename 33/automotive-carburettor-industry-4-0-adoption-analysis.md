@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-carburettor-industry-40-adoption-ixijf/" target="_blank">Automotive Carburettor Industry 4.0 Adoption Analysis</a></p>

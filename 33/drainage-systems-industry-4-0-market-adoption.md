@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drainage-systems-industry-40-market-adoption-innovagrowth-solutions-stasf/" target="_blank">Drainage Systems Industry 4.0 Market Adoption</a></p>

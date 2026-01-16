@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wind-turbine-rotor-blade-market-industry-chayf/" target="_blank">Malaysia Wind Turbine Rotor Blade Market Industry Rivalry Dynamics</a></p>

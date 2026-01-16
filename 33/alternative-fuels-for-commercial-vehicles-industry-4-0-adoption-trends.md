@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternative-fuels-commercial-vehicles-industry-40-adoption-bd0qf/" target="_blank">Alternative Fuels For Commercial Vehicles Industry 4.0 Adoption Trends</a></p>

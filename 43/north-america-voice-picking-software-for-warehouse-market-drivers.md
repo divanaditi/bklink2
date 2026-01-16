@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-voice-picking-software-warehouse-9cghf/" target="_blank">North America Voice Picking Software For Warehouse Market Drivers</a></p>

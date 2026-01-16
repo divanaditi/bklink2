@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-k-feldspar-industry-40-adoption-outlook-kcoaf/" target="_blank">Middle East K-feldspar Industry 4.0 Adoption Outlook</a></p>

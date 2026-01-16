@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/axis-goniometric-stage-market-innovation-structural-impact-luhff/" target="_blank">? Axis Goniometric Stage Market Innovation Structural Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-nitrobenzaldehyde-industry-40-adoption-analysis-quantusd-group-vru4f/" target="_blank">3-nitrobenzaldehyde Industry 4.0 Adoption Analysis</a></p>

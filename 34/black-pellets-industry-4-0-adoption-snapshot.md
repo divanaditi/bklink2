@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/black-pellets-industry-40-adoption-snapshot-lexexz-labs-ai85e/" target="_blank">Black Pellets Industry 4.0 Adoption Snapshot</a></p>

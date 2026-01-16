@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluoroelastomer-fluoropolymer-industry-40-adoption-focusforesight-d6lre/" target="_blank">Fluoroelastomer And Fluoropolymer Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-2d-x-ray-inspection-system-market-strategic-7azcf/" target="_blank">North America 2d X-ray Inspection System Market Strategic Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-solar-backplane-market-green-infrastructure-zuecf/" target="_blank">Spain Solar Backplane Market Green Infrastructure Trends</a></p>

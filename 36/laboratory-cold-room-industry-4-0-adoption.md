@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-cold-room-industry-40-adoption-axuso-zentiq-labs-ejpyf/" target="_blank">Laboratory Cold Room Industry 4.0 Adoption</a></p>

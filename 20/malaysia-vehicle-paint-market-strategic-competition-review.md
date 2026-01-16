@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-vehicle-paint-market-strategic-competition-fqhzf/" target="_blank">Malaysia Vehicle Paint Market Strategic Competition Review</a></p>

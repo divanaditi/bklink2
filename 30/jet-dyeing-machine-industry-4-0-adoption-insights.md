@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jet-dyeing-machine-industry-40-adoption-insights-consumer-patterns-uodee/" target="_blank">Jet Dyeing Machine Industry 4.0 Adoption Insights</a></p>

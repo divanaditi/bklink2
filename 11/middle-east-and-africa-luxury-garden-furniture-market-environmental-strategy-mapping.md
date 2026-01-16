@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-luxury-garden-furniture-market-folef/" target="_blank">Middle East and Africa Luxury Garden Furniture Market Environmental Strategy Mapping</a></p>

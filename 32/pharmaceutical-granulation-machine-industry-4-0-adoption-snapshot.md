@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-granulation-machine-industry-bt8ef/" target="_blank">Pharmaceutical Granulation Machine Industry 4.0 Adoption Snapshot</a></p>

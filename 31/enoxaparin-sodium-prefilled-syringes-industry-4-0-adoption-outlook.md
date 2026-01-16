@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enoxaparin-sodium-prefilled-syringes-industry-40-adoption-hhspf/" target="_blank">Enoxaparin Sodium Prefilled Syringes Industry 4.0 Adoption Outlook</a></p>

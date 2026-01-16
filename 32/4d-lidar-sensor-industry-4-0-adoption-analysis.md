@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4d-lidar-sensor-industry-40-adoption-analysis-trendxploreinsights-tijof/" target="_blank">4d Lidar Sensor Industry 4.0 Adoption Analysis</a></p>

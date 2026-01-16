@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-liquid-chromatographs-executive-takeaways-wmaxc/" target="_blank">Singapore Liquid Chromatographs Executive Takeaways</a></p>

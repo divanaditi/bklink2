@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-center-pivot-irrigation-systems-market-strategic-tpesf/" target="_blank">Latin America Center Pivot Irrigation Systems Market Strategic Market Summary</a></p>

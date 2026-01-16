@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neuroscience-medical-devices-industry-40-adoption-status-kgnif/" target="_blank">Neuroscience Medical Devices Industry 4.0 Adoption Status</a></p>

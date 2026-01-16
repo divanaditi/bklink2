@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-adhesive-tape-market-innovation-opportunity-outlook-toqne/" target="_blank">Surgical Adhesive Tape Market Innovation Opportunity Outlook</a></p>

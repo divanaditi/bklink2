@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-automotive-engine-pistons-industry-40-adoption-xgu3f/" target="_blank">Korea Automotive Engine Pistons Industry 4.0 Adoption Benchmark</a></p>

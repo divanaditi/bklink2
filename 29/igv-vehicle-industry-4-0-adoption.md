@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/igv-vehicle-industry-40-adoption-insightzen-1-vporf/" target="_blank">Igv Vehicle Industry 4.0 Adoption</a></p>

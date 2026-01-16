@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-holter-recorders-market-snapshot-fqtjf/" target="_blank">Brazil Holter Recorders Market Snapshot and Highlights</a></p>

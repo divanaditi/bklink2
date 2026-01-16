@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hot-melt-glue-melters-market-environmental-ujrge/" target="_blank">France Hot Melt Glue Melters Market Environmental Efficiency Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/washing-robots-pig-barns-industry-40-adoption-gue2f/" target="_blank">Washing Robots For Pig Barns Industry 4.0 Adoption</a></p>

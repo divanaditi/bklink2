@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-power-transmission-metal-sprocket-sme-adoption-zyyxf/" target="_blank">Australia Power Transmission Metal Sprocket SME Adoption Landscape</a></p>

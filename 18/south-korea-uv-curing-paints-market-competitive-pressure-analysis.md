@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-uv-curing-paints-market-competitive-pressure-ulzbf/" target="_blank">South Korea UV Curing Paints Market Competitive Pressure Analysis</a></p>

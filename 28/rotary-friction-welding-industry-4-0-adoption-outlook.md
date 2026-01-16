@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-friction-welding-industry-40-adoption-outlook-uksqf/" target="_blank">Rotary Friction Welding Industry 4.0 Adoption Outlook</a></p>

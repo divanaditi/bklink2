@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bean-thresher-industry-40-adoption-snapshot-cztff/" target="_blank">Bean Thresher Industry 4.0 Adoption Snapshot</a></p>

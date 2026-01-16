@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-2wd-farm-tractors-market-segments-prh2e/" target="_blank">Europe 2wd Farm Tractors Market Market Segments, Revenue & CAGR 2026-2033</a></p>

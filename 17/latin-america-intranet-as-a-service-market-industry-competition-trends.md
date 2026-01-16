@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intranet-service-market-zztse/" target="_blank">Latin America Intranet as a Service Market Industry Competition Trends</a></p>

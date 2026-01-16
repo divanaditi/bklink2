@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-blood-collection-systems-market-automation-lpone/" target="_blank">Japan Blood Collection Systems Market Automation Landscape Analysis</a></p>

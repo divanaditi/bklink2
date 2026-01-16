@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-financing-platform-smbs-industry-40-adoption-ujcdf/" target="_blank">Online Financing Platform For Smbs Industry 4.0 Adoption Analysis</a></p>

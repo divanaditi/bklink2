@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-marking-labeling-ysume/" target="_blank">Australia Industrial Marking and Labeling System Market Competitive Maturity Assessment</a></p>

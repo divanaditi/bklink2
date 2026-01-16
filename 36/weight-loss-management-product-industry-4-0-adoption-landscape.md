@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weight-loss-management-product-industry-40-adoption-ncakf/" target="_blank">Weight Loss Management Product Industry 4.0 Adoption Landscape</a></p>

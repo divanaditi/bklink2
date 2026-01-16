@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-emissions-management-software-market-zl48e/" target="_blank">Australia Emissions Management Software Market Industry Competitive Balance</a></p>

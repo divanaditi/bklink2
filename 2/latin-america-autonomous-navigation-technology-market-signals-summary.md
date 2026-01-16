@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-autonomous-navigation-technology-market-x88jf/" target="_blank">Latin America Autonomous Navigation Technology Market Signals Summary</a></p>

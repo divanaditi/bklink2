@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compound-semiconductor-rf-chips-industry-40-market-tpqbe/" target="_blank">Compound Semiconductor Rf Chips Industry 4.0 Market Adoption</a></p>

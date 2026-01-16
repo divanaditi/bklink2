@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fragrant-long-grain-rice-market-industry-oo3wf/" target="_blank">Singapore Fragrant and Long Grain Rice Market Industry Structure Trends</a></p>

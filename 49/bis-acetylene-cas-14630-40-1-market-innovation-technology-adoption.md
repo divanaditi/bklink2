@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bis-acetylene-cas-14630-40-1-market-innovation-sii5f/" target="_blank">Bis Acetylene Cas 14630-40-1 Market Innovation Technology Adoption</a></p>

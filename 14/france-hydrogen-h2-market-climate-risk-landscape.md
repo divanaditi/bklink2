@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hydrogen-h2-market-climate-risk-landscape-the-startup-radar-yczte/" target="_blank">France Hydrogen (h2) Market Climate Risk Landscape</a></p>

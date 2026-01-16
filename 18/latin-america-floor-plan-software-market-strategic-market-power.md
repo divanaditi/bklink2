@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-floor-plan-software-market-strategic-sk4ge/" target="_blank">Latin America Floor Plan Software Market Strategic Market Power</a></p>

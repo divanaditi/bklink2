@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4d-cinema-industry-40-adoption-benchmark-optiiql-axon-global-cubsf/" target="_blank">4d Cinema Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-outsource-investigative-resource-market-jbqwf/" target="_blank">Brazil Outsource Investigative Resource Market Implications Overview</a></p>

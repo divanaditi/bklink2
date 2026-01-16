@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrite-shielding-sheet-industry-40-adoption-lexerw-optial-holdings-qu6pf/" target="_blank">Ferrite Shielding Sheet Industry 4.0 Adoption</a></p>

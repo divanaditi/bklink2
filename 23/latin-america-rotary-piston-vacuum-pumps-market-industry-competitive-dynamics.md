@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rotary-piston-vacuum-pumps-market-vf1uf/" target="_blank">Latin America Rotary Piston Vacuum Pumps Market Industry Competitive Dynamics</a></p>

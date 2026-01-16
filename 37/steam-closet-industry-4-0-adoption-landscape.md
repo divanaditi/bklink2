@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-closet-industry-40-adoption-landscape-datapulsemarketiq-lcsff/" target="_blank">Steam Closet Industry 4.0 Adoption Landscape</a></p>

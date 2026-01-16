@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seeds-professional-market-innovation-cost-dynamics-eri0f/" target="_blank">Seeds Professional Market Innovation Cost Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-re-aluminum-cable-market-industry-piixf/" target="_blank">Singapore RE Aluminum Cable Market Industry Power Balance</a></p>

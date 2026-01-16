@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiology-information-systems-market-size-2026-pm0ue/" target="_blank">Cardiology Information Systems Market Market Size 2026 | Risk, ROI & Brands 2033</a></p>

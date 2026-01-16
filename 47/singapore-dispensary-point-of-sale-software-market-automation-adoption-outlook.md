@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dispensary-point-of-sale-sxree/" target="_blank">Singapore Dispensary Point-of-sale Software Market Automation Adoption Outlook</a></p>

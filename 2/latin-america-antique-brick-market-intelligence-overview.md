@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-antique-brick-market-intelligence-3w7bf/" target="_blank">Latin America Antique Brick Market Intelligence Overview</a></p>

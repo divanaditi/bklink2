@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/time-lapse-system-embryo-incubation-market-innovation-fedre/" target="_blank">Time-lapse System For Embryo Incubation Market Innovation Industry Outlook</a></p>

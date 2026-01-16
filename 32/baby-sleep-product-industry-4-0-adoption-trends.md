@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-sleep-product-industry-40-adoption-4rkff/" target="_blank">Baby Sleep Product Industry 4.0 Adoption Trends</a></p>

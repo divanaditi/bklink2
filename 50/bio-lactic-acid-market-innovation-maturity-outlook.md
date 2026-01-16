@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-lactic-acid-market-innovation-maturity-outlook-0zxte/" target="_blank">Bio-lactic Acid Market Innovation Maturity Outlook</a></p>

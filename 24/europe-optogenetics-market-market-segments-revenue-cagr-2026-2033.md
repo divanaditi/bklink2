@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-optogenetics-market-segments-revenue-6vjjf/" target="_blank">Europe Optogenetics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

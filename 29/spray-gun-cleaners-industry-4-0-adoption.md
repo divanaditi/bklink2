@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-gun-cleaners-industry-40-adoption-stratald-solutions-9hawf/" target="_blank">Spray Gun Cleaners Industry 4.0 Adoption</a></p>

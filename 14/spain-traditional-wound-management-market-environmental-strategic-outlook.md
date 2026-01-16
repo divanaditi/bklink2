@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-traditional-wound-management-market-jv9cf/" target="_blank">Spain Traditional Wound Management Market Environmental Strategic Outlook</a></p>

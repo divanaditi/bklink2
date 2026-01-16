@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-1030nm-single-frequency-laser-market-segments-hyx8f/" target="_blank">Europe 1030nm Single Frequency Laser Market Market Segments, Revenue & CAGR 2026-2033</a></p>

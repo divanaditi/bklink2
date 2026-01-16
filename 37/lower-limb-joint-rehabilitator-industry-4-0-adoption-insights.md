@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lower-limb-joint-rehabilitator-industry-40-adoption-iiiec/" target="_blank">Lower Limb Joint Rehabilitator Industry 4.0 Adoption Insights</a></p>

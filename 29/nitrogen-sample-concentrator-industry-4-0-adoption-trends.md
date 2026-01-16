@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrogen-sample-concentrator-industry-40-adoption-l7qff/" target="_blank">Nitrogen Sample Concentrator Industry 4.0 Adoption Trends</a></p>

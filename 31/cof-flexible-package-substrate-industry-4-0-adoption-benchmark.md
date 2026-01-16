@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cof-flexible-package-substrate-industry-40-adoption-benchmark-xakje/" target="_blank">Cof Flexible Package Substrate Industry 4.0 Adoption Benchmark</a></p>

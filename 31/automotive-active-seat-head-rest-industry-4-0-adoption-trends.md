@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-active-seat-head-rest-industry-40-adoption-trends-sdhce/" target="_blank">Automotive Active Seat Head Rest Industry 4.0 Adoption Trends</a></p>

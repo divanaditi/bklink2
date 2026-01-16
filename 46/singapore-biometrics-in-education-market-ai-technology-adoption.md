@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-biometrics-education-market-ai-technology-wclye/" target="_blank">Singapore Biometrics in Education Market AI Technology Adoption</a></p>

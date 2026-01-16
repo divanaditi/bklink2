@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diamond-abrasive-film-industry-40-adoption-outlook-lexiqh-group-jcble/" target="_blank">Diamond Abrasive Film Industry 4.0 Adoption Outlook</a></p>

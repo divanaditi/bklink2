@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-low-medium-voltage-inverters-market-o2wff/" target="_blank">Malaysia Low and Medium-voltage Inverters Market AI Integration Outlook</a></p>

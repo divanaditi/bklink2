@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-diagnostics-scanner-market-green-value-krp7f/" target="_blank">Malaysia Automotive Diagnostics Scanner Market Green Value Chain Trends</a></p>

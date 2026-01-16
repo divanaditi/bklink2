@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-product-market-innovation-cost-optimization-qkquf/" target="_blank">Household Product Market Innovation Cost Optimization</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-sensing-cameras-industry-40-adoption-dibbf/" target="_blank">3d Sensing Cameras Industry 4.0 Adoption Trends</a></p>

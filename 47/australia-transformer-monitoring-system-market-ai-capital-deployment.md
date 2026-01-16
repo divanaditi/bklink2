@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-transformer-monitoring-system-ujh5f/" target="_blank">Australia Transformer Monitoring System Market AI Capital Deployment</a></p>

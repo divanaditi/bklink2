@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-wire-cutter-industry-40-adoption-outlook-vuaif/" target="_blank">Hand Wire Cutter Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automobile-sheet-spring-assembly-industry-40-adoption-vndxf/" target="_blank">Automobile Sheet Spring Assembly Industry 4.0 Adoption</a></p>

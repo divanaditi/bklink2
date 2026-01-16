@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-2-3-difluoro-4-methylbenzoic-acid-cas-261763-37-5-vetyc/" target="_blank">Singapore 2 3-difluoro-4-methylbenzoic Acid Cas 261763-37-5 Technology Adoption Analysis</a></p>

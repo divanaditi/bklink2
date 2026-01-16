@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eastern-europe-construction-market-size-2026-technology-ksuif/" target="_blank">Eastern Europe Construction Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

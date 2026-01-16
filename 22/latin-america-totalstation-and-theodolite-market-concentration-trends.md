@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-totalstation-theodolite-market-concentration-siysf/" target="_blank">Latin America Totalstation and Theodolite Market Concentration Trends</a></p>

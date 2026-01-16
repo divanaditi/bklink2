@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pay-per-click-ppc-industry-40-adoption-outlook-w6ptf/" target="_blank">Pay-per-click (ppc) Industry 4.0 Adoption Outlook</a></p>

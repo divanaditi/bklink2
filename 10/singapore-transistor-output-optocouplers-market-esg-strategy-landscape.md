@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-transistor-output-optocouplers-market-4mbtf/" target="_blank">Singapore Transistor Output Optocouplers Market ESG Strategy Landscape</a></p>

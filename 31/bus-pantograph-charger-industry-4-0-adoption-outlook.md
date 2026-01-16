@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bus-pantograph-charger-industry-40-adoption-outlook-dph2f/" target="_blank">Bus Pantograph Charger Industry 4.0 Adoption Outlook</a></p>

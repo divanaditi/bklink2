@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shimizu-concrete-market-innovation-structure-ithxf/" target="_blank">Shimizu Concrete Market Innovation Structure</a></p>

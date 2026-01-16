@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-automotive-heated-glass-market-t0gff/" target="_blank">United States Automotive Heated Glass Market Green Operations Landscape</a></p>

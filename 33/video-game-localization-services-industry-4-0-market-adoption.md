@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-game-localization-services-industry-ckenf/" target="_blank">Video Game Localization Services Industry 4.0 Market Adoption</a></p>

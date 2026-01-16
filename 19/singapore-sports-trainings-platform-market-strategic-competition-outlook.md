@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sports-trainings-platform-market-strategic-wmmvf/" target="_blank">Singapore Sports Trainings Platform Market Strategic Competition Outlook</a></p>

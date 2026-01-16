@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tubing-anchor-market-concentration-trends-hzire/" target="_blank">Brazil Tubing Anchor Market Concentration Trends</a></p>

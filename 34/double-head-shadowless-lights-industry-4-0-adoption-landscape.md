@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-head-shadowless-lights-industry-40-adoption-landscape-g2due/" target="_blank">Double Head Shadowless Lights Industry 4.0 Adoption Landscape</a></p>

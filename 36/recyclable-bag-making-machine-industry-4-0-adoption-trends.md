@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recyclable-bag-making-machine-industry-40-adoption-trends-pmw3f/" target="_blank">Recyclable Bag Making Machine Industry 4.0 Adoption Trends</a></p>

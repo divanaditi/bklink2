@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-golf-range-finder-platform-integration-n5fzf/" target="_blank">Italy Golf Range Finder Platform Integration Trends</a></p>

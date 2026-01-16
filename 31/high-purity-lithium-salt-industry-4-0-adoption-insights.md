@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-lithium-salt-industry-40-adoption-insights-rcn4e/" target="_blank">High Purity Lithium Salt Industry 4.0 Adoption Insights</a></p>

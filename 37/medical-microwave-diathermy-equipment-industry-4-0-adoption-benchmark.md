@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-microwave-diathermy-equipment-industry-bfocc/" target="_blank">Medical Microwave Diathermy Equipment Industry 4.0 Adoption Benchmark</a></p>

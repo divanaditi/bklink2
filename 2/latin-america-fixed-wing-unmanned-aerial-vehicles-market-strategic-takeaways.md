@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fixed-wing-unmanned-aerial-vehicles-gg0nf/" target="_blank">Latin America Fixed Wing Unmanned Aerial Vehicles Market Strategic Takeaways</a></p>

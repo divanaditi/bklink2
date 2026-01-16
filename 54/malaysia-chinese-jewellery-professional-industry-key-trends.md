@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-chinese-jewellery-professional-industry-key-gtnoc/" target="_blank">Malaysia Chinese Jewellery Professional Industry Key Trends</a></p>

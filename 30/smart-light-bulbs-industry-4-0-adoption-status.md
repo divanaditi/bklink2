@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-light-bulbs-industry-40-adoption-status-researchwave-market-dcmwf/" target="_blank">Smart Light Bulbs Industry 4.0 Adoption Status</a></p>

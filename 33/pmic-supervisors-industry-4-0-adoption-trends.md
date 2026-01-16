@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pmic-supervisors-industry-40-adoption-trends-quantush-group-iyoyf/" target="_blank">Pmic Supervisors Industry 4.0 Adoption Trends</a></p>

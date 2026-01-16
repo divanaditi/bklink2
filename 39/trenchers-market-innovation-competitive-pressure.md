@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trenchers-market-innovation-competitive-pressure-hitif/" target="_blank">Trenchers Market Innovation Competitive Pressure</a></p>

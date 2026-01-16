@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-compact-anesthesia-machine-industry-40-tecnf/" target="_blank">Pet Compact Anesthesia Machine Industry 4.0 Adoption Insights</a></p>

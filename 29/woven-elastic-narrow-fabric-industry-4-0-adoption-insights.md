@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/woven-elastic-narrow-fabric-industry-40-adoption-xrcvf/" target="_blank">Woven Elastic Narrow Fabric Industry 4.0 Adoption Insights</a></p>

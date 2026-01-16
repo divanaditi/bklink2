@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sizing-edge-bander-industry-40-adoption-marketwise-analytics-market-h6bof/" target="_blank">Sizing Edge Bander Industry 4.0 Adoption</a></p>

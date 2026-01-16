@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-porous-ceramics-market-demand-future-scope-cagr-ns8oe/" target="_blank">Europe Porous Ceramics Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

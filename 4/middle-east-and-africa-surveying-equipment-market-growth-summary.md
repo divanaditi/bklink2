@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-surveying-equipment-market-growth-ztp1f/" target="_blank">Middle East and Africa Surveying Equipment Market Growth Summary</a></p>

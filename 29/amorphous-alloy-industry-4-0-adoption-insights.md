@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amorphous-alloy-industry-40-adoption-insights-eq85f/" target="_blank">Amorphous Alloy Industry 4.0 Adoption Insights</a></p>

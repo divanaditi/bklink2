@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-session-initiation-protocol-sip-kmltf/" target="_blank">Singapore Session Initiation Protocol (SIP) Phone Market Position and Outlook</a></p>

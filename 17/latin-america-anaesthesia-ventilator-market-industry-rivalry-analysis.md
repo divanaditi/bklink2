@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-anaesthesia-ventilator-market-industry-uvmoe/" target="_blank">Latin America Anaesthesia Ventilator Market Industry Rivalry Analysis</a></p>

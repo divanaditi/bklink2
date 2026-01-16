@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cardiac-monitoring-diagnostic-devices-agzgf/" target="_blank">Brazil Cardiac Monitoring and Diagnostic Devices Market Performance Overview</a></p>

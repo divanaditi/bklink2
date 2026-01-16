@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-viral-vectors-plasmid-dna-manufacturing-2bygf/" target="_blank">Singapore Viral Vectors and Plasmid DNA Manufacturing Market Position and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-coating-glue-industry-40-adoption-jyzpf/" target="_blank">Water-based Coating Glue Industry 4.0 Adoption Landscape</a></p>

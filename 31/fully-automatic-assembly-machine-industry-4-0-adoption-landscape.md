@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-assembly-machine-industry-40-dmtje/" target="_blank">Fully Automatic Assembly Machine Industry 4.0 Adoption Landscape</a></p>

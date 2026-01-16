@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fire-hazard-assessment-market-strategic-snapshot-pnpdf/" target="_blank">Brazil Fire Hazard Assessment Market Strategic Market Snapshot</a></p>

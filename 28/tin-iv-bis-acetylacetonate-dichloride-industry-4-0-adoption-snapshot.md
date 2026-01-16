@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tiniv-bisacetylacetonate-dichloride-industry-z7jzf/" target="_blank">Tin(iv) Bis(acetylacetonate) Dichloride Industry 4.0 Adoption Snapshot</a></p>

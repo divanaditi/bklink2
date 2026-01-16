@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-drivers-industry-40-adoption-trends-quartz-ember-syndicate-elbgf/" target="_blank">Motor Drivers Industry 4.0 Adoption Trends</a></p>

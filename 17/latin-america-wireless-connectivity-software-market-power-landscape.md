@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wireless-connectivity-software-market-fbg4e/" target="_blank">Latin America Wireless Connectivity Software Market Power Landscape</a></p>

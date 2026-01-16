@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-short-term-insurance-market-ai-regulatory-qhyee/" target="_blank">Singapore Short Term Insurance Market AI Regulatory Impact</a></p>

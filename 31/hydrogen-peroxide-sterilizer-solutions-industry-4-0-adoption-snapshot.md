@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-peroxide-sterilizer-solutions-industry-40-apv8e/" target="_blank">Hydrogen Peroxide Sterilizer Solutions Industry 4.0 Adoption Snapshot</a></p>

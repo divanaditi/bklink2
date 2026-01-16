@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vacation-rental-software-market-forces-outlook-mlcnf/" target="_blank">Brazil Vacation Rental Software Market Forces and Outlook</a></p>
