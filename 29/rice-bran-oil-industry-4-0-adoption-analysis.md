@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rice-bran-oil-industry-40-adoption-analysis-nexixe-solutions-vd3vf/" target="_blank">Rice Bran Oil Industry 4.0 Adoption Analysis</a></p>

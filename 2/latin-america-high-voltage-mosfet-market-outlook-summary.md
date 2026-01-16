@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-voltage-mosfet-market-outlook-summary-mwt7f/" target="_blank">Latin America High-voltage MOSFET Market Outlook Summary</a></p>

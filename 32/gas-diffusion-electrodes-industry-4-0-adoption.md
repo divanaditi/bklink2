@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-diffusion-electrodes-industry-40-adoption-synthmarket-analysis-nqq1f/" target="_blank">Gas Diffusion Electrodes Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-coater-industry-40-adoption-benchmark-qskve/" target="_blank">Laboratory Coater Industry 4.0 Adoption Benchmark</a></p>

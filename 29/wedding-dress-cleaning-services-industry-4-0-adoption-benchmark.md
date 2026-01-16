@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wedding-dress-cleaning-services-industry-40-adoption-cfx4f/" target="_blank">Wedding Dress Cleaning Services Industry 4.0 Adoption Benchmark</a></p>

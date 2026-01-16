@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disc-blades-industry-40-adoption-landscape-horizonlens-research-6cxgf/" target="_blank">Disc Blades Industry 4.0 Adoption Landscape</a></p>

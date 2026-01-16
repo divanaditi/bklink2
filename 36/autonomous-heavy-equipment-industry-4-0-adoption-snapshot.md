@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-heavy-equipment-industry-40-adoption-kk0jf/" target="_blank">Autonomous Heavy Equipment Industry 4.0 Adoption Snapshot</a></p>

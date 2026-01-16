@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-mobility-aid-device-industry-40-adoption-fnaof/" target="_blank">Medical Mobility Aid Device Industry 4.0 Adoption Landscape</a></p>

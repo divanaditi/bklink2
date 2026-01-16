@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-heart-ventricular-assist-devices-industry-1doif/" target="_blank">Artificial Heart And Ventricular Assist Devices Industry 4.0 Adoption Analysis</a></p>

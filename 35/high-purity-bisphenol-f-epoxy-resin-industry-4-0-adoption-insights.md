@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-bisphenol-f-epoxy-resin-industry-40-adoption-xpege/" target="_blank">High Purity Bisphenol F Epoxy Resin Industry 4.0 Adoption Insights</a></p>

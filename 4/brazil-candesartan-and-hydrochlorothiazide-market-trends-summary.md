@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-candesartan-hydrochlorothiazide-market-trends-nukpf/" target="_blank">Brazil Candesartan and Hydrochlorothiazide Market Trends Summary</a></p>

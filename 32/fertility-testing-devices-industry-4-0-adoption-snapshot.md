@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fertility-testing-devices-industry-40-adoption-mqesf/" target="_blank">Fertility Testing Devices Industry 4.0 Adoption Snapshot</a></p>

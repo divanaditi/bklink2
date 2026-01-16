@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-dimensional-full-field-strain-measurement-analysis-br3he/" target="_blank">Three-dimensional Full-field Strain Measurement And Analysis System Market Innovation Conditions</a></p>

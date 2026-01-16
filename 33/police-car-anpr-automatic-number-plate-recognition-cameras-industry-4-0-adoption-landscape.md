@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/police-car-anpr-automatic-number-plate-recognition-cameras-x3nnf/" target="_blank">Police Car Anpr (automatic Number Plate Recognition) Cameras Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-leak-detection-equipment-industry-40-adoption-ywjif/" target="_blank">Water Leak Detection Equipment Industry 4.0 Adoption Benchmark</a></p>

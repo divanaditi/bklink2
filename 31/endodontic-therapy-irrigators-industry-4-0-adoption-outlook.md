@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endodontic-therapy-irrigators-industry-40-je7sf/" target="_blank">Endodontic Therapy Irrigators Industry 4.0 Adoption Outlook</a></p>

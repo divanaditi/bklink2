@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-lifter-industry-40-adoption-intelsurvey-nlume/" target="_blank">Vacuum Lifter Industry 4.0 Adoption</a></p>

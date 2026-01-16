@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-controller-area-network-can-market-tvxhf/" target="_blank">South Korea Controller Area Network Can Market Automation-Led Efficiency</a></p>

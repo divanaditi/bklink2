@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cast-iron-pot-industry-40-adoption-j3tee/" target="_blank">Cast Iron Pot Industry 4.0 Adoption Outlook</a></p>

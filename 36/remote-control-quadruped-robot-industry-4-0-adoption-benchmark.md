@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-control-quadruped-robot-industry-40-adoption-benchmark-b4idf/" target="_blank">Remote Control Quadruped Robot Industry 4.0 Adoption Benchmark</a></p>

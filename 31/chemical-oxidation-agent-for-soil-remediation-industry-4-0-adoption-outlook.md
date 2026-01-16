@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-oxidation-agent-soil-remediation-industry-f2yle/" target="_blank">Chemical Oxidation Agent (for Soil Remediation) Industry 4.0 Adoption Outlook</a></p>

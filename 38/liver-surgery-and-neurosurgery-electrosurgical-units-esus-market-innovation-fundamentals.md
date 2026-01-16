@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liver-surgery-neurosurgery-electrosurgical-units-esus-k1lqf/" target="_blank">Liver Surgery And Neurosurgery Electrosurgical Units (esus) Market Innovation Fundamentals</a></p>

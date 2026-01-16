@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-non-destructive-testing-ndt-aerospace-btgpe/" target="_blank">Europe Non Destructive Testing (NDT) In Aerospace Defense Market Market Revenue, Brands & CAGR 2026-2033</a></p>

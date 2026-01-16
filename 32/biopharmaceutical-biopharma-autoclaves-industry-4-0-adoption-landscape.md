@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopharmaceutical-biopharma-autoclaves-industry-40-y7zof/" target="_blank">Biopharmaceutical (biopharma) Autoclaves Industry 4.0 Adoption Landscape</a></p>

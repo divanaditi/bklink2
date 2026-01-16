@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-vehicle-air-conditioner-rtb3f/" target="_blank">Singapore Commercial Vehicle Air Conditioner Market Industry Competitive Configuration</a></p>

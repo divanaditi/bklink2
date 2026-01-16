@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-commercial-vehicles-professional-industry-c1ebf/" target="_blank">Light Commercial Vehicles Professional Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-guide-surgery-industry-40-adoption-hnvaf/" target="_blank">Software For Guide Surgery Industry 4.0 Adoption Snapshot</a></p>

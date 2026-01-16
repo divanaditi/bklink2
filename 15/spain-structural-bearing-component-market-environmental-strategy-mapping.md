@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-structural-bearing-component-market-environmental-xeczf/" target="_blank">Spain Structural Bearing Component Market Environmental Strategy Mapping</a></p>

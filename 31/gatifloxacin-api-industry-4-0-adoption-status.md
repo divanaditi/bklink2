@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gatifloxacin-api-industry-40-adoption-status-axixr-lexus-partners-gg8pe/" target="_blank">Gatifloxacin Api Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-smart-aquaculture-market-segments-ycgcf/" target="_blank">Europe Smart Aquaculture Market Market Segments, Revenue & CAGR 2026-2033</a></p>

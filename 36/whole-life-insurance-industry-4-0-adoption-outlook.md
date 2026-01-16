@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whole-life-insurance-industry-40-adoption-outlook-nggdf/" target="_blank">Whole Life Insurance Industry 4.0 Adoption Outlook</a></p>

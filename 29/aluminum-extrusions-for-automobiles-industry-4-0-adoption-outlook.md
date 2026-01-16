@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-extrusions-automobiles-industry-40-adoption-lojxf/" target="_blank">Aluminum Extrusions For Automobiles Industry 4.0 Adoption Outlook</a></p>

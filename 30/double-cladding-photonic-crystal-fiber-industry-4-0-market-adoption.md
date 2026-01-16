@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-cladding-photonic-crystal-fiber-industry-40-market-s51if/" target="_blank">Double-cladding Photonic-crystal Fiber Industry 4.0 Market Adoption</a></p>

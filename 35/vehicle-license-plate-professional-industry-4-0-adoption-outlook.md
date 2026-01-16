@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-license-plate-professional-industry-40-adoption-rykyf/" target="_blank">Vehicle License Plate Professional Industry 4.0 Adoption Outlook</a></p>

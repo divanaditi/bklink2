@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/book-market-technology-innovation-landscape-oub9f/" target="_blank">Book Market Technology Innovation Landscape</a></p>

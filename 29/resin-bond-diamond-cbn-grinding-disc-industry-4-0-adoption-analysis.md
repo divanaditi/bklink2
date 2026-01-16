@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-bond-diamondcbn-grinding-disc-industry-40-adoption-ywltf/" target="_blank">Resin Bond Diamond/cbn Grinding Disc Industry 4.0 Adoption Analysis</a></p>

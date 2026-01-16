@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-chloro-4-methoxyphenylboronic-acid-cas-175883-60-0-d92vf/" target="_blank">3-chloro-4-methoxyphenylboronic Acid Cas 175883-60-0 Industry 4.0 Adoption Status</a></p>

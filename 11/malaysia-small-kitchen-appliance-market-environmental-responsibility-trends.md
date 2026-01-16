@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-small-kitchen-appliance-market-environmental-bzg5f/" target="_blank">Malaysia Small Kitchen Appliance Market Environmental Responsibility Trends</a></p>

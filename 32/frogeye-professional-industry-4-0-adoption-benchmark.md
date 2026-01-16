@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frogeye-professional-industry-40-adoption-eghif/" target="_blank">Frogeye Professional Industry 4.0 Adoption Benchmark</a></p>

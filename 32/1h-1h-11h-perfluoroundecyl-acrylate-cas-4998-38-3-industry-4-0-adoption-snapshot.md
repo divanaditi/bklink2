@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1h1h11h-perfluoroundecyl-acrylate-cas-4998-38-3-industry-p3dnf/" target="_blank">1h,1h,11h-perfluoroundecyl Acrylate Cas 4998-38-3 Industry 4.0 Adoption Snapshot</a></p>

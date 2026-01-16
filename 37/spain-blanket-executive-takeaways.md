@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-blanket-executive-takeaways-pulsecheck-research-wevqf/" target="_blank">Spain Blanket Executive Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saturated-polyester-based-adhesives-market-innovation-dg3kf/" target="_blank">Saturated Polyester Based Adhesives Market Innovation Maturity Outlook</a></p>

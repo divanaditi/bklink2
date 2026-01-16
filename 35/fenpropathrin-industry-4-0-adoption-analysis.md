@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fenpropathrin-industry-40-adoption-analysis-lexiqn-truer-labs-1rwqe/" target="_blank">Fenpropathrin Industry 4.0 Adoption Analysis</a></p>

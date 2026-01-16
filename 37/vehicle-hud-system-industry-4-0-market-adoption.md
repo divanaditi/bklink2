@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-hud-system-industry-40-market-adoption-ascendloom-market-87u8f/" target="_blank">Vehicle Hud System Industry 4.0 Market Adoption</a></p>

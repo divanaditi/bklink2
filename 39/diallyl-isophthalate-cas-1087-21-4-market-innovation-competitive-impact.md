@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diallyl-isophthalate-cas-1087-21-4-market-innovation-competitive-kj9ef/" target="_blank">Diallyl Isophthalate Cas 1087-21-4 Market Innovation Competitive Impact</a></p>

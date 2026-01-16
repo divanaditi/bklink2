@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garnet-ore-industry-40-adoption-landscape-insightworx-research-zkl7e/" target="_blank">Garnet Ore Industry 4.0 Adoption Landscape</a></p>

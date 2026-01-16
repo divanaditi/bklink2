@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-social-governance-esg-industry-40-adoption-pq96f/" target="_blank">Environmental, Social & Governance (esg) Industry 4.0 Adoption Insights</a></p>

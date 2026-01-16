@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-military-textiles-market-innovation-stability-ytxff/" target="_blank">Intelligent Military Textiles Market Innovation Stability</a></p>

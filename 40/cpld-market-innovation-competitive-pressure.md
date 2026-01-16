@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cpld-market-innovation-competitive-pressure-knowledge-hub-insight-aaszf/" target="_blank">Cpld Market Innovation Competitive Pressure</a></p>

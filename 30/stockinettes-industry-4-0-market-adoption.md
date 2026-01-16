@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stockinettes-industry-40-market-adoption-nexalo-group-sjb9f/" target="_blank">Stockinettes Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thrie-beam-metal-crash-barrier-industry-40-adoption-q80of/" target="_blank">Thrie Beam Metal Crash Barrier Industry 4.0 Adoption Trends</a></p>

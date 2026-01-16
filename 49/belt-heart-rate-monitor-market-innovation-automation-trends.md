@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/belt-heart-rate-monitor-market-innovation-automation-trends-ddvtf/" target="_blank">Belt Heart Rate Monitor Market Innovation Automation Trends</a></p>

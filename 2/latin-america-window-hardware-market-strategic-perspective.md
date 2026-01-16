@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-window-hardware-market-strategic-perspective-z0ynf/" target="_blank">Latin America Window Hardware Market Strategic Perspective</a></p>

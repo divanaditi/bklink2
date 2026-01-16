@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-architectural-film-market-strategic-highlights-5fr9f/" target="_blank">Latin America Architectural Film Market Strategic Market Highlights</a></p>

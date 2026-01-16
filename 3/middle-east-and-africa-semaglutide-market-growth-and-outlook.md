@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-semaglutide-market-growth-outlook-5kaof/" target="_blank">Middle East and Africa Semaglutide Market Growth and Outlook</a></p>

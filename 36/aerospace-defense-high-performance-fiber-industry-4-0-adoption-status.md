@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-defense-high-performance-fiber-ppudf/" target="_blank">Aerospace & Defense High Performance Fiber Industry 4.0 Adoption Status</a></p>

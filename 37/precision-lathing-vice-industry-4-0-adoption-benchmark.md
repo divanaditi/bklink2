@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-lathing-vice-industry-40-adoption-benchmark-zoolf/" target="_blank">Precision Lathing Vice Industry 4.0 Adoption Benchmark</a></p>

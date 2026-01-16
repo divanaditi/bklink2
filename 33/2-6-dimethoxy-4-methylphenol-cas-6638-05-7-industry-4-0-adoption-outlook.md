@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/26-dimethoxy-4-methylphenol-cas-6638-05-7-industry-40-adoption-oyztf/" target="_blank">2,6-dimethoxy-4-methylphenol Cas 6638-05-7 Industry 4.0 Adoption Outlook</a></p>

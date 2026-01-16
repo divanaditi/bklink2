@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-charge-coupled-devices-ccds-market-competitive-bdtkf/" target="_blank">Malaysia Charge-coupled Devices (CCDs) Market Competitive Environment Assessment</a></p>

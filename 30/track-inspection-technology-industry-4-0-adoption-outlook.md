@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/track-inspection-technology-industry-40-pm0vf/" target="_blank">Track Inspection Technology Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosives-civil-uses-market-size-2026-xntgf/" target="_blank">Explosives for Civil Uses Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sand-blasting-guns-industry-40-adoption-dln8f/" target="_blank">Sand Blasting Guns Industry 4.0 Adoption Snapshot</a></p>

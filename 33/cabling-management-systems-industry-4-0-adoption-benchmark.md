@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cabling-management-systems-industry-40-adoption-epwgf/" target="_blank">Cabling Management Systems Industry 4.0 Adoption Benchmark</a></p>

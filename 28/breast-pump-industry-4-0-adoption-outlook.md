@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breast-pump-industry-40-adoption-outlook-market-wide-strategies-omomf/" target="_blank">Breast Pump Industry 4.0 Adoption Outlook</a></p>

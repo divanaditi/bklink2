@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-multimode-laser-diode-market-green-growth-ixl4f/" target="_blank">Malaysia Multimode Laser Diode Market Green Growth Trajectory</a></p>

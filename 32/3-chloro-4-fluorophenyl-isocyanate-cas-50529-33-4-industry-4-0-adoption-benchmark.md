@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-chloro-4-fluorophenyl-isocyanate-cas-50529-33-4-ng7pf/" target="_blank">3-chloro-4-fluorophenyl Isocyanate Cas 50529-33-4 Industry 4.0 Adoption Benchmark</a></p>

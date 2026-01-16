@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stroke-assistive-devices-market-momentum-summary-6r9ff/" target="_blank">Brazil Stroke Assistive Devices Market Momentum Summary</a></p>

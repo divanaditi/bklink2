@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turmeric-market-size-2026-leaders-investment-k55sf/" target="_blank">Turmeric Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

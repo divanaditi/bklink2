@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synchronous-micromotor-industry-40-adoption-status-wehaf/" target="_blank">Synchronous Micromotor Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solid-state-welding-equipment-vg2gf/" target="_blank">Latin America Solid State Welding Equipment Market Structure Insights</a></p>

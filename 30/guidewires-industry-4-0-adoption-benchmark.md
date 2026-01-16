@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/guidewires-industry-40-adoption-benchmark-pillar-insights-cqhxf/" target="_blank">Guidewires Industry 4.0 Adoption Benchmark</a></p>

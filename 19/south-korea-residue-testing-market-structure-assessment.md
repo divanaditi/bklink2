@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-residue-testing-market-structure-assessment-wwfyf/" target="_blank">South Korea Residue Testing Market Structure Assessment</a></p>

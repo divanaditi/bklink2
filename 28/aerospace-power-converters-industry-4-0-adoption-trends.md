@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-power-converters-industry-40-adoption-oh9qf/" target="_blank">Aerospace Power Converters Industry 4.0 Adoption Trends</a></p>

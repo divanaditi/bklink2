@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-alpha-aminoisobutyric-acid-methyl-bjuyf/" target="_blank">Singapore Alpha-aminoisobutyric Acid Methyl Ester Hydrochloride Cas 15028-41-8 Market Value Chain</a></p>

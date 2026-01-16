@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gym-climbing-gear-market-innovation-scalability-rxb4e/" target="_blank">Gym Climbing Gear Market Innovation Scalability Outlook</a></p>

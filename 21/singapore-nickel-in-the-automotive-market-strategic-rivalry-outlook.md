@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-nickel-automotive-market-strategic-rivalry-outlook-t5ale/" target="_blank">Singapore Nickel in the Automotive Market Strategic Rivalry Outlook</a></p>

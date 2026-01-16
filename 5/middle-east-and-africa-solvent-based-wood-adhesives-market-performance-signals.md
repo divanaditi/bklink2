@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-solvent-based-wood-adhesives-xohff/" target="_blank">Middle East and Africa Solvent-Based Wood Adhesives Market Performance Signals</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-bath-vaporizers-industry-40-adoption-insights-c7svf/" target="_blank">Water Bath Vaporizers Industry 4.0 Adoption Insights</a></p>

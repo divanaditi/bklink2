@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-metal-foil-smd-resistors-gfohf/" target="_blank">Middle East and Africa Metal Foil Smd Resistors Market Funding Trends</a></p>

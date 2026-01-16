@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tris13-dichloro-2-propyl-phosphate-tdcpp-ijdpf/" target="_blank">Tris(1,3-dichloro-2-propyl) Phosphate (tdcpp) Industry 4.0 Adoption Outlook</a></p>

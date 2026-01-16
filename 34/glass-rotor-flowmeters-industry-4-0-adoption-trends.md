@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-rotor-flowmeters-industry-40-adoption-trends-huu2e/" target="_blank">Glass Rotor Flowmeters Industry 4.0 Adoption Trends</a></p>

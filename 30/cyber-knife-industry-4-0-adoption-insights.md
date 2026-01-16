@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyber-knife-industry-40-adoption-insights-lunbe/" target="_blank">Cyber Knife Industry 4.0 Adoption Insights</a></p>

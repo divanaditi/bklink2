@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-aesthetics-cosmetic-treatment-industry-nsjkf/" target="_blank">Medical Aesthetics And Cosmetic Treatment Industry 4.0 Adoption Insights</a></p>

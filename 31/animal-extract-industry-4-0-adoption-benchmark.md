@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-extract-industry-40-adoption-yvo1e/" target="_blank">Animal Extract Industry 4.0 Adoption Benchmark</a></p>

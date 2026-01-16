@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-multimedia-touchpad-market-yth2f/" target="_blank">Australia Automotive Multimedia Touchpad Market Power Analysis</a></p>

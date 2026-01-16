@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-type-label-printer-industry-40-market-adoption-pfnaf/" target="_blank">Desktop Type Label Printer Industry 4.0 Market Adoption</a></p>

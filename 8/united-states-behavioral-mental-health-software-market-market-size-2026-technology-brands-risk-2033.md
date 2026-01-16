@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-behavioralmental-health-software-tq6jf/" target="_blank">United States Behavioral/Mental Health Software Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quartz-tube-ozone-generator-industry-mj1gf/" target="_blank">Quartz Tube Ozone Generator Industry 4.0 Adoption Trends</a></p>

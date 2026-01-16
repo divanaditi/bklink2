@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pa-66-resin-market-executive-industry-eykgf/" target="_blank">Latin America PA 66 Resin Market Executive Industry Perspective</a></p>

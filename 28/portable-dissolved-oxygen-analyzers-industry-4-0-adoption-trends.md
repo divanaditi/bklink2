@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-dissolved-oxygen-analyzers-industry-40-adoption-evf7f/" target="_blank">Portable Dissolved Oxygen Analyzers Industry 4.0 Adoption Trends</a></p>

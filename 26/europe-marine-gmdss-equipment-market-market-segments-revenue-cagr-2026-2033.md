@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-marine-gmdss-equipment-market-segments-revenue-y6wpe/" target="_blank">Europe Marine GMDSS Equipment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

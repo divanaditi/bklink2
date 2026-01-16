@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-arm-strength-exercise-rehabilitation-n8hef/" target="_blank">Latin America Medical Arm Strength Exercise Rehabilitation System Future Investment Priorities</a></p>

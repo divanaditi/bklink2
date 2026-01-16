@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cummerbund-market-environmental-footprint-6ldme/" target="_blank">Europe Cummerbund Market Environmental Footprint Outlook</a></p>

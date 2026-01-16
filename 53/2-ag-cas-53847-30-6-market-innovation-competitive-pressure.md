@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-ag-cas-53847-30-6-market-innovation-competitive-0ismf/" target="_blank">2-ag Cas 53847-30-6 Market Innovation Competitive Pressure</a></p>

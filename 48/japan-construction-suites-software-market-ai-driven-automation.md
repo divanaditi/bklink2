@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-construction-suites-software-market-ai-driven-automation-p1ovf/" target="_blank">Japan Construction Suites Software Market AI-Driven Automation</a></p>

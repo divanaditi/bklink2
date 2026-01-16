@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-wireless-sensors-industry-40-adoption-outlook-1tyif/" target="_blank">Agricultural Wireless Sensors Industry 4.0 Adoption Outlook</a></p>

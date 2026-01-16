@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-solar-control-films-industry-40-market-f7qrf/" target="_blank">Automotive Solar Control Films Industry 4.0 Market Adoption</a></p>

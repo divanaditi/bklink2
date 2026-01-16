@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-insulation-coating-market-concentration-lsmgf/" target="_blank">Brazil Insulation Coating Market Concentration Trends</a></p>

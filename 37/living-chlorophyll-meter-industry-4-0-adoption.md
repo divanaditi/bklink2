@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/living-chlorophyll-meter-industry-40-adoption-zfjxc/" target="_blank">Living Chlorophyll Meter Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-air-intake-manifold-industry-40-adoption-8gkxe/" target="_blank">Car Air Intake Manifold Industry 4.0 Adoption Trends</a></p>

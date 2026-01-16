@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-biological-crop-protection-bio-pesticide-lmshf/" target="_blank">Latin America Biological Crop Protection (bio-pesticide) Professional Market Future Intelligence</a></p>

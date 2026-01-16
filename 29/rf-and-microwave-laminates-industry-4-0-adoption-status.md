@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-microwave-laminates-industry-40-adoption-f06nf/" target="_blank">Rf And Microwave Laminates Industry 4.0 Adoption Status</a></p>

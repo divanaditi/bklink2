@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-small-outline-package-sop-microcontroller-zftzf/" target="_blank">Saudi Arabia Small Outline Package (sop) Microcontroller Socket Market Sustainability Investment Outlook</a></p>

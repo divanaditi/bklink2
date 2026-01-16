@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pipe-systems-local-district-heating-market-o51gf/" target="_blank">France Pipe Systems For Local And District Heating Market End-User Insights</a></p>

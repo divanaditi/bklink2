@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-patient-monitoring-device-market-environmental-83xwf/" target="_blank">Malaysia Patient Monitoring Device Market Environmental Pressure Analysis</a></p>

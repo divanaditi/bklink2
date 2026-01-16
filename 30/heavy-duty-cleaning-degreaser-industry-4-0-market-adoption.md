@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-cleaning-degreaser-industry-40-market-adoption-swm9e/" target="_blank">Heavy-duty Cleaning Degreaser Industry 4.0 Market Adoption</a></p>

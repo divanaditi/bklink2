@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-crystal-pulling-furnace-hot-zone-market-innovation-enjsf/" target="_blank">Single-crystal Pulling Furnace Hot Zone Market Innovation Risk Landscape</a></p>

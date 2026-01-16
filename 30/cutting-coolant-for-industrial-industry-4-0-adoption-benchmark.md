@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cutting-coolant-industrial-industry-40-adoption-ubdaf/" target="_blank">Cutting Coolant For Industrial Industry 4.0 Adoption Benchmark</a></p>

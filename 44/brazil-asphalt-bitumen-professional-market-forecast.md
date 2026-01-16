@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-asphalt-bitumen-professional-rsiif/" target="_blank">Brazil Asphalt (bitumen) Professional Market Forecast</a></p>

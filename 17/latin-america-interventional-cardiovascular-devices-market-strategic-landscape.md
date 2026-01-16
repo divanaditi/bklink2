@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-interventional-cardiovascular-devices-5llue/" target="_blank">Latin America Interventional Cardiovascular Devices Market Strategic Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-thermoplastic-polyolefin-tpo-membranes-talent-skill-ulhpe/" target="_blank">Italy Thermoplastic Polyolefin (tpo) Membranes Talent and Skill Gaps</a></p>

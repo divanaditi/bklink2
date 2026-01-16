@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaged-seeds-industry-40-adoption-trends-quantynr-synon-group-v6fof/" target="_blank">Packaged Seeds Industry 4.0 Adoption Trends</a></p>

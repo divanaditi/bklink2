@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corporate-leadership-training-industry-40-ov2qf/" target="_blank">Corporate Leadership Training Industry 4.0 Adoption Landscape</a></p>

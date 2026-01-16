@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sms-feedback-tool-industry-40-adoption-snapshot-n0guf/" target="_blank">Sms Feedback Tool Industry 4.0 Adoption Snapshot</a></p>

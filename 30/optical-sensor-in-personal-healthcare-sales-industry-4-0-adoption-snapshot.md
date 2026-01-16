@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-sensor-personal-healthcare-sales-industry-e9ivf/" target="_blank">Optical Sensor In Personal Healthcare Sales Industry 4.0 Adoption Snapshot</a></p>

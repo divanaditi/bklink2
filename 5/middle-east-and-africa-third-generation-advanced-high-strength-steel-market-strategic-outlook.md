@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-third-generation-advanced-high-strength-qsqrf/" target="_blank">Middle East and Africa Third Generation Advanced High-Strength Steel Market Strategic Outlook</a></p>

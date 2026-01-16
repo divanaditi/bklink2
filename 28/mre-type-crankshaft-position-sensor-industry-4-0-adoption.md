@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mre-type-crankshaft-position-sensor-industry-aozqf/" target="_blank">Mre Type Crankshaft Position Sensor Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-face-recognition-systems-market-du27e/" target="_blank">Latin America Face Recognition Systems Market Industry Competitive Dynamics</a></p>

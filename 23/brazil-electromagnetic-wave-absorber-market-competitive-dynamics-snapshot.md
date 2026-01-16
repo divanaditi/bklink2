@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electromagnetic-wave-absorber-market-lfwlf/" target="_blank">Brazil Electromagnetic Wave Absorber Market Competitive Dynamics Snapshot</a></p>

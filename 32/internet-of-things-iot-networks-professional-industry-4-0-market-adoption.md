@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internet-things-iot-networks-professional-industry-mxrvf/" target="_blank">Internet Of Things (iot) Networks Professional Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flush-mount-installation-smart-electric-fireplace-industry-bae9e/" target="_blank">Flush Mount Installation Smart Electric Fireplace Industry 4.0 Adoption Outlook</a></p>

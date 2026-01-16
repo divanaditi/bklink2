@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/addictions-therapeutics-industry-40-adoption-iy27f/" target="_blank">Addictions Therapeutics Industry 4.0 Adoption Insights</a></p>

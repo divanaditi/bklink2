@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-long-wave-infrared-imagers-market-green-puqdf/" target="_blank">South Korea Long-wave Infrared Imagers Market Green Value Chain Trends</a></p>

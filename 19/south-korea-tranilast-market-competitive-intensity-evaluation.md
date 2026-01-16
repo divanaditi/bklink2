@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-tranilast-market-competitive-akzcf/" target="_blank">South Korea Tranilast Market Competitive Intensity Evaluation</a></p>

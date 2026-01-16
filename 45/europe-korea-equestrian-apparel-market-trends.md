@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-equestrian-apparel-market-trends-insightzen-1-ozrsf/" target="_blank">Europe Korea Equestrian Apparel Market Trends</a></p>

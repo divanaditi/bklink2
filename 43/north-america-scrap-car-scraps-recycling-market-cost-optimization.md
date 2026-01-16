@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-scrap-car-scraps-recycling-elz8f/" target="_blank">North America Scrap Car Scraps Recycling Market Cost Optimization</a></p>

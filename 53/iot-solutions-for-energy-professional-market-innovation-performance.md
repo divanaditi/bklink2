@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-solutions-energy-professional-market-innovation-1omzf/" target="_blank">Iot Solutions For Energy Professional Market Innovation Performance</a></p>

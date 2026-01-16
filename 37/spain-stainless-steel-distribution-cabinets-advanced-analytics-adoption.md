@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-stainless-steel-distribution-cabinets-advanced-cz0mf/" target="_blank">Spain Stainless Steel Distribution Cabinets Advanced Analytics Adoption</a></p>

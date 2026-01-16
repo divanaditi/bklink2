@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-service-mirrors-industry-40-adoption-insights-mqnif/" target="_blank">Smart Service Mirrors Industry 4.0 Adoption Insights</a></p>

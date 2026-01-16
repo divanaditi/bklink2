@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-tumor-biopsy-industry-40-adoption-da8wc/" target="_blank">Liquid Tumor Biopsy Industry 4.0 Adoption Insights</a></p>

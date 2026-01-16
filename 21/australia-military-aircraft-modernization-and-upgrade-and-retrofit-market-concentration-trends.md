@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-military-aircraft-modernization-upgrade-c6xfe/" target="_blank">Australia Military Aircraft Modernization and Upgrade and Retrofit Market Concentration Trends</a></p>

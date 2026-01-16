@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-real-time-pcr-machine-market-competitive-51eaf/" target="_blank">Latin America Real-Time PCR Machine Market Competitive Environment Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-original-charcoal-market-p3bcf/" target="_blank">Middle East and Africa Original Charcoal Market Signals and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethyl-sebacate-industry-40-adoption-trends-researchgrove-avjue/" target="_blank">Diethyl Sebacate Industry 4.0 Adoption Trends</a></p>

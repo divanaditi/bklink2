@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sales-readiness-platform-market-signals-c3mdf/" target="_blank">Singapore Sales Readiness Platform Market Signals Overview</a></p>

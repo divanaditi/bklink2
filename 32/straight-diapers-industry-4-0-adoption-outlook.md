@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/straight-diapers-industry-40-adoption-outlook-nz9lf/" target="_blank">Straight Diapers Industry 4.0 Adoption Outlook</a></p>

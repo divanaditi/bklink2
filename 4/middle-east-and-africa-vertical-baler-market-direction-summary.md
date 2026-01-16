@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vertical-baler-market-direction-odrdf/" target="_blank">Middle East and Africa Vertical Baler Market Direction Summary</a></p>

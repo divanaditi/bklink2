@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dgeba-market-innovation-outlook-marketiqminds-mho5f/" target="_blank">Dgeba Market Innovation Outlook</a></p>

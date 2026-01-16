@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plumbing-blanket-industry-40-market-adoption-stratedge-insights-fjlef/" target="_blank">Plumbing Blanket Industry 4.0 Market Adoption</a></p>

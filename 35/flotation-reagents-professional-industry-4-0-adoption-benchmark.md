@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flotation-reagents-professional-industry-40-adoption-unyff/" target="_blank">Flotation Reagents Professional Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-anti-adhesion-products-market-industry-8jdse/" target="_blank">Latin America Anti Adhesion Products Market Industry Market Power</a></p>

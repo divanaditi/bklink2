@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uhdtv-ultra-high-definition-television-market-innovation-far5e/" target="_blank">Uhdtv (ultra High Definition Television) Market Innovation Trajectory</a></p>

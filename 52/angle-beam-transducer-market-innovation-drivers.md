@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/angle-beam-transducer-market-innovation-drivers-axege/" target="_blank">Angle Beam Transducer Market Innovation Drivers</a></p>

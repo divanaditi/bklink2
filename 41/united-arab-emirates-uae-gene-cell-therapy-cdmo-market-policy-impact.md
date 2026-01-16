@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-gene-cell-therapy-cdmo-mejof/" target="_blank">United Arab Emirates (UAE) Gene Cell Therapy Cdmo Market Policy Impact</a></p>

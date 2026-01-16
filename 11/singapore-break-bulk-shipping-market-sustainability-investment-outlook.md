@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-break-bulk-shipping-market-sustainability-ju6rf/" target="_blank">Singapore Break Bulk Shipping Market Sustainability Investment Outlook</a></p>

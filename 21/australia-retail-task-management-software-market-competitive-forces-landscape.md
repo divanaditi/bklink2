@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-retail-task-management-software-market-t8jbe/" target="_blank">Australia Retail Task Management Software Market Competitive Forces Landscape</a></p>

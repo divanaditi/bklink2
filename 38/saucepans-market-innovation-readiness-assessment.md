@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saucepans-market-innovation-readiness-assessment-optiusf-group-dymrf/" target="_blank">Saucepans Market Innovation Readiness Assessment</a></p>

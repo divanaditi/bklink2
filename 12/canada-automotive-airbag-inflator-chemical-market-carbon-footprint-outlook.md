@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-automotive-airbag-inflator-chemical-market-vdwgf/" target="_blank">Canada Automotive Airbag Inflator Chemical Market Carbon Footprint Outlook</a></p>

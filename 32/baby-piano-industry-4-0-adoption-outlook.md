@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-piano-industry-40-adoption-outlook-anqmf/" target="_blank">Baby Piano Industry 4.0 Adoption Outlook</a></p>

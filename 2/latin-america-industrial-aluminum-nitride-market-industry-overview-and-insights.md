@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-aluminum-nitride-market-industry-kpusf/" target="_blank">Latin America Industrial Aluminum Nitride Market Industry Overview and Insights</a></p>

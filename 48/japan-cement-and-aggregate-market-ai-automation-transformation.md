@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-cement-aggregate-market-ai-automation-transformation-0j3we/" target="_blank">Japan Cement and Aggregate Market AI & Automation Transformation</a></p>

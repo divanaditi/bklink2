@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-corkscrews-market-industry-structure-tjo1f/" target="_blank">Singapore Electric Corkscrews Market Industry Structure Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/somavert-drugs-industry-40-adoption-surveytrack-research-db7af/" target="_blank">Somavert Drugs Industry 4.0 Adoption</a></p>

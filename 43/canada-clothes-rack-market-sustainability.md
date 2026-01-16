@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-clothes-rack-market-sustainability-marketsense-analytics-clisf/" target="_blank">Canada Clothes Rack Market Sustainability</a></p>

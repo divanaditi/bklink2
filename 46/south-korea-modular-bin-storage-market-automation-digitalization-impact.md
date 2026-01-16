@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-modular-bin-storage-market-automation-tdpof/" target="_blank">South Korea Modular Bin Storage Market Automation Digitalization Impact</a></p>

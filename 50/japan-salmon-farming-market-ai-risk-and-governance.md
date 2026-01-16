@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-salmon-farming-market-ai-risk-governance-strategys-spheres-sd0le/" target="_blank">Japan Salmon Farming Market AI Risk and Governance</a></p>

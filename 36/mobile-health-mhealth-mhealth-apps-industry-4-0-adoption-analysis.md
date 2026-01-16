@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-health-mhealth-apps-industry-40-adoption-wxmef/" target="_blank">Mobile Health (mhealth) & Mhealth Apps Industry 4.0 Adoption Analysis</a></p>

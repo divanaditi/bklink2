@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-printer-industry-40-adoption-landscape-truiqr-partners-pmzff/" target="_blank">Rfid Printer Industry 4.0 Adoption Landscape</a></p>

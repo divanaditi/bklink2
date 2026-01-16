@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-shutter-1000-machine-market-environmental-footprint-akrgf/" target="_blank">Italy Shutter (1000) Machine Market Environmental Footprint Outlook</a></p>

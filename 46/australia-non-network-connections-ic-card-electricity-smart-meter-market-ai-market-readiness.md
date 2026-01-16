@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-non-network-connections-ic-card-electricity-20kde/" target="_blank">Australia Non Network Connections IC Card Electricity Smart Meter Market AI Market Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-shopping-carts-baskets-industry-40-adoption-ubuef/" target="_blank">Plastic Shopping Carts And Baskets Industry 4.0 Adoption Status</a></p>

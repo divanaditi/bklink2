@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-aerospace-industry-furnaces-strategic-recommendations-qlzlf/" target="_blank">Spain Aerospace Industry Furnaces Strategic Recommendations</a></p>

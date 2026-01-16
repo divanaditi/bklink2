@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-beryl-market-environmental-resilience-da6me/" target="_blank">Mexico Beryl Market Environmental Resilience Trends</a></p>

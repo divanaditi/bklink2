@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resilient-vinyl-planks-market-innovation-competitive-pressure-oxjae/" target="_blank">Resilient Vinyl Planks Market Innovation Competitive Pressure</a></p>

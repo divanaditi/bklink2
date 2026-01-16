@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-customer-experience-software-market-rgxme/" target="_blank">Latin America Customer Experience Software Market Power Landscape</a></p>

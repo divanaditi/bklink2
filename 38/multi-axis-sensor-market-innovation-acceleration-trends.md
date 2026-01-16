@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-axis-sensor-market-innovation-acceleration-trends-nu3kf/" target="_blank">Multi-axis Sensor Market Innovation Acceleration Trends</a></p>

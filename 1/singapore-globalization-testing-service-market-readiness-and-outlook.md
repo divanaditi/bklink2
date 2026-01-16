@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-globalization-testing-service-market-ocqbf/" target="_blank">Singapore Globalization Testing Service Market Readiness and Outlook</a></p>

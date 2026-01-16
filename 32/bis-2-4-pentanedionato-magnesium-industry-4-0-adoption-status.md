@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bis24-pentanedionatomagnesium-industry-40-adoption-status-9fzwf/" target="_blank">Bis(2,4-pentanedionato)magnesium Industry 4.0 Adoption Status</a></p>

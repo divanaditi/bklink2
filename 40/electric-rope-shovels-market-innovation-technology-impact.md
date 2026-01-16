@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-rope-shovels-market-innovation-technology-qy2se/" target="_blank">Electric Rope Shovels Market Innovation Technology Impact</a></p>

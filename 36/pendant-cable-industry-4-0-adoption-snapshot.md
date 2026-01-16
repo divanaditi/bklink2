@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pendant-cable-industry-40-adoption-snapshot-quantmind-insights-nsd0e/" target="_blank">Pendant Cable Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-buildings-construction-market-competitive-edkuf/" target="_blank">Malaysia Buildings Construction Market Competitive Structure Outlook</a></p>

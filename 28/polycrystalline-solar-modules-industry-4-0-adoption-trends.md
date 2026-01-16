@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polycrystalline-solar-modules-industry-40-adoption-xjtgf/" target="_blank">Polycrystalline Solar Modules Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dac-high-speed-cable-industry-40-adoption-analysis-cv3tf/" target="_blank">Dac High Speed Cable Industry 4.0 Adoption Analysis</a></p>

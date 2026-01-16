@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gluten-free-smoothies-industry-40-adoption-snapshot-qhlqe/" target="_blank">Gluten-free Smoothies Industry 4.0 Adoption Snapshot</a></p>

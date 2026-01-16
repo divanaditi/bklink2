@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-ecalls-sales-industry-40-adoption-analysis-jo0wf/" target="_blank">Automotive Ecalls Sales Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-steel-forgings-market-outlook-implications-cfcff/" target="_blank">Latin America Steel Forgings Market Outlook and Implications</a></p>

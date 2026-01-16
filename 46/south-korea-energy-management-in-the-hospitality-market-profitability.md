@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-energy-management-hospitality-5o6pf/" target="_blank">South Korea Energy Management In The Hospitality Market Profitability</a></p>

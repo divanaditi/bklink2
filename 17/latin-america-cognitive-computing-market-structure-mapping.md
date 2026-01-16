@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cognitive-computing-market-structure-mapping-sqqge/" target="_blank">Latin America Cognitive Computing Market Structure Mapping</a></p>

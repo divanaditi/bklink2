@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-lobster-market-segments-demand-cagr-7qe1f/" target="_blank">Europe Lobster Market Market Segments, Demand & CAGR 2026-2033</a></p>

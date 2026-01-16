@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-carbon-management-system-market-automation-wq5xe/" target="_blank">Singapore Carbon Management System Market Automation Landscape Analysis</a></p>

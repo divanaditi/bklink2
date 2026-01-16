@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-food-blenders-mixers-market-sustainable-operations-esmbe/" target="_blank">Germany Food Blenders & Mixers Market Sustainable Operations Overview</a></p>

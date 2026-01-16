@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/incontinence-underpads-industry-40-adoption-benchmark-cjcdf/" target="_blank">Incontinence Underpads Industry 4.0 Adoption Benchmark</a></p>

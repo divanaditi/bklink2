@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trimethylolpropane-tribenzoate-industry-hkfcf/" target="_blank">Trimethylolpropane Tribenzoate Industry 4.0 Adoption Snapshot</a></p>

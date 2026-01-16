@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-paint-coating-industry-40-adoption-0p9lf/" target="_blank">Automotive Paint And Coating Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-vapour-deposition-device-industry-40-adoption-bxyle/" target="_blank">Chemical Vapour Deposition Device Industry 4.0 Adoption Landscape</a></p>

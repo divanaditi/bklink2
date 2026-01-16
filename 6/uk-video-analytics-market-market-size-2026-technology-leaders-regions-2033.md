@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uk-video-analytics-market-size-2026-technology-leaders-5pagf/" target="_blank">UK Video Analytics Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

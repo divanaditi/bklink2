@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cat-dog-activity-trackers-monitors-industry-cbi0e/" target="_blank">Cat And Dog Activity Trackers And Monitors Industry 4.0 Adoption Snapshot</a></p>

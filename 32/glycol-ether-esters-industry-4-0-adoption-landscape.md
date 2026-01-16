@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycol-ether-esters-industry-40-adoption-landscape-ltrof/" target="_blank">Glycol Ether Esters Industry 4.0 Adoption Landscape</a></p>

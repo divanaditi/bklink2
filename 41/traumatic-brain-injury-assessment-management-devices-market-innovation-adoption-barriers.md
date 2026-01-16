@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/traumatic-brain-injury-assessment-management-devices-mj50f/" target="_blank">Traumatic Brain Injury Assessment & Management Devices Market Innovation Adoption Barriers</a></p>

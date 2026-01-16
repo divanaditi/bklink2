@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/opto-electronics-device-industry-40-adoption-0jfuf/" target="_blank">Opto-electronics Device Industry 4.0 Adoption</a></p>

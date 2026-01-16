@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-spectroscopy-cameras-market-automation-adoption-l0fyf/" target="_blank">Australia Spectroscopy Cameras Market Automation Adoption Trends</a></p>

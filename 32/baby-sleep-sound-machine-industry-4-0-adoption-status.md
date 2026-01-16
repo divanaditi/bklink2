@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-sleep-sound-machine-industry-40-a9dof/" target="_blank">Baby Sleep Sound Machine Industry 4.0 Adoption Status</a></p>

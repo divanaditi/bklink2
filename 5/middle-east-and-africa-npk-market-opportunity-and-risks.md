@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-npk-market-opportunity-risks-geomarket-insights-h1owf/" target="_blank">Middle East and Africa NPK Market Opportunity and Risks</a></p>

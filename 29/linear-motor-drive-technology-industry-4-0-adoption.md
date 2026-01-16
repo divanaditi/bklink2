@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-motor-drive-technology-industry-40-adoption-nexixe-solutions-4tvcf/" target="_blank">Linear Motor Drive Technology Industry 4.0 Adoption</a></p>

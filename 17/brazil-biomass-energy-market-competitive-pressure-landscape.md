@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-biomass-energy-market-competitive-pressure-racae/" target="_blank">Brazil Biomass Energy Market Competitive Pressure Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-artificial-neural-network-software-market-lekoe/" target="_blank">Australia Artificial Neural Network Software Market Industry Rivalry Landscape</a></p>

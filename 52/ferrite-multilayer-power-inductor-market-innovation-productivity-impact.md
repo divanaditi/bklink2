@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrite-multilayer-power-inductor-market-innovation-u7jqf/" target="_blank">Ferrite Multilayer Power Inductor Market Innovation Productivity Impact</a></p>

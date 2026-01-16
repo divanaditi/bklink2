@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-oxide-lithium-batteries-industry-40-nuwxf/" target="_blank">Aluminum Oxide For Lithium Batteries Industry 4.0 Adoption Snapshot</a></p>

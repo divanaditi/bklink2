@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-cooled-color-camera-market-profit-pools-marketiqminds-8ppif/" target="_blank">Canada Cooled Color Camera Market Profit Pools</a></p>

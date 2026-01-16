@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-secure-3ds-industry-40-adoption-status-urban-pulse-trends-sygcf/" target="_blank">3d Secure (3ds) Industry 4.0 Adoption Status</a></p>

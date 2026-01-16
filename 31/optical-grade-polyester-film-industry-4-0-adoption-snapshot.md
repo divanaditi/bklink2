@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-grade-polyester-film-industry-40-adoption-snapshot-ulcpe/" target="_blank">Optical Grade Polyester Film Industry 4.0 Adoption Snapshot</a></p>

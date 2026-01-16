@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-1-2-chlorophenylbiguanide-hydrochloride-ldaqf/" target="_blank">Australia 1-(2-chlorophenyl)biguanide Hydrochloride Cas 19579-44-3 Market Environmental Resource Intensity</a></p>

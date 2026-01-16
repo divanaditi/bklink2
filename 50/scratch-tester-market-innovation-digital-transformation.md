@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scratch-tester-market-innovation-digital-transformation-0vi4e/" target="_blank">Scratch Tester Market Innovation Digital Transformation</a></p>

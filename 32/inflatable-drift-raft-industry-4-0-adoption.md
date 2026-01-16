@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflatable-drift-raft-industry-40-adoption-the-consumer-mindset-fjuif/" target="_blank">Inflatable Drift Raft Industry 4.0 Adoption</a></p>

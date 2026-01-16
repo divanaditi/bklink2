@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ngs-based-rna-seq-market-segments-f4uxf/" target="_blank">Europe NGS-based RNA-seq Market Market Segments, Revenue & CAGR 2026-2033</a></p>

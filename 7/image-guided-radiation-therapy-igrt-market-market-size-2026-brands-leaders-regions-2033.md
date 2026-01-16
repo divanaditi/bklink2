@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/image-guided-radiation-therapy-igrt-market-size-2026-z6bmf/" target="_blank">Image-guided Radiation Therapy (IGRT) Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

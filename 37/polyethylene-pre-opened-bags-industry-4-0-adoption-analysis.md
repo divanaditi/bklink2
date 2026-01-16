@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-pre-opened-bags-industry-40-adoption-0tmuf/" target="_blank">Polyethylene Pre-opened Bags Industry 4.0 Adoption Analysis</a></p>

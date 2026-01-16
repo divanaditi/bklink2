@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mattress-market-size-2026-assessment-brands-qasse/" target="_blank">Brazil Mattress Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

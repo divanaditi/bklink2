@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-performance-thermally-conductive-tfiof/" target="_blank">Australia High Performance Thermally Conductive Adhesive Sheet Market Industry Competitive Intensity</a></p>

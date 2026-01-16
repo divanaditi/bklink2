@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nordic-personal-protective-equipment-ppe-industry-40-bvf0f/" target="_blank">Nordic Personal Protective Equipment (ppe) Industry 4.0 Adoption Landscape</a></p>

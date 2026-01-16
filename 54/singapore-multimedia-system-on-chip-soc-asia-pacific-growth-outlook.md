@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-multimedia-system-on-chip-soc-asia-pacific-wpudc/" target="_blank">Singapore Multimedia System-on-chip (soc) Asia-Pacific Growth Outlook</a></p>

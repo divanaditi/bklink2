@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-headsets-industry-40-adoption-analysis-insightqube-unrte/" target="_blank">Business Headsets Industry 4.0 Adoption Analysis</a></p>

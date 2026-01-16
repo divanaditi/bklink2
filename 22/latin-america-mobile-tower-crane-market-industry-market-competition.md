@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mobile-tower-crane-market-pguof/" target="_blank">Latin America Mobile Tower Crane Market Industry Market Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-email-signature-software-market-adyye/" target="_blank">Latin America Email Signature Software Market Power Structure</a></p>

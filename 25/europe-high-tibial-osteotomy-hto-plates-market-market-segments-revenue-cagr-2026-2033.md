@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-tibial-osteotomy-hto-plates-market-segments-nbiff/" target="_blank">Europe High Tibial Osteotomy (HTO) Plates Market Market Segments, Revenue & CAGR 2026-2033</a></p>

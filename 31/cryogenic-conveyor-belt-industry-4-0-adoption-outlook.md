@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryogenic-conveyor-belt-industry-40-adoption-sskee/" target="_blank">Cryogenic Conveyor Belt Industry 4.0 Adoption Outlook</a></p>

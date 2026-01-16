@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-crowdsourced-security-market-ai-transformation-j9yhf/" target="_blank">Singapore Crowdsourced Security Market AI Transformation Outlook</a></p>

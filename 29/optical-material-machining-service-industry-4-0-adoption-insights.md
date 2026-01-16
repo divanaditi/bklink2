@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-material-machining-service-industry-fgaff/" target="_blank">Optical Material Machining Service Industry 4.0 Adoption Insights</a></p>

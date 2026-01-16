@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cloud-based-enterprise-resource-planning-1zese/" target="_blank">Latin America Cloud-based Enterprise Resource Planning (ERP) Market Industry Leadership Dynamics</a></p>

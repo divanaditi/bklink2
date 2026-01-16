@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exhaust-emission-management-software-fthyf/" target="_blank">Exhaust Emission Management Software Industry 4.0 Adoption Status</a></p>

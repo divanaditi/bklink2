@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-tank-industry-40-adoption-status-optierj-holdings-6xfif/" target="_blank">Air Tank Industry 4.0 Adoption Status</a></p>

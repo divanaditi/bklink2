@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-sdh-public-equipment-market-afinf/" target="_blank">Middle East and Africa SDH Public Equipment Market Intelligence Summary</a></p>

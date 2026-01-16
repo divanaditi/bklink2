@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/golf-course-gps-units-industry-40-adoption-marketverse-research-sbkff/" target="_blank">Golf Course Gps Units Industry 4.0 Adoption</a></p>

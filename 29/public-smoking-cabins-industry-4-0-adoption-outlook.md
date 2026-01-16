@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-smoking-cabins-industry-40-adoption-outlook-e0lkf/" target="_blank">Public Smoking Cabins Industry 4.0 Adoption Outlook</a></p>

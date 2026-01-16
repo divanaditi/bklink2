@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-isopropylmethylphenol-market-dynamics-ks68f/" target="_blank">Europe Isopropylmethylphenol Market Dynamics</a></p>

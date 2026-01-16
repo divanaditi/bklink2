@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-security-devices-leasing-market-carbon-cldnf/" target="_blank">Brazil Security Devices Leasing Market Carbon Footprint Outlook</a></p>

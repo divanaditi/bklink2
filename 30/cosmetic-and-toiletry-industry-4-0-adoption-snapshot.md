@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-toiletry-industry-40-adoption-oyime/" target="_blank">Cosmetic And Toiletry Industry 4.0 Adoption Snapshot</a></p>

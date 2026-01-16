@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-belt-drive-industry-40-adoption-outlook-7hhse/" target="_blank">Modular Belt Drive Industry 4.0 Adoption Outlook</a></p>

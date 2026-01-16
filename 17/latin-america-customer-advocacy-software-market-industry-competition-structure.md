@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-customer-advocacy-software-4quee/" target="_blank">Latin America Customer Advocacy Software Market Industry Competition Structure</a></p>

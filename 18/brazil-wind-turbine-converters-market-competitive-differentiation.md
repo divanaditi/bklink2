@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wind-turbine-converters-market-competitive-u9ebe/" target="_blank">Brazil Wind Turbine Converters Market Competitive Differentiation</a></p>

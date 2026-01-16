@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fashion-magazine-market-power-analysis-7o8yf/" target="_blank">South Korea Fashion Magazine Market Power Analysis</a></p>

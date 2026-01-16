@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hairdressing-scissor-market-innovation-regulatory-byjqf/" target="_blank">Hairdressing Scissor Market Innovation Regulatory Impact</a></p>

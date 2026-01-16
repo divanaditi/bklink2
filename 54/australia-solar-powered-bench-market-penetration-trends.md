@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-solar-powered-bench-market-penetration-izhtf/" target="_blank">Australia Solar-powered Bench Market Penetration Trends</a></p>

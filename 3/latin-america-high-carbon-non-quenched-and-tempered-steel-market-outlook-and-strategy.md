@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-carbon-non-quenched-tempered-steel-market-pnyof/" target="_blank">Latin America High Carbon Non-quenched and Tempered Steel Market Outlook and Strategy</a></p>

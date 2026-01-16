@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-contact-skin-cooler-market-environmental-shcxf/" target="_blank">United States Contact Skin Cooler Market Environmental Resource Intensity</a></p>

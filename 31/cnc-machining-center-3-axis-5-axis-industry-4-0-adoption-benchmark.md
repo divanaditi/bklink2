@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cnc-machining-center-3-axis5-axis-industry-40-adoption-ip5ye/" target="_blank">Cnc Machining Center (3-axis&5-axis) Industry 4.0 Adoption Benchmark</a></p>

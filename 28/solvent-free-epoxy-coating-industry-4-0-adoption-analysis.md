@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solvent-free-epoxy-coating-industry-40-adoption-analysis-l6plf/" target="_blank">Solvent Free Epoxy Coating Industry 4.0 Adoption Analysis</a></p>

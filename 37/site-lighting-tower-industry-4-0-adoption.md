@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/site-lighting-tower-industry-40-adoption-trade-forecast-qplmf/" target="_blank">Site Lighting Tower Industry 4.0 Adoption</a></p>

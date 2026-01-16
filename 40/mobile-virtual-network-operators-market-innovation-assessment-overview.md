@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-virtual-network-operators-market-innovation-n245f/" target="_blank">Mobile Virtual Network Operators Market Innovation Assessment Overview</a></p>

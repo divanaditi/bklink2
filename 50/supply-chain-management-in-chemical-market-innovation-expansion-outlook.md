@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supply-chain-management-chemical-market-innovation-gglje/" target="_blank">Supply Chain Management In Chemical Market Innovation Expansion Outlook</a></p>

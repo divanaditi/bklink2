@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-implants-industry-40-adoption-status-sachin-chavan-yvqff/" target="_blank">Artificial Implants Industry 4.0 Adoption Status</a></p>

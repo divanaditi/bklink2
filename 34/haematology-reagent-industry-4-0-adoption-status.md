@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/haematology-reagent-industry-40-adoption-s0mvf/" target="_blank">Haematology Reagent Industry 4.0 Adoption Status</a></p>

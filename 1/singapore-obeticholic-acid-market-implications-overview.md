@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-obeticholic-acid-market-implications-overview-toogf/" target="_blank">Singapore Obeticholic Acid Market Implications Overview</a></p>

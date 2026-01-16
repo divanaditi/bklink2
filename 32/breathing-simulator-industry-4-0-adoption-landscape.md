@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breathing-simulator-industry-40-adoption-landscape-vddbf/" target="_blank">Breathing Simulator Industry 4.0 Adoption Landscape</a></p>

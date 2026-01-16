@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-online-lottery-market-industry-adzye/" target="_blank">Latin America Online Lottery Market Industry Concentration Review</a></p>

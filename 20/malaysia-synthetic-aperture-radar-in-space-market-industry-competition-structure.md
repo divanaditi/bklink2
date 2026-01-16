@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-synthetic-aperture-radar-space-market-swglf/" target="_blank">Malaysia Synthetic Aperture Radar In Space Market Industry Competition Structure</a></p>

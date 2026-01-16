@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grain-sorghum-seed-industry-40-adoption-outlook-lexery-dynamics-vzz0f/" target="_blank">Grain Sorghum Seed Industry 4.0 Adoption Outlook</a></p>

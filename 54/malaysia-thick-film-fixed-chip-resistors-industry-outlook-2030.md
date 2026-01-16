@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-thick-film-fixed-chip-resistors-industry-quazc/" target="_blank">Malaysia Thick Film Fixed Chip Resistors Industry Outlook 2030+</a></p>

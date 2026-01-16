@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-wedge-grip-industry-40-market-adoption-lexert-group-vjc5e/" target="_blank">Hydraulic Wedge Grip Industry 4.0 Market Adoption</a></p>

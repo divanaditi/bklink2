@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fetal-neonatal-monitoring-market-ai-risk-landscape-anh4f/" target="_blank">Singapore Fetal & Neonatal Monitoring Market AI Risk Landscape</a></p>

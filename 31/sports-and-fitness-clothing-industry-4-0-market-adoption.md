@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-fitness-clothing-industry-40-market-adoption-aux5e/" target="_blank">Sports And Fitness Clothing Industry 4.0 Market Adoption</a></p>

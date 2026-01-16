@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-td-lte-ecosystem-market-outlook-summary-nettrend-analytics-lbvuf/" target="_blank">Brazil TD-LTE Ecosystem Market Outlook Summary</a></p>

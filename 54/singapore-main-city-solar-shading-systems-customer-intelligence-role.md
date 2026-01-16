@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-main-city-solar-shading-systems-customer-iqnjc/" target="_blank">Singapore Main City Solar Shading Systems Customer Intelligence Role</a></p>

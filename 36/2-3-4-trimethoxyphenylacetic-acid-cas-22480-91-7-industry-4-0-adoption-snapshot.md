@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/234-trimethoxyphenylacetic-acid-cas-22480-91-7-industry-tfltf/" target="_blank">2,3,4-trimethoxyphenylacetic Acid Cas 22480-91-7 Industry 4.0 Adoption Snapshot</a></p>

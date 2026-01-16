@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/homes-buildings-industry-40-adoption-snapshot-quanterz-holdings-3ccyf/" target="_blank">Homes And Buildings Industry 4.0 Adoption Snapshot</a></p>

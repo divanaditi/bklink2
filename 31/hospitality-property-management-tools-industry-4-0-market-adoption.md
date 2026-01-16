@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospitality-property-management-tools-gpobe/" target="_blank">Hospitality Property Management Tools Industry 4.0 Market Adoption</a></p>

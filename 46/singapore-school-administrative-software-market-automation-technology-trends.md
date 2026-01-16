@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-school-administrative-software-fbi9e/" target="_blank">Singapore School Administrative Software Market Automation Technology Trends</a></p>

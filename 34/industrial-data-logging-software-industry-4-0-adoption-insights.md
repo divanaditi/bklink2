@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-data-logging-software-industry-40-adoption-eozze/" target="_blank">Industrial Data Logging Software Industry 4.0 Adoption Insights</a></p>

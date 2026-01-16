@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-branding-labels-market-63vdf/" target="_blank">Latin America Industrial Branding Labels Market Strategic Market Competition</a></p>

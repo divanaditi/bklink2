@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrogen-15-industry-40-adoption-trends-pulsecheck-research-6hlkf/" target="_blank">Nitrogen-15 Industry 4.0 Adoption Trends</a></p>

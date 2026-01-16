@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-traffic-control-atc-industry-40-adoption-trends-axixn-dynamics-xvy5e/" target="_blank">Air Traffic Control (atc) Industry 4.0 Adoption Trends</a></p>

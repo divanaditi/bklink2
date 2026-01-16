@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-vending-oqiwf/" target="_blank">Middle East and Africa Industrial Vending Machines Market Signals Summary</a></p>

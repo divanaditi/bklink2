@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-headend-infrastructure-industry-40-adoption-opvcf/" target="_blank">Cable Headend Infrastructure Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pc-wave-board-industry-40-adoption-analysis-zvnwf/" target="_blank">Pc Wave Board Industry 4.0 Adoption Analysis</a></p>

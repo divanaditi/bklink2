@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ppc-service-provider-services-market-competitive-umoce/" target="_blank">Australia PPC Service Provider Services Market Competitive Environment Snapshot</a></p>

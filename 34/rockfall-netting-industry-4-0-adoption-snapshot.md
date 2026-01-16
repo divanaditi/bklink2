@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rockfall-netting-industry-40-adoption-snapshot-quantixz-systems-selvf/" target="_blank">Rockfall Netting Industry 4.0 Adoption Snapshot</a></p>

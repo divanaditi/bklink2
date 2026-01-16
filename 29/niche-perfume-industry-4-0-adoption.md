@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/niche-perfume-industry-40-adoption-quantynk-stratiq-group-mhyjf/" target="_blank">Niche Perfume Industry 4.0 Adoption</a></p>

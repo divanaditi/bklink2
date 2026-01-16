@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/civil-polyester-filament-yarn-industry-40-adoption-oxhff/" target="_blank">Civil Polyester Filament Yarn Industry 4.0 Adoption Status</a></p>

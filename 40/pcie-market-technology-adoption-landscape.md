@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcie-market-technology-adoption-landscape-consumer-trend-watch-5csue/" target="_blank">Pcie Market Technology Adoption Landscape</a></p>

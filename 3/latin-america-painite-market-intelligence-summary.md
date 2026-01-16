@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-painite-market-intelligence-euqgf/" target="_blank">Latin America Painite Market Intelligence Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-integrated-photovoltaic-bipv-industry-ichtf/" target="_blank">Building Integrated Photovoltaic (bipv) Industry 4.0 Adoption Status</a></p>

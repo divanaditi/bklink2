@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-train-operation-systems-industry-40-adoption-yeime/" target="_blank">Automatic Train Operation Systems Industry 4.0 Adoption Snapshot</a></p>

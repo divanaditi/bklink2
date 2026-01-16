@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aliphatic-hydrocarbon-resins-market-cce1f/" target="_blank">Europe Aliphatic Hydrocarbon Resins Market Market Revenue, Brands & CAGR 2026-2033</a></p>

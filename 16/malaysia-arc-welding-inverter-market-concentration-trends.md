@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-arc-welding-inverter-market-concentration-qjzvf/" target="_blank">Malaysia Arc Welding Inverter Market Concentration Trends</a></p>

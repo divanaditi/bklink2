@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-laboratory-inventory-management-system-bwrff/" target="_blank">North America Laboratory Inventory Management System Market Automation Trends</a></p>

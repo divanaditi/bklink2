@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fava-beans-market-fragmentation-analysis-din9f/" target="_blank">South Korea Fava Beans Market Fragmentation Analysis</a></p>

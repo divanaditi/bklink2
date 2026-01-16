@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-signature-pad-sales-market-outlook-indepth-analyticsscope-6gjcf/" target="_blank">Japan Signature Pad Sales Market Outlook</a></p>

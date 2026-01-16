@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-glucose-technology-adoption-analysis-enerlytics-research-5iw9c/" target="_blank">Singapore Glucose Technology Adoption Analysis</a></p>

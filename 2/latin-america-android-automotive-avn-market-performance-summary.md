@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-android-automotive-avn-market-performance-summary-fatif/" target="_blank">Latin America Android Automotive AVN Market Performance Summary</a></p>

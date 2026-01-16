@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-quadrant-triac-market-innovation-roadmap-analysis-zvloe/" target="_blank">Three-quadrant Triac Market Innovation Roadmap Analysis</a></p>

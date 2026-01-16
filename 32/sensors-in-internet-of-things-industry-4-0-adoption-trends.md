@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensors-internet-things-industry-40-adoption-trends-market-planning-316af/" target="_blank">Sensors In Internet Of Things Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molded-case-wirewound-chip-industry-40-adoption-y0ite/" target="_blank">Molded Case Wirewound Chip Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fish-counters-industry-40-adoption-landscape-mm4sf/" target="_blank">Fish Counters Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/russia-satellite-based-earth-observation-7g5ae/" target="_blank">Russia Satellite-based Earth Observation Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-pantoprazole-injection-market-revenue-ne3vf/" target="_blank">Europe Pantoprazole Injection Market Market Revenue, Brands & CAGR 2026-2033</a></p>

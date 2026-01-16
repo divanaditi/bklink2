@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-skin-care-products-professional-market-innovation-hemaf/" target="_blank">Medical Skin Care Products Professional Market Innovation Evolution</a></p>

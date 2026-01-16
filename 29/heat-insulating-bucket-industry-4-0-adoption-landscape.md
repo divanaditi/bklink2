@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-insulating-bucket-industry-40-adoption-landscape-egcef/" target="_blank">Heat Insulating Bucket Industry 4.0 Adoption Landscape</a></p>

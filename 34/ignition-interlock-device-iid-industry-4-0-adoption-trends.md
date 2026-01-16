@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ignition-interlock-device-iid-industry-40-fh3ce/" target="_blank">Ignition Interlock Device (iid) Industry 4.0 Adoption Trends</a></p>

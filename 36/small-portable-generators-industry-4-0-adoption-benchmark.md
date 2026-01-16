@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-portable-generators-industry-40-adoption-benchmark-yss9f/" target="_blank">Small Portable Generators Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-phase-power-quality-meter-industry-40-adoption-ensbf/" target="_blank">Three Phase Power Quality Meter Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-automotive-sector-market-innovation-industry-uvgbf/" target="_blank">Semiconductor For The Automotive Sector Market Innovation Industry Evolution</a></p>

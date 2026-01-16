@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spring-joint-market-innovation-productivity-fowof/" target="_blank">Spring Joint Market Innovation Productivity Impact</a></p>

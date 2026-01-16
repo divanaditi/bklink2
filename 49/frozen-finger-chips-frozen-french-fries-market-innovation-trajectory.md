@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frozen-finger-chips-french-fries-market-innovation-m9c1f/" target="_blank">Frozen Finger Chips (frozen French Fries) Market Innovation Trajectory</a></p>

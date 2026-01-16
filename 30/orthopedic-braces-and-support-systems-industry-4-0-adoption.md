@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-braces-support-systems-industry-40-adoption-vttte/" target="_blank">Orthopedic Braces And Support Systems Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-large-circular-knitting-machines-stakeholder-perspectives-vnqbe/" target="_blank">Italy Large Circular Knitting Machines Stakeholder Perspectives</a></p>

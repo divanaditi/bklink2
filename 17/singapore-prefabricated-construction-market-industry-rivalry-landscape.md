@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-prefabricated-construction-market-industry-l9mlf/" target="_blank">Singapore Prefabricated Construction Market Industry Rivalry Landscape</a></p>

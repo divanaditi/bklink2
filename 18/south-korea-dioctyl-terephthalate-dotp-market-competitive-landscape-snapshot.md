@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-dioctyl-terephthalate-dotp-market-competitive-gbejf/" target="_blank">South Korea Dioctyl Terephthalate (DOTP) Market Competitive Landscape Snapshot</a></p>

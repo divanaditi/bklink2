@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-variable-frequency-drives-vfd-market-8g2nf/" target="_blank">Latin America Variable Frequency Drives VFD Market Fragmentation Analysis</a></p>

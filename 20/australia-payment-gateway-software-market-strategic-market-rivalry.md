@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-payment-gateway-software-market-strategic-7ufke/" target="_blank">Australia Payment Gateway Software Market Strategic Market Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-car-ramp-market-structure-snapshot-databloom-research-9dgjf/" target="_blank">Singapore Car Ramp Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-lithium-iron-phosphate-new-energy-vehicle-battery-crfff/" target="_blank">Europe Lithium Iron Phosphate For New Energy Vehicle Battery Market Value Chain</a></p>

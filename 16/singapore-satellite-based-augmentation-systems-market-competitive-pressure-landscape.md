@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-satellite-based-augmentation-systems-x455f/" target="_blank">Singapore Satellite-Based Augmentation Systems Market Competitive Pressure Landscape</a></p>

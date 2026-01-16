@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lead-high-speed-steel-industry-40-adoption-innovatemarket-research-2svgf/" target="_blank">Lead High Speed Steel Industry 4.0 Adoption</a></p>

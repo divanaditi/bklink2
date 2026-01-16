@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tabletop-patient-monitor-industry-40-adoption-qkgrf/" target="_blank">Tabletop Patient Monitor Industry 4.0 Adoption Analysis</a></p>

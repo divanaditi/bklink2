@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computer-peripheral-device-industry-40-adoption-status-uaaie/" target="_blank">Computer Peripheral Device Industry 4.0 Adoption Status</a></p>

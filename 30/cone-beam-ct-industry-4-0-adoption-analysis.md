@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cone-beam-ct-industry-40-adoption-analysis-marketscope360-0ef7e/" target="_blank">Cone Beam Ct Industry 4.0 Adoption Analysis</a></p>

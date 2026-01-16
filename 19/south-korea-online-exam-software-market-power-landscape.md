@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-online-exam-software-market-power-bkh6f/" target="_blank">South Korea Online Exam Software Market Power Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/litigation-financing-agreement-professional-sfnff/" target="_blank">Litigation Financing Agreement Professional Industry 4.0 Adoption Outlook</a></p>

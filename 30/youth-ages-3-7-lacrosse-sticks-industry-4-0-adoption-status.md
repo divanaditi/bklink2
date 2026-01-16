@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/youth-ages-3-7-lacrosse-sticks-industry-40-adoption-status-hcnqf/" target="_blank">Youth (ages 3-7) Lacrosse Sticks Industry 4.0 Adoption Status</a></p>

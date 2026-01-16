@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-aerosol-filling-lines-industry-40-adoption-irckf/" target="_blank">Automatic Aerosol Filling Lines Industry 4.0 Adoption Outlook</a></p>

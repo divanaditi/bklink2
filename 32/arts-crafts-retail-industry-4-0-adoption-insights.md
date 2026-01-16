@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arts-crafts-retail-industry-40-adoption-insights-vqbtf/" target="_blank">Arts & Crafts Retail Industry 4.0 Adoption Insights</a></p>

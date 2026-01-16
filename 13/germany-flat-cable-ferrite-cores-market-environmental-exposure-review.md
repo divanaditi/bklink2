@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-flat-cable-ferrite-cores-market-environmental-exposure-1olge/" target="_blank">Germany Flat Cable Ferrite Cores Market Environmental Exposure Review</a></p>

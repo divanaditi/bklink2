@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-printing-euqipment-industry-40-adoption-status-g1sle/" target="_blank">3d Printing Euqipment Industry 4.0 Adoption Status</a></p>

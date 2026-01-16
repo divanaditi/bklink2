@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collagen-stimulating-injections-industry-40-adoption-landscape-88whf/" target="_blank">Collagen Stimulating Injections Industry 4.0 Adoption Landscape</a></p>

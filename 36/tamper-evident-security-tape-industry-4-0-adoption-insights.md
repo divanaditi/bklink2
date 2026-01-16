@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tamper-evident-security-tape-industry-40-adoption-dkuzf/" target="_blank">Tamper Evident Security Tape Industry 4.0 Adoption Insights</a></p>

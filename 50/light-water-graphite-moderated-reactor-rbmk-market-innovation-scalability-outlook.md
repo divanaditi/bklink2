@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-water-graphite-moderated-reactor-rbmk-market-innovation-hu84e/" target="_blank">Light Water Graphite-moderated Reactor (rbmk) Market Innovation Scalability Outlook</a></p>

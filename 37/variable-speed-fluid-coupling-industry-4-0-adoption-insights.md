@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/variable-speed-fluid-coupling-industry-40-adoption-nd0yf/" target="_blank">Variable Speed Fluid Coupling Industry 4.0 Adoption Insights</a></p>

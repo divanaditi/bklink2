@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/color-ink-printing-machine-industry-40-adoption-tqrbe/" target="_blank">Color Ink Printing Machine Industry 4.0 Adoption Snapshot</a></p>

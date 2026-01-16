@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-dynamic-random-access-memory-dram-market-industry-fhmyf/" target="_blank">Malaysia Dynamic Random Access Memory (DRAM) Market Industry Competition Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/allergy-diagnostic-immunoassay-analyzer-industry-ayd1f/" target="_blank">Allergy Diagnostic Immunoassay Analyzer Industry 4.0 Adoption Insights</a></p>

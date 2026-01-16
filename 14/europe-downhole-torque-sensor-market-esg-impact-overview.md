@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-downhole-torque-sensor-market-esg-impact-overview-rkvie/" target="_blank">Europe Downhole Torque Sensor Market ESG Impact Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-wifi-hotspot-industry-40-adoption-trends-dyoof/" target="_blank">World Wifi Hotspot Industry 4.0 Adoption Trends</a></p>

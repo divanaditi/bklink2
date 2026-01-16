@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-2-fluoro-3-trifluoromethylbenzyl-trkcf/" target="_blank">Asia Pacific 2-fluoro-3-(trifluoromethyl)benzyl Alcohol Cas 207981-45-1 Methodology Standardization</a></p>

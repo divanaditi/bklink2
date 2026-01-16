@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-patent-search-service-market-sustainable-6emuf/" target="_blank">Canada Patent Search Service Market Sustainable Supply Chain Evolution</a></p>

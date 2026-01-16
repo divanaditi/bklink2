@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gesture-recognition-consumer-electronic-devices-professional-6l4jf/" target="_blank">Gesture Recognition For Consumer Electronic Devices Professional Market Innovation Technology Roadmap</a></p>

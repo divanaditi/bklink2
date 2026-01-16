@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halogenated-pharmaceutical-building-blocks-market-innovation-icbke/" target="_blank">Halogenated Pharmaceutical Building Blocks Market Innovation Competitive Pressure</a></p>

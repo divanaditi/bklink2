@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/karaoke-player-industry-40-market-adoption-q4tkf/" target="_blank">An Karaoke Player Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isobutylaluminum-dichloride-ibadc-market-innovation-performance-ddsyf/" target="_blank">Isobutylaluminum Dichloride (ibadc) Market Innovation Performance Outlook</a></p>

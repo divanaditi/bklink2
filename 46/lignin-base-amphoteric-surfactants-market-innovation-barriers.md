@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lignin-base-amphoteric-surfactants-market-innovation-r6uxf/" target="_blank">Lignin Base Amphoteric Surfactants Market Innovation Barriers</a></p>

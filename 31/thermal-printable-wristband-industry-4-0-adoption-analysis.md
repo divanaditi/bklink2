@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-printable-wristband-industry-40-adoption-lwqpe/" target="_blank">Thermal Printable Wristband Industry 4.0 Adoption Analysis</a></p>

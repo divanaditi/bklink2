@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2-side-sealers-market-industry-competitive-bhtwe/" target="_blank">Latin America 2 Side Sealers Market Industry Competitive Maturity</a></p>

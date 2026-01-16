@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fried-chicken-industry-40-adoption-lexerw-optial-holdings-xdyke/" target="_blank">Fried Chicken Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-management-systems-ems-industry-40-adoption-snapshot-m4gtf/" target="_blank">Energy Management Systems (ems) Industry 4.0 Adoption Snapshot</a></p>

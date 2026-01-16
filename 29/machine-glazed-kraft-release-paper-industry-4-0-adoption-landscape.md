@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/machine-glazed-kraft-release-paper-industry-40-3zj1f/" target="_blank">Machine Glazed Kraft Release Paper Industry 4.0 Adoption Landscape</a></p>

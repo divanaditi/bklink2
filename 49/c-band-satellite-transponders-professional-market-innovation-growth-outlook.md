@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/c-band-satellite-transponders-professional-market-innovation-yfqzf/" target="_blank">C-band Satellite Transponders Professional Market Innovation Growth Outlook</a></p>

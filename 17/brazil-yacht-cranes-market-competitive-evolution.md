@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-yacht-cranes-market-competitive-evolution-lexexm-solutions-7yuae/" target="_blank">Brazil Yacht Cranes Market Competitive Evolution</a></p>

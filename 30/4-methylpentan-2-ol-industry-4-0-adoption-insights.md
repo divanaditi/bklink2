@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-methylpentan-2-ol-industry-40-adoption-insights-5fpaf/" target="_blank">4-methylpentan-2-ol Industry 4.0 Adoption Insights</a></p>

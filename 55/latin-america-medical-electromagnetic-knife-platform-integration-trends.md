@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-electromagnetic-knife-platform-ecrwf/" target="_blank">Latin America Medical Electromagnetic Knife Platform Integration Trends</a></p>

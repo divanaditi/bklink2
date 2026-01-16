@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/second-hand-clothing-resale-industry-40-fofwf/" target="_blank">Second-hand Clothing Resale Industry 4.0 Adoption</a></p>

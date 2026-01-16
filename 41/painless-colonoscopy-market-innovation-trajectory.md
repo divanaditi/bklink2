@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/painless-colonoscopy-market-innovation-trajectory-eu5lf/" target="_blank">Painless Colonoscopy Market Innovation Trajectory</a></p>

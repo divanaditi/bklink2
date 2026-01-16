@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-dispensary-software-market-opportunity-risks-8x2sf/" target="_blank">Brazil Dispensary Software Market Opportunity and Risks</a></p>

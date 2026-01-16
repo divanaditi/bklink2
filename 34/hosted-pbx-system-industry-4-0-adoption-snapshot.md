@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hosted-pbx-system-industry-40-adoption-snapshot-lexexg-viroent-labs-7cb3e/" target="_blank">Hosted Pbx System Industry 4.0 Adoption Snapshot</a></p>

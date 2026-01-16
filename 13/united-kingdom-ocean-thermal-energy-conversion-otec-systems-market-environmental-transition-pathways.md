@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-ocean-thermal-energy-conversionotec-zcsce/" target="_blank">United Kingdom Ocean Thermal Energy Conversion(otec) Systems Market Environmental Transition Pathways</a></p>

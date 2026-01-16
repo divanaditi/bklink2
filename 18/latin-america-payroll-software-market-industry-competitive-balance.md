@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-payroll-software-market-industry-competitive-gdt2e/" target="_blank">Latin America Payroll Software Market Industry Competitive Balance</a></p>

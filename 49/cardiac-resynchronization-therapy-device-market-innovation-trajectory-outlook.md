@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardiac-resynchronization-therapy-device-w6cuf/" target="_blank">Cardiac Resynchronization Therapy Device Market Innovation Trajectory Outlook</a></p>

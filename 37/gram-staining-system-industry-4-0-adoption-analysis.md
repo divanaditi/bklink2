@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gram-staining-system-industry-40-adoption-analysis-8vzrf/" target="_blank">Gram Staining System Industry 4.0 Adoption Analysis</a></p>

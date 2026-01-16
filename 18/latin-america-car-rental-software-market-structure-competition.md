@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-car-rental-software-market-structure-rzixe/" target="_blank">Latin America Car Rental Software Market Structure & Competition</a></p>

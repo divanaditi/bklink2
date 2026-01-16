@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glove-industry-40-market-adoption-marketintel-reports-solutions-bnuaf/" target="_blank">Glove Industry 4.0 Market Adoption</a></p>

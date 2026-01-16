@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-digital-labs-professional-market-innovation-i9ctf/" target="_blank">Enterprise Digital Labs Professional Market Innovation Forces</a></p>

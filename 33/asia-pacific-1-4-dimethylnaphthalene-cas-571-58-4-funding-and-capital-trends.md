@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-14-dimethylnaphthalene-cas-571-58-4-sxnzf/" target="_blank">Asia Pacific 1,4-dimethylnaphthalene Cas 571-58-4 Funding and Capital Trends</a></p>

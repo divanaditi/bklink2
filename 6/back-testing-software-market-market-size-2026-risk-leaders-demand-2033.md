@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/back-testing-software-market-size-2026-risk-leaders-39uvf/" target="_blank">Back Testing Software Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

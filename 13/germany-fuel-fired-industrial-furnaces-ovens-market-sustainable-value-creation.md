@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fuel-fired-industrial-furnaces-ovens-market-06f8e/" target="_blank">Germany Fuel-fired Industrial Furnaces & Ovens Market Sustainable Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-artificial-intelligence-ai-healthcare-iqeif/" target="_blank">Latin America Artificial Intelligence (AI) in Healthcare Market Performance Overview</a></p>

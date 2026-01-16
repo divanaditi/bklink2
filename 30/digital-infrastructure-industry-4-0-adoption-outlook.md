@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-infrastructure-industry-40-adoption-outlook-pillar-insights-ix1wf/" target="_blank">Digital Infrastructure Industry 4.0 Adoption Outlook</a></p>

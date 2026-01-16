@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iol-delivery-systems-industry-40-market-adoption-lexern-network-jfdmf/" target="_blank">Iol Delivery Systems Industry 4.0 Market Adoption</a></p>

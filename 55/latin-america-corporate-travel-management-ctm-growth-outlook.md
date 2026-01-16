@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-corporate-travel-management-ctm-growth-eoa3f/" target="_blank">Latin America Corporate Travel Management (ctm) Growth Outlook</a></p>

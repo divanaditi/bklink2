@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-captive-bolt-pistol-market-environmental-impact-6esge/" target="_blank">Europe Captive Bolt Pistol Market Environmental Impact Intelligence</a></p>

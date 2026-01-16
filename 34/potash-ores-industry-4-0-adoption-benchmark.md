@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potash-ores-industry-40-adoption-benchmark-lexexy-partners-kyv7e/" target="_blank">Potash Ores Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-single-surface-anti-reflective-6l01c/" target="_blank">Singapore Single Surface Anti-reflective Glass Long-Term Vision</a></p>

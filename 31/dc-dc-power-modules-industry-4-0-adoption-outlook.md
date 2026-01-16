@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dc-dc-power-modules-industry-40-adoption-0rrme/" target="_blank">Dc-dc Power Modules Industry 4.0 Adoption Outlook</a></p>

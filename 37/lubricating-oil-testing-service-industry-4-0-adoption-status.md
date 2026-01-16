@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lubricating-oil-testing-service-industry-40-adoption-5t6gc/" target="_blank">Lubricating Oil Testing Service Industry 4.0 Adoption Status</a></p>

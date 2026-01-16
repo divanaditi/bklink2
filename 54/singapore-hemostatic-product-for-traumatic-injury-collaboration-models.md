@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hemostatic-product-traumatic-injury-h9ehf/" target="_blank">Singapore Hemostatic Product For Traumatic Injury Collaboration Models</a></p>

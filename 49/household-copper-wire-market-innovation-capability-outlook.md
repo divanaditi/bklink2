@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-copper-wire-market-innovation-capability-mgiwf/" target="_blank">Household Copper Wire Market Innovation Capability Outlook</a></p>

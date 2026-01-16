@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-static-intelligent-gate-machine-industry-40-adoption-tnfcf/" target="_blank">Anti-static Intelligent Gate Machine Industry 4.0 Adoption Benchmark</a></p>

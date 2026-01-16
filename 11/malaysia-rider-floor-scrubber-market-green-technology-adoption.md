@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-rider-floor-scrubber-market-green-technology-brfef/" target="_blank">Malaysia Rider Floor Scrubber Market Green Technology Adoption</a></p>

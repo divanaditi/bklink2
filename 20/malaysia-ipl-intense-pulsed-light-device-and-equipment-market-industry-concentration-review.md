@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ipl-intense-pulsed-light-device-equipment-market-gw7bf/" target="_blank">Malaysia IPL (Intense Pulsed Light) Device and Equipment Market Industry Concentration Review</a></p>

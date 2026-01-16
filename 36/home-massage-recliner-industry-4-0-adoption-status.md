@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-massage-recliner-industry-40-adoption-status-kahef/" target="_blank">Home Massage Recliner Industry 4.0 Adoption Status</a></p>

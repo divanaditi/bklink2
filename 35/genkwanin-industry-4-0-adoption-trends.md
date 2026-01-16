@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genkwanin-industry-40-adoption-trends-solarscope-analytics-yxzoe/" target="_blank">Genkwanin Industry 4.0 Adoption Trends</a></p>

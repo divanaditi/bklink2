@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/geomarketing-industry-40-adoption-analysis-deepgaze-insights-9ffbf/" target="_blank">Geomarketing Industry 4.0 Adoption Analysis</a></p>

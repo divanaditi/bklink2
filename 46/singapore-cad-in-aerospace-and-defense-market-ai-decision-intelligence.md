@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cad-aerospace-defense-market-ai-decision-elywe/" target="_blank">Singapore CAD in Aerospace and Defense Market AI Decision Intelligence</a></p>

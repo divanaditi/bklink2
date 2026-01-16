@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-porcelain-furnaces-industry-40-adoption-landscape-zdbse/" target="_blank">Dental Porcelain Furnaces Industry 4.0 Adoption Landscape</a></p>

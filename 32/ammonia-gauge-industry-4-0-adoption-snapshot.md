@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ammonia-gauge-industry-40-adoption-snapshot-trendfusion-market-efnyf/" target="_blank">Ammonia Gauge Industry 4.0 Adoption Snapshot</a></p>

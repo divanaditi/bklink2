@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-electric-capping-machine-market-sustainability-ummtf/" target="_blank">North America Electric Capping Machine Market Sustainability Risk Exposure</a></p>

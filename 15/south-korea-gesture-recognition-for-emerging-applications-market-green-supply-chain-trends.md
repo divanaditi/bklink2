@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gesture-recognition-emerging-applications-nrcqf/" target="_blank">South Korea Gesture Recognition For Emerging Applications Market Green Supply Chain Trends</a></p>

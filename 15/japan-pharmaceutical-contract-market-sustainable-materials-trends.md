@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-pharmaceutical-contract-market-sustainable-wwlpf/" target="_blank">Japan Pharmaceutical Contract Market Sustainable Materials Trends</a></p>

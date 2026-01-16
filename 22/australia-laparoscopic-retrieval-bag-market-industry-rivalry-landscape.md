@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-laparoscopic-retrieval-bag-market-industry-hwe4e/" target="_blank">Australia Laparoscopic Retrieval Bag Market Industry Rivalry Landscape</a></p>

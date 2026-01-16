@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dichloroacetaldehyde-cas-79-02-7-industry-40-mse6f/" target="_blank">Dichloroacetaldehyde Cas 79-02-7 Industry 4.0 Adoption Snapshot</a></p>

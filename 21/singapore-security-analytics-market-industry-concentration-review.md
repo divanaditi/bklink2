@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-security-analytics-market-industry-concentration-ujiue/" target="_blank">Singapore Security Analytics Market Industry Concentration Review</a></p>

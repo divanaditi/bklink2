@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-mobile-app-development-platforms-professional-16dbc/" target="_blank">Malaysia Mobile App Development Platforms Professional Industry Value Chain</a></p>

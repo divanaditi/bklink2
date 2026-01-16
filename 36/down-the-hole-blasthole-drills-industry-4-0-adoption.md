@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/down-the-hole-blasthole-drills-industry-40-adoption-iwmbf/" target="_blank">Down-the-hole Blasthole Drills Industry 4.0 Adoption</a></p>

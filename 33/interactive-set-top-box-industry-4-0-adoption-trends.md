@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interactive-set-top-box-industry-40-adoption-trends-hhr0f/" target="_blank">Interactive Set Top Box Industry 4.0 Adoption Trends</a></p>

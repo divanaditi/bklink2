@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-signature-pad-sales-industry-value-chain-lexiqp-labs-svmbe/" target="_blank">Italy Signature Pad Sales Industry Value Chain</a></p>

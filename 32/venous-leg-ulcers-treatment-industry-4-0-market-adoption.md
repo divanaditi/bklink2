@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/venous-leg-ulcers-treatment-industry-40-market-pnq1f/" target="_blank">Venous Leg Ulcers Treatment Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4g-lte-hotspot-industry-40-adoption-data-driven-insights-agency-rvxge/" target="_blank">4g Lte Hotspot Industry 4.0 Adoption</a></p>

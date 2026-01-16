@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automatic-fish-counter-long-term-vision-bridge-market-o64rf/" target="_blank">Australia Automatic Fish Counter Long-Term Vision</a></p>

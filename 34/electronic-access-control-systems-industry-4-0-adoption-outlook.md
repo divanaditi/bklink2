@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-access-control-systems-industry-40-adoption-nxi8e/" target="_blank">Electronic Access Control Systems Industry 4.0 Adoption Outlook</a></p>

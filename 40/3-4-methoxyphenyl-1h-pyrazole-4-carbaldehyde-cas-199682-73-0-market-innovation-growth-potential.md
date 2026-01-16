@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-4-methoxyphenyl-1h-pyrazole-4-carbaldehyde-cas-199682-73-0-6coxf/" target="_blank">3-(4-methoxyphenyl)-1h-pyrazole-4-carbaldehyde Cas 199682-73-0 Market Innovation Growth Potential</a></p>

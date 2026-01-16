@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mammography-biopsy-chair-industry-40-adoption-trends-jdksc/" target="_blank">Mammography Biopsy Chair Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emea-prostate-cancer-diagnostics-industry-40-adoption-gthtf/" target="_blank">Emea Prostate Cancer Diagnostics Industry 4.0 Adoption Snapshot</a></p>

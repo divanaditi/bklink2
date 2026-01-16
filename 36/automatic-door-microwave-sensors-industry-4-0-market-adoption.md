@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-door-microwave-sensors-industry-l7pvf/" target="_blank">Automatic Door Microwave Sensors Industry 4.0 Market Adoption</a></p>

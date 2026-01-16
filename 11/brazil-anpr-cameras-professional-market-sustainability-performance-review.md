@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-anpr-cameras-professional-market-sustainability-1seof/" target="_blank">Brazil Anpr Cameras Professional Market Sustainability Performance Review</a></p>

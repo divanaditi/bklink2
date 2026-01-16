@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-carousel-market-opportunity-rk0jf/" target="_blank">Australia Industrial Carousel Market Opportunity and Risks</a></p>

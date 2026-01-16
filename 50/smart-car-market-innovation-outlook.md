@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-car-market-innovation-outlook-atn1e/" target="_blank">Smart Car Market Innovation Outlook</a></p>

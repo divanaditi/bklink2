@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-risk-analytics-software-market-mzlve/" target="_blank">Latin America Risk Analytics Software Market Concentration Trends</a></p>

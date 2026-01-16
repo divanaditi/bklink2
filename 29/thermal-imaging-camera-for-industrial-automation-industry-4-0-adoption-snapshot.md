@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-imaging-camera-industrial-automation-industry-h8tzf/" target="_blank">Thermal Imaging Camera For Industrial Automation Industry 4.0 Adoption Snapshot</a></p>

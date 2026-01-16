@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fire-suppressing-equipment-market-yn5df/" target="_blank">South Korea Fire Suppressing Equipment Market Industry Competitive Framework</a></p>

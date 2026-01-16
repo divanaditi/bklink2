@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-amorphous-alloys-market-industry-fn1pf/" target="_blank">Australia Amorphous Alloys Market Industry Competitive Landscape</a></p>

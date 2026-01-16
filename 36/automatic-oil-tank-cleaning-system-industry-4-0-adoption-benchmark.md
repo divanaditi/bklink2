@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-oil-tank-cleaning-system-industry-40-adoption-anntf/" target="_blank">Automatic Oil Tank Cleaning System Industry 4.0 Adoption Benchmark</a></p>

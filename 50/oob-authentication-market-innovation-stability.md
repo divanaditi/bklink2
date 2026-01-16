@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oob-authentication-market-innovation-vitie/" target="_blank">Oob Authentication Market Innovation Stability</a></p>

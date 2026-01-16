@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-building-management-system-professional-ftonf/" target="_blank">Saudi Arabia Building Management System Professional Market Environmental Constraints Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-motion-rail-scales-market-size-2026-technology-leaders-h0gef/" target="_blank">In-Motion Rail Scales Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

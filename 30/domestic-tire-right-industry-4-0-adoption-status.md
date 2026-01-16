@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/domestic-tire-right-industry-40-adoption-status-quantynd-group-qcsyf/" target="_blank">Domestic Tire Right Industry 4.0 Adoption Status</a></p>

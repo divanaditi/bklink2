@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-paddle-dryers-industry-40-adoption-a2xxe/" target="_blank">Horizontal Paddle Dryers Industry 4.0 Adoption Outlook</a></p>

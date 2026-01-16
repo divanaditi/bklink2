@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synchrophasors-market-innovation-automation-1cs3f/" target="_blank">Synchrophasors Market Innovation Automation Trends</a></p>

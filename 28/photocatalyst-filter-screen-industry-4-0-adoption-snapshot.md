@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photocatalyst-filter-screen-industry-40-adoption-snapshot-nqyxf/" target="_blank">Photocatalyst Filter Screen Industry 4.0 Adoption Snapshot</a></p>

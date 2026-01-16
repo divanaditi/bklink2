@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switch-professional-industry-40-adoption-6elfe/" target="_blank">Switch Professional Industry 4.0 Adoption Status</a></p>

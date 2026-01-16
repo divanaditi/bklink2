@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-artificial-intelligence-aviation-market-signals-hy3jf/" target="_blank">Brazil Artificial Intelligence in Aviation Market Signals and Insights</a></p>

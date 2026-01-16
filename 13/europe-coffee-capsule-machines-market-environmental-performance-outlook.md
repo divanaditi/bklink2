@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-coffee-capsule-machines-market-environmental-performance-bbode/" target="_blank">Europe Coffee Capsule Machines Market Environmental Performance Outlook</a></p>

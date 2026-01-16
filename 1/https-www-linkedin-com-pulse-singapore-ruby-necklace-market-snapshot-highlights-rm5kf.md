@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ruby-necklace-market-snapshot-highlights-rm5kf/" target="_blank">https://www.linkedin.com/pulse/singapore-ruby-necklace-market-snapshot-highlights-rm5kf/</a></p>

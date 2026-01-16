@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-air-conditioner-industry-40-adoption-landscape-c1loe/" target="_blank">Industrial Air Conditioner Industry 4.0 Adoption Landscape</a></p>

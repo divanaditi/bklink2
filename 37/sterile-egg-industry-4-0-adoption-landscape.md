@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sterile-egg-industry-40-adoption-landscape-cultureshifmind-13o9f/" target="_blank">Sterile Egg Industry 4.0 Adoption Landscape</a></p>

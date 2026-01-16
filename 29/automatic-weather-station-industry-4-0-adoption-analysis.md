@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-weather-station-industry-40-adoption-analysis-ok3sf/" target="_blank">Automatic Weather Station Industry 4.0 Adoption Analysis</a></p>

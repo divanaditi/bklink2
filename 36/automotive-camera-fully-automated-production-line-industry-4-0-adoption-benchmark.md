@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-camera-fully-automated-production-egq6f/" target="_blank">Automotive Camera Fully Automated Production Line Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-thermoelectric-generator-2qe7f/" target="_blank">Malaysia Automotive Thermoelectric Generator Market Strategic Differentiation Landscape</a></p>

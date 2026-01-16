@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-volume-magnetic-stirrers-industry-40-adoption-quantynr-global-s7zlc/" target="_blank">Large Volume Magnetic Stirrers Industry 4.0 Adoption</a></p>

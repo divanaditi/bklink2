@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cleanroom-environmental-monitoring-software-industry-78rsf/" target="_blank">Cleanroom Environmental Monitoring Software Industry 4.0 Adoption Benchmark</a></p>

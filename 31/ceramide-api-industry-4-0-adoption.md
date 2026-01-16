@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramide-api-industry-40-adoption-growth-insights-agency-9cgle/" target="_blank">Ceramide Api Industry 4.0 Adoption</a></p>

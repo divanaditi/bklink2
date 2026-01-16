@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ancient-specialty-grain-flour-industry-40-adoption-stratalens-ns9bc/" target="_blank">Ancient And Specialty Grain Flour Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-smart-card-market-competitive-ecosystem-review-vqggf/" target="_blank">South Korea Smart Card Market Competitive Ecosystem Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-heat-lamp-industry-40-adoption-outlook-axusp-syner-global-h86wf/" target="_blank">Animal Heat Lamp Industry 4.0 Adoption Outlook</a></p>

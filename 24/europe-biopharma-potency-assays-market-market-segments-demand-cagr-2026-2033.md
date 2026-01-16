@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-biopharma-potency-assays-market-segments-demand-cagr-y18of/" target="_blank">Europe Biopharma Potency Assays Market Market Segments, Demand & CAGR 2026-2033</a></p>

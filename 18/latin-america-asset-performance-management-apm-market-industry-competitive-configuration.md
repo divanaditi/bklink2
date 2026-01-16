@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-asset-performance-management-apm-market-qblbe/" target="_blank">Latin America Asset Performance Management (APM) Market Industry Competitive Configuration</a></p>

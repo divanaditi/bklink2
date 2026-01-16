@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-seasoning-product-industry-40-adoption-trends-1lkce/" target="_blank">Composite Seasoning Product Industry 4.0 Adoption Trends</a></p>

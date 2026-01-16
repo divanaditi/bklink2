@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-passenger-counting-information-system-qbywf/" target="_blank">Automated Passenger Counting And Information System Industry 4.0 Adoption Analysis</a></p>

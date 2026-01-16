@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/friction-materials-automotive-industry-40-adoption-insights-bhl7f/" target="_blank">Friction Materials For Automotive Industry 4.0 Adoption Insights</a></p>

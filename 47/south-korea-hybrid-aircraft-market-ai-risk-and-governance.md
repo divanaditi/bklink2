@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hybrid-aircraft-market-ai-risk-governance-pn37e/" target="_blank">South Korea Hybrid Aircraft Market AI Risk and Governance</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-pills-industry-40-adoption-status-stratali-dynamics-olzkf/" target="_blank">Intelligent Pills Industry 4.0 Adoption Status</a></p>

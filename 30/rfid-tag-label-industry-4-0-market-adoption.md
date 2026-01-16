@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-taglabel-industry-40-market-adoption-data-navigators-market-cka1f/" target="_blank">Rfid Tag/label Industry 4.0 Market Adoption</a></p>

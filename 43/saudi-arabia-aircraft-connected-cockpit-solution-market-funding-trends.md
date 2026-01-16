@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-aircraft-connected-cockpit-solution-market-bankf/" target="_blank">Saudi Arabia Aircraft Connected Cockpit Solution Market Funding Trends</a></p>

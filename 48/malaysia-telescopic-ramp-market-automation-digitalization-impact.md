@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-telescopic-ramp-market-automation-digitalization-7fmze/" target="_blank">Malaysia Telescopic Ramp Market Automation Digitalization Impact</a></p>

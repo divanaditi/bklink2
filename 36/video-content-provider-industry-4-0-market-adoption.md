@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-content-provider-industry-40-market-adoption-axert-solutions-y6brf/" target="_blank">Video Content Provider Industry 4.0 Market Adoption</a></p>

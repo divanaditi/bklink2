@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-adas-industry-40-adoption-5lezf/" target="_blank">Commercial Vehicle Adas Industry 4.0 Adoption</a></p>

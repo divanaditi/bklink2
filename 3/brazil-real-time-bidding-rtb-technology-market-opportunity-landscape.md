@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-time-bidding-rtb-technology-market-opportunity-0blbf/" target="_blank">Brazil Real-Time Bidding (RTB) Technology Market Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-primed-aluminum-foil-market-environmental-46zkf/" target="_blank">United States Primed Aluminum Foil Market Environmental Strategic Outlook</a></p>

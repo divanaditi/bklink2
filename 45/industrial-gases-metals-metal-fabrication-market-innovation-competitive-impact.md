@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-gases-metals-metal-fabrication-market-hxhsf/" target="_blank">Industrial Gases - Metals & Metal Fabrication Market Innovation Competitive Impact</a></p>

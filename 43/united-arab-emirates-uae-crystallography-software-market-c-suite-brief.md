@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-crystallography-software-9tfzf/" target="_blank">United Arab Emirates (UAE) Crystallography Software Market C-Suite Brief</a></p>

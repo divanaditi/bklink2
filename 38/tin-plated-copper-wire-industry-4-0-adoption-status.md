@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tin-plated-copper-wire-industry-40-adoption-status-wblbf/" target="_blank">Tin Plated Copper Wire Industry 4.0 Adoption Status</a></p>

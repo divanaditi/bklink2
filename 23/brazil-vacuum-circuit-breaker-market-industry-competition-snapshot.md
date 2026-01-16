@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vacuum-circuit-breaker-market-industry-h7w1f/" target="_blank">Brazil Vacuum Circuit Breaker Market Industry Competition Snapshot</a></p>

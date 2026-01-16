@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-physical-resource-management-market-performance-djdcf/" target="_blank">Brazil Physical Resource Management Market Performance and Outlook</a></p>

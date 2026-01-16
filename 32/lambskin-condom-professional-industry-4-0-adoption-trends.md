@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lambskin-condom-professional-industry-40-adoption-mkltf/" target="_blank">Lambskin Condom Professional Industry 4.0 Adoption Trends</a></p>

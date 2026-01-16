@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-encoder-market-automation-structure-unkce/" target="_blank">South Korea Encoder Market Automation Market Structure</a></p>

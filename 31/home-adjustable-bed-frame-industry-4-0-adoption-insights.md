@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-adjustable-bed-frame-industry-40-adoption-lvxne/" target="_blank">Home Adjustable Bed Frame Industry 4.0 Adoption Insights</a></p>

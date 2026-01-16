@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diagonal-spars-industry-40-market-adoption-quantiql-solutions-mhmkf/" target="_blank">Diagonal Spars Industry 4.0 Market Adoption</a></p>

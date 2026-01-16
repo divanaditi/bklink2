@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-acoustic-image-sensor-industry-40-adoption-insights-bpxue/" target="_blank">3d Acoustic And Image Sensor Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grape-juice-concentrate-industry-40-adoption-landscape-pzlee/" target="_blank">Grape Juice Concentrate Industry 4.0 Adoption Landscape</a></p>

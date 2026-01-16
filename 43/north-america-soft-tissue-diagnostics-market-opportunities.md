@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-soft-tissue-diagnostics-market-opportunities-eb95f/" target="_blank">North America Soft Tissue Diagnostics Market Opportunities</a></p>

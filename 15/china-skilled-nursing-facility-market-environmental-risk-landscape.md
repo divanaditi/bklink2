@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-skilled-nursing-facility-market-environmental-kbiaf/" target="_blank">China Skilled Nursing Facility Market Environmental Risk Landscape</a></p>

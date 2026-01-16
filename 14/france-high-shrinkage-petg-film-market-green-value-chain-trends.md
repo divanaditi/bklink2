@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-high-shrinkage-petg-film-market-green-tmmje/" target="_blank">France High Shrinkage Petg Film Market Green Value Chain Trends</a></p>

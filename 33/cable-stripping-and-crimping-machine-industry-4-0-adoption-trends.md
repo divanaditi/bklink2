@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-stripping-crimping-machine-industry-40-adoption-trends-jhbhf/" target="_blank">Cable Stripping And Crimping Machine Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reprocessed-single-use-devices-industry-40-adoption-trends-hehme/" target="_blank">Reprocessed Single-use Devices Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-equipment-rental-market-segments-gwc4e/" target="_blank">Europe Equipment Rental Market Market Segments, Demand & CAGR 2026-2033</a></p>

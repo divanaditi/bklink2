@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-1-naphthylmethylpiperazine-cas-40675-81-8-market-innovation-ipene/" target="_blank">1-(1-naphthylmethyl)piperazine Cas 40675-81-8 Market Innovation Readiness</a></p>

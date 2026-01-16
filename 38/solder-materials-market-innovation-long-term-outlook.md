@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solder-materials-market-innovation-long-term-outlook-deeptrend-labs-z24tf/" target="_blank">Solder Materials Market Innovation Long-Term Outlook</a></p>

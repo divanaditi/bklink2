@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-water-monitoring-sensor-industry-40-adoption-benchmark-5aoaf/" target="_blank">Oil In Water Monitoring Sensor Industry 4.0 Adoption Benchmark</a></p>

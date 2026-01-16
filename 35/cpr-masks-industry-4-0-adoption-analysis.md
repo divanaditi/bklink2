@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cpr-masks-industry-40-adoption-analysis-ai-glow-capture-3zshe/" target="_blank">Cpr Masks Industry 4.0 Adoption Analysis</a></p>

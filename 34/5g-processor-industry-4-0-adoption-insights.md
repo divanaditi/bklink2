@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-processor-industry-40-adoption-insights-lexexh-labs-azixe/" target="_blank">5g Processor Industry 4.0 Adoption Insights</a></p>

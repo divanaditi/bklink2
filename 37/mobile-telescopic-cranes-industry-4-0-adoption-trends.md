@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-telescopic-cranes-industry-40-adoption-trends-fvjbf/" target="_blank">Mobile Telescopic Cranes Industry 4.0 Adoption Trends</a></p>

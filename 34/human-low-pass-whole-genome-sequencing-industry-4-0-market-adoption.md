@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/human-low-pass-whole-genome-sequencing-industry-n4q4e/" target="_blank">Human Low-pass Whole Genome Sequencing Industry 4.0 Market Adoption</a></p>

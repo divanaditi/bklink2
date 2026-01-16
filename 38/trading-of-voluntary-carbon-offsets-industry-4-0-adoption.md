@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trading-voluntary-carbon-offsets-industry-40-adoption-6pjtf/" target="_blank">Trading Of Voluntary Carbon Offsets Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-sand-fixing-agent-industry-40-adoption-landscape-phvlf/" target="_blank">Polymer Sand Fixing Agent Industry 4.0 Adoption Landscape</a></p>

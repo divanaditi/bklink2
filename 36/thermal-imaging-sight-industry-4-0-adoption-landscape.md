@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-imaging-sight-industry-40-adoption-landscape-hspjf/" target="_blank">Thermal Imaging Sight Industry 4.0 Adoption Landscape</a></p>

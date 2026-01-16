@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fluidized-bed-concentrator-fbc-market-ijtff/" target="_blank">Singapore Fluidized Bed Concentrator (FBC) Market Performance Summary</a></p>

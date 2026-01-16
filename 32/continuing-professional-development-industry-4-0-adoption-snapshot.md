@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuing-professional-development-industry-i1wsf/" target="_blank">Continuing Professional Development Industry 4.0 Adoption Snapshot</a></p>

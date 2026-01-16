@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-facial-harmonisation-digital-transformation-cxjzf/" target="_blank">Singapore Facial Harmonisation Digital Transformation Trends</a></p>

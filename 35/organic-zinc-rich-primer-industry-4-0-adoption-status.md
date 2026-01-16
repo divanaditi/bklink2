@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-zinc-rich-primer-industry-40-adoption-sfeie/" target="_blank">Organic Zinc Rich Primer Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radial-artery-compression-device-market-innovation-maturity-y4vtf/" target="_blank">Radial Artery Compression Device Market Innovation Maturity Outlook</a></p>

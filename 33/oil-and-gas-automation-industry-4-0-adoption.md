@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-automation-industry-40-adoption-researchwave-market-xjz5f/" target="_blank">Oil And Gas Automation Industry 4.0 Adoption</a></p>

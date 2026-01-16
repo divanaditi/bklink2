@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuse-handcart-industry-40-adoption-insights-axerv-quanton-holdings-lintf/" target="_blank">Fuse Handcart Industry 4.0 Adoption Insights</a></p>

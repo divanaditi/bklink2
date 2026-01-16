@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-playpens-industry-40-adoption-insights-circuitscope-analytics-isl6f/" target="_blank">Baby Playpens Industry 4.0 Adoption Insights</a></p>

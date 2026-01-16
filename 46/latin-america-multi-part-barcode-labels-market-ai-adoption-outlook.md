@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-multi-part-barcode-labels-market-ai-adoption-hu8se/" target="_blank">Latin America Multi-part Barcode Labels Market AI Adoption Outlook</a></p>

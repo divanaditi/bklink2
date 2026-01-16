@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-recirculation-valve-industry-40-zwqrf/" target="_blank">Automatic Recirculation Valve Industry 4.0 Adoption</a></p>

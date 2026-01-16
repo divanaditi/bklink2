@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-on-board-loader-scales-market-strategic-btoif/" target="_blank">Latin America On-Board Loader Scales Market Strategic Market Structure</a></p>

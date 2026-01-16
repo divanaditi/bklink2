@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-waterborne-coatings-market-industry-tarlf/" target="_blank">Latin America Waterborne Coatings Market Industry Competitive Maturity</a></p>

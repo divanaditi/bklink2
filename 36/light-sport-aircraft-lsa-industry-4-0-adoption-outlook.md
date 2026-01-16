@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-sport-aircraft-lsa-industry-40-adoption-outlook-nucrf/" target="_blank">Light Sport Aircraft (lsa) Industry 4.0 Adoption Outlook</a></p>

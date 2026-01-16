@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-solvent-free-epoxy-market-readiness-5mhyf/" target="_blank">Middle East and Africa Solvent Free Epoxy Market Readiness and Outlook</a></p>

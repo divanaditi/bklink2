@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retarding-high-performance-water-reducing-agent-industry-ta5rc/" target="_blank">Retarding High Performance Water Reducing Agent Industry 4.0 Adoption Benchmark</a></p>

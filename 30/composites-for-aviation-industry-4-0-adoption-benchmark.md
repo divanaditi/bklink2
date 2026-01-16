@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composites-aviation-industry-40-adoption-benchmark-emxce/" target="_blank">Composites For Aviation Industry 4.0 Adoption Benchmark</a></p>

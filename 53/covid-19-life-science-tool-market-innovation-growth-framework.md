@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-life-science-tool-market-innovation-growth-zxrne/" target="_blank">Covid-19 Life Science Tool Market Innovation Growth Framework</a></p>

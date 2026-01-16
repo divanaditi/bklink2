@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hd-semi-professional-video-cameras-industry-40-adoption-efkle/" target="_blank">Hd Semi Professional Video Cameras Industry 4.0 Adoption</a></p>

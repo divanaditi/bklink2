@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-packs-pain-industry-40-adoption-analysis-smartdata-market-34kbe/" target="_blank">Ice Packs For Pain Industry 4.0 Adoption Analysis</a></p>

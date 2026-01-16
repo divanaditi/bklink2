@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-socially-assistive-healthcare-jrjyf/" target="_blank">Singapore Socially Assistive Healthcare Assistive Robot Market Concentration Trends</a></p>

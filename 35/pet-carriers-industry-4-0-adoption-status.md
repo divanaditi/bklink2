@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-carriers-industry-40-adoption-status-prime-business-analytics-5p8oe/" target="_blank">Pet Carriers Industry 4.0 Adoption Status</a></p>

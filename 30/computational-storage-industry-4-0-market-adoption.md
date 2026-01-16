@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computational-storage-industry-40-market-adoption-8sspe/" target="_blank">Computational Storage Industry 4.0 Market Adoption</a></p>

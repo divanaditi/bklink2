@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ir-microbolometer-market-innovation-landscape-xg1df/" target="_blank">Ir Microbolometer Market Innovation Landscape Analysis</a></p>

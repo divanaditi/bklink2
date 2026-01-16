@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acetyl-hexapeptide-3-industry-40-adoption-beacon-research-lab-uy9vf/" target="_blank">Acetyl Hexapeptide-3 Industry 4.0 Adoption</a></p>

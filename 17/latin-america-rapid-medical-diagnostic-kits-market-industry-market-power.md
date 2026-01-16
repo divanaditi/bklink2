@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rapid-medical-diagnostic-kits-market-wmpwe/" target="_blank">Latin America Rapid Medical Diagnostic Kits Market Industry Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emulsion-polymer-isocyanate-adhesive-83vjf/" target="_blank">Emulsion Polymer Isocyanate Adhesive Market Innovation Readiness Assessment</a></p>

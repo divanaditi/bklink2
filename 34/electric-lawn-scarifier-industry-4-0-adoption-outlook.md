@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-lawn-scarifier-industry-40-adoption-outlook-hyzce/" target="_blank">Electric Lawn Scarifier Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seismic-acquisition-processing-services-professional-1ai2e/" target="_blank">Seismic Acquisition And Processing Services Professional Market Innovation Ecosystem Analysis</a></p>

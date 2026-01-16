@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-copper-napthenate-market-industry-competition-z2sle/" target="_blank">Singapore Copper Napthenate Market Industry Market Competition</a></p>

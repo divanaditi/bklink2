@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pencil-case-market-innovation-maturity-gkmaf/" target="_blank">Pencil Case Market Innovation Maturity Outlook</a></p>

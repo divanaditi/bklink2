@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-nylon-badminton-shuttlecock-plastic-collaboration-ynvvf/" target="_blank">Brazil Nylon Badminton Shuttlecock (plastic Shuttlecock) Collaboration Models</a></p>

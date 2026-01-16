@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-clothing-yarns-market-environmental-9lqjf/" target="_blank">United States Clothing Yarns Market Environmental Value Creation</a></p>

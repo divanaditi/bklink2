@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-endoscopy-devices-market-size-2026-investment-v8zfe/" target="_blank">United Kingdom Endoscopy Devices Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

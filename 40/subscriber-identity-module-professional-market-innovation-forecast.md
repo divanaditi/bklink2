@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subscriber-identity-module-professional-market-0yw9e/" target="_blank">Subscriber Identity Module Professional Market Innovation Forecast</a></p>

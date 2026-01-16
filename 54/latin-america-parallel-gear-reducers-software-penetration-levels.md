@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-parallel-gear-reducers-software-penetration-n9sdf/" target="_blank">Latin America Parallel Gear Reducers Software Penetration Levels</a></p>

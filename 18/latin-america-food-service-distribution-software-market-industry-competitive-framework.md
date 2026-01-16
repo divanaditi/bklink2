@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-food-service-distribution-software-market-z82ce/" target="_blank">Latin America Food Service Distribution Software Market Industry Competitive Framework</a></p>

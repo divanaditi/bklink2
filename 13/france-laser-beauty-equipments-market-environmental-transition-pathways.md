@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-laser-beauty-equipments-market-environmental-transition-eemae/" target="_blank">France Laser Beauty Equipments Market Environmental Transition Pathways</a></p>

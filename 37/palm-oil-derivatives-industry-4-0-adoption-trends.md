@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palm-oil-derivatives-industry-40-adoption-7qvkf/" target="_blank">Palm Oil Derivatives Industry 4.0 Adoption Trends</a></p>

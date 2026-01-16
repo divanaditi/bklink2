@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wireless-backhaul-market-automation-implementation-lto4e/" target="_blank">Singapore Wireless Backhaul Market Automation Implementation Challenges</a></p>

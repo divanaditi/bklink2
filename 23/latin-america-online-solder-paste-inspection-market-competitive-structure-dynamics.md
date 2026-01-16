@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-online-solder-paste-inspection-market-zl5kf/" target="_blank">Latin America Online Solder Paste Inspection Market Competitive Structure Dynamics</a></p>

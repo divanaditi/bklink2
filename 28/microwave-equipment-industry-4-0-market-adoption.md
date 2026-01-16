@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-equipment-industry-40-market-adoption-trendvistapulse-rfr0f/" target="_blank">Microwave Equipment Industry 4.0 Market Adoption</a></p>

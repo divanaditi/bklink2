@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/controlled-reception-pattern-antenna-cpra-market-ah7jf/" target="_blank">Controlled Reception Pattern Antenna (CPRA) Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

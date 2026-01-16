@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-connection-head-industry-40-adoption-status-niezf/" target="_blank">Plastic Connection Head Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-vehicles-industry-40-adoption-mindscale-insights-9skke/" target="_blank">Autonomous Vehicles Industry 4.0 Adoption</a></p>

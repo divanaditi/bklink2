@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-laminated-glass-industry-40-adoption-benchmark-btjae/" target="_blank">Construction Laminated Glass Industry 4.0 Adoption Benchmark</a></p>

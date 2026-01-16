@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cognitive-operations-market-strategic-industry-szaaf/" target="_blank">Malaysia Cognitive Operations Market Strategic Industry Rivalry</a></p>

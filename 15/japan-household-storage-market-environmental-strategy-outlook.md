@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-household-storage-market-environmental-cbhef/" target="_blank">Japan Household Storage Market Environmental Strategy Outlook</a></p>

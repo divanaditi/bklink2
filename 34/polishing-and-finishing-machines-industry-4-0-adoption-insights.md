@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polishing-finishing-machines-industry-40-adoption-insights-0t8ie/" target="_blank">Polishing And Finishing Machines Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-eco-friendly-plasticizer-market-performance-7vzwf/" target="_blank">Latin America Eco-Friendly Plasticizer Market Performance and Outlook</a></p>

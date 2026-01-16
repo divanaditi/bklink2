@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gear-lockers-industry-40-adoption-benchmark-metricspro-u4ape/" target="_blank">Gear Lockers Industry 4.0 Adoption Benchmark</a></p>

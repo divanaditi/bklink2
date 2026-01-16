@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-heparin-market-size-2026-roi-demand-brands-niuef/" target="_blank">United States Heparin Market Market Size 2026 | ROI, Demand & Brands 2033</a></p>

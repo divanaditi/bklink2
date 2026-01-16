@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silane-modified-polymers-smp-adhesives-sealants-industry-frnhf/" target="_blank">Silane Modified Polymers (smp) Adhesives And Sealants Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-aerospace-test-benches-industry-competitive-xnwcf/" target="_blank">Spain Aerospace Test Benches Industry Competitive Landscape</a></p>

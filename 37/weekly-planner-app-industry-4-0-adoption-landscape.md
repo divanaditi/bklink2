@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weekly-planner-app-industry-40-adoption-landscape-qqf3f/" target="_blank">Weekly Planner App Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-vehicle-heat-pump-air-conditioner-industry-moi6f/" target="_blank">New Energy Vehicle Heat Pump Air Conditioner Industry 4.0 Adoption Snapshot</a></p>

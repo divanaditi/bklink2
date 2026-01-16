@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pe-rt-oxygen-barrier-pipes-industry-40-adoption-benchmark-uirte/" target="_blank">Pe-rt Oxygen Barrier Pipes Industry 4.0 Adoption Benchmark</a></p>

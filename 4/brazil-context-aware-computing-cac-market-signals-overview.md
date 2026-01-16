@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-context-aware-computing-cac-market-signals-iu6lf/" target="_blank">Brazil Context Aware Computing (CAC) Market Signals Overview</a></p>

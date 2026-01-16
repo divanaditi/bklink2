@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-beauveria-bassiana-market-competitive-uhwmf/" target="_blank">South Korea Beauveria Bassiana Market Competitive Ecosystem Review</a></p>

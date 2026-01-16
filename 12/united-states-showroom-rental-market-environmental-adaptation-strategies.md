@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-showroom-rental-market-environmental-iqpxf/" target="_blank">United States Showroom Rental Market Environmental Adaptation Strategies</a></p>

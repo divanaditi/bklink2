@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-nursing-bottle-industry-40-adoption-25lle/" target="_blank">Glass Nursing Bottle Industry 4.0 Adoption Outlook</a></p>

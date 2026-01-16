@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plumbing-devices-industry-40-adoption-analysis-market-planning-sje0f/" target="_blank">Plumbing Devices Industry 4.0 Adoption Analysis</a></p>

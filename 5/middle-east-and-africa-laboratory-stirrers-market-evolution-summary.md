@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-laboratory-stirrers-market-evolution-gg5gf/" target="_blank">Middle East and Africa Laboratory Stirrers Market Evolution Summary</a></p>

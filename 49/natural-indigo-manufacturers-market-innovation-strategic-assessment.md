@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-indigo-manufacturers-market-innovation-strategic-lp6xf/" target="_blank">Natural Indigo Manufacturers Market Innovation Strategic Assessment</a></p>

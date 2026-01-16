@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-soft-sided-cooler-market-strategic-rrlgf/" target="_blank">Middle East and Africa Soft Sided Cooler Market Strategic Market Takeaways</a></p>

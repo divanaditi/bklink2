@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-commercial-combi-ovens-market-ai-strategy-outlook-lnlle/" target="_blank">Japan Commercial Combi Ovens Market AI Strategy Outlook</a></p>

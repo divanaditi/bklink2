@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-covid-19-wind-turbine-condition-monitoring-mgt3f/" target="_blank">Australia Covid-19 Wind Turbine Condition Monitoring System Market Risk Assessment</a></p>

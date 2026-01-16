@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-height-indicator-market-rivalry-assessment-m2vlf/" target="_blank">Singapore Height Indicator Market Rivalry Assessment</a></p>

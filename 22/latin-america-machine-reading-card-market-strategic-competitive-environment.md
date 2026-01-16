@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-machine-reading-card-market-strategic-ctnrf/" target="_blank">Latin America Machine Reading Card Market Strategic Competitive Environment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bedding-hotels-industry-40-adoption-status-lexexu-solutions-ufwce/" target="_blank">Bedding For Hotels Industry 4.0 Adoption Status</a></p>

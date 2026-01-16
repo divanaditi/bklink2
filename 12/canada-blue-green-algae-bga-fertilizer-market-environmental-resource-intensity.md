@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-blue-green-algae-bga-fertilizer-market-dmqyf/" target="_blank">Canada Blue-green Algae (bga) Fertilizer Market Environmental Resource Intensity</a></p>

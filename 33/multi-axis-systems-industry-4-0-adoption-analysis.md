@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-axis-systems-industry-40-adoption-analysis-innoveiw-research-0tyoc/" target="_blank">Multi-axis Systems Industry 4.0 Adoption Analysis</a></p>

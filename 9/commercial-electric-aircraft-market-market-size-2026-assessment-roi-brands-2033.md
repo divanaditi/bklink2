@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-electric-aircraft-market-size-2026-assessment-6cqie/" target="_blank">Commercial Electric Aircraft Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

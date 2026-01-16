@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hull-cleaning-chemicals-industry-40-adoption-9qebf/" target="_blank">Hull Cleaning Chemicals Industry 4.0 Adoption Trends</a></p>

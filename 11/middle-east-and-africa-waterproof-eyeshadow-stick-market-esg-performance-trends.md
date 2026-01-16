@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-waterproof-eyeshadow-stick-market-vmx5f/" target="_blank">Middle East and Africa Waterproof Eyeshadow Stick Market ESG Performance Trends</a></p>

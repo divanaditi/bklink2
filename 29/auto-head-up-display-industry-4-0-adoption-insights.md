@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-head-up-display-industry-40-adoption-insights-vxekf/" target="_blank">Auto Head Up Display Industry 4.0 Adoption Insights</a></p>

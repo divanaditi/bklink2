@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pot-market-innovation-growth-framework-quanti-core-analytics-lrmkf/" target="_blank">Pot Market Innovation Growth Framework</a></p>

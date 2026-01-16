@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fusing-press-market-intelligence-snapshot-nfyvf/" target="_blank">Latin America Fusing Press Market Intelligence Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-mri-trailers-industry-40-adoption-status-enerlytics-research-pbgcf/" target="_blank">Mobile Mri Trailers Industry 4.0 Adoption Status</a></p>

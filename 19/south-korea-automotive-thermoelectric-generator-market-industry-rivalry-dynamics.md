@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-thermoelectric-generator-bwyzf/" target="_blank">South Korea Automotive Thermoelectric Generator Market Industry Rivalry Dynamics</a></p>

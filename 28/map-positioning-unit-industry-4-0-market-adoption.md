@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/map-positioning-unit-industry-40-market-0nsgf/" target="_blank">Map Positioning Unit Industry 4.0 Market Adoption</a></p>

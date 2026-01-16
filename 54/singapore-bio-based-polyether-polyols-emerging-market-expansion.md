@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bio-based-polyether-polyols-emerging-market-vg4xc/" target="_blank">Singapore Bio-based Polyether Polyols Emerging Market Expansion</a></p>

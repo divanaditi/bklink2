@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-creasers-industry-40-market-adoption-3paff/" target="_blank">Paper Creasers Industry 4.0 Market Adoption</a></p>

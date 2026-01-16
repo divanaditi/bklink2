@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-high-purity-uhp-value-semiconductor-industry-occmf/" target="_blank">Ultra High Purity (uhp) Value For Semiconductor Industry 4.0 Adoption</a></p>

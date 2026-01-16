@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-patrol-boats-market-competitive-environment-lw4uf/" target="_blank">South Korea Patrol Boats Market Competitive Environment Snapshot</a></p>

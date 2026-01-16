@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hollow-block-machine-industry-40-adoption-prime-business-analytics-7li6e/" target="_blank">Hollow Block Machine Industry 4.0 Adoption</a></p>

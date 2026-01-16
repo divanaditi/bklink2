@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/postoperative-nausea-vomiting-ponv-industry-40-adoption-gegye/" target="_blank">Postoperative Nausea And Vomiting (ponv) Industry 4.0 Adoption Snapshot</a></p>

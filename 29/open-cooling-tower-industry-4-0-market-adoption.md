@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-cooling-tower-industry-40-market-adoption-uqoef/" target="_blank">Open Cooling Tower Industry 4.0 Market Adoption</a></p>

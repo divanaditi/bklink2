@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gtaw-welding-machine-industry-40-adoption-snapshot-smartpath-edtech-sng4f/" target="_blank">Gtaw Welding Machine Industry 4.0 Adoption Snapshot</a></p>

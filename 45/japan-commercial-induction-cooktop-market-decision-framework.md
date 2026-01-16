@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-commercial-induction-cooktop-market-decision-ivwif/" target="_blank">Japan Commercial Induction Cooktop Market Decision Framework</a></p>

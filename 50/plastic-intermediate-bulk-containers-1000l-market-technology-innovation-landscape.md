@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-intermediate-bulk-containers-1000l-market-ixrqf/" target="_blank">Plastic Intermediate Bulk Containers (1000l) Market Technology Innovation Landscape</a></p>

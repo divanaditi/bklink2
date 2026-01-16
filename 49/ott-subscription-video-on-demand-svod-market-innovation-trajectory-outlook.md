@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ott-subscription-video-demand-svod-market-innovation-mn6yf/" target="_blank">Ott Subscription Video On Demand (svod) Market Innovation Trajectory Outlook</a></p>

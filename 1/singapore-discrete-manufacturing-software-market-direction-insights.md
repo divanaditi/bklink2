@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-discrete-manufacturing-software-market-kj9pf/" target="_blank">Singapore Discrete Manufacturing Software Market Direction Insights</a></p>

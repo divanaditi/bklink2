@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-sarcopenia-treatment-market-segments-td1lf/" target="_blank">Europe Sarcopenia Treatment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

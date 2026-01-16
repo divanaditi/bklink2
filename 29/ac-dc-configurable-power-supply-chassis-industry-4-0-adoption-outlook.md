@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-dc-configurable-power-supply-chassis-industry-40-adoption-aosbf/" target="_blank">Ac Dc Configurable Power Supply Chassis Industry 4.0 Adoption Outlook</a></p>

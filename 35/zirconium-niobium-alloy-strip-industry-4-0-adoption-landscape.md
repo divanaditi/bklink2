@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zirconium-niobium-alloy-strip-industry-40-adoption-aedgf/" target="_blank">Zirconium Niobium Alloy Strip Industry 4.0 Adoption Landscape</a></p>

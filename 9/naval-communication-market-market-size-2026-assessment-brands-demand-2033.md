@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naval-communication-market-size-2026-assessment-e7rpe/" target="_blank">Naval Communication Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

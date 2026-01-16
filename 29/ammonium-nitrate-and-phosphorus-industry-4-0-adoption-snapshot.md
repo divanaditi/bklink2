@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ammonium-nitrate-phosphorus-industry-40-adoption-vjihf/" target="_blank">Ammonium Nitrate And Phosphorus Industry 4.0 Adoption Snapshot</a></p>

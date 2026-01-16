@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cell-phones-seniors-market-competitive-landscape-t2qbf/" target="_blank">Singapore Cell Phones for Seniors Market Competitive Landscape Overview</a></p>

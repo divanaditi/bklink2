@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-hyqvia-market-forecast-green-energy-forecast-nh9df/" target="_blank">Middle East and Africa Hyqvia Market Forecast</a></p>

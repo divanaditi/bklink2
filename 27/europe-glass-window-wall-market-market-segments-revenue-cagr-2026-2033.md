@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-glass-window-wall-market-segments-revenue-cagr-9wubf/" target="_blank">Europe Glass Window Wall Market Market Segments, Revenue & CAGR 2026-2033</a></p>

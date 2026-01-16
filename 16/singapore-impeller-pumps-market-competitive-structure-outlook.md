@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-impeller-pumps-market-competitive-structure-ggfbf/" target="_blank">Singapore Impeller Pumps Market Competitive Structure Outlook</a></p>

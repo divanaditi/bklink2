@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/valproic-acid-industry-40-adoption-status-insighthorizonpulse-kixxf/" target="_blank">Valproic Acid Industry 4.0 Adoption Status</a></p>

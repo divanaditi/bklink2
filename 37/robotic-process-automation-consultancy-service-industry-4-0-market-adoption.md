@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robotic-process-automation-consultancy-service-industry-evx5f/" target="_blank">Robotic Process Automation Consultancy Service Industry 4.0 Market Adoption</a></p>

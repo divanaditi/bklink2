@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sis-higher-education-market-strategic-industry-rgahf/" target="_blank">Brazil SIS for Higher Education Market Strategic Industry Snapshot</a></p>

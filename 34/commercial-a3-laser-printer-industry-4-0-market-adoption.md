@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-a3-laser-printer-industry-40-market-3dcde/" target="_blank">Commercial A3 Laser Printer Industry 4.0 Market Adoption</a></p>

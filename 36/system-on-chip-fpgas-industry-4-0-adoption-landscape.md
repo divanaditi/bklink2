@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/system-chip-fpgas-industry-40-adoption-landscape-6nbbf/" target="_blank">System On Chip Fpgas Industry 4.0 Adoption Landscape</a></p>

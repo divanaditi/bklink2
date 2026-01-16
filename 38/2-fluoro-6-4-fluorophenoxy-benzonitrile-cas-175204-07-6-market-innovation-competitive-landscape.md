@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-fluoro-6-4-fluorophenoxybenzonitrile-cas-nxjjf/" target="_blank">2-fluoro-6-(4-fluorophenoxy)benzonitrile Cas 175204-07-6 Market Innovation Competitive Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-fiber-sizing-agent-industry-40-adoption-asjse/" target="_blank">Carbon Fiber Sizing Agent Industry 4.0 Adoption Snapshot</a></p>

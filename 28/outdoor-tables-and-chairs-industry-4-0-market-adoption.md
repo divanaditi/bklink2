@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-tables-chairs-industry-40-market-g94of/" target="_blank">Outdoor Tables And Chairs Industry 4.0 Market Adoption</a></p>

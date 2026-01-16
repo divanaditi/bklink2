@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/custom-peptide-synthesis-industry-40-adoption-status-f6lxf/" target="_blank">Custom Peptide Synthesis Industry 4.0 Adoption Status</a></p>

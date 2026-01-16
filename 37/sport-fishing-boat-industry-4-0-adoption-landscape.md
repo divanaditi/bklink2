@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sport-fishing-boat-industry-40-adoption-landscape-newwave-research-bjgqf/" target="_blank">Sport Fishing Boat Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sweet-bread-improver-industry-40-adoption-status-hh2gf/" target="_blank">Sweet Bread Improver Industry 4.0 Adoption Status</a></p>

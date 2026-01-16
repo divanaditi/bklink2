@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dcpd-hydrogenated-petroleum-resin-industry-y2lie/" target="_blank">Dcpd Hydrogenated Petroleum Resin Industry 4.0 Adoption Snapshot</a></p>

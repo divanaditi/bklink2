@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-elevator-phone-system-industry-40-2zwbf/" target="_blank">Emergency Elevator Phone System Industry 4.0 Adoption Analysis</a></p>

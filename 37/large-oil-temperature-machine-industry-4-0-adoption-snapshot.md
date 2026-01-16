@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-oil-temperature-machine-industry-40-adoption-zn69f/" target="_blank">Large Oil Temperature Machine Industry 4.0 Adoption Snapshot</a></p>

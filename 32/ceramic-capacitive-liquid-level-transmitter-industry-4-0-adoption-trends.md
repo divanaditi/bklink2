@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-capacitive-liquid-level-transmitter-industry-40-otdef/" target="_blank">Ceramic Capacitive Liquid Level Transmitter Industry 4.0 Adoption Trends</a></p>

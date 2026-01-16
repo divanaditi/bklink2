@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-shape-memory-polymer-market-strategic-ezbcf/" target="_blank">Malaysia Shape-Memory Polymer Market Strategic Market Landscape</a></p>

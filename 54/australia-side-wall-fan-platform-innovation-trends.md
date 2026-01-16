@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-side-wall-fan-platform-innovation-trends-m0kbf/" target="_blank">Australia Side Wall Fan Platform Innovation Trends</a></p>

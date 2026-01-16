@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biotechnology-pharmaceutical-services-outsourcing-gwyje/" target="_blank">Biotechnology And Pharmaceutical Services Outsourcing Professional Market Innovation Strategic Assessment</a></p>

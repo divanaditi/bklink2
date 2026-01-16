@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-world-sewing-machine-future-readiness-index-2tdyc/" target="_blank">Singapore World Sewing Machine Future Readiness Index</a></p>

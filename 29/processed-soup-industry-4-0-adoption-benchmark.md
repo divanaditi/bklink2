@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/processed-soup-industry-40-adoption-benchmark-nexyns-holdings-pck3f/" target="_blank">Processed Soup Industry 4.0 Adoption Benchmark</a></p>

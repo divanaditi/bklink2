@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-drum-labels-methodology-standardization-8fxgc/" target="_blank">Singapore Industrial Drum Labels Methodology Standardization</a></p>

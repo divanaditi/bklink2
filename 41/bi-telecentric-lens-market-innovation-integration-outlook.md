@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bi-telecentric-lens-market-innovation-integration-ug2ef/" target="_blank">Bi-telecentric Lens Market Innovation Integration Outlook</a></p>

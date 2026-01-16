@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-capactive-touch-panel-controller-driver-market-n6f7e/" target="_blank">Europe Capactive Touch Panel Controller Driver Market Environmental Efficiency Outlook</a></p>

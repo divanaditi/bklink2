@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-tags-agricultural-market-innovation-forces-nexone-dynamics-qbyff/" target="_blank">Rfid Tags For Agricultural Market Innovation Forces</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tinplate-market-scope-overview-data-breakthroughs-bec6f/" target="_blank">Singapore Tinplate Market Scope Overview</a></p>

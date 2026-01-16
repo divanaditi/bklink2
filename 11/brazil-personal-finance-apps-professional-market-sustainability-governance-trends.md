@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-personal-finance-apps-professional-market-sustainability-6wkgf/" target="_blank">Brazil Personal Finance Apps Professional Market Sustainability Governance Trends</a></p>

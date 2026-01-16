@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-energy-efficiency-heavy-duty-gas-turbine-oo9wf/" target="_blank">Australia High Energy Efficiency Heavy Duty Gas Turbine Data Quality Constraints</a></p>

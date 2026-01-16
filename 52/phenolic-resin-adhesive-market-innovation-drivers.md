@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phenolic-resin-adhesive-market-innovation-drivers-mrsaf/" target="_blank">Phenolic Resin Adhesive Market Innovation Drivers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-speed-vessels-market-revenue-future-mmjkf/" target="_blank">https://www.linkedin.com/pulse/europe-high-speed-vessels-market-revenue-future-mmjkf/</a></p>

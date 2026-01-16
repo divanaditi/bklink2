@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-kitchen-scale-market-environmental-qqnte/" target="_blank">Europe Digital Kitchen Scale Market Environmental Risk Assessment</a></p>

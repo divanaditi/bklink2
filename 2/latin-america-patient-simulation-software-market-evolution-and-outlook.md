@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-patient-simulation-software-market-ubt0f/" target="_blank">Latin America Patient Simulation Software Market Evolution and Outlook</a></p>

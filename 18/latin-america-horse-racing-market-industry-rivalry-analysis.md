@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-horse-racing-market-industry-rivalry-zvzce/" target="_blank">Latin America Horse Racing Market Industry Rivalry Analysis</a></p>

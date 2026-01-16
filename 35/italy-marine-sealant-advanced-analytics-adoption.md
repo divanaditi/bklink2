@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-marine-sealant-advanced-analytics-adoption-digitals-dynamos-tkabe/" target="_blank">Italy Marine Sealant Advanced Analytics Adoption</a></p>

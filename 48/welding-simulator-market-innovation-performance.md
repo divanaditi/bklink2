@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/welding-simulator-market-innovation-performance-marketwireinsight-jlqkf/" target="_blank">Welding Simulator Market Innovation Performance</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nickel-alloy-market-snapshot-5n0hf/" target="_blank">Latin America Nickel Alloy Market Snapshot and Highlights</a></p>

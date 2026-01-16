@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-projector-professional-market-analysis-3poqf/" target="_blank">Brazil Smart Projector Professional Market Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customer-loyalty-software-professional-market-innovation-wnole/" target="_blank">Customer Loyalty Software Professional Market Innovation Barriers</a></p>

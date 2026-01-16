@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gf-reinforced-lcp-resin-industry-40-adoption-snapshot-metriclair-0zc0f/" target="_blank">Gf Reinforced Lcp Resin Industry 4.0 Adoption Snapshot</a></p>

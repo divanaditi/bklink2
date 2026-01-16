@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-shock-plate-device-industry-40-adoption-82u5f/" target="_blank">Ultrasonic Shock Plate Device Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-surface-planer-industry-40-adoption-landscape-autlf/" target="_blank">Wafer Surface Planer Industry 4.0 Adoption Landscape</a></p>

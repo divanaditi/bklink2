@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-e-discovery-market-strategic-rivalry-landscape-fyn2e/" target="_blank">Latin America E-Discovery Market Strategic Rivalry Landscape</a></p>

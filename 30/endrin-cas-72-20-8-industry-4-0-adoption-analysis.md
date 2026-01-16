@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endrin-cas-72-20-8-industry-40-adoption-analysis-jzbbf/" target="_blank">Endrin Cas 72-20-8 Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-front-loading-refrigerated-mortuary-cabinet-nl9kf/" target="_blank">United States Front-loading Refrigerated Mortuary Cabinet Market Sustainability Strategy Trends</a></p>

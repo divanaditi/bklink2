@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-traction-motor-core-hybrid-ik1tf/" target="_blank">Latin America Traction Motor Core For Hybrid Electric Vehicles Scenario Planning Analysis</a></p>

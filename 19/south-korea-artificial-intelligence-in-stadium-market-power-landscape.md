@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-artificial-intelligence-stadium-market-hdtwf/" target="_blank">South Korea Artificial Intelligence in Stadium Market Power Landscape</a></p>

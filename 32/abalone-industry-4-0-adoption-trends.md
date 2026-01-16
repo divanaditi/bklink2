@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/abalone-industry-40-adoption-trends-impact-chroniclesmasters-twdpf/" target="_blank">Abalone Industry 4.0 Adoption Trends</a></p>

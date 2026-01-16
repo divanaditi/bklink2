@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-guest-wi-fi-platform-market-competition-assessment-ytyce/" target="_blank">Australia Guest Wi-Fi Platform Market Competition Assessment</a></p>

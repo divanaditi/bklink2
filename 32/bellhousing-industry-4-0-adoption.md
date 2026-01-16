@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bellhousing-industry-40-adoption-globaltrend-watch-r8ozf/" target="_blank">Bellhousing Industry 4.0 Adoption</a></p>

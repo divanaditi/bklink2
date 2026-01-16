@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plug-block-adaptor-market-innovation-environment-kueef/" target="_blank">Plug Block Adaptor Market Innovation Environment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kiwi-extract-products-industry-40-adoption-researchridge-market-ccque/" target="_blank">Kiwi Extract Products Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pizza-oven-industry-40-adoption-landscape-path-logistics-market-hvx7f/" target="_blank">Pizza Oven Industry 4.0 Adoption Landscape</a></p>

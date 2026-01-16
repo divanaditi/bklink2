@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integration-security-market-innovation-intensity-analysis-45zxf/" target="_blank">Integration Security Market Innovation Intensity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-home-video-industry-40-market-adoption-6rxqe/" target="_blank">Electronic Home Video Industry 4.0 Market Adoption</a></p>

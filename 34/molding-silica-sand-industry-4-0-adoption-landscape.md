@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molding-silica-sand-industry-40-adoption-landscape-lexexd-systems-ezcde/" target="_blank">Molding Silica Sand Industry 4.0 Adoption Landscape</a></p>

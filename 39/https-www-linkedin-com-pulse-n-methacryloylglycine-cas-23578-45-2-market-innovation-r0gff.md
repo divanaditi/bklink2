@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-methacryloylglycine-cas-23578-45-2-market-innovation-r0gff/" target="_blank">https://www.linkedin.com/pulse/n-methacryloylglycine-cas-23578-45-2-market-innovation-r0gff/</a></p>

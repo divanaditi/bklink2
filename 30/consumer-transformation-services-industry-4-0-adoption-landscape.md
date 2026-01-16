@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-transformation-services-industry-40-adoption-deq6e/" target="_blank">Consumer Transformation Services Industry 4.0 Adoption Landscape</a></p>

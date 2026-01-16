@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dronabinol-industry-40-adoption-trends-lexexm-nexer-group-dj1ue/" target="_blank">Dronabinol Industry 4.0 Adoption Trends</a></p>

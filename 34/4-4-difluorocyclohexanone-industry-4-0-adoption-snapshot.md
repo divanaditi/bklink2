@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/44-difluorocyclohexanone-industry-40-adoption-9a7xf/" target="_blank">4,4-difluorocyclohexanone Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-vehicle-batteries-recycling-market-dfste/" target="_blank">Latin America Electric Vehicle Batteries Recycling Market Power Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-ice-maker-industry-40-adoption-analysis-viral-vortexes-d3wpf/" target="_blank">Portable Ice Maker Industry 4.0 Adoption Analysis</a></p>

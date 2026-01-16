@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interior-design-services-professional-industry-abxxf/" target="_blank">Interior Design Services Professional Industry 4.0 Adoption Outlook</a></p>

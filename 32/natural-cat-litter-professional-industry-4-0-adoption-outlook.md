@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-cat-litter-professional-industry-40-wikpf/" target="_blank">Natural Cat Litter Professional Industry 4.0 Adoption Outlook</a></p>

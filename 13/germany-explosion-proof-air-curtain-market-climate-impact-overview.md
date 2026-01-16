@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-explosion-proof-air-curtain-market-climate-impact-sz7oe/" target="_blank">Germany Explosion-proof Air Curtain Market Climate Impact Overview</a></p>

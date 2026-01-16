@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wound-dressings-products-market-evolution-summary-7j0if/" target="_blank">Brazil Wound Dressings & Products Market Evolution Summary</a></p>

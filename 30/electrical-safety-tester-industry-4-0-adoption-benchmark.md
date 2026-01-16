@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-safety-tester-industry-40-adoption-benchmark-itc5f/" target="_blank">Electrical Safety Tester Industry 4.0 Adoption Benchmark</a></p>

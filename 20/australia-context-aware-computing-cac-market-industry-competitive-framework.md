@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-context-aware-computing-cac-market-industry-dnske/" target="_blank">Australia Context Aware Computing (CAC) Market Industry Competitive Framework</a></p>

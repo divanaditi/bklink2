@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bonded-flexible-permanent-magnets-industry-40-adoption-kppnf/" target="_blank">Bonded Or Flexible Permanent Magnets Industry 4.0 Adoption Outlook</a></p>

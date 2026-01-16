@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slit-coating-die-lithium-ion-battery-industry-40-adoption-klk6f/" target="_blank">Slit Coating Die For Lithium Ion Battery Industry 4.0 Adoption Snapshot</a></p>

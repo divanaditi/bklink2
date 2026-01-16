@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hard-drive-encryption-software-market-iedje/" target="_blank">Latin America Hard Drive Encryption Software Market Industry Competitive Framework</a></p>

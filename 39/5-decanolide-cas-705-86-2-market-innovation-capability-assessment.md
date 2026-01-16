@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-decanolide-cas-705-86-2-market-innovation-capability-assessment-ns1pe/" target="_blank">5-decanolide Cas 705-86-2 Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fishing-ship-winch-market-competitive-1awcf/" target="_blank">South Korea Fishing Ship Winch Market Competitive Positioning Outlook</a></p>

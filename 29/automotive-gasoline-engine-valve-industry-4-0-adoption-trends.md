@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-gasoline-engine-valve-industry-40-adoption-izs2f/" target="_blank">Automotive Gasoline Engine Valve Industry 4.0 Adoption Trends</a></p>

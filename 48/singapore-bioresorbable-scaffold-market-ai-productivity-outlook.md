@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bioresorbable-scaffold-market-ai-productivity-zu0df/" target="_blank">Singapore Bioresorbable Scaffold Market AI Productivity Outlook</a></p>

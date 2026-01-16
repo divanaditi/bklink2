@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-automotive-embedded-systems-enterprise-demand-dxdce/" target="_blank">Italy Automotive Embedded Systems Enterprise Demand Patterns</a></p>

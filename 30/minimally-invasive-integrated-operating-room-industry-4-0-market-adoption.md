@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minimally-invasive-integrated-operating-room-industry-z6cpf/" target="_blank">Minimally Invasive Integrated Operating Room Industry 4.0 Market Adoption</a></p>

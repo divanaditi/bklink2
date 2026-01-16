@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/starch-sweeteners-industry-40-adoption-benchmark-z03rf/" target="_blank">Starch Sweeteners Industry 4.0 Adoption Benchmark</a></p>

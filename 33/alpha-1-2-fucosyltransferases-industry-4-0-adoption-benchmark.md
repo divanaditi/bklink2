@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpha-1-2-fucosyltransferases-industry-40-adoption-h3kcf/" target="_blank">Alpha 1-2 Fucosyltransferases Industry 4.0 Adoption Benchmark</a></p>

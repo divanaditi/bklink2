@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-disinfectant-generators-industry-fpoge/" target="_blank">Household Disinfectant Generators Industry 4.0 Adoption Benchmark</a></p>

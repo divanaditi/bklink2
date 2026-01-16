@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-commercial-cars-board-charger-market-landscape-zqjzf/" target="_blank">Latin America Commercial Cars On board Charger Market Landscape Overview</a></p>

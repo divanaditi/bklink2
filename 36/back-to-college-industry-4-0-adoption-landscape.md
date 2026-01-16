@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/back-college-industry-40-adoption-landscape-research-maven-hub-afsmf/" target="_blank">Back To College Industry 4.0 Adoption Landscape</a></p>

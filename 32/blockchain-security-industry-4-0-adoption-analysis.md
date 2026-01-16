@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-security-industry-40-adoption-analysis-qk5pf/" target="_blank">Blockchain Security Industry 4.0 Adoption Analysis</a></p>

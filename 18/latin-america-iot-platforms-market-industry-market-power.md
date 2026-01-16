@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-iot-platforms-market-industry-power-growths-genius-ymrre/" target="_blank">Latin America IoT Platforms Market Industry Market Power</a></p>

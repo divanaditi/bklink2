@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hawthorn-stick-market-innovation-strategic-assessment-dzknf/" target="_blank">Hawthorn Stick Market Innovation Strategic Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/profenofos-market-innovation-outlook-marketiqminds-7g72f/" target="_blank">Profenofos Market Innovation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mechanical-suspension-industry-40-adoption-landscape-w74fc/" target="_blank">Mechanical Suspension Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-octylphenol-industry-40-market-adoption-pixel-pulse-insight-oy1jf/" target="_blank">4-octylphenol Industry 4.0 Market Adoption</a></p>

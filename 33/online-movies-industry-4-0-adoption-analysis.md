@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-movies-industry-40-adoption-analysis-axerv-quanton-holdings-uop7f/" target="_blank">Online Movies Industry 4.0 Adoption Analysis</a></p>

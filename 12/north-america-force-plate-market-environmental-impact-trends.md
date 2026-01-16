@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-force-plate-market-environmental-zcinf/" target="_blank">North America Force Plate Market Environmental Impact Trends</a></p>

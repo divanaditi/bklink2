@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lanthanum-nickel-cobaltite-lnc-industry-40-sse4f/" target="_blank">Lanthanum Nickel Cobaltite (lnc) Industry 4.0 Adoption Status</a></p>

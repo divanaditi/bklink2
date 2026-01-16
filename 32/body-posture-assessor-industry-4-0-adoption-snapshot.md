@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/body-posture-assessor-industry-40-adoption-snapshot-tmmaf/" target="_blank">Body Posture Assessor Industry 4.0 Adoption Snapshot</a></p>

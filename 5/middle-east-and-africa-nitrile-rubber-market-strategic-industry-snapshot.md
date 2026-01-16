@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nitrile-rubber-market-strategic-scitf/" target="_blank">Middle East and Africa Nitrile Rubber Market Strategic Industry Snapshot</a></p>

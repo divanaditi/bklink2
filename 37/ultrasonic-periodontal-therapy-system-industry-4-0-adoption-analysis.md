@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-periodontal-therapy-system-industry-40-adoption-iyc0f/" target="_blank">Ultrasonic Periodontal Therapy System Industry 4.0 Adoption Analysis</a></p>

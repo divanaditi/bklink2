@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-ball-screw-spline-industry-40-89hff/" target="_blank">Precision Ball Screw Spline Industry 4.0 Adoption Outlook</a></p>

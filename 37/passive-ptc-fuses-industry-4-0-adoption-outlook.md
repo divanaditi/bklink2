@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-ptc-fuses-industry-40-adoption-outlook-financeflux-insights-phctf/" target="_blank">Passive Ptc Fuses Industry 4.0 Adoption Outlook</a></p>

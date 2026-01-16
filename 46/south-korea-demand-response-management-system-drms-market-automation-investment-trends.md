@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-demand-response-management-system-drms-market-t9dse/" target="_blank">South Korea Demand Response Management System (DRMS) Market Automation Investment Trends</a></p>

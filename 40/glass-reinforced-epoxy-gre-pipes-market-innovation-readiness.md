@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-reinforced-epoxy-gre-pipes-market-innovation-m3cvf/" target="_blank">Glass Reinforced Epoxy (gre) Pipes Market Innovation Readiness</a></p>

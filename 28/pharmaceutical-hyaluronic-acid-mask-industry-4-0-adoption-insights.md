@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-hyaluronic-acid-mask-industry-afb4f/" target="_blank">Pharmaceutical Hyaluronic Acid Mask Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermoplastic-copolyester-market-slj1f/" target="_blank">Latin America Thermoplastic Copolyester Market Power Trends</a></p>

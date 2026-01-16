@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/round-separators-industry-40-adoption-benchmark-ita5f/" target="_blank">Round Separators Industry 4.0 Adoption Benchmark</a></p>

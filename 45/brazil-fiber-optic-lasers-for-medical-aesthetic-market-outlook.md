@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fiber-optic-lasers-medical-aesthetic-market-csmcf/" target="_blank">Brazil Fiber Optic Lasers For Medical Aesthetic Market Outlook</a></p>

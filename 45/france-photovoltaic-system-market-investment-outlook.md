@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-photovoltaic-system-market-investment-outlook-optiusf-group-cn0nf/" target="_blank">France Photovoltaic System Market Investment Outlook</a></p>

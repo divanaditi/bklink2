@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-gas-photoacoustic-sensors-industry-40-adoption-hxmfe/" target="_blank">Multi-gas Photoacoustic Sensors Industry 4.0 Adoption</a></p>

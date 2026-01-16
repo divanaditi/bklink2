@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-ophthalmic-ultrasound-soduf/" target="_blank">Latin America Portable Ophthalmic Ultrasound Device Operational Bottlenecks</a></p>

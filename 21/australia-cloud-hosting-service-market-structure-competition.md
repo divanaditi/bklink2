@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-hosting-service-market-structure-gm6pe/" target="_blank">Australia Cloud Hosting Service Market Structure & Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-bean-bag-chairs-market-automation-productivity-7mjce/" target="_blank">Japan Bean Bag Chairs Market Automation Productivity Gains</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-homomorphic-encryption-market-industry-structure-hwwue/" target="_blank">Latin America Homomorphic Encryption Market Industry Structure Outlook</a></p>

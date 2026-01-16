@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-nursecall-system-industry-40-adoption-analysis-ntg3f/" target="_blank">Mobile Nursecall System Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hollow-core-fibers-market-size-2026-assessment-supply-xvm0e/" target="_blank">Hollow Core Fibers Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

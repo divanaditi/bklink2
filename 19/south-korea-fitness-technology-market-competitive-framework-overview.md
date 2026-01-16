@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fitness-technology-market-competitive-wt3bf/" target="_blank">South Korea Fitness Technology Market Competitive Framework Overview</a></p>

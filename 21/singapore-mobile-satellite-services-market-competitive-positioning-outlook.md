@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mobile-satellite-services-market-competitive-hiqle/" target="_blank">Singapore Mobile Satellite Services Market Competitive Positioning Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recreation-management-software-market-p8nce/" target="_blank">Latin America Recreation Management Software Market Power Structure</a></p>

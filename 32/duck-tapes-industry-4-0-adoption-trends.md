@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/duck-tapes-industry-40-adoption-trends-propulse-research-poenf/" target="_blank">Duck Tapes Industry 4.0 Adoption Trends</a></p>

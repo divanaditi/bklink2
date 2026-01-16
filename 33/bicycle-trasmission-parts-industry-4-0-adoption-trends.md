@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bicycle-trasmission-parts-industry-40-adoption-trends-vfwrf/" target="_blank">Bicycle Trasmission Parts Industry 4.0 Adoption Trends</a></p>

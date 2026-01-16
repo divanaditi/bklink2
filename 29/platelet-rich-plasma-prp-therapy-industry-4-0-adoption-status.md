@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platelet-rich-plasma-prp-therapy-industry-40-adoption-xuqrf/" target="_blank">Platelet Rich Plasma (prp) Therapy Industry 4.0 Adoption Status</a></p>

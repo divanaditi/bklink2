@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ruby-laser-surgery-system-market-investment-summary-qamff/" target="_blank">Brazil Ruby Laser Surgery System Market Investment Summary</a></p>

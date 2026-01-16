@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-martech-professional-market-environmental-55eqf/" target="_blank">Brazil Martech Professional Market Environmental Accountability Trends</a></p>

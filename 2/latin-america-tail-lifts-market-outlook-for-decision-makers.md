@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tail-lifts-market-outlook-decision-rsvjf/" target="_blank">Latin America Tail Lifts Market Outlook for Decision Makers</a></p>

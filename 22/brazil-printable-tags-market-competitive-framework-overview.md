@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-printable-tags-market-competitive-framework-wcdqf/" target="_blank">Brazil Printable Tags Market Competitive Framework Overview</a></p>

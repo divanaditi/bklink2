@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-mobile-projector-industry-40-adoption-insights-quttc/" target="_blank">Ultra-mobile Projector Industry 4.0 Adoption Insights</a></p>

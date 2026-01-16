@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thrombectomy-system-market-innovation-forces-analysis-h6tnf/" target="_blank">Thrombectomy System Market Innovation Forces Analysis</a></p>

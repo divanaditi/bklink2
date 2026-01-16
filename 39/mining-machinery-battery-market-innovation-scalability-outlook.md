@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-machinery-battery-market-innovation-scalability-jaube/" target="_blank">Mining Machinery Battery Market Innovation Scalability Outlook</a></p>

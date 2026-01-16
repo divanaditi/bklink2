@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-slip-rolls-market-intelligence-outlook-xphmf/" target="_blank">Middle East and Africa Slip Rolls Market Intelligence and Outlook</a></p>

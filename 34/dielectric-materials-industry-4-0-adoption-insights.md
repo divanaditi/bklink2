@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dielectric-materials-industry-40-adoption-insights-lexexq-holdings-vwf9e/" target="_blank">Dielectric Materials Industry 4.0 Adoption Insights</a></p>

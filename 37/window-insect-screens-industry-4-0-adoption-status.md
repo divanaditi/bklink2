@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/window-insect-screens-industry-40-adoption-status-rbtwf/" target="_blank">Window Insect Screens Industry 4.0 Adoption Status</a></p>

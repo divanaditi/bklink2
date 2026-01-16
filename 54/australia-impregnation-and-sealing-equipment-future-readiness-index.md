@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-impregnation-sealing-equipment-future-dyutf/" target="_blank">Australia Impregnation And Sealing Equipment Future Readiness Index</a></p>

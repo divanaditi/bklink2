@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/botanic-fibers-industry-40-market-adoption-consumermindsreports-zthhe/" target="_blank">Botanic Fibers Industry 4.0 Market Adoption</a></p>

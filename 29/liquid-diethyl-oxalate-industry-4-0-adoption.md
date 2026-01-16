@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-diethyl-oxalate-industry-40-adoption-lexusd-network-odrxf/" target="_blank">Liquid Diethyl Oxalate Industry 4.0 Adoption</a></p>

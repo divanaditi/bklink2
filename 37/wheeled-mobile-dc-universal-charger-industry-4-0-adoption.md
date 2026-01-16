@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wheeled-mobile-dc-universal-charger-industry-40-ld2tf/" target="_blank">Wheeled Mobile Dc Universal Charger Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-voltage-motor-protectors-industry-40-adoption-ekxjf/" target="_blank">Low Voltage Motor Protectors Industry 4.0 Adoption Trends</a></p>

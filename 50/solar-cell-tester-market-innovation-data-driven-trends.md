@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-cell-tester-market-innovation-data-driven-v5tfe/" target="_blank">Solar Cell Tester Market Innovation Data-Driven Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-air-reflow-industry-40-adoption-outlook-kibce/" target="_blank">Hot Air Reflow Industry 4.0 Adoption Outlook</a></p>

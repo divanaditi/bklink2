@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sales-training-industry-40-adoption-outlook-i0p0f/" target="_blank">Sales Training Industry 4.0 Adoption Outlook</a></p>

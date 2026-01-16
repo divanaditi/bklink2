@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-drum-mixers-industry-40-adoption-landscape-aqxff/" target="_blank">Industrial Drum Mixers Industry 4.0 Adoption Landscape</a></p>

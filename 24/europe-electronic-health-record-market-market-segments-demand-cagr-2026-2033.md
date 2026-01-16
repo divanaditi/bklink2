@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-electronic-health-record-market-segments-6wzzf/" target="_blank">Europe Electronic Health Record Market Market Segments, Demand & CAGR 2026-2033</a></p>

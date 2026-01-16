@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clothes-racks-stands-market-landscape-o6pgf/" target="_blank">Latin America Clothes Racks & Stands Market Landscape</a></p>

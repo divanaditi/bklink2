@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-quenched-tempered-steel-market-competitive-5tczf/" target="_blank">Malaysia Quenched & Tempered Steel Market Competitive Maturity Assessment</a></p>

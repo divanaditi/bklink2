@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gum-turpentine-industry-40-adoption-atfhf/" target="_blank">Gum Turpentine Industry 4.0 Adoption Trends</a></p>

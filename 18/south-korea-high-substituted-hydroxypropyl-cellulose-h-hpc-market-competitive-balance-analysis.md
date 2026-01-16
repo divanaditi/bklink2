@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-high-substituted-hydroxypropyl-e3a2f/" target="_blank">South Korea High-Substituted Hydroxypropyl Cellulose (H-HPC) Market Competitive Balance Analysis</a></p>

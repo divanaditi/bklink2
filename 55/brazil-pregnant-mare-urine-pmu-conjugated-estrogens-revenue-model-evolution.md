@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pregnant-mare-urine-pmu-conjugated-estrogens-revenue-ivrpf/" target="_blank">Brazil Pregnant Mare Urine (pmu) Conjugated Estrogens Revenue Model Evolution</a></p>

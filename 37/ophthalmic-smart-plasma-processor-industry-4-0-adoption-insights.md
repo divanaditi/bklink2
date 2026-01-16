@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ophthalmic-smart-plasma-processor-industry-40-adoption-insights-t2ehf/" target="_blank">Ophthalmic Smart Plasma Processor Industry 4.0 Adoption Insights</a></p>

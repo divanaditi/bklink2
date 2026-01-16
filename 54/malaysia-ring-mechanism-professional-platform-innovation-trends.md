@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ring-mechanism-professional-platform-innovation-cgsvc/" target="_blank">Malaysia Ring Mechanism Professional Platform Innovation Trends</a></p>

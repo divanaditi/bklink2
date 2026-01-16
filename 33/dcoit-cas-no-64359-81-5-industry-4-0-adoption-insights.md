@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dcoit-cas-64359-81-5-industry-40-adoption-insights-tkxuf/" target="_blank">Dcoit (cas No. 64359-81-5) Industry 4.0 Adoption Insights</a></p>

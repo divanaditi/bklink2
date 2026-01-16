@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-amino-4-bromobenzophenone-cas-1140-17-6-industry-40-adoption-vlavf/" target="_blank">2-amino-4'-bromobenzophenone Cas 1140-17-6 Industry 4.0 Adoption Landscape</a></p>

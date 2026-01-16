@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epdm-gasket-industry-40-adoption-landscape-9hate/" target="_blank">Epdm Gasket Industry 4.0 Adoption Landscape</a></p>

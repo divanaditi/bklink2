@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rats-model-services-market-competitive-positioning-6tnqe/" target="_blank">Brazil Rats Model Services Market Competitive Positioning</a></p>

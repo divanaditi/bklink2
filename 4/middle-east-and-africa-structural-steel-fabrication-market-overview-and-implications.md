@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-structural-steel-fabrication-qumif/" target="_blank">Middle East and Africa Structural Steel Fabrication Market Overview and Implications</a></p>

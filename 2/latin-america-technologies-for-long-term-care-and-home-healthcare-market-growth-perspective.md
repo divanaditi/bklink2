@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-technologies-long-term-plqqf/" target="_blank">Latin America Technologies for Long-Term Care and Home Healthcare Market Growth Perspective</a></p>

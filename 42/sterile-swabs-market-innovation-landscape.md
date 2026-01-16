@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sterile-swabs-market-innovation-landscape-omnitrend-data-solutions-5jnpf/" target="_blank">Sterile Swabs Market Innovation Landscape</a></p>

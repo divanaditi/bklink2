@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/square-head-cored-plug-industry-40-adoption-trends-optieru-holdings-rjpef/" target="_blank">Square Head Cored Plug Industry 4.0 Adoption Trends</a></p>

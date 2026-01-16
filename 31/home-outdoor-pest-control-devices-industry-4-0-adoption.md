@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-outdoor-pest-control-devices-industry-40-adoption-qjtme/" target="_blank">Home Outdoor Pest Control Devices Industry 4.0 Adoption</a></p>

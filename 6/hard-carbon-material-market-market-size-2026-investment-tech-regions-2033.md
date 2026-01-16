@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-carbon-material-market-size-2026-investment-tech-xpjyf/" target="_blank">Hard Carbon Material Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

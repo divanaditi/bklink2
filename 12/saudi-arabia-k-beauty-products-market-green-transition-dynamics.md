@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-k-beauty-products-market-green-transition-djsyf/" target="_blank">Saudi Arabia K-beauty Products Market Green Transition Dynamics</a></p>

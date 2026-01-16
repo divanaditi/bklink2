@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-power-casting-market-outlook-key-uobvf/" target="_blank">Singapore Wind Power Casting Market Outlook and Key Insights</a></p>

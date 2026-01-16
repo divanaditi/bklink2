@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-clad-silica-fiber-industry-40-adoption-lexert-partners-uyhoe/" target="_blank">Plastic-clad Silica Fiber Industry 4.0 Adoption</a></p>

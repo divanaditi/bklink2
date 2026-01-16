@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushless-synchronous-motors-industry-40-adoption-sofrf/" target="_blank">Brushless Synchronous Motors Industry 4.0 Adoption Insights</a></p>

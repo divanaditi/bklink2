@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/external-micrometers-industry-40-adoption-vgxkf/" target="_blank">External Micrometers Industry 4.0 Adoption Trends</a></p>

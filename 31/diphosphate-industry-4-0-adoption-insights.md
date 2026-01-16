@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diphosphate-industry-40-adoption-insights-lexiqc-zenter-systems-9avae/" target="_blank">Diphosphate Industry 4.0 Adoption Insights</a></p>

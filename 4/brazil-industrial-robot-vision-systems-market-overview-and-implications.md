@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-robot-vision-systems-market-overview-aa3bf/" target="_blank">Brazil Industrial Robot Vision Systems Market Overview and Implications</a></p>

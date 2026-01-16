@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-indium-phosphide-inp-wafers-market-segments-nnr7e/" target="_blank">Europe Indium Phosphide (InP) Wafers Market Market Segments, Demand & CAGR 2026-2033</a></p>

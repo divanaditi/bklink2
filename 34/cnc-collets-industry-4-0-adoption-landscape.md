@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cnc-collets-industry-40-adoption-landscape-lexexo-synus-dynamics-hpw0e/" target="_blank">Cnc Collets Industry 4.0 Adoption Landscape</a></p>

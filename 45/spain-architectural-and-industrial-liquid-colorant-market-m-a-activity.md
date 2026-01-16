@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-architectural-industrial-liquid-colorant-market-4sptf/" target="_blank">Spain Architectural And Industrial Liquid Colorant Market M&A Activity</a></p>

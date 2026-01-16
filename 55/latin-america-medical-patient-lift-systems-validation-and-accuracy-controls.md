@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-patient-lift-systems-sfydf/" target="_blank">Latin America Medical Patient Lift Systems Validation and Accuracy Controls</a></p>

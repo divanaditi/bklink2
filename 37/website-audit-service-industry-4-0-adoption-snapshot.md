@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/website-audit-service-industry-40-adoption-snapshot-epbmf/" target="_blank">Website Audit Service Industry 4.0 Adoption Snapshot</a></p>

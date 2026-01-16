@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gpu-accelerator-card-market-innovation-operational-impact-8kipe/" target="_blank">Gpu Accelerator Card Market Innovation Operational Impact</a></p>

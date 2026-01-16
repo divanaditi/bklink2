@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bionic-aircraft-market-innovation-capability-ctune/" target="_blank">Bionic Aircraft Market Innovation Capability Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-portable-projectors-market-intelligence-eq2ff/" target="_blank">Singapore Portable Projectors Market Intelligence for Executives</a></p>

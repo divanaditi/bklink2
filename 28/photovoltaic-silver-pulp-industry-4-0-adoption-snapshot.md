@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-silver-pulp-industry-40-adoption-snapshot-hmdff/" target="_blank">Photovoltaic Silver Pulp Industry 4.0 Adoption Snapshot</a></p>

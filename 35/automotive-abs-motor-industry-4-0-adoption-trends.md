@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-abs-motor-industry-40-adoption-trends-p4qte/" target="_blank">Automotive Abs Motor Industry 4.0 Adoption Trends</a></p>

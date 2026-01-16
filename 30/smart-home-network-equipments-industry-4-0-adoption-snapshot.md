@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-home-network-equipments-industry-40-adoption-snapshot-8eimf/" target="_blank">Smart Home Network Equipments Industry 4.0 Adoption Snapshot</a></p>

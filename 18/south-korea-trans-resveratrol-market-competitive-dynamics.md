@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-trans-resveratrol-market-competitive-dynamics-dt2rf/" target="_blank">South Korea Trans-Resveratrol Market Competitive Dynamics</a></p>

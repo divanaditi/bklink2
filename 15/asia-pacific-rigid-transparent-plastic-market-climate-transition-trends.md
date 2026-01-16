@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-rigid-transparent-plastic-market-climate-bhnrf/" target="_blank">Asia Pacific Rigid Transparent Plastic Market Climate Transition Trends</a></p>

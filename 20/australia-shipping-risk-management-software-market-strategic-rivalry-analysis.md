@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-shipping-risk-management-software-yrjke/" target="_blank">Australia Shipping Risk Management Software Market Strategic Rivalry Analysis</a></p>

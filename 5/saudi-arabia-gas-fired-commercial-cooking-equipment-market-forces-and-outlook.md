@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-gas-fired-commercial-cooking-equipment-rc96f/" target="_blank">Saudi Arabia Gas Fired Commercial Cooking Equipment Market Forces and Outlook</a></p>

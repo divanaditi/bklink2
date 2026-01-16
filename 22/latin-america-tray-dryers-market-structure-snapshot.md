@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tray-dryers-market-structure-snapshot-jar9f/" target="_blank">Latin America Tray Dryers Market Structure Snapshot</a></p>

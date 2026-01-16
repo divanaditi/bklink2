@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/milk-thistle-seed-extract-industry-40-adoption-analysis-bbo7f/" target="_blank">Milk Thistle Seed Extract Industry 4.0 Adoption Analysis</a></p>

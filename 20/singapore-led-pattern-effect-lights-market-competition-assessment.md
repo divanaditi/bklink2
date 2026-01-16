@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-led-pattern-effect-lights-market-competition-gokcf/" target="_blank">Singapore LED Pattern Effect Lights Market Competition Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beryllium-chromium-copper-industry-40-adoption-mlccf/" target="_blank">Beryllium Chromium Copper Industry 4.0 Adoption</a></p>

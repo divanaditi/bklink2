@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-medical-technology-market-a0eff/" target="_blank">United Arab Emirates (UAE) Medical Technology Market Environmental Responsibility Trends</a></p>

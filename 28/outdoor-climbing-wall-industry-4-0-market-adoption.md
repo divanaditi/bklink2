@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-climbing-wall-industry-40-market-yecbf/" target="_blank">Outdoor Climbing Wall Industry 4.0 Market Adoption</a></p>

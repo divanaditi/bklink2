@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-performance-management-appraisal-software-qlkef/" target="_blank">Brazil Performance Management & Appraisal Software Market Momentum Summary</a></p>

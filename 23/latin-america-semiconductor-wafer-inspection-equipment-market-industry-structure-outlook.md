@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semiconductor-wafer-inspection-equipment-m21mf/" target="_blank">Latin America Semiconductor Wafer Inspection Equipment Market Industry Structure Outlook</a></p>

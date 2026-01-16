@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-nanocrystalline-silicon-investment-landscape-e2uxf/" target="_blank">Spain Nanocrystalline Silicon Investment Landscape Overview</a></p>

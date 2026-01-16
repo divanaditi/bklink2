@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-wiring-harness-components-industry-40-7ocdf/" target="_blank">Automotive Wiring Harness Components Industry 4.0 Adoption Analysis</a></p>

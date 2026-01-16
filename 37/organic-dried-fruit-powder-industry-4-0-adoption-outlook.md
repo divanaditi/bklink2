@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-dried-fruit-powder-industry-40-adoption-outlook-ocgbf/" target="_blank">Organic Dried Fruit Powder Industry 4.0 Adoption Outlook</a></p>

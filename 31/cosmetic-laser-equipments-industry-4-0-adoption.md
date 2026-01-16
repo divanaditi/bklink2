@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-laser-equipments-industry-40-adoption-axixj-global-reports-2zwje/" target="_blank">Cosmetic Laser Equipments Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-serine-protease-market-forces-overview-agri-trends-analytics-fwcef/" target="_blank">Brazil Serine Protease Market Forces Overview</a></p>

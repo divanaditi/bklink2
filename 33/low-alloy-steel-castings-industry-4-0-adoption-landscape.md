@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-alloy-steel-castings-industry-40-adoption-landscape-nqkdf/" target="_blank">Low Alloy Steel Castings Industry 4.0 Adoption Landscape</a></p>

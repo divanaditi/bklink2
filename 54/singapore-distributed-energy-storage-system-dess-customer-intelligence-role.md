@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-distributed-energy-storage-system-dess-lkfac/" target="_blank">Singapore Distributed Energy Storage System Dess Customer Intelligence Role</a></p>

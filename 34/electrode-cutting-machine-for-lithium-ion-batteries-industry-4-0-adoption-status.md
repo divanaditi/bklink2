@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrode-cutting-machine-lithium-ion-ofv2e/" target="_blank">Electrode Cutting Machine For Lithium-ion Batteries Industry 4.0 Adoption Status</a></p>

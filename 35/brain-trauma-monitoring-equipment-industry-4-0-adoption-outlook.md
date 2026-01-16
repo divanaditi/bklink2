@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brain-trauma-monitoring-equipment-industry-40-adoption-n5mmf/" target="_blank">Brain Trauma Monitoring Equipment Industry 4.0 Adoption Outlook</a></p>

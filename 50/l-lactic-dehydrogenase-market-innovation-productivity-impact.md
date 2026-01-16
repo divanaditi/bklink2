@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-lactic-dehydrogenase-market-innovation-productivity-cblje/" target="_blank">L-lactic Dehydrogenase Market Innovation Productivity Impact</a></p>

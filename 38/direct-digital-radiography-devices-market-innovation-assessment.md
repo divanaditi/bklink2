@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-digital-radiography-devices-market-innovation-assessment-j894f/" target="_blank">Direct Digital Radiography Devices Market Innovation Assessment</a></p>

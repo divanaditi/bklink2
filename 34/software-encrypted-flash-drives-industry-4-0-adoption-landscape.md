@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-encrypted-flash-drives-industry-40-adoption-landscape-ugnce/" target="_blank">Software Encrypted Flash Drives Industry 4.0 Adoption Landscape</a></p>

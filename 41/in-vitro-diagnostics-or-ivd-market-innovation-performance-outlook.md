@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vitro-diagnostics-ivd-market-innovation-performance-oncpf/" target="_blank">In Vitro Diagnostics Or Ivd Market Innovation Performance Outlook</a></p>

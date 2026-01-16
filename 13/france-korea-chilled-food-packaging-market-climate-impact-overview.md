@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-chilled-food-packaging-market-climate-impact-csrie/" target="_blank">France Korea Chilled Food Packaging Market Climate Impact Overview</a></p>

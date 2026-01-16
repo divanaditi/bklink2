@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-wind-turbine-blade-industry-40-market-adoption-s1ylf/" target="_blank">Small Wind Turbine Blade Industry 4.0 Market Adoption</a></p>

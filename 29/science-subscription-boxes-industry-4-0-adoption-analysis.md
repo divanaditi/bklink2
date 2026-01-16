@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/science-subscription-boxes-industry-40-adoption-analysis-cexgf/" target="_blank">Science Subscription Boxes Industry 4.0 Adoption Analysis</a></p>

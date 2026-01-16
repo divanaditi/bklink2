@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-crypto-app-market-environmental-innovation-qcvlf/" target="_blank">United States Crypto App Market Environmental Innovation Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-dm-market-direction-insights-focusforesight-lydxf/" target="_blank">Brazil DM Market Direction Insights</a></p>

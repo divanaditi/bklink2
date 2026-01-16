@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-data-center-asset-management-market-industry-d4hze/" target="_blank">Latin America Data Center Asset Management Market Industry Competition Trends</a></p>

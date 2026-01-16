@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-clotting-factor-viii-market-innovation-5co1e/" target="_blank">Blood Clotting Factor Viii Market Innovation Performance Outlook</a></p>

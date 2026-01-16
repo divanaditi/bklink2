@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b2b-professional-industry-40-adoption-landscape-trendfusion-market-2qyxf/" target="_blank">B2b Professional Industry 4.0 Adoption Landscape</a></p>

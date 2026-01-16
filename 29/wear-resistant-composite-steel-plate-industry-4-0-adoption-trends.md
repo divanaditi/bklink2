@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wear-resistant-composite-steel-plate-industry-40-adoption-pfmif/" target="_blank">Wear Resistant Composite Steel Plate Industry 4.0 Adoption Trends</a></p>

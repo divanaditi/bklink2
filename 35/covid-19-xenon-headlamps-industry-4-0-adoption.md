@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-xenon-headlamps-industry-40-adoption-truefocus-insights-29fkf/" target="_blank">Covid-19 Xenon Headlamps Industry 4.0 Adoption</a></p>

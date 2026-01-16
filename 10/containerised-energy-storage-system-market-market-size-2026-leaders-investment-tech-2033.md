@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/containerised-energy-storage-system-market-size-0nq2f/" target="_blank">Containerised Energy Storage System Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

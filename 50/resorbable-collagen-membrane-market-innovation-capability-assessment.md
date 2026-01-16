@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resorbable-collagen-membrane-market-innovation-capability-f8z4e/" target="_blank">Resorbable Collagen Membrane Market Innovation Capability Assessment</a></p>

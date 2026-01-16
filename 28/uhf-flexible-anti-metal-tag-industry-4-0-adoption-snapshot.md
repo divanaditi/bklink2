@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uhf-flexible-anti-metal-tag-industry-40-adoption-3c5tf/" target="_blank">Uhf Flexible Anti-metal Tag Industry 4.0 Adoption Snapshot</a></p>

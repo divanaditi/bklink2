@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-cotton-yarn-industry-40-adoption-trends-xdc1f/" target="_blank">Polyester Cotton Yarn Industry 4.0 Adoption Trends</a></p>

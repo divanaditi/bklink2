@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-attenuators-industry-40-adoption-insights-lexexl-global-uw1se/" target="_blank">Fiber Attenuators Industry 4.0 Adoption Insights</a></p>

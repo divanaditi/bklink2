@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wetrooms-market-industry-competitive-configuration-newif/" target="_blank">Brazil Wetrooms Market Industry Competitive Configuration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-parking-heaters-market-industry-competition-lq97f/" target="_blank">Singapore Automotive Parking Heaters Market Industry Market Competition</a></p>

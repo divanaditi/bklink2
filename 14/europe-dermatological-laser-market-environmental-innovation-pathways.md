@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dermatological-laser-market-environmental-innovation-99dae/" target="_blank">Europe Dermatological Laser Market Environmental Innovation Pathways</a></p>

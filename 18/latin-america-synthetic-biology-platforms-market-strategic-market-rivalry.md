@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-synthetic-biology-platforms-nswze/" target="_blank">Latin America Synthetic Biology Platforms Market Strategic Market Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-enhertu-drug-insight-workforce-transformation-eu8xf/" target="_blank">Singapore Enhertu - Drug Insight And Workforce Transformation</a></p>

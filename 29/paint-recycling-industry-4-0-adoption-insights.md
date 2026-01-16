@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paint-recycling-industry-40-adoption-insights-rwpuf/" target="_blank">Paint Recycling Industry 4.0 Adoption Insights</a></p>

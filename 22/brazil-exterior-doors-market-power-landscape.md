@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-exterior-doors-market-power-landscape-ortxf/" target="_blank">Brazil Exterior Doors Market Power Landscape</a></p>

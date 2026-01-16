@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-wigig-market-size-2026-s15ee/" target="_blank">North America WiGig Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

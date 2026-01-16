@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-voltage-ac-servo-driver-industry-40-adoption-dhe3f/" target="_blank">Low Voltage Ac Servo Driver Industry 4.0 Adoption</a></p>

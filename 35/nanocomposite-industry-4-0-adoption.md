@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanocomposite-industry-40-adoption-decision-dynamic-p1nle/" target="_blank">Nanocomposite Industry 4.0 Adoption</a></p>

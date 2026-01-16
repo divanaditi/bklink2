@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fresh-fish-market-innovation-ecosystem-analysis-lexern-network-9asmf/" target="_blank">Fresh Fish Market Innovation Ecosystem Analysis</a></p>

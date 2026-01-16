@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pneumatic-surgical-suction-pumps-market-innovation-wd7nf/" target="_blank">France Pneumatic Surgical Suction Pumps Market Innovation Pipeline</a></p>

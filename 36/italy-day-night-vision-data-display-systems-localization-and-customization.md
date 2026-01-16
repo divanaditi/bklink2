@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-daynight-vision-data-display-systems-localization-bsiif/" target="_blank">Italy Day/night-vision Data Display Systems Localization and Customization</a></p>

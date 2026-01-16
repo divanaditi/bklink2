@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-social-advertising-media-market-revenue-brands-cagr-xzjff/" target="_blank">Europe Social Advertising & Social Media Market Market Revenue, Brands & CAGR 2026-2033</a></p>

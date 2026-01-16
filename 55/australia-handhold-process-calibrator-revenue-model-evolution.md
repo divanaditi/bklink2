@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-handhold-process-calibrator-revenue-model-6lvof/" target="_blank">Australia Handhold Process Calibrator Revenue Model Evolution</a></p>

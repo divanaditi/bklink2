@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emi-absorber-industry-40-adoption-analysis-data-lens-consulting-cudlf/" target="_blank">Emi Absorber Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gan-field-effect-transistors-market-innovation-h2p1f/" target="_blank">Gan Field-effect Transistors Market Innovation Evolution</a></p>

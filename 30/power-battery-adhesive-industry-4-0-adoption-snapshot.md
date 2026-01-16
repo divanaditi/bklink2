@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-battery-adhesive-industry-40-adoption-snapshot-ygjuf/" target="_blank">Power Battery Adhesive Industry 4.0 Adoption Snapshot</a></p>

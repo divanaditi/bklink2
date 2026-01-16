@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-friction-welder-industry-40-adoption-bmhof/" target="_blank">Automatic Friction Welder Industry 4.0 Adoption Benchmark</a></p>

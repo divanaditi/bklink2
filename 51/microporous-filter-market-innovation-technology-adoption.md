@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microporous-filter-market-innovation-technology-kyfif/" target="_blank">Microporous Filter Market Innovation Technology Adoption</a></p>

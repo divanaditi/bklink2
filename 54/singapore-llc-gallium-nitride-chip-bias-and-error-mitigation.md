@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-llc-gallium-nitride-chip-bias-error-mitigation-ngdfc/" target="_blank">Singapore Llc Gallium Nitride Chip Bias and Error Mitigation</a></p>

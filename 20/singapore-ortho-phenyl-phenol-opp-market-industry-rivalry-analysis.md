@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ortho-phenyl-phenol-opp-market-industry-rivalry-yca7f/" target="_blank">Singapore Ortho Phenyl Phenol (OPP) Market Industry Rivalry Analysis</a></p>

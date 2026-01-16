@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-impact-wrench-market-opportunity-landscape-tkbwf/" target="_blank">Australia Impact Wrench Market Opportunity Landscape</a></p>

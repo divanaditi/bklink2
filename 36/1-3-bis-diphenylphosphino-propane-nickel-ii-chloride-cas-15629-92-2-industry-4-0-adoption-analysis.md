@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/13-bisdiphenylphosphinopropanenickelii-chloride-ss6xf/" target="_blank">[1,3-bis(diphenylphosphino)propane]nickel(ii) Chloride Cas 15629-92-2 Industry 4.0 Adoption Analysis</a></p>

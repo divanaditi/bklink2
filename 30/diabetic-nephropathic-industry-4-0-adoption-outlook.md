@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetic-nephropathic-industry-40-adoption-outlook-mrfaf/" target="_blank">Diabetic Nephropathic Industry 4.0 Adoption Outlook</a></p>

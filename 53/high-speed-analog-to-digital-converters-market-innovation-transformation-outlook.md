@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-analog-to-digital-converters-gf77f/" target="_blank">High-speed Analog-to-digital Converters Market Innovation Transformation Outlook</a></p>

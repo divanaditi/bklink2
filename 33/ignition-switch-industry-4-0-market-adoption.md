@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ignition-switch-industry-40-market-adoption-wubxf/" target="_blank">Ignition Switch Industry 4.0 Market Adoption</a></p>

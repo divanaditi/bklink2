@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/predictive-maintenance-pdm-software-market-innovation-risk-ljo5f/" target="_blank">Predictive Maintenance (pdm) Software Market Innovation Risk Landscape</a></p>

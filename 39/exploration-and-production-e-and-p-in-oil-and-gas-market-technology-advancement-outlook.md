@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exploration-production-e-p-oil-gas-market-technology-g9euf/" target="_blank">Exploration And Production (e And P) In Oil And Gas Market Technology Advancement Outlook</a></p>

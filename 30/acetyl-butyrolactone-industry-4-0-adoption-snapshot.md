@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acetyl-butyrolactone-industry-40-adoption-snapshot-optialh-holdings-mbqff/" target="_blank">Acetyl Butyrolactone Industry 4.0 Adoption Snapshot</a></p>

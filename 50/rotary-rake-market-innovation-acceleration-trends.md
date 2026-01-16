@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-rake-market-innovation-acceleration-9anhe/" target="_blank">Rotary Rake Market Innovation Acceleration Trends</a></p>

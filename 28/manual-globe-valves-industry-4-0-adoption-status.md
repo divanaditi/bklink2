@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-globe-valves-industry-40-adoption-7gdhf/" target="_blank">Manual Globe Valves Industry 4.0 Adoption Status</a></p>

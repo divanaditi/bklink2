@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/european-asset-management-market-size-2026-leaders-tech-tkhjf/" target="_blank">European Asset Management Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

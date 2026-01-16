@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-boxes-inserts-industry-40-adoption-status-yl0sf/" target="_blank">Cosmetic Boxes Inserts Industry 4.0 Adoption Status</a></p>

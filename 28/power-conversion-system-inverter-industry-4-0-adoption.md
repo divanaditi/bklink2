@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-conversion-system-inverter-industry-n7hvf/" target="_blank">Power Conversion System Inverter Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-refrigerated-road-transportation-industry-vertical-ahmef/" target="_blank">Italy Refrigerated Road Transportation Industry Vertical Penetration</a></p>

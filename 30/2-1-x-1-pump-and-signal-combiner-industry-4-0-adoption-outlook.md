@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/21-x-1-pump-signal-combiner-industry-40-adoption-uew9f/" target="_blank">(2+1) X 1 Pump And Signal Combiner Industry 4.0 Adoption Outlook</a></p>

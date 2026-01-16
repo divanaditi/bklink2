@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-punch-machine-industry-40-market-adoption-7okge/" target="_blank">High Speed Punch Machine Industry 4.0 Market Adoption</a></p>

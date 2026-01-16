@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-commercial-corporate-card-professional-market-e777f/" target="_blank">Brazil Commercial (corporate) Card Professional Market Environmental Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boron-trifluoride-complexe-industry-40-adoption-xavye/" target="_blank">Boron Trifluoride Complexe Industry 4.0 Adoption Analysis</a></p>

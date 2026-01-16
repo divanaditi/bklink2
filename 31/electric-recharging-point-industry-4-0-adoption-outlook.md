@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-recharging-point-industry-40-adoption-outlook-j2rde/" target="_blank">Electric Recharging Point Industry 4.0 Adoption Outlook</a></p>

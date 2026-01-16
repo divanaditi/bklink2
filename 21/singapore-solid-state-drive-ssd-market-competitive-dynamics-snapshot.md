@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solid-state-drive-ssd-market-competitive-dynamics-yr0se/" target="_blank">Singapore Solid State Drive (SSD) Market Competitive Dynamics Snapshot</a></p>

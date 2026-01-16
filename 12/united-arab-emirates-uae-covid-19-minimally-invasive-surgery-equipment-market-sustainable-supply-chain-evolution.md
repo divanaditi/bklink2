@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-minimally-invasive-pcanf/" target="_blank">United Arab Emirates (UAE) Covid-19 Minimally Invasive Surgery Equipment Market Sustainable Supply Chain Evolution</a></p>

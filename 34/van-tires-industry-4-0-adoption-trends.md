@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/van-tires-industry-40-adoption-trends-lexexp-dynamics-sqlbe/" target="_blank">Van Tires Industry 4.0 Adoption Trends</a></p>

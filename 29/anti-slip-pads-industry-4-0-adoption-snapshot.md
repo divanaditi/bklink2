@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-slip-pads-industry-40-adoption-snapshot-urban-solutions-market-bd74f/" target="_blank">Anti-slip Pads Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-desktop-currency-detector-6xfaf/" target="_blank">Latin America Portable Desktop Currency Detector Market Structure Assessment</a></p>

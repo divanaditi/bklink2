@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-hub-studs-industry-40-adoption-trends-insightzen-1-ssqcf/" target="_blank">Automotive Hub Studs Industry 4.0 Adoption Trends</a></p>

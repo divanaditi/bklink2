@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cart-lift-dumpers-market-power-trends-quantalx-group-xclif/" target="_blank">Australia Cart Lift Dumpers Market Power Trends</a></p>

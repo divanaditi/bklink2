@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-precision-epicyclic-gearbox-market-ar58f/" target="_blank">North America Precision Epicyclic Gearbox Market Green Strategy Trends</a></p>

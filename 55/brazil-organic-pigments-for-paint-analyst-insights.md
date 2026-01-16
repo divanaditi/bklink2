@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-organic-pigments-paint-analyst-insights-radiant-summit-labs-j14bf/" target="_blank">Brazil Organic Pigments For Paint Analyst Insights</a></p>

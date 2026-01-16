@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gd-ms-instruments-industry-40-adoption-trends-innovametrics-1ocbf/" target="_blank">Gd-ms Instruments Industry 4.0 Adoption Trends</a></p>

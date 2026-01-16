@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-saving-irrigation-project-construction-jfw7f/" target="_blank">Water-saving Irrigation Project Construction Industry 4.0 Adoption Snapshot</a></p>

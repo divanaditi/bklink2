@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-defibrillator-market-readiness-summary-ty8lf/" target="_blank">Brazil Medical Defibrillator Market Readiness Summary</a></p>

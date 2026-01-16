@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-gauges-calibrator-industry-40-adoption-outlook-cdxmc/" target="_blank">Vacuum Gauges Calibrator Industry 4.0 Adoption Outlook</a></p>

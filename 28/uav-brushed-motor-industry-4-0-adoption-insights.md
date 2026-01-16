@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uav-brushed-motor-industry-40-adoption-insights-sfqdf/" target="_blank">Uav Brushed Motor Industry 4.0 Adoption Insights</a></p>

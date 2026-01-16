@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terminal-tractors-market-innovation-intensity-rv8ke/" target="_blank">Terminal Tractors Market Innovation Intensity Analysis</a></p>

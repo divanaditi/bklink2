@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-clitoria-ternatea-blue-pea-flower-extract-8mfhf/" target="_blank">Singapore Clitoria Ternatea (Blue Pea Flower) Extract Powder Market Outlook for Decision Makers</a></p>

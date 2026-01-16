@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biocatalysis-industry-40-market-adoption-winning-movesstories-wbyqf/" target="_blank">Biocatalysis Industry 4.0 Market Adoption</a></p>

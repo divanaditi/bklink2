@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-etail-order-management-software-market-innovation-toojf/" target="_blank">Mexico Etail Order Management Software Market Innovation Pipeline</a></p>

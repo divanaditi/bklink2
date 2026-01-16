@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-punching-machine-industry-40-adoption-ozxhf/" target="_blank">Portable Punching Machine Industry 4.0 Adoption Analysis</a></p>

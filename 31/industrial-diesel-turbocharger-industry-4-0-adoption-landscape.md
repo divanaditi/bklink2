@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-diesel-turbocharger-industry-40-adoption-c3gae/" target="_blank">Industrial Diesel Turbocharger Industry 4.0 Adoption Landscape</a></p>

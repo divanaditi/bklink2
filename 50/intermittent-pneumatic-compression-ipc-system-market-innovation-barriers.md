@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intermittent-pneumatic-compression-ipc-ankue/" target="_blank">Intermittent Pneumatic Compression (ipc)) System Market Innovation Barriers</a></p>

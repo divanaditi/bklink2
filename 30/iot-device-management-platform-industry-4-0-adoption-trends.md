@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-device-management-platform-industry-40-adoption-trends-f4cee/" target="_blank">Iot Device Management Platform Industry 4.0 Adoption Trends</a></p>

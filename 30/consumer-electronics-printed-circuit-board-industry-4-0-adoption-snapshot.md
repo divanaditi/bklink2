@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-electronics-printed-circuit-qhsne/" target="_blank">Consumer Electronics Printed Circuit Board Industry 4.0 Adoption Snapshot</a></p>

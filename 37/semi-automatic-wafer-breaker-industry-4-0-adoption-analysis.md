@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-automatic-wafer-breaker-industry-40-adoption-analysis-qf3bf/" target="_blank">Semi Automatic Wafer Breaker Industry 4.0 Adoption Analysis</a></p>

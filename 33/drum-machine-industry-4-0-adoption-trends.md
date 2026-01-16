@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drum-machine-industry-40-adoption-trends-sentient-metrics-mrerf/" target="_blank">Drum Machine Industry 4.0 Adoption Trends</a></p>

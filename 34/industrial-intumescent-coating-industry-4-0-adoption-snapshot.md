@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-intumescent-coating-industry-40-adoption-snapshot-aj0se/" target="_blank">Industrial Intumescent Coating Industry 4.0 Adoption Snapshot</a></p>

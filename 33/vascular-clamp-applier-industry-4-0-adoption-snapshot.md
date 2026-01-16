@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vascular-clamp-applier-industry-40-adoption-snapshot-ogquf/" target="_blank">Vascular Clamp Applier Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-nail-drill-industry-40-adoption-surveyflow-insights-mxeue/" target="_blank">Electric Nail Drill Industry 4.0 Adoption</a></p>

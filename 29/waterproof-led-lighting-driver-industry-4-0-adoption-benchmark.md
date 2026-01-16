@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waterproof-led-lighting-driver-industry-40-adoption-qrezf/" target="_blank">Waterproof Led Lighting Driver Industry 4.0 Adoption Benchmark</a></p>

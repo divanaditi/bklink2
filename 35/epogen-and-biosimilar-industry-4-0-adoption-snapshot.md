@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epogen-biosimilar-industry-40-adoption-gbrhe/" target="_blank">Epogen And Biosimilar Industry 4.0 Adoption Snapshot</a></p>

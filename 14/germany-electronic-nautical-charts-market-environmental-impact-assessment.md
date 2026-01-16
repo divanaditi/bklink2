@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electronic-nautical-charts-market-environmental-etsme/" target="_blank">Germany Electronic Nautical Charts Market Environmental Impact Assessment</a></p>

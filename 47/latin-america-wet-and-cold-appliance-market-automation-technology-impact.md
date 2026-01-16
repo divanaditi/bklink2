@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wet-cold-appliance-market-automation-technology-rjhue/" target="_blank">Latin America Wet and Cold Appliance Market Automation Technology Impact</a></p>

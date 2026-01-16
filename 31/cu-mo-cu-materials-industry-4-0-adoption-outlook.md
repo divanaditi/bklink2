@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cumocu-materials-industry-40-adoption-outlook-gridwise-research-zaz2e/" target="_blank">Cu/mo/cu Materials Industry 4.0 Adoption Outlook</a></p>

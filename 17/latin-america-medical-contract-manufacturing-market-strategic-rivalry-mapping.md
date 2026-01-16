@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-contract-manufacturing-market-etdqe/" target="_blank">Latin America Medical Contract Manufacturing Market Strategic Rivalry Mapping</a></p>

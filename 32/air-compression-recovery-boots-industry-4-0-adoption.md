@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-compression-recovery-boots-industry-40-adoption-zxuof/" target="_blank">Air Compression Recovery Boots Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-all-one-modular-data-center-market-rivalry-assessment-9bqhe/" target="_blank">Latin America All in one Modular Data Center Market Rivalry Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/suspension-prop-market-innovation-assessment-hogrf/" target="_blank">Suspension Prop Market Innovation Assessment Overview</a></p>

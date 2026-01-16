@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-allergy-diagnostic-treatment-market-strategic-qhxse/" target="_blank">Latin America Allergy Diagnostic and Treatment Market Strategic Competition Dynamics</a></p>

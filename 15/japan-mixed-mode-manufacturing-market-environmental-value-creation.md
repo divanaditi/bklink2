@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-mixed-mode-manufacturing-market-environmental-ylouf/" target="_blank">Japan Mixed-mode Manufacturing Market Environmental Value Creation</a></p>

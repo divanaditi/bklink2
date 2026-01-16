@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/r-f-type-large-size-conveyor-chains-industry-40-adoption-wytmf/" target="_blank">R And F Type Large Size Conveyor Chains Industry 4.0 Adoption Snapshot</a></p>

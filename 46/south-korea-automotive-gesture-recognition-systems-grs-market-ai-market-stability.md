@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-gesture-recognition-systems-stedf/" target="_blank">South Korea Automotive Gesture Recognition Systems (GRS) Market AI Market Stability</a></p>

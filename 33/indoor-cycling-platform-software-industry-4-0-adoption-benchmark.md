@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-cycling-platform-software-industry-40-adoption-fix8f/" target="_blank">Indoor Cycling Platform Software Industry 4.0 Adoption Benchmark</a></p>

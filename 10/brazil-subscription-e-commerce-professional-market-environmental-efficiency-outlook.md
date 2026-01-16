@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-subscription-e-commerce-professional-suapf/" target="_blank">Brazil Subscription E-commerce Professional Market Environmental Efficiency Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-luxury-cars-rental-market-positioning-axucf/" target="_blank">South Korea Luxury Cars Rental Market Positioning</a></p>

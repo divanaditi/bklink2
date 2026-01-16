@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-coke-oven-inspection-intelligent-hqwcf/" target="_blank">Latin America Coke Oven Inspection Intelligent Robot Partnership Ecosystem</a></p>

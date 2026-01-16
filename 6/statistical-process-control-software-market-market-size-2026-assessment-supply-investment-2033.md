@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/statistical-process-control-software-market-size-2026-4gsbf/" target="_blank">Statistical Process Control Software Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-class-pyranometer-industry-vertical-penetration-tfrpf/" target="_blank">Australia Class A Pyranometer Industry Vertical Penetration</a></p>

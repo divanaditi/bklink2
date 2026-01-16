@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/algorithmic-trading-server-industry-40-adoption-aowkf/" target="_blank">Algorithmic Trading Server Industry 4.0 Adoption Benchmark</a></p>

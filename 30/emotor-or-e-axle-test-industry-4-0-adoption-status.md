@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emotor-e-axle-test-industry-40-adoption-status-gzuif/" target="_blank">Emotor Or E-axle Test Industry 4.0 Adoption Status</a></p>

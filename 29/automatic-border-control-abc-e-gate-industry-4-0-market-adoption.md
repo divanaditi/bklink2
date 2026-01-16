@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-border-control-abc-e-gate-industry-1m9gf/" target="_blank">Automatic Border Control (abc) E-gate Industry 4.0 Market Adoption</a></p>

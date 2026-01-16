@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medium-excavators-market-leadership-landscape-vvthf/" target="_blank">Latin America Medium Excavators Market Leadership Landscape</a></p>

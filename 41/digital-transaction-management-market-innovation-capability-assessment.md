@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-transaction-management-market-innovation-tslef/" target="_blank">Digital Transaction Management Market Innovation Capability Assessment</a></p>

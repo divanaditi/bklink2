@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-predictive-biomarkers-market-automation-technology-mzqxe/" target="_blank">South Korea Predictive Biomarkers Market Automation Technology Impact</a></p>

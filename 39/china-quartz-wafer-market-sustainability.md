@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-quartz-wafer-market-sustainability-consumer-patterns-pl8ae/" target="_blank">China Quartz Wafer Market Sustainability</a></p>

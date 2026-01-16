@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-classified-advertisements-services-industry-iblzf/" target="_blank">Online Classified Advertisements Services Industry 4.0 Market Adoption</a></p>

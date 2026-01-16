@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-contact-call-centre-outsourcing-market-strategic-9ndbf/" target="_blank">Malaysia Contact and Call Centre Outsourcing Market Strategic Rivalry Mapping</a></p>

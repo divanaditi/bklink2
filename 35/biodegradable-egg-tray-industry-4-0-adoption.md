@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-egg-tray-industry-40-adoption-targeted-trends-byvff/" target="_blank">Biodegradable Egg Tray Industry 4.0 Adoption</a></p>

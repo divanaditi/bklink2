@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oral-proteins-peptides-industry-40-adoption-insights-6mjyf/" target="_blank">Oral Proteins And Peptides Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-presses-industry-40-adoption-status-lexexe-analytics-78ame/" target="_blank">Industrial Presses Industry 4.0 Adoption Status</a></p>

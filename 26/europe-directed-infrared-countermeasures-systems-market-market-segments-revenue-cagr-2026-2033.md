@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-directed-infrared-countermeasures-systems-market-fs91e/" target="_blank">Europe Directed Infrared Countermeasures Systems Market Market Segments, Revenue & CAGR 2026-2033</a></p>

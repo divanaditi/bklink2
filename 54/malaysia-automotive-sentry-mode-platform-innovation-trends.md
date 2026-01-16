@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-sentry-mode-platform-jcirc/" target="_blank">Malaysia Automotive Sentry Mode Platform Innovation Trends</a></p>

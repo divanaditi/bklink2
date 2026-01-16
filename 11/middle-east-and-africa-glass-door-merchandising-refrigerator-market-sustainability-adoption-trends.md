@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-glass-door-merchandising-refrigerator-7h86f/" target="_blank">Middle East and Africa Glass Door Merchandising Refrigerator Market Sustainability Adoption Trends</a></p>

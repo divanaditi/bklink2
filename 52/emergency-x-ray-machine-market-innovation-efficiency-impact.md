@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-x-ray-machine-market-innovation-efficiency-dyxoe/" target="_blank">Emergency X-ray Machine Market Innovation Efficiency Impact</a></p>

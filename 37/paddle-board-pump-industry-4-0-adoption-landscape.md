@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paddle-board-pump-industry-40-adoption-landscape-lexynm-analytics-gka1f/" target="_blank">Paddle Board Pump Industry 4.0 Adoption Landscape</a></p>

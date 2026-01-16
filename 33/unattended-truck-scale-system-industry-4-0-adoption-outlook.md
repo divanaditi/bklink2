@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unattended-truck-scale-system-industry-saoaf/" target="_blank">Unattended Truck Scale System Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clip-applicator-market-strategic-industry-kw3fe/" target="_blank">Latin America Clip Applicator Market Strategic Industry Rivalry</a></p>

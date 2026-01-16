@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fermented-lactic-acid-market-innovation-technology-ujkqe/" target="_blank">Fermented Lactic Acid Market Innovation Technology Adoption</a></p>

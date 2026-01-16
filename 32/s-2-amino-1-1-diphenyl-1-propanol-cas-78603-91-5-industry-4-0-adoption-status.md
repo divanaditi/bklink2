@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/s-2-amino-11-diphenyl-1-propanol-cas-78603-91-5-industry-71p1f/" target="_blank">(s)-(-)-2-amino-1,1-diphenyl-1-propanol Cas 78603-91-5 Industry 4.0 Adoption Status</a></p>

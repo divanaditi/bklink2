@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-capsule-endoscope-system-market-environmental-hpk7e/" target="_blank">Europe Capsule Endoscope System Market Environmental Risk Assessment</a></p>

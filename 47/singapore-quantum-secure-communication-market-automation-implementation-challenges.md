@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-quantum-secure-communication-market-krmce/" target="_blank">Singapore Quantum Secure Communication Market Automation Implementation Challenges</a></p>

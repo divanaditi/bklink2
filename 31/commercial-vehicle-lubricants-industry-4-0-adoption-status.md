@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-lubricants-industry-40-adoption-status-kb2of/" target="_blank">Commercial Vehicle Lubricants Industry 4.0 Adoption Status</a></p>

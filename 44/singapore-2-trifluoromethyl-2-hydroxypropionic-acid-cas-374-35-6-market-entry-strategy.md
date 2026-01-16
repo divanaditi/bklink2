@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-2-trifluoromethyl-2-hydroxypropionic-xem0f/" target="_blank">Singapore 2-(trifluoromethyl)-2-hydroxypropionic Acid Cas 374-35-6 Market Entry Strategy</a></p>

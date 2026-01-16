@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pharmaceutical-grade-aloe-vera-extract-a0cif/" target="_blank">France Pharmaceutical Grade Aloe Vera Extract Market Performance</a></p>

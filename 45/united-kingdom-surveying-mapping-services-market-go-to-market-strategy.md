@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-surveying-mapping-services-market-m22sf/" target="_blank">United Kingdom Surveying & Mapping Services Market Go-To-Market Strategy</a></p>

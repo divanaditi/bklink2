@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manufacturing-filtration-equipment-industry-40-adoption-2eb5f/" target="_blank">Manufacturing Filtration Equipment Industry 4.0 Adoption Status</a></p>

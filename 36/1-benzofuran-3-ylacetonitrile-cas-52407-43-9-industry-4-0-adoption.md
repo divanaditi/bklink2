@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-benzofuran-3-ylacetonitrile-cas-52407-43-9-industry-m5lyf/" target="_blank">1-benzofuran-3-ylacetonitrile Cas 52407-43-9 Industry 4.0 Adoption</a></p>

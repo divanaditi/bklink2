@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leaky-feeder-system-industry-40-adoption-benchmark-optialt-dynamics-butzf/" target="_blank">Leaky Feeder System Industry 4.0 Adoption Benchmark</a></p>

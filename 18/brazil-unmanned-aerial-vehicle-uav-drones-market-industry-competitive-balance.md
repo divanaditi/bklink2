@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-unmanned-aerial-vehicle-uav-drones-market-industry-uk1pe/" target="_blank">Brazil Unmanned Aerial Vehicle (UAV) Drones Market Industry Competitive Balance</a></p>

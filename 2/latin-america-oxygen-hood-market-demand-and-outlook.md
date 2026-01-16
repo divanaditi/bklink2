@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oxygen-hood-market-demand-outlook-bi9wf/" target="_blank">Latin America Oxygen Hood Market Demand and Outlook</a></p>

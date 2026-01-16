@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-power-generation-tech-products-market-innovation-i1vye/" target="_blank">Wind-power Generation Tech Products Market Innovation Risk Landscape</a></p>

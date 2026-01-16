@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/luxury-apparel-industry-40-adoption-benchmark-tech-strategies-fca9f/" target="_blank">Luxury Apparel Industry 4.0 Adoption Benchmark</a></p>

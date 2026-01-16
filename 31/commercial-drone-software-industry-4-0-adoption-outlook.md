@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-drone-software-industry-40-adoption-outlook-lexert-group-ug4ae/" target="_blank">Commercial Drone Software Industry 4.0 Adoption Outlook</a></p>

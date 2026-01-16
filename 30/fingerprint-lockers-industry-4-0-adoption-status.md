@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fingerprint-lockers-industry-40-adoption-status-lexerp-network-hvdcf/" target="_blank">Fingerprint Lockers Industry 4.0 Adoption Status</a></p>

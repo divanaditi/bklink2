@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/google-cardboard-20-industry-40-adoption-outlook-nextlevel-clicks-x-3im9f/" target="_blank">Google Cardboard 2.0 Industry 4.0 Adoption Outlook</a></p>

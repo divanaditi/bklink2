@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gills-irrigating-aspirating-cannula-strategic-ehdrf/" target="_blank">Latin America Gills Irrigating-aspirating Cannula Strategic Imperatives</a></p>

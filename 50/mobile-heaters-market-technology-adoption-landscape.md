@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-heaters-market-technology-adoption-landscape-lexert-global-8fxme/" target="_blank">Mobile Heaters Market Technology Adoption Landscape</a></p>

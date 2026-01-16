@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breast-enhancement-device-industry-40-adoption-benchmark-csqcf/" target="_blank">Breast Enhancement Device Industry 4.0 Adoption Benchmark</a></p>

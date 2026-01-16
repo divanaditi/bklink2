@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-conformal-coating-pcb-industry-40-adoption-insights-n356f/" target="_blank">Silicone Conformal Coating For Pcb Industry 4.0 Adoption Insights</a></p>

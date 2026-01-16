@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-coin-sorter-industry-40-adoption-landscape-pi1pe/" target="_blank">Electric Coin Sorter Industry 4.0 Adoption Landscape</a></p>

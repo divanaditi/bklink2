@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-power-monitoring-market-competitive-dgo8e/" target="_blank">Singapore Power Monitoring Market Competitive Pressure Analysis</a></p>

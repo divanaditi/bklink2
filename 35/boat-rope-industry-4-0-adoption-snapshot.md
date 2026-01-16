@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boat-rope-industry-40-adoption-snapshot-impact-chroniclesmasters-fk0gf/" target="_blank">Boat Rope Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-reporting-dashboard-software-market-competitive-uxrle/" target="_blank">Latin America Reporting and Dashboard Software Market Competitive Positioning Outlook</a></p>

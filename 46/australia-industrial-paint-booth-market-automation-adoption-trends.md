@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-paint-booth-market-pu9xe/" target="_blank">Australia Industrial Paint Booth Market Automation Adoption Trends</a></p>

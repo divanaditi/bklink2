@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transient-voltage-suppressor-tvs-diodes-industry-40-k67wf/" target="_blank">Transient Voltage Suppressor (tvs) Diodes (tvs Diodes) Industry 4.0 Adoption Benchmark</a></p>

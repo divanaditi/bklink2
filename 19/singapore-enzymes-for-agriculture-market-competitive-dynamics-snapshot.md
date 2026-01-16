@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-enzymes-agriculture-market-competitive-dynamics-1er1f/" target="_blank">Singapore Enzymes For Agriculture Market Competitive Dynamics Snapshot</a></p>

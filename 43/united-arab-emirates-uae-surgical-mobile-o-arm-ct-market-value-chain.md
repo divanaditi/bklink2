@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-surgical-mobile-o-arm-ct-market-nfmjf/" target="_blank">United Arab Emirates (UAE) Surgical Mobile O-arm Ct Market Value Chain</a></p>

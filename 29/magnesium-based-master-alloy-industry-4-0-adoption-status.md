@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnesium-based-master-alloy-industry-40-adoption-hnsrf/" target="_blank">Magnesium-based Master Alloy Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-construction-robot-market-segments-revenue-rstaf/" target="_blank">Europe Construction Robot Market Market Segments, Revenue & CAGR 2026-2033</a></p>

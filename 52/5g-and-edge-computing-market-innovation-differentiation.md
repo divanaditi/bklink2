@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-edge-computing-market-innovation-differentiation-lexiqf-dynamics-o5che/" target="_blank">5g And Edge Computing Market Innovation Differentiation</a></p>

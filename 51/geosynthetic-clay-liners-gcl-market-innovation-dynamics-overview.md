@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/geosynthetic-clay-liners-gcl-market-innovation-te4wf/" target="_blank">Geosynthetic Clay Liners (gcl) Market Innovation Dynamics Overview</a></p>

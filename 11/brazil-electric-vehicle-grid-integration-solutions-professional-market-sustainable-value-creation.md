@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-vehicle-grid-integration-solutions-professional-rot5f/" target="_blank">Brazil Electric Vehicle Grid Integration Solutions Professional Market Sustainable Value Creation</a></p>

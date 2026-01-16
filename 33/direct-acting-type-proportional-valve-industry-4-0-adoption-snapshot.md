@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-acting-type-proportional-valve-industry-40-a6nnf/" target="_blank">Direct-acting Type Proportional Valve Industry 4.0 Adoption Snapshot</a></p>

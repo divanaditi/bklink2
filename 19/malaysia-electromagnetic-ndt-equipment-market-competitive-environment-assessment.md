@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-electromagnetic-ndt-equipment-market-competitive-3vhaf/" target="_blank">Malaysia Electromagnetic NDT Equipment Market Competitive Environment Assessment</a></p>

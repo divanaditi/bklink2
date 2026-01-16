@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-speedometer-cable-industry-40-adoption-i63ie/" target="_blank">Car Speedometer Cable Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-plastic-strip-curtains-market-ynyof/" target="_blank">Latin America Industrial Plastic Strip Curtains Market Competitive Landscape Snapshot</a></p>

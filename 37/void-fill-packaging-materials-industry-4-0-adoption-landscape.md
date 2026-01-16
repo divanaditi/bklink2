@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/void-fill-packaging-materials-industry-40-bnaxf/" target="_blank">Void Fill Packaging Materials Industry 4.0 Adoption Landscape</a></p>

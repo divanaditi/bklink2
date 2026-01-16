@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-manufacturing-execution-systems-mes-industry-bbmdf/" target="_blank">Malaysia Manufacturing Execution Systems (mes) Industry Market Sustainability Adoption Trends</a></p>

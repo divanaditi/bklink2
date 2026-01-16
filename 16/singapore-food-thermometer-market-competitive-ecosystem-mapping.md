@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-food-thermometer-market-competitive-ecosystem-mapping-oobdf/" target="_blank">Singapore Food Thermometer Market Competitive Ecosystem Mapping</a></p>

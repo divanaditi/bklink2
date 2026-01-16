@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-heaters-industry-40-adoption-status-quantyns-dynamics-cbeif/" target="_blank">Infrared Heaters Industry 4.0 Adoption Status</a></p>

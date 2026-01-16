@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-calibration-software-market-industry-competition-fhg1e/" target="_blank">Latin America Calibration Software Market Industry Market Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-cnc-machining-center-hmc-industry-40-adoption-k8ahf/" target="_blank">Horizontal Cnc Machining Center (hmc) Industry 4.0 Adoption Benchmark</a></p>

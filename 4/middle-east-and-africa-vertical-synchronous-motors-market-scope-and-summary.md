@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vertical-synchronous-motors-market-zgorf/" target="_blank">Middle East and Africa Vertical Synchronous Motors Market Scope and Summary</a></p>

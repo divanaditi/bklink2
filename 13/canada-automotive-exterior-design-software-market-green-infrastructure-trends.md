@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-automotive-exterior-design-software-market-4n76f/" target="_blank">Canada Automotive Exterior Design Software Market Green Infrastructure Trends</a></p>

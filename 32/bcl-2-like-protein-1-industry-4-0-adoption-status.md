@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bcl-2-like-protein-1-industry-40-adoption-status-3qngf/" target="_blank">Bcl-2-like Protein 1 Industry 4.0 Adoption Status</a></p>

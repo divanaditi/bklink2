@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-financial-research-software-market-ai-strategy-ajsue/" target="_blank">Singapore Financial Research Software Market AI Strategy Outlook</a></p>

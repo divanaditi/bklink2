@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-exhaust-pipes-industry-40-adoption-outlook-ilecf/" target="_blank">Automotive Exhaust Pipes Industry 4.0 Adoption Outlook</a></p>

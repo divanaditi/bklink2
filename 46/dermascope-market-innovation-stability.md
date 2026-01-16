@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermascope-market-innovation-stability-trendgeniusresearch-vbpzf/" target="_blank">Dermascope Market Innovation Stability</a></p>

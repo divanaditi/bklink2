@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-printing-industry-40-adoption-benchmark-lexexy-partners-pjm6e/" target="_blank">Commercial Printing Industry 4.0 Adoption Benchmark</a></p>

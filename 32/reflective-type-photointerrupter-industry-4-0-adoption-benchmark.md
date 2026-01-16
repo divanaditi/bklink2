@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reflective-type-photointerrupter-industry-40-adoption-aya6f/" target="_blank">Reflective Type Photointerrupter Industry 4.0 Adoption Benchmark</a></p>

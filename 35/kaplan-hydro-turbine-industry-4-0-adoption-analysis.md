@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kaplan-hydro-turbine-industry-40-adoption-analysis-econographhub-kxksf/" target="_blank">Kaplan Hydro Turbine Industry 4.0 Adoption Analysis</a></p>

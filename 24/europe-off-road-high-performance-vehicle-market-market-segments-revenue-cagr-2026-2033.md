@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-off-road-high-performance-vehicle-market-segments-vxnff/" target="_blank">Europe Off-Road High-Performance Vehicle Market Market Segments, Revenue & CAGR 2026-2033</a></p>

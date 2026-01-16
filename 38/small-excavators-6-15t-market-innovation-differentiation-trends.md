@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-excavators6-15t-market-innovation-fixhf/" target="_blank">Small Excavators(6-15t) Market Innovation Differentiation Trends</a></p>

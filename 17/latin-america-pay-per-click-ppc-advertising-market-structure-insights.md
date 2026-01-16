@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pay-per-click-ppc-advertising-market-cpche/" target="_blank">Latin America Pay-per-click (PPC) Advertising Market Structure Insights</a></p>

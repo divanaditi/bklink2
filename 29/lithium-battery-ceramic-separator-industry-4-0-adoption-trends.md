@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-battery-ceramic-separator-industry-40-adoption-2mo8f/" target="_blank">Lithium Battery Ceramic Separator Industry 4.0 Adoption Trends</a></p>

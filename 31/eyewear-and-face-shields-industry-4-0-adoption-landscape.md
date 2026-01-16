@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eyewear-face-shields-industry-40-adoption-landscape-q4jmf/" target="_blank">Eyewear And Face Shields Industry 4.0 Adoption Landscape</a></p>

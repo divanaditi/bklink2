@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-event-driven-patient-tracking-market-competitive-q7ime/" target="_blank">Australia Event driven Patient Tracking Market Competitive Evolution</a></p>

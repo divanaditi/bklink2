@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-bridge-rectifiers-market-sustainability-investment-eumtf/" target="_blank">Japan Bridge Rectifiers Market Sustainability Investment Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-satellite-imagery-services-market-size-2026-supply-zig1e/" target="_blank">Brazil Satellite Imagery Services Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

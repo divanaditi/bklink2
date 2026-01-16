@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-freight-software-market-revenue-brands-4pdtf/" target="_blank">Europe Freight Software Market Market Revenue, Brands & CAGR 2026-2033</a></p>

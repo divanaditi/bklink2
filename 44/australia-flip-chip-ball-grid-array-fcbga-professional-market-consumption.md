@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-flip-chip-ball-grid-array-fcbga-professional-bap3f/" target="_blank">Australia Flip Chip Ball Grid Array (fcbga) Professional Market Consumption</a></p>

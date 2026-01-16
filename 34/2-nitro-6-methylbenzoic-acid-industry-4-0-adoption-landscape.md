@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-nitro-6-methylbenzoic-acid-industry-40-adoption-landscape-7mywf/" target="_blank">2-nitro-6-methylbenzoic Acid Industry 4.0 Adoption Landscape</a></p>

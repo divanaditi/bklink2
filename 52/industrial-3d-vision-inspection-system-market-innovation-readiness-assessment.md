@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-3d-vision-inspection-system-market-innovation-wsole/" target="_blank">Industrial 3d Vision Inspection System Market Innovation Readiness Assessment</a></p>

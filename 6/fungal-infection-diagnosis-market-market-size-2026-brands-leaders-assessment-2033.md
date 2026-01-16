@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fungal-infection-diagnosis-market-size-nsywf/" target="_blank">Fungal Infection Diagnosis Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piece-picking-robots-warehouse-automation-industry-f5y2f/" target="_blank">Piece Picking Robots For Warehouse Automation Industry 4.0 Adoption Outlook</a></p>

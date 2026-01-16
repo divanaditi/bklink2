@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-4-inches-gan-single-crystal-substrate-subscription-hefcc/" target="_blank">Malaysia 4 Inches Gan Single Crystal Substrate Subscription Model Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-inspection-maintenance-repair-imr-vessel-z5gnf/" target="_blank">Europe Inspection, Maintenance And Repair (IMR) Vessel Operation Market Market Segments, Revenue & CAGR 2026-2033</a></p>

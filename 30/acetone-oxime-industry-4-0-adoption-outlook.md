@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acetone-oxime-industry-40-adoption-outlook-data-lens-consulting-53c3f/" target="_blank">Acetone Oxime Industry 4.0 Adoption Outlook</a></p>

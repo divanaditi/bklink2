@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-walk-climate-chamber-market-structure-mapping-m7yqf/" target="_blank">Latin America Walk in Climate Chamber Market Structure Mapping</a></p>

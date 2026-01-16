@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-semiconductor-thermal-evaporators-sstef/" target="_blank">Latin America Semiconductor Thermal Evaporators Market Competitive Landscape Snapshot</a></p>

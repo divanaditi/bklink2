@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-anesthesia-information-system-market-environmental-xvtce/" target="_blank">Mexico Anesthesia Information System Market Environmental Impact Evolution</a></p>

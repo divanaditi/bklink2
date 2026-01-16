@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organoid-market-innovation-readiness-quantyns-dynamics-r4czf/" target="_blank">Organoid Market Innovation Readiness</a></p>

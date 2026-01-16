@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-gi-yoghurt-market-innovation-productivity-6op0f/" target="_blank">Low Gi Yoghurt Market Innovation Productivity Impact</a></p>

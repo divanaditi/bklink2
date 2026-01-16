@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-multifunctional-lifts-market-xt4zf/" target="_blank">Australia Automotive Multifunctional Lifts Market Competitive Structure Outlook</a></p>

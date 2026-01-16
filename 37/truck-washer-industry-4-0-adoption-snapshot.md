@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-washer-industry-40-adoption-snapshot-buyermind-research-pqgdf/" target="_blank">Truck Washer Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrically-powered-hydraulic-power-unit-industry-bozgf/" target="_blank">Electrically Powered Hydraulic Power Unit Industry 4.0 Adoption Outlook</a></p>

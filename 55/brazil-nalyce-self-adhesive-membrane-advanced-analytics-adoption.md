@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-nalyce-self-adhesive-membrane-advanced-analytics-jnfrf/" target="_blank">Brazil Nalyce Self-adhesive Membrane Advanced Analytics Adoption</a></p>

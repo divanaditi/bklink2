@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palmitoyl-pentapeptide-4-industry-40-adoption-insights-f3rbf/" target="_blank">Palmitoyl Pentapeptide-4 Industry 4.0 Adoption Insights</a></p>

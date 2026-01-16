@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-m12-connectors-end-user-analysis-powersphere-data-vw6lc/" target="_blank">Malaysia M12 Connectors End-User Analysis</a></p>

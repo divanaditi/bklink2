@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-uv-air-purifier-industry-40-adoption-sl6ye/" target="_blank">Home Uv Air Purifier Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/software-defined-networking-sdn-solutions-uyruf/" target="_blank">Software-defined Networking (sdn) Solutions Market Innovation Environment</a></p>

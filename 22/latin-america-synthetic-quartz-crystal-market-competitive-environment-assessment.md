@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-synthetic-quartz-crystal-market-kqrhf/" target="_blank">Latin America Synthetic Quartz Crystal Market Competitive Environment Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulating-power-component-market-innovation-efficiency-25ypf/" target="_blank">Insulating Power Component Market Innovation Efficiency Impact</a></p>

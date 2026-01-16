@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hook-loader-garbage-truck-market-innovation-adoption-d2oyf/" target="_blank">Hook Loader Garbage Truck Market Innovation Adoption Trends</a></p>

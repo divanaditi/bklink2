@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-can-filling-machine-industry-40-bwa5f/" target="_blank">Automatic Can Filling Machine Industry 4.0 Adoption Landscape</a></p>

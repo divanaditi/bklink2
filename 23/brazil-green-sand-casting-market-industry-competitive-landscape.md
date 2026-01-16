@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-green-sand-casting-market-industry-9nbcf/" target="_blank">Brazil Green Sand Casting Market Industry Competitive Landscape</a></p>

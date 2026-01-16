@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mixed-conveyor-packaging-system-operational-y9vpf/" target="_blank">Latin America Mixed Conveyor Packaging System Operational Bottlenecks</a></p>

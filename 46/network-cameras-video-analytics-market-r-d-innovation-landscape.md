@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-cameras-video-analytics-market-rd-v981f/" target="_blank">Network Cameras & Video Analytics Market R&D Innovation Landscape</a></p>

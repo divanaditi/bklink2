@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-dynamic-random-access-memory-market-q3jef/" target="_blank">Mexico Dynamic Random Access Memory Market Outlook</a></p>

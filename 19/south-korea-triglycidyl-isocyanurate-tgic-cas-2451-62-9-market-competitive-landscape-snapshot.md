@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-triglycidyl-isocyanurate-tgic-kwrnf/" target="_blank">South Korea Triglycidyl Isocyanurate (TGIC) (CAS 2451-62-9) Market Competitive Landscape Snapshot</a></p>

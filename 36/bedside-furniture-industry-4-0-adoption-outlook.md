@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bedside-furniture-industry-40-adoption-outlook-pulseframe-insights-ts2kf/" target="_blank">Bedside Furniture Industry 4.0 Adoption Outlook</a></p>

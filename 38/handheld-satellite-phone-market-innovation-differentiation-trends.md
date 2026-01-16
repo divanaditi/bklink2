@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-satellite-phone-market-innovation-differentiation-o0tvf/" target="_blank">Handheld Satellite Phone Market Innovation Differentiation Trends</a></p>

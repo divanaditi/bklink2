@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-power-tools-market-opportunity-summary-quantiqc-global-hteuf/" target="_blank">Australia Power Tools Market Opportunity Summary</a></p>

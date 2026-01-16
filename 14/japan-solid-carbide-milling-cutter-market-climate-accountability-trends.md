@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-solid-carbide-milling-cutter-market-climate-pco7f/" target="_blank">Japan Solid Carbide Milling Cutter Market Climate Accountability Trends</a></p>

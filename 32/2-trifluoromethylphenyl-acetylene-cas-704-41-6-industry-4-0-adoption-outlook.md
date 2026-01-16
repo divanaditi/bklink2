@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-trifluoromethylphenyl-acetylene-cas-704-41-6-industry-6qysf/" target="_blank">2'-trifluoromethylphenyl Acetylene Cas 704-41-6 Industry 4.0 Adoption Outlook</a></p>

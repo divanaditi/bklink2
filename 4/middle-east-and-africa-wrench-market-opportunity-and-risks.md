@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wrench-market-opportunity-risks-lnrzf/" target="_blank">Middle East and Africa Wrench Market Opportunity and Risks</a></p>

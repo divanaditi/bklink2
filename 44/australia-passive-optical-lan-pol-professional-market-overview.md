@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-passive-optical-lan-pol-professional-market-sy69f/" target="_blank">Australia Passive Optical Lan (pol) Professional Market Overview</a></p>

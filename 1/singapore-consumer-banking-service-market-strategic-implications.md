@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-consumer-banking-service-market-kfhrf/" target="_blank">Singapore Consumer Banking Service Market Strategic Implications</a></p>

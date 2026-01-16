@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-surface-treatment2fheat-treatment-7cj7f/" target="_blank">Automotive Surface Treatment%2fheat Treatment Industry 4.0 Adoption Snapshot</a></p>

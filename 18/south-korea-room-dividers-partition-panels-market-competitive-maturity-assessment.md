@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-room-dividers-partition-panels-market-s5xhf/" target="_blank">South Korea Room Dividers & Partition Panels Market Competitive Maturity Assessment</a></p>

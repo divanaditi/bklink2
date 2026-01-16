@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-file-data-management-market-climate-transition-9itte/" target="_blank">Germany File Data Management Market Climate Transition Analysis</a></p>

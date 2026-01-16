@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-methylolchloroacetamide-cas-2832-19-1-industry-40-adoption-aub4f/" target="_blank">N-methylolchloroacetamide Cas 2832-19-1 Industry 4.0 Adoption Status</a></p>

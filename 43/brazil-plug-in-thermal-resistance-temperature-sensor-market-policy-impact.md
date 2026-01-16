@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-plug-in-thermal-resistance-temperature-sensor-qj4zf/" target="_blank">Brazil Plug-in Thermal Resistance Temperature Sensor Market Policy Impact</a></p>

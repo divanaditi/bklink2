@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fecal-immunochemical-diagnostic-tests-industry-40-adoption-nhytf/" target="_blank">Fecal Immunochemical Diagnostic Tests Industry 4.0 Adoption Trends</a></p>

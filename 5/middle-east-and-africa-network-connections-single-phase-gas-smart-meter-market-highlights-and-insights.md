@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-network-connections-single-kmvof/" target="_blank">Middle East and Africa Network Connections Single Phase Gas Smart Meter Market Highlights and Insights</a></p>

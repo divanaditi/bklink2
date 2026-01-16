@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inida-nylon-resins-industry-40-adoption-benchmark-oq1cf/" target="_blank">Inida Nylon Resins Industry 4.0 Adoption Benchmark</a></p>

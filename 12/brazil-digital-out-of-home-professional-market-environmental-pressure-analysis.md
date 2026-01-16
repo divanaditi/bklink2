@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-out-home-professional-market-environmental-twxuf/" target="_blank">Brazil Digital Out Of Home Professional Market Environmental Pressure Analysis</a></p>

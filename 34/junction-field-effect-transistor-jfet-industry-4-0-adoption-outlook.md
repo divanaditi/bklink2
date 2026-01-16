@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/junction-field-effect-transistor-jfet-industry-40-ilpae/" target="_blank">Junction Field-effect Transistor (jfet) Industry 4.0 Adoption Outlook</a></p>

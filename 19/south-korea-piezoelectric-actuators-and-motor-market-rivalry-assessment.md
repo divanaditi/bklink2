@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-piezoelectric-actuators-motor-market-wpqcf/" target="_blank">South Korea Piezoelectric Actuators and Motor Market Rivalry Assessment</a></p>

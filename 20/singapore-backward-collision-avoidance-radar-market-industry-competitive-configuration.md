@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-backward-collision-avoidance-radar-pdlof/" target="_blank">Singapore Backward Collision Avoidance Radar Market Industry Competitive Configuration</a></p>

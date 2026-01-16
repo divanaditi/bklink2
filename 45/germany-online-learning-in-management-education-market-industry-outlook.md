@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-online-learning-management-education-market-3wanf/" target="_blank">Germany Online Learning In Management Education Market Industry Outlook</a></p>

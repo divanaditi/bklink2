@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-vacuum-coating-machine-professional-market-vvdhf/" target="_blank">Packaging Vacuum Coating Machine Professional Market Innovation Forces</a></p>

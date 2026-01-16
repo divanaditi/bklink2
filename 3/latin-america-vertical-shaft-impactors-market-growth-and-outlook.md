@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vertical-shaft-impactors-market-7d2vf/" target="_blank">Latin America Vertical Shaft Impactors Market Growth and Outlook</a></p>

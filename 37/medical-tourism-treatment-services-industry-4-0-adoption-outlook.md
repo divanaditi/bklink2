@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-tourism-treatment-services-industry-40-adoption-qjbhc/" target="_blank">Medical Tourism Treatment Services Industry 4.0 Adoption Outlook</a></p>

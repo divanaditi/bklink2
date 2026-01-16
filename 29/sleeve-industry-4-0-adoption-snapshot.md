@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleeve-industry-40-adoption-snapshot-novarise-innovations-insights-qqgaf/" target="_blank">Sleeve Industry 4.0 Adoption Snapshot</a></p>

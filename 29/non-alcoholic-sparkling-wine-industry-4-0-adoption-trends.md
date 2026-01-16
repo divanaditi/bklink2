@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-alcoholic-sparkling-wine-industry-40-adoption-trends-jxcuf/" target="_blank">Non Alcoholic Sparkling Wine Industry 4.0 Adoption Trends</a></p>

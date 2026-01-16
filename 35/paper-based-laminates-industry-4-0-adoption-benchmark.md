@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-based-laminates-industry-40-adoption-8s80e/" target="_blank">Paper Based Laminates Industry 4.0 Adoption Benchmark</a></p>

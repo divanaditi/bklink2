@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-environmental-product-declaration-epd-wxw2f/" target="_blank">United States Environmental Product Declaration (epd) Services Market Green Value Chain Trends</a></p>

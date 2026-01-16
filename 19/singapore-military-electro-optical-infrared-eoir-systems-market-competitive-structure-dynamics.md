@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-military-electro-optical-infrared-eoir-jipwf/" target="_blank">Singapore Military Electro Optical Infrared (EOIR) Systems Market Competitive Structure Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-metamaterials-technologies-market-revenue-brands-dluye/" target="_blank">Europe Metamaterials Technologies Market Market Revenue, Brands & CAGR 2026-2033</a></p>

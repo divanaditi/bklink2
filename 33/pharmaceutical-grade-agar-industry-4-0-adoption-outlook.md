@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-grade-agar-industry-40-adoption-outlook-uktef/" target="_blank">Pharmaceutical Grade Agar Industry 4.0 Adoption Outlook</a></p>

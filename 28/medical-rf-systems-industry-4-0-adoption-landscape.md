@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-rf-systems-industry-40-adoption-landscape-nxkif/" target="_blank">Medical Rf Systems Industry 4.0 Adoption Landscape</a></p>

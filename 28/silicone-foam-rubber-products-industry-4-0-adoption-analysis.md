@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-foam-rubber-products-industry-40-adoption-ddxwf/" target="_blank">Silicone Foam Rubber Products Industry 4.0 Adoption Analysis</a></p>

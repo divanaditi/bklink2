@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-geomembrane-market-climate-risk-landscape-qq2lf/" target="_blank">Asia Pacific Geomembrane Market Climate Risk Landscape</a></p>

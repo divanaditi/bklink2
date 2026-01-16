@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gi-videoscope-market-innovation-conditions-nexaresearch-market-riymf/" target="_blank">Gi Videoscope Market Innovation Conditions</a></p>

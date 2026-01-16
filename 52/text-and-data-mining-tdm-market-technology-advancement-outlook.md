@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/text-data-mining-tdm-market-technology-tfy3e/" target="_blank">Text And Data Mining (tdm) Market Technology Advancement Outlook</a></p>

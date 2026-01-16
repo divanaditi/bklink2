@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-cloud-platform-market-strategic-1n5vf/" target="_blank">Brazil Industrial Cloud Platform Market Strategic Market Summary</a></p>

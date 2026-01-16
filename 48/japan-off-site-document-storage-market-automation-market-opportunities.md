@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-off-site-document-storage-market-automation-opportunities-sqd1e/" target="_blank">Japan Off site Document Storage Market Automation Market Opportunities</a></p>

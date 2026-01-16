@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/swimming-caps-industry-40-adoption-status-dfqve/" target="_blank">Swimming Caps Industry 4.0 Adoption Status</a></p>

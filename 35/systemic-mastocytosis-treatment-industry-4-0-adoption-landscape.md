@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/systemic-mastocytosis-treatment-industry-40-adoption-9e16f/" target="_blank">Systemic Mastocytosis Treatment Industry 4.0 Adoption Landscape</a></p>

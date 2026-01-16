@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ipl-hair-removal-device-machines-industry-40-adoption-ngioe/" target="_blank">Ipl Hair Removal Device And Machines Industry 4.0 Adoption</a></p>

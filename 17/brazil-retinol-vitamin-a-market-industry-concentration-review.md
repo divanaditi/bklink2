@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-retinol-vitamin-market-industry-concentration-ex79e/" target="_blank">Brazil Retinol (Vitamin A) Market Industry Concentration Review</a></p>

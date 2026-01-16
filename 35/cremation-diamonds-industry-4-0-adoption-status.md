@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cremation-diamonds-industry-40-adoption-status-digitals-dynamos-cc81e/" target="_blank">Cremation Diamonds Industry 4.0 Adoption Status</a></p>

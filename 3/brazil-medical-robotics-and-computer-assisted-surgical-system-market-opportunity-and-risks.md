@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-robotics-computer-assisted-surgical-system-lb7yf/" target="_blank">Brazil Medical Robotics And Computer-Assisted Surgical System Market Opportunity and Risks</a></p>

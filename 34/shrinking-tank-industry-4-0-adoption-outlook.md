@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shrinking-tank-industry-40-adoption-outlook-emerging-markets-lab-ju4sc/" target="_blank">Shrinking Tank Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-lidocaine-industry-40-adoption-status-gridwise-research-samce/" target="_blank">High Purity Lidocaine Industry 4.0 Adoption Status</a></p>

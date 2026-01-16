@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-expanded-thermoplastic-polyurethane-etpu-he7of/" target="_blank">Europe Expanded Thermoplastic Polyurethane (ETPU) Market Market Segments, Demand & CAGR 2026-2033</a></p>

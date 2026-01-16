@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/35-ditrifluoromethylbenzamide-cas-22227-26-5-industry-77ukf/" target="_blank">3,5-di(trifluoromethyl)benzamide Cas 22227-26-5 Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coffee-capsule-perforator-industry-40-adoption-landscape-6edke/" target="_blank">Coffee Capsule Perforator Industry 4.0 Adoption Landscape</a></p>

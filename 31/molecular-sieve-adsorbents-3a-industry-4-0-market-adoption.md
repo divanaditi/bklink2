@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecular-sieve-adsorbents-3a-industry-40-market-adoption-gphme/" target="_blank">Molecular Sieve Adsorbents 3a Industry 4.0 Market Adoption</a></p>

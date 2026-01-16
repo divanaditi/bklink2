@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-modular-chip-mounter-machine-market-zxj2e/" target="_blank">United Kingdom Modular Chip Mounter Machine Market Environmental Resource Intensity</a></p>

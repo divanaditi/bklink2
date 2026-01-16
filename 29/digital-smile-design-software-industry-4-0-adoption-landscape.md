@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-smile-design-software-industry-40-adoption-ido6f/" target="_blank">Digital Smile Design Software Industry 4.0 Adoption Landscape</a></p>

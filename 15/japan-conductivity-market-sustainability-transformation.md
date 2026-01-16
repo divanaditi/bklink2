@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-conductivity-market-sustainability-transformation-pj3lf/" target="_blank">Japan Conductivity Market Sustainability Transformation</a></p>

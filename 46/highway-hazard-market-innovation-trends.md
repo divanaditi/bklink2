@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/highway-hazard-market-innovation-trends-quantynz-network-f7mtf/" target="_blank">Highway Hazard Market Innovation Trends</a></p>

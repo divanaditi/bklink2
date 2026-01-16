@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-gps-audio-tours-market-environmental-adaptation-x3hwf/" target="_blank">Canada Gps Audio Tours Market Environmental Adaptation Strategies</a></p>

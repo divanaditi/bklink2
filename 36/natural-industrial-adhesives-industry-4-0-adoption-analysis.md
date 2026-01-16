@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-industrial-adhesives-industry-40-adoption-jpiof/" target="_blank">Natural Industrial Adhesives Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-germanium-compound-market-performance-lexerw-partners-cvzoe/" target="_blank">Asia Pacific Germanium Compound Market Performance</a></p>

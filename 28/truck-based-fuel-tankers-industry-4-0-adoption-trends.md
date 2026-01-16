@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-based-fuel-tankers-industry-40-adoption-trends-gosef/" target="_blank">Truck-based Fuel Tankers Industry 4.0 Adoption Trends</a></p>

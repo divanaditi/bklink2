@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/structural-bearings-industry-40-adoption-trends-pulselogic-research-iugke/" target="_blank">Structural Bearings Industry 4.0 Adoption Trends</a></p>

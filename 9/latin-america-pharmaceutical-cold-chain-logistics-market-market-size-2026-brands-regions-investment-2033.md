@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-cold-chain-logistics-market-aq5ae/" target="_blank">Latin America Pharmaceutical Cold Chain Logistics Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

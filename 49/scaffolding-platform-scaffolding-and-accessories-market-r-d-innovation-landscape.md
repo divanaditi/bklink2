@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scaffolding-platform-accessories-market-rd-qtbmf/" target="_blank">Scaffolding Platform (scaffolding And Accessories) Market R&D Innovation Landscape</a></p>

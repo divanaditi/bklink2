@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telephony-voip-software-market-innovation-deployment-hwfqf/" target="_blank">Telephony/ Voip Software Market Innovation Deployment Trends</a></p>

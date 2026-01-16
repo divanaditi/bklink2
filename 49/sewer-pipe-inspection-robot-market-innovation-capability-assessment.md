@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sewer-pipe-inspection-robot-market-innovation-wdw0f/" target="_blank">Sewer Pipe Inspection Robot Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butyl-24-dichlorophenoxyacetate-cas-94-80-4-industry-cyrtf/" target="_blank">Butyl 2,4-dichlorophenoxyacetate Cas 94-80-4 Industry 4.0 Adoption Snapshot</a></p>

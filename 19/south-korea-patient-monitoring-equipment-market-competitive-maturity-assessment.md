@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-patient-monitoring-equipment-market-competitive-3c7if/" target="_blank">South Korea Patient Monitoring Equipment Market Competitive Maturity Assessment</a></p>

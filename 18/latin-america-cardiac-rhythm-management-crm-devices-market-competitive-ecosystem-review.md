@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cardiac-rhythm-management-tfv6e/" target="_blank">Latin America Cardiac Rhythm Management (CRM) Devices Market Competitive Ecosystem Review</a></p>

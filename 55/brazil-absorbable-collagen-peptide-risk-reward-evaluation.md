@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-absorbable-collagen-peptide-riskreward-evaluation-stratalens-gtozf/" target="_blank">Brazil Absorbable Collagen Peptide Risk–Reward Evaluation</a></p>

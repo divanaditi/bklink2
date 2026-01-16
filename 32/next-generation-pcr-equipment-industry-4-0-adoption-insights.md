@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-generation-pcr-equipment-industry-40-adoption-insights-zjhgf/" target="_blank">Next Generation Pcr Equipment Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-walkie-talkie-market-industry-competition-0aayf/" target="_blank">Brazil Walkie Talkie Market Industry Competition Mapping</a></p>

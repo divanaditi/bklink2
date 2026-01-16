@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-flexible-flat-panel-detector-market-saturation-2xopf/" target="_blank">Latin America Flexible Flat Panel Detector Market Saturation Risks</a></p>

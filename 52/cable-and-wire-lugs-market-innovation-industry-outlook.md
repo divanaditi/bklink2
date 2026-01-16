@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cable-wire-lugs-market-innovation-industry-tadve/" target="_blank">Cable And Wire Lugs Market Innovation Industry Outlook</a></p>

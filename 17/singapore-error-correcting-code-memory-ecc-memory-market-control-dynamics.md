@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-error-correcting-code-memory-ecc-market-vvi8f/" target="_blank">Singapore Error-correcting code memory (ECC memory) Market Control Dynamics</a></p>

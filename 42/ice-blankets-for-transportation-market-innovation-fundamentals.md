@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ice-blankets-transportation-market-innovation-fundamentals-jdlnf/" target="_blank">Ice Blankets For Transportation Market Innovation Fundamentals</a></p>

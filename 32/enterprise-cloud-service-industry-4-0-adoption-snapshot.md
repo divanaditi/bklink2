@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-cloud-service-industry-40-adoption-snapshot-uszcf/" target="_blank">Enterprise Cloud Service Industry 4.0 Adoption Snapshot</a></p>

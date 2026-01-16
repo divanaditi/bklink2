@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/octadecyl-acrylate-industry-40-adoption-outlook-researchpivot-a9hsf/" target="_blank">Octadecyl Acrylate Industry 4.0 Adoption Outlook</a></p>

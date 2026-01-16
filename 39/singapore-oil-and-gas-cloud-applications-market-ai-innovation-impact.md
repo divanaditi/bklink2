@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-oil-gas-cloud-applications-market-ai-innovation-uujpe/" target="_blank">Singapore Oil and Gas Cloud Applications Market AI Innovation Impact</a></p>

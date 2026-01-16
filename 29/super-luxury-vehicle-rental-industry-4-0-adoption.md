@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-luxury-vehicle-rental-industry-40-adoption-p6xxf/" target="_blank">Super Luxury Vehicle Rental Industry 4.0 Adoption</a></p>

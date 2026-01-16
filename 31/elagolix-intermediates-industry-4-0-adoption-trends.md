@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/elagolix-intermediates-industry-40-adoption-trends-0fvne/" target="_blank">Elagolix Intermediates Industry 4.0 Adoption Trends</a></p>

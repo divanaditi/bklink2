@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flavored-syrups-industry-40-adoption-outlook-market-research-right-4lx1f/" target="_blank">Flavored Syrups Industry 4.0 Adoption Outlook</a></p>

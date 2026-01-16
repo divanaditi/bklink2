@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-cabin-smart-ambient-lighting-market-rd-innovation-5zsxf/" target="_blank">In-cabin Smart Ambient Lighting Market R&D Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beer-vinegar-industry-40-adoption-landscape-nexalt-solutions-bw0pf/" target="_blank">Beer Vinegar Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-submersible-pumps-industry-40-adoption-outlook-eowie/" target="_blank">Semi-submersible Pumps Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-social-networking-market-ai-long-term-eh87e/" target="_blank">South Korea Mobile Social Networking Market AI Long-Term Outlook</a></p>

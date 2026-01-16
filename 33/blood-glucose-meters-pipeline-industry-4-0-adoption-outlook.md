@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-glucose-meters-pipeline-industry-40-adoption-spnjc/" target="_blank">Blood Glucose Meters - Pipeline Industry 4.0 Adoption Outlook</a></p>

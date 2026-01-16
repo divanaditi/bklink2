@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-5g-ntn-market-revenue-brands-cagr-2026-2033-9bvlf/" target="_blank">Europe 5G NTN Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-unsupported-single-coated-tfxwf/" target="_blank">Latin America Unsupported Single Coated Tapes Market Industry Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/porcelain-dielectric-capacitor-industry-40-market-adoption-1jwce/" target="_blank">Porcelain Dielectric Capacitor Industry 4.0 Market Adoption</a></p>

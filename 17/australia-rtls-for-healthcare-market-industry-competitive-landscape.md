@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-rtls-healthcare-market-industry-competitive-landscape-auz1f/" target="_blank">Australia RTLS for Healthcare Market Industry Competitive Landscape</a></p>

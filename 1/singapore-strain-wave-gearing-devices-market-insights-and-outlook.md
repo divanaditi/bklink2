@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-strain-wave-gearing-devices-market-insights-cgfef/" target="_blank">Singapore Strain Wave Gearing Devices Market Insights and Outlook</a></p>

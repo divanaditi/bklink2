@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/backfill-tamper-industry-40-adoption-benchmark-khsaf/" target="_blank">Backfill Tamper Industry 4.0 Adoption Benchmark</a></p>

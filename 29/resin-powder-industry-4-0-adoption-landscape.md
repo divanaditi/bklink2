@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-powder-industry-40-adoption-landscape-ppc-powerhouse-spark-wgf6f/" target="_blank">Resin Powder Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-caprylic-acid-methyl-ester-7sd2f/" target="_blank">Latin America Caprylic Acid Methyl Ester Cas 111-11-5 Market Climate Transition Analysis</a></p>

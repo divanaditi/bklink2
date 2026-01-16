@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-man-portable-military-electronics-xsygf/" target="_blank">Latin America Man-Portable Military Electronics Market Executive Market Brief</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isbn-printers-market-innovation-readiness-jub1f/" target="_blank">Isbn Printers Market Innovation Readiness</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/standard-luxury-motor-yacht-market-innovation-strategy-fwqpf/" target="_blank">Standard Luxury Motor-yacht Market Innovation Strategy Outlook</a></p>

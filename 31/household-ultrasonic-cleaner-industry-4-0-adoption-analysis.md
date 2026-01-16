@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-ultrasonic-cleaner-industry-40-adoption-xakke/" target="_blank">Household Ultrasonic Cleaner Industry 4.0 Adoption Analysis</a></p>

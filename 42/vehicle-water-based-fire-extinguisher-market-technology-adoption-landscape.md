@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-water-based-fire-extinguisher-market-technology-dfqqf/" target="_blank">Vehicle Water Based Fire Extinguisher Market Technology Adoption Landscape</a></p>

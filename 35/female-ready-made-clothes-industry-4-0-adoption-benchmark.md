@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/female-ready-made-clothes-industry-40-adoption-benchmark-7iswf/" target="_blank">Female Ready Made Clothes Industry 4.0 Adoption Benchmark</a></p>

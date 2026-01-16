@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-synthetic-bio-polyurethane-pu-market-strategic-8piff/" target="_blank">South Korea Synthetic and Bio Polyurethane (PU) Market Strategic Market Rivalry</a></p>

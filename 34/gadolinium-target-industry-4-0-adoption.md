@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gadolinium-target-industry-40-adoption-marketscope360-n35xe/" target="_blank">Gadolinium Target Industry 4.0 Adoption</a></p>

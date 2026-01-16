@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-fire-extinguishers-industry-40-adoption-outlook-lr7rf/" target="_blank">Aircraft Fire Extinguishers Industry 4.0 Adoption Outlook</a></p>

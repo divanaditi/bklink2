@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gallium-antimonide-gasb-market-industry-executive-2ipwf/" target="_blank">Latin America Gallium Antimonide (GASB) Market Industry Executive Summary</a></p>

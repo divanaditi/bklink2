@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-hyperbaric-oxygen-chamber-market-evolution-aynwf/" target="_blank">Brazil Medical Hyperbaric Oxygen Chamber Market Evolution Summary</a></p>

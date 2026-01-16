@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-motor-rotor-test-system-market-ncpie/" target="_blank">United Kingdom Motor Rotor Test System Market Green Compliance Dynamics</a></p>

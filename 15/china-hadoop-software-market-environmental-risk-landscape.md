@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-hadoop-software-market-environmental-risk-brtcf/" target="_blank">China Hadoop Software Market Environmental Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-smart-city-platforms-market-7kqle/" target="_blank">Europe Smart City Platforms Market Market Revenue, Brands & CAGR 2026-2033</a></p>

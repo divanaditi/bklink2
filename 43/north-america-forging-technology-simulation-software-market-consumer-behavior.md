@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-forging-technology-simulation-pei4f/" target="_blank">North America Forging Technology Simulation Software Market Consumer Behavior</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shockwave-therapy-apparatus-market-innovation-wijne/" target="_blank">Shockwave Therapy Apparatus Market Innovation Trends Analysis</a></p>

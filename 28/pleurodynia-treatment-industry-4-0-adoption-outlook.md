@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pleurodynia-treatment-industry-40-adoption-outlook-marketiqminds-bodnf/" target="_blank">Pleurodynia Treatment Industry 4.0 Adoption Outlook</a></p>

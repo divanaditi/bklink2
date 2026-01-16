@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-labelling-services-industry-40-adoption-outlook-jxiwf/" target="_blank">Packaging And Labelling Services Industry 4.0 Adoption Outlook</a></p>

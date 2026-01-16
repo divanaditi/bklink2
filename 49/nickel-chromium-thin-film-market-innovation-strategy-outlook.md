@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-chromium-thin-film-market-innovation-strategy-jl8ef/" target="_blank">Nickel Chromium Thin Film Market Innovation Strategy Outlook</a></p>

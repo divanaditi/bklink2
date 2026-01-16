@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-disposable-body-temperature-sensor-patch-0gjcc/" target="_blank">Malaysia Disposable Body Temperature Sensor Patch Client Expectations Shift</a></p>

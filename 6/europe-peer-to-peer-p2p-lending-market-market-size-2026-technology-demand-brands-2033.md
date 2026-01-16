@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-peer-p2p-lending-market-size-2026-technology-uhuof/" target="_blank">Europe Peer to Peer (P2P) Lending Market Market Size 2026 | Technology, Demand & Brands 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orchestral-instruments-industry-40-adoption-snapshot-gjhhc/" target="_blank">Orchestral Instruments Industry 4.0 Adoption Snapshot</a></p>

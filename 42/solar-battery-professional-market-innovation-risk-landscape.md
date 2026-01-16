@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-battery-professional-market-innovation-risk-landscape-gworf/" target="_blank">Solar Battery Professional Market Innovation Risk Landscape</a></p>

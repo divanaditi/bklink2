@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tmcp-ship-plate-market-vision-ku31f/" target="_blank">Middle East and Africa TMCP Ship Plate Market Vision and Outlook</a></p>

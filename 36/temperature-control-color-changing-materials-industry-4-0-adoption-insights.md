@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temperature-control-color-changing-materials-6jvsf/" target="_blank">Temperature Control Color Changing Materials Industry 4.0 Adoption Insights</a></p>

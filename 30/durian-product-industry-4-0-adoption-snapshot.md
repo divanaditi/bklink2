@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/durian-product-industry-40-adoption-snapshot-quantiqt-dynamics-adzvf/" target="_blank">Durian Product Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sterile-centrifugal-pumps-industry-40-adoption-insights-mu4kf/" target="_blank">Sterile Centrifugal Pumps Industry 4.0 Adoption Insights</a></p>

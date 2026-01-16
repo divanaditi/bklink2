@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-reporting-software-market-competitive-fb7ge/" target="_blank">Latin America Reporting Software Market Competitive Landscape Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/body-repair-cream-products-industry-40-adoption-novaviewpulsehub-ljykf/" target="_blank">Body Repair Cream Products Industry 4.0 Adoption</a></p>

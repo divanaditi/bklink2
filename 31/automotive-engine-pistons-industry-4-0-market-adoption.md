@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-engine-pistons-industry-40-market-adoption-lteaf/" target="_blank">Automotive Engine Pistons Industry 4.0 Market Adoption</a></p>

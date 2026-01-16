@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conveyor-alignment-switches-industry-40-adoption-insights-islxe/" target="_blank">Conveyor Alignment Switches Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-construction-equipment-monitoring-system-xcmqf/" target="_blank">Singapore Construction Equipment Monitoring System Market Strategic Market Takeaways</a></p>

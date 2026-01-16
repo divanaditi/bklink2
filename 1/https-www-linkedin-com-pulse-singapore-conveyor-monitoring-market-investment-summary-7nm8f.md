@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-conveyor-monitoring-market-investment-summary-7nm8f/" target="_blank">https://www.linkedin.com/pulse/singapore-conveyor-monitoring-market-investment-summary-7nm8f/</a></p>

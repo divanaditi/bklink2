@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-adhesives-industry-40-adoption-market-trends-analysis-hub-p8iue/" target="_blank">Spray Adhesives Industry 4.0 Adoption</a></p>

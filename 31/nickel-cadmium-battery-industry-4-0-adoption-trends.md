@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-cadmium-battery-industry-40-adoption-l5ewf/" target="_blank">Nickel Cadmium Battery Industry 4.0 Adoption Trends</a></p>

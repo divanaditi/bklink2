@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-self-propelled-boom-lifts-market-ai-adoption-sdz7f/" target="_blank">Australia Self Propelled Boom Lifts Market AI Adoption Outlook</a></p>

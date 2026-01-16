@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulating-glass-production-line-industry-40-adoption-vaslf/" target="_blank">Insulating Glass Production Line Industry 4.0 Adoption Status</a></p>

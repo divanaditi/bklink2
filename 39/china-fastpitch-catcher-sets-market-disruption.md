@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-fastpitch-catcher-sets-market-disruption-audience-compass-wqxre/" target="_blank">China Fastpitch Catcher Sets Market Disruption</a></p>

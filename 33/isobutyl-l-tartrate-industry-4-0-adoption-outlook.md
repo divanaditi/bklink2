@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isobutyl-l-tartrate-industry-40-adoption-outlook-kfbhf/" target="_blank">Isobutyl L-tartrate Industry 4.0 Adoption Outlook</a></p>

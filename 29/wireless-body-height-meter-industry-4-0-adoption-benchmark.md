@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-body-height-meter-industry-40-adoption-benchmark-itgsf/" target="_blank">Wireless Body Height Meter Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-pyrometer-industry-40-adoption-quantalo-axex-global-ixmdc/" target="_blank">Handheld Pyrometer Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-thermal-transfer-films-market-strategic-h3eyf/" target="_blank">South Korea Thermal Transfer Films Market Strategic Market Competition</a></p>

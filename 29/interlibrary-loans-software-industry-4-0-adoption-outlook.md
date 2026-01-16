@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/interlibrary-loans-software-industry-40-adoption-3xuif/" target="_blank">Interlibrary Loans Software Industry 4.0 Adoption Outlook</a></p>

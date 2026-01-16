@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photodiode-position-sensor-industry-40-adoption-trends-whmzf/" target="_blank">Photodiode Position Sensor Industry 4.0 Adoption Trends</a></p>

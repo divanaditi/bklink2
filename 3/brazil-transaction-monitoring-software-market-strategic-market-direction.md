@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-transaction-monitoring-software-market-yzgbf/" target="_blank">Brazil Transaction Monitoring Software Market Strategic Market Direction</a></p>

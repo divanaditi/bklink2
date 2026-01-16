@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-textile-sizing-chemicals-market-risk-pnh7f/" target="_blank">Middle East and Africa Textile Sizing Chemicals Market Risk and Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-recreation-management-market-competitive-0o1pe/" target="_blank">Latin America Recreation Management Market Competitive Structure Outlook</a></p>

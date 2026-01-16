@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/location-based-advertising-industry-40-adoption-landscape-hivtf/" target="_blank">Location Based Advertising Industry 4.0 Adoption Landscape</a></p>

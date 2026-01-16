@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adaptive-optics-wavefront-sensors-modulator-control-6dmaf/" target="_blank">Adaptive Optics (wavefront Sensors, Wavefront Modulator, Control System) Industry 4.0 Adoption Snapshot</a></p>

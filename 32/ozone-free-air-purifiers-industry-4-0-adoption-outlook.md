@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ozone-free-air-purifiers-industry-40-adoption-ze7nf/" target="_blank">Ozone-free Air Purifiers Industry 4.0 Adoption Outlook</a></p>

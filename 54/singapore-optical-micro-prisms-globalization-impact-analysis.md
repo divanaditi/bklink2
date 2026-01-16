@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-optical-micro-prisms-globalization-iaxxc/" target="_blank">Singapore Optical Micro Prisms Globalization Impact Analysis</a></p>

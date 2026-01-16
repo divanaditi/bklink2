@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-l-isoleucine-market-structure-wng4f/" target="_blank">Brazil L-Isoleucine Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-world-intelligence-toy-platform-innovation-katkc/" target="_blank">Singapore World Intelligence Toy Platform Innovation Trends</a></p>

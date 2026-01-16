@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-1-iodo-3-nitrobenzene-cas-645-00-1-validation-aa9zf/" target="_blank">Asia Pacific 1-iodo-3-nitrobenzene Cas 645-00-1 Validation and Accuracy Controls</a></p>

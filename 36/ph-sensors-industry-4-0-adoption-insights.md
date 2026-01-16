@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ph-sensors-industry-40-adoption-insights-insightiq-research-market-pejqf/" target="_blank">Ph Sensors Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-welding-wires-electrode-industry-40-adoption-sdiof/" target="_blank">Korea Welding Wires & Welding Electrode Industry 4.0 Adoption Insights</a></p>

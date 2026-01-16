@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-functional-sofa-industry-40-adoption-2nouf/" target="_blank">Electric Functional Sofa Industry 4.0 Adoption Trends</a></p>

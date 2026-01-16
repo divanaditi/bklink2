@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-coating-thickness-gauge-market-projections-xtdlc/" target="_blank">Singapore Coating Thickness Gauge Market Projections</a></p>

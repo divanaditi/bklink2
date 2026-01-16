@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/body-care-cosmetics-professional-industry-40-adoption-ldamf/" target="_blank">Body Care Cosmetics Professional Industry 4.0 Adoption Trends</a></p>

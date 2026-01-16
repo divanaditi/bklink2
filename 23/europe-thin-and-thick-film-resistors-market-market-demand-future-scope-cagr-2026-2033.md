@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-thin-thick-film-resistors-market-demand-qci1f/" target="_blank">Europe Thin and Thick Film Resistors Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromagnetic-valves-industry-40-adoption-2rtdf/" target="_blank">Electromagnetic Valves Industry 4.0 Adoption Analysis</a></p>

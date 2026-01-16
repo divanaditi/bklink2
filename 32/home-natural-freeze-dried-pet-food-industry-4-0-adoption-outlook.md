@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-natural-freeze-dried-pet-food-industry-40-adoption-jgyhf/" target="_blank">Home Natural Freeze-dried Pet Food Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-state-power-amplifiers-sspa-market-size-yhlof/" target="_blank">Solid State Power Amplifiers (SSPA) Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

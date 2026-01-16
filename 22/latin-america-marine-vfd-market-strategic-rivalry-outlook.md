@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-marine-vfd-market-strategic-rivalry-outlook-8oqjf/" target="_blank">Latin America Marine VFD Market Strategic Rivalry Outlook</a></p>

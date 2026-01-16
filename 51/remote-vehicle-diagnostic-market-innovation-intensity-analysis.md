@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-vehicle-diagnostic-market-innovation-intensity-rhyif/" target="_blank">Remote Vehicle Diagnostic Market Innovation Intensity Analysis</a></p>

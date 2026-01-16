@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-underwater-transmitter-market-environmental-1zhdf/" target="_blank">Singapore Underwater Transmitter Market Environmental Compliance Landscape</a></p>

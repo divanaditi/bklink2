@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-resolution-anoscopy-industry-40-market-adoption-nx8jf/" target="_blank">High-resolution Anoscopy Industry 4.0 Market Adoption</a></p>

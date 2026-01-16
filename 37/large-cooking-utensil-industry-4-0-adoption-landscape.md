@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-cooking-utensil-industry-40-adoption-landscape-yoglf/" target="_blank">Large Cooking Utensil Industry 4.0 Adoption Landscape</a></p>

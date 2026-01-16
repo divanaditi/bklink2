@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-vinyl-chloride-monomer-vcm-market-structure-evolution-7ytlf/" target="_blank">Malaysia Vinyl Chloride Monomer (VCM) Market Structure Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/identity-security-solutions-industry-40-adoption-snapshot-xnrhe/" target="_blank">Identity Security Solutions Industry 4.0 Adoption Snapshot</a></p>

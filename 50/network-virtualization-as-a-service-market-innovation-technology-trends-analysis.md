@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-virtualization-service-market-innovation-technology-9drwe/" target="_blank">Network Virtualization As A Service Market Innovation Technology Trends Analysis</a></p>

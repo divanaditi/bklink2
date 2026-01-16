@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/centrifugal-smoke-exhaust-fan-industry-40-adoption-gg5lf/" target="_blank">Centrifugal Smoke Exhaust Fan Industry 4.0 Adoption Trends</a></p>

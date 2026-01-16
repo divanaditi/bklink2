@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-big-data-analytics-tools-market-industry-6wq4e/" target="_blank">Latin America Big Data Analytics Tools Market Industry Structure Outlook</a></p>

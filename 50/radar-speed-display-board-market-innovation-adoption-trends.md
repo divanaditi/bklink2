@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radar-speed-display-board-market-innovation-m3ahe/" target="_blank">Radar Speed Display Board Market Innovation Adoption Trends</a></p>

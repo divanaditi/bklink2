@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-condenser-market-growth-implications-odeaf/" target="_blank">Singapore Automotive Condenser Market Growth and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-payment-industry-40-adoption-landscape-quantynr-synon-group-qqwif/" target="_blank">Online Payment Industry 4.0 Adoption Landscape</a></p>

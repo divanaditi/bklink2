@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-sheaves-pulleys-industry-40-adoption-benchmark-tsxxe/" target="_blank">Industrial Sheaves And Pulleys Industry 4.0 Adoption Benchmark</a></p>

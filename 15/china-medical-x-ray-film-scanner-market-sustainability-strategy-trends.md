@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-medical-x-ray-film-scanner-market-sustainability-ajief/" target="_blank">China Medical X-ray Film Scanner Market Sustainability Strategy Trends</a></p>

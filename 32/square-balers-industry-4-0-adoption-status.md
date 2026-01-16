@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/square-balers-industry-40-adoption-status-5hxzf/" target="_blank">Square Balers Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contemporary-tiles-industry-40-adoption-benchmark-zf9ve/" target="_blank">Contemporary Tiles Industry 4.0 Adoption Benchmark</a></p>

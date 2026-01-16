@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/abrasive-sponge-industry-40-adoption-status-dataverge-analytics-wmtrf/" target="_blank">Abrasive Sponge Industry 4.0 Adoption Status</a></p>

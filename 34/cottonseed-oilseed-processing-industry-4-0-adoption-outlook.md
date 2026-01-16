@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cottonseed-oilseed-processing-industry-40-adoption-r2sye/" target="_blank">Cottonseed Oilseed Processing Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbon-energy-management-software-ypcve/" target="_blank">Latin America Carbon and Energy Management Software Market Industry Rivalry Landscape</a></p>

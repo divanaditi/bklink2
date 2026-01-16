@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scrubbing-cream-industry-40-adoption-yjzfe/" target="_blank">Scrubbing Cream Industry 4.0 Adoption Trends</a></p>

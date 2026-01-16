@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-vinyl-propionate-decision-support-value-nexalt-solutions-79uof/" target="_blank">Spain Vinyl Propionate Decision Support Value</a></p>

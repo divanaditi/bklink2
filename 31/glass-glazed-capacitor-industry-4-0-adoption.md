@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-glazed-capacitor-industry-40-adoption-lexiqg-labs-wlmhe/" target="_blank">Glass Glazed Capacitor Industry 4.0 Adoption</a></p>

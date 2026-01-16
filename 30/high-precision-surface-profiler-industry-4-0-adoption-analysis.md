@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-precision-surface-profiler-industry-40-adoption-analysis-kamte/" target="_blank">High-precision Surface Profiler Industry 4.0 Adoption Analysis</a></p>

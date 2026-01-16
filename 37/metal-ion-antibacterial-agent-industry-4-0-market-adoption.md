@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-ion-antibacterial-agent-industry-40-market-adoption-0loyc/" target="_blank">Metal Ion Antibacterial Agent Industry 4.0 Market Adoption</a></p>

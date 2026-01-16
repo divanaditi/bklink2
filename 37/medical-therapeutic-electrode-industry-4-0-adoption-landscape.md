@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-therapeutic-electrode-industry-40-adoption-g24kc/" target="_blank">Medical Therapeutic Electrode Industry 4.0 Adoption Landscape</a></p>

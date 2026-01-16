@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermoplastic-polyurethanestpu-8bjlf/" target="_blank">Middle East and Africa Thermoplastic Polyurethanes(TPU) Market Opportunity Overview</a></p>

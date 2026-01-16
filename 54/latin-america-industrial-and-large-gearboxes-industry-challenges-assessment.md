@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-large-gearboxes-industry-challenges-ouguf/" target="_blank">Latin America Industrial And Large Gearboxes Industry Challenges Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-locomotives-industry-40-adoption-landscape-eyftf/" target="_blank">Electric Locomotives Industry 4.0 Adoption Landscape</a></p>

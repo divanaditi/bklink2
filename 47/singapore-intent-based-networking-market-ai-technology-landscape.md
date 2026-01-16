@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intent-based-networking-market-tvmse/" target="_blank">Singapore Intent Based Networking Market AI Technology Landscape</a></p>

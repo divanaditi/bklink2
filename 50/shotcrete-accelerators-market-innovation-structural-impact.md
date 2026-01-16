@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shotcrete-accelerators-market-innovation-gqqre/" target="_blank">Shotcrete Accelerators Market Innovation Structural Impact</a></p>

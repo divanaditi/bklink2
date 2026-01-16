@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agriculture-operations-industry-40-adoption-8cztf/" target="_blank">Agriculture Operations Industry 4.0 Adoption Analysis</a></p>

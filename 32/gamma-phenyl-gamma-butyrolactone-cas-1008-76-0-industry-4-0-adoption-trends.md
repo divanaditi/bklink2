@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gamma-phenyl-gamma-butyrolactone-cas-1008-76-0-uwanf/" target="_blank">Gamma-phenyl-gamma-butyrolactone Cas 1008-76-0 Industry 4.0 Adoption Trends</a></p>

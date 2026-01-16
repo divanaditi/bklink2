@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-acids-industry-40-adoption-status-jyoxf/" target="_blank">High Purity Acids Industry 4.0 Adoption Status</a></p>

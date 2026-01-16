@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epithelial-stem-cells-industry-40-adoption-insights-nyquf/" target="_blank">Epithelial Stem Cells Industry 4.0 Adoption Insights</a></p>

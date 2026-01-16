@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endodontic-spoon-industry-40-adoption-trends-imibf/" target="_blank">Endodontic Spoon Industry 4.0 Adoption Trends</a></p>

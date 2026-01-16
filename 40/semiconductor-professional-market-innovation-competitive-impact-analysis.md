@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-professional-market-innovation-competitive-zczme/" target="_blank">Semiconductor Professional Market Innovation Competitive Impact Analysis</a></p>

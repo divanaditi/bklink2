@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-loyalty-management-market-executive-summary-dal5f/" target="_blank">Brazil Loyalty Management Market Executive Summary and Key Takeaways</a></p>

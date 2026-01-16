@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cdna-library-industry-40-adoption-snapshot-k07ke/" target="_blank">Cdna Library Industry 4.0 Adoption Snapshot</a></p>

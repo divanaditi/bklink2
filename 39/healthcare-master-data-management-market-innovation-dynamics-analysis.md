@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-master-data-management-market-a5xzf/" target="_blank">Healthcare Master Data Management Market Innovation Dynamics Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-irrigation-supervisory-controller-st56f/" target="_blank">Australia Irrigation Supervisory Controller Market Rivalry Landscape</a></p>

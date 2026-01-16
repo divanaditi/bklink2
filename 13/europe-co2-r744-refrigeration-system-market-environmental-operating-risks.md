@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-co2-r744-refrigeration-system-market-environmental-5ge0e/" target="_blank">Europe Co2 (r744) Refrigeration System Market Environmental Operating Risks</a></p>

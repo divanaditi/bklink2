@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-restaurant-inventory-management-purchasing-lqgoe/" target="_blank">Singapore Restaurant Inventory Management & Purchasing Software Market AI Operational Impact</a></p>

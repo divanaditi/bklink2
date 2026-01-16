@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-3d-strain-measurement-system-construction-z29lf/" target="_blank">United States 3d Strain Measurement System For Construction Market Consumption</a></p>

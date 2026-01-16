@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-connected-worker-market-competitive-ecosystem-spmcf/" target="_blank">Malaysia Connected Worker Market Competitive Ecosystem Mapping</a></p>

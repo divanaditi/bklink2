@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-passive-safety-equipment-market-resource-urhbf/" target="_blank">Japan Automotive Passive Safety Equipment Market Resource Efficiency Trends</a></p>

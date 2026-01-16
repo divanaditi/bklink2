@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-packaging-paper-industry-40-adoption-status-fsiqc/" target="_blank">Medical Packaging Paper Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-cny-industry-40-adoption-benchmark-valuequest-insights-mvone/" target="_blank">E-cny Industry 4.0 Adoption Benchmark</a></p>

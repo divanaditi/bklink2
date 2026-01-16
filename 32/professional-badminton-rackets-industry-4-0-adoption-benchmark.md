@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/professional-badminton-rackets-industry-40-ejx7f/" target="_blank">Professional Badminton Rackets Industry 4.0 Adoption Benchmark</a></p>

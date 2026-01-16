@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cosmetic-pigments-market-segments-revenue-y74oe/" target="_blank">Europe Cosmetic Pigments Market Market Segments, Revenue & CAGR 2026-2033</a></p>

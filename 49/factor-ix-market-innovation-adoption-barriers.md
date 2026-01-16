@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/factor-ix-market-innovation-adoption-barriers-vw25f/" target="_blank">Factor Ix Market Innovation Adoption Barriers</a></p>

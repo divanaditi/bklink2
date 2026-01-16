@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paracetamol-export-industry-40-adoption-insights-synapse-metrics-a1qef/" target="_blank">Paracetamol Export Industry 4.0 Adoption Insights</a></p>

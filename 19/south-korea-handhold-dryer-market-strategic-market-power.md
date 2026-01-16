@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-handhold-dryer-market-strategic-power-lexynm-analytics-xs9vf/" target="_blank">South Korea Handhold Dryer Market Strategic Market Power</a></p>

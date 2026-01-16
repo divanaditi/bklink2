@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-electric-dump-trucks-market-c-suite-1bqpf/" target="_blank">Europe Industrial Electric Dump Trucks Market C-Suite Brief</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-automotive-exterior-materials-market-awrcf/" target="_blank">Covid-19 Automotive Exterior Materials Market Innovation Regulatory Impact</a></p>

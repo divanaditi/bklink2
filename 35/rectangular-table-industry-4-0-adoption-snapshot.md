@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rectangular-table-industry-40-adoption-rzqbe/" target="_blank">Rectangular Table Industry 4.0 Adoption Snapshot</a></p>

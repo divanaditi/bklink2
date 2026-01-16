@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/landscape-lamps-industry-40-adoption-outlook-consumer-trendline-pttne/" target="_blank">Landscape Lamps Industry 4.0 Adoption Outlook</a></p>

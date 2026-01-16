@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-palm-pulse-oximeter-market-environmental-eimif/" target="_blank">United States Palm Pulse Oximeter Market Environmental Impact Intelligence</a></p>

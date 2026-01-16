@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-corporate-workforce-development-training-market-forces-rrztf/" target="_blank">Brazil Corporate Workforce Development Training Market Forces Overview</a></p>

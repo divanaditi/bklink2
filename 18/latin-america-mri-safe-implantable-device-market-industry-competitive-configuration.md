@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mri-safe-implantable-device-market-industry-zix7e/" target="_blank">Latin America MRI Safe Implantable Device Market Industry Competitive Configuration</a></p>

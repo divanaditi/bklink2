@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-radiators-industry-40-adoption-ys6ke/" target="_blank">Automotive Radiators Industry 4.0 Adoption Trends</a></p>

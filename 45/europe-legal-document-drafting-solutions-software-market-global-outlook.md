@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-legal-document-drafting-solutions-software-s0off/" target="_blank">Europe Legal Document Drafting Solutions Software Market Global Outlook</a></p>

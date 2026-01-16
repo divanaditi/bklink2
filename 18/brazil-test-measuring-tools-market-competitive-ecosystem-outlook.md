@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-test-measuring-tools-market-competitive-tzkre/" target="_blank">Brazil Test & Measuring Tools Market Competitive Ecosystem Outlook</a></p>

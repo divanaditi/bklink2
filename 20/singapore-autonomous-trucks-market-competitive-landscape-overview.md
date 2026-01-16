@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-autonomous-trucks-market-competitive-landscape-overview-xjrnf/" target="_blank">Singapore Autonomous Trucks Market Competitive Landscape Overview</a></p>

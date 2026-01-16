@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reinforced-carbon-carbon-rcc-composite-materials-j1unf/" target="_blank">Reinforced Carbon-carbon (rcc) Composite Materials Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/used-clothes-market-innovation-structural-impact-masterybridge-6bdjf/" target="_blank">Used Clothes Market Innovation Structural Impact</a></p>

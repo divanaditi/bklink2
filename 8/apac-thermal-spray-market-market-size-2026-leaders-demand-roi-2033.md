@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apac-thermal-spray-market-size-2026-leaders-demand-1ic2f/" target="_blank">APAC Thermal Spray Market Market Size 2026 | Leaders, Demand & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-catalysts-industry-40-adoption-lexexa-solutions-clvde/" target="_blank">Environmental Catalysts Industry 4.0 Adoption</a></p>

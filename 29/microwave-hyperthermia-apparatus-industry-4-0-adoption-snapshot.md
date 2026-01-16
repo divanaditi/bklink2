@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-hyperthermia-apparatus-industry-ly8if/" target="_blank">Microwave Hyperthermia Apparatus Industry 4.0 Adoption Snapshot</a></p>

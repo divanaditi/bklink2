@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-colorectal-cancer-diagnostics-therapeutics-em1rf/" target="_blank">Japan Colorectal Cancer Diagnostics & Therapeutics Market Strategic Review</a></p>

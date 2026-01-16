@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-human-capital-management-hcm-qugbe/" target="_blank">Australia Human Capital Management (HCM) Suite Applications Market Competitive Landscape Overview</a></p>

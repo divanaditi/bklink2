@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shot-blasting-equipment-dtgif/" target="_blank">Latin America Shot Blasting Equipment Market Rivalry Landscape</a></p>

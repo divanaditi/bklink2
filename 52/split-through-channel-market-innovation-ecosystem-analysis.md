@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/split-through-channel-market-innovation-ecosystem-analysis-khrde/" target="_blank">Split Through Channel Market Innovation Ecosystem Analysis</a></p>

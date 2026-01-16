@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gmp-grade-plasmid-dna-market-innovation-technology-zrude/" target="_blank">Gmp Grade Plasmid Dna Market Innovation Technology Roadmap</a></p>

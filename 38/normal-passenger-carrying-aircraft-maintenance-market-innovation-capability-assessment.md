@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/normal-passenger-carrying-aircraft-maintenance-market-innovation-13ysf/" target="_blank">Normal (passenger Carrying) Aircraft Maintenance Market Innovation Capability Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-high-voltage-motors-market-lpmuf/" target="_blank">Latin America Industrial High Voltage Motors Market Industry Competition Snapshot</a></p>

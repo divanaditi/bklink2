@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermatology-otc-drug-industry-40-market-m2tie/" target="_blank">Dermatology Otc Drug Industry 4.0 Market Adoption</a></p>

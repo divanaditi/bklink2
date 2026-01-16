@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-multi-gas-detector-industry-40-adoption-rpetf/" target="_blank">Laboratory Multi-gas Detector Industry 4.0 Adoption</a></p>

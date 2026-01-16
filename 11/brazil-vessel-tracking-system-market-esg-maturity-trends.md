@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vessel-tracking-system-market-esg-maturity-x13ef/" target="_blank">Brazil Vessel Tracking System Market ESG Maturity Trends</a></p>

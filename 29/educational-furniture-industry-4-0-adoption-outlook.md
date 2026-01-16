@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/educational-furniture-industry-40-adoption-outlook-fzrif/" target="_blank">Educational Furniture Industry 4.0 Adoption Outlook</a></p>

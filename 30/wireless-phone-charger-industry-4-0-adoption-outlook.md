@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-phone-charger-industry-40-adoption-outlook-percepta-labs-1vzuf/" target="_blank">Wireless Phone Charger Industry 4.0 Adoption Outlook</a></p>

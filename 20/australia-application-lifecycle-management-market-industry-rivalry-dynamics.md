@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-application-lifecycle-management-hgnae/" target="_blank">Australia Application Lifecycle Management Market Industry Rivalry Dynamics</a></p>

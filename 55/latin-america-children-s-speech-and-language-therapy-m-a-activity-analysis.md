@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-childrens-speech-language-therapy-st0ef/" target="_blank">Latin America Children's Speech And Language Therapy M&A Activity Analysis</a></p>

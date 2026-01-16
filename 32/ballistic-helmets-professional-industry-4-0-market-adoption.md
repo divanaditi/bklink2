@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ballistic-helmets-professional-industry-40-market-fcubf/" target="_blank">Ballistic Helmets Professional Industry 4.0 Market Adoption</a></p>

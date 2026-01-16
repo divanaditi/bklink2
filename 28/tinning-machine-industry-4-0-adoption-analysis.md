@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tinning-machine-industry-40-adoption-analysis-trendscape-analytics-upinf/" target="_blank">Tinning Machine Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-paper-bag-market-carbon-footprint-outlook-jr5te/" target="_blank">United Kingdom Paper Bag Market Carbon Footprint Outlook</a></p>

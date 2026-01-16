@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-medical-device-manufacturing-software-market-1ssre/" target="_blank">Australia Medical Device Manufacturing Software Market Strategic Rivalry Mapping</a></p>

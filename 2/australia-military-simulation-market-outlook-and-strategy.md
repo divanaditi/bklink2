@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-military-simulation-market-outlook-z5jdf/" target="_blank">Australia Military Simulation Market Outlook and Strategy</a></p>

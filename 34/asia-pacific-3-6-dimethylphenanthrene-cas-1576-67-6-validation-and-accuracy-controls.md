@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-36-dimethylphenanthrene-cas-1576-67-6-9zudf/" target="_blank">Asia Pacific 3,6-dimethylphenanthrene Cas 1576-67-6 Validation and Accuracy Controls</a></p>

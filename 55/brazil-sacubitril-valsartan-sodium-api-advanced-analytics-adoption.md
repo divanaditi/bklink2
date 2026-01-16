@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sacubitril-valsartan-sodium-api-advanced-analytics-d0ctf/" target="_blank">Brazil Sacubitril-valsartan Sodium Api Advanced Analytics Adoption</a></p>

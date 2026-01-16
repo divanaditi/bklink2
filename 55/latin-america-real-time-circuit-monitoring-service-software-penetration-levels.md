@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-real-time-circuit-monitoring-service-kvfjf/" target="_blank">Latin America Real-time Circuit Monitoring Service Software Penetration Levels</a></p>

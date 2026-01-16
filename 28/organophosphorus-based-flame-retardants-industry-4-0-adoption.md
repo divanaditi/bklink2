@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organophosphorus-based-flame-retardants-industry-zsydf/" target="_blank">Organophosphorus-based Flame Retardants Industry 4.0 Adoption</a></p>

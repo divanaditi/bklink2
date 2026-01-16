@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-containment-workstation-industry-40-adoption-7r1yf/" target="_blank">Animal Containment Workstation Industry 4.0 Adoption Benchmark</a></p>

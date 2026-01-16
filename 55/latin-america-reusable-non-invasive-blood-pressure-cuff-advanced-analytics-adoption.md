@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-reusable-non-invasive-blood-pressure-cuff-4gltf/" target="_blank">Latin America Reusable Non-invasive Blood Pressure Cuff Advanced Analytics Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclonic-wellhead-desander-industry-40-bghje/" target="_blank">Cyclonic Wellhead Desander Industry 4.0 Adoption Insights</a></p>

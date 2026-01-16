@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fuel-cell-power-generation-systems-market-vr4rf/" target="_blank">Brazil Fuel Cell Power Generation Systems Market Strategic Market Snapshot</a></p>

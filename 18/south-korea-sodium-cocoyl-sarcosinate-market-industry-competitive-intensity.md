@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-sodium-cocoyl-sarcosinate-market-industry-pmvff/" target="_blank">South Korea Sodium Cocoyl Sarcosinate Market Industry Competitive Intensity</a></p>

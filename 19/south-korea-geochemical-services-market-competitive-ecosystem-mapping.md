@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-geochemical-services-market-competitive-ecosystem-tr7hf/" target="_blank">South Korea Geochemical Services Market Competitive Ecosystem Mapping</a></p>

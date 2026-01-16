@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lawyer-liability-insurance-industry-40-adoption-82mlf/" target="_blank">Lawyer Liability Insurance Industry 4.0 Adoption</a></p>

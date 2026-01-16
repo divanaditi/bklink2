@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-handheld-krypton-flashlight-market-power-idetf/" target="_blank">Malaysia Handheld Krypton Flashlight Market Power Trends</a></p>

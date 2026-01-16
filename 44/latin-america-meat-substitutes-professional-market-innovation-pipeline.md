@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-meat-substitutes-professional-market-innovation-juoyf/" target="_blank">Latin America Meat Substitutes Professional Market Innovation Pipeline</a></p>

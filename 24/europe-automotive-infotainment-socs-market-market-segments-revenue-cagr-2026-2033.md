@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-automotive-infotainment-socs-market-segments-aarhe/" target="_blank">Europe Automotive Infotainment SOCs Market Market Segments, Revenue & CAGR 2026-2033</a></p>

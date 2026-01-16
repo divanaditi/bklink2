@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pbt-resin-industry-40-adoption-landscape-brightfutures-energy-data-vh44e/" target="_blank">Pbt Resin Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternative-raw-materials-cement-production-bd3bf/" target="_blank">Alternative Raw Materials For Cement Production Industry 4.0 Adoption Snapshot</a></p>

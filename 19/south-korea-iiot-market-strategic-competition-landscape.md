@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-iiot-market-strategic-competition-pkinf/" target="_blank">South Korea IIOT Market Strategic Competition Landscape</a></p>

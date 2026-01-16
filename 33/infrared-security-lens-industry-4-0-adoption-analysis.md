@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-security-lens-industry-40-adoption-analysis-9qyaf/" target="_blank">Infrared Security Lens Industry 4.0 Adoption Analysis</a></p>

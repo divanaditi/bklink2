@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-offshore-wind-turbine-installation-vessel-market-wfw1f/" target="_blank">Europe Offshore Wind Turbine Installation Vessel Market Market Segments, Revenue & CAGR 2026-2033</a></p>

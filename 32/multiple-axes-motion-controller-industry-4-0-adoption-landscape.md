@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multiple-axes-motion-controller-industry-ethzf/" target="_blank">Multiple Axes Motion Controller Industry 4.0 Adoption Landscape</a></p>

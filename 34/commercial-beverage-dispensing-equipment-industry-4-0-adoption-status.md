@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-beverage-dispensing-equipment-industry-8aiie/" target="_blank">Commercial Beverage Dispensing Equipment Industry 4.0 Adoption Status</a></p>

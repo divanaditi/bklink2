@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-web-application-firewall-waf-industry-transformation-q5roe/" target="_blank">Italy Web Application Firewall (waf) Industry Transformation Path</a></p>

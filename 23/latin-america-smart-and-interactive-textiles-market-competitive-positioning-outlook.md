@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-interactive-textiles-aiiof/" target="_blank">Latin America Smart and Interactive Textiles Market Competitive Positioning Outlook</a></p>

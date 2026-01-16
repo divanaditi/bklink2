@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-2-methylresorcinol-market-power-trends-vmmvf/" target="_blank">South Korea 2-Methylresorcinol Market Power Trends</a></p>

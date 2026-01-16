@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cold-air-inflatables-market-competitive-positioning-xzxof/" target="_blank">Malaysia Cold Air Inflatables Market Competitive Positioning Outlook</a></p>

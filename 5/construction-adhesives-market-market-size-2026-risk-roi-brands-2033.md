@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-adhesives-market-size-2026-risk-roi-brands-kokvf/" target="_blank">Construction Adhesives Market Market Size 2026 | Risk, ROI & Brands 2033</a></p>

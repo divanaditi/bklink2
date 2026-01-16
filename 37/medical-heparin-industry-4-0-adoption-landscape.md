@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-heparin-industry-40-adoption-landscape-xsacc/" target="_blank">Medical Heparin Industry 4.0 Adoption Landscape</a></p>

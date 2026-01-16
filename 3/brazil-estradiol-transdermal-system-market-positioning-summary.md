@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-estradiol-transdermal-system-market-positioning-oriof/" target="_blank">Brazil Estradiol Transdermal System Market Positioning Summary</a></p>

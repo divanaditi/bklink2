@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tattoo-inks-market-segments-revenue-cagr-2026-2033-dhlne/" target="_blank">Europe Tattoo Inks Market Market Segments, Revenue & CAGR 2026-2033</a></p>

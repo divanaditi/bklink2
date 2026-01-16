@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-unit-load-device-uld-short-lease-market-a0f4f/" target="_blank">North America Unit Load Device (uld) Short Lease Market Cost Structure</a></p>

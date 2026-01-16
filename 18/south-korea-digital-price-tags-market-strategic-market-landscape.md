@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-digital-price-tags-market-strategic-landscape-a4rqf/" target="_blank">South Korea Digital Price Tags Market Strategic Market Landscape</a></p>

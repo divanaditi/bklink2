@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-confidentiality-software-qla0e/" target="_blank">Latin America Confidentiality Software Market Competitive Configuration</a></p>

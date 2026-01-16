@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vegetable-protein-market-key-insights-sparklogic-research-dhobf/" target="_blank">Singapore Vegetable Protein Market Key Market Insights</a></p>

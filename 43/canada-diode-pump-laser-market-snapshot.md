@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-diode-pump-laser-market-snapshot-datatrend-analytics-market-pguvf/" target="_blank">Canada Diode Pump Laser Market Snapshot</a></p>

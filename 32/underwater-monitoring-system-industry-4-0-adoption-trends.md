@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/underwater-monitoring-system-industry-40-adoption-nzqff/" target="_blank">Underwater Monitoring System Industry 4.0 Adoption Trends</a></p>

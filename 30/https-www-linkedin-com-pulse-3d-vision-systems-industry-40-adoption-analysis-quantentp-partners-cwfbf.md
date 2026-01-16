@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-vision-systems-industry-40-adoption-analysis-quantentp-partners-cwfbf/" target="_blank">https://www.linkedin.com/pulse/3d-vision-systems-industry-40-adoption-analysis-quantentp-partners-cwfbf/</a></p>

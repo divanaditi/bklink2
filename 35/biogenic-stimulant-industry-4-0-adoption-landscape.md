@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biogenic-stimulant-industry-40-adoption-landscape-1mnrf/" target="_blank">Biogenic Stimulant Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-application-security-professional-onbtf/" target="_blank">Brazil Application Security Professional Market Environmental Efficiency Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-proactive-customer-retention-software-platform-uo57f/" target="_blank">Latin America Proactive Customer Retention Software Platform Innovation Trends</a></p>

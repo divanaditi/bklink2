@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-propylene-glycol-industry-40-adoption-benchmark-izzjf/" target="_blank">Plant-based Propylene Glycol Industry 4.0 Adoption Benchmark</a></p>

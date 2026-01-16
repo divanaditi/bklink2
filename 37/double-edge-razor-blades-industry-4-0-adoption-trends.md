@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-edge-razor-blades-industry-40-adoption-trends-researchohub-ai47f/" target="_blank">Double Edge Razor Blades Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bitcoin-software-wallets-industry-40-adoption-fweuf/" target="_blank">Bitcoin Software Wallets Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-mobile-computer-sales-market-jf5df/" target="_blank">Latin America Healthcare Mobile Computer Sales Market Growth and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/winches-hoists-professional-industry-40-adoption-bxmae/" target="_blank">Winches And Hoists Professional Industry 4.0 Adoption Benchmark</a></p>

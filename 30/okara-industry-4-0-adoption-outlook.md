@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/okara-industry-40-adoption-outlook-cleryn-business-solutions-wx8bf/" target="_blank">Okara Industry 4.0 Adoption Outlook</a></p>

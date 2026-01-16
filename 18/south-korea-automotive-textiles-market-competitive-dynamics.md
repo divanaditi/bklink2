@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-textiles-market-competitive-qmjrf/" target="_blank">South Korea Automotive Textiles Market Competitive Dynamics</a></p>

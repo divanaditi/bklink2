@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-digital-needle-detector-industry-40-adoption-ek2mf/" target="_blank">Smart Digital Needle Detector Industry 4.0 Adoption Analysis</a></p>

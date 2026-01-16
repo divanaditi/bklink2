@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-catering-equipment-industry-40-adoption-d5fge/" target="_blank">Commercial Catering Equipment Industry 4.0 Adoption Landscape</a></p>

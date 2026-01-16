@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frozen-mackerel-industry-40-adoption-snapshot-lexert-partners-ae67e/" target="_blank">Frozen Mackerel Industry 4.0 Adoption Snapshot</a></p>

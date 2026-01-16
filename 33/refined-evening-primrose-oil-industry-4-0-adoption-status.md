@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refined-evening-primrose-oil-industry-40-adoption-status-vyd9f/" target="_blank">Refined Evening Primrose Oil Industry 4.0 Adoption Status</a></p>

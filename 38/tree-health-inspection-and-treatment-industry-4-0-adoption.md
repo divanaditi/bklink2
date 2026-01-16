@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tree-health-inspection-treatment-industry-40-adoption-icemf/" target="_blank">Tree Health Inspection And Treatment Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/botulinum-immunodiagnostics-industry-40-market-adoption-fnfif/" target="_blank">Botulinum Immunodiagnostics Industry 4.0 Market Adoption</a></p>

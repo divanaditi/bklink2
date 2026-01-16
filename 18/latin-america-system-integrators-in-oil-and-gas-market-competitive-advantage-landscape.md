@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-system-integrators-oil-gas-market-competitive-lhi8e/" target="_blank">Latin America System Integrators in Oil and Gas Market Competitive Advantage Landscape</a></p>

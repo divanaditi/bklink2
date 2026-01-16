@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/financial-lines-insurance-professional-i83xf/" target="_blank">Financial Lines Insurance Professional Industry 4.0 Adoption Insights</a></p>

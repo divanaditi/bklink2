@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ataa-hcl-cas-66659-20-9-market-competitive-hz1hf/" target="_blank">South Korea ATAA HCl (CAS 66659-20-9) Market Competitive Dynamics</a></p>

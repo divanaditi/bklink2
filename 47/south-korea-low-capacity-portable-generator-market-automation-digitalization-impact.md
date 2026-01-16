@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-low-capacity-portable-generator-market-xovze/" target="_blank">South Korea Low Capacity Portable Generator Market Automation Digitalization Impact</a></p>

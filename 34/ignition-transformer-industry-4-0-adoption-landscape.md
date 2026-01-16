@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ignition-transformer-industry-40-adoption-landscape-iipte/" target="_blank">Ignition Transformer Industry 4.0 Adoption Landscape</a></p>

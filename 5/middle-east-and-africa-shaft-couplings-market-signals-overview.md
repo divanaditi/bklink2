@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-shaft-couplings-market-signals-g6mef/" target="_blank">Middle East and Africa Shaft Couplings Market Signals Overview</a></p>

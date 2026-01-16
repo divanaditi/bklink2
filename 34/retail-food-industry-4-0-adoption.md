@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-food-industry-40-adoption-optiorag-holdings-ith8f/" target="_blank">Retail Food Industry 4.0 Adoption</a></p>

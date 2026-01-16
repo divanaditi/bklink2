@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-e-discovery-software-market-competitive-tvhce/" target="_blank">Latin America E-Discovery Software Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-endoscope-washer-disinfector-industry-40-key4c/" target="_blank">Flexible Endoscope Washer-disinfector Industry 4.0 Adoption Benchmark</a></p>

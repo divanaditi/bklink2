@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-humectant-industry-40-adoption-snapshot-growthprismmindsethub-xammf/" target="_blank">Food Humectant Industry 4.0 Adoption Snapshot</a></p>

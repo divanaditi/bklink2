@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refrigerated-transport-dewar-industry-40-adoption-rmv4f/" target="_blank">Refrigerated Transport Dewar Industry 4.0 Adoption Outlook</a></p>

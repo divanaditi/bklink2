@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-vhf-radio-industry-40-adoption-enerlytics-research-xax9f/" target="_blank">Handheld Vhf Radio Industry 4.0 Adoption</a></p>

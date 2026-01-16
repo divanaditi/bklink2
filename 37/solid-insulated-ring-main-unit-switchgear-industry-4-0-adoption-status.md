@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-insulated-ring-main-unit-switchgear-industry-4y0rf/" target="_blank">Solid Insulated Ring Main Unit Switchgear Industry 4.0 Adoption Status</a></p>

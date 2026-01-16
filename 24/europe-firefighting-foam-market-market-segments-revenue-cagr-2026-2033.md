@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-firefighting-foam-market-segments-revenue-bchvf/" target="_blank">Europe Firefighting Foam Market Market Segments, Revenue & CAGR 2026-2033</a></p>

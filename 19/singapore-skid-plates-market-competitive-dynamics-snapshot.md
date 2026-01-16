@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-skid-plates-market-competitive-dynamics-efupf/" target="_blank">Singapore Skid Plates Market Competitive Dynamics Snapshot</a></p>

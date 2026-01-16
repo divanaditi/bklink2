@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-polisher-industry-40-adoption-status-reports-library-7gezf/" target="_blank">Handheld Polisher Industry 4.0 Adoption Status</a></p>

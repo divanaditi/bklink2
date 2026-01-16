@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-long-carbon-fiber-thermoplastic-qqclf/" target="_blank">Brazil Long Carbon Fiber Thermoplastic Market Power Landscape</a></p>

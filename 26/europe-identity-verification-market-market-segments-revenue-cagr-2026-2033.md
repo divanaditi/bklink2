@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-identity-verification-market-segments-revenue-kncke/" target="_blank">Europe Identity Verification Market Market Segments, Revenue & CAGR 2026-2033</a></p>

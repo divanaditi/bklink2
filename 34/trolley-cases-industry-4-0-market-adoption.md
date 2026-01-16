@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trolley-cases-industry-40-market-adoption-consumermindsreports-xcase/" target="_blank">Trolley Cases Industry 4.0 Market Adoption</a></p>

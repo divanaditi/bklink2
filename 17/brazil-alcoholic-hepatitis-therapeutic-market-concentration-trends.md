@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-alcoholic-hepatitis-therapeutic-market-concentration-4if0e/" target="_blank">Brazil Alcoholic Hepatitis Therapeutic Market Concentration Trends</a></p>

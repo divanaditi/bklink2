@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-seismic-bearing-pads-market-innovation-trajectory-jmk8f/" target="_blank">Anti-seismic Bearing Pads Market Innovation Trajectory</a></p>

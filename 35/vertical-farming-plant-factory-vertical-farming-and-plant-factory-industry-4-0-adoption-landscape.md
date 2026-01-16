@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-farming-plant-factory-industry-40-adoption-frrzf/" target="_blank">Vertical Farming Plant Factory [vertical Farming And Plant Factory] Industry 4.0 Adoption Landscape</a></p>

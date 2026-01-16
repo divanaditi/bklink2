@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-intelligent-ore-sorting-machine-market-sustainability-mnyje/" target="_blank">France Intelligent Ore Sorting Machine Market Sustainability Transformation</a></p>

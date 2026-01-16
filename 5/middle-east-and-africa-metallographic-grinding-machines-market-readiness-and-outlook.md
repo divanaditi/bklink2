@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-metallographic-grinding-machines-53r8f/" target="_blank">Middle East and Africa Metallographic Grinding Machines Market Readiness and Outlook</a></p>

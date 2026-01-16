@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hatchets-market-country-analysis-visiomega-research-lpbjf/" target="_blank">Europe Hatchets Market Country Analysis</a></p>

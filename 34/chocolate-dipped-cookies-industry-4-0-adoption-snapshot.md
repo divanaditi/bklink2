@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chocolate-dipped-cookies-industry-40-adoption-snapshot-lexert-labs-cjiue/" target="_blank">Chocolate-dipped Cookies Industry 4.0 Adoption Snapshot</a></p>

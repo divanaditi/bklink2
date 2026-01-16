@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hosted-application-management-services-hn97f/" target="_blank">Hosted Application Management Services Industry 4.0 Adoption</a></p>

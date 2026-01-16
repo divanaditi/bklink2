@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-resonance-imaging-mri-equipment-industry-vbtwf/" target="_blank">Magnetic Resonance Imaging (mri) Equipment Industry 4.0 Adoption Insights</a></p>

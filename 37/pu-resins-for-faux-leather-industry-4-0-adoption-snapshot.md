@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pu-resins-faux-leather-industry-40-npgcf/" target="_blank">Pu Resins For Faux Leather Industry 4.0 Adoption Snapshot</a></p>

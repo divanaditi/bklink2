@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-quoting-software-market-ai-decision-p6jxe/" target="_blank">Singapore Quoting Software Market AI Decision Intelligence</a></p>

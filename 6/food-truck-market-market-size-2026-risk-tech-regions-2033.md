@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-truck-market-size-2026-risk-tech-regions-sqtqf/" target="_blank">Food Truck Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

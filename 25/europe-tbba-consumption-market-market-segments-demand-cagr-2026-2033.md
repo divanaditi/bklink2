@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tbba-consumption-market-segments-demand-7fwlf/" target="_blank">Europe TBBA Consumption Market Market Segments, Demand & CAGR 2026-2033</a></p>

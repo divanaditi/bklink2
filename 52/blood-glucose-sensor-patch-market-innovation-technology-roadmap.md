@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-glucose-sensor-patch-market-innovation-technology-roadmap-s91ie/" target="_blank">Blood Glucose Sensor Patch Market Innovation Technology Roadmap</a></p>

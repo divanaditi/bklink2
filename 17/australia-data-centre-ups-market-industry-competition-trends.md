@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-data-centre-ups-market-industry-competition-6ro7f/" target="_blank">Australia Data Centre UPS Market Industry Competition Trends</a></p>

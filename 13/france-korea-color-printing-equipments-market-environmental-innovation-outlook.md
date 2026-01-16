@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-korea-color-printing-equipments-market-environmental-9lqde/" target="_blank">France Korea Color Printing Equipments Market Environmental Innovation Outlook</a></p>

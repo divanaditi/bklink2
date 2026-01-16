@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plate-mill-market-innovation-landscape-analytics-sale-navigator-juhrf/" target="_blank">Plate Mill Market Innovation Landscape</a></p>

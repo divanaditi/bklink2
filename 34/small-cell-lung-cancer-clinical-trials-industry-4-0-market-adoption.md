@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-cell-lung-cancer-clinical-trials-industry-40-market-oqazf/" target="_blank">Small-cell Lung Cancer Clinical Trials Industry 4.0 Market Adoption</a></p>

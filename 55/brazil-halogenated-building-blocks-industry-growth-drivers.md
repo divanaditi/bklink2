@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-halogenated-building-blocks-industry-growth-y9faf/" target="_blank">Brazil Halogenated Building Blocks Industry Growth Drivers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ruthenium-metal-powder-industry-40-adoption-analysis-oo00f/" target="_blank">Ruthenium Metal & Ruthenium Powder Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mining-cables-professional-market-rqx6f/" target="_blank">Brazil Mining Cables Professional Market Climate Impact Dynamics</a></p>

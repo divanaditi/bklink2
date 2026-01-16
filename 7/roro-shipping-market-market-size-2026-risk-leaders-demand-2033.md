@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/roro-shipping-market-size-2026-risk-leaders-demand-fmbaf/" target="_blank">RORO Shipping Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

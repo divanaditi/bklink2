@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-industrial-electric-screwdrivers-industry-challenges-8vp3e/" target="_blank">Italy Industrial Electric Screwdrivers Industry Challenges Assessment</a></p>

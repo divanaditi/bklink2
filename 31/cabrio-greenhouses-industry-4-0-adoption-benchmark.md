@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cabrio-greenhouses-industry-40-adoption-benchmark-m7x5e/" target="_blank">Cabrio Greenhouses Industry 4.0 Adoption Benchmark</a></p>

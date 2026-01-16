@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anesthesia-trolleys-industry-40-market-adoption-powersphere-data-g7ztf/" target="_blank">Anesthesia Trolleys Industry 4.0 Market Adoption</a></p>

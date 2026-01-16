@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-storesin-market-competitive-differentiation-frewf/" target="_blank">Latin America Storesin Market Competitive Differentiation</a></p>

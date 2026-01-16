@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-quench-cooler-market-competitive-l6aqf/" target="_blank">South Korea Quench Cooler Market Competitive Framework Overview</a></p>

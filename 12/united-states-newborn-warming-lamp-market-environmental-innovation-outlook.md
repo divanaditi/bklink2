@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-newborn-warming-lamp-market-xkaef/" target="_blank">United States Newborn Warming Lamp Market Environmental Innovation Outlook</a></p>

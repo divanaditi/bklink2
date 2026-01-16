@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-ft-cp-equipment-industry-40-adoption-vch9f/" target="_blank">Semiconductor Ft And Cp Equipment Industry 4.0 Adoption Analysis</a></p>

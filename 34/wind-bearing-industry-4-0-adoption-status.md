@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-bearing-industry-40-adoption-status-wave-dynamic-technologies-scpxf/" target="_blank">Wind Bearing Industry 4.0 Adoption Status</a></p>

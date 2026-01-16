@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seismic-equipment-acquisitions-industry-40-adoption-outlook-tembc/" target="_blank">Seismic Equipment Acquisitions Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iron-core-filter-reactor-industry-40-adoption-insights-o65ke/" target="_blank">Iron Core Filter Reactor Industry 4.0 Adoption Insights</a></p>

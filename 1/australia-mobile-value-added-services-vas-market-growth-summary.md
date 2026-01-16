@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mobile-value-added-services-vas-market-tqm0f/" target="_blank">Australia Mobile Value-Added Services (VAS) Market Growth Summary</a></p>

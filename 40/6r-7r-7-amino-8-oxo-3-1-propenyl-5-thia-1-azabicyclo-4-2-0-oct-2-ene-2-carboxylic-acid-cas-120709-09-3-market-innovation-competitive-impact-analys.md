@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/6r7r-7-amino-8-oxo-3-1-propenyl-5-thia-1-azabicyclo4-5cxae/" target="_blank">(6r,7r)-7-amino-8-oxo-3-(1-propenyl)-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic Acid Cas 120709-09-3 Market Innovation Competitive Impact Analys</a></p>

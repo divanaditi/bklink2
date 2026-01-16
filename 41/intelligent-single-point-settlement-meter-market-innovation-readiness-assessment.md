@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-single-point-settlement-meter-market-1r4jf/" target="_blank">Intelligent Single Point Settlement Meter Market Innovation Readiness Assessment</a></p>

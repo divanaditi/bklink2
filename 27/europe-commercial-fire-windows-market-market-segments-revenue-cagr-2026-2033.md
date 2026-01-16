@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-fire-windows-market-segments-h9izf/" target="_blank">Europe Commercial Fire Windows Market Market Segments, Revenue & CAGR 2026-2033</a></p>

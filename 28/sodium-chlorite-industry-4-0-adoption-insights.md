@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sodium-chlorite-industry-40-adoption-insights-trendspire-research-7kwlf/" target="_blank">Sodium Chlorite Industry 4.0 Adoption Insights</a></p>

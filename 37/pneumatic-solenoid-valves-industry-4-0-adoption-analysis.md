@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-solenoid-valves-industry-40-adoption-bddvf/" target="_blank">Pneumatic Solenoid Valves Industry 4.0 Adoption Analysis</a></p>

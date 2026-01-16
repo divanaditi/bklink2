@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fence-flip-stop-industry-40-adoption-trends-lexiqm-lexex-dynamics-zrofe/" target="_blank">Fence Flip Stop Industry 4.0 Adoption Trends</a></p>

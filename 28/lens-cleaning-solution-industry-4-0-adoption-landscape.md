@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lens-cleaning-solution-industry-40-adoption-landscape-cukhf/" target="_blank">Lens Cleaning Solution Industry 4.0 Adoption Landscape</a></p>

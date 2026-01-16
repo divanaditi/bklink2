@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cationic-fatliquor-market-competitive-xde1e/" target="_blank">Singapore Cationic Fatliquor Market Competitive Ecosystem Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-asset-management-tool-industry-40-ltkjf/" target="_blank">Ai Asset Management Tool Industry 4.0 Adoption Outlook</a></p>

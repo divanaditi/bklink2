@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-electric-ships-market-demand-future-scope-cagr-ifbff/" target="_blank">Europe Electric Ships Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

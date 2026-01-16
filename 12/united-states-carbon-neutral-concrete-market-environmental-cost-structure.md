@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-carbon-neutral-concrete-market-environmental-qpb0f/" target="_blank">United States Carbon Neutral Concrete Market Environmental Cost Structure</a></p>

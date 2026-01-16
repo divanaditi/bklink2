@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-phone-industry-40-adoption-benchmark-lpisf/" target="_blank">Home Phone Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-discrete-graphics-microprocessor-graphic-pdcme/" target="_blank">Europe Discrete Graphics Microprocessor And Graphic Processing Unit (gpu) Market Environmental Compliance Trends</a></p>

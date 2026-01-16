@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-renewable-aviation-fuel-market-size-2026-roi-go5re/" target="_blank">Europe Renewable Aviation Fuel Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

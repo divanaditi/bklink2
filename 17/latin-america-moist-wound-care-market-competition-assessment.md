@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-moist-wound-care-market-competition-sxpfe/" target="_blank">Latin America Moist Wound Care Market Competition Assessment</a></p>

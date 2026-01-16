@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spa-market-size-2026-demand-supply-brands-2033-insightwave-market-83ysf/" target="_blank">Spa Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

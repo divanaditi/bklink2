@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bleach-industry-40-market-adoption-lexexf-dynamics-ppkee/" target="_blank">Bleach Industry 4.0 Market Adoption</a></p>

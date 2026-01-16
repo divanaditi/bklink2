@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vultac-market-environmental-adaptation-strategies-ohtdf/" target="_blank">Singapore Vultac Market Environmental Adaptation Strategies</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naphthol-as-d-chloroacetate-cas-35245-26-2-industry-yxmhf/" target="_blank">Naphthol As-d Chloroacetate Cas 35245-26-2 Industry 4.0 Adoption Status</a></p>

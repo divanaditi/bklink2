@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/global-india-shunt-resistor-market-size-2026-regions-ll2de/" target="_blank">Global And India Shunt Resistor Market Market Size 2026 | Regions, Supply & Leaders 2033</a></p>

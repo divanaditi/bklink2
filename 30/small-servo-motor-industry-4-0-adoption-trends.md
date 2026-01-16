@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-servo-motor-industry-40-adoption-trends-researchpivot-serqf/" target="_blank">Small Servo Motor Industry 4.0 Adoption Trends</a></p>

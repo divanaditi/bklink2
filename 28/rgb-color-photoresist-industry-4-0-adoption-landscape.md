@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rgb-color-photoresist-industry-40-adoption-landscape-dhrbf/" target="_blank">Rgb Color Photoresist Industry 4.0 Adoption Landscape</a></p>

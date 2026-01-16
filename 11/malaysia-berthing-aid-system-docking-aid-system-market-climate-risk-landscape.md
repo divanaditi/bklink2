@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-berthing-aid-system-docking-market-climate-wugtf/" target="_blank">Malaysia Berthing Aid System (docking Aid System) Market Climate Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hcl-acid-market-competitive-positioning-jmiaf/" target="_blank">Brazil HCL Acid Market Competitive Positioning Dynamics</a></p>

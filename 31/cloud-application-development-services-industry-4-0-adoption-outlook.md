@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-application-development-services-industry-40-adoption-y0lke/" target="_blank">Cloud Application Development Services Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-open-banking-systems-market-opportunity-jgmnf/" target="_blank">Brazil Open Banking Systems Market Opportunity Overview</a></p>

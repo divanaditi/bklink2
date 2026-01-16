@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tankless-gas-water-heater-market-strategic-jrbaf/" target="_blank">Singapore Tankless GAS Water Heater Market Strategic Competition Landscape</a></p>

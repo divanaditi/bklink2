@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uk-cardiovascular-devices-market-size-2026-regions-dzvse/" target="_blank">UK Cardiovascular Devices Market Market Size 2026 | Regions, Supply & Leaders 2033</a></p>

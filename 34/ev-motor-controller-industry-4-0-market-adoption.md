@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ev-motor-controller-industry-40-market-adoption-uorce/" target="_blank">Ev Motor Controller Industry 4.0 Market Adoption</a></p>

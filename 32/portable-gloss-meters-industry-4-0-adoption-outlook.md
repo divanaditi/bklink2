@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-gloss-meters-industry-40-adoption-outlook-o3m5f/" target="_blank">Portable Gloss Meters Industry 4.0 Adoption Outlook</a></p>

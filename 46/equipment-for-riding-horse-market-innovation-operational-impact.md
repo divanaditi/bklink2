@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/equipment-riding-horse-market-innovation-operational-uoz4f/" target="_blank">Equipment For Riding Horse Market Innovation Operational Impact</a></p>

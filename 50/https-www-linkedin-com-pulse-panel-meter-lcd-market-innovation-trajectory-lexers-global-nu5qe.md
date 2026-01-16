@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/panel-meter-lcd-market-innovation-trajectory-lexers-global-nu5qe/" target="_blank">https://www.linkedin.com/pulse/panel-meter-lcd-market-innovation-trajectory-lexers-global-nu5qe/</a></p>

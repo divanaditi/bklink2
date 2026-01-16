@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ear-defenders-industry-40-adoption-insights-insightqube-9klce/" target="_blank">Ear Defenders Industry 4.0 Adoption Insights</a></p>

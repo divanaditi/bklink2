@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-financial-software-information-service-iwchf/" target="_blank">Brazil Financial Software and Financial Information Service Market Opportunity Signals</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-budgeting-software-industry-s7iwe/" target="_blank">Construction Budgeting Software Industry 4.0 Adoption Status</a></p>

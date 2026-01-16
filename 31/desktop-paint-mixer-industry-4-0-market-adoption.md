@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-paint-mixer-industry-40-market-adoption-5esce/" target="_blank">Desktop Paint Mixer Industry 4.0 Market Adoption</a></p>

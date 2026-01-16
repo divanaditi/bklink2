@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tellurium-dioxide-teo2-crystal-industry-gcw6f/" target="_blank">Tellurium Dioxide (teo2) Crystal Industry 4.0 Adoption Snapshot</a></p>

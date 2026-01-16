@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-appliance-lithium-ion-battery-industry-40-adoption-6woze/" target="_blank">Home Appliance Lithium-ion Battery Industry 4.0 Adoption Landscape</a></p>

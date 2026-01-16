@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multilayer-wet-laminator-industry-40-adoption-be8lf/" target="_blank">Multilayer Wet Laminator Industry 4.0 Adoption Status</a></p>

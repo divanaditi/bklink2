@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-internal-pump-heatercooler-market-sustainable-haokf/" target="_blank">Japan Internal Pump Heater/cooler Market Sustainable Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-contract-manufacturing-ecm-market-ko2qf/" target="_blank">Electronic Contract Manufacturing (ecm) Market Innovation Outlook</a></p>

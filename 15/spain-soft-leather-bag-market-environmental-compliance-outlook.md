@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-soft-leather-bag-market-environmental-qr7df/" target="_blank">Spain Soft Leather Bag Market Environmental Compliance Outlook</a></p>

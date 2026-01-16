@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-ethoxycarbonyl-5-bromo-indole-cas-16732-70-0-h9tof/" target="_blank">2-(ethoxycarbonyl)-5-bromo-indole Cas 16732-70-0 Market Innovation Competitive Pressure</a></p>

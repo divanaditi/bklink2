@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-glucan-market-concentration-trends-the-polling-powerhouse-s0ndf/" target="_blank">Brazil Glucan Market Concentration Trends</a></p>

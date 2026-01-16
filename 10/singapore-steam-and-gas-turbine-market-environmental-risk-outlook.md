@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-steam-gas-turbine-market-environmental-tl5jf/" target="_blank">Singapore Steam And Gas Turbine Market Environmental Risk Outlook</a></p>

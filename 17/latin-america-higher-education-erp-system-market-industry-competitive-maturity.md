@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-higher-education-erp-system-market-9lsbe/" target="_blank">Latin America Higher Education ERP System Market Industry Competitive Maturity</a></p>

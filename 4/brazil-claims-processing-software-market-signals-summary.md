@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-claims-processing-software-market-signals-sgxnf/" target="_blank">Brazil Claims Processing Software Market Signals Summary</a></p>

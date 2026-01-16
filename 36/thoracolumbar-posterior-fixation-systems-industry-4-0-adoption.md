@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thoracolumbar-posterior-fixation-systems-industry-qq4cf/" target="_blank">Thoracolumbar Posterior Fixation Systems Industry 4.0 Adoption</a></p>

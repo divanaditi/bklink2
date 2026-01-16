@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ibc-blender-industry-40-adoption-aurora-zenith-market-innovations-pb8se/" target="_blank">Ibc Blender Industry 4.0 Adoption</a></p>

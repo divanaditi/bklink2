@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-storage-terminal-industry-40-adoption-benchmark-uhwlf/" target="_blank">Oil Storage Terminal Industry 4.0 Adoption Benchmark</a></p>

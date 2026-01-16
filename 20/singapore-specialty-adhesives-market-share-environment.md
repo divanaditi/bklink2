@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-specialty-adhesives-market-share-zlolf/" target="_blank">Singapore Specialty Adhesives Market Share Environment</a></p>

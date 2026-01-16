@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromo-2333-tetrafluoropropanoyl-chloride-itrlf/" target="_blank">2-bromo-2,3,3,3-tetrafluoropropanoyl Chloride Cas 6066-45-1 Industry 4.0 Adoption Trends</a></p>

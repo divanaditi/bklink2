@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearable-blanket-industry-40-adoption-outlook-innodata-insights-kg6kf/" target="_blank">Wearable Blanket Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-video-pyrometers-market-position-udlsf/" target="_blank">Saudi Arabia Video Pyrometers Market Position and Outlook</a></p>

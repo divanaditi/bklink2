@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-discrete-industry-40-adoption-snapshot-lexert-group-kriye/" target="_blank">Power Discrete Industry 4.0 Adoption Snapshot</a></p>

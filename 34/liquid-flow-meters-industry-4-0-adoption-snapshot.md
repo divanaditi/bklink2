@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-flow-meters-industry-40-adoption-snapshot-o5jae/" target="_blank">Liquid Flow Meters Industry 4.0 Adoption Snapshot</a></p>

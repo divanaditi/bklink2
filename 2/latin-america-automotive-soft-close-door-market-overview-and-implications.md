@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-soft-close-door-market-8r26f/" target="_blank">Latin America Automotive Soft-close Door Market Overview and Implications</a></p>

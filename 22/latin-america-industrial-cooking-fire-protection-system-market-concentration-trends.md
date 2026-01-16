@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-cooking-fire-protection-system-5pasf/" target="_blank">Latin America Industrial Cooking Fire Protection System Market Concentration Trends</a></p>

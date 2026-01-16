@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-integrated-modular-microgrid-fgymf/" target="_blank">Saudi Arabia Integrated Modular Microgrid Solution Market Climate Transition Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-precision-guided-munition-market-competitive-cve2f/" target="_blank">Latin America Precision Guided Munition Market Competitive Positioning Outlook</a></p>

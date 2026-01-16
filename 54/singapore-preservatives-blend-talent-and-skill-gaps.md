@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-preservatives-blend-talent-skill-gaps-10igc/" target="_blank">Singapore Preservatives Blend Talent and Skill Gaps</a></p>

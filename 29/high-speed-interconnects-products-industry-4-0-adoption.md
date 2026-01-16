@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-interconnects-products-industry-40-adoption-4unof/" target="_blank">High-speed Interconnects Products Industry 4.0 Adoption</a></p>

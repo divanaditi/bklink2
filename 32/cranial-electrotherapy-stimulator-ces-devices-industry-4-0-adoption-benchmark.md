@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cranial-electrotherapy-stimulator-ces-devices-industry-kotif/" target="_blank">Cranial Electrotherapy Stimulator (ces) Devices Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-bar-code-scanner-aidc-market-market-at-a-glance-tlz7f/" target="_blank">United States Bar Code Scanner And Aidc Market Market-at-a-Glance</a></p>

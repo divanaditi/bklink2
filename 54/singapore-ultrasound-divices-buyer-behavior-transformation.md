@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ultrasound-divices-buyer-behavior-transformation-f1xqf/" target="_blank">Singapore Ultrasound Divices Buyer Behavior Transformation</a></p>

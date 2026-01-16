@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-black-n660-industry-40-adoption-landscape-x85ke/" target="_blank">Carbon Black N660 Industry 4.0 Adoption Landscape</a></p>

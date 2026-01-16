@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/miniature-fuseblocks-holder-industry-40-adoption-benchmark-par5f/" target="_blank">Miniature - Fuseblocks And Holder Industry 4.0 Adoption Benchmark</a></p>

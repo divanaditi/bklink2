@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-r123-refrigerant-market-industry-chain-smjuf/" target="_blank">Japan R123 Refrigerant Market Industry Chain</a></p>

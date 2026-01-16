@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-non-magnetic-alloy-drill-collar-market-vdtzf/" target="_blank">Singapore Non-magnetic Alloy Drill Collar Market Risk and Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/friction-reducer-market-innovation-landscape-outlook-om2tf/" target="_blank">Friction Reducer Market Innovation Landscape Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-stream-spraying-drier-industry-40-adoption-fv4sf/" target="_blank">Air-stream Spraying Drier Industry 4.0 Adoption</a></p>

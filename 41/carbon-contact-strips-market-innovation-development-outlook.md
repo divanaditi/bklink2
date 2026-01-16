@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-contact-strips-market-innovation-development-y6jlf/" target="_blank">Carbon Contact Strips Market Innovation Development Outlook</a></p>

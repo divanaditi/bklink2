@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hand-held-vehicle-entertainment-land-mobile-radio-ggbje/" target="_blank">France Hand Held And In Vehicle Entertainment Land Mobile Radio Systems Market Green Infrastructure Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/buttercream-frosting-professional-industry-40-adoption-jzknf/" target="_blank">Buttercream Frosting Professional Industry 4.0 Adoption Insights</a></p>

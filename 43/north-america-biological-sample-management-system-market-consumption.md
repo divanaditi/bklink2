@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-biological-sample-management-system-market-1sasf/" target="_blank">North America Biological Sample Management System Market Consumption</a></p>

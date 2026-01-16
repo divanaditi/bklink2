@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-in-one-electric-drive-assembly-o7pyf/" target="_blank">All-in-one Electric Drive Assembly Industry 4.0 Adoption Status</a></p>

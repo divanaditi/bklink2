@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/helical-metal-spring-guards-industry-40-adoption-y2cee/" target="_blank">Helical Metal Spring Guards Industry 4.0 Adoption Analysis</a></p>

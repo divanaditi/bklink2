@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-wireless-room-temperature-collector-l6kof/" target="_blank">United States Wireless Room Temperature Collector Market Sustainability Cost Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metallized-rollstock-film-industry-40-adoption-trends-lexexz-labs-p7axe/" target="_blank">Metallized Rollstock Film Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glucono-delta-lactone-industry-40-adoption-outlook-lexexz-labs-mnmxe/" target="_blank">Glucono Delta Lactone Industry 4.0 Adoption Outlook</a></p>

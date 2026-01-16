@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/44-carbonyldiphthalic-acid-cas-2479-49-4-market-innovation-kalrf/" target="_blank">4,4'-carbonyldiphthalic Acid Cas 2479-49-4 Market Innovation Structure</a></p>

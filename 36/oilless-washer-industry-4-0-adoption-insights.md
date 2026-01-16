@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oilless-washer-industry-40-adoption-insights-axert-nexex-network-yw05f/" target="_blank">Oilless Washer Industry 4.0 Adoption Insights</a></p>

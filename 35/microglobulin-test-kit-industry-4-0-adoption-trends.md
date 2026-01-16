@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microglobulin-test-kit-industry-40-adoption-trends-marketgeniusview-odrrf/" target="_blank">Microglobulin Test Kit Industry 4.0 Adoption Trends</a></p>

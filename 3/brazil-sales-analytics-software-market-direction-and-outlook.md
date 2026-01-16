@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sales-analytics-software-market-direction-outlook-metricspro-fpu2f/" target="_blank">Brazil Sales Analytics Software Market Direction and Outlook</a></p>

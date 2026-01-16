@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cross-channel-campaign-management-cccm-software-vpsxf/" target="_blank">Brazil Cross-Channel Campaign Management (CCCM) Software Market Scope and Summary</a></p>

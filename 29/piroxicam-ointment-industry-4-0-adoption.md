@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piroxicam-ointment-industry-40-adoption-crystal-aurora-partners-zbccf/" target="_blank">Piroxicam Ointment Industry 4.0 Adoption</a></p>

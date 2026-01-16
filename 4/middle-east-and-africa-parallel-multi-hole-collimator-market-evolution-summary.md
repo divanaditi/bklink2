@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-parallel-multi-hole-collimator-3nlef/" target="_blank">Middle East and Africa Parallel Multi-Hole Collimator Market Evolution Summary</a></p>

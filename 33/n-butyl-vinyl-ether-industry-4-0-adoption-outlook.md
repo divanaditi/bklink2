@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-butyl-vinyl-ether-industry-40-adoption-outlook-oiewc/" target="_blank">N-butyl Vinyl Ether Industry 4.0 Adoption Outlook</a></p>

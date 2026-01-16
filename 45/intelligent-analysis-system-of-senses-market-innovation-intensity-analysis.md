@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-analysis-system-senses-market-ln3uf/" target="_blank">Intelligent Analysis System Of Senses Market Innovation Intensity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-ai-assisted-diagnosis-solution-scenario-l58mf/" target="_blank">Latin America Medical Ai-assisted Diagnosis Solution Scenario Planning Analysis</a></p>

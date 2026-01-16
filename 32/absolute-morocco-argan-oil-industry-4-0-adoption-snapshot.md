@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absolute-morocco-argan-oil-industry-40-adoption-snapshot-j1ogf/" target="_blank">Absolute Morocco Argan Oil Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-graphite-furnace-industry-40-adoption-gcf2e/" target="_blank">High Temperature Graphite Furnace Industry 4.0 Adoption Status</a></p>

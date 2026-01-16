@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multilayer-ceramic-capacitor-mlcc-market-size-nxegf/" target="_blank">Multilayer Ceramic Capacitor (MLCC) Market Market Size 2026 | Supply, Demand & ROI 2033</a></p>

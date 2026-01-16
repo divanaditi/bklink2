@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-silicon-water-repellent-industry-40-adoption-clmif/" target="_blank">Nano Silicon Water Repellent Industry 4.0 Adoption Insights</a></p>

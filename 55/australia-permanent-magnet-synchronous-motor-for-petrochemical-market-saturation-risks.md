@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-permanent-magnet-synchronous-motor-petrochemical-xcflf/" target="_blank">Australia Permanent Magnet Synchronous Motor For Petrochemical Market Saturation Risks</a></p>

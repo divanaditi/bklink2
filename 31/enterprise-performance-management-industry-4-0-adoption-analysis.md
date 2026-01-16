@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-performance-management-industry-40-adoption-vcdte/" target="_blank">Enterprise Performance Management Industry 4.0 Adoption Analysis</a></p>

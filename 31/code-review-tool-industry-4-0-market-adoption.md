@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/code-review-tool-industry-40-market-adoption-lexexg-viroent-labs-mtlne/" target="_blank">Code Review Tool Industry 4.0 Market Adoption</a></p>

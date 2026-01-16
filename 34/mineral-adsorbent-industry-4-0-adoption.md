@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-adsorbent-industry-40-adoption-knowledge-ideas-hub-8vmhe/" target="_blank">Mineral Adsorbent Industry 4.0 Adoption</a></p>

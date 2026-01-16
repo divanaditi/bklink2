@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/x-ray-photoelectron-spectrograph-market-innovation-rk90f/" target="_blank">X-ray Photoelectron Spectrograph Market Innovation Landscape</a></p>

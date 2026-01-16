@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-hormones-industry-40-adoption-strategictrack-3cv0f/" target="_blank">Animal Hormones Industry 4.0 Adoption</a></p>

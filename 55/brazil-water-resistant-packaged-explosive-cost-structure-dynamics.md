@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-water-resistant-packaged-explosive-cost-structure-hq4gf/" target="_blank">Brazil Water Resistant Packaged Explosive Cost Structure Dynamics</a></p>

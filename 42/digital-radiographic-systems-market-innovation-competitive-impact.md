@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-radiographic-systems-market-innovation-competitive-2l6of/" target="_blank">Digital Radiographic Systems Market Innovation Competitive Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-risk-management-software-market-innovation-wbdsf/" target="_blank">Oil And Gas Risk Management Software Market Innovation Strategic Assessment</a></p>

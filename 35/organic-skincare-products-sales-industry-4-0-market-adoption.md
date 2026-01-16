@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-skincare-products-sales-industry-40-market-ndkoe/" target="_blank">Organic Skincare Products Sales Industry 4.0 Market Adoption</a></p>

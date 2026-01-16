@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-shippers-carriers-industry-40-adoption-analysis-21bif/" target="_blank">Wafer Shippers And Carriers Industry 4.0 Adoption Analysis</a></p>

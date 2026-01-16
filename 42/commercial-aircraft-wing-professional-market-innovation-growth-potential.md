@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-aircraft-wing-professional-market-qqnvf/" target="_blank">Commercial Aircraft Wing Professional Market Innovation Growth Potential</a></p>

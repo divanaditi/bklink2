@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-germicidal-wipe-market-decarbonization-pathways-9gvre/" target="_blank">Germany Germicidal Wipe Market Decarbonization Pathways</a></p>

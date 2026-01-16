@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-life-sciences-ito-industry-40-hf4df/" target="_blank">Healthcare And Life Sciences Ito Industry 4.0 Adoption Insights</a></p>

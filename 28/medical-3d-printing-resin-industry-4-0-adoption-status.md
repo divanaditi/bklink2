@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-3d-printing-resin-industry-40-adoption-hehwf/" target="_blank">Medical 3d Printing Resin Industry 4.0 Adoption Status</a></p>

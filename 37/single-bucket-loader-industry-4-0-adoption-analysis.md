@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-bucket-loader-industry-40-adoption-ubbtf/" target="_blank">Single Bucket Loader Industry 4.0 Adoption Analysis</a></p>

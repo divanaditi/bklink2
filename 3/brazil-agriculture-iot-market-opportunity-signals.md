@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-agriculture-iot-market-opportunity-signals-lexert-partners-eldgf/" target="_blank">Brazil Agriculture IoT Market Opportunity Signals</a></p>

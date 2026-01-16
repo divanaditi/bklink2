@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-fruit-powders-digital-maturity-assessment-lexiqk-lexal-global-azcze/" target="_blank">Italy Fruit Powders Digital Maturity Assessment</a></p>

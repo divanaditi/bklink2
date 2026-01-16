@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hcc-lithium-cobalt-oxide-battery-industry-4o3cf/" target="_blank">Hcc Lithium Cobalt Oxide Battery Industry 4.0 Adoption Trends</a></p>

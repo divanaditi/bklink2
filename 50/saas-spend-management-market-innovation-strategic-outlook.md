@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saas-spend-management-market-innovation-kkone/" target="_blank">Saas Spend Management Market Innovation Strategic Outlook</a></p>

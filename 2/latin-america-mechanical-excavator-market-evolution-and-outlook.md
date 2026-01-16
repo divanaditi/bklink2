@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mechanical-excavator-market-evolution-outlook-wzgif/" target="_blank">Latin America Mechanical Excavator Market Evolution and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-continuous-improvement-management-software-dmrif/" target="_blank">South Korea Continuous Improvement Management Software Market Industry Rivalry Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-diagnostic-reagent-market-opportunity-landscape-chavan-1dedf/" target="_blank">Singapore Diagnostic Reagent Market Opportunity Landscape</a></p>

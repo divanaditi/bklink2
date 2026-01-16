@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mask-inspectionreview-equipment-82xjf/" target="_blank">Singapore Mask Inspection/Review Equipment Market Competitive Maturity Assessment</a></p>

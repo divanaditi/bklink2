@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/opal-bracelet-industry-40-adoption-status-datafocusmarketreports-2swye/" target="_blank">Opal Bracelet Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-genomics-market-size-2026-roi-leaders-regions-aqj9f/" target="_blank">Plant Genomics Market Market Size 2026 | ROI, Leaders & Regions 2033</a></p>

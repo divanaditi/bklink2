@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kitchen-dining-furniture-professional-market-bufgf/" target="_blank">Kitchen & Dining Furniture Professional Market Innovation Forces Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/security-screening-systems-industry-40-adoption-outlook-ogrwf/" target="_blank">Security Screening Systems Industry 4.0 Adoption Outlook</a></p>

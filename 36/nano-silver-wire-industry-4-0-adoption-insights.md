@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-silver-wire-industry-40-adoption-insights-mkivf/" target="_blank">Nano Silver Wire Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-surf-kayaks-market-segments-revenue-cagr-v5fvf/" target="_blank">Europe Surf-kayaks Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-saas-based-billing-software-market-environmental-bq0tf/" target="_blank">Brazil Saas Based Billing Software Market Environmental Footprint Reduction</a></p>

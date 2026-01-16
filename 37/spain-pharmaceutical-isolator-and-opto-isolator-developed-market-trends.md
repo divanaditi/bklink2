@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-pharmaceutical-isolator-opto-isolator-developed-nroef/" target="_blank">Spain Pharmaceutical Isolator And Opto-isolator Developed Market Trends</a></p>

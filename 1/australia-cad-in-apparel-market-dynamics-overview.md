@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cad-apparel-market-dynamics-overview-elevate-ad-insight-ittzf/" target="_blank">Australia CAD in Apparel Market Dynamics Overview</a></p>

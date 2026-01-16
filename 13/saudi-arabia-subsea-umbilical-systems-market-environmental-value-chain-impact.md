@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-subsea-umbilical-systems-market-dkxjf/" target="_blank">Saudi Arabia Subsea Umbilical Systems Market Environmental Value Chain Impact</a></p>

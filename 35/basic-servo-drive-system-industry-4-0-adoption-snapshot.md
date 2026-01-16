@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/basic-servo-drive-system-industry-40-adoption-snapshot-xn4ye/" target="_blank">Basic Servo Drive System Industry 4.0 Adoption Snapshot</a></p>

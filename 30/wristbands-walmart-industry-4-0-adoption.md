@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wristbands-walmart-industry-40-adoption-innovatex-marketing-insight-fak1f/" target="_blank">Wristbands Walmart Industry 4.0 Adoption</a></p>

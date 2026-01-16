@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-molding-machine-industry-40-market-adoption-wqtrf/" target="_blank">Silicone Molding Machine Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-contact-based-biometric-system-market-executive-32oqf/" target="_blank">Brazil Contact based Biometric System Market Executive Market Direction</a></p>

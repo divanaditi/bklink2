@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-self-checkout-counter-market-direction-b7maf/" target="_blank">Middle East and Africa Self-checkout Counter Market Direction and Insights</a></p>

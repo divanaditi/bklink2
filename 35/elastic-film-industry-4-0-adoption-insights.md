@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/elastic-film-industry-40-adoption-insights-fpcbe/" target="_blank">Elastic Film Industry 4.0 Adoption Insights</a></p>

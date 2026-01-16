@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-gan-radio-frequency-gallium-nitride-market-oimkf/" target="_blank">Rf Gan (radio-frequency Gallium Nitride) Market Innovation Growth Drivers</a></p>

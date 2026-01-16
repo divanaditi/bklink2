@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-animal-capsule-industry-40-adoption-a1cef/" target="_blank">Non Animal Capsule Industry 4.0 Adoption Trends</a></p>

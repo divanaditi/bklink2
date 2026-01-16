@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-grease-pumps-industry-40-adoption-predictive-hubengine-wvtwf/" target="_blank">Mobile Grease Pumps Industry 4.0 Adoption</a></p>

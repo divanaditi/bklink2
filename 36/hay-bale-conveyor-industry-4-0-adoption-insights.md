@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hay-bale-conveyor-industry-40-adoption-insights-gyyuf/" target="_blank">Hay Bale Conveyor Industry 4.0 Adoption Insights</a></p>

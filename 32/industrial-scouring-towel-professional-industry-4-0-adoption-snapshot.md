@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-scouring-towel-professional-industry-40-9tucf/" target="_blank">Industrial Scouring Towel Professional Industry 4.0 Adoption Snapshot</a></p>

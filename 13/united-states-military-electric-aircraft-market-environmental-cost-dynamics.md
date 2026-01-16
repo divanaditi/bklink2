@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-military-electric-aircraft-94s1f/" target="_blank">United States Military Electric Aircraft Market Environmental Cost Dynamics</a></p>

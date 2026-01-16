@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zero-pressure-accumulation-conveyor-industry-gnybf/" target="_blank">Zero Pressure Accumulation Conveyor Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-reconfigurable-instrument-cluster-industry-cf3tf/" target="_blank">Automotive Reconfigurable Instrument Cluster Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotavirus-antigen-test-kit-industry-40-xwvhf/" target="_blank">Rotavirus Antigen Test Kit Industry 4.0 Adoption Trends</a></p>

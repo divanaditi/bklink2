@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-bluetooth-speakers-industry-40-adoption-bluemap-insights-r8uwf/" target="_blank">Non-bluetooth Speakers Industry 4.0 Adoption</a></p>

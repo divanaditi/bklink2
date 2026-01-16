@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oral-ct-industry-40-adoption-snapshot-synergy-works-strategy-qqjpf/" target="_blank">Oral Ct Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/125-trimethylpyrrole-cas-930-87-0-industry-40-adoption-vxznf/" target="_blank">1,2,5-trimethylpyrrole Cas 930-87-0 Industry 4.0 Adoption</a></p>

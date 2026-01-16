@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-manganese-lactate-buyer-behavior-transformation-ueq1f/" target="_blank">Spain Manganese Lactate Buyer Behavior Transformation</a></p>

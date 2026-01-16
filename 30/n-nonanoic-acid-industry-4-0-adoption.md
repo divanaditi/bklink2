@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-nonanoic-acid-industry-40-adoption-insightzenith-og1df/" target="_blank">N-nonanoic Acid Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-special-solder-paste-industry-40-adoption-ipq9f/" target="_blank">Led Special Solder Paste Industry 4.0 Adoption Trends</a></p>

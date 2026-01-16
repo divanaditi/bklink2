@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-industrial-automation-systems-1b3fe/" target="_blank">Integrated Industrial Automation Systems Industry 4.0 Adoption Outlook</a></p>

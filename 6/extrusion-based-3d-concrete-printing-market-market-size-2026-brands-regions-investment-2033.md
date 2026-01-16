@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extrusion-based-3d-concrete-printing-market-size-2zopf/" target="_blank">Extrusion-Based 3D Concrete Printing Market Market Size 2026 | Brands, Regions & Investment 2033</a></p>

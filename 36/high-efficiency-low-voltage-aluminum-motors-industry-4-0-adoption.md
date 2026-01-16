@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-efficiency-low-voltage-aluminum-motors-industry-iqwme/" target="_blank">High Efficiency Low-voltage Aluminum Motors Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/assembly-equipment-market-innovation-trajectory-outlook-dyhof/" target="_blank">Assembly Equipment Market Innovation Trajectory Outlook</a></p>

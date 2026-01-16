@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scada-softwares-market-innovation-opportunity-landscape-zhd2e/" target="_blank">Scada Softwares Market Innovation Opportunity Landscape</a></p>

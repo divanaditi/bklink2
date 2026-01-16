@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carding-willow-market-sustainability-v9nze/" target="_blank">Europe Carding Willow Market Sustainability Investment Trends</a></p>

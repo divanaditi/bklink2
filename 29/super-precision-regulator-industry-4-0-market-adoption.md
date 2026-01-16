@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-precision-regulator-industry-40-market-adoption-ccwpf/" target="_blank">Super Precision Regulator Industry 4.0 Market Adoption</a></p>

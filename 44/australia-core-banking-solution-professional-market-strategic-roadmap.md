@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-core-banking-solution-professional-market-amqnf/" target="_blank">Australia Core Banking Solution Professional Market Strategic Roadmap</a></p>

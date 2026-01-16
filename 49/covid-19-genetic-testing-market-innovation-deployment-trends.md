@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-genetic-testing-market-innovation-deployment-erqif/" target="_blank">Covid-19 Genetic Testing Market Innovation Deployment Trends</a></p>

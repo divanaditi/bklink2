@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sauna-heating-system-industry-40-adoption-evolvedgecraft-s8rgf/" target="_blank">Sauna Heating System Industry 4.0 Adoption</a></p>

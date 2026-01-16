@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-trans-2-decenoate-cas-7367-88-6-industry-molkc/" target="_blank">Ethyl Trans-2-decenoate Cas 7367-88-6 Industry 4.0 Adoption Analysis</a></p>

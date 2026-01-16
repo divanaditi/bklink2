@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-colors-market-ud84f/" target="_blank">Latin America Pharmaceutical Colors Market Structure Mapping</a></p>

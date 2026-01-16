@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-passenger-vehicle-carnet-b1huc/" target="_blank">Singapore Covid-19 Passenger Vehicle Carnet High-Growth Opportunities</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/call-recording-software-industry-40-adoption-snapshot-z7hbf/" target="_blank">Call Recording Software Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-cartridge-valve-market-sustainability-aouzf/" target="_blank">Singapore Industrial Cartridge Valve Market Sustainability Compliance Outlook</a></p>

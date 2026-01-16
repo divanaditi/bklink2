@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tattoo-removal-patch-stakeholder-perspectives-gauuc/" target="_blank">Singapore Tattoo Removal Patch Stakeholder Perspectives</a></p>

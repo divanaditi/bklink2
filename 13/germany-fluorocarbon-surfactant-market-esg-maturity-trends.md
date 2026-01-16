@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fluorocarbon-surfactant-market-esg-maturity-trends-0hipe/" target="_blank">Germany Fluorocarbon Surfactant Market ESG Maturity Trends</a></p>

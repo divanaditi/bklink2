@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-espresso-machine-industry-40-eq7of/" target="_blank">Automatic Espresso Machine Industry 4.0 Adoption Analysis</a></p>

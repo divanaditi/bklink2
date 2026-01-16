@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-3d-market-automation-process-optimization-meo3f/" target="_blank">South Korea Mobile 3D Market Automation Process Optimization</a></p>

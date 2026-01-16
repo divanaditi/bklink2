@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mpp20-active-pens-industry-40-market-adoption-xxyzf/" target="_blank">Mpp2.0 Active Pens Industry 4.0 Market Adoption</a></p>

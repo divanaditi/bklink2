@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclohexyl-vinyl-ether-industry-40-adoption-a4ymf/" target="_blank">Cyclohexyl Vinyl Ether Industry 4.0 Adoption Status</a></p>

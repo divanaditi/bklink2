@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-sub-acute-care-ventilators-market-omzff/" target="_blank">Brazil Sub acute Care Ventilators Market Readiness and Outlook</a></p>

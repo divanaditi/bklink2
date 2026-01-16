@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-acute-heart-failure-monitoring-device-market-sustainability-fofyf/" target="_blank">Japan Acute Heart Failure Monitoring Device Market Sustainability Governance Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boat-horns-industry-40-adoption-insights-insightwave-market-grwlf/" target="_blank">Boat Horns Industry 4.0 Adoption Insights</a></p>

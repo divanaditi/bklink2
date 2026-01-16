@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-roller-skating-professional-market-startup-landscape-fnh8f/" target="_blank">Brazil Roller Skating Professional Market Startup Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/women-fine-jewellery-industry-40-adoption-landscape-ihchf/" target="_blank">Women Fine Jewellery Industry 4.0 Adoption Landscape</a></p>

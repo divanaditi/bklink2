@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-mantel-market-strategic-overview-yq0bf/" target="_blank">Middle East and Africa Mantel Market Strategic Market Overview</a></p>

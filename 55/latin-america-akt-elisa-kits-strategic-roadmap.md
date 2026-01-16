@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-akt-elisa-kits-strategic-roadmap-bzx3f/" target="_blank">Latin America Akt Elisa Kits Strategic Roadmap</a></p>

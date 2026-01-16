@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-multiparameter-photometers-3jmff/" target="_blank">Middle East and Africa Multiparameter Photometers Market Executive Market Perspective</a></p>

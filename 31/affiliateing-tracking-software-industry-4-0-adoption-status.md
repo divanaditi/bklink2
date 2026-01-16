@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/affiliateing-tracking-software-industry-40-adoption-rj0kf/" target="_blank">Affiliateing Tracking Software Industry 4.0 Adoption Status</a></p>

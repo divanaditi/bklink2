@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-permanent-magnet-synchronous-pitch-motor-e6nbf/" target="_blank">Saudi Arabia Permanent Magnet Synchronous Pitch Motor Market ESG Impact Overview</a></p>

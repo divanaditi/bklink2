@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-construction-flooring-market-sn21e/" target="_blank">South Korea Construction Flooring Market AI Transformation Outlook</a></p>

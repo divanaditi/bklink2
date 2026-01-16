@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sulfur-fertilizers-professional-industry-40-adoption-ntstf/" target="_blank">Sulfur Fertilizers Professional Industry 4.0 Adoption Landscape</a></p>

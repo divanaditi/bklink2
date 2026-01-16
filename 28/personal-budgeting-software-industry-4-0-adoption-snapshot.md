@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-budgeting-software-industry-40-adoption-asp1f/" target="_blank">Personal Budgeting Software Industry 4.0 Adoption Snapshot</a></p>

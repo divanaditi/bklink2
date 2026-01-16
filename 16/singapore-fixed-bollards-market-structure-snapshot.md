@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fixed-bollards-market-structure-snapshot-k7tlf/" target="_blank">Singapore Fixed Bollards Market Structure Snapshot</a></p>

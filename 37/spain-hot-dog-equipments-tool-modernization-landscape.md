@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-hot-dog-equipments-tool-modernization-urzof/" target="_blank">Spain Hot Dog Equipments Tool Modernization Landscape</a></p>

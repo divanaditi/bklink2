@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-tubing-catheter-market-innovation-s9q2f/" target="_blank">Pharmaceutical Tubing & Catheter Market Innovation Technology Adoption</a></p>

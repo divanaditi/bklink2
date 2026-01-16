@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-food-high-pressure-processinghppequipment-revenue-wuvce/" target="_blank">Italy Food High Pressure Processing(hpp)equipment Revenue Model Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/histology-cassette-printer-industry-40-adoption-landscape-s4cle/" target="_blank">Histology Cassette Printer Industry 4.0 Adoption Landscape</a></p>

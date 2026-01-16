@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vibration-analysis-software-industry-qliif/" target="_blank">Vibration Analysis Software Industry 4.0 Adoption Outlook</a></p>

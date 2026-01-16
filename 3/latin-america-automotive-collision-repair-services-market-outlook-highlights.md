@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-collision-repair-services-jddmf/" target="_blank">Latin America Automotive Collision Repair Services Market Outlook Highlights</a></p>

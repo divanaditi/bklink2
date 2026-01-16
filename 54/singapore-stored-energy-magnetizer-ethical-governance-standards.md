@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-stored-energy-magnetizer-ethical-governance-vgsvc/" target="_blank">Singapore Stored-energy Magnetizer Ethical Governance Standards</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spectacle-frame-bridge-deformation-tester-industry-pm0lf/" target="_blank">Spectacle Frame Bridge Deformation Tester Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dimethyl-itaconate-cas-number-617-52-7-industry-gmuwf/" target="_blank">Dimethyl Itaconate (cas Number 617-52-7) Industry 4.0 Adoption Analysis</a></p>

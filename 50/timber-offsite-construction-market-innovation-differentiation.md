@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/timber-offsite-construction-market-innovation-ma6ge/" target="_blank">Timber Offsite Construction Market Innovation Differentiation</a></p>

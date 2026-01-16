@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chelated-selenium-industry-40-adoption-landscape-lexexd-systems-re5je/" target="_blank">Chelated Selenium Industry 4.0 Adoption Landscape</a></p>

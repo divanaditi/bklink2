@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pick-light-system-industry-40-adoption-2gpwe/" target="_blank">Pick To Light System Industry 4.0 Adoption Outlook</a></p>

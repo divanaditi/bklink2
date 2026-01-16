@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-antifreeze-industry-40-pfnne/" target="_blank">Commercial Vehicle Antifreeze Industry 4.0 Market Adoption</a></p>

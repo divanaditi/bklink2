@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contact-activated-lancet-industry-40-adoption-snapshot-b3qvf/" target="_blank">Contact-activated Lancet Industry 4.0 Adoption Snapshot</a></p>

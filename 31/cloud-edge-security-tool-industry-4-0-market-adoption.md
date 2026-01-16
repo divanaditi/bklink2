@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-edge-security-tool-industry-40-market-adoption-wowae/" target="_blank">Cloud Edge Security Tool Industry 4.0 Market Adoption</a></p>

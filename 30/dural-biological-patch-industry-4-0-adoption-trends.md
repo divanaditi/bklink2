@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dural-biological-patch-industry-40-adoption-trends-marketscope360-buoie/" target="_blank">Dural Biological Patch Industry 4.0 Adoption Trends</a></p>

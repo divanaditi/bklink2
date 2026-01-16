@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-vane-self-steering-system-industry-40-adoption-gscyf/" target="_blank">Wind Vane Self-steering System Industry 4.0 Adoption Outlook</a></p>

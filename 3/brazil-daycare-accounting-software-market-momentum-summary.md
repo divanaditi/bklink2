@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-daycare-accounting-software-market-momentum-summary-mqjbf/" target="_blank">Brazil Daycare Accounting Software Market Momentum Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-kitchen-market-innovation-digital-transformation-w00zf/" target="_blank">Integrated Kitchen Market Innovation Digital Transformation</a></p>

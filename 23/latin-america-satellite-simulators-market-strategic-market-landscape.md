@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-satellite-simulators-market-strategic-landscape-zdkzf/" target="_blank">Latin America Satellite Simulators Market Strategic Market Landscape</a></p>

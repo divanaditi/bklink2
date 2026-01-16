@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-baking-oven-industry-40-adoption-status-wqvrf/" target="_blank">Industrial Baking Oven Industry 4.0 Adoption Status</a></p>

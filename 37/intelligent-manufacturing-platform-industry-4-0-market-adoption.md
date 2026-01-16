@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-manufacturing-platform-industry-40-market-z1knf/" target="_blank">Intelligent Manufacturing Platform Industry 4.0 Market Adoption</a></p>

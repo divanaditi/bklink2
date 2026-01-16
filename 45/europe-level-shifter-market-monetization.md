@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-level-shifter-market-monetization-blog-brilliance-market-stepf/" target="_blank">Europe Level Shifter Market Monetization</a></p>

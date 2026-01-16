@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-subsea-hardware-market-roi-analysis-3z5pf/" target="_blank">United Kingdom Subsea Hardware Market ROI Analysis</a></p>

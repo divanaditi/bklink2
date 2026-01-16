@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unshielded-multi-core-cable-industry-40-adoption-trends-pixel-peaks-4wylf/" target="_blank">Unshielded Multi-core Cable Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/log-managements-industry-40-adoption-snapshot-peak-brand-growth-5i0de/" target="_blank">Log Managements Industry 4.0 Adoption Snapshot</a></p>

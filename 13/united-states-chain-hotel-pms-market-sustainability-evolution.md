@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-chain-hotel-pms-market-sustainability-jvghf/" target="_blank">United States Chain Hotel Pms Market Sustainability Evolution</a></p>

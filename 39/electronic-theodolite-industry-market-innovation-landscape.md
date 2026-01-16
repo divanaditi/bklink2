@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-theodolite-industry-market-innovation-ko4of/" target="_blank">Electronic Theodolite Industry Market Innovation Landscape</a></p>

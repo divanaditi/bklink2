@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/body-powder-industry-40-adoption-insights-wi3ve/" target="_blank">Body Powder Industry 4.0 Adoption Insights</a></p>

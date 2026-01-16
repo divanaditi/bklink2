@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-drive-wind-power-converter-industry-40-adoption-trendclysm-z8kbc/" target="_blank">Direct Drive Wind Power Converter Industry 4.0 Adoption</a></p>

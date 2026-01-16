@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-clinical-decision-support-solution-koibf/" target="_blank">Latin America Clinical Decision Support Solution Pricing Strategy Analysis</a></p>

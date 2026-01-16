@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-online-fundraising-tools-market-hu23e/" target="_blank">Latin America Online Fundraising Tools Market Competitive Forces Analysis</a></p>

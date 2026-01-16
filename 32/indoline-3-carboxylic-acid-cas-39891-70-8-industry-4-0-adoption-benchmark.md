@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoline-3-carboxylic-acid-cas-39891-70-8-industry-40-ap3zf/" target="_blank">Indoline-3-carboxylic Acid Cas 39891-70-8 Industry 4.0 Adoption Benchmark</a></p>

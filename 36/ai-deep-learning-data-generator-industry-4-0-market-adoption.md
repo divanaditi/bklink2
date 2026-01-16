@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-deep-learning-data-generator-industry-989af/" target="_blank">Ai Deep Learning Data Generator Industry 4.0 Market Adoption</a></p>

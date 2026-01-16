@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neighborhood-electric-vehicle-nev-market-size-2026-t3kgf/" target="_blank">Neighborhood Electric Vehicle (NEV) Market Market Size 2026 | ROI, Leaders & Regions 2033</a></p>

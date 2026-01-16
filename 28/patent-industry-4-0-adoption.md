@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patent-industry-40-adoption-datanavigatorinsightcraft-poyzf/" target="_blank">Patent Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-augmentative-alternative-communication-aac-teluf/" target="_blank">https://www.linkedin.com/pulse/europe-augmentative-alternative-communication-aac-teluf/</a></p>

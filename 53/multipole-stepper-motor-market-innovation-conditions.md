@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multipole-stepper-motor-market-innovation-conditions-5ksie/" target="_blank">Multipole Stepper Motor Market Innovation Conditions</a></p>

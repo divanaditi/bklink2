@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-welding-machinery-market-0lkzf/" target="_blank">Middle East and Africa Welding Machinery Market Direction Insights</a></p>

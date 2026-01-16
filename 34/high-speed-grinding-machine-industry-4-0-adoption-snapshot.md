@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-grinding-machine-industry-40-adoption-snapshot-6228e/" target="_blank">High Speed Grinding Machine Industry 4.0 Adoption Snapshot</a></p>

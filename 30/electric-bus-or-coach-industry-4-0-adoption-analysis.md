@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-bus-coach-industry-40-adoption-analysis-buzz-binary-gf0mf/" target="_blank">Electric Bus Or Coach Industry 4.0 Adoption Analysis</a></p>

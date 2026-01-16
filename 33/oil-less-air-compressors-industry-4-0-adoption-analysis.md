@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-less-air-compressors-industry-40-adoption-mcwjc/" target="_blank">Oil-less Air Compressors Industry 4.0 Adoption Analysis</a></p>

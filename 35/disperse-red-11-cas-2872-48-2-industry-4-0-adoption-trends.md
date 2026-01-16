@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disperse-red-11-cas-2872-48-2-industry-40-adoption-si0kf/" target="_blank">Disperse Red 11 Cas 2872-48-2 Industry 4.0 Adoption Trends</a></p>

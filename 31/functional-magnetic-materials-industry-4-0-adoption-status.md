@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-magnetic-materials-industry-vcfze/" target="_blank">Functional Magnetic Materials Industry 4.0 Adoption Status</a></p>

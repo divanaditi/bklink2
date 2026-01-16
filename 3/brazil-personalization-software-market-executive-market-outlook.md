@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-personalization-software-market-executive-outlook-hddff/" target="_blank">Brazil Personalization Software Market Executive Market Outlook</a></p>

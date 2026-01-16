@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-charging-gun-inlets-market-sustainability-cxayf/" target="_blank">United States Charging Gun Charging Inlets Market Sustainability Competitive Advantage</a></p>

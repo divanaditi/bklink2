@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-bass-industry-40-adoption-benchmark-datasage-market-mimqe/" target="_blank">Electric Bass Industry 4.0 Adoption Benchmark</a></p>

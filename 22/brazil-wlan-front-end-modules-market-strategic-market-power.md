@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wlan-front-end-modules-market-49cff/" target="_blank">Brazil WLAN Front-end Modules Market Strategic Market Power</a></p>

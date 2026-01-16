@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-doxycycline-hydrochloride-industry-40-adoption-7wshf/" target="_blank">Veterinary Doxycycline Hydrochloride Industry 4.0 Adoption</a></p>

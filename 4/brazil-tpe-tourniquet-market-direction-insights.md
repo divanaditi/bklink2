@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tpe-tourniquet-market-direction-insights-rethf/" target="_blank">Brazil TPE Tourniquet Market Direction Insights</a></p>

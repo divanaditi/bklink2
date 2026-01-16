@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-online-booking-platforms-market-strategic-qk6ne/" target="_blank">Latin America Online Booking Platforms Market Strategic Market Rivalry</a></p>

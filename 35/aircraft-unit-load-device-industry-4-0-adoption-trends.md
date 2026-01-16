@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-unit-load-device-industry-40-adoption-trends-9l8nf/" target="_blank">Aircraft Unit Load Device Industry 4.0 Adoption Trends</a></p>

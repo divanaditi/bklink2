@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/composite-honeycomb-core-sandwich-panels-industry-tlele/" target="_blank">Composite Honeycomb Core Sandwich Panels Industry 4.0 Adoption Insights</a></p>

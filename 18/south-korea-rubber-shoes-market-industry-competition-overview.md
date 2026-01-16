@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-rubber-shoes-market-industry-competition-4dgqf/" target="_blank">South Korea Rubber Shoes Market Industry Competition Overview</a></p>

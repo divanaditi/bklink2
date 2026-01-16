@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dredge-special-vessels-market-segments-fprzf/" target="_blank">Europe Dredge Special Vessels Market Market Segments, Revenue & CAGR 2026-2033</a></p>

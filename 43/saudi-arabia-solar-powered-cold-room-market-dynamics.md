@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-solar-powered-cold-room-market-dynamics-ug6ff/" target="_blank">Saudi Arabia Solar Powered Cold Room Market Dynamics</a></p>

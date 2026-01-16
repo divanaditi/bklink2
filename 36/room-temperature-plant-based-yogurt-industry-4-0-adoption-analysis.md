@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/room-temperature-plant-based-yogurt-industry-40-adoption-tvr6f/" target="_blank">Room Temperature Plant-based Yogurt Industry 4.0 Adoption Analysis</a></p>

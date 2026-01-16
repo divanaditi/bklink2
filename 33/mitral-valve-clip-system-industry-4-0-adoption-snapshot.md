@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mitral-valve-clip-system-industry-40-adoption-snapshot-scx6f/" target="_blank">Mitral Valve Clip System Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-adhesive-resin-solvent-based-adhesives-iwohf/" target="_blank">United States Adhesive Resin For Solvent-based Adhesives Market Landscape</a></p>

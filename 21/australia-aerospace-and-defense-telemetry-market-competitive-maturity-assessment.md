@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-aerospace-defense-telemetry-market-competitive-pxb4e/" target="_blank">Australia Aerospace and Defense Telemetry Market Competitive Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaria-rapid-diagnostic-tests-rdts-market-innovation-opportunity-1ihuf/" target="_blank">Malaria Rapid Diagnostic Tests Rdts Market Innovation Opportunity Landscape</a></p>

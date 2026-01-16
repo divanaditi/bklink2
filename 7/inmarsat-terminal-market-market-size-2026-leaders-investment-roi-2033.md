@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inmarsat-terminal-market-size-2026-leaders-gh2hf/" target="_blank">Inmarsat Terminal Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

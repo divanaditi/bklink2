@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/left-atrial-appendage-occluder-system-industry-40-adoption-fao9f/" target="_blank">Left Atrial Appendage Occluder System Industry 4.0 Adoption Status</a></p>

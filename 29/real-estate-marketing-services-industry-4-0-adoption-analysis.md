@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-estate-marketing-services-industry-40-adoption-analysis-9wvuf/" target="_blank">Real Estate Marketing Services Industry 4.0 Adoption Analysis</a></p>

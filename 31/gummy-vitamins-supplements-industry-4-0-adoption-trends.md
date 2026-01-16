@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gummy-vitamins-supplements-industry-40-adoption-vpqne/" target="_blank">Gummy Vitamins & Supplements Industry 4.0 Adoption Trends</a></p>

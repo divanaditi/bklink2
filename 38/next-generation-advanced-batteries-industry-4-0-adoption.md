@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-generation-advanced-batteries-industry-40-adoption-f06vf/" target="_blank">Next-generation Advanced Batteries Industry 4.0 Adoption</a></p>

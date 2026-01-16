@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harp-seal-oil-industry-40-adoption-snapshot-qjlif/" target="_blank">Harp Seal Oil Industry 4.0 Adoption Snapshot</a></p>

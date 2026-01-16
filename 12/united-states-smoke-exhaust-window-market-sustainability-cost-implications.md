@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-smoke-exhaust-window-market-sustainability-pr7uf/" target="_blank">United States Smoke Exhaust Window Market Sustainability Cost Implications</a></p>

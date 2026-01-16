@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-asphalt-plants-mixing-market-revenue-um7ce/" target="_blank">Europe Asphalt Plants (Asphalt Mixing Plants) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

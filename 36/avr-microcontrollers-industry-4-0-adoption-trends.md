@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/avr-microcontrollers-industry-40-adoption-y6jgf/" target="_blank">Avr Microcontrollers Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/midi-market-innovation-outlook-horizonlens-research-e0sjf/" target="_blank">Midi Market Innovation Outlook</a></p>

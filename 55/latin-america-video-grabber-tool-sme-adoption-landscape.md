@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-video-grabber-tool-sme-adoption-landscape-aks4f/" target="_blank">Latin America Video Grabber Tool SME Adoption Landscape</a></p>

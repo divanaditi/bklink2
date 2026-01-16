@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-consumer-smart-wearable-market-green-innovation-j010f/" target="_blank">Japan Consumer Smart Wearable Market Green Innovation Landscape</a></p>

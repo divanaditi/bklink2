@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-telehealth-market-telemedicine-segments-u3kwe/" target="_blank">Europe Telehealth Market & Telemedicine Market Market Segments, Demand & CAGR 2026-2033</a></p>

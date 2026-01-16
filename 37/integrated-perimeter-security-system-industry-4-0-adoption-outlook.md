@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-perimeter-security-system-industry-40-adoption-jzuif/" target="_blank">Integrated Perimeter Security System Industry 4.0 Adoption Outlook</a></p>

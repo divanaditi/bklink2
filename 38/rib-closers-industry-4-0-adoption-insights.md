@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rib-closers-industry-40-adoption-insights-quantyns-dynamics-jzswf/" target="_blank">Rib Closers Industry 4.0 Adoption Insights</a></p>

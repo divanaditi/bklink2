@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-collision-repair-market-innovation-outlook-qnc5e/" target="_blank">Electric Vehicle Collision Repair Market Innovation Outlook</a></p>

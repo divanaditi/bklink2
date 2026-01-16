@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-high-purity-aluminum-targets-risk-management-kav8e/" target="_blank">Italy High Purity Aluminum For Targets Risk Management Frameworks</a></p>

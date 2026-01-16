@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-prismatic-reflective-sheeting-industry-40-adoption-8sfwe/" target="_blank">Micro Prismatic Reflective Sheeting Industry 4.0 Adoption</a></p>

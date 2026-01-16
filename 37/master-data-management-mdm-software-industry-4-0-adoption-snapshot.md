@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/master-data-management-mdm-software-industry-40-adoption-2qqhc/" target="_blank">Master Data Management (mdm) Software Industry 4.0 Adoption Snapshot</a></p>

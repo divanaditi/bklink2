@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-edge-computing-hardware-professional-market-green-haayf/" target="_blank">Brazil Edge Computing Hardware Professional Market Green Value Chain Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/13-valent-pneumococcal-polysaccharide-conjugate-z7hcf/" target="_blank">13-valent Pneumococcal Polysaccharide Conjugate Vaccine (pcv13) Industry 4.0 Adoption Analysis</a></p>

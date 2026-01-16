@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frequency-conversion-speed-regulating-elevator-industry-ctjce/" target="_blank">Frequency Conversion Speed Regulating Elevator Industry 4.0 Market Adoption</a></p>

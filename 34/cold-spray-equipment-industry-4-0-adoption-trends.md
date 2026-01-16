@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cold-spray-equipment-industry-40-adoption-trends-lexexc-holdings-lxmme/" target="_blank">Cold Spray Equipment Industry 4.0 Adoption Trends</a></p>

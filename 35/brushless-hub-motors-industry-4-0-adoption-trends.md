@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushless-hub-motors-industry-40-adoption-trends-pw1mf/" target="_blank">Brushless Hub Motors Industry 4.0 Adoption Trends</a></p>

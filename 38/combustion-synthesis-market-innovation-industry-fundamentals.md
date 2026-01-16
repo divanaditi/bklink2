@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/combustion-synthesis-market-innovation-industry-fundamentals-1cumf/" target="_blank">Combustion Synthesis Market Innovation Industry Fundamentals</a></p>

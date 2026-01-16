@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-booster-industry-40-adoption-strategic-beaconspulse-rcfmf/" target="_blank">Skin Booster Industry 4.0 Adoption</a></p>

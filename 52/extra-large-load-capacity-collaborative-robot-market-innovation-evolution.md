@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extra-large-load-capacity-collaborative-robot-kv6ke/" target="_blank">Extra-large Load Capacity Collaborative Robot Market Innovation Evolution</a></p>

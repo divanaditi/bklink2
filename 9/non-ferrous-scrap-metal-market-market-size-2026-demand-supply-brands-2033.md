@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-ferrous-scrap-metal-market-size-2026-demand-nxspe/" target="_blank">Non-Ferrous Scrap Metal Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

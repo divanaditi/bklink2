@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-oleic-soybean-market-t0rsf/" target="_blank">Singapore High Oleic Soybean Market Industry Competitive Intensity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-antimicrobial-therapeutics-market-dwwze/" target="_blank">Latin America Antimicrobial Therapeutics Market Industry Competition Overview</a></p>

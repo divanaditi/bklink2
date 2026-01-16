@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-parking-guide-system-pgs-market-automation-bmjye/" target="_blank">Malaysia Automotive Parking Guide System (PGS) Market Automation Adoption Trends</a></p>

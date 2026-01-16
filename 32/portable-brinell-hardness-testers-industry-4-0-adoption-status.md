@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-brinell-hardness-testers-industry-iwmwf/" target="_blank">Portable Brinell Hardness Testers Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compressor-condensing-unit-industry-40-adoption-snapshot-6t9qf/" target="_blank">Compressor Condensing Unit Industry 4.0 Adoption Snapshot</a></p>

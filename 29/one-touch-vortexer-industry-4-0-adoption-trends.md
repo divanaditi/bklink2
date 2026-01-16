@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-touch-vortexer-industry-40-adoption-trends-lhqgf/" target="_blank">One-touch Vortexer Industry 4.0 Adoption Trends</a></p>

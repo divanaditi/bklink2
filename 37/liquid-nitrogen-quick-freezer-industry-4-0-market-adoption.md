@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-nitrogen-quick-freezer-industry-40-market-epync/" target="_blank">Liquid Nitrogen Quick Freezer Industry 4.0 Market Adoption</a></p>

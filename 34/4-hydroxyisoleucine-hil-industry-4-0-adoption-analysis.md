@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-hydroxyisoleucine-hil-industry-40-adoption-analysis-tvpuf/" target="_blank">4-hydroxyisoleucine (hil) Industry 4.0 Adoption Analysis</a></p>

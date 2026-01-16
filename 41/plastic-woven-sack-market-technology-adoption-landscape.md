@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-woven-sack-market-technology-adoption-landscape-p8ydf/" target="_blank">Plastic Woven Sack Market Technology Adoption Landscape</a></p>

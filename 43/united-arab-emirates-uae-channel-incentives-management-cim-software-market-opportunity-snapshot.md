@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-channel-incentives-wydgf/" target="_blank">United Arab Emirates (UAE) Channel Incentives Management (cim) Software Market Opportunity Snapshot</a></p>

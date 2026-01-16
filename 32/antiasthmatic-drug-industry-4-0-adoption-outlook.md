@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antiasthmatic-drug-industry-40-adoption-outlook-commerce-metrics-qlggf/" target="_blank">Antiasthmatic Drug Industry 4.0 Adoption Outlook</a></p>

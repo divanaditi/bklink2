@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tripolar-concentric-ring-electrode-tcre-market-bmpof/" target="_blank">Tripolar Concentric Ring Electrode (tcre) Market R&D Innovation Landscape</a></p>

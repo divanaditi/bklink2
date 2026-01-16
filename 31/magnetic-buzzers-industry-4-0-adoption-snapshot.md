@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-buzzers-industry-40-adoption-snapshot-lexexl-global-nsfne/" target="_blank">Magnetic Buzzers Industry 4.0 Adoption Snapshot</a></p>

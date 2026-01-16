@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-pet-dog-collar-industry-40-adoption-uhbyf/" target="_blank">Smart Pet Dog Collar Industry 4.0 Adoption Outlook</a></p>

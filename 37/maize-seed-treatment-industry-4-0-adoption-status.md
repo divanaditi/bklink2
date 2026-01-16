@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maize-seed-treatment-industry-40-adoption-status-uuvgc/" target="_blank">Maize Seed Treatment Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-legal-technology-market-segments-ig0re/" target="_blank">Europe Legal Technology Market Market Segments, Demand & CAGR 2026-2033</a></p>

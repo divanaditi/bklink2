@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2-methylpentane-isohexane-market-strategic-zjwrf/" target="_blank">Latin America 2-Methylpentane (Isohexane) Market Strategic Perspective</a></p>

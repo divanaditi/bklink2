@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-building-information-modelling-bim-market-ybfzf/" target="_blank">North America Building Information Modelling (BIM) Market Market Size 2026 | Tech, Demand & Leaders 2033</a></p>

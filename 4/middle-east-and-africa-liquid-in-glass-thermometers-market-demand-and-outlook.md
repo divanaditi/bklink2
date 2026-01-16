@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-liquid-glass-thermometers-market-6v2zf/" target="_blank">Middle East and Africa Liquid in Glass Thermometers Market Demand and Outlook</a></p>

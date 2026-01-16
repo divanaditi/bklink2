@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ambulatory-blood-pressure-monitor-abpm-zmjof/" target="_blank">Ambulatory Blood Pressure Monitor (abpm) Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dandelion-fluid-extract-industry-40-adoption-status-feaqf/" target="_blank">Dandelion Fluid Extract Industry 4.0 Adoption Status</a></p>

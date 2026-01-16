@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thin-client-system-market-industry-competition-hmvsf/" target="_blank">Singapore Thin Client System Market Industry Competition Mapping</a></p>

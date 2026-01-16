@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/superfine-glass-fiber-cotton-industry-40-adoption-7931f/" target="_blank">Superfine Glass Fiber Cotton Industry 4.0 Adoption Status</a></p>

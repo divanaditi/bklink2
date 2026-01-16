@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-porcineserum-market-sustainability-investment-60fqf/" target="_blank">Japan Porcineserum Market Sustainability Investment Outlook</a></p>

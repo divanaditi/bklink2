@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pallets-agriculture-gardening-industry-40-adoption-trends-ou6tf/" target="_blank">Pallets For Agriculture And Gardening Industry 4.0 Adoption Trends</a></p>

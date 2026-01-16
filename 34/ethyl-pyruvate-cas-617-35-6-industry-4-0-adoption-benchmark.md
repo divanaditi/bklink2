@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-pyruvate-cas-617-35-6-industry-f0yee/" target="_blank">Ethyl Pyruvate (cas 617-35-6) Industry 4.0 Adoption Benchmark</a></p>

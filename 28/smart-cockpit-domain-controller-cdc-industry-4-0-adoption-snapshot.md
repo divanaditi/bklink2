@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-cockpit-domain-controller-cdc-industry-v199f/" target="_blank">Smart Cockpit Domain Controller (cdc) Industry 4.0 Adoption Snapshot</a></p>

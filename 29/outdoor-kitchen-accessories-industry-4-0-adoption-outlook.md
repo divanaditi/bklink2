@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-kitchen-accessories-industry-40-adoption-tkkgf/" target="_blank">Outdoor Kitchen Accessories Industry 4.0 Adoption Outlook</a></p>

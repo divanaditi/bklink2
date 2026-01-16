@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nondestructive-testing-laser-systems-market-innovation-n8r1f/" target="_blank">Nondestructive Testing Laser Systems Market Innovation Technology Adoption</a></p>

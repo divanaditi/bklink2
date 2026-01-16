@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-small-scale-5-10-meter-length-recreational-i8kcf/" target="_blank">Spain Small Scale (5-10 Meter Length) Recreational Boat Market Environmental Innovation Pathways</a></p>

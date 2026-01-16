@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/volatile-organic-matter-analyzer-industry-a2pwf/" target="_blank">Volatile Organic Matter Analyzer Industry 4.0 Adoption Snapshot</a></p>

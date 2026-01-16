@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cold-storage-market-strategic-z2iif/" target="_blank">South Korea Cold Storage Market Strategic Rivalry Analysis</a></p>

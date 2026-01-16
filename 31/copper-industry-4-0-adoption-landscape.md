@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copper-industry-40-adoption-landscape-lexiqb-labs-utvxe/" target="_blank">Copper Industry 4.0 Adoption Landscape</a></p>

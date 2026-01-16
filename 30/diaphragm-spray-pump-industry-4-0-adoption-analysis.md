@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diaphragm-spray-pump-industry-40-adoption-analysis-uakcf/" target="_blank">Diaphragm Spray Pump Industry 4.0 Adoption Analysis</a></p>

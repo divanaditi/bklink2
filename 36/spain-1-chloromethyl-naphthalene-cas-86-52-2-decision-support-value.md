@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-1-chloromethyl-naphthalene-cas-86-52-2-fy4bf/" target="_blank">Spain 1-chloromethyl Naphthalene Cas 86-52-2 Decision Support Value</a></p>

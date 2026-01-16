@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-touch-digital-device-industry-40-adoption-ldpcf/" target="_blank">Multi Touch Digital Device Industry 4.0 Adoption Outlook</a></p>

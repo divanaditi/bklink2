@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/negative-pressure-wound-therapy-systems-market-innovation-psfwe/" target="_blank">Negative Pressure Wound Therapy Systems Market Innovation Forces Analysis</a></p>

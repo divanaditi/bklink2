@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aviation-food-trucks-industry-40-adoption-outlook-quanterr-dynamics-wnnnf/" target="_blank">Aviation Food Trucks Industry 4.0 Adoption Outlook</a></p>

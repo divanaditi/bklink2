@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-star-luxury-hotel-market-innovation-trajectory-outlook-sbmzf/" target="_blank">5 Star Luxury Hotel Market Innovation Trajectory Outlook</a></p>

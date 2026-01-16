@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cashier-counting-machine-market-strategic-f20yf/" target="_blank">South Korea Cashier Counting Machine Market Strategic Competitive Environment</a></p>

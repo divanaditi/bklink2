@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arc-welding-robots-industry-40-adoption-r13be/" target="_blank">Arc Welding Robots Industry 4.0 Adoption Trends</a></p>

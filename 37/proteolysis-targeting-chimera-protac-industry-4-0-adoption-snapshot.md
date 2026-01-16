@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/proteolysis-targeting-chimera-protac-industry-40-9oj9f/" target="_blank">Proteolysis Targeting Chimera (protac) Industry 4.0 Adoption Snapshot</a></p>

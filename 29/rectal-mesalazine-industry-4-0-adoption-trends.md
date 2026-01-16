@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rectal-mesalazine-industry-40-adoption-trends-apex-catalyst-market-9cqff/" target="_blank">Rectal Mesalazine Industry 4.0 Adoption Trends</a></p>

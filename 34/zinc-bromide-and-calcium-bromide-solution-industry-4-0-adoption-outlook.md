@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-bromide-calcium-solution-industry-40-adoption-lxshf/" target="_blank">Zinc Bromide And Calcium Bromide Solution Industry 4.0 Adoption Outlook</a></p>

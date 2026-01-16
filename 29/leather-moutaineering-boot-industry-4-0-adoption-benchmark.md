@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leather-moutaineering-boot-industry-40-adoption-benchmark-4krrf/" target="_blank">Leather Moutaineering Boot Industry 4.0 Adoption Benchmark</a></p>

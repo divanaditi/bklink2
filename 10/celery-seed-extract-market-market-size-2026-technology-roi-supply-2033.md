@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/celery-seed-extract-market-size-2026-technology-ctyof/" target="_blank">Celery Seed Extract Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

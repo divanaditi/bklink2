@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-pharmacy-management-system-stakeholder-be4ye/" target="_blank">Italy Pharmacy Management System Stakeholder Perspectives</a></p>

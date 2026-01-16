@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-portals-doorways-corridors-industry-usorf/" target="_blank">Rfid Portals For Doorways And Corridors Industry 4.0 Adoption Outlook</a></p>

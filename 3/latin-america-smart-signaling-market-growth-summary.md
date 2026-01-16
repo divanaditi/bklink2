@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-signaling-market-growth-summary-optiiqn-group-7j6nf/" target="_blank">Latin America Smart Signaling Market Growth Summary</a></p>

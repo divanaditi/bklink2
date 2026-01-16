@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-seal-terminal-industry-40-adoption-status-ncbsf/" target="_blank">Heat Seal Terminal Industry 4.0 Adoption Status</a></p>

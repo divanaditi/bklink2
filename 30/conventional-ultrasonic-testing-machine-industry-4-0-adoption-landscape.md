@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conventional-ultrasonic-testing-machine-industry-40-cpw6e/" target="_blank">Conventional Ultrasonic Testing Machine Industry 4.0 Adoption Landscape</a></p>

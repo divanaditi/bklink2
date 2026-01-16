@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automatic-platform-screen-doors-jttvf/" target="_blank">Singapore Automatic Platform Screen Doors Market Power Analysis</a></p>

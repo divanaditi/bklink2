@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slurry-valve-industry-40-adoption-benchmark-viral-vortexes-ecbbf/" target="_blank">Slurry Valve Industry 4.0 Adoption Benchmark</a></p>

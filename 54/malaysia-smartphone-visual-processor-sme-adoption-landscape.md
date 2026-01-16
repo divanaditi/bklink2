@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-smartphone-visual-processor-sme-adoption-mlhfc/" target="_blank">Malaysia Smartphone Visual Processor SME Adoption Landscape</a></p>

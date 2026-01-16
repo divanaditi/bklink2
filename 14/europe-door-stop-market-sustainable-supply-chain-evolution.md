@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-door-stop-market-sustainable-supply-wssre/" target="_blank">Europe Door Stop Market Sustainable Supply Chain Evolution</a></p>

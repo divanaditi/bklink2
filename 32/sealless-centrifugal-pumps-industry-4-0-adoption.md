@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sealless-centrifugal-pumps-industry-40-adoption-prisminsightforge-6gtlf/" target="_blank">Sealless Centrifugal Pumps Industry 4.0 Adoption</a></p>

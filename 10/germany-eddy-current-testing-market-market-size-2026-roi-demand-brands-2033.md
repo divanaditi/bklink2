@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-eddy-current-testing-market-size-2026-roi-amikf/" target="_blank">Germany Eddy Current Testing Market Market Size 2026 | ROI, Demand & Brands 2033</a></p>

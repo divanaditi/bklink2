@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-root-scanning-system-platform-innovation-c7fmf/" target="_blank">Australia Root Scanning System Platform Innovation Trends</a></p>

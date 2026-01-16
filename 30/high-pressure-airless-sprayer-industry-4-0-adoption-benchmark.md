@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-airless-sprayer-industry-40-adoption-0hfze/" target="_blank">High Pressure Airless Sprayer Industry 4.0 Adoption Benchmark</a></p>

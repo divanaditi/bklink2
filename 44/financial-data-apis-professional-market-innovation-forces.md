@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/financial-data-apis-professional-market-innovation-nrrlf/" target="_blank">Financial Data Apis Professional Market Innovation Forces</a></p>

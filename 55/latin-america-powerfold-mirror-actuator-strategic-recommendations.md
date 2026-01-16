@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-powerfold-mirror-actuator-strategic-recommendations-m3rkf/" target="_blank">Latin America Powerfold Mirror Actuator Strategic Recommendations</a></p>

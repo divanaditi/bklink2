@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connected-emergency-lighting-industry-40-adoption-zrozf/" target="_blank">Connected Emergency Lighting Industry 4.0 Adoption Outlook</a></p>

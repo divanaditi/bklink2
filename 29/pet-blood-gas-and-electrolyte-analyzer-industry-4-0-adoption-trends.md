@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-blood-gas-electrolyte-analyzer-industry-ugzrf/" target="_blank">Pet Blood Gas And Electrolyte Analyzer Industry 4.0 Adoption Trends</a></p>

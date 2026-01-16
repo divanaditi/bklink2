@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gi-videoscope-market-innovation-conditions-truetrends-analytics-qmodf/" target="_blank">Gi Videoscope Market Innovation Conditions</a></p>

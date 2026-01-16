@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-private-public-cloud-financial-services-jm6bf/" target="_blank">South Korea Private and Public Cloud in Financial Services Market Industry Competitive Balance</a></p>

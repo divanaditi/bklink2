@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-sic-mosfet-industry-40-market-lodaf/" target="_blank">Automotive Sic Mosfet Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-socket-wrench-market-environmental-innovation-ceoaf/" target="_blank">Spain Socket Wrench Market Environmental Innovation Pathways</a></p>

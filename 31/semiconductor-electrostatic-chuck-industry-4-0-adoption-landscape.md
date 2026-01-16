@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-electrostatic-chuck-industry-40-adoption-landscape-ovype/" target="_blank">Semiconductor Electrostatic Chuck Industry 4.0 Adoption Landscape</a></p>

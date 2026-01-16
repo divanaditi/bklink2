@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/party-latex-balloons-industry-40-adoption-landscape-n3cgf/" target="_blank">Party Latex Balloons Industry 4.0 Adoption Landscape</a></p>

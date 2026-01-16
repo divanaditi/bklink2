@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-inspection-machines-market-competitive-niv2f/" target="_blank">Malaysia Inspection Machines Market Competitive Structure Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-meters-district-heating-systems-industry-xlmvf/" target="_blank">Smart Meters For District Heating Systems Industry 4.0 Adoption Snapshot</a></p>

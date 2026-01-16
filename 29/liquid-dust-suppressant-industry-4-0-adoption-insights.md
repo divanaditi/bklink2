@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-dust-suppressant-industry-40-adoption-insights-z2quf/" target="_blank">Liquid Dust Suppressant Industry 4.0 Adoption Insights</a></p>

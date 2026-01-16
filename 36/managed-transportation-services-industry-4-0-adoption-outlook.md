@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/managed-transportation-services-industry-40-adoption-9cztf/" target="_blank">Managed Transportation Services Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prefabricated-kitchen-units-industry-40-adoption-insights-hdkyf/" target="_blank">Prefabricated Kitchen Units Industry 4.0 Adoption Insights</a></p>

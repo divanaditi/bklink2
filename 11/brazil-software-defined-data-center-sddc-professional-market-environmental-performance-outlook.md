@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-software-defined-data-center-sddc-professional-y7nof/" target="_blank">Brazil Software Defined Data Center (sddc) Professional Market Environmental Performance Outlook</a></p>

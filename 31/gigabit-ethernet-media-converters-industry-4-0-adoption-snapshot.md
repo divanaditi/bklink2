@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gigabit-ethernet-media-converters-industry-40-adoption-r8swe/" target="_blank">Gigabit Ethernet Media Converters Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-analytics-platform-professional-l1ref/" target="_blank">Brazil Analytics Platform Professional Market Sustainability Differentiation</a></p>

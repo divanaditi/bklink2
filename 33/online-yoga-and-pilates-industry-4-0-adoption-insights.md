@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-yoga-pilates-industry-40-adoption-insights-optiixq-partners-hkgef/" target="_blank">Online Yoga And Pilates Industry 4.0 Adoption Insights</a></p>

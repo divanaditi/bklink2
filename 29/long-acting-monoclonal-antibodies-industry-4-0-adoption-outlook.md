@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-acting-monoclonal-antibodies-industry-40-adoption-xbhxf/" target="_blank">Long-acting Monoclonal Antibodies Industry 4.0 Adoption Outlook</a></p>

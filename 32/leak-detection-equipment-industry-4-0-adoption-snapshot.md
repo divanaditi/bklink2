@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leak-detection-equipment-industry-40-adoption-snapshot-rbpwf/" target="_blank">Leak Detection Equipment Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/span-60-industry-40-adoption-trends-marketsense-analytics-nnnaf/" target="_blank">Span 60 Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-connected-tvs-industry-40-adoption-benchmark-31lrf/" target="_blank">Smart And Connected Tvs Industry 4.0 Adoption Benchmark</a></p>

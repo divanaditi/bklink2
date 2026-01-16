@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbonless-paper-industry-40-adoption-trends-vyete/" target="_blank">Carbonless Paper Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-pressure-processing-hpp-food-market-abk8f/" target="_blank">Singapore High Pressure Processing (HPP) Food Market Scope Overview</a></p>

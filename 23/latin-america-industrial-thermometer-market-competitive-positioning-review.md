@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-thermometer-market-competitive-tykvf/" target="_blank">Latin America Industrial Thermometer Market Competitive Positioning Review</a></p>

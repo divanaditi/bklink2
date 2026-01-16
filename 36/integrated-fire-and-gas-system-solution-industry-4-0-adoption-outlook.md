@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-fire-gas-system-solution-me9xf/" target="_blank">Integrated Fire And Gas System Solution Industry 4.0 Adoption Outlook</a></p>

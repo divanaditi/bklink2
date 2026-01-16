@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-residential-real-estate-market-strategic-signals-bavgf/" target="_blank">Brazil Residential Real Estate Market Strategic Signals</a></p>

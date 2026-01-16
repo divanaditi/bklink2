@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-foaming-agents-industry-40-adoption-vytte/" target="_blank">High Performance Foaming Agents Industry 4.0 Adoption Snapshot</a></p>

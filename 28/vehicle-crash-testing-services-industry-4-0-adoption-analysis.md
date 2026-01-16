@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-crash-testing-services-industry-40-adoption-mkoxf/" target="_blank">Vehicle Crash Testing Services Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-paralleling-system-market-share-neurogauge-insights-sbsqf/" target="_blank">Europe Korea Paralleling System Market Share</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biocompatible-3d-printing-polymer-industry-rwsuf/" target="_blank">Biocompatible 3d Printing Polymer Industry 4.0 Adoption Trends</a></p>

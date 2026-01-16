@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subsea-wellhead-connector-industry-40-adoption-b8hqf/" target="_blank">Subsea Wellhead Connector Industry 4.0 Adoption Status</a></p>

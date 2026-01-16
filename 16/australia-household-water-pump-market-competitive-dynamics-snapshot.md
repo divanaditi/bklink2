@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-household-water-pump-market-competitive-dynamics-8w6rf/" target="_blank">Australia Household Water Pump Market Competitive Dynamics Snapshot</a></p>

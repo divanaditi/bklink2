@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clean-labelled-food-additives-industry-40-adoption-snapshot-q2p7e/" target="_blank">Clean Labelled Food Additives Industry 4.0 Adoption Snapshot</a></p>

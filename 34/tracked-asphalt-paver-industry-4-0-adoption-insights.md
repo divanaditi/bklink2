@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tracked-asphalt-paver-industry-40-adoption-insights-cvvef/" target="_blank">Tracked Asphalt Paver Industry 4.0 Adoption Insights</a></p>

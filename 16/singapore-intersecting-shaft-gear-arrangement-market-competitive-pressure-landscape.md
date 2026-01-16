@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intersecting-shaft-gear-arrangement-2yjrf/" target="_blank">Singapore Intersecting Shaft Gear Arrangement Market Competitive Pressure Landscape</a></p>

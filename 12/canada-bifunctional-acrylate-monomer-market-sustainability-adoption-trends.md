@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-bifunctional-acrylate-monomer-market-2i0lf/" target="_blank">Canada Bifunctional Acrylate Monomer Market Sustainability Adoption Trends</a></p>

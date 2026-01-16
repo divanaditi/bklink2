@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-outdoor-chair-market-innovation-value-creation-gocqe/" target="_blank">Aluminum Outdoor Chair Market Innovation Value Creation</a></p>

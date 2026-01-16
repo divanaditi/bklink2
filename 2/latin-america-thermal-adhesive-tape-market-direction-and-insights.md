@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermal-adhesive-tape-market-w2p8f/" target="_blank">Latin America Thermal Adhesive Tape Market Direction and Insights</a></p>

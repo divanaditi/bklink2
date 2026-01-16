@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-sterile-sample-bag-investment-y15if/" target="_blank">Latin America Medical Sterile Sample Bag Investment Landscape Overview</a></p>

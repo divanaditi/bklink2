@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tents-membrane-market-dynamics-oum9f/" target="_blank">Middle East and Africa Tents Membrane Market Dynamics Overview</a></p>

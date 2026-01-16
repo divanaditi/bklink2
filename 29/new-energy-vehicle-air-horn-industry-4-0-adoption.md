@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/new-energy-vehicle-air-horn-industry-40-adoption-stratali-dynamics-mzbrf/" target="_blank">New Energy Vehicle Air Horn Industry 4.0 Adoption</a></p>

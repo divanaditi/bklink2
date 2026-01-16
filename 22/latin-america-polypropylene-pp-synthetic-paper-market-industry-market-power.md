@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polypropylene-pp-synthetic-paper-market-pprbf/" target="_blank">Latin America Polypropylene (PP) Synthetic Paper Market Industry Market Power</a></p>

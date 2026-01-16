@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adhesives-sealants-wind-blade-market-innovation-sustainability-xxkfe/" target="_blank">Adhesives & Sealants For Wind Blade Market Innovation Sustainability Trends</a></p>

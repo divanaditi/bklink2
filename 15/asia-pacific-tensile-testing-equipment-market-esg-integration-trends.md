@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-tensile-testing-equipment-market-esg-integration-fqocf/" target="_blank">Asia Pacific Tensile Testing Equipment Market ESG Integration Trends</a></p>

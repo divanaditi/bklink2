@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-solid-state-thin-film-lithium-ion-battery-neiof/" target="_blank">All Solid State Thin-film Lithium-ion Battery Industry 4.0 Adoption Trends</a></p>

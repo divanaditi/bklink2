@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-floor-mat-industry-40-adoption-u81wf/" target="_blank">Plastic Floor Mat Industry 4.0 Adoption Insights</a></p>

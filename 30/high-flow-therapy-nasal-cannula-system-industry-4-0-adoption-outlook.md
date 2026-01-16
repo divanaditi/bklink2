@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-flow-therapy-nasal-cannula-system-industry-40-adoption-6na4e/" target="_blank">High Flow Therapy Nasal Cannula System Industry 4.0 Adoption Outlook</a></p>

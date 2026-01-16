@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-film-inspection-machines-decision-support-value-qfa4f/" target="_blank">Australia Film Inspection Machines Decision Support Value</a></p>

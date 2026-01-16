@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wide-angle-camera-module-industry-40-adoption-trends-nzkof/" target="_blank">Wide Angle Camera Module Industry 4.0 Adoption Trends</a></p>

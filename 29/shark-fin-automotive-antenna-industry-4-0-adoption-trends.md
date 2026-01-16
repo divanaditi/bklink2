@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shark-fin-automotive-antenna-industry-40-adoption-trends-97iif/" target="_blank">Shark Fin Automotive Antenna Industry 4.0 Adoption Trends</a></p>

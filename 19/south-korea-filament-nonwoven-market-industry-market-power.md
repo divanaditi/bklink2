@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-filament-nonwoven-market-industry-power-kghdf/" target="_blank">South Korea Filament Nonwoven Market Industry Market Power</a></p>

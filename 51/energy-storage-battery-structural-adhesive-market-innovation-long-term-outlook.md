@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-battery-structural-adhesive-market-innovation-1c4tf/" target="_blank">Energy Storage Battery Structural Adhesive Market Innovation Long-Term Outlook</a></p>

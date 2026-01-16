@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-cmos-image-sensor-industry-40-adoption-snapshot-wfb7e/" target="_blank">High Performance Cmos Image Sensor Industry 4.0 Adoption Snapshot</a></p>

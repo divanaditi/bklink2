@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-incident-command-system-market-environmental-iiwpf/" target="_blank">Canada Incident Command System Market Environmental Adaptation Strategies</a></p>

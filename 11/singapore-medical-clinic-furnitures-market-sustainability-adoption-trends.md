@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-medical-clinic-furnitures-market-sustainability-ogtnf/" target="_blank">Singapore Medical Clinic Furnitures Market Sustainability Adoption Trends</a></p>

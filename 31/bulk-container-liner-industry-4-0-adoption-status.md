@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bulk-container-liner-industry-40-adoption-status-89jfe/" target="_blank">Bulk Container Liner Industry 4.0 Adoption Status</a></p>

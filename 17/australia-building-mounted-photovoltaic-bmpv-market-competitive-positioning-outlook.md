@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-building-mounted-photovoltaic-bmpv-market-nurnf/" target="_blank">Australia Building Mounted Photovoltaic (BMPV) Market Competitive Positioning Outlook</a></p>

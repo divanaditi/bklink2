@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromagnetic-switches-industry-40-adoption-junif/" target="_blank">Electromagnetic Switches Industry 4.0 Adoption Benchmark</a></p>

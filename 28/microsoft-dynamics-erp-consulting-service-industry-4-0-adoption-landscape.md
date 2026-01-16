@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microsoft-dynamics-erp-consulting-service-industry-40-jvdcf/" target="_blank">Microsoft Dynamics Erp Consulting Service Industry 4.0 Adoption Landscape</a></p>

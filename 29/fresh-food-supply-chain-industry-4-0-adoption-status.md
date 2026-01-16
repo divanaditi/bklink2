@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fresh-food-supply-chain-industry-40-adoption-status-hmj6f/" target="_blank">Fresh Food Supply Chain Industry 4.0 Adoption Status</a></p>

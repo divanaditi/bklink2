@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-compact-power-equipment-market-opportunity-yrtef/" target="_blank">Australia Compact Power Equipment Market Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-carbon-footprint-management-fnzzf/" target="_blank">United Arab Emirates (UAE) Carbon Footprint Management Certification Market Cost Structure</a></p>

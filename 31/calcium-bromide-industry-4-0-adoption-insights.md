@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calcium-bromide-industry-40-adoption-insights-greenwatt-research-qhple/" target="_blank">Calcium Bromide Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-4-methoxy-2-oxo-12-dihydro-pyridine-3-carbonitrile-kj09f/" target="_blank">Singapore 4-methoxy-2-oxo-1,2-dihydro-pyridine-3-carbonitrile Cas 21642-98-8 Market Drivers</a></p>

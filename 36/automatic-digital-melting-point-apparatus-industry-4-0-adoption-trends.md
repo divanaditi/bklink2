@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-digital-melting-point-apparatus-ky6qf/" target="_blank">Automatic Digital Melting Point Apparatus Industry 4.0 Adoption Trends</a></p>

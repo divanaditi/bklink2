@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-water-soluble-resin-market-environmental-transition-dwoif/" target="_blank">Asia Pacific Water Soluble Resin Market Environmental Transition Risks</a></p>

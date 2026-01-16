@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dichloroethane-edc-industry-40-adoption-trends-kdwge/" target="_blank">Dichloroethane (edc) Industry 4.0 Adoption Trends</a></p>

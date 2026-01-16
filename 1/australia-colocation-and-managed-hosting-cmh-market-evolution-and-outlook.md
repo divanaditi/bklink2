@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-colocation-managed-hosting-cmh-market-ytshf/" target="_blank">Australia Colocation and Managed Hosting (CMH) Market Evolution and Outlook</a></p>

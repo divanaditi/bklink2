@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-video-slot-machines-market-competitive-evolution-eaepe/" target="_blank">Brazil Video Slot Machines Market Competitive Evolution</a></p>

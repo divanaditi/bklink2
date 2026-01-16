@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hit-to-lead-h2l-service-industry-40-adoption-trends-7bqmf/" target="_blank">Hit-to-lead (h2l) Service Industry 4.0 Adoption Trends</a></p>

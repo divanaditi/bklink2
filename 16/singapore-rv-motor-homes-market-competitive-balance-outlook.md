@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rv-motor-homes-market-competitive-balance-outlook-o0t4f/" target="_blank">Singapore RV & Motor Homes Market Competitive Balance Outlook</a></p>

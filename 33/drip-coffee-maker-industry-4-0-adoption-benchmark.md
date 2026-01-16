@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drip-coffee-maker-industry-40-adoption-benchmark-yvchf/" target="_blank">Drip Coffee Maker Industry 4.0 Adoption Benchmark</a></p>

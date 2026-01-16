@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-event-management-tools-market-forces-overview-xavof/" target="_blank">Brazil Event Management Tools Market Forces Overview</a></p>

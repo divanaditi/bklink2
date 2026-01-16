@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-video-surveillance-industry-40-adoption-wlnxe/" target="_blank">Hybrid Video Surveillance Industry 4.0 Adoption Insights</a></p>

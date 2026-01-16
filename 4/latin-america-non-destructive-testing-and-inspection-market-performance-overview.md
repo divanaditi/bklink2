@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-destructive-testing-inspection-market-performance-oalvf/" target="_blank">Latin America Non-Destructive Testing and Inspection Market Performance Overview</a></p>

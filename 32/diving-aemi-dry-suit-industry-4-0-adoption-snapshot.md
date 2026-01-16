@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diving-aemi-dry-suit-industry-40-adoption-uvmmf/" target="_blank">Diving Aemi-dry Suit Industry 4.0 Adoption Snapshot</a></p>

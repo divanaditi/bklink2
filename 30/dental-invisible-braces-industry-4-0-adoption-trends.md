@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-invisible-braces-industry-40-adoption-t30lf/" target="_blank">Dental Invisible Braces Industry 4.0 Adoption Trends</a></p>

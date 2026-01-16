@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wingsuits-market-strategic-rivalry-landscape-2o5pf/" target="_blank">Singapore Wingsuits Market Strategic Rivalry Landscape</a></p>

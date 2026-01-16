@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inorganic-antiblock-additives-industry-40-adoption-ng2ff/" target="_blank">Inorganic Antiblock Additives Industry 4.0 Adoption Snapshot</a></p>

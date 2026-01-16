@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transvenous-implantable-cardioverter-defibrillator-rkuhf/" target="_blank">Transvenous Implantable Cardioverter Defibrillator Industry 4.0 Market Adoption</a></p>

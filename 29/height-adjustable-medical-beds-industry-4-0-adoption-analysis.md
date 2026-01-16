@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/height-adjustable-medical-beds-industry-40-adoption-mvf8f/" target="_blank">Height-adjustable Medical Beds Industry 4.0 Adoption Analysis</a></p>

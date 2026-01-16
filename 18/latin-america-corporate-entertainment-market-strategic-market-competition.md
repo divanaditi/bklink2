@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-corporate-entertainment-market-strategic-ipane/" target="_blank">Latin America Corporate Entertainment Market Strategic Market Competition</a></p>

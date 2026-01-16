@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wet-desiccation-atmospheric-water-generator-0cwwf/" target="_blank">Singapore Wet Desiccation Atmospheric Water Generator (AWG) Market High-Level Market Overview</a></p>

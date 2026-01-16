@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-pupillometer-industry-40-adoption-olnle/" target="_blank">Electronic Pupillometer Industry 4.0 Adoption Snapshot</a></p>

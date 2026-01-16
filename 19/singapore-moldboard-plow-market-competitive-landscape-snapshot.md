@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-moldboard-plow-market-competitive-8688f/" target="_blank">Singapore Moldboard Plow Market Competitive Landscape Snapshot</a></p>

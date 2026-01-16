@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-ride-on-floor-scrubber-industry-40-adoption-8t16c/" target="_blank">Large Ride-on Floor Scrubber Industry 4.0 Adoption Status</a></p>

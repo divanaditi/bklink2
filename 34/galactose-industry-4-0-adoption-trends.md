@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/galactose-industry-40-adoption-trends-lexiqh-network-boaoe/" target="_blank">Galactose Industry 4.0 Adoption Trends</a></p>

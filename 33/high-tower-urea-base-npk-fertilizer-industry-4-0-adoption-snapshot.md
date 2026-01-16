@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-tower-urea-base-npk-fertilizer-industry-40-mmiff/" target="_blank">High Tower Urea Base Npk Fertilizer Industry 4.0 Adoption Snapshot</a></p>

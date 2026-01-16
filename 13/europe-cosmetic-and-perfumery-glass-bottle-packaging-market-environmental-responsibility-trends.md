@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cosmetic-perfumery-glass-bottle-packaging-market-dgkne/" target="_blank">Europe Cosmetic And Perfumery Glass Bottle Packaging Market Environmental Responsibility Trends</a></p>

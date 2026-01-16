@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-embedded-systems-market-automation-pszge/" target="_blank">Singapore Industrial Embedded Systems Market Automation Maturity Outlook</a></p>

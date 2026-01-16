@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vapor-barrier-tape-market-09rwf/" target="_blank">Middle East and Africa Vapor Barrier Tape Market Opportunity Summary</a></p>

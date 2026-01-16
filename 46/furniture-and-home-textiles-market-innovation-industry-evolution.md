@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/furniture-home-textiles-market-innovation-industry-evolution-dfcdf/" target="_blank">Furniture And Home Textiles Market Innovation Industry Evolution</a></p>

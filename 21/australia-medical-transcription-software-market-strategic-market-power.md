@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-medical-transcription-software-mbsxe/" target="_blank">Australia Medical Transcription Software Market Strategic Market Power</a></p>

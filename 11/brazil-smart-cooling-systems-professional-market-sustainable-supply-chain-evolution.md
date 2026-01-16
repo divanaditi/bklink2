@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-cooling-systems-professional-market-sustainable-s62mf/" target="_blank">Brazil Smart Cooling Systems Professional Market Sustainable Supply Chain Evolution</a></p>

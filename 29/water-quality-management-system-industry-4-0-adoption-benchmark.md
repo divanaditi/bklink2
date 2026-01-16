@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-quality-management-system-industry-40-adoption-ouduf/" target="_blank">Water Quality Management System Industry 4.0 Adoption Benchmark</a></p>

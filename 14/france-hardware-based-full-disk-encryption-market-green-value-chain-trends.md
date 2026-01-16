@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hardware-based-full-disk-encryption-umm8e/" target="_blank">France Hardware-based Full Disk Encryption Market Green Value Chain Trends</a></p>

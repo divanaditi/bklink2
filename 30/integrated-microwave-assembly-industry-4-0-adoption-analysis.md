@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-microwave-assembly-industry-40-adoption-analysis-b1ble/" target="_blank">Integrated Microwave Assembly Industry 4.0 Adoption Analysis</a></p>

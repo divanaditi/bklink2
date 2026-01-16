@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-implantable-defibrillators-market-outlook-ldgvf/" target="_blank">Brazil Implantable Defibrillators Market Outlook Summary</a></p>

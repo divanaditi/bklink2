@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glucose-market-innovation-barriers-thinktank-insights-market-xytzf/" target="_blank">Glucose Market Innovation Barriers</a></p>

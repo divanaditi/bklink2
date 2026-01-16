@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wind-energy-market-size-2026-leaders-69aif/" target="_blank">South Korea Wind Energy Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

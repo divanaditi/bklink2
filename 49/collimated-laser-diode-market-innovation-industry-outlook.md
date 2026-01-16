@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collimated-laser-diode-market-innovation-industry-lfmif/" target="_blank">Collimated Laser Diode Market Innovation Industry Outlook</a></p>

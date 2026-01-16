@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cashmere-market-competitive-maturity-kx6se/" target="_blank">Singapore Cashmere Market Competitive Maturity Assessment</a></p>

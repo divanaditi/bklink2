@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-palm-kernel-extract-pke-market-industry-lei7f/" target="_blank">Singapore Palm Kernel Extract (PKE) Market Industry Competitive Dynamics</a></p>

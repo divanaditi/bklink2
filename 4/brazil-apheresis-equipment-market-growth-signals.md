@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-apheresis-equipment-market-growth-signals-5ed3f/" target="_blank">Brazil Apheresis Equipment Market Growth Signals</a></p>

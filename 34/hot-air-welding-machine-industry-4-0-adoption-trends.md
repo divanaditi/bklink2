@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-air-welding-machine-industry-40-adoption-2wthf/" target="_blank">Hot Air Welding Machine Industry 4.0 Adoption Trends</a></p>

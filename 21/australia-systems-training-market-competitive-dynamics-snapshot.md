@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-systems-training-market-competitive-o7wve/" target="_blank">Australia Systems Training Market Competitive Dynamics Snapshot</a></p>

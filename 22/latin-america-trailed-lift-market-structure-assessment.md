@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-trailed-lift-market-structure-assessment-ix2rf/" target="_blank">Latin America Trailed Lift Market Structure Assessment</a></p>

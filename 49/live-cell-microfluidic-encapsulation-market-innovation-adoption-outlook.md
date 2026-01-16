@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/live-cell-microfluidic-encapsulation-market-innovation-rjrzf/" target="_blank">Live Cell Microfluidic Encapsulation Market Innovation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/x-ray-inspection-system-industry-40-adoption-hdooe/" target="_blank">X-ray Inspection System Industry 4.0 Adoption</a></p>

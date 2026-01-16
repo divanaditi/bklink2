@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/onshore-gas-pipe-lines-equipment-industry-nzovf/" target="_blank">Onshore Gas Pipe Lines Equipment Industry 4.0 Adoption Analysis</a></p>

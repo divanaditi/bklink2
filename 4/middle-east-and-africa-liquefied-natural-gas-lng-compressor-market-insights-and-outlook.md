@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-liquefied-natural-gas-ks5bf/" target="_blank">Middle East and Africa Liquefied Natural Gas (LNG) Compressor Market Insights and Outlook</a></p>

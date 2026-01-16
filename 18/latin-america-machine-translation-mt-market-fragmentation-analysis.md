@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-machine-translation-mt-market-fragmentation-ye1pe/" target="_blank">Latin America Machine Translation MT Market Fragmentation Analysis</a></p>

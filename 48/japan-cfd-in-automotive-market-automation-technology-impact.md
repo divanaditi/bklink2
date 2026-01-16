@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-cfd-automotive-market-automation-n5q1f/" target="_blank">Japan CFD in Automotive Market Automation Technology Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-meat-testing-market-strategic-summary-lexexw-network-sfr1f/" target="_blank">Brazil Meat Testing Market Strategic Market Summary</a></p>

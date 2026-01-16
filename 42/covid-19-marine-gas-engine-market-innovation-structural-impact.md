@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-marine-gas-engine-market-innovation-structural-vutif/" target="_blank">Covid-19 Marine Gas Engine Market Innovation Structural Impact</a></p>

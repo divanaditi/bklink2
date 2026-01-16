@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stimulation-chemical-solutions-industry-40-dzozf/" target="_blank">Stimulation Chemical Solutions Industry 4.0 Adoption Analysis</a></p>

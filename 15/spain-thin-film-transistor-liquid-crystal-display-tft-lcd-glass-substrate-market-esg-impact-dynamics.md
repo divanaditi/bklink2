@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-thin-film-transistor-liquid-crystal-display-tft-lcd-6uwqf/" target="_blank">Spain Thin Film Transistor Liquid Crystal Display (tft-lcd) Glass Substrate Market ESG Impact Dynamics</a></p>

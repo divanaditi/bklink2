@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-microcalorimeters-market-investment-perspective-tni1f/" target="_blank">Middle East and Africa Microcalorimeters Market Investment Perspective</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-refrigerated-counters-dqpcf/" target="_blank">Middle East and Africa Refrigerated Counters Market Strategic Industry Snapshot</a></p>

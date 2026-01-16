@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/o-bromoaniline-industry-40-adoption-trends-pulsecheck-research-rn26f/" target="_blank">O-bromoaniline Industry 4.0 Adoption Trends</a></p>

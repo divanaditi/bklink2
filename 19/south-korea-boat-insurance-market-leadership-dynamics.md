@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-boat-insurance-market-leadership-dynamics-rum5f/" target="_blank">South Korea Boat Insurance Market Leadership Dynamics</a></p>

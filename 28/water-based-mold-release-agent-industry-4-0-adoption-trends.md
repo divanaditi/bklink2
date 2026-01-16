@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-mold-release-agent-industry-40-yonof/" target="_blank">Water-based Mold Release Agent Industry 4.0 Adoption Trends</a></p>

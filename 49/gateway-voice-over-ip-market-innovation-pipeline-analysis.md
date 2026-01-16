@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gateway-voice-over-ip-market-innovation-pipeline-giyff/" target="_blank">Gateway Voice Over Ip Market Innovation Pipeline Analysis</a></p>

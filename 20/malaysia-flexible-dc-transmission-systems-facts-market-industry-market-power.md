@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-flexible-dc-transmission-systems-facts-gneqf/" target="_blank">Malaysia Flexible DC Transmission Systems (FACTS) Market Industry Market Power</a></p>

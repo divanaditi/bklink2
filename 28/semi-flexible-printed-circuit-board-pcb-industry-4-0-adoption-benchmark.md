@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-flexible-printed-circuit-board-pcb-industry-y4dwf/" target="_blank">Semi-flexible Printed Circuit Board (pcb) Industry 4.0 Adoption Benchmark</a></p>

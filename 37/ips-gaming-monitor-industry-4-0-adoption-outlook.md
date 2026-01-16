@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ips-gaming-monitor-industry-40-adoption-e4w3f/" target="_blank">Ips Gaming Monitor Industry 4.0 Adoption Outlook</a></p>

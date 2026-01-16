@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cis-cable-market-scope-summary-fkbwf/" target="_blank">Singapore CIS Cable Market Scope and Summary</a></p>

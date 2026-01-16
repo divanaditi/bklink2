@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vaporproof-lights-industry-40-market-adoption-nextrendmarketminds-hjgof/" target="_blank">Vaporproof Lights Industry 4.0 Market Adoption</a></p>

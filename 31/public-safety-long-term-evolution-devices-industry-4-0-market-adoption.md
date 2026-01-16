@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-safety-long-term-evolution-devices-industry-iieee/" target="_blank">Public Safety Long-term Evolution Devices Industry 4.0 Market Adoption</a></p>

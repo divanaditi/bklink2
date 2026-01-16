@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/right-angle-gear-reducer-industry-40-adoption-l8v4f/" target="_blank">Right Angle Gear Reducer Industry 4.0 Adoption Outlook</a></p>

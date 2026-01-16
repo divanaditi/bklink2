@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/point-multipoint-microwave-backhaul-systems-industry-g32ef/" target="_blank">Point To Multipoint Microwave Backhaul Systems Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-black-textile-industry-40-adoption-analysis-jbnmf/" target="_blank">Carbon Black Textile Industry 4.0 Adoption Analysis</a></p>

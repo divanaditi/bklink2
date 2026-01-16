@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-processing-auxiliary-equipment-industry-40-adoption-ktjwf/" target="_blank">Plastic Processing Auxiliary Equipment Industry 4.0 Adoption Trends</a></p>

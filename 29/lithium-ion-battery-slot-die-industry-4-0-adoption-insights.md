@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-ion-battery-slot-die-industry-40-adoption-insights-9oetf/" target="_blank">Lithium Ion Battery Slot Die Industry 4.0 Adoption Insights</a></p>

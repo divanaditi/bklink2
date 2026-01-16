@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-low-temperature-freezers-ult-industry-40-adoption-ukqcf/" target="_blank">Ultra-low Temperature Freezers (ult Freezers) Industry 4.0 Adoption Snapshot</a></p>

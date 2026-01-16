@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-transfer-machines-industry-40-adoption-status-hfpxe/" target="_blank">Rotary Transfer Machines Industry 4.0 Adoption Status</a></p>

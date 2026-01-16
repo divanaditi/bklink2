@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bovine-hide-collagen-peptide-industry-40-5wxwf/" target="_blank">Bovine Hide Collagen Peptide Industry 4.0 Market Adoption</a></p>

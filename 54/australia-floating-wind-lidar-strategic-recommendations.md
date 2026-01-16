@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-floating-wind-lidar-strategic-recommendations-0cfjf/" target="_blank">Australia Floating Wind Lidar Strategic Recommendations</a></p>

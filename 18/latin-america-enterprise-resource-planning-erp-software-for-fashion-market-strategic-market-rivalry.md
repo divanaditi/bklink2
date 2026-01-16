@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-enterprise-resource-planning-erp-software-fashion-aqfre/" target="_blank">Latin America Enterprise Resource Planning ERP Software for Fashion Market Strategic Market Rivalry</a></p>

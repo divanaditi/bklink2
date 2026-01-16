@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-3-acetyl-246-trihydroxyphenylethan-1-one-cas-2161-86-6-ypn7f/" target="_blank">1-(3-acetyl-2,4,6-trihydroxyphenyl)ethan-1-one Cas 2161-86-6 Industry 4.0 Market Adoption</a></p>

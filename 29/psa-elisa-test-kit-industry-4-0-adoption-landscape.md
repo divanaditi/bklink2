@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/psa-elisa-test-kit-industry-40-adoption-landscape-stratali-dynamics-brixf/" target="_blank">Psa Elisa Test Kit Industry 4.0 Adoption Landscape</a></p>

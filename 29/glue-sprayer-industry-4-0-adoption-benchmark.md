@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glue-sprayer-industry-40-adoption-benchmark-bu3xf/" target="_blank">Glue Sprayer Industry 4.0 Adoption Benchmark</a></p>

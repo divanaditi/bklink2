@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-brix-meter-industry-40-adoption-trends-iinoe/" target="_blank">Laboratory Brix Meter Industry 4.0 Adoption Trends</a></p>

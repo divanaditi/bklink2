@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amber-essential-oils-industry-40-adoption-analysis-expansion-iqhub-tbiaf/" target="_blank">Amber Essential Oils Industry 4.0 Adoption Analysis</a></p>

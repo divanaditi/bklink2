@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-held-capping-machines-industry-e1lfc/" target="_blank">Hand-held Capping Machines Industry 4.0 Adoption Trends</a></p>

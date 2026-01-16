@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-pressure-transmitter-industry-40-adoption-snapshot-e4k1f/" target="_blank">Smart Pressure Transmitter Industry 4.0 Adoption Snapshot</a></p>

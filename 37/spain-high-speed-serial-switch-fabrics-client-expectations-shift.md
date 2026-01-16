@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-high-speed-serial-switch-fabrics-client-expectations-p2mkf/" target="_blank">Spain High Speed Serial Switch Fabrics Client Expectations Shift</a></p>

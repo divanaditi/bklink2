@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lipped-channel-column-industry-40-adoption-stmff/" target="_blank">Lipped-channel Column Industry 4.0 Adoption Snapshot</a></p>

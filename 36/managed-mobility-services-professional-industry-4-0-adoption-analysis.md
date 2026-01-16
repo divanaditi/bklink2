@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/managed-mobility-services-professional-industry-msqnf/" target="_blank">Managed Mobility Services Professional Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-powder-based-epoxy-coating-market-investment-qfs8e/" target="_blank">Asia Pacific Powder-based Epoxy Coating Market Investment Outlook</a></p>

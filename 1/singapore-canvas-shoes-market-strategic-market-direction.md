@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-canvas-shoes-market-strategic-direction-omulf/" target="_blank">Singapore Canvas Shoes Market Strategic Market Direction</a></p>

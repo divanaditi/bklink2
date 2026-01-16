@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-strength-steel-plate-automotive-3yokf/" target="_blank">Latin America High-strength Steel Plate For Automotive Market Opportunity Matrix</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pipeline-medical-devices-market-innovation-value-creation-1upcf/" target="_blank">Pipeline Medical Devices Market Innovation Value Creation</a></p>

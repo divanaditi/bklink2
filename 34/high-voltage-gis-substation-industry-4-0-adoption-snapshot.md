@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-gis-substation-industry-40-adoption-snapshot-z4vbe/" target="_blank">High Voltage Gis Substation Industry 4.0 Adoption Snapshot</a></p>

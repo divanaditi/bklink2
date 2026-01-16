@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cement-foam-industry-40-market-adoption-insightorbit-market-kgn4e/" target="_blank">Cement Foam Industry 4.0 Market Adoption</a></p>

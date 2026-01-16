@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adhesive-accelerator-industry-40-adoption-snapshot-oqnwf/" target="_blank">Adhesive Accelerator Industry 4.0 Adoption Snapshot</a></p>

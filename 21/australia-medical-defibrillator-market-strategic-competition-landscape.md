@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-medical-defibrillator-market-strategic-py0de/" target="_blank">Australia Medical Defibrillator Market Strategic Competition Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3-pyridylacetic-acid-thought-leadership-aolff/" target="_blank">Latin America 3-pyridylacetic Acid Thought Leadership Perspective</a></p>

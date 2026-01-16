@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airborne-radar-photoelectric-composite-life-detection-inc1f/" target="_blank">Airborne Radar Photoelectric Composite Life Detection System Industry 4.0 Adoption Snapshot</a></p>

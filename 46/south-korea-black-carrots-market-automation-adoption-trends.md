@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-black-carrots-market-automation-adoption-0chde/" target="_blank">South Korea Black Carrots Market Automation Adoption Trends</a></p>

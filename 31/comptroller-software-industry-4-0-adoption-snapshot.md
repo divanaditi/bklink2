@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/comptroller-software-industry-40-adoption-snapshot-rcxye/" target="_blank">Comptroller Software Industry 4.0 Adoption Snapshot</a></p>

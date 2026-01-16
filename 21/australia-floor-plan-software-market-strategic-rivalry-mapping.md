@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-floor-plan-software-market-strategic-rivalry-zlhpe/" target="_blank">Australia Floor Plan Software Market Strategic Rivalry Mapping</a></p>

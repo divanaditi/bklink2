@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disc-screening-machine-industry-40-market-adoption-jad9f/" target="_blank">Disc Screening Machine Industry 4.0 Market Adoption</a></p>

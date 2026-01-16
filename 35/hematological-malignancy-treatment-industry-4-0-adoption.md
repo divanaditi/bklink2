@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hematological-malignancy-treatment-industry-40-mswpe/" target="_blank">Hematological Malignancy Treatment Industry 4.0 Adoption</a></p>

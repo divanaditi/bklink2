@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-industrial-inventory-tags-market-competitive-eoumf/" target="_blank">South Korea Industrial Inventory Tags Market Competitive Advantage Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pfsa-ion-exchange-resin-industry-40-adoption-rshff/" target="_blank">Pfsa Ion Exchange Resin Industry 4.0 Adoption Landscape</a></p>

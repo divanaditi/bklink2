@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-microtransaction-market-strategic-signals-sbapf/" target="_blank">Brazil Online Microtransaction Market Strategic Signals</a></p>

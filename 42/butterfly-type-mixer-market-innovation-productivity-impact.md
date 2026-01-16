@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butterfly-type-mixer-market-innovation-productivity-st0yf/" target="_blank">Butterfly Type Mixer Market Innovation Productivity Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wet-process-equipment-industry-40-adoption-optialt-dynamics-eymwf/" target="_blank">Wet Process Equipment Industry 4.0 Adoption</a></p>

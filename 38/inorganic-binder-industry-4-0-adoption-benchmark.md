@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inorganic-binder-industry-40-adoption-benchmark-quantyno-group-ss8pf/" target="_blank">Inorganic Binder Industry 4.0 Adoption Benchmark</a></p>

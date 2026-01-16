@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-k-ald-cvd-metal-precursors-industry-40-b3tef/" target="_blank">High-k And Ald And Cvd Metal Precursors Industry 4.0 Adoption Snapshot</a></p>

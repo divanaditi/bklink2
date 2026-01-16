@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-product-data-management-pdm-software-market-dukoe/" target="_blank">Australia Product Data Management (PDM) Software Market Competitive Forces Landscape</a></p>

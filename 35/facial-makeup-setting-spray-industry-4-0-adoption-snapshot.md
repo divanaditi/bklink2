@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-makeup-setting-spray-industry-40-adoption-snapshot-uzm5e/" target="_blank">Facial Makeup Setting Spray Industry 4.0 Adoption Snapshot</a></p>

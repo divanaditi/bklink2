@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-soft-sided-pet-carrier-market-segments-revenue-9ttmf/" target="_blank">Europe Soft-Sided Pet Carrier Market Market Segments, Revenue & CAGR 2026-2033</a></p>

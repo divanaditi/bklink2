@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-thermal-power-plant-market-size-2026-risk-demand-gguae/" target="_blank">Japan Thermal Power Plant Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sweden-in-vitro-diagnostics-market-size-2026-leaders-ozewe/" target="_blank">Sweden In-Vitro Diagnostics Market Market Size 2026 | Leaders, Tech & Supply 2033</a></p>

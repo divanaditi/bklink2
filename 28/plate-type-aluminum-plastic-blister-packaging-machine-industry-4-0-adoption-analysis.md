@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plate-type-aluminum-plastic-blister-packaging-machine-yutuf/" target="_blank">Plate Type Aluminum Plastic Blister Packaging Machine Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-transport-ventilator-market-8nhgf/" target="_blank">Latin America Intelligent Transport Ventilator Market Penetration Trends</a></p>

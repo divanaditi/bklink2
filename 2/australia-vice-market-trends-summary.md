@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vice-market-trends-summary-solar-ember-nexus-am2ff/" target="_blank">Australia Vice Market Trends Summary</a></p>

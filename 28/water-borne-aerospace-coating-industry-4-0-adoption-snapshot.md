@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-borne-aerospace-coating-industry-40-adoption-hjj3f/" target="_blank">Water-borne Aerospace Coating Industry 4.0 Adoption Snapshot</a></p>

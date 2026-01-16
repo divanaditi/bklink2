@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-transport-smart-card-industry-40-adoption-landscape-zn3wf/" target="_blank">Public Transport Smart Card Industry 4.0 Adoption Landscape</a></p>

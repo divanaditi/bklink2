@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-electronic-prescription-software-6oyrf/" target="_blank">Malaysia Electronic Prescription Software Market Industry Structure Analysis</a></p>

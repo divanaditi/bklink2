@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-concrete-mixer-trucks-sales-od6ue/" target="_blank">South Korea Concrete Mixer Trucks Sales Market AI Technology Landscape</a></p>

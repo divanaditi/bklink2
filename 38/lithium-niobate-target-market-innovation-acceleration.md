@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-niobate-target-market-innovation-acceleration-isshf/" target="_blank">Lithium Niobate Target Market Innovation Acceleration</a></p>

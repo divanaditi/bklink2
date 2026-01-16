@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-oled-passive-component-market-evolution-52bxf/" target="_blank">Singapore OLED Passive Component Market Evolution Summary</a></p>

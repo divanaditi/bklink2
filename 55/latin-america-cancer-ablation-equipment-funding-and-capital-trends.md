@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cancer-ablation-equipment-funding-capital-d7spf/" target="_blank">Latin America Cancer Ablation Equipment Funding and Capital Trends</a></p>

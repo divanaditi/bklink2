@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-caprylic-capric-triglyceride-gtcc-industry-e6hbf/" target="_blank">Food Grade Caprylic Capric Triglyceride (gtcc) Industry 4.0 Adoption</a></p>

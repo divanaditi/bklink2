@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telomerase-reverse-transcriptase-industry-daetf/" target="_blank">Telomerase Reverse Transcriptase Industry 4.0 Adoption Status</a></p>

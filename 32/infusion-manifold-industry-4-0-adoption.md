@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infusion-manifold-industry-40-adoption-dpzlf/" target="_blank">Infusion Manifold Industry 4.0 Adoption</a></p>

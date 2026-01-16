@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-diagnostic-ultrasound-scanner-industry-cxhgf/" target="_blank">Veterinary Diagnostic Ultrasound Scanner Industry 4.0 Adoption Analysis</a></p>

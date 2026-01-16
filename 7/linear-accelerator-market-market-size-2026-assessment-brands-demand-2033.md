@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-accelerator-market-size-2026-assessment-brands-n5abf/" target="_blank">Linear Accelerator Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

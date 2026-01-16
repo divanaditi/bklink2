@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dhea-supplement-industry-40-adoption-snapshot-cx-champions-insights-drosf/" target="_blank">Dhea Supplement Industry 4.0 Adoption Snapshot</a></p>

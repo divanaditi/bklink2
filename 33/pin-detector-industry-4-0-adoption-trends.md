@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pin-detector-industry-40-adoption-trends-quantusl-stratiq-labs-vtznf/" target="_blank">Pin Detector Industry 4.0 Adoption Trends</a></p>

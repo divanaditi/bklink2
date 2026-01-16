@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-printable-holographic-cardstock-market-svznf/" target="_blank">Latin America Printable Holographic Cardstock Market Global Outlook</a></p>

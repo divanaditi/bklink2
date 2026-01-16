@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-barricade-tape-market-industry-j2fzf/" target="_blank">Singapore Barricade Tape Market Industry Rivalry Analysis</a></p>

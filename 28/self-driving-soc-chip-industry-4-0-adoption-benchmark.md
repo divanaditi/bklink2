@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-driving-soc-chip-industry-40-adoption-benchmark-dataharborbit-psnzf/" target="_blank">Self-driving Soc Chip Industry 4.0 Adoption Benchmark</a></p>

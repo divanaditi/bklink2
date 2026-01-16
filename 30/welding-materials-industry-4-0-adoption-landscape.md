@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/welding-materials-industry-40-adoption-landscape-n5gee/" target="_blank">Welding Materials Industry 4.0 Adoption Landscape</a></p>

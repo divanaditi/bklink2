@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shielding-pump-industry-40-adoption-benchmark-quantusd-group-7reff/" target="_blank">Shielding Pump Industry 4.0 Adoption Benchmark</a></p>

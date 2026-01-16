@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-coffee-extract-industry-40-adoption-benchmark-lexexs-systems-ikvte/" target="_blank">Green Coffee Extract Industry 4.0 Adoption Benchmark</a></p>

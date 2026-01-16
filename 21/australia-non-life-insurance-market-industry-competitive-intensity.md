@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-non-life-insurance-market-industry-competitive-5ziye/" target="_blank">Australia Non life Insurance Market Industry Competitive Intensity</a></p>

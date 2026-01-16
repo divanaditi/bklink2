@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-simulation-application-industry-40-adoption-g1xze/" target="_blank">Cloud Based Simulation Application Industry 4.0 Adoption Snapshot</a></p>

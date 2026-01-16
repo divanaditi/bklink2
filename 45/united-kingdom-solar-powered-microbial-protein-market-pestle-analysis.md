@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-solar-powered-microbial-protein-gkahf/" target="_blank">United Kingdom Solar-powered Microbial Protein Market PESTLE Analysis</a></p>

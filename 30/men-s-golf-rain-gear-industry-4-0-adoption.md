@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mens-golf-rain-gear-industry-40-adoption-quantente-systems-vpc2f/" target="_blank">Men's Golf Rain Gear Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-modified-urea-formaldehyde-resin-ywkif/" target="_blank">Latin America Modified Urea Formaldehyde Resin Market Performance Perspective</a></p>

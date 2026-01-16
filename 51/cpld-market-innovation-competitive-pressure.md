@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cpld-market-innovation-competitive-pressure-insightbridge-solutions-yyrlf/" target="_blank">Cpld Market Innovation Competitive Pressure</a></p>

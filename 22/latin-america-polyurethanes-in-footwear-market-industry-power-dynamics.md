@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polyurethanes-footwear-market-industry-tpj8f/" target="_blank">Latin America Polyurethanes in Footwear Market Industry Power Dynamics</a></p>

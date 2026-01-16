@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sata-ssd-industry-40-adoption-outlook-researchvaultdatastrive-mtrcf/" target="_blank">Sata Ssd Industry 4.0 Adoption Outlook</a></p>

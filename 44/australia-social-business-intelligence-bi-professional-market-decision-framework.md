@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-social-business-intelligence-bi-professional-c8mrf/" target="_blank">Australia Social Business Intelligence (bi) Professional Market Decision Framework</a></p>

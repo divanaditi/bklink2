@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-internet-things-iot-professional-btute/" target="_blank">Latin America Internet of Things (IoT) Professional Services Market Industry Competitive Intensity</a></p>

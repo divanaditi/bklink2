@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palm-kernel-oil-coconut-based-natural-fatty-acids-industry-ol5se/" target="_blank">Palm Kernel Oil And Coconut Oil Based Natural Fatty Acids Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transglutaminase-dairy-industry-40-adoption-landscape-6dcdf/" target="_blank">Transglutaminase For Dairy Industry 4.0 Adoption Landscape</a></p>

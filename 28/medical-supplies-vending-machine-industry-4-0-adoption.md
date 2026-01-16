@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-supplies-vending-machine-industry-40-adoption-yd5wf/" target="_blank">Medical Supplies Vending Machine Industry 4.0 Adoption</a></p>

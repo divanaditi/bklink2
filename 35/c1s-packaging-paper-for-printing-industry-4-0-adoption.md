@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/c1s-packaging-paper-printing-industry-40-adoption-strategys-spheres-ap8le/" target="_blank">C1s Packaging Paper For Printing Industry 4.0 Adoption</a></p>

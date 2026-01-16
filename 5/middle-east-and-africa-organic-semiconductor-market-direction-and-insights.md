@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-organic-semiconductor-7wxyf/" target="_blank">Middle East and Africa Organic Semiconductor Market Direction and Insights</a></p>

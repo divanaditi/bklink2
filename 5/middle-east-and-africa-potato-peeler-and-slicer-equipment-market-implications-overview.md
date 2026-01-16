@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-potato-peeler-slicer-equipment-dekwf/" target="_blank">Middle East and Africa Potato Peeler and Slicer Equipment Market Implications Overview</a></p>

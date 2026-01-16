@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-turboprop-aircraft-propeller-system-smpjf/" target="_blank">Latin America Turboprop Aircraft Propeller System Market Executive Market Perspective</a></p>

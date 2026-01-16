@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shale-gas-hydraulic-fracturing-technology-market-xrf2e/" target="_blank">Shale Gas Hydraulic Fracturing Technology Market Innovation Cost Dynamics</a></p>

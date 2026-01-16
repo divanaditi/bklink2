@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-cardioplegia-adapter-market-environmental-pftff/" target="_blank">United States Cardioplegia Adapter Market Environmental Transition Risks</a></p>

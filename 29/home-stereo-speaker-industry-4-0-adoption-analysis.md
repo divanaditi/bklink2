@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-stereo-speaker-industry-40-adoption-analysis-boayf/" target="_blank">Home Stereo Speaker Industry 4.0 Adoption Analysis</a></p>

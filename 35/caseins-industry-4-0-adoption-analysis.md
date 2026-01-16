@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/caseins-industry-40-adoption-analysis-n8dce/" target="_blank">Caseins Industry 4.0 Adoption Analysis</a></p>

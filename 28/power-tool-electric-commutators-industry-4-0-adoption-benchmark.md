@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-tool-electric-commutators-industry-40-adoption-max9f/" target="_blank">Power Tool Electric Commutators Industry 4.0 Adoption Benchmark</a></p>

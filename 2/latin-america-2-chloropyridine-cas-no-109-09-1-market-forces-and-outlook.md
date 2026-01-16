@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2-chloropyridine-cas-109-09-1-market-qv7pf/" target="_blank">Latin America 2-Chloropyridine (CAS No. 109-09-1) Market Forces and Outlook</a></p>

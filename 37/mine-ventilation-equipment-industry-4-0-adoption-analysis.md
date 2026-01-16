@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mine-ventilation-equipment-industry-jgacf/" target="_blank">Mine Ventilation Equipment Industry 4.0 Adoption Analysis</a></p>

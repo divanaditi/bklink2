@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freight-shipping-industry-40-adoption-status-exclusive-market-brief-j8exe/" target="_blank">Freight Shipping Industry 4.0 Adoption Status</a></p>

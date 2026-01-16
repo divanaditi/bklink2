@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-corrugated-metal-pipe-market-green-operations-kzkhf/" target="_blank">Japan Corrugated Metal Pipe Market Green Operations Landscape</a></p>

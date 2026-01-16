@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tetrabromobisphenol-industry-40-adoption-dnrwe/" target="_blank">Tetrabromobisphenol A Industry 4.0 Adoption Trends</a></p>

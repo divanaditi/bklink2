@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ignition-spark-tester-industry-40-adoption-trends-155ce/" target="_blank">Ignition Spark Tester Industry 4.0 Adoption Trends</a></p>

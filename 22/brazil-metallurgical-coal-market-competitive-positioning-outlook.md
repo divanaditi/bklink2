@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metallurgical-coal-market-competitive-positioning-goqof/" target="_blank">Brazil Metallurgical Coal Market Competitive Positioning Outlook</a></p>

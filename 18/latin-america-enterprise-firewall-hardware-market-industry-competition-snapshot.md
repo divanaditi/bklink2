@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-enterprise-firewall-hardware-market-ak5ve/" target="_blank">Latin America Enterprise Firewall Hardware Market Industry Competition Snapshot</a></p>

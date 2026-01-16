@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-laminated-tube-closure-market-industry-competitive-5udlf/" target="_blank">Brazil Laminated Tube Closure Market Industry Competitive Balance</a></p>

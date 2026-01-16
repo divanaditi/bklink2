@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-in-vehicle-payment-services-market-cxa5f/" target="_blank">South Korea In-vehicle Payment Services Market Industry Competitive Landscape</a></p>

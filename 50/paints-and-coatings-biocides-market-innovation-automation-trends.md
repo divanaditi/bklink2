@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paints-coatings-biocides-market-innovation-automation-mkvee/" target="_blank">Paints And Coatings Biocides Market Innovation Automation Trends</a></p>

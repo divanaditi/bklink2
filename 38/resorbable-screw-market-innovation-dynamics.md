@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resorbable-screw-market-innovation-dynamics-marble-quasar-partners-9brff/" target="_blank">Resorbable Screw Market Innovation Dynamics</a></p>

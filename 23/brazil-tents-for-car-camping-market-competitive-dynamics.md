@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tents-car-camping-market-competitive-dynamics-sw6df/" target="_blank">Brazil Tents for Car Camping Market Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-atmosphere-tube-furnace-industry-40-adoption-analysis-hnq5f/" target="_blank">Vacuum Atmosphere Tube Furnace Industry 4.0 Adoption Analysis</a></p>

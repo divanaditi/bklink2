@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-legal-software-market-competitive-structure-d0jef/" target="_blank">South Korea Legal Software Market Competitive Structure Review</a></p>

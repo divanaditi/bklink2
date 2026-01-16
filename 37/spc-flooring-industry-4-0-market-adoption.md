@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spc-flooring-industry-40-market-adoption-innovation-market-review-yeqhf/" target="_blank">Spc Flooring Industry 4.0 Market Adoption</a></p>

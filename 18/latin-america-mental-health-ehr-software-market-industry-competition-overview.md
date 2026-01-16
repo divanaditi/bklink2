@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mental-health-ehr-software-market-yns2e/" target="_blank">Latin America Mental Health EHR Software Market Industry Competition Overview</a></p>

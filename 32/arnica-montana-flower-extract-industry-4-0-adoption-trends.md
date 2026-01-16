@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arnica-montana-flower-extract-industry-40-adoption-4jvef/" target="_blank">Arnica Montana Flower Extract Industry 4.0 Adoption Trends</a></p>

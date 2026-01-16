@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-grinding-machines-industry-40-adoption-snapshot-hufje/" target="_blank">Nano Grinding Machines Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-bonding-equipment-industry-40-adoption-trends-26o5f/" target="_blank">Wafer Bonding Equipment Industry 4.0 Adoption Trends</a></p>

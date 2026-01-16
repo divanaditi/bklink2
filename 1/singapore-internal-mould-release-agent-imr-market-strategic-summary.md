@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-internal-mould-release-agent-imr-market-0eygf/" target="_blank">Singapore Internal Mould Release Agent (IMR) Market Strategic Summary</a></p>

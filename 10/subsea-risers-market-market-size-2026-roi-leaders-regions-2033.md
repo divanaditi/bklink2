@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subsea-risers-market-size-2026-roi-ub71f/" target="_blank">Subsea Risers Market Market Size 2026 | ROI, Leaders & Regions 2033</a></p>

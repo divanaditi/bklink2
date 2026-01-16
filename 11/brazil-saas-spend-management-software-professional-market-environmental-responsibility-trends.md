@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-saas-spend-management-software-professional-w4knf/" target="_blank">Brazil Saas Spend Management Software Professional Market Environmental Responsibility Trends</a></p>

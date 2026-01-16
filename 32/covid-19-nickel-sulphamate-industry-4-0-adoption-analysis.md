@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-nickel-sulphamate-industry-40-adoption-z5whf/" target="_blank">Covid-19 Nickel Sulphamate Industry 4.0 Adoption Analysis</a></p>

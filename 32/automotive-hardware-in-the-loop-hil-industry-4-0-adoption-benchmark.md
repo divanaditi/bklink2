@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-hardware-in-the-loop-hil-industry-40-adoption-5lkdf/" target="_blank">Automotive Hardware-in-the-loop (hil) Industry 4.0 Adoption Benchmark</a></p>

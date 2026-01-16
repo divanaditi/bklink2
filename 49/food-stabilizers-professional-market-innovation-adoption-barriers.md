@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-stabilizers-professional-market-innovation-rpatf/" target="_blank">Food Stabilizers Professional Market Innovation Adoption Barriers</a></p>

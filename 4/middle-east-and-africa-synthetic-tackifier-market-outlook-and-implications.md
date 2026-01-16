@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-synthetic-tackifier-market-outlook-sizcf/" target="_blank">Middle East and Africa Synthetic Tackifier Market Outlook and Implications</a></p>

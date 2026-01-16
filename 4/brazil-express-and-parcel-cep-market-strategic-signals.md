@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-express-parcel-cep-market-strategic-signals-8vngf/" target="_blank">Brazil Express and Parcel (CEP) Market Strategic Signals</a></p>

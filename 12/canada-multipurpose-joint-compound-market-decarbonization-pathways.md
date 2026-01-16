@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-multipurpose-joint-compound-market-decarbonization-so7bf/" target="_blank">Canada Multipurpose Joint Compound Market Decarbonization Pathways</a></p>

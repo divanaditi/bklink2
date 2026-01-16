@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rehabilitation-staircase-industry-40-adoption-status-qaaje/" target="_blank">Rehabilitation Staircase Industry 4.0 Adoption Status</a></p>

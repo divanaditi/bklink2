@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-radiation-detection-equipment-ujhqf/" target="_blank">Middle East and Africa Radiation Detection Equipment Market Executive Summary and Key Takeaways</a></p>

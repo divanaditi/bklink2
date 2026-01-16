@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-spring-return-actuators-industry-40-adoption-trends-aluue/" target="_blank">Electric Spring Return Actuators Industry 4.0 Adoption Trends</a></p>

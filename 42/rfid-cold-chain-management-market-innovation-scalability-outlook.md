@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-cold-chain-management-market-innovation-scalability-xeh3f/" target="_blank">Rfid Cold Chain Management Market Innovation Scalability Outlook</a></p>

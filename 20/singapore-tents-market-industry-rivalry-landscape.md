@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tents-market-industry-rivalry-landscape-lcrzf/" target="_blank">Singapore Tents Market Industry Rivalry Landscape</a></p>

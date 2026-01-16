@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fumigant-pesticide-industry-40-adoption-surveyflow-insights-x85pe/" target="_blank">Fumigant Pesticide Industry 4.0 Adoption</a></p>

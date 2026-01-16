@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alk-positive-lung-cancer-treatment-industry-esuef/" target="_blank">Alk Positive Lung Cancer Treatment Industry 4.0 Adoption Snapshot</a></p>

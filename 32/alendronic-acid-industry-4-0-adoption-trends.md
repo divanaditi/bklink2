@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alendronic-acid-industry-40-adoption-trends-usqmf/" target="_blank">Alendronic Acid Industry 4.0 Adoption Trends</a></p>

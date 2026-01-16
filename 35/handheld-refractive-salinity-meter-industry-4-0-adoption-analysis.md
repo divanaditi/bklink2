@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-refractive-salinity-meter-8inpe/" target="_blank">Handheld Refractive Salinity Meter Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-sign-market-environmental-impact-hkvbe/" target="_blank">Europe Digital Sign Market Environmental Impact Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-polyurethane-based-coating-auto-6ys8f/" target="_blank">France Polyurethane Based Coating For Auto Refinish Market Regulatory Framework</a></p>

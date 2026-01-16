@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-fastener-industry-40-adoption-outlook-trendora-analytics-jpaef/" target="_blank">Aircraft Fastener Industry 4.0 Adoption Outlook</a></p>

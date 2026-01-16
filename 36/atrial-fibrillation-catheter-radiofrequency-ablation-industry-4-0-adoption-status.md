@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atrial-fibrillation-catheter-radiofrequency-sufjf/" target="_blank">Atrial Fibrillation Catheter Radiofrequency Ablation Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-genetically-modified-food-safety-testing-rs6vf/" target="_blank">Malaysia Genetically Modified Food Safety Testing Market Competitive Landscape Snapshot</a></p>

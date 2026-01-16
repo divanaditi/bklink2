@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-layer-insulation-blanket-industry-40-adoption-1lshf/" target="_blank">Multi-layer Insulation Blanket Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-full-container-load-fcl-freight-forwarding-market-segments-1exuf/" target="_blank">Europe Full Container Load (FCL) Freight Forwarding Market Market Segments, Revenue & CAGR 2026-2033</a></p>

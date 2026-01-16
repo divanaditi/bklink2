@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-embedded-market-size-2026-risk-b3sef/" target="_blank">South Korea Automotive Embedded Market Market Size 2026 | Risk, ROI & Supply Chain 2033</a></p>

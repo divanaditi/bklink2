@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vehicle-lidar-sensor-market-outlook-tgr5f/" target="_blank">Latin America Vehicle Lidar Sensor Market Outlook for Decision Makers</a></p>

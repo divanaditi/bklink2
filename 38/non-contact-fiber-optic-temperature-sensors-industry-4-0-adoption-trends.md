@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-contact-fiber-optic-temperature-sensors-industry-frjnf/" target="_blank">Non-contact Fiber Optic Temperature Sensors Industry 4.0 Adoption Trends</a></p>

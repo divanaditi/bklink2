@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-satellite-data-services-professional-market-sustainability-ucxof/" target="_blank">Brazil Satellite Data Services Professional Market Sustainability & Environmental Trends</a></p>

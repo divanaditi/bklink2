@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-security-entrance-lanes-market-competitive-enzpf/" target="_blank">South Korea Security Entrance Lanes Market Competitive Differentiation</a></p>

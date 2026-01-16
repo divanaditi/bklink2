@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grossing-tables-industry-40-adoption-analysis-buzz-binary-gcfuf/" target="_blank">Grossing Tables Industry 4.0 Adoption Analysis</a></p>

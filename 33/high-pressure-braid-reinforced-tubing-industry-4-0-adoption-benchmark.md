@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-braid-reinforced-tubing-industry-swxhf/" target="_blank">High Pressure Braid-reinforced Tubing Industry 4.0 Adoption Benchmark</a></p>

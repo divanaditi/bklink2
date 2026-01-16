@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pulmonary-pressure-monitors-market-structure-jjmve/" target="_blank">Latin America Pulmonary Pressure Monitors Market Structure Snapshot</a></p>

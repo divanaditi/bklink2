@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diisodecyl-adipate-dida-cas-27178-16-1-industry-40-7fjpf/" target="_blank">Diisodecyl Adipate (dida) (cas 27178-16-1) Industry 4.0 Adoption Snapshot</a></p>

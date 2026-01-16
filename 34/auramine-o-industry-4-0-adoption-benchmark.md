@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auramine-o-industry-40-adoption-benchmark-alphawave-market-phqte/" target="_blank">Auramine O Industry 4.0 Adoption Benchmark</a></p>

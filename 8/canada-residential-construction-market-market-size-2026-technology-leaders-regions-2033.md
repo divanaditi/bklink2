@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-residential-construction-market-size-2026-b5hbe/" target="_blank">Canada Residential Construction Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

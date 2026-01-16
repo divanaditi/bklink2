@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-imaging-diagnostics-system-industry-40-svmrf/" target="_blank">Ai Imaging And Diagnostics System Industry 4.0 Adoption Outlook</a></p>

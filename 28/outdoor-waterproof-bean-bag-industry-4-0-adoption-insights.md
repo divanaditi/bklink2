@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-waterproof-bean-bag-industry-40-adoption-shksf/" target="_blank">Outdoor Waterproof Bean Bag Industry 4.0 Adoption Insights</a></p>

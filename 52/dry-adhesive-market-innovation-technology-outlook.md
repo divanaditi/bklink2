@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dry-adhesive-market-innovation-technology-outlook-lexexu-holdings-aqvfe/" target="_blank">Dry Adhesive Market Innovation Technology Outlook</a></p>

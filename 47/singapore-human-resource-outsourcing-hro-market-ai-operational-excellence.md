@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-human-resource-outsourcing-hro-market-ai-operational-yuwde/" target="_blank">Singapore Human Resource Outsourcing (HRO) Market AI Operational Excellence</a></p>

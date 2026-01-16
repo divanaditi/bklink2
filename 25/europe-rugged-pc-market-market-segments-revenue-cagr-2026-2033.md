@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-rugged-pc-market-segments-revenue-cagr-2026-2033-trendvistae-jjj2f/" target="_blank">Europe Rugged Pc Market Market Segments, Revenue & CAGR 2026-2033</a></p>

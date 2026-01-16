@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-infrared-motion-sensors-market-sustainability-2tmxf/" target="_blank">Japan Infrared Motion Sensors Market Sustainability Adoption Trends</a></p>

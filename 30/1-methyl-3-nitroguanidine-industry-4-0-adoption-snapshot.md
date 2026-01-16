@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-methyl-3-nitroguanidine-industry-40-adoption-snapshot-l5oyf/" target="_blank">1-methyl-3-nitroguanidine Industry 4.0 Adoption Snapshot</a></p>

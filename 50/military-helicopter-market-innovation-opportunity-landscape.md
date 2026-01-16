@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-helicopter-market-innovation-opportunity-landscape-z3k6e/" target="_blank">Military Helicopter Market Innovation Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gooseneck-container-chassis-industry-40-adoption-5u8je/" target="_blank">Gooseneck Container Chassis Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-single-diaphragm-couplings-market-znokf/" target="_blank">Singapore Single Diaphragm Couplings Market Power Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contactless-payment-ring-industry-40-adoption-ndppf/" target="_blank">Contactless Payment Ring Industry 4.0 Adoption Status</a></p>

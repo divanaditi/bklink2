@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-silicone-foam-industry-40-adoption-er0dc/" target="_blank">Hybrid Silicone Foam Industry 4.0 Adoption Landscape</a></p>

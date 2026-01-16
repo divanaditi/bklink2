@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-artificial-intelligence-ai-verticals-market-ljpre/" target="_blank">Australia Artificial Intelligence (AI) Verticals Market Strategic Rivalry Mapping</a></p>

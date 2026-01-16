@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neurosurgery-microscopes-industry-40-adoption-trends-truesight-data-o7hse/" target="_blank">Neurosurgery Microscopes Industry 4.0 Adoption Trends</a></p>

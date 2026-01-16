@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-steel-wind-tower-market-industry-0nunf/" target="_blank">Latin America Steel Wind Tower Market Industry Market Competition</a></p>

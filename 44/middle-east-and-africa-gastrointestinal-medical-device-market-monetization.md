@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-gastrointestinal-medical-device-jg6df/" target="_blank">Middle East and Africa Gastrointestinal Medical Device Market Monetization</a></p>

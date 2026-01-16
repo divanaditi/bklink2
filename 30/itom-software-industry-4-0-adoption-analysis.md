@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/itom-software-industry-40-adoption-zbu7f/" target="_blank">Itom Software Industry 4.0 Adoption Analysis</a></p>

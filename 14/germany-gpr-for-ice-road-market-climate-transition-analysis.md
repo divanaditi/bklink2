@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gpr-ice-road-market-climate-transition-analysis-xepee/" target="_blank">Germany Gpr For Ice Road Market Climate Transition Analysis</a></p>

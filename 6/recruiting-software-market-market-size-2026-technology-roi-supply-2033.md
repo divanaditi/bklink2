@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recruiting-software-market-size-2026-technology-roi-hqg4f/" target="_blank">Recruiting Software Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

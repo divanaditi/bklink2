@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-clitoria-ternatea-blue-pea-flower-extract-dxttf/" target="_blank">Malaysia Clitoria Ternatea (Blue Pea Flower) Extract Powder Market Industry Competition Trends</a></p>

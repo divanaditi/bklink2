@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-e-signature-apis-software-methodology-np6qf/" target="_blank">Latin America E-signature Apis Software Methodology Standardization</a></p>

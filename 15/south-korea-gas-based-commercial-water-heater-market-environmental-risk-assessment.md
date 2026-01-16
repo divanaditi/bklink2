@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-gas-based-commercial-water-heater-market-lnrif/" target="_blank">South Korea Gas-based Commercial Water Heater Market Environmental Risk Assessment</a></p>

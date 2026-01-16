@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bone-cement-restrictor-industry-40-adoption-snapshot-l9fkf/" target="_blank">Bone Cement Restrictor Industry 4.0 Adoption Snapshot</a></p>

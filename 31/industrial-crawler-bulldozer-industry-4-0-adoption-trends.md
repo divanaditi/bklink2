@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-crawler-bulldozer-industry-40-adoption-trends-mh3ye/" target="_blank">Industrial Crawler Bulldozer Industry 4.0 Adoption Trends</a></p>

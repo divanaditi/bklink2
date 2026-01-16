@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ptfe-packing-market-competitive-positioning-z8wce/" target="_blank">Singapore PTFE Packing Market Competitive Positioning Outlook</a></p>

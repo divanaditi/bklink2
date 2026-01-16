@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xerostomia-dry-mouth-therapeutics-industry-40-adoption-f9zaf/" target="_blank">Xerostomia (dry Mouth) Therapeutics Industry 4.0 Adoption Snapshot</a></p>

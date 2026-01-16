@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hydrogen-based-synthetic-fuel-market-environmental-oxfae/" target="_blank">France Hydrogen-based Synthetic Fuel Market Environmental Compliance Trends</a></p>

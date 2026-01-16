@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-synthetic-egf-anti-aging-industry-jruyf/" target="_blank">Plant-based Synthetic Egf For Anti-aging Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-paddle-conveyor-belt-market-direction-xqoff/" target="_blank">Latin America Paddle Conveyor Belt Market Direction and Outlook</a></p>

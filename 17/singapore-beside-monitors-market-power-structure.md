@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-beside-monitors-market-power-structure-quantiqc-global-zmbhf/" target="_blank">Singapore Beside Monitors Market Power Structure</a></p>

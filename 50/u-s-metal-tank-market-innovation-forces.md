@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/us-metal-tank-market-innovation-forces-lexiqh-nexal-group-llzxe/" target="_blank">U.s. Metal Tank Market Innovation Forces</a></p>

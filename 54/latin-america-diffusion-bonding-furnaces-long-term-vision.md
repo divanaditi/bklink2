@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-diffusion-bonding-furnaces-long-term-aporf/" target="_blank">Latin America Diffusion Bonding Furnaces Long-Term Vision</a></p>

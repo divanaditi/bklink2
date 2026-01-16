@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mobile-phone-semiconductors-market-executive-nkbsf/" target="_blank">Australia Mobile Phone Semiconductors Market Executive Summary and Key Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-voltage-gis-market-ai-operational-hzoff/" target="_blank">Malaysia High Voltage GIS Market AI Operational Impact</a></p>

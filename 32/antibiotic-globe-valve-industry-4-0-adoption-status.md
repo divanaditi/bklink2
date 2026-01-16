@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibiotic-globe-valve-industry-40-adoption-status-jdoef/" target="_blank">Antibiotic Globe Valve Industry 4.0 Adoption Status</a></p>

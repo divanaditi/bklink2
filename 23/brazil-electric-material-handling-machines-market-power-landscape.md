@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-material-handling-machines-market-m2j2f/" target="_blank">Brazil Electric Material Handling Machines Market Power Landscape</a></p>

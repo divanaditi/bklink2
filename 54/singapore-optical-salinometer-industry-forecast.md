@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-optical-salinometer-industry-forecast-c45sc/" target="_blank">Singapore Optical Salinometer Industry Forecast</a></p>

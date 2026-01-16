@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/global-government-military-satellite-communications-market-mqg9e/" target="_blank">Global Government And Military Satellite Communications Market Market Size 2026 | Tech, Risk & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexachloroacetone-cas-116-16-5-industry-fhdtf/" target="_blank">Hexachloroacetone Cas 116-16-5 Industry 4.0 Adoption Landscape</a></p>

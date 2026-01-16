@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-ceramic-window-film-industry-40-adoption-wbxpf/" target="_blank">Nano Ceramic Window Film Industry 4.0 Adoption Outlook</a></p>

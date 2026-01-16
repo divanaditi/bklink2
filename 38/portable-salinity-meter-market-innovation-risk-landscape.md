@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-salinity-meter-market-innovation-risk-landscape-vwd4f/" target="_blank">Portable Salinity Meter Market Innovation Risk Landscape</a></p>

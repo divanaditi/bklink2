@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pressure-sensitive-labels-market-opportunity-o4szf/" target="_blank">Middle East and Africa Pressure Sensitive Labels Market Opportunity and Risks</a></p>

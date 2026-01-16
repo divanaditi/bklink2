@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-industrial-pressure-transducers-innovation-0fbyf/" target="_blank">Spain Industrial Pressure Transducers Innovation Potential Analysis</a></p>

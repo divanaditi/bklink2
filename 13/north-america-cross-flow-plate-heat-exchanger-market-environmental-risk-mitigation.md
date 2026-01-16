@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-cross-flow-plate-heat-exchanger-market-tkxnf/" target="_blank">North America Cross-flow Plate Heat Exchanger Market Environmental Risk Mitigation</a></p>

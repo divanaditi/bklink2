@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-refrigerated-display-hfsef/" target="_blank">Middle East and Africa Refrigerated Display Cabinets Market Executive Market Highlights</a></p>

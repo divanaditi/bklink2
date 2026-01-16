@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-coffee-pot-professional-industry-40-yeovf/" target="_blank">Electric Coffee Pot Professional Industry 4.0 Adoption Insights</a></p>

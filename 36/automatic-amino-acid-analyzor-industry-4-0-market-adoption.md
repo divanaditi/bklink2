@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-amino-acid-analyzor-industry-40-market-uocre/" target="_blank">Automatic Amino-acid Analyzor Industry 4.0 Market Adoption</a></p>

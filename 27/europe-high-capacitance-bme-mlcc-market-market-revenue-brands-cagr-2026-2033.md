@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-capacitance-bme-mlcc-market-revenue-8ynmf/" target="_blank">Europe High Capacitance BME MLCC Market Market Revenue, Brands & CAGR 2026-2033</a></p>

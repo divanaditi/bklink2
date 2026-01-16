@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seedlac-industry-40-adoption-marketwise-analytics-market-0fvgf/" target="_blank">Seedlac Industry 4.0 Adoption</a></p>

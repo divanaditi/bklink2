@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-paper-drinkware-industry-40-adoption-gqqje/" target="_blank">Disposable Paper Drinkware Industry 4.0 Adoption Benchmark</a></p>

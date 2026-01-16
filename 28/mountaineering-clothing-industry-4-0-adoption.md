@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mountaineering-clothing-industry-40-adoption-datenerforschung-gmbh-obbaf/" target="_blank">Mountaineering Clothing Industry 4.0 Adoption</a></p>

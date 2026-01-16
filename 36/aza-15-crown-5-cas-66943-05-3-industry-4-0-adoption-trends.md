@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aza-15-crown-5-cas-66943-05-3-industry-40-adoption-trends-p8muf/" target="_blank">Aza-15-crown-5 Cas 66943-05-3 Industry 4.0 Adoption Trends</a></p>

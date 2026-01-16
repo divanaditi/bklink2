@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/visitor-identify-checking-system-industry-40-adoption-7j8uf/" target="_blank">Visitor Identify And Checking System Industry 4.0 Adoption Outlook</a></p>

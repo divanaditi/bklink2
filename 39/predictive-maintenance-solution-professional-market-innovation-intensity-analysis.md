@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/predictive-maintenance-solution-professional-market-innovation-wsmce/" target="_blank">Predictive Maintenance Solution Professional Market Innovation Intensity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floor-restoration-services-industry-40-adoption-status-nbrlf/" target="_blank">Floor Restoration Services Industry 4.0 Adoption Status</a></p>

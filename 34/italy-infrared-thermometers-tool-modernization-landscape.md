@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-infrared-thermometers-tool-modernization-landscape-vt2pe/" target="_blank">Italy Infrared Thermometers Tool Modernization Landscape</a></p>

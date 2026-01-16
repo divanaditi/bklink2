@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prestige-skin-care-professional-industry-40-adoption-pg5me/" target="_blank">https://www.linkedin.com/pulse/prestige-skin-care-professional-industry-40-adoption-pg5me/</a></p>

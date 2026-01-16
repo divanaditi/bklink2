@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-press-machines-industry-40-adoption-snapshot-rwe5f/" target="_blank">Power Press Machines Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-pv-back-sheet-market-performance-lgnvf/" target="_blank">Latin America Solar PV Back Sheet Market Performance and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chain-type-scraper-conveyor-market-innovation-capability-j6f4e/" target="_blank">Chain Type Scraper Conveyor Market Innovation Capability Assessment</a></p>

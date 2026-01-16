@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/information-technology-outsourcing-ipo-industry-yahte/" target="_blank">Information Technology Outsourcing (ipo) Industry 4.0 Market Adoption</a></p>

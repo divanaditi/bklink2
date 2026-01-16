@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ent-device-market-green-transition-outlook-marketscope360-6lk3e/" target="_blank">Germany Ent Device Market Green Transition Outlook</a></p>

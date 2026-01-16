@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ip-telephonic-professional-market-investment-etttf/" target="_blank">Australia Ip Telephonic Professional Market Investment Outlook</a></p>

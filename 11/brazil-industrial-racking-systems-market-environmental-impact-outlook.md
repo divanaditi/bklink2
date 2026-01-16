@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-racking-systems-market-environmental-9pcjf/" target="_blank">Brazil Industrial Racking Systems Market Environmental Impact Outlook</a></p>

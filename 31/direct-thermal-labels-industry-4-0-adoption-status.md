@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-thermal-labels-industry-40-adoption-f55ie/" target="_blank">Direct Thermal Labels Industry 4.0 Adoption Status</a></p>

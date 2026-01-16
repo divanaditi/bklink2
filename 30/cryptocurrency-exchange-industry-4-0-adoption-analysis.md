@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryptocurrency-exchange-industry-40-adoption-leknf/" target="_blank">Cryptocurrency Exchange Industry 4.0 Adoption Analysis</a></p>

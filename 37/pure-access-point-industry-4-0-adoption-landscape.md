@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pure-access-point-industry-40-adoption-landscape-a5buf/" target="_blank">Pure Access Point Industry 4.0 Adoption Landscape</a></p>

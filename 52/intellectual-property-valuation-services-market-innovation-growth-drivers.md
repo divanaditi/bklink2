@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intellectual-property-valuation-services-market-pb7ze/" target="_blank">Intellectual Property Valuation Services Market Innovation Growth Drivers</a></p>

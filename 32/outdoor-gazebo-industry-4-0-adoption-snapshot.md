@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-gazebo-industry-40-adoption-snapshot-21jlf/" target="_blank">Outdoor Gazebo Industry 4.0 Adoption Snapshot</a></p>

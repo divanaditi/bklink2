@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-desktop-reference-thermometer-market-industry-u5izf/" target="_blank">Canada Desktop Reference Thermometer Market Industry Outlook</a></p>

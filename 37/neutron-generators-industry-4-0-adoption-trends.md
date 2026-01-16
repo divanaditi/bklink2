@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neutron-generators-industry-40-adoption-trends-stratedge-insights-ckkhf/" target="_blank">Neutron Generators Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-regenerated-fiber-industry-40-adoption-v72tf/" target="_blank">Bio-based Regenerated Fiber Industry 4.0 Adoption Outlook</a></p>

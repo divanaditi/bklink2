@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aeroderivative-gas-turbines-industry-40-market-adoption-z7rqf/" target="_blank">Aeroderivative Gas Turbines Industry 4.0 Market Adoption</a></p>

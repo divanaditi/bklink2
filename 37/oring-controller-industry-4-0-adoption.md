@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oring-controller-industry-40-adoption-quantynr-global-5yfhf/" target="_blank">Oring Controller Industry 4.0 Adoption</a></p>

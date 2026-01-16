@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanoscale-colloidal-silica-industry-40-adoption-xqy9f/" target="_blank">Nanoscale Colloidal Silica Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-suction-truck-industry-40-market-adoption-odmmf/" target="_blank">Vacuum Suction Truck Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inertial-systems-market-innovation-adoption-lgudf/" target="_blank">Inertial Systems Market Innovation Adoption Barriers</a></p>

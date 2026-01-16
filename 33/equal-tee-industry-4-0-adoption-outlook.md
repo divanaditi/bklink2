@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/equal-tee-industry-40-adoption-outlook-growedge-learning-luknf/" target="_blank">Equal Tee Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-component-free-medium-industry-40-adoption-dgwif/" target="_blank">Animal Component-free Medium Industry 4.0 Adoption Landscape</a></p>

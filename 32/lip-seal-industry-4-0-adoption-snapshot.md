@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lip-seal-industry-40-adoption-snapshot-precision-analytics-market-3sxef/" target="_blank">Lip Seal Industry 4.0 Adoption Snapshot</a></p>

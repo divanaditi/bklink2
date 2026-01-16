@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wire-mes-industry-40-adoption-analysis-xcmaf/" target="_blank">Wire Mes Industry 4.0 Adoption Analysis</a></p>

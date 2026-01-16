@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminium-track-curbing-industry-40-adoption-insights-yqljf/" target="_blank">Aluminium Track Curbing Industry 4.0 Adoption Insights</a></p>

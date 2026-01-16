@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-care-electricals-industry-40-adoption-snapshot-cj09e/" target="_blank">Personal Care Electricals Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-smart-clothes-market-green-innovation-landscape-vny3f/" target="_blank">Spain Smart Clothes Market Green Innovation Landscape</a></p>

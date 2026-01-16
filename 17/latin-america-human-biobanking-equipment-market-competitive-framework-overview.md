@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-human-biobanking-equipment-market-competitive-aekte/" target="_blank">Latin America Human Biobanking Equipment Market Competitive Framework Overview</a></p>

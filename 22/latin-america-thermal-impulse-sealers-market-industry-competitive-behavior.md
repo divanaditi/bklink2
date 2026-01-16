@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermal-impulse-sealers-market-industry-gqmff/" target="_blank">Latin America Thermal Impulse Sealers Market Industry Competitive Behavior</a></p>

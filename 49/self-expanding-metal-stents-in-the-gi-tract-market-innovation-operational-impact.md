@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-expanding-metal-stents-gi-tract-market-innovation-t3guf/" target="_blank">Self Expanding Metal Stents In The Gi Tract Market Innovation Operational Impact</a></p>

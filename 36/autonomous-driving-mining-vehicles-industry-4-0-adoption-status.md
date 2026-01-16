@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-driving-mining-vehicles-industry-me4qf/" target="_blank">Autonomous Driving Mining Vehicles Industry 4.0 Adoption Status</a></p>

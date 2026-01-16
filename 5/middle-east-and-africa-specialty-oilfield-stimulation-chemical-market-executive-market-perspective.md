@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-specialty-oilfield-stimulation-chemical-zmnnf/" target="_blank">Middle East and Africa Specialty Oilfield Stimulation Chemical Market Executive Market Perspective</a></p>

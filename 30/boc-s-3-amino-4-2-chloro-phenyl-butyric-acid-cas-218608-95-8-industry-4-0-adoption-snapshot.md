@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boc-s-3-amino-4-2-chloro-phenyl-butyric-acid-cas-ivcgf/" target="_blank">Boc-(s)-3-amino-4-(2-chloro-phenyl)-butyric Acid Cas 218608-95-8 Industry 4.0 Adoption Snapshot</a></p>

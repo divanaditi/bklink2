@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-vehicle-thermal-management-system-1lsqf/" target="_blank">Australia Electric vehicle thermal management system Market Competitive Structure Review</a></p>

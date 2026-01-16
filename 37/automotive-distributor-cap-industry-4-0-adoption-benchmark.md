@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-distributor-cap-industry-40-adoption-f6nzf/" target="_blank">Automotive Distributor Cap Industry 4.0 Adoption Benchmark</a></p>

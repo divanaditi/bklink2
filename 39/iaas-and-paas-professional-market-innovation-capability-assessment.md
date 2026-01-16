@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iaas-paas-professional-market-innovation-capability-0gqae/" target="_blank">Iaas And Paas Professional Market Innovation Capability Assessment</a></p>

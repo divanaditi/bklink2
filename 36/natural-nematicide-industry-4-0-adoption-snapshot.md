@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-nematicide-industry-40-adoption-snapshot-apf5f/" target="_blank">Natural Nematicide Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b2c-home-use-beauty-devices-market-innovation-data-driven-siwwf/" target="_blank">B2c Home-use Beauty Devices Market Innovation Data-Driven Trends</a></p>

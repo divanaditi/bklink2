@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-underwater-power-connector-market-scope-h7evf/" target="_blank">Singapore Underwater Power Connector Market Scope Overview</a></p>

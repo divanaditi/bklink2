@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rolling-medical-commode-industry-40-adoption-trends-qywwf/" target="_blank">Rolling Medical Commode Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-discrete-semiconductor-module-market-x0ale/" target="_blank">Europe Discrete Semiconductor Module Market Sustainability & Environmental Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-wall-covering-industry-40-adoption-deeptrend-analytics-c98bf/" target="_blank">3d Wall Covering Industry 4.0 Adoption</a></p>

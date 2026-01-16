@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-bioliquid-heat-power-generation-industry-yn7hf/" target="_blank">Korea Bioliquid Heat And Power Generation Industry 4.0 Adoption Insights</a></p>

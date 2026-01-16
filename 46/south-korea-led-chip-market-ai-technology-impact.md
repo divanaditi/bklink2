@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-led-chip-market-ai-technology-impact-cvnnf/" target="_blank">South Korea LED Chip Market AI Technology Impact</a></p>

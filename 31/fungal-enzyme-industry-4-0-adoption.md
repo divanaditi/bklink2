@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fungal-enzyme-industry-40-adoption-clear-vision-analytics-agency-zlzye/" target="_blank">Fungal Enzyme Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cash-advance-services-industry-40-adoption-velvet-summit-industries-mv66f/" target="_blank">Cash Advance Services Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/code-software-tool-industry-40-adoption-vweyf/" target="_blank">No Code Software Tool Industry 4.0 Adoption Analysis</a></p>

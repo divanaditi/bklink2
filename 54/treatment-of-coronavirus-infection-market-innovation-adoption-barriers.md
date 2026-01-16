@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/treatment-coronavirus-infection-market-innovation-adoption-halqf/" target="_blank">Treatment Of Coronavirus Infection Market Innovation Adoption Barriers</a></p>

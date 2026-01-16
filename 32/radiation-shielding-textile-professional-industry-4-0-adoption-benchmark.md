@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-shielding-textile-professional-industry-r6lvf/" target="_blank">Radiation Shielding Textile Professional Industry 4.0 Adoption Benchmark</a></p>

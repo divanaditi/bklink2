@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-lightning-arrestor-market-intelligence-qrxlf/" target="_blank">Middle East and Africa Lightning Arrestor Market Intelligence Snapshot</a></p>

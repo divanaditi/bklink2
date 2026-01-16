@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-portable-bluetooth-speaker-industry-40-gzxte/" target="_blank">Car Portable Bluetooth Speaker Industry 4.0 Adoption Landscape</a></p>

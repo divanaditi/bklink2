@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-chromatographygc-chromatography-mass-spectrometergc-ms-cvere/" target="_blank">Gas Chromatography(gc) And Gas Chromatography-mass Spectrometer(gc-ms) Industry 4.0 Adoption</a></p>

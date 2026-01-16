@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isolated-analog-to-digital-converters-industry-40-bsbwf/" target="_blank">Isolated Analog-to-digital Converters Industry 4.0 Adoption</a></p>

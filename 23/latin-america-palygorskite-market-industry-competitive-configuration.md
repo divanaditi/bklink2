@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-palygorskite-market-industry-competitive-ea4ff/" target="_blank">Latin America Palygorskite Market Industry Competitive Configuration</a></p>

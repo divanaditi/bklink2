@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-korea-architectural-coatings-primer-market-cm2kf/" target="_blank">Europe Korea Architectural Coatings Primer Market Positioning</a></p>

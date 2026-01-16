@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thrombelastograph-hemostasis-analyzer-partnership-oxovf/" target="_blank">Singapore Thrombelastograph Hemostasis Analyzer Partnership Ecosystem</a></p>

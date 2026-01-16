@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-motorized-orthopedic-hospital-bed-r6jyf/" target="_blank">Latin America Motorized Orthopedic Hospital Bed Revenue Model Evolution</a></p>

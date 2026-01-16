@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-heating-dryers-strategic-roadmap-intelsurvey-gtune/" target="_blank">Italy Heating Dryers Strategic Roadmap</a></p>

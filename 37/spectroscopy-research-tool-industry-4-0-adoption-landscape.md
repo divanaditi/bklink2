@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spectroscopy-research-tool-industry-40-adoption-landscape-fadgf/" target="_blank">Spectroscopy Research Tool Industry 4.0 Adoption Landscape</a></p>

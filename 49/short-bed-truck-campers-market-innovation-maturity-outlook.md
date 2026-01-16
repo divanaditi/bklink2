@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/short-bed-truck-campers-market-innovation-maturity-bt14f/" target="_blank">Short Bed Truck Campers Market Innovation Maturity Outlook</a></p>

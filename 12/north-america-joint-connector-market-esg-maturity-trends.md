@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-joint-connector-market-esg-maturity-trends-lhlgf/" target="_blank">North America Joint Connector Market ESG Maturity Trends</a></p>

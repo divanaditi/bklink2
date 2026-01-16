@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gas-generator-market-size-2026-supply-risk-caree/" target="_blank">Europe Gas Generator Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

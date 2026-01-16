@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supercontinuum-light-source-industry-40-adoption-ka0zf/" target="_blank">Supercontinuum Light Source Industry 4.0 Adoption Trends</a></p>

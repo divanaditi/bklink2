@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hybrid-airships-market-opportunity-overview-6m89f/" target="_blank">Singapore Hybrid Airships Market Opportunity Overview</a></p>

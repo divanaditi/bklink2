@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intra-cranial-pressure-icp-monitor-market-innovation-vg74f/" target="_blank">Intra-cranial Pressure (icp) Monitor Market Innovation Adoption Outlook</a></p>

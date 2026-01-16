@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/secondary-packaging-machine-industry-40-adoption-ribmf/" target="_blank">Secondary Packaging Machine Industry 4.0 Adoption Insights</a></p>

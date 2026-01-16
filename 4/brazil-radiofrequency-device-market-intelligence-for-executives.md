@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-radiofrequency-device-market-intelligence-a9yaf/" target="_blank">Brazil Radiofrequency Device Market Intelligence for Executives</a></p>

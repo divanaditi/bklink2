@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gearboxe-reducer-market-innovation-cost-dynamics-lead-qualification-8w2rf/" target="_blank">https://www.linkedin.com/pulse/gearboxe-reducer-market-innovation-cost-dynamics-lead-qualification-8w2rf/</a></p>

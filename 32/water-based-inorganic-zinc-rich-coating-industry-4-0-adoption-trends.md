@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-inorganic-zinc-rich-coating-industry-40-o5iff/" target="_blank">Water-based Inorganic Zinc-rich Coating Industry 4.0 Adoption Trends</a></p>

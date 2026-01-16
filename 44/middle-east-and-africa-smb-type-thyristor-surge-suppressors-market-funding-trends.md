@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smb-type-thyristor-surge-qr60f/" target="_blank">Middle East and Africa Smb Type Thyristor Surge Suppressors Market Funding Trends</a></p>

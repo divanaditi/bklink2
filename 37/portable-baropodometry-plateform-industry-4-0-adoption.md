@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-baropodometry-plateform-industry-40-adoption-jqd2f/" target="_blank">Portable Baropodometry Plateform Industry 4.0 Adoption</a></p>

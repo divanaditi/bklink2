@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-state-lighting-source-industry-40-adoption-landscape-f5aae/" target="_blank">Solid-state Lighting Source Industry 4.0 Adoption Landscape</a></p>

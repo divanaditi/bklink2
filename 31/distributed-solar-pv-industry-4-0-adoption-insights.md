@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distributed-solar-pv-industry-40-adoption-insights-crhoe/" target="_blank">Distributed Solar Pv Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shoes-sneakers-market-innovation-strategy-outlook-2yv6f/" target="_blank">Shoes Or Sneakers Market Innovation Strategy Outlook</a></p>

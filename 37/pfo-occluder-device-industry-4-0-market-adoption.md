@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pfo-occluder-device-industry-40-market-adoption-researchhive-market-7xldf/" target="_blank">Pfo Occluder Device Industry 4.0 Market Adoption</a></p>

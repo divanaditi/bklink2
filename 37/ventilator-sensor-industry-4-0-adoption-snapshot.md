@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ventilator-sensor-industry-40-adoption-snapshot-0dzvf/" target="_blank">Ventilator Sensor Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-multi-ply-cotton-market-sustainability-hjqbe/" target="_blank">United Kingdom Multi-ply Cotton Market Sustainability Dynamics</a></p>

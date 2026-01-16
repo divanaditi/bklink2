@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/package-cushioning-industry-40-adoption-novaviewstrategic-y2ugf/" target="_blank">Package Cushioning Industry 4.0 Adoption</a></p>

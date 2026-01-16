@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanocoatings-building-construction-market-innovation-zm3rf/" target="_blank">Nanocoatings For Building Construction Market Innovation Regulatory Impact</a></p>

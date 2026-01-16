@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-communities-professional-market-decarbonization-6xxof/" target="_blank">Brazil Smart Communities Professional Market Decarbonization Pathways</a></p>

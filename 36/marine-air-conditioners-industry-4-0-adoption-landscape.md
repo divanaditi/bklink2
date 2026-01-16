@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-air-conditioners-industry-40-adoption-landscape-aew3f/" target="_blank">Marine Air Conditioners Industry 4.0 Adoption Landscape</a></p>

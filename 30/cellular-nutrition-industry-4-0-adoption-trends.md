@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cellular-nutrition-industry-40-adoption-trends-primeedge-consulting-5mtyf/" target="_blank">Cellular Nutrition Industry 4.0 Adoption Trends</a></p>

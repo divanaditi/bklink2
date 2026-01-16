@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-cpr-device-market-innovation-readiness-fiszf/" target="_blank">Automated Cpr Device Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tpe-tourniquet-industry-40-adoption-status-research-maven-hub-urkaf/" target="_blank">Tpe Tourniquet Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-automotive-wireless-charging-competitive-ixane/" target="_blank">Italy Automotive Wireless Charging Competitive Pressure Analysis</a></p>

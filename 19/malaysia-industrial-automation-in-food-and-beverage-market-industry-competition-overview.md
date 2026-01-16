@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-automation-food-beverage-hwvzf/" target="_blank">Malaysia Industrial Automation in Food and Beverage Market Industry Competition Overview</a></p>

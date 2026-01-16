@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-powder-actuated-nail-gun-market-sustainability-sgqkf/" target="_blank">China Powder-actuated Nail Gun Market Sustainability Governance Trends</a></p>

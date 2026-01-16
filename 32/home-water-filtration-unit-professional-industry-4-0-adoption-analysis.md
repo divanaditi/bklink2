@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-water-filtration-unit-professional-industry-40-tl4mf/" target="_blank">Home Water Filtration Unit Professional Industry 4.0 Adoption Analysis</a></p>

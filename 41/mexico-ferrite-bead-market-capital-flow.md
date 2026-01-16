@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-ferrite-bead-market-capital-flow-digitaldynamoshq-afftf/" target="_blank">Mexico Ferrite Bead Market Capital Flow</a></p>

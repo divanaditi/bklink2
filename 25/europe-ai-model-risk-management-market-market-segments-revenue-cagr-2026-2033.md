@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ai-model-risk-management-market-segments-revenue-4elxe/" target="_blank">Europe AI Model Risk Management Market Market Segments, Revenue & CAGR 2026-2033</a></p>

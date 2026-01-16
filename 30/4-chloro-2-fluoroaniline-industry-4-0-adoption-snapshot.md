@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-chloro-2-fluoroaniline-industry-40-adoption-snapshot-gqguf/" target="_blank">4-chloro-2-fluoroaniline Industry 4.0 Adoption Snapshot</a></p>

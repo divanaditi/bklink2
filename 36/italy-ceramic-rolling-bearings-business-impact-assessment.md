@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-ceramic-rolling-bearings-business-impact-assessment-iaskf/" target="_blank">Italy Ceramic Rolling Bearings Business Impact Assessment</a></p>

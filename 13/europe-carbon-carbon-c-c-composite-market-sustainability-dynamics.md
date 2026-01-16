@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carbon-c-c-composite-market-sustainability-7ngfe/" target="_blank">Europe Carbon Carbon (c-c) Composite Market Sustainability Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breast-biopsy-site-marker-industry-40-adoption-outlook-nor9f/" target="_blank">Breast Biopsy Site Marker Industry 4.0 Adoption Outlook</a></p>

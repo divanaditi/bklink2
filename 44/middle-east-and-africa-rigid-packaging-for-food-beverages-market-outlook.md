@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-rigid-packaging-food-64b8f/" target="_blank">Middle East and Africa Rigid Packaging For Food Beverages Market Outlook</a></p>

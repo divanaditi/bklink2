@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coated-textiles-industry-40-adoption-benchmark-lexexh-holdings-fmkze/" target="_blank">Coated Textiles Industry 4.0 Adoption Benchmark</a></p>

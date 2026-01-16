@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-fleece-jackets-vests-market-ai-strategy-outlook-jzabf/" target="_blank">Japan Fleece Jackets & Vests Market AI Strategy Outlook</a></p>

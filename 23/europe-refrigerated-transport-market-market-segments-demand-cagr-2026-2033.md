@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-refrigerated-transport-market-segments-demand-u9rsf/" target="_blank">Europe Refrigerated Transport Market Market Segments, Demand & CAGR 2026-2033</a></p>

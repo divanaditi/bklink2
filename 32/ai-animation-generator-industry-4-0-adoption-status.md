@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-animation-generator-industry-40-adoption-status-ah4zf/" target="_blank">Ai Animation Generator Industry 4.0 Adoption Status</a></p>

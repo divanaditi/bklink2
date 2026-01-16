@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motorcycle-brake-wire-bbw-system-industry-40-adoption-szndf/" target="_blank">Motorcycle Brake By Wire (bbw) System Industry 4.0 Adoption</a></p>

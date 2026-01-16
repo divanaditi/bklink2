@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distearyl-thiodipropionate-industry-40-adoption-insights-tf4xe/" target="_blank">Distearyl Thiodipropionate Industry 4.0 Adoption Insights</a></p>

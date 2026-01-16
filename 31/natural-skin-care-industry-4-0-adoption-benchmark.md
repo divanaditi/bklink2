@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-skin-care-industry-40-adoption-benchmark-intelsurvey-mdaxe/" target="_blank">Natural Skin Care Industry 4.0 Adoption Benchmark</a></p>

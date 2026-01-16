@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-green-walls-market-segments-revenue-cagr-2026-2033-ybh2e/" target="_blank">Europe Green Walls Market Market Segments, Revenue & CAGR 2026-2033</a></p>

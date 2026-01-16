@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-2-lodoacetamide-market-evolution-brandlogic-research-3mivf/" target="_blank">Latin America 2-lodoacetamide Market Evolution</a></p>

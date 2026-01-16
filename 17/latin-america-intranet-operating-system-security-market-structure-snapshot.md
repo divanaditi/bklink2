@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intranet-operating-system-security-dum5e/" target="_blank">Latin America Intranet Operating System Security Market Structure Snapshot</a></p>

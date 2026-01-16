@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-use-surgical-snare-industry-40-adoption-snapshot-g7mtf/" target="_blank">Single-use Surgical Snare Industry 4.0 Adoption Snapshot</a></p>

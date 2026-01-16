@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optogenetics-market-size-2026-roi-tech-demand-2033-kimdf/" target="_blank">Optogenetics Market Market Size 2026 | ROI, Tech & Demand 2033</a></p>

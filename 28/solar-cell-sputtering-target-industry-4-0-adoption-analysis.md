@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-cell-sputtering-target-industry-40-adoption-og9xf/" target="_blank">Solar Cell Sputtering Target Industry 4.0 Adoption Analysis</a></p>

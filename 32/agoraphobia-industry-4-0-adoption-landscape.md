@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agoraphobia-industry-40-adoption-landscape-cipherfactalyzeedge-wtngf/" target="_blank">Agoraphobia Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-emitters-industry-40-adoption-lexerp-nexex-partners-3ggqe/" target="_blank">Led Emitters Industry 4.0 Adoption</a></p>

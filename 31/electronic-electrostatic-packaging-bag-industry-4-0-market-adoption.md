@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-electrostatic-packaging-bag-2o0ie/" target="_blank">Electronic Electrostatic Packaging Bag Industry 4.0 Market Adoption</a></p>

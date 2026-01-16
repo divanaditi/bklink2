@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-social-networking-industry-40-adoption-7bo4e/" target="_blank">Mobile Social Networking Industry 4.0 Adoption Landscape</a></p>

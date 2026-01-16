@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-extruded-polystyrene-foam-xps-atw5f/" target="_blank">Australia Extruded Polystyrene Foam (XPS) Insulation Board Market Industry Competitive Configuration</a></p>

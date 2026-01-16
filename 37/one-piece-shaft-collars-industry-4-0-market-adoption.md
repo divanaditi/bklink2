@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-piece-shaft-collars-industry-40-market-04xof/" target="_blank">One-piece Shaft Collars Industry 4.0 Market Adoption</a></p>

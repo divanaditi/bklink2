@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microstereolithography-industry-40-adoption-trends-researchohub-jf5sc/" target="_blank">Microstereolithography Industry 4.0 Adoption Trends</a></p>

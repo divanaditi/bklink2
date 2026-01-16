@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/collaborative-recruitment-software-industry-40-adoption-jyqxe/" target="_blank">Collaborative Recruitment Software Industry 4.0 Adoption Outlook</a></p>

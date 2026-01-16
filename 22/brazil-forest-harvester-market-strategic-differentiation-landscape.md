@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-forest-harvester-market-strategic-differentiation-g6bhf/" target="_blank">Brazil Forest Harvester Market Strategic Differentiation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nicd-battery-industry-40-adoption-analysis-v4x4f/" target="_blank">Nicd Battery Industry 4.0 Adoption Analysis</a></p>

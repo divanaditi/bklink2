@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emery-cloth-industry-40-adoption-snapshot-t1fuf/" target="_blank">Emery Cloth Industry 4.0 Adoption Snapshot</a></p>

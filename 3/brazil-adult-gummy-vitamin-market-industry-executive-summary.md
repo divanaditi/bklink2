@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adult-gummy-vitamin-market-industry-executive-rw9uf/" target="_blank">Brazil Adult Gummy Vitamin Market Industry Executive Summary</a></p>

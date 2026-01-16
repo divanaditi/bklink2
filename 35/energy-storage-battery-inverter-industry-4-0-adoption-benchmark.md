@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-battery-inverter-industry-40-adoption-immkf/" target="_blank">Energy Storage Battery Inverter Industry 4.0 Adoption Benchmark</a></p>

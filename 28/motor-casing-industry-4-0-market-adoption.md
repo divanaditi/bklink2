@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-casing-industry-40-market-adoption-insightful-analytics-hub-cwkwf/" target="_blank">Motor Casing Industry 4.0 Market Adoption</a></p>

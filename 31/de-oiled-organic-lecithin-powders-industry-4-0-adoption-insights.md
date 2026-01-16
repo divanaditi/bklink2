@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/de-oiled-organic-lecithin-powders-industry-40-adoption-ohthe/" target="_blank">De-oiled Organic Lecithin Powders Industry 4.0 Adoption Insights</a></p>

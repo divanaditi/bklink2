@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-wiring-harness-testing-market-gighf/" target="_blank">Australia Automotive Wiring Harness Testing Market Competition Assessment</a></p>

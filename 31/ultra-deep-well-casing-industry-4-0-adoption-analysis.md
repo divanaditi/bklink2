@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-deep-well-casing-industry-40-adoption-analysis-jdlqe/" target="_blank">Ultra Deep Well Casing Industry 4.0 Adoption Analysis</a></p>

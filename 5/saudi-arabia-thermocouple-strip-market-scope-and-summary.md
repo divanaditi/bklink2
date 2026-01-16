@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-thermocouple-strip-market-scope-summary-hgowf/" target="_blank">Saudi Arabia Thermocouple Strip Market Scope and Summary</a></p>

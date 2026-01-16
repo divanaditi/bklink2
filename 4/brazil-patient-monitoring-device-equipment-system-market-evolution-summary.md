@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-patient-monitoring-device-equipment-hvigf/" target="_blank">Brazil Patient Monitoring Device Equipment System Market Evolution Summary</a></p>

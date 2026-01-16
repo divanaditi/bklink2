@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-atm-machine-market-competitive-landscape-v1ygf/" target="_blank">Singapore ATM Machine Market Competitive Landscape Snapshot</a></p>

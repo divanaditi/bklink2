@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-surgical-asset-management-solutions-market-environmental-emicf/" target="_blank">Canada Surgical Asset Management Solutions Market Environmental Cost Pressures</a></p>

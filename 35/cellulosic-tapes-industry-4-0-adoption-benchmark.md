@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cellulosic-tapes-industry-40-adoption-benchmark-nakle/" target="_blank">Cellulosic Tapes Industry 4.0 Adoption Benchmark</a></p>

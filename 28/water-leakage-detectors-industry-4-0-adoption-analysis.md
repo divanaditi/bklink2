@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-leakage-detectors-industry-40-adoption-analysis-1h7af/" target="_blank">Water Leakage Detectors Industry 4.0 Adoption Analysis</a></p>

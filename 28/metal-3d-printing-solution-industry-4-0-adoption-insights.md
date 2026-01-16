@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-3d-printing-solution-industry-40-adoption-qm8kf/" target="_blank">Metal 3d Printing Solution Industry 4.0 Adoption Insights</a></p>

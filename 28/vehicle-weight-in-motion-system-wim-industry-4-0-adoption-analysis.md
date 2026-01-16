@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-weight-motion-system-wim-industry-40-adoption-analysis-pyjjf/" target="_blank">Vehicle Weight In Motion System (wim) Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-healthcare-contact-center-solution-hm6vf/" target="_blank">Singapore Healthcare Contact Center Solution Market Industry Market Dynamics</a></p>

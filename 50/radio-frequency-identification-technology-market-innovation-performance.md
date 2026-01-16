@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-identification-technology-market-z2gce/" target="_blank">Radio Frequency Identification Technology Market Innovation Performance</a></p>

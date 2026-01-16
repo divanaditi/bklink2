@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polybutylene-adipate-terephthalate-pbat-market-innovation-axbme/" target="_blank">Polybutylene Adipate Terephthalate (pbat) Market Innovation Adoption Barriers</a></p>

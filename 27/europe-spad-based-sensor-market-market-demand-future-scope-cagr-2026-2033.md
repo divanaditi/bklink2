@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-spad-based-sensor-market-demand-lcsdf/" target="_blank">Europe SPAD-Based Sensor Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

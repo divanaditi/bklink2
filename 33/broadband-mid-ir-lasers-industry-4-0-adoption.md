@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/broadband-mid-ir-lasers-industry-40-adoption-the-funnel-fixer-media-j3ync/" target="_blank">Broadband Mid-ir Lasers Industry 4.0 Adoption</a></p>

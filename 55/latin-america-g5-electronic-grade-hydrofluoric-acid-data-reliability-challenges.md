@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-g5-electronic-grade-hydrofluoric-acid-b209f/" target="_blank">Latin America G5 Electronic Grade Hydrofluoric Acid Data Reliability Challenges</a></p>

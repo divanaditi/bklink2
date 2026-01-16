@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-audio-mixers-industry-40-adoption-x9iae/" target="_blank">Commercial Audio Mixers Industry 4.0 Adoption Trends</a></p>

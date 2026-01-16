@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asops-system-industry-40-adoption-landscape-verdant-pixel-foundry-8s8pf/" target="_blank">Asops System Industry 4.0 Adoption Landscape</a></p>

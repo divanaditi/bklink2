@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-ultrasonic-thickness-measurement-lgnof/" target="_blank">North America Ultrasonic Thickness Measurement System Market Environmental Strategy Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-organic-photovoltaics-opv-market-executive-qqwsf/" target="_blank">Australia Organic Photovoltaics (OPV) Market Executive Market Highlights</a></p>

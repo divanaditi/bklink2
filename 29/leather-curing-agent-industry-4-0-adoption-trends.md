@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leather-curing-agent-industry-40-adoption-trends-quantyno-group-m9vaf/" target="_blank">Leather Curing Agent Industry 4.0 Adoption Trends</a></p>

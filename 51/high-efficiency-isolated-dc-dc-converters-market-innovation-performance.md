@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-efficiency-isolated-dcdc-converters-market-innovation-1xkjf/" target="_blank">High Efficiency Isolated Dc/dc Converters Market Innovation Performance</a></p>

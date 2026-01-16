@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-generators-market-implications-rquff/" target="_blank">Latin America Portable Generators Market Implications Overview</a></p>

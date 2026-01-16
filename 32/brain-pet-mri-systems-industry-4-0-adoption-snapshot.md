@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brain-pet-mri-systems-industry-40-adoption-snapshot-rjfxf/" target="_blank">Brain Pet-mri Systems Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gmp-grade-phospholipids-north-america-industry-yqxkf/" target="_blank">Brazil Gmp Grade Phospholipids North America Industry Trends</a></p>

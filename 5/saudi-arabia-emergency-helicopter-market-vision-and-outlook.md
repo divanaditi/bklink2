@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-emergency-helicopter-market-vision-outlook-r4thf/" target="_blank">Saudi Arabia Emergency Helicopter Market Vision and Outlook</a></p>

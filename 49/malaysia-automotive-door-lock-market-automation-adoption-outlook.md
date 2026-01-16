@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-door-lock-market-automation-gomje/" target="_blank">Malaysia Automotive Door Lock Market Automation Adoption Outlook</a></p>

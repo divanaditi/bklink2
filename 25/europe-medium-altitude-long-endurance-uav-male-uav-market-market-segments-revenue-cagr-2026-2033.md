@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-medium-altitude-long-endurance-uav-male-market-byshe/" target="_blank">Europe Medium Altitude Long Endurance UAV Male UAV Market Market Segments, Revenue & CAGR 2026-2033</a></p>

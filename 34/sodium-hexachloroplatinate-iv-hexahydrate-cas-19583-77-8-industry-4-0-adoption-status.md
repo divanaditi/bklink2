@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sodium-hexachloroplatinateiv-hexahydrate-cas-19583-77-8-cv7nf/" target="_blank">Sodium Hexachloroplatinate(iv) Hexahydrate Cas 19583-77-8 Industry 4.0 Adoption Status</a></p>

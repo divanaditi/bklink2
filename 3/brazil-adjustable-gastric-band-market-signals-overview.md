@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adjustable-gastric-band-market-signals-overview-k4j6f/" target="_blank">Brazil Adjustable Gastric Band Market Signals Overview</a></p>

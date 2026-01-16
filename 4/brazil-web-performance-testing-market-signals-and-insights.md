@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-web-performance-testing-market-signals-insights-apq9f/" target="_blank">Brazil Web Performance Testing Market Signals and Insights</a></p>

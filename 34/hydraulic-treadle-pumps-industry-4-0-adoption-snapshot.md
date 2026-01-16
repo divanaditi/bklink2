@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-treadle-pumps-industry-40-adoption-snapshot-q9fhe/" target="_blank">Hydraulic Treadle Pumps Industry 4.0 Adoption Snapshot</a></p>

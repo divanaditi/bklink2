@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-overhead-gate-operator-market-environmental-tqdze/" target="_blank">United Kingdom Overhead Gate Operator Market Environmental Cost Structure</a></p>

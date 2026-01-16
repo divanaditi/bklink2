@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weld-purge-monitor-market-innovation-performance-outlook-dalgf/" target="_blank">Weld Purge Monitor Market Innovation Performance Outlook</a></p>

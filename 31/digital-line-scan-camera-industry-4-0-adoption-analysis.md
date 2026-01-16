@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-line-scan-camera-industry-40-adoption-analysis-r51te/" target="_blank">Digital Line Scan Camera Industry 4.0 Adoption Analysis</a></p>

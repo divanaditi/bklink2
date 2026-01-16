@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-solar-cell-industry-40-market-jxiff/" target="_blank">Silicon Solar Cell Industry 4.0 Market Adoption</a></p>

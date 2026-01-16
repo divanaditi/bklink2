@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-3d-printing-equipment-industry-40-adoption-jexyf/" target="_blank">Battery 3d Printing Equipment Industry 4.0 Adoption Insights</a></p>

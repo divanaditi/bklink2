@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-structured-finance-market-ai-industry-9zmye/" target="_blank">Singapore Structured Finance Market AI Industry Transformation</a></p>

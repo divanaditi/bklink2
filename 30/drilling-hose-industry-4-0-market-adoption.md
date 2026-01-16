@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drilling-hose-industry-40-market-adoption-peakevolvedgehub-fgqje/" target="_blank">Drilling Hose Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ring-heater-industry-40-adoption-benchmark-deeptrend-ai-research-fipuf/" target="_blank">Ring Heater Industry 4.0 Adoption Benchmark</a></p>

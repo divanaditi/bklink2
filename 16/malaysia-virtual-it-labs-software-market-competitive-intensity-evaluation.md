@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-virtual-labs-software-market-competitive-vri5f/" target="_blank">Malaysia Virtual IT Labs Software Market Competitive Intensity Evaluation</a></p>

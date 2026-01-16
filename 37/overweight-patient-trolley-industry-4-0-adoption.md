@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/overweight-patient-trolley-industry-40-adoption-77ryf/" target="_blank">Overweight-patient Trolley Industry 4.0 Adoption</a></p>

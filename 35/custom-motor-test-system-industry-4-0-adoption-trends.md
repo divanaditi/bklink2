@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/custom-motor-test-system-industry-40-adoption-trends-qntxe/" target="_blank">Custom Motor Test System Industry 4.0 Adoption Trends</a></p>

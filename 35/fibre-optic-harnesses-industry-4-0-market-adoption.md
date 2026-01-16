@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fibre-optic-harnesses-industry-40-market-adoption-lexiqj-solutions-nhvse/" target="_blank">Fibre Optic Harnesses Industry 4.0 Market Adoption</a></p>

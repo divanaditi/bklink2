@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oil-field-specialty-chemicals-market-mh5rf/" target="_blank">Latin America Oil Field Specialty Chemicals Market Competitive Positioning Outlook</a></p>

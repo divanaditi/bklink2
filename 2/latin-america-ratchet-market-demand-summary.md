@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ratchet-market-demand-summary-tech-tactics-insights-fnilf/" target="_blank">Latin America Ratchet Market Demand Summary</a></p>

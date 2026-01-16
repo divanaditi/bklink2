@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-sterility-production-isolator-industry-w6x3f/" target="_blank">Modular Sterility Production Isolator Industry 4.0 Adoption Status</a></p>

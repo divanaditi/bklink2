@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gpon-ftth-solutions-industry-40-market-fortf/" target="_blank">Gpon Ftth Solutions Industry 4.0 Market Adoption</a></p>

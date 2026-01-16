@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-double-seat-golf-cart-market-sustainability-4ozdf/" target="_blank">United States Double-seat Golf Cart Market Sustainability Transformation Outlook</a></p>

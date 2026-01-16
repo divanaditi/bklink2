@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-3d-bin-picking-system-industry-oi98f/" target="_blank">Smart 3d Bin Picking System Industry 4.0 Adoption Landscape</a></p>

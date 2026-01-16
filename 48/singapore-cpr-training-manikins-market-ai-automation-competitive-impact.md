@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cpr-training-manikins-market-ew1kf/" target="_blank">Singapore CPR Training Manikins Market AI & Automation Competitive Impact</a></p>

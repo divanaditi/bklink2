@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-speed-gate-market-strategic-ggwdf/" target="_blank">Middle East and Africa Speed Gate Market Strategic Market Overview</a></p>

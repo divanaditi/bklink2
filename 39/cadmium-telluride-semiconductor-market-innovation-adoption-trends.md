@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cadmium-telluride-semiconductor-market-innovation-fihvf/" target="_blank">Cadmium Telluride Semiconductor Market Innovation Adoption Trends</a></p>

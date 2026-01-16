@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mems-package-industry-40-adoption-outlook-truthlens-research-ycdqc/" target="_blank">Mems Package Industry 4.0 Adoption Outlook</a></p>

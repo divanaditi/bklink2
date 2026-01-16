@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/firestop-foam-industry-40-adoption-lexiqg-systems-u0t9e/" target="_blank">Firestop Foam Industry 4.0 Adoption</a></p>

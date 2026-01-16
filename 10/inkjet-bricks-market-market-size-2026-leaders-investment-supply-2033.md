@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inkjet-bricks-market-size-2026-leaders-investment-supply-r4kaf/" target="_blank">Inkjet Bricks Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

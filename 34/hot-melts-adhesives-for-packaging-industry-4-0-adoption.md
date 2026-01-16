@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-melts-adhesives-packaging-industry-40-adoption-aoizf/" target="_blank">Hot Melts Adhesives For Packaging Industry 4.0 Adoption</a></p>

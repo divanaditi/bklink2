@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-layer-thickness-sensor-industry-40-adoption-sfiaf/" target="_blank">Oil Layer Thickness Sensor Industry 4.0 Adoption Outlook</a></p>

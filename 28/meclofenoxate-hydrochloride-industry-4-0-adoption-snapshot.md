@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/meclofenoxate-hydrochloride-industry-40-adoption-feogf/" target="_blank">Meclofenoxate Hydrochloride Industry 4.0 Adoption Snapshot</a></p>

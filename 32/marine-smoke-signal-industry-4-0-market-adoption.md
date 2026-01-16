@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-smoke-signal-industry-40-market-adoption-nexapulse-media-hub-kleaf/" target="_blank">Marine Smoke Signal Industry 4.0 Market Adoption</a></p>

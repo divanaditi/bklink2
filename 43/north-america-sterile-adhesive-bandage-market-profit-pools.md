@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-sterile-adhesive-bandage-market-profit-huw2f/" target="_blank">North America Sterile Adhesive Bandage Market Profit Pools</a></p>

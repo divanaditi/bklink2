@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eco-friendly-polyols-industry-40-adoption-snapshot-nsjbf/" target="_blank">Eco-friendly Polyols Industry 4.0 Adoption Snapshot</a></p>

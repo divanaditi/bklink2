@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-online-gambling-betting-professional-sqhsf/" target="_blank">Brazil Online Gambling & Betting Professional Market Environmental Innovation Dynamics</a></p>

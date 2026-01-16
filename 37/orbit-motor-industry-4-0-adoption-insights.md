@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orbit-motor-industry-40-adoption-insights-nexalt-solutions-jgkuf/" target="_blank">Orbit Motor Industry 4.0 Adoption Insights</a></p>

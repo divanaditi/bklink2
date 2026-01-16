@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-kidney-cancer-renal-cell-carcinoma-rcc-drugs-yycvf/" target="_blank">Brazil Kidney Cancer and Renal Cell Carcinoma (RCC) Drugs Market Opportunity Signals</a></p>

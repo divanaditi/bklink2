@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-refrigeration-equipments-market-innovation-8pxbe/" target="_blank">Commercial Refrigeration Equipments Market Innovation Technology Outlook</a></p>

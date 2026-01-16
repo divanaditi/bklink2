@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-stepper-actuator-industry-40-adoption-ddl0c/" target="_blank">Linear Stepper Actuator Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-deep-thermotherapy-market-timaf/" target="_blank">Middle East and Africa Deep Thermotherapy Market Snapshot</a></p>

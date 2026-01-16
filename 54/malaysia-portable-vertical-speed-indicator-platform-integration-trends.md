@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-portable-vertical-speed-indicator-platform-futkc/" target="_blank">Malaysia Portable Vertical Speed Indicator Platform Integration Trends</a></p>

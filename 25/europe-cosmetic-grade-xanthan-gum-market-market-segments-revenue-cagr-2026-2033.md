@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cosmetic-grade-xanthan-gum-market-segments-7ngef/" target="_blank">Europe cosmetic grade xanthan gum market Market Segments, Revenue & CAGR 2026-2033</a></p>

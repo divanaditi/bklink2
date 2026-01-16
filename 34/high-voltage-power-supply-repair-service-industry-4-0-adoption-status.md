@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-voltage-power-supply-repair-service-industry-yjhke/" target="_blank">High Voltage Power Supply Repair Service Industry 4.0 Adoption Status</a></p>

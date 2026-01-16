@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-thread-winding-machines-industry-40-adoption-gxvgf/" target="_blank">Automatic Thread Winding Machines Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-compact-electroporation-system-thought-mixaf/" target="_blank">Australia Compact Electroporation System Thought Leadership Perspective</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-padel-tennis-courts-market-environmental-6zzhe/" target="_blank">United Kingdom Padel Tennis Courts Market Environmental Transition Pathways</a></p>

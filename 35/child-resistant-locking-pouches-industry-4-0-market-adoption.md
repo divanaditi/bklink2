@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/child-resistant-locking-pouches-industry-40-market-vtnde/" target="_blank">Child Resistant Locking Pouches Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-electronic-components-market-size-xccue/" target="_blank">Passive Electronic Components Market Market Size 2026 | Demand, ROI & Brands 2033</a></p>

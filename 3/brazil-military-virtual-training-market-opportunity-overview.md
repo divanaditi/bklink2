@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-military-virtual-training-market-opportunity-overview-xpktf/" target="_blank">Brazil Military Virtual Training Market Opportunity Overview</a></p>

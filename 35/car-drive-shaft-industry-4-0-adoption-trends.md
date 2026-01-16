@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-drive-shaft-industry-40-adoption-trends-xvrxe/" target="_blank">Car Drive Shaft Industry 4.0 Adoption Trends</a></p>

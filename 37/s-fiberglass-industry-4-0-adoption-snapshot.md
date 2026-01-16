@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/s-fiberglass-industry-40-adoption-snapshot-equityvista-research-lg6qf/" target="_blank">S-fiberglass Industry 4.0 Adoption Snapshot</a></p>

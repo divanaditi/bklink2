@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-infrared-laser-photoresist-films-enterprise-u0rqf/" target="_blank">Spain Infrared Laser Photoresist Films Enterprise Demand Patterns</a></p>

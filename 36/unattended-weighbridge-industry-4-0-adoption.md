@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unattended-weighbridge-industry-40-adoption-axusb-zentus-analytics-ido1f/" target="_blank">Unattended Weighbridge Industry 4.0 Adoption</a></p>

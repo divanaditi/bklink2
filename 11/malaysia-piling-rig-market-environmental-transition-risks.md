@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-piling-rig-market-environmental-transition-xaaff/" target="_blank">Malaysia Piling Rig Market Environmental Transition Risks</a></p>

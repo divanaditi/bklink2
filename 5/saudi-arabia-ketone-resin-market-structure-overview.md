@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-ketone-resin-market-structure-k5nvf/" target="_blank">Saudi Arabia Ketone Resin Market Structure Overview</a></p>

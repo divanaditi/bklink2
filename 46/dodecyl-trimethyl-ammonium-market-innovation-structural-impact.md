@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dodecyl-trimethyl-ammonium-market-innovation-structural-abe7f/" target="_blank">Dodecyl Trimethyl Ammonium Market Innovation Structural Impact</a></p>

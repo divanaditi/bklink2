@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pressed-catering-oil-industry-40-adoption-status-6wscf/" target="_blank">Pressed Catering Oil Industry 4.0 Adoption Status</a></p>

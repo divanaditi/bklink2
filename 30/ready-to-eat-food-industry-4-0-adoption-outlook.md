@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ready-eat-food-industry-40-adoption-outlook-quantiqc-global-ph8tf/" target="_blank">Ready To Eat Food Industry 4.0 Adoption Outlook</a></p>

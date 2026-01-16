@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/femtech-products-services-industry-40-adoption-trends-h13df/" target="_blank">Femtech Products And Services Industry 4.0 Adoption Trends</a></p>

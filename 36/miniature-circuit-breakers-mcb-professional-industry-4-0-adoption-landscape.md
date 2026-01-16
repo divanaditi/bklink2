@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/miniature-circuit-breakers-mcb-professional-industry-diycf/" target="_blank">Miniature Circuit Breakers (mcb) Professional Industry 4.0 Adoption Landscape</a></p>

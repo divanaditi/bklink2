@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-dry-powder-fire-extinguisher-industry-40-vbmcf/" target="_blank">Vehicle Dry Powder Fire Extinguisher Industry 4.0 Adoption Trends</a></p>

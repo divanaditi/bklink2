@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/door-knobs-industry-40-adoption-landscape-cloud-computing-trends-vaqbf/" target="_blank">Door Knobs Industry 4.0 Adoption Landscape</a></p>

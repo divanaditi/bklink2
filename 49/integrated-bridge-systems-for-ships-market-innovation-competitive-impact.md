@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-bridge-systems-ships-market-innovation-vttkf/" target="_blank">Integrated Bridge Systems For Ships Market Innovation Competitive Impact</a></p>

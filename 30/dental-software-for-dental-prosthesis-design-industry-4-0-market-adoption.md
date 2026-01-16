@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-software-prosthesis-design-industry-40-market-adoption-ubp0f/" target="_blank">Dental Software For Dental Prosthesis Design Industry 4.0 Market Adoption</a></p>

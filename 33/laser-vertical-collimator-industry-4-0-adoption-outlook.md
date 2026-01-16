@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-vertical-collimator-industry-40-adoption-outlook-hmjhf/" target="_blank">Laser Vertical Collimator Industry 4.0 Adoption Outlook</a></p>

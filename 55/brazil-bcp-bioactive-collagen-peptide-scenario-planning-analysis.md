@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bcp-bioactive-collagen-peptide-scenario-planning-qwe0f/" target="_blank">Brazil Bcp Bioactive Collagen Peptide Scenario Planning Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/edge-crimping-machine-industry-40-adoption-snapshot-hajtf/" target="_blank">Edge Crimping Machine Industry 4.0 Adoption Snapshot</a></p>

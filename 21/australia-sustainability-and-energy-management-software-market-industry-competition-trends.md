@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-sustainability-energy-management-nhmee/" target="_blank">Australia Sustainability and Energy Management Software Market Industry Competition Trends</a></p>

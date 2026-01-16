@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-succinylcholine-chloride-cas-71-27-2-fb5of/" target="_blank">Asia Pacific Succinylcholine Chloride Cas 71-27-2 Thought Leadership Perspective</a></p>

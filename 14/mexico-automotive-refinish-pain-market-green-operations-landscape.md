@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-automotive-refinish-pain-market-green-operations-1itve/" target="_blank">Mexico Automotive Refinish Pain Market Green Operations Landscape</a></p>

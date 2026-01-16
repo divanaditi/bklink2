@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-peony-industry-40-adoption-benchmark-8laff/" target="_blank">Oil Peony Industry 4.0 Adoption Benchmark</a></p>

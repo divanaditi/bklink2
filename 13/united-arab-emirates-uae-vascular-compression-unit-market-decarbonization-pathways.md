@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-vascular-compression-clksf/" target="_blank">United Arab Emirates (UAE) Vascular Compression Unit Market Decarbonization Pathways</a></p>

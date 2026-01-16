@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hd-mini-sas-cable-industry-40-market-adoption-lexert-partners-msgie/" target="_blank">Hd-mini Sas Cable Industry 4.0 Market Adoption</a></p>

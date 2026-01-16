@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-bisphenylmethyl-12-ethanediamine-cas-140-28-3-market-fcejf/" target="_blank">N,n'-bis(phenylmethyl)-1,2-ethanediamine Cas 140-28-3 Market Innovation Technology Adoption</a></p>

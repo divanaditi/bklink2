@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-swir-ingaas-photodiode-y1qbf/" target="_blank">United Kingdom Swir Ingaas Photodiode Market Capital Flow</a></p>

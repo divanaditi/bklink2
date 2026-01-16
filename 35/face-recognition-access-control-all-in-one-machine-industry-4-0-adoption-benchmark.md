@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/face-recognition-access-control-all-in-one-machine-pehfe/" target="_blank">Face Recognition Access Control All-in-one Machine Industry 4.0 Adoption Benchmark</a></p>

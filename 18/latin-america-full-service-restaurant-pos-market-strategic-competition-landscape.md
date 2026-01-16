@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-full-service-restaurant-pos-market-strategic-jezwe/" target="_blank">Latin America Full Service Restaurant POS Market Strategic Competition Landscape</a></p>

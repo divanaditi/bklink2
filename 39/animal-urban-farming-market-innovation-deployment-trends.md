@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-urban-farming-market-innovation-deployment-toe2f/" target="_blank">Animal Urban Farming Market Innovation Deployment Trends</a></p>

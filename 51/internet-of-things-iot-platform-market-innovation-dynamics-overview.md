@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internet-things-iot-platform-market-innovation-dynamics-sugvf/" target="_blank">Internet Of Things (iot) Platform Market Innovation Dynamics Overview</a></p>

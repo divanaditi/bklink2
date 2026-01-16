@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-safety-gates-market-industry-rivalry-elsvf/" target="_blank">Latin America Industrial Safety Gates Market Industry Rivalry Landscape</a></p>

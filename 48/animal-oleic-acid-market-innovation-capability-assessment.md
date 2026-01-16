@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-oleic-acid-market-innovation-capability-assessment-58rbf/" target="_blank">Animal Oleic Acid Market Innovation Capability Assessment</a></p>

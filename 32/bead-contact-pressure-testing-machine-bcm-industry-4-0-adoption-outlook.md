@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bead-contact-pressure-testing-machine-bcm-lc8df/" target="_blank">Bead Contact Pressure Testing Machine (bcm) Industry 4.0 Adoption Outlook</a></p>

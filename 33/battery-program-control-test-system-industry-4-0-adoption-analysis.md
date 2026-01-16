@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-program-control-test-system-industry-40-adoption-wgrbf/" target="_blank">Battery Program-control Test System Industry 4.0 Adoption Analysis</a></p>

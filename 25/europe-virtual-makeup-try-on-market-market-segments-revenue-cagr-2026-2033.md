@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-virtual-makeup-try-market-segments-revenue-iieof/" target="_blank">Europe Virtual Makeup Try On Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cellulose-nanomaterials-industry-40-adoption-insights-evoinsights-8zxpe/" target="_blank">Cellulose Nanomaterials Industry 4.0 Adoption Insights</a></p>

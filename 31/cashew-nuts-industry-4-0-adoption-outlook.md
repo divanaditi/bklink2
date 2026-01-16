@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cashew-nuts-industry-40-adoption-outlook-vtbve/" target="_blank">Cashew Nuts Industry 4.0 Adoption Outlook</a></p>

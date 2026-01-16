@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-payments-servicepaas-market-industry-zadze/" target="_blank">Latin America Payments As A Service(PaaS) Market Industry Market Dynamics</a></p>

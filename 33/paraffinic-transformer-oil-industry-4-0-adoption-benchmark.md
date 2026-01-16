@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paraffinic-transformer-oil-industry-40-adoption-bymrf/" target="_blank">Paraffinic Transformer Oil Industry 4.0 Adoption Benchmark</a></p>

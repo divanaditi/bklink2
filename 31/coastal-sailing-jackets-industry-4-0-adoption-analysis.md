@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coastal-sailing-jackets-industry-40-adoption-1swke/" target="_blank">Coastal Sailing Jackets Industry 4.0 Adoption Analysis</a></p>

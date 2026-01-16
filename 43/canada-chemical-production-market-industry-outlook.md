@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-chemical-production-market-industry-outlook-vgcnf/" target="_blank">Canada Chemical Production Market Industry Outlook</a></p>

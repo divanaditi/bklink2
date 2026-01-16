@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-free-screw-vacuum-pumps-industry-40-adoption-outlook-axeru-labs-5kqzf/" target="_blank">Oil-free Screw Vacuum Pumps Industry 4.0 Adoption Outlook</a></p>

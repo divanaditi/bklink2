@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-continuous-ovens-industry-40-adoption-landscape-efike/" target="_blank">Industrial Continuous Ovens Industry 4.0 Adoption Landscape</a></p>

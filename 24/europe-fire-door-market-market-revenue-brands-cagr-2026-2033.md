@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-fire-door-market-revenue-brands-df2vf/" target="_blank">Europe Fire Door Market Market Revenue, Brands & CAGR 2026-2033</a></p>

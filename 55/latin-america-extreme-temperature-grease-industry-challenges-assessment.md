@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-extreme-temperature-grease-industry-jflaf/" target="_blank">Latin America Extreme Temperature Grease Industry Challenges Assessment</a></p>

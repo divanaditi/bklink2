@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ivabradine-api-industry-40-adoption-landscape-mfhwe/" target="_blank">Ivabradine Api Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ready-to-use-lb-liquid-medium-industry-40-adoption-trends-ex33f/" target="_blank">Ready-to-use Lb Liquid Medium Industry 4.0 Adoption Trends</a></p>

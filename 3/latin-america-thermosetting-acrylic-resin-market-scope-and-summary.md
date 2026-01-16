@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermosetting-acrylic-resin-market-k6qqf/" target="_blank">Latin America Thermosetting Acrylic Resin Market Scope and Summary</a></p>

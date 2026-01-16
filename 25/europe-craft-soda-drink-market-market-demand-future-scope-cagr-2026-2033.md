@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-craft-soda-drink-market-demand-future-81ymf/" target="_blank">Europe Craft Soda Drink Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

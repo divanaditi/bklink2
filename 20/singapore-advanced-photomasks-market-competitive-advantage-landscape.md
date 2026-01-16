@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-advanced-photomasks-market-competitive-advantage-uxdnf/" target="_blank">Singapore Advanced Photomasks Market Competitive Advantage Landscape</a></p>

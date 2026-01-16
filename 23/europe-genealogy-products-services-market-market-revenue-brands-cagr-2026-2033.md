@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-genealogy-products-services-market-revenue-brands-760bf/" target="_blank">Europe Genealogy Products & Services Market Market Revenue, Brands & CAGR 2026-2033</a></p>

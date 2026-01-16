@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mac-accounting-software-market-executive-outlook-mktqf/" target="_blank">Brazil Mac Accounting Software Market Executive Market Outlook</a></p>

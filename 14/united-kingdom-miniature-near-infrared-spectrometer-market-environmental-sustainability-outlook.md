@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-miniature-near-infrared-spectrometer-unwne/" target="_blank">United Kingdom Miniature Near-infrared Spectrometer Market Environmental Sustainability Outlook</a></p>

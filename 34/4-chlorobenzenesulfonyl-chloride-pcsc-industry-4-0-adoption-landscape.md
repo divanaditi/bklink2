@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-chlorobenzenesulfonyl-chloride-pcsc-industry-40-fl66f/" target="_blank">4-chlorobenzenesulfonyl Chloride (pcsc) Industry 4.0 Adoption Landscape</a></p>

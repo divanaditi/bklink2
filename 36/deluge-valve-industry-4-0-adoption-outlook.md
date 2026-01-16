@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deluge-valve-industry-40-adoption-outlook-echotrend-market-research-28xtf/" target="_blank">Deluge Valve Industry 4.0 Adoption Outlook</a></p>

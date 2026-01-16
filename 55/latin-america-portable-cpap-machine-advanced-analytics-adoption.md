@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-cpap-machine-advanced-analytics-q3bsf/" target="_blank">Latin America Portable Cpap Machine Advanced Analytics Adoption</a></p>

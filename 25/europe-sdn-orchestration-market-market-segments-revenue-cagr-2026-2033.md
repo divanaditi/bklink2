@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-sdn-orchestration-market-segments-revenue-cagr-x5pff/" target="_blank">Europe SDN Orchestration Market Market Segments, Revenue & CAGR 2026-2033</a></p>

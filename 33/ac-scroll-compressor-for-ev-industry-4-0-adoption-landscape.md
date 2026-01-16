@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-scroll-compressor-ev-industry-40-adoption-landscape-trendvistae-m2oqf/" target="_blank">Ac Scroll Compressor For Ev Industry 4.0 Adoption Landscape</a></p>

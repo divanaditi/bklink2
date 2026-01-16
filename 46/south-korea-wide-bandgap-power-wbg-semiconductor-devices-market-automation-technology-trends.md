@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wide-bandgap-power-wbg-semiconductor-nqfhe/" target="_blank">South Korea Wide-Bandgap Power (WBG) Semiconductor Devices Market Automation Technology Trends</a></p>

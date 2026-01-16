@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-hewn-log-homes-industry-40-adoption-echo-harbor-ventures-o2r1f/" target="_blank">Hand Hewn Log Homes Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steering-wheel-switch-industry-40-market-adoption-lexiqh-holdings-qaxkf/" target="_blank">Steering Wheel Switch Industry 4.0 Market Adoption</a></p>

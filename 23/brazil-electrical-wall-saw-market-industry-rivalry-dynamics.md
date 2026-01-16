@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electrical-wall-saw-market-industry-rivalry-dynamics-107zf/" target="_blank">Brazil Electrical Wall Saw Market Industry Rivalry Dynamics</a></p>

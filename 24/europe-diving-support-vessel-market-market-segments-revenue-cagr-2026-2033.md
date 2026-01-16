@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-diving-support-vessel-market-segments-revenue-cagr-wa2cf/" target="_blank">Europe Diving Support Vessel Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-metal-halide-ballast-industry-40-adoption-d7n9e/" target="_blank">Ceramic Metal Halide Ballast Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-oral-anti-diabetic-drug-market-size-2026-regions-9ymze/" target="_blank">Europe Oral Anti-Diabetic Drug Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

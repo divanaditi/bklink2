@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-post-vehicle-lifts-industry-40-adoption-insights-ryy3f/" target="_blank">Single Post Vehicle Lifts Industry 4.0 Adoption Insights</a></p>

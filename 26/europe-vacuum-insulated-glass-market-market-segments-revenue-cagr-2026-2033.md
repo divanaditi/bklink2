@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-vacuum-insulated-glass-market-segments-revenue-y8sne/" target="_blank">Europe Vacuum Insulated Glass Market Market Segments, Revenue & CAGR 2026-2033</a></p>

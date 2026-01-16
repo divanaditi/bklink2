@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-lighting-surgical-suites-industry-40-adoption-l5wge/" target="_blank">Healthcare Lighting For Surgical Suites Industry 4.0 Adoption Outlook</a></p>

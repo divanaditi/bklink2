@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fingerprint-technology-market-innovation-roadmap-ylwqf/" target="_blank">Fingerprint Technology Market Innovation Technology Roadmap</a></p>

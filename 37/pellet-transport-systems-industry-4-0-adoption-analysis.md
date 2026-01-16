@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pellet-transport-systems-industry-40-adoption-analysis-pkcuf/" target="_blank">Pellet Transport Systems Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bowel-preparation-oral-drugs-industry-40-adoption-ppulf/" target="_blank">Bowel Preparation Oral Drugs Industry 4.0 Adoption Insights</a></p>

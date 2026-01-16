@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kasugamycin-industry-40-adoption-insights-jlysf/" target="_blank">Kasugamycin Industry 4.0 Adoption Insights</a></p>

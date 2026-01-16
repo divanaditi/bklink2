@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boot-type-leg-holders-market-innovation-deployment-trends-tm2ne/" target="_blank">Boot-type Leg Holders Market Innovation Deployment Trends</a></p>

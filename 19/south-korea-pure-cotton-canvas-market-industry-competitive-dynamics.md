@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pure-cotton-canvas-market-industry-gnvtf/" target="_blank">South Korea Pure Cotton Canvas Market Industry Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometrics-system-industry-market-innovation-upqwe/" target="_blank">Biometrics System Industry Market Innovation Environment</a></p>

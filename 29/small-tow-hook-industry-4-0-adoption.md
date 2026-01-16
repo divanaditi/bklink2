@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-tow-hook-industry-40-adoption-twilight-grove-industries-rqnif/" target="_blank">Small Tow Hook Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/succinic-acid-industry-40-adoption-landscape-electrointel-research-qaw8f/" target="_blank">Succinic Acid Industry 4.0 Adoption Landscape</a></p>

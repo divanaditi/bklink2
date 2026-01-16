@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-textile-clothing-shoes-hat-market-environmental-8ol7f/" target="_blank">Spain Textile Clothing, Shoes, Hat Market Environmental Innovation Pathways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mid-revenue-cycle-managementclinical-documentation-biisf/" target="_blank">Mid-Revenue Cycle Management/Clinical Documentation Improvement Market Market Size 2026 | Risk, ROI & Supply Chain 2033</a></p>

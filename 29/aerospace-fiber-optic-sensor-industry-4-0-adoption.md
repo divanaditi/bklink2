@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-fiber-optic-sensor-industry-40-adoption-auwlf/" target="_blank">Aerospace Fiber Optic Sensor Industry 4.0 Adoption</a></p>

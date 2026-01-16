@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-filling-machine-industry-40-adoption-trends-qbmce/" target="_blank">Food Filling Machine Industry 4.0 Adoption Trends</a></p>

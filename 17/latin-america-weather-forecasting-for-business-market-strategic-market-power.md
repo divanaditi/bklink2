@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-weather-forecasting-business-market-strategic-2lhie/" target="_blank">Latin America Weather Forecasting for Business Market Strategic Market Power</a></p>

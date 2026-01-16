@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/buprenorphine-transdermal-patches-industry-40-adoption-status-u9j4e/" target="_blank">Buprenorphine Transdermal Patches Industry 4.0 Adoption Status</a></p>

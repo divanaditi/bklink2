@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-energy-efficient-lighting-technology-market-f2ixf/" target="_blank">Singapore Energy Efficient Lighting Technology Market Competitive Maturity Assessment</a></p>

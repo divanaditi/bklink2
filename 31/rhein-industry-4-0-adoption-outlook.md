@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rhein-industry-40-adoption-outlook-eitte/" target="_blank">Rhein Industry 4.0 Adoption Outlook</a></p>

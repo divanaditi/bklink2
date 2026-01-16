@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-data-center-power-market-size-2026-tech-supply-kgsre/" target="_blank">Spain Data Center Power Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

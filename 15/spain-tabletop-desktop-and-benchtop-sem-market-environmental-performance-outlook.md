@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tabletop-desktop-benchtop-sem-market-environmental-z3laf/" target="_blank">Spain Tabletop (desktop And Benchtop) Sem Market Environmental Performance Outlook</a></p>

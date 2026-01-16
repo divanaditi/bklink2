@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-contact-infrared-thermometer-industry-40-adoption-landscape-lxvtf/" target="_blank">Non Contact Infrared Thermometer Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrostatic-mems-variable-optical-attenuator-industry-z1jle/" target="_blank">Electrostatic (mems) Variable Optical Attenuator Industry 4.0 Adoption Outlook</a></p>

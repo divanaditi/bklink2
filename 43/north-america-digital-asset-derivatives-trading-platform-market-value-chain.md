@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-digital-asset-derivatives-trading-qtiaf/" target="_blank">North America Digital Asset Derivatives Trading Platform Market Value Chain</a></p>

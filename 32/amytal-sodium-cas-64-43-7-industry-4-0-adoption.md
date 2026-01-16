@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amytal-sodium-cas-64-43-7-industry-40-adoption-bpdaf/" target="_blank">Amytal Sodium Cas 64-43-7 Industry 4.0 Adoption</a></p>

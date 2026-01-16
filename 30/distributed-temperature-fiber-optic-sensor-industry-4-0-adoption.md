@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distributed-temperature-fiber-optic-sensor-industry-lmpzf/" target="_blank">Distributed Temperature Fiber Optic Sensor Industry 4.0 Adoption</a></p>

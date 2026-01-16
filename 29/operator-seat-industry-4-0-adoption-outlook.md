@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/operator-seat-industry-40-adoption-outlook-marketmind-reports-lab-mnwgf/" target="_blank">Operator Seat Industry 4.0 Adoption Outlook</a></p>

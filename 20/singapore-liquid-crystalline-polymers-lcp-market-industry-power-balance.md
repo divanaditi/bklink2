@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-liquid-crystalline-polymers-lcp-market-6rimf/" target="_blank">Singapore Liquid Crystalline Polymers (LCP) Market Industry Power Balance</a></p>

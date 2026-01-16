@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-hydraulic-shock-absorber-industry-40-adoption-xjczf/" target="_blank">Automotive Hydraulic Shock Absorber Industry 4.0 Adoption Benchmark</a></p>

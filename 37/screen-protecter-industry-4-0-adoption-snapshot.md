@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screen-protecter-industry-40-adoption-snapshot-nexixe-solutions-mduof/" target="_blank">Screen Protecter Industry 4.0 Adoption Snapshot</a></p>

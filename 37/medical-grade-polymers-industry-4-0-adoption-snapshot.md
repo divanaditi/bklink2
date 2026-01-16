@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-grade-polymers-industry-40-adoption-ddffc/" target="_blank">Medical Grade Polymers Industry 4.0 Adoption Snapshot</a></p>

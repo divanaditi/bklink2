@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-marigold-refined-extract-market-semjf/" target="_blank">Middle East and Africa Marigold Refined Extract Market Environmental Cost Pressures</a></p>

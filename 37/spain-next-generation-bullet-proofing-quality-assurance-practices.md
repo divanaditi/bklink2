@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-next-generation-bullet-proofing-quality-x7fpf/" target="_blank">Spain Next Generation Bullet Proofing Quality Assurance Practices</a></p>

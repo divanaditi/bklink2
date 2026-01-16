@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heparin-sodium-injection-industry-40-adoption-status-l7tmf/" target="_blank">Heparin Sodium Injection Industry 4.0 Adoption Status</a></p>

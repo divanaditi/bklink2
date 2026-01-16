@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refurbished-industrial-equipment-machines-industry-40-toupf/" target="_blank">Refurbished Industrial Equipment And Machines Industry 4.0 Adoption Analysis</a></p>

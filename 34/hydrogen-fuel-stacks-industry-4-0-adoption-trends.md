@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-fuel-stacks-industry-40-adoption-trends-eoote/" target="_blank">Hydrogen Fuel Stacks Industry 4.0 Adoption Trends</a></p>

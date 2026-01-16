@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-heart-nursing-equipment-analyst-insights-pm82c/" target="_blank">Singapore Heart Nursing Equipment Analyst Insights</a></p>

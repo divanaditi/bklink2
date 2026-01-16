@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precise-environmental-rooms-industry-40-adoption-gku2f/" target="_blank">Precise Environmental Rooms Industry 4.0 Adoption Landscape</a></p>

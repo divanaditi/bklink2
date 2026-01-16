@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-microwave-generators-strategic-cpzkc/" target="_blank">Singapore Covid-19 Microwave Generators Strategic Roadmap</a></p>

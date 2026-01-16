@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wet-wipes-toilet-paper-industry-40-adoption-outlook-quantyno-group-u7sgf/" target="_blank">Wet Wipes And Toilet Paper Industry 4.0 Adoption Outlook</a></p>

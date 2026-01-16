@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/network-slice-industry-40-adoption-outlook-tegzf/" target="_blank">Network Slice Industry 4.0 Adoption Outlook</a></p>

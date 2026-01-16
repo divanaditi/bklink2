@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nmr-logging-equipment-industry-40-adoption-benchmark-nieff/" target="_blank">Nmr Logging Equipment Industry 4.0 Adoption Benchmark</a></p>

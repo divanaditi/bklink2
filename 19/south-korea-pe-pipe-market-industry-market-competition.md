@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pe-pipe-market-industry-competition-data-breakthroughs-svjef/" target="_blank">South Korea PE Pipe Market Industry Market Competition</a></p>

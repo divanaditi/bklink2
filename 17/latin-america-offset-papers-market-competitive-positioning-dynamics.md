@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-offset-papers-market-competitive-positioning-xoode/" target="_blank">Latin America Offset Papers Market Competitive Positioning Dynamics</a></p>

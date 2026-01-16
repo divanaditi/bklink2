@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-101-250-kva-modular-ups-market-structure-4y0ce/" target="_blank">Brazil 101 250 kVA Modular UPS Market Structure Mapping</a></p>

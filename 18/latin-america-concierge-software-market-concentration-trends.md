@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-concierge-software-market-concentration-itffe/" target="_blank">Latin America Concierge Software Market Concentration Trends</a></p>

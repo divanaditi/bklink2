@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-pet-carriers-industry-40-adoption-status-oufxe/" target="_blank">Plastic Pet Carriers Industry 4.0 Adoption Status</a></p>

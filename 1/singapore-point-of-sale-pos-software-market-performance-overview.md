@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-point-sale-pos-software-market-performance-overview-p3uuf/" target="_blank">Singapore Point of Sale (POS) Software Market Performance Overview</a></p>

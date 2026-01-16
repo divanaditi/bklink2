@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-crystal-ncm523-cathode-material-industry-40-mvagf/" target="_blank">Single Crystal Ncm523 Cathode Material Industry 4.0 Adoption Snapshot</a></p>

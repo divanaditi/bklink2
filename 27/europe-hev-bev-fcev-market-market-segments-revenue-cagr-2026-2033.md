@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hev-bev-fcev-market-segments-revenue-hutmf/" target="_blank">Europe HEV, BEV, FCEV Market Market Segments, Revenue & CAGR 2026-2033</a></p>

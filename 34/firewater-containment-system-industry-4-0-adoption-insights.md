@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/firewater-containment-system-industry-40-adoption-insights-nz5be/" target="_blank">Firewater Containment System Industry 4.0 Adoption Insights</a></p>

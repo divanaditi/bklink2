@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-column-cushioning-packaging-industry-6za7f/" target="_blank">Air Column Cushioning Packaging Industry 4.0 Adoption Snapshot</a></p>

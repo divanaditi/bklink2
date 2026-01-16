@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-microcontrollers-mcu-market-industry-9bkhf/" target="_blank">Malaysia Microcontrollers (MCU) Market Industry Competition Mapping</a></p>

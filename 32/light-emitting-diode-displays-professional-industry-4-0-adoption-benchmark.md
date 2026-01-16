@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-emitting-diode-displays-professional-unp9f/" target="_blank">Light-emitting Diode Displays Professional Industry 4.0 Adoption Benchmark</a></p>

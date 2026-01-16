@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-tap-density-apparatus-industry-40-adoption-outlook-gw09e/" target="_blank">Digital Tap Density Apparatus Industry 4.0 Adoption Outlook</a></p>

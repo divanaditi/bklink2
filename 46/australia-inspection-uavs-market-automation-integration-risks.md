@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-inspection-uavs-market-automation-integration-n9zje/" target="_blank">Australia Inspection UAVs Market Automation Integration Risks</a></p>

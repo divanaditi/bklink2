@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/document-capture-software-professional-market-innovation-ygtze/" target="_blank">Document Capture Software Professional Market Innovation Performance Outlook</a></p>

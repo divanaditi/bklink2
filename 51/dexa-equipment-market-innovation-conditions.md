@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dexa-equipment-market-innovation-conditions-marketvertexdeepdivehub-hz50f/" target="_blank">Dexa Equipment Market Innovation Conditions</a></p>

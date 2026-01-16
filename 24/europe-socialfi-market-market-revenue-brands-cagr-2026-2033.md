@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-socialfi-market-revenue-brands-cagr-2026-2033-3oumf/" target="_blank">Europe SocialFi Market Market Revenue, Brands & CAGR 2026-2033</a></p>

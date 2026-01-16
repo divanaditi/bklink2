@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-stainless-steel-manual-rotary-table-industry-wvxzf/" target="_blank">Australia Stainless Steel Manual Rotary Table Industry Overview</a></p>

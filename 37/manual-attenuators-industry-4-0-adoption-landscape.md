@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-attenuators-industry-40-adoption-landscape-ikyoc/" target="_blank">Manual Attenuators Industry 4.0 Adoption Landscape</a></p>

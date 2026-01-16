@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-pesticides-industry-40-adoption-analysis-c4cff/" target="_blank">Agricultural Pesticides Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microarray-industry-40-adoption-trends-lexexv-viroora-systems-w9jje/" target="_blank">Microarray Industry 4.0 Adoption Trends</a></p>

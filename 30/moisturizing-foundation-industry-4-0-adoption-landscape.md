@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moisturizing-foundation-industry-40-adoption-landscape-metricspro-ihxee/" target="_blank">Moisturizing Foundation Industry 4.0 Adoption Landscape</a></p>

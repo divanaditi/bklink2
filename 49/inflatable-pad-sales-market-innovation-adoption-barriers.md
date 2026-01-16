@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflatable-pad-sales-market-innovation-adoption-barriers-ifbrf/" target="_blank">Inflatable Pad Sales Market Innovation Adoption Barriers</a></p>

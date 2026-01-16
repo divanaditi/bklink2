@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moisture-management-fabrics-industry-40-adoption-c7tpf/" target="_blank">Moisture Management Fabrics Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wall-mounted-cabinets-industry-40-adoption-outlook-dwl4e/" target="_blank">Wall Mounted Cabinets Industry 4.0 Adoption Outlook</a></p>

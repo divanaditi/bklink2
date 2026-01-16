@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floor-sealing-services-industry-40-adoption-ag2if/" target="_blank">Floor Sealing Services Industry 4.0 Adoption Trends</a></p>

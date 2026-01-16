@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bisdethoxy-curcumin-industry-40-adoption-benchmark-optionc-partners-vi8hf/" target="_blank">Bisdethoxy Curcumin Industry 4.0 Adoption Benchmark</a></p>

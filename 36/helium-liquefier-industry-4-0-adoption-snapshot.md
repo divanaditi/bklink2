@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/helium-liquefier-industry-40-adoption-snapshot-hzoyf/" target="_blank">Helium Liquefier Industry 4.0 Adoption Snapshot</a></p>

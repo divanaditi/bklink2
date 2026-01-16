@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-interventional-cardiology-devices-ai-vbmbf/" target="_blank">Japan Interventional Cardiology Devices AI and Automation Integration</a></p>

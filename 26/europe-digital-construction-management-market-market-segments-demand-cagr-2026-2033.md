@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-construction-management-market-segments-lniqe/" target="_blank">Europe Digital Construction Management Market Market Segments, Demand & CAGR 2026-2033</a></p>

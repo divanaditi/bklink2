@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/qam-modulator-market-innovation-technology-adoption-axuse-partners-4mocf/" target="_blank">Qam Modulator Market Innovation Technology Adoption</a></p>

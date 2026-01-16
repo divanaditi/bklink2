@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ev-chargers-professional-market-environmental-cikcf/" target="_blank">Brazil Ev Chargers Professional Market Environmental Innovation Dynamics</a></p>

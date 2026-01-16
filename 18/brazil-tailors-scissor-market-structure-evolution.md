@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tailors-scissor-market-structure-jzjre/" target="_blank">Brazil Tailors Scissor Market Structure Evolution</a></p>

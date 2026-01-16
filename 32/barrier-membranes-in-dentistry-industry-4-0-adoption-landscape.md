@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barrier-membranes-dentistry-industry-40-adoption-xpv0f/" target="_blank">Barrier Membranes In Dentistry Industry 4.0 Adoption Landscape</a></p>

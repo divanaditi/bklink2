@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-green-silicon-carbide-sand-market-trajectory-pjvdf/" target="_blank">Latin America Green Silicon Carbide Sand Market Trajectory Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mug-warmer-industry-40-adoption-trends-sotff/" target="_blank">Mug Warmer Industry 4.0 Adoption Trends</a></p>

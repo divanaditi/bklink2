@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-bipolar-cup-system-industry-40-adoption-mra8f/" target="_blank">Medical Bipolar Cup System Industry 4.0 Adoption Benchmark</a></p>

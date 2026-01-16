@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bz-ala-oh-cas-2198-64-3-industry-40-adoption-trends-tduaf/" target="_blank">Bz-ala-oh Cas 2198-64-3 Industry 4.0 Adoption Trends</a></p>

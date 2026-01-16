@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shank-adapters-market-industry-qyauf/" target="_blank">Latin America Shank Adapters Market Industry Rivalry Dynamics</a></p>

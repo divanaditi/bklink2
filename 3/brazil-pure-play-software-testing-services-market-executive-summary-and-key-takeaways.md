@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pure-play-software-testing-services-market-kcsrf/" target="_blank">Brazil Pure Play Software Testing Services Market Executive Summary and Key Takeaways</a></p>

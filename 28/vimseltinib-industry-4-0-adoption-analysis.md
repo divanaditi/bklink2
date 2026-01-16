@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vimseltinib-industry-40-adoption-analysis-precision-pulse-research-jmbif/" target="_blank">Vimseltinib Industry 4.0 Adoption Analysis</a></p>

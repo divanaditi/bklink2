@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reach-testing-service-industry-40-market-adoption-x1qzf/" target="_blank">Reach Testing Service Industry 4.0 Market Adoption</a></p>

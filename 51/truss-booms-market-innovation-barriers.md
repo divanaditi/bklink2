@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truss-booms-market-innovation-barriers-dataforgemarketlens-1z59f/" target="_blank">Truss Booms Market Innovation Barriers</a></p>

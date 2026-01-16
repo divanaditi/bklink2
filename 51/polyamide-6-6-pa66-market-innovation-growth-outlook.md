@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyamide-66-pa66-market-innovation-growth-outlook-k0oof/" target="_blank">Polyamide 6,6 (pa66) Market Innovation Growth Outlook</a></p>

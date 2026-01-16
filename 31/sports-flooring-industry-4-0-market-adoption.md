@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-flooring-industry-40-market-adoption-trend-ai-lab-ycqxe/" target="_blank">Sports Flooring Industry 4.0 Market Adoption</a></p>

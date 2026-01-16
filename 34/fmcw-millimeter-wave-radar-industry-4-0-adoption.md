@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fmcw-millimeter-wave-radar-industry-40-adoption-lexexp-solutions-wohle/" target="_blank">Fmcw Millimeter-wave Radar Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rtds-food-beverage-market-innovation-landscape-pprfe/" target="_blank">Rtds In Food & Beverage Market Innovation Landscape Analysis</a></p>

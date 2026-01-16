@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/invar-market-innovation-adoption-outlook-mfvif/" target="_blank">Invar Market Innovation Adoption Outlook</a></p>

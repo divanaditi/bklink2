@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-lager-beer-market-executive-overview-1ok9f/" target="_blank">Singapore Lager Beer Market Executive Overview</a></p>

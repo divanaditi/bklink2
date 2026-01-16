@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-5-4-bromomethyl-11-biphenyl-2-yl-1-triphenylmethyl-1h-tetrazole-pyimf/" target="_blank">United States 5-(4'-bromomethyl-1,1'-biphenyl-2-yl)-1-triphenylmethyl-1h-tetrazole Market Green Innovation Landscape</a></p>

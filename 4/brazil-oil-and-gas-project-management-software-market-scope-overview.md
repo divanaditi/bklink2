@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-oil-gas-project-management-software-market-scope-9dfuf/" target="_blank">Brazil Oil and Gas Project Management Software Market Scope Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rapid-prototyping-medical-market-forces-overview-chavan-xdl3f/" target="_blank">Singapore Rapid Prototyping in Medical Market Forces Overview</a></p>

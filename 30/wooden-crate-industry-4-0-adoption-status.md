@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wooden-crate-industry-40-adoption-status-xou4f/" target="_blank">Wooden Crate Industry 4.0 Adoption Status</a></p>

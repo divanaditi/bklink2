@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-synthetic-pigment-market-innovation-intensity-fam5e/" target="_blank">Organic Synthetic Pigment Market Innovation Intensity Analysis</a></p>

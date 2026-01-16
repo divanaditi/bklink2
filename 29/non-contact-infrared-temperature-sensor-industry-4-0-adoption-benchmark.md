@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-contact-infrared-temperature-sensor-industry-40-cwfuf/" target="_blank">Non-contact Infrared Temperature Sensor Industry 4.0 Adoption Benchmark</a></p>

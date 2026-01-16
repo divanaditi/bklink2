@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-commercial-refrigeration-market-strategic-rivalry-x3qwf/" target="_blank">Malaysia Commercial Refrigeration Market Strategic Rivalry Landscape</a></p>

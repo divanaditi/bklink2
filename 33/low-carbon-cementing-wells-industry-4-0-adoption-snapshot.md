@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-carbon-cementing-wells-industry-40-adoption-rs2sf/" target="_blank">Low Carbon Cementing Wells Industry 4.0 Adoption Snapshot</a></p>

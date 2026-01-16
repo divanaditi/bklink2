@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gymnastic-equipment-industry-40-adoption-status-wgs4f/" target="_blank">Gymnastic Equipment Industry 4.0 Adoption Status</a></p>

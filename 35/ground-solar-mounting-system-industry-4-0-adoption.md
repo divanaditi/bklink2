@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ground-solar-mounting-system-industry-vgzoe/" target="_blank">Ground Solar Mounting System Industry 4.0 Adoption</a></p>

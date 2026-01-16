@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-fire-shovel-market-competitive-yitif/" target="_blank">Malaysia Fire Shovel Market Competitive Configuration</a></p>

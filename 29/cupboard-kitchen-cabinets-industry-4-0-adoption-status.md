@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cupboard-kitchen-cabinets-industry-40-adoption-status-ewqvf/" target="_blank">Cupboard & Kitchen Cabinets Industry 4.0 Adoption Status</a></p>

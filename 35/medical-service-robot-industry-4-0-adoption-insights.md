@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-service-robot-industry-40-adoption-insights-xmndf/" target="_blank">Medical Service Robot Industry 4.0 Adoption Insights</a></p>

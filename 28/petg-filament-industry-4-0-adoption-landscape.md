@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/petg-filament-industry-40-adoption-landscape-dx34f/" target="_blank">Petg Filament Industry 4.0 Adoption Landscape</a></p>

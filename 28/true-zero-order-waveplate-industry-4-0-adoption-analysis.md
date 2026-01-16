@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/true-zero-order-waveplate-industry-40-adoption-akgrf/" target="_blank">True Zero Order Waveplate Industry 4.0 Adoption Analysis</a></p>

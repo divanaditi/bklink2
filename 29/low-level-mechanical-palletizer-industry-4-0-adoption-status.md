@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-level-mechanical-palletizer-industry-40-adoption-status-psqbf/" target="_blank">Low Level Mechanical Palletizer Industry 4.0 Adoption Status</a></p>

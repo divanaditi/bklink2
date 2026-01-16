@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mold-release-coating-market-structure-evolution-8ibxf/" target="_blank">Brazil Mold Release Coating Market Structure Evolution</a></p>

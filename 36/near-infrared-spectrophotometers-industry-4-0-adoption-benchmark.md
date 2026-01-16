@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/near-infrared-spectrophotometers-industry-40-adoption-okz1f/" target="_blank">Near Infrared Spectrophotometers Industry 4.0 Adoption Benchmark</a></p>

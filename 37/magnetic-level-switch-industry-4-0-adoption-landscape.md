@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-level-switch-industry-40-adoption-landscape-t4ltc/" target="_blank">Magnetic Level Switch Industry 4.0 Adoption Landscape</a></p>

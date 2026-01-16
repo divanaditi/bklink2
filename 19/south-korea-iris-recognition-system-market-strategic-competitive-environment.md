@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-iris-recognition-system-market-strategic-jdwjf/" target="_blank">South Korea Iris Recognition System Market Strategic Competitive Environment</a></p>

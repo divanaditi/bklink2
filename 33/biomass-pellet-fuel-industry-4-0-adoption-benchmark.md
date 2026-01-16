@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomass-pellet-fuel-industry-40-adoption-benchmark-quantenty-labs-kr3vf/" target="_blank">Biomass Pellet Fuel Industry 4.0 Adoption Benchmark</a></p>

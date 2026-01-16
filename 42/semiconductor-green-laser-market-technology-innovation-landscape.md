@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-green-laser-market-technology-innovation-8xqaf/" target="_blank">Semiconductor Green Laser Market Technology Innovation Landscape</a></p>

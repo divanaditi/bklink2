@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-e-commerce-inventory-management-software-m9vme/" target="_blank">Latin America E-commerce Inventory Management Software Market Competitive Environment Snapshot</a></p>

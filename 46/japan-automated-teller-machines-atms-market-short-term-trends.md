@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automated-teller-machines-atms-market-short-term-zrsjf/" target="_blank">Japan Automated Teller Machines Atms Market Short-Term Trends</a></p>

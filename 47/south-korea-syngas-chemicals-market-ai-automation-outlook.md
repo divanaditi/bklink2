@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-syngas-chemicals-market-ai-automation-l7uze/" target="_blank">South Korea Syngas Chemicals Market AI & Automation Outlook</a></p>

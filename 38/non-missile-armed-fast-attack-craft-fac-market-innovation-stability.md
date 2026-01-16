@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-missile-armed-fast-attack-craft-fac-market-innovation-9er3f/" target="_blank">Non-missile Armed Fast Attack Craft (fac) Market Innovation Stability</a></p>

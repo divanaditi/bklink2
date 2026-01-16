@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-aluminum-aerospace-market-power-structure-kxyef/" target="_blank">Singapore Aluminum for Aerospace Market Power Structure</a></p>

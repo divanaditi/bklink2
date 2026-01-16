@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-content-application-provider-market-competitive-gxbxe/" target="_blank">Latin America Content and Application Provider Market Competitive Evolution</a></p>

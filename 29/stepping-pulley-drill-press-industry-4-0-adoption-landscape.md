@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stepping-pulley-drill-press-industry-40-adoption-landscape-wuuff/" target="_blank">Stepping Pulley Drill Press Industry 4.0 Adoption Landscape</a></p>

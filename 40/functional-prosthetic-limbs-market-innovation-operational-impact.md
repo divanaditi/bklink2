@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-prosthetic-limbs-market-innovation-operational-qliie/" target="_blank">Functional Prosthetic Limbs Market Innovation Operational Impact</a></p>

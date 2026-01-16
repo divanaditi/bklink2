@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/assembled-joint-hip-prosthesis-industry-40-adoption-syt2f/" target="_blank">Assembled Joint Hip Prosthesis Industry 4.0 Adoption Status</a></p>

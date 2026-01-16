@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-hospitality-management-market-competitive-3vc4f/" target="_blank">Australia Smart Hospitality Management Market Competitive Configuration</a></p>

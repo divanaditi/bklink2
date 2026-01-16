@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-ablation-equipment-industry-40-adoption-zjvaf/" target="_blank">Radio Frequency Ablation Equipment Industry 4.0 Adoption Benchmark</a></p>

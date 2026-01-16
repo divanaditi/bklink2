@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phosphamidon-cas-13171-21-6-industry-40-pgdwf/" target="_blank">Phosphamidon Cas 13171-21-6 Industry 4.0 Adoption Benchmark</a></p>

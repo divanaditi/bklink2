@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-building-applied-photovoltaics-bapv-market-1slef/" target="_blank">Europe Building Applied Photovoltaics (BAPV) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

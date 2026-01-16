@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/computerized-maintenance-management-system-cmms-industry-vopsf/" target="_blank">Computerized Maintenance Management System (cmms) Industry 4.0 Adoption Benchmark</a></p>

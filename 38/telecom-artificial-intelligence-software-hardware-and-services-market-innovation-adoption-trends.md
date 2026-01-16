@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telecom-artificial-intelligence-software-hardware-awdnf/" target="_blank">Telecom Artificial Intelligence Software, Hardware And Services Market Innovation Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-needle-scaler-market-structure-competition-qaiaf/" target="_blank">Latin America Needle Scaler Market Structure & Competition</a></p>

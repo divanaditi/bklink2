@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hyaluronic-acid-lyase-industry-40-adoption-3qgpf/" target="_blank">Hyaluronic Acid Lyase Industry 4.0 Adoption Status</a></p>

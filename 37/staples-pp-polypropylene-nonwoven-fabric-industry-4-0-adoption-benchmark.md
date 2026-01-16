@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/staples-pp-polypropylene-nonwoven-fabric-industry-qtabf/" target="_blank">Staples Pp (polypropylene) Nonwoven Fabric Industry 4.0 Adoption Benchmark</a></p>

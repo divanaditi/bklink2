@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indoor-cycling-market-environmental-jorqf/" target="_blank">Singapore Indoor Cycling Market Environmental Impact Intelligence</a></p>

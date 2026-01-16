@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-router-professional-market-innovation-forces-axusn-partners-bxmzf/" target="_blank">Video Router Professional Market Innovation Forces</a></p>

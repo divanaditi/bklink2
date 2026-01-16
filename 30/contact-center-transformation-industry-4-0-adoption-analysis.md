@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contact-center-transformation-industry-40-adoption-e0dve/" target="_blank">Contact Center Transformation Industry 4.0 Adoption Analysis</a></p>

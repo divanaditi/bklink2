@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lab-safety-supplies-industry-40-adoption-status-axusp-syner-global-op5ff/" target="_blank">Lab Safety Supplies Industry 4.0 Adoption Status</a></p>

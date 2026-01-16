@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-oil-filled-submersible-motor-market-positioning-spevf/" target="_blank">Singapore Oil-Filled Submersible Motor Market Positioning Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tetrabromobisphenol-a-tbba-market-intelligence-fl9sf/" target="_blank">Middle East and Africa Tetrabromobisphenol-A (TBBA) Market Intelligence Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-addressable-potentiometric-sensorslaps-market-ol3cf/" target="_blank">Light Addressable Potentiometric Sensors(laps) Market Innovation Readiness Assessment</a></p>

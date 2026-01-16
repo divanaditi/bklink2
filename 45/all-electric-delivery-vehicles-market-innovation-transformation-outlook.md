@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-electric-delivery-vehicles-market-innovation-transformation-nw2mf/" target="_blank">All Electric Delivery Vehicles Market Innovation Transformation Outlook</a></p>

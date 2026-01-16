@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-photonics-wafer-foundry-industry-40-adoption-mdmrf/" target="_blank">Silicon Photonics Wafer Foundry Industry 4.0 Adoption Trends</a></p>

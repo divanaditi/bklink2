@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cooking-hood-market-evolution-rxqcf/" target="_blank">Singapore Cooking Hood Market Evolution Overview</a></p>

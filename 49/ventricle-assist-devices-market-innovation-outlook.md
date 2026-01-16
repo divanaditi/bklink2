@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ventricle-assist-devices-market-innovation-rzcef/" target="_blank">Ventricle Assist Devices Market Innovation Outlook</a></p>

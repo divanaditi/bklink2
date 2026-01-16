@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-3-fluoro-4-formylphenylboronic-acid-cas-248270-25-9-zzxdf/" target="_blank">https://www.linkedin.com/pulse/australia-3-fluoro-4-formylphenylboronic-acid-cas-248270-25-9-zzxdf/</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jack-up-wind-power-installation-platforms-industry-40-idene/" target="_blank">Jack-up Wind Power Installation Platforms Industry 4.0 Adoption Analysis</a></p>

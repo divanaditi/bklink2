@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-lining-fabric-market-sustainability-cost-implications-mf1we/" target="_blank">France Lining Fabric Market Sustainability Cost Implications</a></p>

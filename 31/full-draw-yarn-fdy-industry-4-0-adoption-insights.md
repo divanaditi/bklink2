@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-draw-yarn-fdy-industry-40-adoption-sapqe/" target="_blank">Full Draw Yarn (fdy) Industry 4.0 Adoption Insights</a></p>

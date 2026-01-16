@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-self-cleaning-strainer-industry-5gavf/" target="_blank">Automatic Self-cleaning Strainer Industry 4.0 Market Adoption</a></p>

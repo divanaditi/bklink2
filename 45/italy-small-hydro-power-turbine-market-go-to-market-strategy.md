@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-small-hydro-power-turbine-market-go-to-market-z2oif/" target="_blank">Italy Small Hydro Power Turbine Market Go-To-Market Strategy</a></p>

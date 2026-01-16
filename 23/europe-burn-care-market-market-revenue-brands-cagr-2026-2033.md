@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-burn-care-market-revenue-brands-y2ggf/" target="_blank">Europe Burn Care Market Market Revenue, Brands & CAGR 2026-2033</a></p>

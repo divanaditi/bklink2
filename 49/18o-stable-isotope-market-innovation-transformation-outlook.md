@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/18o-stable-isotope-market-innovation-transformation-0yhwf/" target="_blank">18o Stable Isotope Market Innovation Transformation Outlook</a></p>

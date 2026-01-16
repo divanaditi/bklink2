@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fence-oil-containment-boom-industry-40-adoption-landscape-hvcxf/" target="_blank">Fence Oil Containment Boom Industry 4.0 Adoption Landscape</a></p>

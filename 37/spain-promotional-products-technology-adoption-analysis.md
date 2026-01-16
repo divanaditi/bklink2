@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-promotional-products-technology-adoption-analysis-hyaif/" target="_blank">Spain Promotional Products Technology Adoption Analysis</a></p>

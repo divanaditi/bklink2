@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-conditioner-industry-40-adoption-jssvf/" target="_blank">Baby Conditioner Industry 4.0 Adoption Outlook</a></p>

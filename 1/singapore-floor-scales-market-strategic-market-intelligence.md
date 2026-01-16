@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-floor-scales-market-strategic-intelligence-5ulaf/" target="_blank">Singapore Floor Scales Market Strategic Market Intelligence</a></p>

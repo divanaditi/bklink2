@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-paint-market-power-landscape-dys4f/" target="_blank">Malaysia Automotive Paint Market Power Landscape</a></p>

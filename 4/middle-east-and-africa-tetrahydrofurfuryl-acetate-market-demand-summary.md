@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tetrahydrofurfuryl-acetate-market-3gawf/" target="_blank">Middle East and Africa Tetrahydrofurfuryl Acetate Market Demand Summary</a></p>

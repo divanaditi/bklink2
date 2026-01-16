@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-fleet-management-solution-enterprise-demand-rwoaf/" target="_blank">Italy Fleet Management Solution Enterprise Demand Patterns</a></p>

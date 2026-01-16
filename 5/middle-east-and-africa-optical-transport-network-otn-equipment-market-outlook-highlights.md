@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-optical-transport-network-lnndf/" target="_blank">Middle East and Africa Optical Transport Network (OTN) Equipment Market Outlook Highlights</a></p>

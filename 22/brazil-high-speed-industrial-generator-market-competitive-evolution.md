@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-speed-industrial-generator-market-d3wwf/" target="_blank">Brazil High Speed Industrial Generator Market Competitive Evolution</a></p>

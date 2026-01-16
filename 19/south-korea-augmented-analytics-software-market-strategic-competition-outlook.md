@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-augmented-analytics-software-market-strategic-byrrf/" target="_blank">South Korea Augmented Analytics Software Market Strategic Competition Outlook</a></p>

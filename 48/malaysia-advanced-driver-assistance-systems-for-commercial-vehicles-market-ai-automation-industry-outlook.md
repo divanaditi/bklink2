@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-advanced-driver-assistance-systems-commercial-bfy3e/" target="_blank">Malaysia Advanced Driver Assistance Systems for Commercial Vehicles Market AI & Automation Industry Outlook</a></p>

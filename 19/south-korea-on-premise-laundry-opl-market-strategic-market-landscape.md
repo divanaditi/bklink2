@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-on-premise-laundry-opl-market-strategic-landscape-vnmzf/" target="_blank">South Korea On-Premise-Laundry (OPL) Market Strategic Market Landscape</a></p>

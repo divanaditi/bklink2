@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/standalone-transcranial-doppler-ultrasound-system-hsddf/" target="_blank">Standalone Transcranial Doppler Ultrasound System Industry 4.0 Adoption Snapshot</a></p>

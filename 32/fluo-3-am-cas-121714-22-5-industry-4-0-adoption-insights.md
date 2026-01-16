@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluo-3-am-cas-121714-22-5-industry-40-adoption-0hnkf/" target="_blank">Fluo 3-am Cas 121714-22-5 Industry 4.0 Adoption Insights</a></p>

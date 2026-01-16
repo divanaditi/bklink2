@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-defogger-glass-industry-40-3qmef/" target="_blank">Automotive Defogger Glass Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-guaiacol-cas-90-05-1-market-cost-structure-bvgjf/" target="_blank">Singapore Guaiacol Cas 90-05-1 Market Cost Structure</a></p>

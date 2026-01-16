@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-infrared-spectrophotometry-p4ocf/" target="_blank">United Arab Emirates (UAE) Infrared Spectrophotometry Market Green Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genderfluid-clothing-industry-40-market-adoption-1vi6e/" target="_blank">Genderfluid Clothing Industry 4.0 Market Adoption</a></p>

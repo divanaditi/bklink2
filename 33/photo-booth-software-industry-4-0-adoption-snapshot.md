@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photo-booth-software-industry-40-adoption-snapshot-pjn9f/" target="_blank">Photo Booth Software Industry 4.0 Adoption Snapshot</a></p>

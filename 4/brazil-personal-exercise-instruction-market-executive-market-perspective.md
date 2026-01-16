@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-personal-exercise-instruction-market-executive-perspective-uxorf/" target="_blank">Brazil Personal Exercise Instruction Market Executive Market Perspective</a></p>

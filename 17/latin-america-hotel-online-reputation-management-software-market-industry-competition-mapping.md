@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hotel-online-reputation-management-software-lkrne/" target="_blank">Latin America Hotel Online Reputation Management Software Market Industry Competition Mapping</a></p>

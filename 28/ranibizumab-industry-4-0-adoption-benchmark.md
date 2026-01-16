@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ranibizumab-industry-40-adoption-benchmark-the-market-playbook-vjc3f/" target="_blank">Ranibizumab Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-truck-market-innovation-stability-market-updates-strategies-ylanf/" target="_blank">Light Truck Market Innovation Stability</a></p>

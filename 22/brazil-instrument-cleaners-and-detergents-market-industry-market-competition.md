@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-instrument-cleaners-detergents-market-industry-8q6uf/" target="_blank">Brazil Instrument Cleaners and Detergents Market Industry Market Competition</a></p>

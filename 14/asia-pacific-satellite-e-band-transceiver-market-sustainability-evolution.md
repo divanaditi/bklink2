@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-satellite-e-band-transceiver-market-sustainability-sw6uf/" target="_blank">Asia Pacific Satellite E-band Transceiver Market Sustainability Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-wristband-industry-40-adoption-landscape-lexerp-network-49m8e/" target="_blank">Rfid Wristband Industry 4.0 Adoption Landscape</a></p>

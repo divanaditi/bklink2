@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-stroboscope-industry-40-adoption-snapshot-lexexy-holdings-2mqxe/" target="_blank">Portable Stroboscope Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-meter-data-management-market-y3irf/" target="_blank">Brazil Smart Meter Data Management Market Highlights and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-sterilization-equipment-industry-40-mauyf/" target="_blank">Pharmaceutical Sterilization Equipment Industry 4.0 Adoption Benchmark</a></p>

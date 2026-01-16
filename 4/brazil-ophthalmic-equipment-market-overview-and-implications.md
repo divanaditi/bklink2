@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ophthalmic-equipment-market-overview-0gdff/" target="_blank">Brazil Ophthalmic Equipment Market Overview and Implications</a></p>

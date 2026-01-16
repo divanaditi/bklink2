@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lid-seal-adhesives-semiconductor-industry-40-adoption-bmb8f/" target="_blank">Lid Seal Adhesives For Semiconductor Industry 4.0 Adoption Snapshot</a></p>

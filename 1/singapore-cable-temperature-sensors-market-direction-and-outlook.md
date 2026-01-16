@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cable-temperature-sensors-market-direction-xhrff/" target="_blank">Singapore Cable Temperature Sensors Market Direction and Outlook</a></p>

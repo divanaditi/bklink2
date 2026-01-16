@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-film-capacitor-industry-40-adoption-landscape-rh78f/" target="_blank">Paper Film Capacitor Industry 4.0 Adoption Landscape</a></p>

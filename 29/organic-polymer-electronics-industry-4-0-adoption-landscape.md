@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-polymer-electronics-industry-40-adoption-landscape-uztuf/" target="_blank">Organic Polymer Electronics Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-undershirt-industry-40-adoption-status-trendspire-research-0eztf/" target="_blank">Sports Undershirt Industry 4.0 Adoption Status</a></p>

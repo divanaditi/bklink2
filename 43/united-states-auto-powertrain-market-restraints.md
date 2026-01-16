@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-auto-powertrain-market-restraints-v6xof/" target="_blank">United States Auto Powertrain Market Restraints</a></p>

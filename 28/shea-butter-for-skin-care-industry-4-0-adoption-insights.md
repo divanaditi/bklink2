@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shea-butter-skin-care-industry-40-adoption-insights-cyyaf/" target="_blank">Shea Butter For Skin Care Industry 4.0 Adoption Insights</a></p>

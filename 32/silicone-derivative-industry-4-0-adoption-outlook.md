@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-derivative-industry-40-adoption-outlook-gz7wf/" target="_blank">Silicone Derivative Industry 4.0 Adoption Outlook</a></p>

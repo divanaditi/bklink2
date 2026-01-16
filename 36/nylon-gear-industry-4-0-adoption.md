@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-gear-industry-40-adoption-axale-quanton-labs-kppaf/" target="_blank">Nylon Gear Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radionuclide-identification-devices-riids-llk1f/" target="_blank">Radionuclide Identification Devices (riids) Industry 4.0 Adoption Snapshot</a></p>

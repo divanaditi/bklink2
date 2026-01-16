@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-sodium-methyl-cocoyl-taurate-industry-40-szafe/" target="_blank">Cosmetic Sodium Methyl Cocoyl Taurate Industry 4.0 Adoption Trends</a></p>

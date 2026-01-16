@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pex-crossed-linked-polyethylene-industry-40-adoption-benchmark-g05fe/" target="_blank">Pex (crossed-linked Polyethylene) Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/naac-industry-40-market-adoption-insightstream-market-fzvtf/" target="_blank">Naac Industry 4.0 Market Adoption</a></p>

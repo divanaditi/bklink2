@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-blasting-machines-market-segments-d3ixf/" target="_blank">Europe Industrial Blasting Machines Market Market Segments, Revenue & CAGR 2026-2033</a></p>

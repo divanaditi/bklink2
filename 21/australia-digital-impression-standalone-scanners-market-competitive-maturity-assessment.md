@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-digital-impression-standalone-xshze/" target="_blank">Australia Digital Impression Standalone Scanners Market Competitive Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fashion-market-innovation-acceleration-trends-boqwf/" target="_blank">Fashion Market Innovation Acceleration Trends</a></p>

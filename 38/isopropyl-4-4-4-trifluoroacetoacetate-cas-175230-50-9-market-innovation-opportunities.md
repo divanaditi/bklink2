@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isopropyl-444-trifluoroacetoacetate-cas-175230-50-9-market-veimf/" target="_blank">Isopropyl 4,4,4-trifluoroacetoacetate Cas 175230-50-9 Market Innovation Opportunities</a></p>

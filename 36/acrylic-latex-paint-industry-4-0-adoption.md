@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-latex-paint-industry-40-adoption-7eaaf/" target="_blank">Acrylic Latex Paint Industry 4.0 Adoption</a></p>

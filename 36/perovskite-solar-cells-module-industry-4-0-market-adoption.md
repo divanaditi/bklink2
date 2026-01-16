@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perovskite-solar-cells-module-industry-40-o0ajf/" target="_blank">Perovskite Solar Cells Module Industry 4.0 Market Adoption</a></p>

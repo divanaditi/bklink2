@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-unmanned-convenience-store-market-rvloe/" target="_blank">Latin America Unmanned Convenience Store Market Industry Competitive Balance</a></p>

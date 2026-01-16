@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alginates-industry-40-adoption-insights-market-strategy-reports-3ss3e/" target="_blank">Alginates Industry 4.0 Adoption Insights</a></p>

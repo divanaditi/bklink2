@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-hydraulic-shock-absorbers-industry-40-adoption-6djnf/" target="_blank">Aircraft Hydraulic Shock Absorbers Industry 4.0 Adoption Outlook</a></p>

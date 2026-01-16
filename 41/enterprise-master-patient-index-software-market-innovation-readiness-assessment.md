@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-master-patient-index-software-market-innovation-dlref/" target="_blank">Enterprise Master Patient Index Software Market Innovation Readiness Assessment</a></p>

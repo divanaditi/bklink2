@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dough-maker-industry-40-adoption-snapshot-lexexp-solutions-2snie/" target="_blank">Dough Maker Industry 4.0 Adoption Snapshot</a></p>

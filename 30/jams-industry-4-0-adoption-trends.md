@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jams-industry-40-adoption-trends-optialj-group-1ofaf/" target="_blank">Jams Industry 4.0 Adoption Trends</a></p>

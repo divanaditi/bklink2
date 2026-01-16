@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mica-shields-high-pressure-transparent-glass-industry-pbsdc/" target="_blank">Mica Shields For High Pressure Transparent Glass Industry 4.0 Adoption</a></p>

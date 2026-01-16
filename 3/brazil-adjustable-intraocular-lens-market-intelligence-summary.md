@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adjustable-intraocular-lens-market-intelligence-4rsdf/" target="_blank">Brazil Adjustable Intraocular Lens Market Intelligence Summary</a></p>

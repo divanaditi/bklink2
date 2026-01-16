@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-teaching-simulator-industry-e2x9f/" target="_blank">Veterinary Teaching Simulator Industry 4.0 Adoption Trends</a></p>

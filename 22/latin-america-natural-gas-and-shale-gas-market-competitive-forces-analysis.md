@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-natural-gas-shale-market-competitive-forces-2fvcf/" target="_blank">Latin America Natural Gas and Shale Gas Market Competitive Forces Analysis</a></p>

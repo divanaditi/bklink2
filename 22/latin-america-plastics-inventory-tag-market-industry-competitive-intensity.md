@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plastics-inventory-tag-market-industry-6an6f/" target="_blank">Latin America Plastics Inventory Tag Market Industry Competitive Intensity</a></p>

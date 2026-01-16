@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-fiber-reinforced-pbt-industry-40-adoption-rgzee/" target="_blank">Glass Fiber Reinforced Pbt Industry 4.0 Adoption Status</a></p>

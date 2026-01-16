@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-charging-powerbank-market-competitive-a8rtf/" target="_blank">Brazil Wireless Charging Powerbank Market Competitive Landscape Overview</a></p>

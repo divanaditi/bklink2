@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-food-automation-market-competitive-fl5ie/" target="_blank">Singapore Food Automation Market Competitive Pressure Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-cold-chain-solutions-strategic-imperatives-expansion-iqhub-wpcwf/" target="_blank">Spain Cold Chain Solutions Strategic Imperatives</a></p>

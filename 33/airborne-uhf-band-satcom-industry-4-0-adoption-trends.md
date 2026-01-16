@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airborne-uhf-band-satcom-industry-40-adoption-trends-nl1sf/" target="_blank">Airborne Uhf-band Satcom Industry 4.0 Adoption Trends</a></p>

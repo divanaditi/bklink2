@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-restaurant-technology-market-circular-bryuf/" target="_blank">Brazil Restaurant Technology Market Circular Economy Trends</a></p>

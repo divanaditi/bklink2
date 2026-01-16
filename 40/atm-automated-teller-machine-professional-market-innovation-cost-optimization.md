@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atm-automated-teller-machine-professional-market-pafae/" target="_blank">Atm (automated Teller Machine) Professional Market Innovation Cost Optimization</a></p>

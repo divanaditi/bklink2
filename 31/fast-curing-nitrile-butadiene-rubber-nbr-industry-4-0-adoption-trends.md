@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-curing-nitrile-butadiene-rubber-nbr-industry-40-adoption-tciee/" target="_blank">Fast Curing Nitrile Butadiene Rubber Nbr Industry 4.0 Adoption Trends</a></p>

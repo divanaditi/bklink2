@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/analog-mixed-signal-ate-industry-40-adoption-status-qlxzf/" target="_blank">Analog And Mixed Signal Ate Industry 4.0 Adoption Status</a></p>

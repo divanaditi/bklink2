@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breathable-explosion-proof-valve-industry-40-adoption-w3n4f/" target="_blank">Breathable Explosion-proof Valve Industry 4.0 Adoption Trends</a></p>

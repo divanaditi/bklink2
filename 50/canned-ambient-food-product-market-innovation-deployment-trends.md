@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cannedambient-food-product-market-innovation-6hqte/" target="_blank">Canned/ambient Food Product Market Innovation Deployment Trends</a></p>

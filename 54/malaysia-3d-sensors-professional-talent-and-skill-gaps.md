@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-3d-sensors-professional-talent-skill-gaps-chalkboard-data-qzzrc/" target="_blank">Malaysia 3d Sensors Professional Talent and Skill Gaps</a></p>

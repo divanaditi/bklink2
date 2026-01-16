@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photocolposcopes-industry-40-adoption-insights-m1vff/" target="_blank">Photocolposcopes Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-x-ray-protection-curtain-wvwyf/" target="_blank">Brazil Medical X-ray Protection Curtain Market Strategic Market Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-rapid-thermal-process-oven-rtp-market-technology-aqfmf/" target="_blank">Semiconductor Rapid Thermal Process Oven (rtp) Market Technology Adoption Landscape</a></p>

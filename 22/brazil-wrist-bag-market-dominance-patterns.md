@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wrist-bag-market-dominance-patterns-focus360-analytics-ltxaf/" target="_blank">Brazil Wrist Bag Market Dominance Patterns</a></p>

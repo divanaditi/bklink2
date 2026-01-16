@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emea-plethysmograph-industry-40-adoption-status-6dijf/" target="_blank">Emea Plethysmograph Industry 4.0 Adoption Status</a></p>

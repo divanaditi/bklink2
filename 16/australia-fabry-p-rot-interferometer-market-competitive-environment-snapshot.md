@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-fabryp%C3%A9rot-interferometer-market-competitive-72fhf/" target="_blank">Australia Fabry–Pérot Interferometer Market Competitive Environment Snapshot</a></p>

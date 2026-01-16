@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-totalstation-theodolite-o4vtf/" target="_blank">Middle East and Africa Totalstation and Theodolite Market Growth and Implications</a></p>

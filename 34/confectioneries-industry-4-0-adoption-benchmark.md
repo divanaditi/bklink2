@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/confectioneries-industry-40-adoption-benchmark-research-reactor-evzse/" target="_blank">Confectioneries Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mining-software-market-ai-deployment-3sjvf/" target="_blank">Singapore Mining Software Market AI Deployment Trends</a></p>

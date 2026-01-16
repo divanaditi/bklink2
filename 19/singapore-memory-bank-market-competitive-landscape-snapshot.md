@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-memory-bank-market-competitive-landscape-snapshot-0kraf/" target="_blank">Singapore Memory Bank Market Competitive Landscape Snapshot</a></p>

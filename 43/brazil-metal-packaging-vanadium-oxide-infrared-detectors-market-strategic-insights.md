@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metal-packaging-vanadium-oxide-infrared-mfq2f/" target="_blank">Brazil Metal Packaging Vanadium Oxide Infrared Detectors Market Strategic Insights</a></p>

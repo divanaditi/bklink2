@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tablet-friability-testers-market-segments-ivdrf/" target="_blank">Europe Tablet Friability Testers Market Market Segments, Revenue & CAGR 2026-2033</a></p>

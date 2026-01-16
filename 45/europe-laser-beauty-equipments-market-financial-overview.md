@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-laser-beauty-equipments-market-financial-overview-cuzhf/" target="_blank">Europe Laser Beauty Equipments Market Financial Overview</a></p>

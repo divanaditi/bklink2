@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycerin-industry-40-adoption-snapshot-lexexy-holdings-xlvfe/" target="_blank">Glycerin Industry 4.0 Adoption Snapshot</a></p>

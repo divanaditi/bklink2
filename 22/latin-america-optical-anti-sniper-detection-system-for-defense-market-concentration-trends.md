@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-optical-anti-sniper-detection-system-lkaff/" target="_blank">Latin America Optical Anti sniper Detection System For Defense Market Concentration Trends</a></p>

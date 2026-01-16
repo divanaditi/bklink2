@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ev-charging-inlets-market-environmental-operating-dk2ge/" target="_blank">Germany Ev Charging Inlets Market Environmental Operating Efficiency</a></p>

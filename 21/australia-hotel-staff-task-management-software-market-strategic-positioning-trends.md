@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hotel-staff-task-management-software-benfe/" target="_blank">Australia Hotel Staff Task Management Software Market Strategic Positioning Trends</a></p>

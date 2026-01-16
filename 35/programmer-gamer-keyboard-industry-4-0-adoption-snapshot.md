@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/programmer-gamer-keyboard-industry-40-adoption-utj7e/" target="_blank">Programmer Gamer Keyboard Industry 4.0 Adoption Snapshot</a></p>

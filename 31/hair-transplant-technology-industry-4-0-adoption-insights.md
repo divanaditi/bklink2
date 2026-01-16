@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-transplant-technology-industry-40-adoption-insights-ffeze/" target="_blank">Hair Transplant Technology Industry 4.0 Adoption Insights</a></p>

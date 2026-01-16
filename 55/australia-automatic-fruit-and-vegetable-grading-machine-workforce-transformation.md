@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automatic-fruit-vegetable-grading-machine-cnmpf/" target="_blank">Australia Automatic Fruit And Vegetable Grading Machine Workforce Transformation</a></p>

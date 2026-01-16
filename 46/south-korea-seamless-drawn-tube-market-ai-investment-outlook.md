@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-seamless-drawn-tube-market-ai-investment-cdize/" target="_blank">South Korea Seamless Drawn Tube Market AI Investment Outlook</a></p>

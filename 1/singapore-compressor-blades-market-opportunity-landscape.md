@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-compressor-blades-market-opportunity-gn89f/" target="_blank">Singapore Compressor Blades Market Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-sports-apparel-footwear-market-revenue-qv83e/" target="_blank">Europe Sports Apparel and Footwear Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

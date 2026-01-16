@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-foil-market-structure-snapshot-quantixg-partners-vmxqf/" target="_blank">Australia Into foil Market Structure Snapshot</a></p>

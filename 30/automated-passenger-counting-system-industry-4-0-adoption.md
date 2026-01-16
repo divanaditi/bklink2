@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-passenger-counting-system-industry-40-nyhff/" target="_blank">Automated Passenger Counting System Industry 4.0 Adoption</a></p>

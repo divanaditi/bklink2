@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-amorphous-ribbon-industry-40-adoption-9morf/" target="_blank">Industrial Amorphous Ribbon Industry 4.0 Adoption Analysis</a></p>

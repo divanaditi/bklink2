@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-jack-market-competitive-positioning-vtrzf/" target="_blank">Brazil Electric Jack Market Competitive Positioning Dynamics</a></p>

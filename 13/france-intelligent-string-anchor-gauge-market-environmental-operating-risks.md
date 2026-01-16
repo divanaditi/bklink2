@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-intelligent-string-anchor-gauge-market-8gcge/" target="_blank">France Intelligent String Anchor Gauge Market Environmental Operating Risks</a></p>

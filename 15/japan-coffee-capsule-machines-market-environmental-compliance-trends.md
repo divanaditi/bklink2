@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-coffee-capsule-machines-market-environmental-3mw0f/" target="_blank">Japan Coffee Capsule Machines Market Environmental Compliance Trends</a></p>

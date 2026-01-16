@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-additives-barrier-coatings-industry-40-tsmie/" target="_blank">Functional Additives And Barrier Coatings Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fencing-club-industry-40-adoption-outlook-lexerx-zentix-holdings-mbtqf/" target="_blank">Fencing Club Industry 4.0 Adoption Outlook</a></p>

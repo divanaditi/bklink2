@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-onshore-wind-power-systems-market-h29yf/" target="_blank">Latin America Onshore Wind Power Systems Market Competitive Landscape Overview</a></p>

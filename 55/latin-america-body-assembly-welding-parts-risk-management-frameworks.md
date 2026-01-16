@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-body-assembly-welding-parts-risk-reluf/" target="_blank">Latin America Body Assembly Welding Parts Risk Management Frameworks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-reinforced-polypropylene-srpp-industry-40-adoption-rttof/" target="_blank">Self-reinforced Polypropylene (srpp) Industry 4.0 Adoption Outlook</a></p>

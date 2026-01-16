@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-legal-research-software-market-strategic-industry-5dfbf/" target="_blank">Brazil Legal Research Software Market Strategic Industry Snapshot</a></p>

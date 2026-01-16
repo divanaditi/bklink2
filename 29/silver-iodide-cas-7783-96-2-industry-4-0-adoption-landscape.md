@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silver-iodide-cas-7783-96-2-industry-40-adoption-landscape-6xqvf/" target="_blank">Silver Iodide Cas 7783-96-2 Industry 4.0 Adoption Landscape</a></p>

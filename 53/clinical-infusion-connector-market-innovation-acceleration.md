@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-infusion-connector-market-innovation-acceleration-aoq3e/" target="_blank">Clinical Infusion Connector Market Innovation Acceleration</a></p>

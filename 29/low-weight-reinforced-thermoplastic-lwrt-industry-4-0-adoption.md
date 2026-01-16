@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-weight-reinforced-thermoplastic-lwrt-industry-w8wlf/" target="_blank">Low Weight Reinforced Thermoplastic (lwrt) Industry 4.0 Adoption</a></p>

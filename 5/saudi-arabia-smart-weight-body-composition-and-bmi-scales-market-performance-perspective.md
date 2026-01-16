@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-smart-weight-body-composition-bmi-scales-p3edf/" target="_blank">Saudi Arabia Smart Weight, Body Composition and BMI Scales Market Performance Perspective</a></p>

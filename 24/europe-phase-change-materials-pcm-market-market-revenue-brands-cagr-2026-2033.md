@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-phase-change-materials-pcm-market-revenue-vo1nf/" target="_blank">Europe Phase Change Materials (PCM) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

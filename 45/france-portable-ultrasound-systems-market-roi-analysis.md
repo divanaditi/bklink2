@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-portable-ultrasound-systems-market-roi-analysis-nlodf/" target="_blank">France Portable Ultrasound Systems Market ROI Analysis</a></p>

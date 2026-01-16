@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-zinc-die-casting-market-buyer-analysis-rhtuf/" target="_blank">North America Zinc Die Casting Market Buyer Analysis</a></p>

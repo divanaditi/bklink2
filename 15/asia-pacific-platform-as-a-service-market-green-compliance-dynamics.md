@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-platform-as-a-service-market-green-compliance-20oif/" target="_blank">Asia Pacific Platform-as-a-service Market Green Compliance Dynamics</a></p>

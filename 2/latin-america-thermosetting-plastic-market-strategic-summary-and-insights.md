@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermosetting-plastic-market-strategic-qffuf/" target="_blank">Latin America Thermosetting Plastic Market Strategic Summary and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-paper-waste-stripper-industry-40-adoption-rvftf/" target="_blank">Pneumatic Paper Waste Stripper Industry 4.0 Adoption Benchmark</a></p>

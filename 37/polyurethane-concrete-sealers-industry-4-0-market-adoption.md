@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyurethane-concrete-sealers-industry-40-market-wz1bf/" target="_blank">Polyurethane Concrete Sealers Industry 4.0 Market Adoption</a></p>

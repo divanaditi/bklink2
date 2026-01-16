@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/communication-middleware-autonomous-driving-market-s25pf/" target="_blank">Communication Middleware For Autonomous Driving Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-olefin-block-copolymer-obc-market-v5htf/" target="_blank">South Korea Olefin Block Copolymer (OBC) Market Industry Market Dynamics</a></p>

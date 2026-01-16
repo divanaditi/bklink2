@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wearable-fitness-sports-devices-market-lsncf/" target="_blank">Brazil Wearable Fitness and Sports Devices Market Industry Competitive Balance</a></p>

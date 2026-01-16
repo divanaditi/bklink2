@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-feedthrough-industry-40-market-adoption-pulsematrix-analytics-ioi8e/" target="_blank">Gas Feedthrough Industry 4.0 Market Adoption</a></p>

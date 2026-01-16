@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometric-security-ssd-industry-40-adoption-landscape-9qp9f/" target="_blank">Biometric Security Ssd Industry 4.0 Adoption Landscape</a></p>

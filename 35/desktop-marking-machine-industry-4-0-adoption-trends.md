@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-marking-machine-industry-40-adoption-l4eoe/" target="_blank">Desktop Marking Machine Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-led-cold-light-sources-industry-40-adoption-landscape-6y5ff/" target="_blank">Medical Led Cold Light Sources Industry 4.0 Adoption Landscape</a></p>

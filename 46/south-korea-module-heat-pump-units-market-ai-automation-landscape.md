@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-module-heat-pump-units-market-ai-automation-unccf/" target="_blank">South Korea Module Heat Pump Units Market AI & Automation Landscape</a></p>

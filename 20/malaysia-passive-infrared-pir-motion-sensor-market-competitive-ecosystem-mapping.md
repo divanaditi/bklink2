@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-passive-infrared-pir-motion-y3hzf/" target="_blank">Malaysia Passive Infrared (PIR) Motion Sensor Market Competitive Ecosystem Mapping</a></p>

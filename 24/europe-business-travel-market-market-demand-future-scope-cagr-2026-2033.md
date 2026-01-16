@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-business-travel-market-demand-future-scope-wso7f/" target="_blank">Europe Business Travel Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

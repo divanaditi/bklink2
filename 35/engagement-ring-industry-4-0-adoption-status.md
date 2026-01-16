@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engagement-ring-industry-40-adoption-status-qktje/" target="_blank">Engagement Ring Industry 4.0 Adoption Status</a></p>

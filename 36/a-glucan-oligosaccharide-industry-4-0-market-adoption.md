@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/a-glucan-oligosaccharide-industry-40-market-adoption-consumercanvas-7zjpf/" target="_blank">A-glucan Oligosaccharide Industry 4.0 Market Adoption</a></p>

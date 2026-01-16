@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-sound-light-alarms-industry-40-zllsf/" target="_blank">Explosion-proof Sound And Light Alarms Industry 4.0 Adoption Landscape</a></p>

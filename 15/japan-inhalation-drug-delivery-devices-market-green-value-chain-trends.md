@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-inhalation-drug-delivery-devices-market-green-iq3yf/" target="_blank">Japan Inhalation Drug Delivery Devices Market Green Value Chain Trends</a></p>

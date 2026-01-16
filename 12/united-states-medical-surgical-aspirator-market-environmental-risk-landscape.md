@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-medical-surgical-aspirator-market-environmental-k1t2f/" target="_blank">United States Medical Surgical Aspirator Market Environmental Risk Landscape</a></p>

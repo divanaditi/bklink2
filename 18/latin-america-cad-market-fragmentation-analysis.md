@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cad-market-fragmentation-analysis-lexext-network-bcwge/" target="_blank">Latin America CAD Market Fragmentation Analysis</a></p>

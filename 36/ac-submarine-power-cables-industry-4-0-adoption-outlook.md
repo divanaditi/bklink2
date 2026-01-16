@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-submarine-power-cables-industry-40-adoption-cu7bf/" target="_blank">Ac Submarine Power Cables Industry 4.0 Adoption Outlook</a></p>

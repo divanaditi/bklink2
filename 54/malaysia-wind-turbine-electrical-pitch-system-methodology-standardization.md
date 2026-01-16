@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wind-turbine-electrical-pitch-system-methodology-roznc/" target="_blank">Malaysia Wind Turbine Electrical Pitch System Methodology Standardization</a></p>

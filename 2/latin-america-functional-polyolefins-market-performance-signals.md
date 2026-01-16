@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-functional-polyolefins-market-performance-pkrvf/" target="_blank">Latin America Functional Polyolefins Market Performance Signals</a></p>

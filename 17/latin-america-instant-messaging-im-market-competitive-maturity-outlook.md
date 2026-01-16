@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-instant-messaging-im-market-competitive-wh2oe/" target="_blank">Latin America Instant Messaging (IM) Market Competitive Maturity Outlook</a></p>

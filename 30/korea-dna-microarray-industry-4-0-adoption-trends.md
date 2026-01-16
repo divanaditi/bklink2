@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-dna-microarray-industry-40-adoption-trends-qyusf/" target="_blank">Korea Dna Microarray Industry 4.0 Adoption Trends</a></p>

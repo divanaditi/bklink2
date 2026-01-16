@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-video-conference-software-market-industry-competitive-6ru0e/" target="_blank">Latin America Video Conference Software Market Industry Competitive Intensity</a></p>

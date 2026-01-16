@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-resistance-scanner-market-innovation-capability-d2nxf/" target="_blank">Micro Resistance Scanner Market Innovation Capability Assessment</a></p>

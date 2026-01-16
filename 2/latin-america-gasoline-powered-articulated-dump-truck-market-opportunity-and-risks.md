@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gasoline-powered-articulated-dump-truck-ifugf/" target="_blank">Latin America Gasoline-powered Articulated Dump Truck Market Opportunity and Risks</a></p>

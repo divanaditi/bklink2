@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-plant-based-beauty-products-dwmhf/" target="_blank">Europe Plant-based Beauty Products Market Market Segments, Revenue & CAGR 2026-2033</a></p>

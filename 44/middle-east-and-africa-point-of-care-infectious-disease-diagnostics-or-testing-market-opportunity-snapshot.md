@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-point-of-care-infectious-disease-w99lf/" target="_blank">Middle East and Africa Point-of-care Infectious Disease Diagnostics Or Testing Market Opportunity Snapshot</a></p>

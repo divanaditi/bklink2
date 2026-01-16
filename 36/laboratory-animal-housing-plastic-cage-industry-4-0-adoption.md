@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-animal-housing-plastic-cage-industry-3x2if/" target="_blank">Laboratory Animal Housing Plastic Cage Industry 4.0 Adoption</a></p>

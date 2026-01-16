@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-prefabricated-housing-market-size-2026-roi-llage/" target="_blank">Asia-Pacific Prefabricated Housing Market Market Size 2026 | ROI, Demand & Brands 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rockfall-protection-netting-market-size-2026-leaders-ysdtf/" target="_blank">Rockfall Protection Netting Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

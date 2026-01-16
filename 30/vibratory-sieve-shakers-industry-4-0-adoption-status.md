@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vibratory-sieve-shakers-industry-40-adoption-status-sectorlenshub-kjioe/" target="_blank">Vibratory Sieve Shakers Industry 4.0 Adoption Status</a></p>

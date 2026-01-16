@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-core-network-market-innovation-growth-accse/" target="_blank">5g Core Network Market Innovation Growth</a></p>

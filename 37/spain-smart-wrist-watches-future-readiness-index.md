@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-smart-wrist-watches-future-readiness-index-fe7zf/" target="_blank">Spain Smart Wrist Watches Future Readiness Index</a></p>

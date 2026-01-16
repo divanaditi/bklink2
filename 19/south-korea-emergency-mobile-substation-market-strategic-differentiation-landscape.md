@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-emergency-mobile-substation-market-euzff/" target="_blank">South Korea Emergency Mobile Substation Market Strategic Differentiation Landscape</a></p>

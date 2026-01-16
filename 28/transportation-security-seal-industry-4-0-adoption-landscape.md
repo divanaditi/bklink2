@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transportation-security-seal-industry-40-adoption-landscape-ebaof/" target="_blank">Transportation Security Seal Industry 4.0 Adoption Landscape</a></p>

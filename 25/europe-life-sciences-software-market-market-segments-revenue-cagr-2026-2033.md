@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-life-sciences-software-market-segments-revenue-bguqf/" target="_blank">Europe Life Sciences Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

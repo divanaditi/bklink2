@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-time-of-flight-image-sensors-4hdtf/" target="_blank">Saudi Arabia Time-of-flight Image Sensors Market Strategic Market Summary</a></p>

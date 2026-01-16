@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-business-process-management-bpm-service-75c3e/" target="_blank">Australia Business Process Management (BPM) as a Service Market Competitive Ecosystem Review</a></p>

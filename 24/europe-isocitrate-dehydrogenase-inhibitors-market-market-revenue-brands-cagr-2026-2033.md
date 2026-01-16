@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-isocitrate-dehydrogenase-inhibitors-market-revenue-habsf/" target="_blank">Europe Isocitrate Dehydrogenase Inhibitors Market Market Revenue, Brands & CAGR 2026-2033</a></p>

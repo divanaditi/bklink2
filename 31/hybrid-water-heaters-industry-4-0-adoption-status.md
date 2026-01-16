@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-water-heaters-industry-40-adoption-status-dsl3e/" target="_blank">Hybrid Water Heaters Industry 4.0 Adoption Status</a></p>

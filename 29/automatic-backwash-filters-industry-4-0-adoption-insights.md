@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-backwash-filters-industry-40-adoption-insights-e40bf/" target="_blank">Automatic Backwash Filters Industry 4.0 Adoption Insights</a></p>

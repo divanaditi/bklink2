@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/elastic-alloy-industry-40-market-adoption-peak-brand-growth-8k5pf/" target="_blank">Elastic Alloy Industry 4.0 Market Adoption</a></p>

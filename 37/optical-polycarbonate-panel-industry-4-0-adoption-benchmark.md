@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-polycarbonate-panel-industry-40-adoption-kgxyf/" target="_blank">Optical Polycarbonate Panel Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-pyrometers-industry-competitive-landscape-dataverse-research-g0y4e/" target="_blank">Italy Pyrometers Industry Competitive Landscape</a></p>

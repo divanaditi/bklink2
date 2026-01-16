@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-anal-canal-industry-40-adoption-velvet-harbor-studios-ny0xf/" target="_blank">Disposable Anal Canal Industry 4.0 Adoption</a></p>

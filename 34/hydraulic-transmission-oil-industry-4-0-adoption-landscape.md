@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-transmission-oil-industry-40-adoption-lccze/" target="_blank">Hydraulic Transmission Oil Industry 4.0 Adoption Landscape</a></p>

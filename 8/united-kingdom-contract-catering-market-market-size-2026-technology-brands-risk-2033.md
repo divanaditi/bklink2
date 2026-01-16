@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-contract-catering-market-size-2026-technology-px6pe/" target="_blank">United Kingdom Contract Catering Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

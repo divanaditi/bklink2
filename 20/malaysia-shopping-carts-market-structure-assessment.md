@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-shopping-carts-market-structure-ii4jf/" target="_blank">Malaysia Shopping Carts Market Structure Assessment</a></p>

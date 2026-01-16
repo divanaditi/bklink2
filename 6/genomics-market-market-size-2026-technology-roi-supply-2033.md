@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genomics-market-size-2026-technology-roi-supply-yye6f/" target="_blank">Genomics Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

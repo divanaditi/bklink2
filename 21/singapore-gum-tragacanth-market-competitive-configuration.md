@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-gum-tragacanth-market-competitive-configuration-1bmfe/" target="_blank">Singapore Gum Tragacanth Market Competitive Configuration</a></p>

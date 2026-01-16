@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-metallurgy-kiln-industry-40-adoption-landscape-tor8f/" target="_blank">Rotary Metallurgy Kiln Industry 4.0 Adoption Landscape</a></p>

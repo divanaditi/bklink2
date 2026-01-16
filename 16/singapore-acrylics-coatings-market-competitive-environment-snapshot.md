@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-acrylics-coatings-market-competitive-environment-9vppf/" target="_blank">Singapore Acrylics Coatings Market Competitive Environment Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-tert-butyl-3-trifluoromethyl-1h-pyrazole-cas-150433-22-0-ptt4f/" target="_blank">5-(tert-butyl)-3-(trifluoromethyl)-1h-pyrazole Cas 150433-22-0 Industry 4.0 Adoption Analysis</a></p>

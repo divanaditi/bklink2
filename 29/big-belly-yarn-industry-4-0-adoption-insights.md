@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/big-belly-yarn-industry-40-adoption-insights-neuravista-research-ytfjf/" target="_blank">Big Belly Yarn Industry 4.0 Adoption Insights</a></p>

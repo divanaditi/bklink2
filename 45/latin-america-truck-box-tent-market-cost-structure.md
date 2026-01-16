@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-truck-box-tent-market-cost-structure-axale-partners-9avef/" target="_blank">Latin America Truck Box Tent Market Cost Structure</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-upholstery-fabrics-industry-40-market-adoption-n9cde/" target="_blank">Marine Upholstery Fabrics Industry 4.0 Market Adoption</a></p>

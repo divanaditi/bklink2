@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-split-pea-market-esg-strategy-landscape-the-consumer-mindset-jpr9f/" target="_blank">Japan Split Pea Market ESG Strategy Landscape</a></p>

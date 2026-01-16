@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dehp-industry-40-market-adoption-quantynn-dynamics-ic3pf/" target="_blank">Dehp Industry 4.0 Market Adoption</a></p>

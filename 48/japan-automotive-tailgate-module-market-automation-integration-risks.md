@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automotive-tailgate-module-market-automation-5dzef/" target="_blank">Japan Automotive Tailgate Module Market Automation Integration Risks</a></p>

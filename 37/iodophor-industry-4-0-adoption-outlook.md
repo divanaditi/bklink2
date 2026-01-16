@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iodophor-industry-40-adoption-outlook-web-wave-trends-obhzf/" target="_blank">Iodophor Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-portable-ev-charging-gun-market-pricing-owc5f/" target="_blank">France Portable Ev Charging Gun Market Pricing Analysis</a></p>

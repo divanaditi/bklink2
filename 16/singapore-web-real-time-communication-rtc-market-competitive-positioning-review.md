@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-web-real-time-communication-rtc-market-competitive-gvhzf/" target="_blank">Singapore Web Real Time Communication (RTC) Market Competitive Positioning Review</a></p>

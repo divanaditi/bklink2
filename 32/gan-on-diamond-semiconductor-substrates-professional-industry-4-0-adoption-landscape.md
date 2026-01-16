@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gan-diamond-semiconductor-substrates-professional-zy09f/" target="_blank">Gan On Diamond Semiconductor Substrates Professional Industry 4.0 Adoption Landscape</a></p>

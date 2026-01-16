@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tv-decoder-board-market-environmental-resource-grjtf/" target="_blank">Spain Tv Decoder Board Market Environmental Resource Intensity</a></p>

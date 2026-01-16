@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-data-center-infrastructure-market-n2bbe/" target="_blank">Singapore Data Center IT Infrastructure Market Automation Integration Risks</a></p>

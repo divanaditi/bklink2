@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mold-labelling-iml-industry-40-adoption-lexiqh-solutions-o2ime/" target="_blank">In Mold Labelling Iml Industry 4.0 Adoption</a></p>

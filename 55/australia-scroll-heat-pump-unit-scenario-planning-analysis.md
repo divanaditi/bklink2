@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-scroll-heat-pump-unit-scenario-planning-hrp2f/" target="_blank">Australia Scroll Heat Pump Unit Scenario Planning Analysis</a></p>

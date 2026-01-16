@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ampoule-filled-pharmaceutical-products-cloud-infrastructure-jdh9f/" target="_blank">Singapore Ampoule Filled Pharmaceutical Products Cloud Infrastructure Adoption</a></p>

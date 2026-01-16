@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xanthan-market-technology-advancement-outlook-optiusf-group-jrgrf/" target="_blank">Xanthan Market Technology Advancement Outlook</a></p>

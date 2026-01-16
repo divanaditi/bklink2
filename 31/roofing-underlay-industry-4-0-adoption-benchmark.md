@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/roofing-underlay-industry-40-adoption-benchmark-axixn-dynamics-kxtjf/" target="_blank">Roofing Underlay Industry 4.0 Adoption Benchmark</a></p>

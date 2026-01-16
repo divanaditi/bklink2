@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asset-management-itam-software-professional-market-innovation-7muye/" target="_blank">It Asset Management (itam) Software Professional Market Innovation Investment Trends</a></p>

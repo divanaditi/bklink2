@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobility-service-industry-40-adoption-status-lexiqb-labs-roeie/" target="_blank">Mobility Service Industry 4.0 Adoption Status</a></p>

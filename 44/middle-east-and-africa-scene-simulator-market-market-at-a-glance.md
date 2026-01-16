@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-scene-simulator-ysxmf/" target="_blank">Middle East and Africa Scene Simulator Market Market-at-a-Glance</a></p>

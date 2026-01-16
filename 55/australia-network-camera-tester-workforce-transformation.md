@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-network-camera-tester-workforce-transformation-trendclysm-2utnf/" target="_blank">Australia Network Camera Tester Workforce Transformation</a></p>

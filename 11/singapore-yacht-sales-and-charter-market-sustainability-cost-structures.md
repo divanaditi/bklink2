@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-yacht-sales-charter-market-sustainability-ivwaf/" target="_blank">Singapore Yacht Sales And Charter Market Sustainability Cost Structures</a></p>

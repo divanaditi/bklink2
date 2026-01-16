@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/india-satellite-communication-market-size-2026-leaders-oxwme/" target="_blank">India Satellite Communication Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

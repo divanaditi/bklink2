@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-low-voltage-motor-industry-40-adoption-jcyff/" target="_blank">Explosion Proof Low Voltage Motor Industry 4.0 Adoption Analysis</a></p>

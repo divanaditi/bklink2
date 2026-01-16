@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-centration-devices-industry-40-adoption-g27wf/" target="_blank">Digital Centration Devices Industry 4.0 Adoption Status</a></p>

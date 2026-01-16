@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/egr-nox-measurement-industry-40-adoption-insights-qbjoe/" target="_blank">Egr And Nox Measurement Industry 4.0 Adoption Insights</a></p>

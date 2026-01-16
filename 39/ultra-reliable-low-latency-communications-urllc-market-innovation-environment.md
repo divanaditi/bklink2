@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-reliable-low-latency-communications-roc9f/" target="_blank">Ultra Reliable Low Latency Communications (urllc) Market Innovation Environment</a></p>

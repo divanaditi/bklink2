@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-self-driving-3d-high-precision-map-strategic-yrv7f/" target="_blank">Latin America Self-driving 3d High Precision Map Strategic Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-magnetic-ndt-equipment-market-qnpqf/" target="_blank">Middle East and Africa Magnetic NDT Equipment Market Intelligence Snapshot</a></p>

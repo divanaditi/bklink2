@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-high-temperature-protective-ipucf/" target="_blank">Middle East and Africa High Temperature Protective Clothing Market Environmental Impact Drivers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-western-blotting-market-outlook-summary-7uj2f/" target="_blank">Latin America Western Blotting Market Outlook Summary</a></p>

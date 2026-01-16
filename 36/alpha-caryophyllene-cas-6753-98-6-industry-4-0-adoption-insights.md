@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpha-caryophyllene-cas-6753-98-6-industry-40-adoption-cxjof/" target="_blank">Alpha-caryophyllene Cas 6753-98-6 Industry 4.0 Adoption Insights</a></p>

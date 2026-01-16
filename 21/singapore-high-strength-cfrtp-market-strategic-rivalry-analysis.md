@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-strength-cfrtp-market-strategic-xlfae/" target="_blank">Singapore High Strength CFRTP Market Strategic Rivalry Analysis</a></p>

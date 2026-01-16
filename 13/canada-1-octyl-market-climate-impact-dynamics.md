@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-1-octyl-market-climate-impact-dynamics-valuequest-insights-hybbe/" target="_blank">Canada 1-octyl Market Climate Impact Dynamics</a></p>

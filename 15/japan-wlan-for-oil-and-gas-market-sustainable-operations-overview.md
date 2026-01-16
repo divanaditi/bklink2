@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-wlan-oil-gas-market-sustainable-operations-1lg6f/" target="_blank">Japan Wlan For Oil And Gas Market Sustainable Operations Overview</a></p>

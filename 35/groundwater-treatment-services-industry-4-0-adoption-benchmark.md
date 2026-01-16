@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/groundwater-treatment-services-industry-rjp5e/" target="_blank">Groundwater Treatment Services Industry 4.0 Adoption Benchmark</a></p>

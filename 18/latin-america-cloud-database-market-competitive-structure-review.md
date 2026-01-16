@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cloud-database-market-competitive-l1p4e/" target="_blank">Latin America Cloud Database Market Competitive Structure Review</a></p>

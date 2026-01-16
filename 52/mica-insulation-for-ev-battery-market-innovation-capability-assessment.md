@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mica-insulation-ev-battery-market-innovation-capability-feyge/" target="_blank">Mica Insulation For Ev Battery Market Innovation Capability Assessment</a></p>

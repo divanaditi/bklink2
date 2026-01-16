@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ph-electrochemical-electrodes-industry-40-adoption-r76yf/" target="_blank">Ph Electrochemical Electrodes Industry 4.0 Adoption Outlook</a></p>

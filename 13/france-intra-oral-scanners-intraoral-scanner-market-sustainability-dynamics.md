@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-intra-oral-scanners-intraoral-scanner-fzj4e/" target="_blank">France Intra Oral Scanners [intraoral Scanner] Market Sustainability Dynamics</a></p>

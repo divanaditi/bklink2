@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-stairlift-market-innovation-acceleration-trends-za1bf/" target="_blank">Outdoor Stairlift Market Innovation Acceleration Trends</a></p>

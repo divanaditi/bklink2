@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-construction-market-size-2026-regions-gymwe/" target="_blank">Malaysia Construction Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

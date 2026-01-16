@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dual-volt-arc-welder-industry-40-adoption-benchmark-ymbje/" target="_blank">Dual Volt Arc Welder Industry 4.0 Adoption Benchmark</a></p>

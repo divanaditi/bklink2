@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-sodium-cocoyl-glycinate-iqitf/" target="_blank">Middle East and Africa Sodium Cocoyl Glycinate Market Scope and Summary</a></p>

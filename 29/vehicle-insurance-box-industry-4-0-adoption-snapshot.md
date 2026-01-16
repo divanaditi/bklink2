@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-insurance-box-industry-40-adoption-snapshot-nokof/" target="_blank">Vehicle Insurance Box Industry 4.0 Adoption Snapshot</a></p>

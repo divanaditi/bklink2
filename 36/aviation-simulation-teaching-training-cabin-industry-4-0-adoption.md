@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aviation-simulation-teaching-training-cabin-xhyff/" target="_blank">Aviation Simulation Teaching Training Cabin Industry 4.0 Adoption</a></p>

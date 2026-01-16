@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-covered-roll-professional-industry-40-adoption-kgttf/" target="_blank">Rubber-covered Roll Professional Industry 4.0 Adoption Benchmark</a></p>

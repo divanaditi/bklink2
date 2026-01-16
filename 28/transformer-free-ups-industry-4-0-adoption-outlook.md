@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transformer-free-ups-industry-40-adoption-outlook-vzref/" target="_blank">Transformer-free Ups Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiberglass-direct-roving-yarn-industry-40-adoption-snapshot-isjlf/" target="_blank">Fiberglass Direct Roving Yarn Industry 4.0 Adoption Snapshot</a></p>

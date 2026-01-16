@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-thermal-management-system-market-size-2026-supply-ctkif/" target="_blank">Battery Thermal Management System Market Market Size 2026 | Supply, Risk & Leaders 2033</a></p>

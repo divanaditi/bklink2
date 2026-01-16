@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-tissue-filler-industry-40-adoption-analysis-ly1wf/" target="_blank">Soft Tissue Filler Industry 4.0 Adoption Analysis</a></p>

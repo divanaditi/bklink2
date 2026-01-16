@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-kiwi-jam-market-ai-adoption-barriers-buildmasters-pro-ugc4f/" target="_blank">South Korea Kiwi Jam Market AI Adoption Barriers</a></p>

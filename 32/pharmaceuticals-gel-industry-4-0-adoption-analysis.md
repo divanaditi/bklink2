@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceuticals-gel-industry-40-adoption-analysis-zxumf/" target="_blank">Pharmaceuticals-gel Industry 4.0 Adoption Analysis</a></p>

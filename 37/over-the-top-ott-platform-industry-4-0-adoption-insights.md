@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/over-the-top-ott-platform-industry-40-adoption-engwf/" target="_blank">Over-the-top (ott) Platform Industry 4.0 Adoption Insights</a></p>

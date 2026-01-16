@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-stress-monitor-athletics-safety-4pqfe/" target="_blank">Heat Stress Monitor In Athletics Safety Industry 4.0 Adoption Outlook</a></p>

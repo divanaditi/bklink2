@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/caffeine-energy-bar-industry-40-adoption-benchmark-zepje/" target="_blank">Caffeine Energy Bar Industry 4.0 Adoption Benchmark</a></p>

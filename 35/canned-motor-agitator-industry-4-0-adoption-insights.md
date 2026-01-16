@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canned-motor-agitator-industry-40-adoption-1938e/" target="_blank">Canned Motor Agitator Industry 4.0 Adoption Insights</a></p>

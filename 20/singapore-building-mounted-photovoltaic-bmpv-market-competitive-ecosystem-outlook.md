@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-building-mounted-photovoltaic-bmpv-d1yff/" target="_blank">Singapore Building Mounted Photovoltaic (BMPV) Market Competitive Ecosystem Outlook</a></p>

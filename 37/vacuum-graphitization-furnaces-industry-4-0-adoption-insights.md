@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-graphitization-furnaces-industry-40-adoption-insights-yhqqf/" target="_blank">Vacuum Graphitization Furnaces Industry 4.0 Adoption Insights</a></p>

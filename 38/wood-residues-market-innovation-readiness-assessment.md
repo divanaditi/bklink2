@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-residues-market-innovation-readiness-neobf/" target="_blank">Wood Residues Market Innovation Readiness Assessment</a></p>

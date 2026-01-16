@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-master-batch-market-strategic-summary-ak05f/" target="_blank">Singapore Master Batch Market Strategic Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-repair-materials-market-segments-demand-id3uf/" target="_blank">Europe Industrial Repair Materials Market Market Segments, Demand & CAGR 2026-2033</a></p>

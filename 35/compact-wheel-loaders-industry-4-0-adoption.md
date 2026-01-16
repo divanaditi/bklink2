@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compact-wheel-loaders-industry-40-adoption-49dwe/" target="_blank">Compact Wheel Loaders Industry 4.0 Adoption</a></p>

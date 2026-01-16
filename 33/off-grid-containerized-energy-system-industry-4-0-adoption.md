@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/off-grid-containerized-energy-system-industry-40-l7yaf/" target="_blank">Off-grid Containerized Energy System Industry 4.0 Adoption</a></p>

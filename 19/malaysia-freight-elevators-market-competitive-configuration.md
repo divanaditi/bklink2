@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-freight-elevators-market-competitive-7mrcf/" target="_blank">Malaysia Freight Elevators Market Competitive Configuration</a></p>

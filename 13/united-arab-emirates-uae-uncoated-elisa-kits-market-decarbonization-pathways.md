@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-uncoated-elisa-kits-yfvrf/" target="_blank">United Arab Emirates (UAE) Uncoated Elisa Kits Market Decarbonization Pathways</a></p>

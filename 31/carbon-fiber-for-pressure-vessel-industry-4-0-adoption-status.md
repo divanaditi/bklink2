@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-fiber-pressure-vessel-industry-40-adoption-iifxe/" target="_blank">Carbon Fiber For Pressure Vessel Industry 4.0 Adoption Status</a></p>

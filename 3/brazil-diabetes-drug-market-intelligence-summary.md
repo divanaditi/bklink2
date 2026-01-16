@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-diabetes-drug-market-intelligence-summary-sectorlenshub-vtr7f/" target="_blank">Brazil Diabetes Drug Market Intelligence Summary</a></p>

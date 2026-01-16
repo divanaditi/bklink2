@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stored-program-controlspc-exchange-pn3we/" target="_blank">Latin America Stored Program Control(SPC) Exchange Market Competitive Landscape Overview</a></p>

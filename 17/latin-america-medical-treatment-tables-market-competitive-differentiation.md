@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-treatment-tables-market-competitive-po0ye/" target="_blank">Latin America Medical Treatment Tables Market Competitive Differentiation</a></p>

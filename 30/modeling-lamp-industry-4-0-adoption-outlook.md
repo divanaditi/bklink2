@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modeling-lamp-industry-40-adoption-outlook-quantiqc-global-06yhf/" target="_blank">Modeling Lamp Industry 4.0 Adoption Outlook</a></p>

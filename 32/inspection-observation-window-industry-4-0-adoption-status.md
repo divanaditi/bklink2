@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inspection-observation-window-industry-40-adoption-n8enf/" target="_blank">Inspection-observation Window Industry 4.0 Adoption Status</a></p>

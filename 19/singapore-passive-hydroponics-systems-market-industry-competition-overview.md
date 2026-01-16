@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-passive-hydroponics-systems-market-industry-6mfsf/" target="_blank">Singapore Passive Hydroponics Systems Market Industry Competition Overview</a></p>

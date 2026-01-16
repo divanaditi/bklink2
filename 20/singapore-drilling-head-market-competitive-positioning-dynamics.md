@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-drilling-head-market-competitive-k2gbf/" target="_blank">Singapore Drilling Head Market Competitive Positioning Dynamics</a></p>

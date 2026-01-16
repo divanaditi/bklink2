@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-space-launch-market-structure-3mcnf/" target="_blank">Latin America Space Launch Market Structure Assessment</a></p>

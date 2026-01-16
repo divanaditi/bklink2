@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/motor-driven-power-steering-system-industry-40-adoption-spawf/" target="_blank">Motor-driven Power Steering System Industry 4.0 Adoption</a></p>

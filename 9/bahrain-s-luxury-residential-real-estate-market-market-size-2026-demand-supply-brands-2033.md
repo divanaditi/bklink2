@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bahrains-luxury-residential-real-estate-market-size-uovhe/" target="_blank">Bahrain's Luxury Residential Real Estate Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

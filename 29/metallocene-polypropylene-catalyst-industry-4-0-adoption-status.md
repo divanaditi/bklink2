@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metallocene-polypropylene-catalyst-industry-40-adoption-mvnpf/" target="_blank">Metallocene Polypropylene Catalyst Industry 4.0 Adoption Status</a></p>

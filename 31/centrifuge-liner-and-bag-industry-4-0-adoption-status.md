@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/centrifuge-liner-bag-industry-40-adoption-b0ste/" target="_blank">Centrifuge Liner And Bag Industry 4.0 Adoption Status</a></p>

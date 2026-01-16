@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nadcc-industry-40-adoption-status-quantenty-labs-naaxf/" target="_blank">Nadcc Industry 4.0 Adoption Status</a></p>

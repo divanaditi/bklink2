@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-x-ray-inspection-industry-40-market-n6wuf/" target="_blank">Automated X-ray Inspection Industry 4.0 Market Adoption</a></p>

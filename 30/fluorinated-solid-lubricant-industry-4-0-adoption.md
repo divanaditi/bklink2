@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluorinated-solid-lubricant-industry-40-adoption-metricspro-u8gre/" target="_blank">Fluorinated Solid Lubricant Industry 4.0 Adoption</a></p>

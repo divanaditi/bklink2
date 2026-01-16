@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-food-beverage-category-professional-wpqsf/" target="_blank">Latin America Food And Beverage Category Professional Market Cost Structure</a></p>

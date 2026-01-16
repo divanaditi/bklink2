@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-camera-modules-lens-industry-40-adoption-jqikf/" target="_blank">Automotive Camera Modules Lens Industry 4.0 Adoption Snapshot</a></p>

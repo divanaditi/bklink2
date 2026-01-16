@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-immersion-cooling-ev-battery-sme-ifkif/" target="_blank">Latin America Immersion Cooling For Ev Battery SME Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-nondestructive-test-equipment-market-growth-m72hf/" target="_blank">Australia Nondestructive Test Equipment Market Growth and Outlook</a></p>

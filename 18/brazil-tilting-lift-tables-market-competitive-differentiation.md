@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tilting-lift-tables-market-competitive-differentiation-9lb8e/" target="_blank">Brazil Tilting Lift Tables Market Competitive Differentiation</a></p>

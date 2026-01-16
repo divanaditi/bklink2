@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-c-arm-market-sustainability-transformation-vwbfe/" target="_blank">Europe C-arm Market Sustainability Transformation</a></p>

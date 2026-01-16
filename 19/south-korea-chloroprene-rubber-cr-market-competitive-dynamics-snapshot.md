@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-chloroprene-rubber-cr-market-competitive-qz8cf/" target="_blank">South Korea Chloroprene Rubber (CR) Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-patient-medical-record-management-software-pdjlf/" target="_blank">Singapore Patient Medical Record Management Software Market Green Operations Landscape</a></p>

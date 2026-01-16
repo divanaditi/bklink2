@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-coated-adhesive-tapes-market-eee2f/" target="_blank">Latin America Single Coated Adhesive Tapes Market Industry Structure Trends</a></p>

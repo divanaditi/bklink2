@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-vickers-hardmeter-market-competitive-dynamics-bbo6e/" target="_blank">Brazil Vickers Hardmeter Market Competitive Dynamics Snapshot</a></p>

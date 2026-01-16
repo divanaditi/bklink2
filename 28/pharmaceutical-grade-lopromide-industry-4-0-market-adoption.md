@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-grade-lopromide-industry-40-market-adoption-hgczf/" target="_blank">Pharmaceutical Grade Lopromide Industry 4.0 Market Adoption</a></p>

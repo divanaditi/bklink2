@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sacha-inchi-products-industry-40-adoption-benchmark-o9gpe/" target="_blank">Sacha Inchi Products Industry 4.0 Adoption Benchmark</a></p>

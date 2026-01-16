@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-to-surface-missile-ssm-industry-40-adoption-zermf/" target="_blank">Surface-to-surface Missile (ssm) Industry 4.0 Adoption Benchmark</a></p>

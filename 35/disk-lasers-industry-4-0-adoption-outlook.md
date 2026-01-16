@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disk-lasers-industry-40-adoption-outlook-lexiqi-systems-li3je/" target="_blank">Disk Lasers Industry 4.0 Adoption Outlook</a></p>

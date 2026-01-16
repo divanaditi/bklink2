@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-mhealth-applications-market-hho8f/" target="_blank">Brazil mHealth Applications Market Executive Industry Perspective</a></p>

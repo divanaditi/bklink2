@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-business-intelligence-platforms-software-market-hvfee/" target="_blank">Latin America Business Intelligence Platforms Software Market Competitive Configuration</a></p>

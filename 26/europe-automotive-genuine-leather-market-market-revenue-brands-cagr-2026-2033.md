@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-automotive-genuine-leather-market-revenue-brands-hxkxe/" target="_blank">Europe Automotive Genuine Leather Market Market Revenue, Brands & CAGR 2026-2033</a></p>

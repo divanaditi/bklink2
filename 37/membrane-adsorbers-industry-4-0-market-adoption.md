@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/membrane-adsorbers-industry-40-market-adoption-trendhorizon-market-kbvlc/" target="_blank">Membrane Adsorbers Industry 4.0 Market Adoption</a></p>

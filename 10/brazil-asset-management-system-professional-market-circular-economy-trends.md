@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-asset-management-system-professional-market-3tkff/" target="_blank">Brazil Asset Management System Professional Market Circular Economy Trends</a></p>

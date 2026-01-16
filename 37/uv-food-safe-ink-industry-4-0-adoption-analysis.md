@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uv-food-safe-ink-industry-40-adoption-analysis-nexery-axix-network-grq3f/" target="_blank">Uv Food Safe Ink Industry 4.0 Adoption Analysis</a></p>

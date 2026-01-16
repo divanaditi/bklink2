@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-virgin-polyester-staple-fiber-market-industry-xotff/" target="_blank">Latin America Virgin Polyester Staple Fiber Market Industry Competition Mapping</a></p>

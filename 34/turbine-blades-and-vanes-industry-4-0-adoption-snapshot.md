@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turbine-blades-vanes-industry-40-adoption-snapshot-fj45e/" target="_blank">Turbine Blades And Vanes Industry 4.0 Adoption Snapshot</a></p>

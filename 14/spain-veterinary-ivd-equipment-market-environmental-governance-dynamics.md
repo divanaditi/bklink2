@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-veterinary-ivd-equipment-market-environmental-wcahf/" target="_blank">Spain Veterinary Ivd Equipment Market Environmental Governance Dynamics</a></p>

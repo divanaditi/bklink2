@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-volatile-corrosion-inhibitor-powder-vci-lxgpf/" target="_blank">Singapore Volatile Corrosion Inhibitor Powder (VCI Powder) Market Outlook for Decision Makers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-small-medium-commercial-refrigeration-equipment-sy7uf/" target="_blank">North America Small And Medium Commercial Refrigeration Equipment Market Environmental Operating Efficiency</a></p>

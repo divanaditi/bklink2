@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pre-filled-saline-syringe-industry-40-adoption-uvdxf/" target="_blank">Pre-filled Saline Syringe Industry 4.0 Adoption Analysis</a></p>

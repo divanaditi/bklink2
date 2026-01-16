@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-led-flexible-transparent-display-77e9c/" target="_blank">Singapore Led Flexible Transparent Display Film Decision-Making Impact</a></p>

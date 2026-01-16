@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lactose-derivatives-industry-40-adoption-analysis-qxyxf/" target="_blank">Lactose And Derivatives Industry 4.0 Adoption Analysis</a></p>

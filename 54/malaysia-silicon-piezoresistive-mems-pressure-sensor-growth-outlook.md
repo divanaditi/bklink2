@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-silicon-piezoresistive-mems-pressure-sensor-gpibc/" target="_blank">Malaysia Silicon Piezoresistive Mems Pressure Sensor Growth Outlook</a></p>

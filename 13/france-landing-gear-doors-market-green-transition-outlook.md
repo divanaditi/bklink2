@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-landing-gear-doors-market-green-transition-outlook-xaace/" target="_blank">France Landing Gear Doors Market Green Transition Outlook</a></p>

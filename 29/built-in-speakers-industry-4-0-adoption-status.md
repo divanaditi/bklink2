@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/built-in-speakers-industry-40-adoption-status-optionc-partners-oohbf/" target="_blank">Built-in Speakers Industry 4.0 Adoption Status</a></p>

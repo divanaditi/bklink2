@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-liquid-crystal-polyester-resin-ik04e/" target="_blank">Latin America Liquid Crystal Polyester Resin Market Automation Adoption Trends</a></p>

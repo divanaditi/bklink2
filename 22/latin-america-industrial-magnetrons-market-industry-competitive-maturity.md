@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-magnetrons-market-qbndf/" target="_blank">Latin America Industrial Magnetrons Market Industry Competitive Maturity</a></p>

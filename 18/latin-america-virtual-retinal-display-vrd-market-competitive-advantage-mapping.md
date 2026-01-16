@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-virtual-retinal-displayvrd-market-competitive-qmj3e/" target="_blank">Latin America Virtual Retinal Display(VRD) Market Competitive Advantage Mapping</a></p>

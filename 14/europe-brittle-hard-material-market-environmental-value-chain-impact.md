@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-brittle-hard-material-market-environmental-value-lubhe/" target="_blank">Europe Brittle Hard Material Market Environmental Value Chain Impact</a></p>

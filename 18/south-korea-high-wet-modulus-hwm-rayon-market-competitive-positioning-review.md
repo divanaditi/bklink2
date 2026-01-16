@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-high-wet-modulus-hwm-rayon-market-lpejf/" target="_blank">South Korea High Wet Modulus HWM Rayon Market Competitive Positioning Review</a></p>

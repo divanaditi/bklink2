@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-pharmaceutical-industry-gelatin-market-sustainability-5osge/" target="_blank">Italy Pharmaceutical Industry Gelatin Market Sustainability Cost Implications</a></p>

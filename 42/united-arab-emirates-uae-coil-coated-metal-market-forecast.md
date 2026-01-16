@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-coil-coated-metal-market-forecast-jlkhf/" target="_blank">United Arab Emirates (UAE) Coil Coated Metal Market Forecast</a></p>

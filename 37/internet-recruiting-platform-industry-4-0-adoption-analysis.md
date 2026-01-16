@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internet-recruiting-platform-industry-40-adoption-analysis-ljdhf/" target="_blank">Internet Recruiting Platform Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-radiation-coating-market-innovation-pipeline-oti0f/" target="_blank">High Temperature Radiation Coating Market Innovation Pipeline Analysis</a></p>

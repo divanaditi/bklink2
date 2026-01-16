@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-fire-resistance-test-service-funding-fwf5e/" target="_blank">Italy Fire Resistance Test Service Funding and Capital Trends</a></p>

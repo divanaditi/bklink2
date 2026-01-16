@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/borax-compounds-industry-40-adoption-insights-elevate-echoes-hoodf/" target="_blank">Borax Compounds Industry 4.0 Adoption Insights</a></p>

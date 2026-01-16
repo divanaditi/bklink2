@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-blockchain-energy-market-industry-structure-g0oge/" target="_blank">Latin America Blockchain in Energy Market Industry Structure Analysis</a></p>

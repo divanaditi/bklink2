@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-liquid-chromatography-based-cannabis-market-environmental-zffaf/" target="_blank">Brazil Liquid Chromatography Based Cannabis Market Environmental Operating Risks</a></p>

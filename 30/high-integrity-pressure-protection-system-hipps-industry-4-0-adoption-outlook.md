@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-integrity-pressure-protection-system-hipps-yte2f/" target="_blank">High-integrity Pressure Protection System (hipps) Industry 4.0 Adoption Outlook</a></p>

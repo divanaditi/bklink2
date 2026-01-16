@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyolefin-elastomer-based-hot-melted-adhesive-xniqf/" target="_blank">Polyolefin Elastomer-based Hot Melted Adhesive Industry 4.0 Adoption Trends</a></p>

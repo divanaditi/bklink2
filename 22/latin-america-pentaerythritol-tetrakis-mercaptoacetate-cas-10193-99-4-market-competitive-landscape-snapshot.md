@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pentaerythritol-tetrakismercaptoacetate-qrxof/" target="_blank">Latin America Pentaerythritol Tetrakis(Mercaptoacetate) (CAS 10193-99-4) Market Competitive Landscape Snapshot</a></p>

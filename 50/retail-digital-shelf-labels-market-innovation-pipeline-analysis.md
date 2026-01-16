@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-digital-shelf-labels-market-innovation-ng1fe/" target="_blank">Retail Digital Shelf Labels Market Innovation Pipeline Analysis</a></p>

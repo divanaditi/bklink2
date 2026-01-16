@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-x-ray-film-market-ai-technology-impact-7zw4e/" target="_blank">South Korea X ray Film Market AI Technology Impact</a></p>

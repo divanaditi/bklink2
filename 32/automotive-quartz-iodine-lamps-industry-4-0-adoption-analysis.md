@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-quartz-iodine-lamps-industry-40-4fwxf/" target="_blank">Automotive Quartz-iodine Lamps Industry 4.0 Adoption Analysis</a></p>

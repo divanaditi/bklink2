@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustical-anemometer-industry-40-adoption-insights-k8a9f/" target="_blank">Acoustical Anemometer Industry 4.0 Adoption Insights</a></p>

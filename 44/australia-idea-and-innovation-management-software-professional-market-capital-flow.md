@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-idea-innovation-management-software-professional-n1iwf/" target="_blank">Australia Idea And Innovation Management Software Professional Market Capital Flow</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-scr-trigger-board-market-performance-quantum-grove-studios-qdzvf/" target="_blank">Spain Scr Trigger Board Market Performance</a></p>

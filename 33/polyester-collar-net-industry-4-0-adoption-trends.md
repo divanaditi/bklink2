@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-collar-net-industry-40-adoption-trends-perceptra-insights-zubaf/" target="_blank">Polyester Collar Net Industry 4.0 Adoption Trends</a></p>

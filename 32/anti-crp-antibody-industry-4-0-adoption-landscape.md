@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-crp-antibody-industry-40-adoption-landscape-insightwave-market-d2bcf/" target="_blank">Anti-crp Antibody Industry 4.0 Adoption Landscape</a></p>

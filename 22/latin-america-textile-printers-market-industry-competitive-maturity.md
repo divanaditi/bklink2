@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-textile-printers-market-industry-competitive-81pqf/" target="_blank">Latin America Textile Printers Market Industry Competitive Maturity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-cordierite-industry-40-adoption-outlook-hljwf/" target="_blank">Synthetic Cordierite Industry 4.0 Adoption Outlook</a></p>

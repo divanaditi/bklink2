@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-inverter-loss-market-innovation-opportunities-ixulf/" target="_blank">Power Inverter Loss Market Innovation Opportunities</a></p>

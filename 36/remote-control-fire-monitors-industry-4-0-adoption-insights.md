@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-control-fire-monitors-industry-40-adoption-insights-32dff/" target="_blank">Remote Control Fire Monitors Industry 4.0 Adoption Insights</a></p>

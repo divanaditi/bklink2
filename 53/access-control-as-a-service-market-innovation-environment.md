@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/access-control-service-market-innovation-environment-houqe/" target="_blank">Access Control As A Service Market Innovation Environment</a></p>

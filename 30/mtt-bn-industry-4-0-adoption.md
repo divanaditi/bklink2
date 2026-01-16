@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mtt-bn-industry-40-adoption-climbing-the-corporate-ladder-mark-gahvf/" target="_blank">Mtt-bn Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/core-flooding-system-industry-40-adoption-benchmark-insightcam-pro-bv5ze/" target="_blank">Core Flooding System Industry 4.0 Adoption Benchmark</a></p>

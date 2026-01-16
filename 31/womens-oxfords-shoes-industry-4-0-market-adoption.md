@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/womens-oxfords-shoes-industry-40-market-adoption-sxgpe/" target="_blank">Womens Oxfords Shoes Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pawn-shop-market-ai-innovation-ucxne/" target="_blank">South Korea Pawn Shop Market AI Innovation Impact</a></p>

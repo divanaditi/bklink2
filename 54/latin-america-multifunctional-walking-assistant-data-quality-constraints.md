@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-multifunctional-walking-assistant-data-tnzsf/" target="_blank">Latin America Multifunctional Walking Assistant Data Quality Constraints</a></p>

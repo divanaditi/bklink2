@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-industrial-heating-system-equipment-market-environmental-zuakf/" target="_blank">Japan Industrial Heating System Equipment Market Environmental Strategic Outlook</a></p>

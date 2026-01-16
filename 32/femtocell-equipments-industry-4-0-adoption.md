@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/femtocell-equipments-industry-40-adoption-clarityanalytics-market-eqkef/" target="_blank">Femtocell Equipments Industry 4.0 Adoption</a></p>

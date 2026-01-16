@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dynamically-tuned-gyroscope-industry-40-adoption-benchmark-gwm9f/" target="_blank">Dynamically Tuned Gyroscope Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-operating-room-equipment-supplies-1up0f/" target="_blank">Brazil Operating Room Equipment And Supplies Market Executive Market Outlook</a></p>

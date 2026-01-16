@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inertial-measurement-units-industry-40-adoption-analysis-sek1f/" target="_blank">Inertial Measurement Units Industry 4.0 Adoption Analysis</a></p>

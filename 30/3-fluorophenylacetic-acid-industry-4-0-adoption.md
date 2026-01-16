@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-fluorophenylacetic-acid-industry-40-adoption-quantixr-group-hmonf/" target="_blank">3-fluorophenylacetic Acid Industry 4.0 Adoption</a></p>

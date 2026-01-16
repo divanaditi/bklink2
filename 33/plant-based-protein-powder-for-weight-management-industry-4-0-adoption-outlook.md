@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-protein-powder-weight-management-qmm2f/" target="_blank">Plant-based Protein Powder For Weight Management Industry 4.0 Adoption Outlook</a></p>

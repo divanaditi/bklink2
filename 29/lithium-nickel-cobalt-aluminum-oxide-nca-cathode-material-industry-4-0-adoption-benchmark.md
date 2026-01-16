@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-nickel-cobalt-aluminum-oxide-nca-cathode-uf13f/" target="_blank">Lithium Nickel Cobalt Aluminum Oxide (nca) Cathode Material Industry 4.0 Adoption Benchmark</a></p>

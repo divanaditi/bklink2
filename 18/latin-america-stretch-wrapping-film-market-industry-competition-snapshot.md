@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stretch-wrapping-film-market-industry-competition-g9lye/" target="_blank">Latin America Stretch Wrapping Film Market Industry Competition Snapshot</a></p>

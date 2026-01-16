@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-masonry-saws-market-industry-executive-4xukf/" target="_blank">Middle East and Africa Masonry Saws Market Industry Executive Summary</a></p>

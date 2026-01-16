@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/off-shore-wind-power-blade-market-innovation-rjclf/" target="_blank">Off-shore Wind Power Blade Market Innovation Technology Roadmap</a></p>

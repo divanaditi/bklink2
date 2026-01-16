@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-psychiatric-care-beds-market-competitive-wddwe/" target="_blank">Australia Psychiatric Care Beds Market Competitive Dynamics Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-resveratrol-market-high-level-overview-emstf/" target="_blank">Middle East and Africa Resveratrol Market High-Level Market Overview</a></p>

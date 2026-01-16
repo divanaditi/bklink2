@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-barcode-reader-industry-40-adoption-ot12f/" target="_blank">Stationary Barcode Reader Industry 4.0 Adoption</a></p>

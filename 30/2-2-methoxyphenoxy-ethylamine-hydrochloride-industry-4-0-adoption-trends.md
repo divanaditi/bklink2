@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-2-methoxyphenoxyethylamine-hydrochloride-industry-eca1f/" target="_blank">2-(2-methoxyphenoxy)ethylamine Hydrochloride Industry 4.0 Adoption Trends</a></p>

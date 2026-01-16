@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-network-industry-40-adoption-status-smartdata-market-6jdye/" target="_blank">Intelligent Network Industry 4.0 Adoption Status</a></p>

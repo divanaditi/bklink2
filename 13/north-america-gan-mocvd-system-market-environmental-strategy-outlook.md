@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-gan-mocvd-system-market-oe9sf/" target="_blank">North America Gan Mocvd System Market Environmental Strategy Outlook</a></p>

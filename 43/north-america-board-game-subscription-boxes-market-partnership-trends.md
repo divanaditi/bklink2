@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-board-game-subscription-boxes-market-kffgf/" target="_blank">North America Board Game Subscription Boxes Market Partnership Trends</a></p>

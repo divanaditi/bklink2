@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/human-anatomical-models-industry-40-adoption-snapshot-29tte/" target="_blank">Human Anatomical Models Industry 4.0 Adoption Snapshot</a></p>

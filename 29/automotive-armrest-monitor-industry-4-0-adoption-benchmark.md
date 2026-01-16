@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-armrest-monitor-industry-40-adoption-wzj5f/" target="_blank">Automotive Armrest Monitor Industry 4.0 Adoption Benchmark</a></p>

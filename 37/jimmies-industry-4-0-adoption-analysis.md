@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jimmies-industry-40-adoption-analysis-thryve-research-jqzhf/" target="_blank">Jimmies Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antennas-3c-electronics-industry-40-adoption-bjkqe/" target="_blank">Antennas For 3c Electronics Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transaction-reporting-solution-industry-40-adoption-1nx0f/" target="_blank">Transaction Reporting Solution Industry 4.0 Adoption Trends</a></p>

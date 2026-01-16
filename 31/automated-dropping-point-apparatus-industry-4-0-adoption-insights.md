@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-dropping-point-apparatus-industry-40-jhnuf/" target="_blank">Automated Dropping Point Apparatus Industry 4.0 Adoption Insights</a></p>

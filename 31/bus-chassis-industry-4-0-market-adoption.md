@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bus-chassis-industry-40-market-adoption-lexexp-network-3z7jf/" target="_blank">Bus Chassis Industry 4.0 Market Adoption</a></p>

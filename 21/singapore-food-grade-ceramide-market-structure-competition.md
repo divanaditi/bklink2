@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-food-grade-ceramide-market-structure-zakne/" target="_blank">Singapore Food Grade Ceramide Market Structure & Competition</a></p>

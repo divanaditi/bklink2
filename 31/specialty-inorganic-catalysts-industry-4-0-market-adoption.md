@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specialty-inorganic-catalysts-industry-40-market-adoption-nslge/" target="_blank">Specialty Inorganic Catalysts Industry 4.0 Market Adoption</a></p>

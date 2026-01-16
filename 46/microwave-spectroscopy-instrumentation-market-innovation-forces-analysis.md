@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-spectroscopy-instrumentation-market-sahxf/" target="_blank">Microwave Spectroscopy Instrumentation Market Innovation Forces Analysis</a></p>

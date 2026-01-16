@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/starch-production-machine-industry-40-adoption-ihr5f/" target="_blank">Starch Production Machine Industry 4.0 Adoption Benchmark</a></p>

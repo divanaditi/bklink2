@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethylhexanoic-acid-zinc-salt-cas-136-53-8-industry-40-adoption-dmdvf/" target="_blank">Ethylhexanoic Acid Zinc Salt Cas 136-53-8 Industry 4.0 Adoption Status</a></p>

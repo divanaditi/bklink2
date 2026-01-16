@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mooring-bollards%C3%A2-market-innovation-acceleration-2fuxe/" target="_blank">Mooring Bollardsâ Market Innovation Acceleration</a></p>

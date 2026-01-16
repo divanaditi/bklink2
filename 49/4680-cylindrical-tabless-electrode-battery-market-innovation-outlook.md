@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4680-cylindrical-tabless-electrode-battery-0wa6f/" target="_blank">4680 Cylindrical Tabless Electrode Battery Market Innovation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/end-suction-pump-industry-40-adoption-benchmark-masterybridge-xosxf/" target="_blank">End Suction Pump Industry 4.0 Adoption Benchmark</a></p>

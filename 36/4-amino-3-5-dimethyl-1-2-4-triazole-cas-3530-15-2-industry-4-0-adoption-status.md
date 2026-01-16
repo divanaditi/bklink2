@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-amino-35-dimethyl-124-triazole-cas-3530-15-2-industry-z6zwf/" target="_blank">4-amino-3,5-dimethyl-1,2,4-triazole Cas 3530-15-2 Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/general-purpose-surfactant-industry-40-adoption-benchmark-faxqe/" target="_blank">General Purpose Surfactant Industry 4.0 Adoption Benchmark</a></p>

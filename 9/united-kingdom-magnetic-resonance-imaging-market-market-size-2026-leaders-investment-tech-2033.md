@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-magnetic-resonance-imaging-market-gd1me/" target="_blank">United Kingdom Magnetic Resonance Imaging Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

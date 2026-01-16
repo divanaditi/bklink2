@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gym-backpack-market-innovation-challenges-bumhe/" target="_blank">Gym Backpack Market Innovation Challenges</a></p>

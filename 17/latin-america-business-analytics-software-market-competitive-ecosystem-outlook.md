@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-business-analytics-software-market-competitive-yvqte/" target="_blank">Latin America Business Analytics Software Market Competitive Ecosystem Outlook</a></p>

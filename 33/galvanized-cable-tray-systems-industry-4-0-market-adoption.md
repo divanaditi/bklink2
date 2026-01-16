@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/galvanized-cable-tray-systems-industry-40-market-adoption-csslf/" target="_blank">Galvanized Cable Tray Systems Industry 4.0 Market Adoption</a></p>

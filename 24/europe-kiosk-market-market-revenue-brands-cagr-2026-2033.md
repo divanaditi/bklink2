@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-kiosk-market-revenue-brands-cagr-2026-2033-itelf/" target="_blank">Europe Kiosk Market Market Revenue, Brands & CAGR 2026-2033</a></p>

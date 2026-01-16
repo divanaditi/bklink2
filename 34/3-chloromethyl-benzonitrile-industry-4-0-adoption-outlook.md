@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-chloromethylbenzonitrile-industry-40-adoption-outlook-lmfqf/" target="_blank">3-(chloromethyl)benzonitrile Industry 4.0 Adoption Outlook</a></p>

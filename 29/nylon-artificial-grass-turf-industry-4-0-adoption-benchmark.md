@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-artificial-grass-turf-industry-40-adoption-benchmark-rkpef/" target="_blank">Nylon Artificial Grass Turf Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hex-head-cap-screws-market-benchmarking-urban-tech-research-ekyjf/" target="_blank">Europe Hex Head Cap Screws Market Benchmarking</a></p>

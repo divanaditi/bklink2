@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rivet-machines-market-structure-insights-sctaf/" target="_blank">Singapore Rivet Machines Market Structure Insights</a></p>

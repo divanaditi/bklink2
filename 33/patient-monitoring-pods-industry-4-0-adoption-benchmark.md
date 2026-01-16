@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patient-monitoring-pods-industry-40-adoption-cvlcf/" target="_blank">Patient Monitoring Pods Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/table-butt-fusion-machine-industry-40-adoption-rjdqf/" target="_blank">Table Butt Fusion Machine Industry 4.0 Adoption Trends</a></p>

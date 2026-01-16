@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-online-lending-professional-market-positioning-cc9ef/" target="_blank">Australia Online Lending Professional Market Positioning</a></p>

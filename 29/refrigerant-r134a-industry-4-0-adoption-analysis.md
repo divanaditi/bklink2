@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refrigerant-r134a-industry-40-adoption-analysis-xjgjf/" target="_blank">Refrigerant R134a Industry 4.0 Adoption Analysis</a></p>

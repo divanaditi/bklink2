@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contract-development-manufacturing-organization-pdqvf/" target="_blank">Contract Development & Manufacturing Organization (cdmo|cmo) Market Innovation Potential</a></p>

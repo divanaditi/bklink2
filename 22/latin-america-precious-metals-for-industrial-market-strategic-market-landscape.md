@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-precious-metals-industrial-market-strategic-lmznf/" target="_blank">Latin America Precious Metals for Industrial Market Strategic Market Landscape</a></p>

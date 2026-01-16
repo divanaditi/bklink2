@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-elastic-band-market-porters-five-forces-trevalytix-jyeyf/" target="_blank">United Kingdom The Elastic Band Market Porter’s Five Forces</a></p>

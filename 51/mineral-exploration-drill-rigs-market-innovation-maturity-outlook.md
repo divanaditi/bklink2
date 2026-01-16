@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-exploration-drill-rigs-market-innovation-0blqf/" target="_blank">Mineral Exploration Drill Rigs Market Innovation Maturity Outlook</a></p>

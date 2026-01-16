@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retread-tire-market-innovation-adoption-barriers-ba06e/" target="_blank">Retread Tire Market Innovation Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inertial-seismometer-industry-40-adoption-axusl-nexora-solutions-slpwf/" target="_blank">Inertial Seismometer Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/android-phone-industry-40-adoption-intellitrackvisionedge-dbsgf/" target="_blank">Android Phone Industry 4.0 Adoption</a></p>

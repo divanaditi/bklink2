@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-high-pressure-rotor-shaft-market-climate-jelwf/" target="_blank">North America High Pressure Rotor Shaft Market Climate Accountability Trends</a></p>

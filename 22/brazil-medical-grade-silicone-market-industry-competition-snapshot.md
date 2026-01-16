@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-grade-silicone-market-industry-whlif/" target="_blank">Brazil Medical Grade Silicone Market Industry Competition Snapshot</a></p>

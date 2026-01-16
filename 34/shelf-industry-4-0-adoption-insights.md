@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shelf-industry-40-adoption-insights-digital-elite-services-e4qgf/" target="_blank">Shelf Industry 4.0 Adoption Insights</a></p>

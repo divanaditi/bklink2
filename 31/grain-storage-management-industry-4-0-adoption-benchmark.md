@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grain-storage-management-industry-40-adoption-benchmark-fgmye/" target="_blank">Grain Storage Management Industry 4.0 Adoption Benchmark</a></p>

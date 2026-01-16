@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-reservation-online-booking-software-subscription-zjqcf/" target="_blank">Spain Reservation And Online Booking Software Subscription Model Trends</a></p>

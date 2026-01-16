@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-ground-resistance-meter-opportunity-twanf/" target="_blank">Latin America Digital Ground Resistance Meter Opportunity Mapping</a></p>

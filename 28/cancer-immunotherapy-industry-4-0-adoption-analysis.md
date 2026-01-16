@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cancer-immunotherapy-industry-40-adoption-analysis-lncxf/" target="_blank">Cancer Immunotherapy Industry 4.0 Adoption Analysis</a></p>

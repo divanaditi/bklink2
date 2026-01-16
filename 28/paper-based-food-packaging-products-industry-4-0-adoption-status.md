@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-based-food-packaging-products-industry-40-me4xf/" target="_blank">Paper-based Food Packaging Products Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-time-flood-monitoring-warning-system-bsajf/" target="_blank">Brazil Real-time Flood Monitoring and Warning System Market Outlook and Implications</a></p>

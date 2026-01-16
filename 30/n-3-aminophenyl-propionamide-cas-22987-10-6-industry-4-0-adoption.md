@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-3-aminophenylpropionamide-cas-22987-10-6-industry-wpnhf/" target="_blank">N-(3-aminophenyl)propionamide Cas 22987-10-6 Industry 4.0 Adoption</a></p>

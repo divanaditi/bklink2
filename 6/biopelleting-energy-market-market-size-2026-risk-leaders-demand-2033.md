@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopelleting-energy-market-size-2026-risk-leaders-z12ef/" target="_blank">Biopelleting Energy Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitor-sample-kit-industry-40-adoption-snapshot-ixx1e/" target="_blank">Capacitor Sample Kit Industry 4.0 Adoption Snapshot</a></p>

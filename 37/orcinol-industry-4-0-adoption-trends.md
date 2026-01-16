@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orcinol-industry-40-adoption-trends-omnitrend-data-solutions-9mayf/" target="_blank">Orcinol Industry 4.0 Adoption Trends</a></p>

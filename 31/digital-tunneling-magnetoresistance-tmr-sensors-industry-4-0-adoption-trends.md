@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-tunneling-magnetoresistance-tmr-sensors-1thpe/" target="_blank">Digital Tunneling Magnetoresistance (tmr) Sensors Industry 4.0 Adoption Trends</a></p>

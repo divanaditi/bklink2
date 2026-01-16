@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-temperature-management-market-hbsne/" target="_blank">Latin America Smart Temperature Management Market Industry Competitive Framework</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/logic-array-block-industry-40-adoption-trends-n2dvf/" target="_blank">Logic Array Block Industry 4.0 Adoption Trends</a></p>

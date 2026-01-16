@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-quick-drying-clothes-market-environmental-compliance-x8fhf/" target="_blank">Japan Quick-drying Clothes Market Environmental Compliance Trends</a></p>

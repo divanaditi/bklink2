@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-wind-tunnel-industry-40-adoption-snapshot-insightqube-1lire/" target="_blank">Automotive Wind Tunnel Industry 4.0 Adoption Snapshot</a></p>

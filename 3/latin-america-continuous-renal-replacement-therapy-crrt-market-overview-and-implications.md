@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-continuous-renal-replacement-therapy-crrt-rxztf/" target="_blank">Latin America Continuous Renal Replacement Therapy (CRRT) Market Overview and Implications</a></p>

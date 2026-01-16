@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snow-blowing-services-industry-40-adoption-snapshot-sojzf/" target="_blank">Snow Blowing Services Industry 4.0 Adoption Snapshot</a></p>

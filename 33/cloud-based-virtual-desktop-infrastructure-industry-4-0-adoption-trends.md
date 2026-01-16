@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-virtual-desktop-infrastructure-industry-40-adoption-i5guc/" target="_blank">Cloud-based Virtual Desktop Infrastructure Industry 4.0 Adoption Trends</a></p>

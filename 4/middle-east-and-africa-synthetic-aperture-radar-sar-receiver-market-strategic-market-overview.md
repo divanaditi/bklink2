@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-synthetic-aperture-radarsar-receiver-ircmf/" target="_blank">Middle East and Africa Synthetic Aperture Radar(SAR) Receiver Market Strategic Market Overview</a></p>

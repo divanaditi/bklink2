@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-central-water-heater-market-esg-impact-80aqe/" target="_blank">Europe Central Water Heater Market ESG Impact Overview</a></p>

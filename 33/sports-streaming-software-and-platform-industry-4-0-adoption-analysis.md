@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-streaming-software-platform-industry-40-adoption-mvzff/" target="_blank">Sports Streaming Software And Platform Industry 4.0 Adoption Analysis</a></p>

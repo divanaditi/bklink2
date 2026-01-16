@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-marine-power-system-market-green-transition-mgukf/" target="_blank">Malaysia Marine Power System Market Green Transition Dynamics</a></p>

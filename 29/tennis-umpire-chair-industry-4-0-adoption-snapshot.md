@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tennis-umpire-chair-industry-40-adoption-snapshot-nexone-dynamics-hzkwf/" target="_blank">Tennis Umpire Chair Industry 4.0 Adoption Snapshot</a></p>

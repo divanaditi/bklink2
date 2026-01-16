@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-methylmaleic-anhydride-industry-40-adoption-outlook-yplxf/" target="_blank">2-methylmaleic Anhydride Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-north-american-market-resource-excnf/" target="_blank">United Arab Emirates (UAE) North American Market Resource Efficiency Trends</a></p>

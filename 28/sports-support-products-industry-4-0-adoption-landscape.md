@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-support-products-industry-40-adoption-landscape-a3fdf/" target="_blank">Sports Support Products Industry 4.0 Adoption Landscape</a></p>

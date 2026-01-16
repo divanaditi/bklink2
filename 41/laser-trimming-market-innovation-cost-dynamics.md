@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-trimming-market-innovation-cost-dynamics-trendora-analytics-rpqxf/" target="_blank">Laser Trimming Market Innovation Cost Dynamics</a></p>

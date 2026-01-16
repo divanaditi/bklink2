@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-aloe-vera-skin-gel-market-investment-zce2f/" target="_blank">Latin America Aloe Vera Skin Gel Market Investment Summary</a></p>

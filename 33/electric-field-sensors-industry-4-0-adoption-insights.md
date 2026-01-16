@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-field-sensors-industry-40-adoption-insights-recnc/" target="_blank">Electric Field Sensors Industry 4.0 Adoption Insights</a></p>

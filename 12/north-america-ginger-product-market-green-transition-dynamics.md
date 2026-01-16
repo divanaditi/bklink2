@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-ginger-product-market-green-transition-js1wf/" target="_blank">North America Ginger Product Market Green Transition Dynamics</a></p>

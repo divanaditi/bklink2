@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-use-intense-pulsed-light-hair-yhmqe/" target="_blank">Consumer Use Intense Pulsed Light Hair Removal Device And System Industry 4.0 Adoption Landscape</a></p>

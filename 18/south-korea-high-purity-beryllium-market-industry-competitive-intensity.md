@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-high-purity-beryllium-market-industry-vhipf/" target="_blank">South Korea High Purity Beryllium Market Industry Competitive Intensity</a></p>

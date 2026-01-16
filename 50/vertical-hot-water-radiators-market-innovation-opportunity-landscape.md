@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-hot-water-radiators-market-innovation-cjhee/" target="_blank">Vertical Hot Water Radiators Market Innovation Opportunity Landscape</a></p>

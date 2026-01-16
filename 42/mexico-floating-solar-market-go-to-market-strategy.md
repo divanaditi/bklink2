@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-floating-solar-market-go-to-market-strategy-fqjbf/" target="_blank">Mexico Floating Solar Market Go-To-Market Strategy</a></p>

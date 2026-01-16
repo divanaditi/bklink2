@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bispentamethylenethiuram-tetrasulfide-cas-120-54-7-industry-6kuzf/" target="_blank">Bis(pentamethylene)thiuram Tetrasulfide Cas 120-54-7 Industry 4.0 Adoption Benchmark</a></p>

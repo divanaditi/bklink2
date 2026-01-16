@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-oxide-tool-industry-40-adoption-benchmark-x68df/" target="_blank">Aluminum Oxide Tool Industry 4.0 Adoption Benchmark</a></p>

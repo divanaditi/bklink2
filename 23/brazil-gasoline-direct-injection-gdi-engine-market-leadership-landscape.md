@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gasoline-direct-injection-gdi-engine-market-xmzuf/" target="_blank">Brazil Gasoline Direct Injection (GDI) Engine Market Leadership Landscape</a></p>

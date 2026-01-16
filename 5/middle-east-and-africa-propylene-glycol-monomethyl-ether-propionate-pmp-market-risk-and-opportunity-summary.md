@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-propylene-glycol-monomethyl-ether-ugxvf/" target="_blank">Middle East and Africa Propylene Glycol Monomethyl Ether Propionate (PMP) Market Risk and Opportunity Summary</a></p>

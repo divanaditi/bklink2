@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-berberine-market-segments-revenue-cagr-2026-2033-oexze/" target="_blank">Europe Berberine Market Market Segments, Revenue & CAGR 2026-2033</a></p>

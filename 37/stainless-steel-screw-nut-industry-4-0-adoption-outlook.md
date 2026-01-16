@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-screw-nut-industry-40-adoption-outlook-ro6mf/" target="_blank">Stainless Steel Screw Nut Industry 4.0 Adoption Outlook</a></p>

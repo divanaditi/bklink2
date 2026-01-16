@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-based-pet-grooming-productsxa0-industry-40-adoption-mls0f/" target="_blank">Home-based Pet Grooming Productsxa0 Industry 4.0 Adoption Snapshot</a></p>

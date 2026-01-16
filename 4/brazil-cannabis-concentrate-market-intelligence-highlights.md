@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cannabis-concentrate-market-intelligence-highlights-j8upf/" target="_blank">Brazil Cannabis Concentrate Market Intelligence Highlights</a></p>

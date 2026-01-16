@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluoroelastomer-precompound-industry-40-adoption-outlook-zjcye/" target="_blank">Fluoroelastomer Precompound Industry 4.0 Adoption Outlook</a></p>

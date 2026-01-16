@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lithium-battery-composite-current-collector-equipment-szeuf/" target="_blank">Australia Lithium Battery Composite Current Collector Equipment Funding and Capital Trends</a></p>

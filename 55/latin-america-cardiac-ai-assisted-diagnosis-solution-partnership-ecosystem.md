@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-cardiac-ai-assisted-diagnosis-solution-qwztf/" target="_blank">Latin America Cardiac Ai-assisted Diagnosis Solution Partnership Ecosystem</a></p>

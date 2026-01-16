@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-navigation-bracket-industry-40-adoption-benchmark-trevalytix-urlff/" target="_blank">Car Navigation Bracket Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-language-translation-software-services-market-xsqvf/" target="_blank">Brazil Language Translation Software and Services Market Strategy Overview</a></p>

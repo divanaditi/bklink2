@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tubular-resistors-market-revenue-brands-cagr-ptx3f/" target="_blank">Europe Tubular Resistors Market Market Revenue, Brands & CAGR 2026-2033</a></p>

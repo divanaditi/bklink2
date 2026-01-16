@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-stabilization-fins-industry-40-market-adoption-05gze/" target="_blank">Electric Stabilization Fins Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serendibite-market-innovation-competitive-impact-analysis-hsrsf/" target="_blank">Serendibite Market Innovation Competitive Impact Analysis</a></p>

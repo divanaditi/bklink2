@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alu-alu-blister-packing-machine-industry-40-vab3f/" target="_blank">Alu-alu Blister Packing Machine Industry 4.0 Adoption Status</a></p>

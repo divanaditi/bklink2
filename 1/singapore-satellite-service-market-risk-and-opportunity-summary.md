@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-satellite-service-market-risk-opportunity-snqff/" target="_blank">Singapore Satellite Service Market Risk and Opportunity Summary</a></p>

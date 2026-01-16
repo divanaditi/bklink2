@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-thermometer-market-ai-operational-excellence-fwzef/" target="_blank">South Korea Thermometer Market AI Operational Excellence</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-radiology-x-ray-film-scanner-market-ai-tfmaf/" target="_blank">Singapore Radiology X-Ray Film Scanner Market AI Workflow Automation</a></p>

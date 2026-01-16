@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-connected-car-information-technology-services-market-kqnof/" target="_blank">Brazil Connected Car Information Technology Services Market Signals and Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bushing-technologies-industry-40-adoption-growth-gears-insights-xuh9f/" target="_blank">Bushing Technologies Industry 4.0 Adoption</a></p>

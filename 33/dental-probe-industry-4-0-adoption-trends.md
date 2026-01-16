@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-probe-industry-40-adoption-trends-content-kingdom-market-zylcf/" target="_blank">Dental Probe Industry 4.0 Adoption Trends</a></p>

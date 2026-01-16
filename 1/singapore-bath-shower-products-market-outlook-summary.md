@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bath-shower-products-market-outlook-summary-qo3pf/" target="_blank">Singapore Bath & Shower Products Market Outlook Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-translation-interpretation-booth-adetf/" target="_blank">Middle East and Africa Translation-Interpretation Booth Market Strategic Market Summary</a></p>

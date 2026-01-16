@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-flap-speed-gates-market-industry-competition-ebgsf/" target="_blank">South Korea Flap Speed Gates Market Industry Competition Snapshot</a></p>

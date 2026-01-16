@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ku-band-antennas-market-innovation-landscape-5rvcf/" target="_blank">Ku-band Antennas Market Innovation Landscape</a></p>

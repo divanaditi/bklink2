@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-2019-ncov-assay-kit-market-competitive-environment-ifqle/" target="_blank">Australia 2019-nCoV Assay Kit Market Competitive Environment Snapshot</a></p>

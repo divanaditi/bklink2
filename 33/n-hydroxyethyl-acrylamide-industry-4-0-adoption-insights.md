@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-hydroxyethyl-acrylamide-industry-40-adoption-byb2f/" target="_blank">N-hydroxyethyl Acrylamide Industry 4.0 Adoption Insights</a></p>

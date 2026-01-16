@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-scaling-units-industry-40-market-adoption-9v9xe/" target="_blank">Dental Scaling Units Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/operation-room-integration-system-industry-40-adoption-oxc3f/" target="_blank">Operation Room Integration System Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-steam-turbine-industry-40-adoption-alixf/" target="_blank">Gas And Steam Turbine Industry 4.0 Adoption Insights</a></p>

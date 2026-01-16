@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-static-ionizer-fans-industry-40-adoption-analysis-u7phf/" target="_blank">Anti-static Ionizer Fans Industry 4.0 Adoption Analysis</a></p>

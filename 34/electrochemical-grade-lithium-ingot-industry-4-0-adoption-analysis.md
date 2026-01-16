@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrochemical-grade-lithium-ingot-industry-40-adoption-rpcme/" target="_blank">Electrochemical Grade Lithium Ingot Industry 4.0 Adoption Analysis</a></p>

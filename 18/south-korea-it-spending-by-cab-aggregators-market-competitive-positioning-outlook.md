@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-spending-cab-aggregators-market-jk1tf/" target="_blank">South Korea IT Spending by Cab Aggregators Market Competitive Positioning Outlook</a></p>

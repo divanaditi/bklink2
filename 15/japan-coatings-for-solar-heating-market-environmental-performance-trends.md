@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-coatings-solar-heating-market-environmental-dzfdf/" target="_blank">Japan Coatings For Solar Heating Market Environmental Performance Trends</a></p>

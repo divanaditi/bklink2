@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/land-water-desalination-industry-40-adoption-1kmjf/" target="_blank">Land Water Desalination Industry 4.0 Adoption</a></p>

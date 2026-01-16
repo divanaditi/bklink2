@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-negative-pressure-cleanrooms-partnership-gsmvf/" target="_blank">Australia Negative Pressure Cleanrooms Partnership Ecosystem</a></p>

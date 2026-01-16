@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/on-board-battery-charger-ev-industry-40-market-adoption-nmnnf/" target="_blank">On-board Battery Charger For Ev Industry 4.0 Market Adoption</a></p>

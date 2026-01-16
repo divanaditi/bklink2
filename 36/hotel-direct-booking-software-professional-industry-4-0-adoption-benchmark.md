@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-direct-booking-software-professional-industry-e9i5f/" target="_blank">Hotel Direct Booking Software Professional Industry 4.0 Adoption Benchmark</a></p>

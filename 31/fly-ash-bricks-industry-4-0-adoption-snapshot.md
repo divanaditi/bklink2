@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fly-ash-bricks-industry-40-adoption-snapshot-lexexk-nexix-analytics-jgqxe/" target="_blank">Fly Ash Bricks Industry 4.0 Adoption Snapshot</a></p>

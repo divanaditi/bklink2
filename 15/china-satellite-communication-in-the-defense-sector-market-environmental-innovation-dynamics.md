@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-satellite-communication-defense-u0sdf/" target="_blank">China Satellite Communication In The Defense Sector Market Environmental Innovation Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-bedsore-mattress-industry-40-adoption-analysis-nkvmf/" target="_blank">Anti-bedsore Mattress Industry 4.0 Adoption Analysis</a></p>

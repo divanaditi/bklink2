@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-medical-waste-transport-truck-market-lkvyf/" target="_blank">United States Medical Waste Transport Truck Market Environmental Impact Evolution</a></p>

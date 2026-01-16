@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-leather-suitcase-professional-industry-9crxc/" target="_blank">Malaysia Leather Suitcase Professional Industry Outlook</a></p>

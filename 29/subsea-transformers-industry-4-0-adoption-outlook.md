@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/subsea-transformers-industry-40-adoption-outlook-2cprf/" target="_blank">Subsea Transformers Industry 4.0 Adoption Outlook</a></p>

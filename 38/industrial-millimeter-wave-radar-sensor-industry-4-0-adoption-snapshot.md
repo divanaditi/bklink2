@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-millimeter-wave-radar-sensor-industry-laahf/" target="_blank">Industrial Millimeter Wave Radar Sensor Industry 4.0 Adoption Snapshot</a></p>

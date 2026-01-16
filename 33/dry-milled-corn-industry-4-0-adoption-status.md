@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dry-milled-corn-industry-40-adoption-status-quanterf-dynamics-wwiyf/" target="_blank">Dry Milled Corn Industry 4.0 Adoption Status</a></p>

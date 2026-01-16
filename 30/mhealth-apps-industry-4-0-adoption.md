@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mhealth-apps-industry-40-adoption-quantush-group-f0raf/" target="_blank">Mhealth Apps Industry 4.0 Adoption</a></p>

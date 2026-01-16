@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-auxilialy-power-unit-apu-industry-40-3bcff/" target="_blank">Vehicle Auxilialy Power Unit (apu) Industry 4.0 Adoption</a></p>

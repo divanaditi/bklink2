@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-polyethylene-based-tape-technology-6n4jc/" target="_blank">Singapore Polyethylene Based Tape Technology Adoption Analysis</a></p>

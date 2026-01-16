@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carpet-chemicals-industry-40-adoption-outlook-cu1ee/" target="_blank">Carpet Chemicals Industry 4.0 Adoption Outlook</a></p>

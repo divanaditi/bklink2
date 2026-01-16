@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-equipment-coating-market-innovation-waxjf/" target="_blank">Sports Equipment Coating Market Innovation Readiness Assessment</a></p>

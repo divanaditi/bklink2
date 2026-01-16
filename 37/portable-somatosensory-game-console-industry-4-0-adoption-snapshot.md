@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-somatosensory-game-console-industry-40-b72sf/" target="_blank">Portable Somatosensory Game Console Industry 4.0 Adoption Snapshot</a></p>

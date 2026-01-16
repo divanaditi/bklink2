@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bentonite-paper-retention-aid-market-size-2026-roi-investment-dpy6f/" target="_blank">Bentonite For Paper Retention Aid Market Market Size 2026 | ROI, Investment & Regions 2033</a></p>

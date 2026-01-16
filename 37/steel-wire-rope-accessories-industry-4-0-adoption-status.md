@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-wire-rope-accessories-industry-40-adoption-n41ef/" target="_blank">Steel Wire Rope Accessories Industry 4.0 Adoption Status</a></p>

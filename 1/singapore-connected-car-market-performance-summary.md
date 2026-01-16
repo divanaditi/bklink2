@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-connected-car-market-performance-summary-quantynz-network-e764f/" target="_blank">Singapore Connected Car Market Performance Summary</a></p>

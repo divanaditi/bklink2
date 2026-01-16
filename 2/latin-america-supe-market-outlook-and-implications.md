@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-supe-market-outlook-implications-38egf/" target="_blank">Latin America Supe Market Outlook and Implications</a></p>

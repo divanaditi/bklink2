@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-gripping-module-market-innovation-rztff/" target="_blank">Rotary Gripping Module Market Innovation Technology Impact</a></p>

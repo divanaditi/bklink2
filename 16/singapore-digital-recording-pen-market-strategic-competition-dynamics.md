@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-digital-recording-pen-market-strategic-competition-j6kdf/" target="_blank">Singapore Digital Recording Pen Market Strategic Competition Dynamics</a></p>

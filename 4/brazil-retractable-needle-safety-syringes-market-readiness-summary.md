@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-retractable-needle-safety-syringes-market-6vmuf/" target="_blank">Brazil Retractable Needle Safety Syringes Market Readiness Summary</a></p>

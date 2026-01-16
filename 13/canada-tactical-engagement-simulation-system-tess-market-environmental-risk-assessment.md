@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-tactical-engagement-simulation-system-qhz1f/" target="_blank">Canada Tactical Engagement Simulation System (tess) Market Environmental Risk Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-functional-safety-devices-market-industry-vj6xf/" target="_blank">Brazil Functional Safety Devices Market Industry Structure Analysis</a></p>

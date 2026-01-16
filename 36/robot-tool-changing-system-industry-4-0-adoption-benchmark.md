@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robot-tool-changing-system-industry-40-adoption-uxqjf/" target="_blank">Robot Tool Changing System Industry 4.0 Adoption Benchmark</a></p>

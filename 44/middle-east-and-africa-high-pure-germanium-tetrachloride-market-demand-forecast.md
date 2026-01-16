@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-high-pure-germanium-tetrachloride-7rbyf/" target="_blank">Middle East and Africa High Pure Germanium Tetrachloride Market Demand Forecast</a></p>

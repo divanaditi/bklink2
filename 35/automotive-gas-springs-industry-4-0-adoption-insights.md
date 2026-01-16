@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-gas-springs-industry-40-adoption-f2yoe/" target="_blank">Automotive Gas Springs Industry 4.0 Adoption Insights</a></p>

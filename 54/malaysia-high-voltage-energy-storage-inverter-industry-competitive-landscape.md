@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-voltage-energy-storage-inverter-industry-ectcc/" target="_blank">Malaysia High Voltage Energy Storage Inverter Industry Competitive Landscape</a></p>

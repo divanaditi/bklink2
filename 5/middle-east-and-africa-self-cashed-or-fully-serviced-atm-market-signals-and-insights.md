@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-self-cashed-fully-serviced-tfkqf/" target="_blank">Middle East and Africa Self Cashed or Fully Serviced ATM Market Signals and Insights</a></p>

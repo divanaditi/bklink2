@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-fabrics-professional-market-innovation-xmiwf/" target="_blank">Functional Fabrics Professional Market Innovation Automation Trends</a></p>

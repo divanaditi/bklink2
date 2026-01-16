@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-information-technology-market-executive-brief-68alf/" target="_blank">Brazil IT (Information Technology) Market Executive Market Brief</a></p>

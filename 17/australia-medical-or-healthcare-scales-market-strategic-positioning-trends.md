@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-medical-healthcare-scales-market-strategic-ejv8f/" target="_blank">Australia Medical or Healthcare Scales Market Strategic Positioning Trends</a></p>

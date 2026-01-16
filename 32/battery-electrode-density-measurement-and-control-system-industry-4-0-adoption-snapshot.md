@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-electrode-density-measurement-control-jqm2f/" target="_blank">Battery Electrode Density Measurement And Control System Industry 4.0 Adoption Snapshot</a></p>

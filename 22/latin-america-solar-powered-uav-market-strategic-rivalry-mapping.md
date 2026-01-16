@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-powered-uav-market-0ec0f/" target="_blank">Latin America Solar Powered UAV Market Strategic Rivalry Mapping</a></p>

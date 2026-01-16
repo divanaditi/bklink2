@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-multilingual-machine-translation-kjvtf/" target="_blank">United Arab Emirates (UAE) Multilingual Machine Translation Market Strategic Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-marine-coatings-market-size-2026-assessment-brands-1cdxe/" target="_blank">China Marine Coatings Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

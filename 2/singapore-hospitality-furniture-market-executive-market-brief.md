@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hospitality-furniture-market-executive-brief-5y15f/" target="_blank">Singapore Hospitality Furniture Market Executive Market Brief</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-smart-healthcare-technologies-products-44aif/" target="_blank">Australia Smart Healthcare Technologies and Products Market Industry Concentration Review</a></p>

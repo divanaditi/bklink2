@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-iot-energy-market-climate-zzrif/" target="_blank">Asia Pacific Iot In Energy Market Climate Impact Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-blankets-sales-industry-40-market-adoption-yo9me/" target="_blank">Electric Blankets Sales Industry 4.0 Market Adoption</a></p>

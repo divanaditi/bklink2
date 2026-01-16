@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-building-energy-software-xszye/" target="_blank">Australia Building Energy Software Market Industry Market Competition</a></p>

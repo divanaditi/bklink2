@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-carbon-fiber-fabrics-lsu6c/" target="_blank">Singapore Covid-19 Carbon Fiber Fabrics Global Industry Landscape</a></p>

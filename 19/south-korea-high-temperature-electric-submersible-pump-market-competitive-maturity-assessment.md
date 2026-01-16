@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-high-temperature-electric-submersible-60z6f/" target="_blank">South Korea High Temperature Electric Submersible Pump Market Competitive Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tbztd-market-demand-outlook-f1nmf/" target="_blank">Middle East and Africa TBzTD Market Demand and Outlook</a></p>

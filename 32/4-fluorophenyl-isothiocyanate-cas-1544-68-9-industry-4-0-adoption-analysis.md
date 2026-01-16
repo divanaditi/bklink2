@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-fluorophenyl-isothiocyanate-cas-1544-68-9-tncdf/" target="_blank">4-fluorophenyl Isothiocyanate Cas 1544-68-9 Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-tg-epoxy-moulding-compound-industry-y0nif/" target="_blank">Brazil High Tg Epoxy Moulding Compound Industry Demand Analysis</a></p>

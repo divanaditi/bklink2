@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-tourism-hotel-industry-market-performance-uzzsf/" target="_blank">United Kingdom Tourism And Hotel Industry Market Performance</a></p>

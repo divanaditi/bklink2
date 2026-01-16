@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/display-case-lighting-industry-40-adoption-landscape-ivbae/" target="_blank">Display Case Lighting Industry 4.0 Adoption Landscape</a></p>

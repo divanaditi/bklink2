@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-log-analysis-industry-40-adoption-be6me/" target="_blank">Intelligent Log Analysis Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-industrial-platforms-market-sustainable-materials-tfknf/" target="_blank">Japan Industrial Platforms Market Sustainable Materials Trends</a></p>

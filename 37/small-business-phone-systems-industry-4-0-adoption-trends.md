@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-business-phone-systems-industry-40-adoption-nahqf/" target="_blank">Small Business Phone Systems Industry 4.0 Adoption Trends</a></p>

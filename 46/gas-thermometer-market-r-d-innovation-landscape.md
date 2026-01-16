@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-thermometer-market-rd-innovation-landscape-hi4ef/" target="_blank">Gas Thermometer Market R&D Innovation Landscape</a></p>

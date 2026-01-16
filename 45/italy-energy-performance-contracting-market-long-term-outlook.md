@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-energy-performance-contracting-market-long-term-gdjqf/" target="_blank">Italy Energy Performance Contracting Market Long-Term Outlook</a></p>

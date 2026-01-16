@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hot-cold-therapy-bags-market-automation-technology-gaxae/" target="_blank">South Korea Hot Cold Therapy Bags Market Automation Technology Trends</a></p>

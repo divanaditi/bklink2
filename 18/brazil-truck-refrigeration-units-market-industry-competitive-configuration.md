@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-truck-refrigeration-units-market-industry-0zpke/" target="_blank">Brazil Truck Refrigeration Units Market Industry Competitive Configuration</a></p>

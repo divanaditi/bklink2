@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-spend-analyticsxa0-market-climate-uac0f/" target="_blank">Spain Spend Analyticsxa0 Market Climate Accountability Trends</a></p>

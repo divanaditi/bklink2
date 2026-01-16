@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oil-gas-testing-service-regulatory-environment-59v7f/" target="_blank">Latin America Oil And Gas Testing Service Regulatory Environment Overview</a></p>

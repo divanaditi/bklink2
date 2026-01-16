@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-commercial-vehicle-market-automation-d7pte/" target="_blank">South Korea Commercial Vehicle Market Automation Digitalization Impact</a></p>

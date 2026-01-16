@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ride-on-aerators-industry-40-adoption-benchmark-b9csf/" target="_blank">Ride-on -aerators Industry 4.0 Adoption Benchmark</a></p>

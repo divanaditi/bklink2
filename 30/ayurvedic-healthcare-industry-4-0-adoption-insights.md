@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ayurvedic-healthcare-industry-40-adoption-ofl2f/" target="_blank">Ayurvedic Healthcare Industry 4.0 Adoption Insights</a></p>

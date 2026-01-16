@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-power-wheelchairs-personal-mobility-huydf/" target="_blank">Brazil Power Wheelchairs and Personal Mobility Market Competitive Positioning Outlook</a></p>

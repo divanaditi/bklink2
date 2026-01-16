@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-financial-research-software-xigue/" target="_blank">Latin America Financial Research Software Market Industry Competition Trends</a></p>

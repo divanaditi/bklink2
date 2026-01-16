@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ecg-mobile-cardiac-monitoring-industry-40-adoption-tmlue/" target="_blank">Ecg Mobile Cardiac Monitoring Industry 4.0 Adoption Analysis</a></p>

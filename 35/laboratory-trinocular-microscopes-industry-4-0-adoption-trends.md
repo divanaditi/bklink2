@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-trinocular-microscopes-industry-40-adoption-3ikte/" target="_blank">Laboratory Trinocular Microscopes Industry 4.0 Adoption Trends</a></p>

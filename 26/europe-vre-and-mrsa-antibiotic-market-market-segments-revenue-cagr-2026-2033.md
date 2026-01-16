@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-vre-mrsa-antibiotic-market-segments-revenue-cagr-on5ze/" target="_blank">Europe VRE And MRSA Antibiotic Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-productivity-software-market-ee3ae/" target="_blank">Singapore Productivity Software Market AI Technology Adoption</a></p>

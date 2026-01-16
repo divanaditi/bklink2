@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/highway-metal-noise-barrier-industry-40-market-adoption-royhe/" target="_blank">Highway Metal Noise Barrier Industry 4.0 Market Adoption</a></p>

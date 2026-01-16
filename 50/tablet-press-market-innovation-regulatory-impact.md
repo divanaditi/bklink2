@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tablet-press-market-innovation-regulatory-impact-marketscope360-avj2e/" target="_blank">Tablet Press Market Innovation Regulatory Impact</a></p>

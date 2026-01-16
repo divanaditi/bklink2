@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-metallized-pet-film-market-overview-implications-7kbjf/" target="_blank">Singapore Metallized PET Film Market Overview and Implications</a></p>

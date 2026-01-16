@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-5g-communication-equipment-market-industry-i98kf/" target="_blank">Malaysia 5G Communication Equipment Market Industry Power Dynamics</a></p>

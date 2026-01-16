@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/14-dicyclohexylbenzene-industry-40-adoption-trends-optiynh-systems-76h6f/" target="_blank">1,4-dicyclohexylbenzene Industry 4.0 Adoption Trends</a></p>

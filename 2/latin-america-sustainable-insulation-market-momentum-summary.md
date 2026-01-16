@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sustainable-insulation-market-m3ddf/" target="_blank">Latin America Sustainable Insulation Market Momentum Summary</a></p>

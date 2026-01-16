@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-business-centre-market-power-landscape-lexiqf-dynamics-nsofe/" target="_blank">Australia Business Centre Market Power Landscape</a></p>

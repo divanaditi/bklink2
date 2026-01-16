@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-wood-activated-carbon-market-demand-future-bnimf/" target="_blank">Europe Wood Activated Carbon Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

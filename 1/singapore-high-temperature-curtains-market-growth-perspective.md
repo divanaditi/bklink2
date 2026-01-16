@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-temperature-curtains-market-growth-excef/" target="_blank">Singapore High Temperature Curtains Market Growth Perspective</a></p>

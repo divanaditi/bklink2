@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-patient-medical-record-management-software-we4pf/" target="_blank">China Patient Medical Record Management Software Market ESG Integration Trends</a></p>

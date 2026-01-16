@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-direct-attach-copper-cable-market-fuqof/" target="_blank">Passive Direct Attach Copper Cable Market Innovation Adoption Barriers</a></p>

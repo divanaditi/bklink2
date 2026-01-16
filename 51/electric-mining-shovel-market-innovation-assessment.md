@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-mining-shovel-market-innovation-tfrhf/" target="_blank">Electric Mining Shovel Market Innovation Assessment</a></p>

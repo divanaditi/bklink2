@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-speed-changer-industrial-high-drive-y0gtf/" target="_blank">Middle East and Africa Speed Changer Industrial High Speed Drive and Gear Market Structure and Outlook</a></p>

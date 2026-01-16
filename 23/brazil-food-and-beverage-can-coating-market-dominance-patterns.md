@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-food-beverage-can-coating-market-dominance-7yz2f/" target="_blank">Brazil Food and Beverage Can Coating Market Dominance Patterns</a></p>

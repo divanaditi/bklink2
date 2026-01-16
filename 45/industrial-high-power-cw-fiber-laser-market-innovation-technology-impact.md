@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-high-power-cw-fiber-laser-market-innovation-ezfxf/" target="_blank">Industrial High Power Cw Fiber Laser Market Innovation Technology Impact</a></p>

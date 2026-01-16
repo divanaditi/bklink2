@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medium-altitude-surveillance-radar-industry-aycdf/" target="_blank">Medium Altitude Surveillance Radar Industry 4.0 Adoption Trends</a></p>

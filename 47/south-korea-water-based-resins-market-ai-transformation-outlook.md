@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-water-based-resins-market-ai-transformation-zqbye/" target="_blank">South Korea Water-based Resins Market AI Transformation Outlook</a></p>

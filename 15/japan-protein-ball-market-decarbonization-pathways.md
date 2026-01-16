@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-protein-ball-market-decarbonization-pathways-8igrf/" target="_blank">Japan Protein Ball Market Decarbonization Pathways</a></p>

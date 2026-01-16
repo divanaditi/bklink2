@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contact-thermocouple-temperature-sensor-market-innovation-rye6f/" target="_blank">Contact Thermocouple Temperature Sensor Market Innovation Transformation Outlook</a></p>

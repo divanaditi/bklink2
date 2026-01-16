@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-system-management-software-industry-40-adoption-dqfxe/" target="_blank">Cloud System Management Software Industry 4.0 Adoption Insights</a></p>

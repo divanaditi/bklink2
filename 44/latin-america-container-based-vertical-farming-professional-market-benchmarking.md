@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-container-based-vertical-farming-professional-h0zdf/" target="_blank">Latin America Container Based Vertical Farming Professional Market Benchmarking</a></p>

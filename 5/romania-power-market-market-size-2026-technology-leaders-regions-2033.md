@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/romania-power-market-size-2026-technology-6wcgf/" target="_blank">Romania Power Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

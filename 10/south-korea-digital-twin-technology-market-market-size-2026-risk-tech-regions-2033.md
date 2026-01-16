@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-digital-twin-technology-zyewf/" target="_blank">South Korea Digital Twin Technology Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

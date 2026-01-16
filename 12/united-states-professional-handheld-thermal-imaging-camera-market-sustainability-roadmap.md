@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-professional-handheld-thermal-imaging-bsvpf/" target="_blank">United States Professional Handheld Thermal Imaging Camera Market Sustainability Roadmap</a></p>

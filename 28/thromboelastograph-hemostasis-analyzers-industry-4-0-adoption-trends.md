@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thromboelastograph-hemostasis-analyzers-industry-efosf/" target="_blank">Thromboelastograph Hemostasis Analyzers Industry 4.0 Adoption Trends</a></p>

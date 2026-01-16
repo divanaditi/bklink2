@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-distribution-erp-software-market-competitive-fuvde/" target="_blank">Latin America Distribution ERP Software Market Competitive Differentiation</a></p>

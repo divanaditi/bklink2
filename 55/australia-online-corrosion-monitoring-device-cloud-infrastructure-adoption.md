@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-online-corrosion-monitoring-device-cloud-infrastructure-rsjvf/" target="_blank">Australia Online Corrosion Monitoring Device Cloud Infrastructure Adoption</a></p>

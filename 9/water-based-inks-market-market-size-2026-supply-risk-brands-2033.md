@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-inks-market-size-2026-supply-bsk3e/" target="_blank">Water-Based Inks Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

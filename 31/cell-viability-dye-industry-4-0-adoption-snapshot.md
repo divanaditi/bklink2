@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cell-viability-dye-industry-40-adoption-snapshot-vimbe/" target="_blank">Cell Viability Dye Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-lifts-industry-40-adoption-perceptive-pulsegrowth-prismhub-smhcf/" target="_blank">Car Lifts Industry 4.0 Adoption</a></p>

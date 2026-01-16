@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-laser-machining-market-evolution-outlook-l3vnf/" target="_blank">Singapore Laser Machining Market Evolution and Outlook</a></p>

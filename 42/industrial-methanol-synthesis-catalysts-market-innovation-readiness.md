@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-methanol-synthesis-catalysts-market-h5myf/" target="_blank">Industrial Methanol Synthesis Catalysts Market Innovation Readiness</a></p>

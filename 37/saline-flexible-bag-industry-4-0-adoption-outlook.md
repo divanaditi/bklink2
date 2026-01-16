@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saline-flexible-bag-industry-40-adoption-mwedf/" target="_blank">Saline Flexible Bag Industry 4.0 Adoption Outlook</a></p>

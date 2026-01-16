@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/identity-fraud-insurance-industry-40-adoption-status-4qs2f/" target="_blank">Identity Fraud Insurance Industry 4.0 Adoption Status</a></p>

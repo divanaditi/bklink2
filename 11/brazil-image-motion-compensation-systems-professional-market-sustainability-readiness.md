@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-image-motion-compensation-systems-professional-isnqf/" target="_blank">Brazil Image Motion Compensation Systems Professional Market Sustainability Readiness</a></p>

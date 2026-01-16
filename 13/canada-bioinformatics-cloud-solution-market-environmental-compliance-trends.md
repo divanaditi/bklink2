@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-bioinformatics-cloud-solution-market-environmental-xylkf/" target="_blank">Canada Bioinformatics Cloud Solution Market Environmental Compliance Trends</a></p>

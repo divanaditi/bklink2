@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perspective-instrument-market-innovation-deployment-kid3e/" target="_blank">Perspective Instrument Market Innovation Deployment Trends</a></p>

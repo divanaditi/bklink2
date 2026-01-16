@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-vehicle-fuel-tank-industry-40-adoption-pb3yf/" target="_blank">Korea Vehicle Fuel Tank Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photography-gloves-market-innovation-opportunity-outlook-7waqe/" target="_blank">Photography Gloves Market Innovation Opportunity Outlook</a></p>

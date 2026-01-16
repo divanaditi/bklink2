@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-purity-isopropyl-alcohol-ipa-market-structure-w1ukf/" target="_blank">Singapore High-purity Isopropyl Alcohol (IPA) Market Structure Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-performance-active-pharmaceutical-ingredients-2abqf/" target="_blank">Singapore High Performance Active Pharmaceutical Ingredients Localization and Customization</a></p>

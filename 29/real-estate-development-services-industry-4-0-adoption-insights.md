@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-estate-development-services-industry-40-s4chf/" target="_blank">Real Estate Development Services Industry 4.0 Adoption Insights</a></p>

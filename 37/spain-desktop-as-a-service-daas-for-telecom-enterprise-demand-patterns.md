@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-desktop-service-daas-telecom-enterprise-demand-xk2gf/" target="_blank">Spain Desktop As A Service (daas) For Telecom Enterprise Demand Patterns</a></p>

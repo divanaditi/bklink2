@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbide-turning-insert-industry-40-adoption-tmste/" target="_blank">Carbide Turning Insert Industry 4.0 Adoption Analysis</a></p>

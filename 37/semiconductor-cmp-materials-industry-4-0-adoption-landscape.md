@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-cmp-materials-industry-40-adoption-m5j3f/" target="_blank">Semiconductor Cmp Materials Industry 4.0 Adoption Landscape</a></p>

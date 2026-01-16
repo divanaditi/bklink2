@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-pure-metal-industry-40-adoption-status-quantusn-truus-systems-qkdof/" target="_blank">Ultra Pure Metal Industry 4.0 Adoption Status</a></p>

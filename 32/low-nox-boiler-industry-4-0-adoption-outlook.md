@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-nox-boiler-industry-40-adoption-outlook-nova-catalyst-solutions-kgo5f/" target="_blank">Low Nox Boiler Industry 4.0 Adoption Outlook</a></p>

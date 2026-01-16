@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ptc-heating-ceramic-market-strategic-w0tkf/" target="_blank">South Korea PTC Heating Ceramic Market Strategic Market Rivalry</a></p>

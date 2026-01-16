@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-dielectric-powders-industry-40-wpjue/" target="_blank">Ceramic Dielectric Powders Industry 4.0 Adoption Benchmark</a></p>

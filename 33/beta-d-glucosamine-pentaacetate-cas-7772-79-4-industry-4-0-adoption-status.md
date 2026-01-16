@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beta-d-glucosamine-pentaacetate-cas-7772-79-4-industry-40-otl8c/" target="_blank">Beta-d-glucosamine Pentaacetate Cas 7772-79-4 Industry 4.0 Adoption Status</a></p>

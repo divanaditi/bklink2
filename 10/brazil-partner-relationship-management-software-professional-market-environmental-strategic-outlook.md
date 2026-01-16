@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-partner-relationship-management-software-lsoif/" target="_blank">Brazil Partner Relationship Management Software Professional Market Environmental Strategic Outlook</a></p>

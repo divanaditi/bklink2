@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cold-forgings-industry-40-adoption-insights-valuequest-insights-t53ve/" target="_blank">Cold Forgings Industry 4.0 Adoption Insights</a></p>

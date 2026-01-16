@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-platform-lifts-industry-40-adoption-status-hxkqf/" target="_blank">Residential Platform Lifts Industry 4.0 Adoption Status</a></p>

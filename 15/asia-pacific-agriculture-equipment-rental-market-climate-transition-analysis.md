@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-agriculture-equipment-rental-market-hou7f/" target="_blank">Asia Pacific Agriculture Equipment Rental Market Climate Transition Analysis</a></p>

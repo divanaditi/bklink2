@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-personal-budgeting-tools-market-zjvlf/" target="_blank">Japan Personal Budgeting Tools Market Forecast</a></p>

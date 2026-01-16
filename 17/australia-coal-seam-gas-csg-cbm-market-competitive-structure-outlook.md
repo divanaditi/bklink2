@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-coal-seam-gas-csg-cbm-market-competitive-structure-n4e2f/" target="_blank">Australia Coal Seam Gas CSG CBM Market Competitive Structure Outlook</a></p>

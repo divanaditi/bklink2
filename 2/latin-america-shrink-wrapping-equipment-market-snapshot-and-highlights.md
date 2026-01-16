@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-shrink-wrapping-equipment-market-kdeif/" target="_blank">Latin America Shrink Wrapping Equipment Market Snapshot and Highlights</a></p>

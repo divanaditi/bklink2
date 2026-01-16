@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-marking-professional-market-technology-g9ruf/" target="_blank">Laser Marking Professional Market Technology Innovation Landscape</a></p>

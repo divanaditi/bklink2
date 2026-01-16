@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-sampling-kit-industry-40-market-adoption-o6syf/" target="_blank">Disposable Sampling Kit Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amphibious-vehicle-market-size-2026-supply-demand-roi-ap60f/" target="_blank">Amphibious Vehicle Market Market Size 2026 | Supply, Demand & ROI 2033</a></p>

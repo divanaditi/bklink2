@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-x-ray-detector-non-destructive-testing-zlhmf/" target="_blank">Latin America X-Ray Detector for Non-Destructive Testing Market Industry Market Power</a></p>

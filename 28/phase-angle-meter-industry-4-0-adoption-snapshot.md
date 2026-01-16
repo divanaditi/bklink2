@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phase-angle-meter-industry-40-adoption-snapshot-iarpf/" target="_blank">Phase Angle Meter Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-prescription-payment-kiosk-future-readiness-index-oyiff/" target="_blank">Australia Prescription Payment Kiosk Future Readiness Index</a></p>

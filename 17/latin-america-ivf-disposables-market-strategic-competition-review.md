@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ivf-disposables-market-strategic-competition-ty5be/" target="_blank">Latin America IVF Disposables Market Strategic Competition Review</a></p>

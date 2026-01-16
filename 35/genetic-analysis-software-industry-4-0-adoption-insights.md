@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genetic-analysis-software-industry-40-adoption-insights-wk5ze/" target="_blank">Genetic Analysis Software Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quartz-plates-semiconductor-industry-40-adoption-1gdsf/" target="_blank">Quartz Plates For Semiconductor Industry 4.0 Adoption Analysis</a></p>

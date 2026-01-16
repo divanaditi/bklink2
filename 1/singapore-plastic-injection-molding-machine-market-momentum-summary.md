@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-plastic-injection-molding-machine-market-momentum-xhb0f/" target="_blank">Singapore Plastic Injection Molding Machine Market Momentum Summary</a></p>

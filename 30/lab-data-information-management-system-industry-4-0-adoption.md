@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lab-data-information-management-system-industry-40-adoption-vcowe/" target="_blank">Lab Data Information Management System Industry 4.0 Adoption</a></p>

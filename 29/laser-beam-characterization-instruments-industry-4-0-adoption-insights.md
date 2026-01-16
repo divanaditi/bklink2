@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-beam-characterization-instruments-industry-40-su0yf/" target="_blank">Laser Beam Characterization Instruments Industry 4.0 Adoption Insights</a></p>

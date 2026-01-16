@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/proton-magnetic-resonance-market-innovation-growth-potential-19mxe/" target="_blank">Proton Magnetic Resonance Market Innovation Growth Potential</a></p>

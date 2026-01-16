@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desktop-usb-port-chargers-industry-40-adoption-snapshot-lm7ge/" target="_blank">Desktop Usb Port Chargers Industry 4.0 Adoption Snapshot</a></p>

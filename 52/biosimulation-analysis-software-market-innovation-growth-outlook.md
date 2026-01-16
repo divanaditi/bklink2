@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biosimulation-analysis-software-market-innovation-3va1e/" target="_blank">Biosimulation Analysis Software Market Innovation Growth Outlook</a></p>

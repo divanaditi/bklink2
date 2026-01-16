@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wood-coatings-market-automation-led-efficiency-vj0xe/" target="_blank">South Korea Wood Coatings Market Automation-Led Efficiency</a></p>

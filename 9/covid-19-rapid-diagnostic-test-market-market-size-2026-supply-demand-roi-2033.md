@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-rapid-diagnostic-test-market-size-2026-supply-w8ajf/" target="_blank">COVID-19 Rapid Diagnostic Test Market Market Size 2026 | Supply, Demand & ROI 2033</a></p>

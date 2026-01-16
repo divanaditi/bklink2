@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-goose-down-duvet-market-climate-risk-t5awf/" target="_blank">Middle East and Africa Goose Down Duvet Market Climate Risk Landscape</a></p>

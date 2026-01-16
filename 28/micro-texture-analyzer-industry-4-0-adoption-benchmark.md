@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-texture-analyzer-industry-40-adoption-benchmark-ts0zf/" target="_blank">Micro Texture Analyzer Industry 4.0 Adoption Benchmark</a></p>

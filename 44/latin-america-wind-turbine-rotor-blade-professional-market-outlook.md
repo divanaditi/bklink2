@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wind-turbine-rotor-blade-professional-135ef/" target="_blank">Latin America Wind Turbine Rotor Blade Professional Market Outlook</a></p>

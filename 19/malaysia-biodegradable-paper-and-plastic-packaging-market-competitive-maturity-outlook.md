@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-biodegradable-paper-plastic-packaging-market-yjqpf/" target="_blank">Malaysia Biodegradable Paper and Plastic Packaging Market Competitive Maturity Outlook</a></p>

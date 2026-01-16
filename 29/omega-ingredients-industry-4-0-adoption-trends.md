@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/omega-ingredients-industry-40-adoption-trends-stratalc-dynamics-9xiuf/" target="_blank">Omega Ingredients Industry 4.0 Adoption Trends</a></p>

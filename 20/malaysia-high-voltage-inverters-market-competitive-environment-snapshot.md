@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-voltage-inverters-market-competitive-8zizf/" target="_blank">Malaysia High Voltage Inverters Market Competitive Environment Snapshot</a></p>

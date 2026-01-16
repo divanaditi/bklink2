@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alcohol-swabsticks-industry-40-adoption-landscape-teidf/" target="_blank">Alcohol Swabsticks Industry 4.0 Adoption Landscape</a></p>

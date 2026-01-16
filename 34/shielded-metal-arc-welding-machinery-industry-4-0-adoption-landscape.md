@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shielded-metal-arc-welding-machinery-industry-frjgf/" target="_blank">Shielded Metal Arc Welding Machinery Industry 4.0 Adoption Landscape</a></p>

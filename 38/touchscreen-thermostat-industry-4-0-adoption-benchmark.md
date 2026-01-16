@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touchscreen-thermostat-industry-40-adoption-benchmark-8f7xf/" target="_blank">Touchscreen Thermostat Industry 4.0 Adoption Benchmark</a></p>

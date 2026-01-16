@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-sterilization-purifiers-industry-40-adoption-noc7f/" target="_blank">Air Sterilization Purifiers Industry 4.0 Adoption Snapshot</a></p>

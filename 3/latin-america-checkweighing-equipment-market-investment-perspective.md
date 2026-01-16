@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-checkweighing-equipment-market-investment-jot9f/" target="_blank">Latin America Checkweighing Equipment Market Investment Perspective</a></p>

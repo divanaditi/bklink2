@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electrosurgical-devices-market-structure-zurde/" target="_blank">Latin America Electrosurgical Devices Market Structure Mapping</a></p>

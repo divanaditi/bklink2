@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-single-mode-optical-fiber-smf-market-competitive-cilgf/" target="_blank">Singapore Single-Mode Optical Fiber (SMF) Market Competitive Advantage Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/angles-shapes-sections-stainless-steel-other-alloy-industry-sm8gf/" target="_blank">Angles, Shapes And Sections Of Stainless Steel Or Other Alloy Steel Industry 4.0 Adoption Status</a></p>

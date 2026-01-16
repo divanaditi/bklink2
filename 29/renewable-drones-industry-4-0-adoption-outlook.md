@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/renewable-drones-industry-40-adoption-outlook-sa5cf/" target="_blank">Renewable Drones Industry 4.0 Adoption Outlook</a></p>

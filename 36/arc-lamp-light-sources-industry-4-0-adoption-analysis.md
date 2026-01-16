@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arc-lamp-light-sources-industry-40-adoption-analysis-4i9uf/" target="_blank">Arc Lamp Light Sources Industry 4.0 Adoption Analysis</a></p>

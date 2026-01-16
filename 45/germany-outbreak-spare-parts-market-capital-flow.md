@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-outbreak-spare-parts-market-capital-flow-wattlab-research-dcogf/" target="_blank">Germany Outbreak-spare Parts Market Capital Flow</a></p>

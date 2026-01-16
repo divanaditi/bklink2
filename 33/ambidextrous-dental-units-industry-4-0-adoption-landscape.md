@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ambidextrous-dental-units-industry-40-adoption-kwjgf/" target="_blank">Ambidextrous Dental Units Industry 4.0 Adoption Landscape</a></p>

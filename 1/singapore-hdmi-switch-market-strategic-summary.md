@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hdmi-switch-market-strategic-summary-thryve-research-u2q9f/" target="_blank">Singapore HDMI Switch Market Strategic Summary</a></p>

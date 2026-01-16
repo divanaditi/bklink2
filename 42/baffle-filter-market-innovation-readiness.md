@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baffle-filter-market-innovation-readiness-dataharborbit-qbeyf/" target="_blank">Baffle Filter Market Innovation Readiness</a></p>

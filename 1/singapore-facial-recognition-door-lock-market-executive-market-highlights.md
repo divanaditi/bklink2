@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-facial-recognition-door-lock-fasxf/" target="_blank">Singapore Facial Recognition Door Lock Market Executive Market Highlights</a></p>

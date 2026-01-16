@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poe-midspans-industry-40-adoption-status-technology-research-trend-thjlf/" target="_blank">Poe Midspans Industry 4.0 Adoption Status</a></p>

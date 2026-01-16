@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-soybean-phospholipid-market-environmental-yxk3f/" target="_blank">Latin America Soybean Phospholipid Market Environmental Transition Pathways</a></p>

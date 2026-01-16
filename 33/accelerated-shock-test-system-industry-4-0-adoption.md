@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/accelerated-shock-test-system-industry-40-adoption-axerv-partners-vcmsf/" target="_blank">Accelerated Shock Test System Industry 4.0 Adoption</a></p>

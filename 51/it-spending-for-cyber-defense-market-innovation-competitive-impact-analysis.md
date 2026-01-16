@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spending-cyber-defense-market-innovation-fx3qf/" target="_blank">It Spending For Cyber Defense Market Innovation Competitive Impact Analysis</a></p>

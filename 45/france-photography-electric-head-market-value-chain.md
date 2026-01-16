@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-photography-electric-head-market-gkdjf/" target="_blank">France Photography Electric Head Market Value Chain</a></p>

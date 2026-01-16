@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-non-gmo-soybean-market-ai-growth-potential-marketscope360-dgjse/" target="_blank">Malaysia Non GMO Soybean Market AI Growth Potential</a></p>

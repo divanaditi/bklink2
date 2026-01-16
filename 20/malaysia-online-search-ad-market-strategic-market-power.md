@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-online-search-ad-market-strategic-power-zraof/" target="_blank">Malaysia Online Search Ad Market Strategic Market Power</a></p>

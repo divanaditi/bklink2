@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanofiber-sensors-industry-40-market-adoption-quantiqt-dynamics-entgf/" target="_blank">Nanofiber Sensors Industry 4.0 Market Adoption</a></p>

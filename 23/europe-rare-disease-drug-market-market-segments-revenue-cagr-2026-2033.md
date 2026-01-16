@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-rare-disease-drug-market-segments-revenue-jg8zf/" target="_blank">Europe Rare Disease Drug Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-fiber-reinforced-polymer-grh8f/" target="_blank">Middle East and Africa Fiber Reinforced Polymer Panels & Sheets Market Opportunity Snapshot</a></p>

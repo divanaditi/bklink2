@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-estate-sector-market-sustainability-pgvpf/" target="_blank">Brazil Real Estate Sector Market Sustainability Strategy Trends</a></p>

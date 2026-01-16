@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-poc-molecular-diagnostics-market-performance-5czcf/" target="_blank">Australia POC Molecular Diagnostics Market Performance and Outlook</a></p>

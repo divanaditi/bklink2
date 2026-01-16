@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/teardrop-caravan-market-innovation-environment-incpf/" target="_blank">Teardrop Caravan Market Innovation Environment Analysis</a></p>

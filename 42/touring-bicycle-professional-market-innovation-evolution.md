@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touring-bicycle-professional-market-innovation-3t6if/" target="_blank">Touring Bicycle Professional Market Innovation Evolution</a></p>

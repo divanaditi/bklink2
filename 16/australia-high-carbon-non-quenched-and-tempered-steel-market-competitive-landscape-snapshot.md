@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-carbon-non-quenched-tempered-steel-gh2hf/" target="_blank">Australia High Carbon Non-quenched and Tempered Steel Market Competitive Landscape Snapshot</a></p>

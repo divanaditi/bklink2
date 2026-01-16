@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-polyurethane-resin-industry-40-market-adoption-0gn2e/" target="_blank">Industrial Polyurethane Resin Industry 4.0 Market Adoption</a></p>

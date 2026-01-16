@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tanning-equipment-industry-40-adoption-landscape-trendfusion-market-rjqqf/" target="_blank">Tanning Equipment Industry 4.0 Adoption Landscape</a></p>

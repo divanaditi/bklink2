@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lightweight-concrete-market-performance-vvxnf/" target="_blank">Latin America Lightweight Concrete Market Performance Perspective</a></p>

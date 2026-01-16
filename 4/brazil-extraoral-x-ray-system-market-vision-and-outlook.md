@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-extraoral-x-ray-system-market-vision-ii1pf/" target="_blank">Brazil Extraoral X-Ray System Market Vision and Outlook</a></p>

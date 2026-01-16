@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-acrylic-electrocoating-market-competitive-q7yje/" target="_blank">Latin America Acrylic Electrocoating Market Competitive Ecosystem Mapping</a></p>

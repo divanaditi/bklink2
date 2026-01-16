@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-point-ldv-industry-40-adoption-benchmark-deepmarketmetrics-dhx9f/" target="_blank">Single-point Ldv Industry 4.0 Adoption Benchmark</a></p>

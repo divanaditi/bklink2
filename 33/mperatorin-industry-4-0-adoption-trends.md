@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mperatorin-industry-40-adoption-trends-leap-quantum-servies-g3xbf/" target="_blank">Mperatorin Industry 4.0 Adoption Trends</a></p>

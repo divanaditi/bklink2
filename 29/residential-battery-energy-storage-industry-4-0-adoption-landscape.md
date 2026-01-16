@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-battery-energy-storage-industry-40-ty9sf/" target="_blank">Residential Battery Energy Storage Industry 4.0 Adoption Landscape</a></p>

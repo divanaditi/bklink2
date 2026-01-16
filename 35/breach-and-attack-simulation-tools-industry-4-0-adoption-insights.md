@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breach-attack-simulation-tools-industry-40-adoption-avo6f/" target="_blank">Breach And Attack Simulation Tools Industry 4.0 Adoption Insights</a></p>

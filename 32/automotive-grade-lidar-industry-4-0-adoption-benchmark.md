@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-grade-lidar-industry-40-adoption-exwif/" target="_blank">Automotive Grade Lidar Industry 4.0 Adoption Benchmark</a></p>

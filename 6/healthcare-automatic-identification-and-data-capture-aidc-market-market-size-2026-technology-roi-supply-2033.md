@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-automatic-identification-data-capture-iyp6f/" target="_blank">Healthcare Automatic Identification And Data Capture (AIDC) Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-data-center-construction-market-size-2026-3o0oe/" target="_blank">Brazil Data Center Construction Market Market Size 2026 | Demand, ROI & Brands 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carbon-dioxide-market-green-supply-chain-nocme/" target="_blank">Europe Carbon Dioxide Market Green Supply Chain Trends</a></p>

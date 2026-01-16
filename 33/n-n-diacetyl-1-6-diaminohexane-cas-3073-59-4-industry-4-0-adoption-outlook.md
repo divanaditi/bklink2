@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-diacetyl-16-diaminohexane-cas-3073-59-4-industry-40-adoption-cdkmf/" target="_blank">N,n'-diacetyl-1,6-diaminohexane Cas 3073-59-4 Industry 4.0 Adoption Outlook</a></p>

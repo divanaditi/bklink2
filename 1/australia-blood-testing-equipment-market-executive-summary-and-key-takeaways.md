@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-blood-testing-equipment-market-executive-j1gxf/" target="_blank">Australia Blood Testing Equipment Market Executive Summary and Key Takeaways</a></p>

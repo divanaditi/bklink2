@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/azodicarbonamide-adca-industry-40-adoption-qhosf/" target="_blank">Azodicarbonamide (adca) Industry 4.0 Adoption Outlook</a></p>

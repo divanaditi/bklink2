@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/unified-remote-market-innovation-structure-xcazf/" target="_blank">Unified Remote Market Innovation Structure</a></p>

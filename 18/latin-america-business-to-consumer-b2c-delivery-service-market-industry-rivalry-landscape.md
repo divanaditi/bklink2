@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-business-consumer-b2c-delivery-service-0f1pe/" target="_blank">Latin America Business to consumer (B2C) Delivery Service Market Industry Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomedical-artificial-organ-market-innovation-forces-7fnie/" target="_blank">Biomedical Artificial Organ Market Innovation Forces</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vital-sign-telemonitoring-po3xf/" target="_blank">Middle East and Africa Vital Sign Telemonitoring Stations Market Performance and Outlook</a></p>

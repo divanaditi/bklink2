@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harvester-thresher-market-innovation-stability-2ppye/" target="_blank">Harvester Thresher Market Innovation Stability</a></p>

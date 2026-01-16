@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-meat-peeling-machine-workforce-transformation-ydwhc/" target="_blank">Singapore Meat Peeling Machine Workforce Transformation</a></p>

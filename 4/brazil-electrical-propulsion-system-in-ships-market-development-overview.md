@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electrical-propulsion-system-ships-market-6reef/" target="_blank">Brazil Electrical Propulsion System in Ships Market Development Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solid-oxide-electrolyzer-cell-soec-market-size-2026-i4i6e/" target="_blank">Solid Oxide Electrolyzer Cell (SOEC) Market Market Size 2026 | Demand, Supply & Investment 2033</a></p>

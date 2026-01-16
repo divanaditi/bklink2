@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-navigation-infotainment-system-industry-gn4bf/" target="_blank">Automotive Navigation Infotainment System Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-emission-monitoring-system-professional-market-ghmtf/" target="_blank">Acoustic Emission Monitoring System Professional Market Innovation Readiness Assessment</a></p>

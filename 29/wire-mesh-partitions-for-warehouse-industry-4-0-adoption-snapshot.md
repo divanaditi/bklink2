@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wire-mesh-partitions-warehouse-industry-40-adoption-1egpf/" target="_blank">Wire Mesh Partitions For Warehouse Industry 4.0 Adoption Snapshot</a></p>

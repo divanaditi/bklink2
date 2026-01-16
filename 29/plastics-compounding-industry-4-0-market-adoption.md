@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastics-compounding-industry-40-market-adoption-nimbus-crane-works-s1gof/" target="_blank">Plastics Compounding Industry 4.0 Market Adoption</a></p>

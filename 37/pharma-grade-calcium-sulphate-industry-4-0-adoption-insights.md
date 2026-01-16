@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharma-grade-calcium-sulphate-industry-40-adoption-zjilf/" target="_blank">Pharma Grade Calcium Sulphate Industry 4.0 Adoption Insights</a></p>

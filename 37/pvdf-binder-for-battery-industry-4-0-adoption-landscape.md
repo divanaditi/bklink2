@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvdf-binder-battery-industry-40-adoption-g8ouf/" target="_blank">Pvdf Binder For Battery Industry 4.0 Adoption Landscape</a></p>

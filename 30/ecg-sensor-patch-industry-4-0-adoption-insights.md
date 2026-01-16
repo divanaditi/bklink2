@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ecg-sensor-patch-industry-40-adoption-insights-alphawave-market-m0xje/" target="_blank">Ecg Sensor Patch Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fish-scale-collagen-peptide-market-innovation-strategic-ftrwf/" target="_blank">Fish Scale Collagen Peptide Market Innovation Strategic Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-product-packaging-industry-qeayf/" target="_blank">Aluminum Product Packaging Industry 4.0 Adoption Outlook</a></p>

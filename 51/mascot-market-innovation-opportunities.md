@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mascot-market-innovation-opportunities-cultureshifmind-f8t8f/" target="_blank">Mascot Market Innovation Opportunities</a></p>

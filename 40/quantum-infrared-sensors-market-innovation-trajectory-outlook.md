@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quantum-infrared-sensors-market-innovation-trajectory-outlook-knzke/" target="_blank">Quantum Infrared Sensors Market Innovation Trajectory Outlook</a></p>

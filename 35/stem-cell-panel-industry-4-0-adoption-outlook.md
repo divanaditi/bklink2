@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stem-cell-panel-industry-40-adoption-outlook-b0hpf/" target="_blank">Stem Cell Panel Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-contact-centers-industry-40-market-mkvoe/" target="_blank">Cloud-based Contact Centers Industry 4.0 Market Adoption</a></p>

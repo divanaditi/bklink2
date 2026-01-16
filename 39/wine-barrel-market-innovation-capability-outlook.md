@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wine-barrel-market-innovation-capability-outlook-en20f/" target="_blank">Wine Barrel Market Innovation Capability Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resistant-maltodextrin-industry-40-market-adoption-6syif/" target="_blank">Resistant Maltodextrin Industry 4.0 Market Adoption</a></p>

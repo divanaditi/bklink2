@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-appliances-professional-industry-40-adoption-rlpjf/" target="_blank">Electrical Appliances Professional Industry 4.0 Adoption Trends</a></p>

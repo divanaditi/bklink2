@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-false-proof-coating-market-sustainability-strategy-cjwbe/" target="_blank">Germany False Proof Coating Market Sustainability Strategy Trends</a></p>

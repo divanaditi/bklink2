@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dynamic-blood-pressure-monitor-industry-40-adoption-p2vxf/" target="_blank">Dynamic Blood Pressure Monitor Industry 4.0 Adoption Benchmark</a></p>

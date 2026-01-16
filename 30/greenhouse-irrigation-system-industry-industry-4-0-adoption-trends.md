@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/greenhouse-irrigation-system-industry-40-adoption-vwu0f/" target="_blank">Greenhouse Irrigation System Industry Industry 4.0 Adoption Trends</a></p>

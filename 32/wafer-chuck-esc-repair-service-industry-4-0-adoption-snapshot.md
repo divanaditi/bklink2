@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-chuck-esc-repair-service-industry-40-adoption-4vhxf/" target="_blank">Wafer Chuck (esc) Repair Service Industry 4.0 Adoption Snapshot</a></p>

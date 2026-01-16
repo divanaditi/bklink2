@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solar-module-racking-market-strategic-positioning-hcfbf/" target="_blank">Singapore Solar Module Racking Market Strategic Positioning Trends</a></p>

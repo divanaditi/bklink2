@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacutainer-blood-collection-tube-industry-40-adoption-hiqmf/" target="_blank">Vacutainer Blood Collection Tube Industry 4.0 Adoption Trends</a></p>

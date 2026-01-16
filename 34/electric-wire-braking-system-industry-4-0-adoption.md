@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-wire-braking-system-industry-40-rgwke/" target="_blank">Electric-wire Braking System Industry 4.0 Adoption</a></p>

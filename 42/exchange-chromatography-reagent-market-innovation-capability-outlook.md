@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exchange-chromatography-reagent-market-innovation-capability-gro8f/" target="_blank">Exchange Chromatography Reagent Market Innovation Capability Outlook</a></p>

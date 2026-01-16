@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-services-market-strategic-rivalry-xj33e/" target="_blank">Australia Cloud Services Market Strategic Rivalry Mapping</a></p>

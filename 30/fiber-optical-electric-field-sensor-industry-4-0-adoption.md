@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-optical-electric-field-sensor-industry-40-adoption-2uirf/" target="_blank">Fiber Optical Electric Field Sensor Industry 4.0 Adoption</a></p>

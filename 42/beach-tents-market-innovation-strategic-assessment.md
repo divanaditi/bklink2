@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beach-tents-market-innovation-strategic-assessment-jfp9f/" target="_blank">Beach Tents Market Innovation Strategic Assessment</a></p>

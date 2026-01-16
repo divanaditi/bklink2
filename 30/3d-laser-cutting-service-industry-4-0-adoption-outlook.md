@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-laser-cutting-service-industry-40-qcuvf/" target="_blank">3d Laser Cutting Service Industry 4.0 Adoption Outlook</a></p>

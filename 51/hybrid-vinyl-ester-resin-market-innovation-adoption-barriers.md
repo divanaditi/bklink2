@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-vinyl-ester-resin-market-innovation-adoption-xybkf/" target="_blank">Hybrid Vinyl Ester Resin Market Innovation Adoption Barriers</a></p>

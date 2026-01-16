@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-operated-hedge-trimmer-industry-40-bp3mf/" target="_blank">Battery Operated Hedge Trimmer Industry 4.0 Adoption Landscape</a></p>

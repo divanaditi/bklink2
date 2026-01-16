@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-aseptic-sterile-connectors-methodology-standardization-p67gf/" target="_blank">Italy Aseptic (sterile) Connectors Methodology Standardization</a></p>

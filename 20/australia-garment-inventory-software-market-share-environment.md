@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-garment-inventory-software-market-share-ahdme/" target="_blank">Australia Garment Inventory Software Market Share Environment</a></p>

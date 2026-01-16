@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scratch-lottery-ticket-market-innovation-structure-1upif/" target="_blank">Scratch Lottery Ticket Market Innovation Structure</a></p>

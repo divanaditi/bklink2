@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-swing-granulator-subscription-model-trends-vivid-velocity-wwyrf/" target="_blank">Australia Swing Granulator Subscription Model Trends</a></p>

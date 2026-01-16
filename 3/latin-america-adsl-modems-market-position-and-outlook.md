@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-adsl-modems-market-position-outlook-quantynd-group-wqikf/" target="_blank">Latin America ADSL modems Market Position and Outlook</a></p>

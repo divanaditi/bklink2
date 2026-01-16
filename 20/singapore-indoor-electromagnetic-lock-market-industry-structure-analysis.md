@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indoor-electromagnetic-lock-market-industry-hgkif/" target="_blank">Singapore Indoor Electromagnetic Lock Market Industry Structure Analysis</a></p>

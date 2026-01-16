@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-revenue-management-system-travel-market-nnlsf/" target="_blank">Singapore Revenue Management System for Travel Market Automation Scalability Trends</a></p>

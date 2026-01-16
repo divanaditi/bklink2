@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-service-unit-industry-40-adoption-insights-qzoef/" target="_blank">Digital Service Unit Industry 4.0 Adoption Insights</a></p>

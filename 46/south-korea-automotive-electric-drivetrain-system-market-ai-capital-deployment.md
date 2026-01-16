@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-electric-drivetrain-system-market-ai-sus4e/" target="_blank">South Korea Automotive Electric Drivetrain System Market AI Capital Deployment</a></p>

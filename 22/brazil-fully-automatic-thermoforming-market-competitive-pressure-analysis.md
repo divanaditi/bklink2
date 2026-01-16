@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fully-automatic-thermoforming-market-competitive-necrf/" target="_blank">Brazil Fully Automatic Thermoforming Market Competitive Pressure Analysis</a></p>

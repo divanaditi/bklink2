@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-23-dimethoxycinnamic-acid-cas-7345-82-6-p0aff/" target="_blank">Trans-2,3-dimethoxycinnamic Acid Cas 7345-82-6 Market Innovation Competitive Impact</a></p>

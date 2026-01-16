@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stand-up-paddle-boarding-professional-erscf/" target="_blank">Brazil Stand Up Paddle Boarding Paddle Professional Market Analysis</a></p>

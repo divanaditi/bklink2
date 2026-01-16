@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vertical-medical-cyclotron-market-structure-blcbf/" target="_blank">South Korea Vertical Medical Cyclotron Market Structure Snapshot</a></p>

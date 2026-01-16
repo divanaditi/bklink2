@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluid-infusion-warmer-industry-40-adoption-insights-lexexu-holdings-bgwge/" target="_blank">Fluid Infusion Warmer Industry 4.0 Adoption Insights</a></p>

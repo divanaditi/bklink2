@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covalent-organic-frameworks-cofs-materials-0amde/" target="_blank">Covalent Organic Frameworks (cofs) Materials Industry 4.0 Adoption Analysis</a></p>

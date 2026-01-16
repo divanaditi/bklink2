@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bifurcated-stent-graft-system-quality-assurance-cqfff/" target="_blank">Latin America Bifurcated Stent Graft System Quality Assurance Practices</a></p>

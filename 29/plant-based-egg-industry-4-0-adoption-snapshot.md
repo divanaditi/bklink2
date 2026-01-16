@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-based-egg-industry-40-adoption-snapshot-7sbcf/" target="_blank">Plant-based Egg Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hvac-gps-tracking-software-industry-40-adoption-8iw2f/" target="_blank">Hvac Gps Tracking Software Industry 4.0 Adoption Insights</a></p>

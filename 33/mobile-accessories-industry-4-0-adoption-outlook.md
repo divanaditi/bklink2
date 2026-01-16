@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-accessories-industry-40-adoption-outlook-izasf/" target="_blank">Mobile Accessories Industry 4.0 Adoption Outlook</a></p>

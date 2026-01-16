@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ambulatory-ecg-machine-industry-40-adoption-trends-y0zgf/" target="_blank">Ambulatory Ecg Machine Industry 4.0 Adoption Trends</a></p>

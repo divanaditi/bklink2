@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frozen-chicken-industry-40-adoption-outlook-cp05e/" target="_blank">Frozen Chicken Industry 4.0 Adoption Outlook</a></p>

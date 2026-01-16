@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isorhamnetin-industry-40-adoption-the-analysis-zone-amb0e/" target="_blank">Isorhamnetin Industry 4.0 Adoption</a></p>

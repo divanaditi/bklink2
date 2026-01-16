@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-automotive-power-module-professional-next-phase-r8nvc/" target="_blank">Malaysia Automotive Power Module Professional Next-Phase Evolution</a></p>

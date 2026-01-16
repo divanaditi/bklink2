@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-elevator-market-ai-productivity-outlook-the-analysis-zone-svvne/" target="_blank">Japan Elevator Market AI Productivity Outlook</a></p>

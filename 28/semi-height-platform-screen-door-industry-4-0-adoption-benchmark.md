@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-height-platform-screen-door-industry-40-adoption-kzjvf/" target="_blank">Semi Height Platform Screen Door Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sapphire-optical-lenses-thought-leadership-xyzjf/" target="_blank">Latin America Sapphire Optical Lenses Thought Leadership Perspective</a></p>

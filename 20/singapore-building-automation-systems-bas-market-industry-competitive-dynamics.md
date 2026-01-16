@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-building-automation-systems-bas-market-industry-2dzmf/" target="_blank">Singapore Building Automation Systems (BAS) Market Industry Competitive Dynamics</a></p>

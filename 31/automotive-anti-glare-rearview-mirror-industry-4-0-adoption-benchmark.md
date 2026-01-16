@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-anti-glare-rearview-mirror-industry-40-adoption-ucnof/" target="_blank">Automotive Anti Glare Rearview Mirror Industry 4.0 Adoption Benchmark</a></p>

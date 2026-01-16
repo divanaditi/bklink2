@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poly-perfluorobenzene-industry-40-adoption-trendshift-labs-svmoc/" target="_blank">Poly Perfluorobenzene Industry 4.0 Adoption</a></p>

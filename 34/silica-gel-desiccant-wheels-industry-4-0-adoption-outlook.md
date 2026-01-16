@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silica-gel-desiccant-wheels-industry-40-adoption-outlook-yyzwe/" target="_blank">Silica Gel Desiccant Wheels Industry 4.0 Adoption Outlook</a></p>

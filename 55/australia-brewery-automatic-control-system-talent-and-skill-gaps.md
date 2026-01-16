@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-brewery-automatic-control-system-qezgf/" target="_blank">Australia Brewery Automatic Control System Talent and Skill Gaps</a></p>

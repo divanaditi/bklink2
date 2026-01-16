@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-power-supply-industry-40-adoption-outlook-quantalx-group-px6ff/" target="_blank">Linear Power Supply Industry 4.0 Adoption Outlook</a></p>

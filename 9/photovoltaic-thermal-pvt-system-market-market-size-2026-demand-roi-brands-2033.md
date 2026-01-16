@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaic-thermal-pvt-system-market-size-2026-ij27f/" target="_blank">Photovoltaic Thermal (PVT) System Market Market Size 2026 | Demand, ROI & Brands 2033</a></p>

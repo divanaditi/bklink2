@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-adas-vehicle-architectures-market-intelligence-avt1f/" target="_blank">Latin America ADAS Vehicle Architectures Market Intelligence Summary</a></p>

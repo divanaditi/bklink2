@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-glow-plug-industry-40-adoption-snapshot-zmquf/" target="_blank">Automotive Glow Plug Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-coiled-tubing-services-market-strategic-opplf/" target="_blank">Singapore Coiled Tubing Services Market Strategic Outlook</a></p>

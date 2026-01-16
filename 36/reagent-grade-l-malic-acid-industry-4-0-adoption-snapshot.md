@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reagent-grade-l-malic-acid-industry-40-adoption-l9iyf/" target="_blank">Reagent Grade L-malic Acid Industry 4.0 Adoption Snapshot</a></p>

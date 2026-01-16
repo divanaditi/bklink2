@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-swir-linescan-camera-market-bnbnf/" target="_blank">Latin America Swir Linescan Camera Market Decision Framework</a></p>

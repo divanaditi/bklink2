@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/okr-software-market-size-2026-brands-supply-tech-aydne/" target="_blank">OKR Software Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

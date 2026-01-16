@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-chess-market-industry-rivalry-analysis-datasense-ideas-tlvcf/" target="_blank">Singapore Chess Market Industry Rivalry Analysis</a></p>

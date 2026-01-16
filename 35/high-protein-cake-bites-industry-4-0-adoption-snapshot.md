@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-protein-cake-bites-industry-40-adoption-snapshot-zk2ue/" target="_blank">High Protein Cake Bites Industry 4.0 Adoption Snapshot</a></p>

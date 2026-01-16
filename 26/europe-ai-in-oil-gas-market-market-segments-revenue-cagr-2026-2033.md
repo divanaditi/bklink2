@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ai-oil-gas-market-segments-revenue-cagr-2026-2033-2jsxe/" target="_blank">Europe AI in Oil & Gas Market Market Segments, Revenue & CAGR 2026-2033</a></p>

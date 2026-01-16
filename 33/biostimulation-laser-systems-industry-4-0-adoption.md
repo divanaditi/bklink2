@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biostimulation-laser-systems-industry-40-adoption-optiynh-global-vnsjf/" target="_blank">Biostimulation Laser Systems Industry 4.0 Adoption</a></p>

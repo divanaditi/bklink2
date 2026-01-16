@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precise-time-protocol-server-industry-40-adoption-gwy4f/" target="_blank">Precise Time Protocol Server Industry 4.0 Adoption Landscape</a></p>

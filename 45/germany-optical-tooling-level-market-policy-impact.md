@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-optical-tooling-level-market-policy-impact-fjwtf/" target="_blank">Germany Optical Tooling Level Market Policy Impact</a></p>

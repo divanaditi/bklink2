@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supply-chain-risk-management-industry-40-adoption-u26uf/" target="_blank">Supply Chain Risk Management Industry 4.0 Adoption Outlook</a></p>

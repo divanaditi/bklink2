@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-liquefied-natural-gas-market-industry-rn7sf/" target="_blank">Malaysia Liquefied Natural Gas Market Industry Competitive Dynamics</a></p>

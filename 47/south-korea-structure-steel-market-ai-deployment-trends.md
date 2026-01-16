@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-structure-steel-market-ai-deployment-er6be/" target="_blank">South Korea Structure Steel Market AI Deployment Trends</a></p>

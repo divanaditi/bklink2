@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ato-slurry-industry-40-market-adoption-uoakf/" target="_blank">Ato Slurry Industry 4.0 Market Adoption</a></p>

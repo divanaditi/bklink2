@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-discrete-transistors-market-strategic-insights-9pajf/" target="_blank">Canada Discrete Transistors Market Strategic Insights</a></p>

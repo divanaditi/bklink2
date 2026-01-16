@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-thermometer-industry-40-adoption-status-gkanf/" target="_blank">Skin Thermometer Industry 4.0 Adoption Status</a></p>

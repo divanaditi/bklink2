@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-sickle-cell-disease-diagnosis-market-aiz0e/" target="_blank">Europe Sickle Cell Disease Diagnosis Market Market Segments, Revenue & CAGR 2026-2033</a></p>

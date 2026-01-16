@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-remote-control-systems-industry-ojirf/" target="_blank">Wireless Remote Control Systems Industry 4.0 Adoption</a></p>

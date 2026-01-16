@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-consumer-use-ipl-intense-pulsed-light-yfetf/" target="_blank">Malaysia Consumer Use IPL (Intense Pulsed Light) Hair Removal Equipment Market Control Dynamics</a></p>

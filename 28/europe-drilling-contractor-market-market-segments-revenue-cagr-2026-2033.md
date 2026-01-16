@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-drilling-contractor-market-segments-revenue-xn9qf/" target="_blank">Europe Drilling Contractor Market Market Segments, Revenue & CAGR 2026-2033</a></p>

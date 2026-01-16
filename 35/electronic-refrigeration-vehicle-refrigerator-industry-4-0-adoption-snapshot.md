@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-refrigeration-vehicle-refrigerator-industry-s8hue/" target="_blank">Electronic Refrigeration Vehicle Refrigerator Industry 4.0 Adoption Snapshot</a></p>

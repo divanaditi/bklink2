@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-boom-type-forklift-client-expectations-juhbf/" target="_blank">Australia Boom Type Forklift Client Expectations Shift</a></p>

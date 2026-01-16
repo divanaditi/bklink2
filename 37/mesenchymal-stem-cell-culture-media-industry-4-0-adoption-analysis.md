@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mesenchymal-stem-cell-culture-media-industry-40-fsxlc/" target="_blank">Mesenchymal Stem Cell Culture Media Industry 4.0 Adoption Analysis</a></p>

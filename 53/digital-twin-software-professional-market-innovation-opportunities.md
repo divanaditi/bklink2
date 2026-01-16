@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-twin-software-professional-market-innovation-opportunities-yvgsf/" target="_blank">Digital Twin Software Professional Market Innovation Opportunities</a></p>

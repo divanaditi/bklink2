@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gibberellic-acid-market-competitive-positioning-gkzzf/" target="_blank">Brazil Gibberellic Acid Market Competitive Positioning Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/technical-vocational-education-market-size-2026-leaders-jgadf/" target="_blank">Technical and Vocational Education Market Market Size 2026 | Leaders, Investment & Tech 2033</a></p>

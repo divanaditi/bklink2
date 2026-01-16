@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hek-293-media-market-segments-revenue-cagr-fhk1f/" target="_blank">Europe HEK 293 Media Market Market Segments, Revenue & CAGR 2026-2033</a></p>

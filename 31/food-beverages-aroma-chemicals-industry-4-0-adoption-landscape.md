@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-beverages-aroma-chemicals-industry-40-adoption-n8k5e/" target="_blank">Food & Beverages Aroma Chemicals Industry 4.0 Adoption Landscape</a></p>

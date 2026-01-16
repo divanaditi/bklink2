@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agriculture-equipment-information-industry-40-adoption-o35tf/" target="_blank">Agriculture Equipment : Information Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/built-in-lighting-industry-40-adoption-analysis-lexers-global-9doue/" target="_blank">Built-in Lighting Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gan-devices-industry-40-market-adoption-lexerp-network-swxme/" target="_blank">Gan Devices Industry 4.0 Market Adoption</a></p>

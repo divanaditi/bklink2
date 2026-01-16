@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-recovery-dryer-market-innovation-capability-eg5bf/" target="_blank">Heat Recovery Dryer Market Innovation Capability Outlook</a></p>

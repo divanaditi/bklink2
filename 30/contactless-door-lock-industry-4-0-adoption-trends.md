@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contactless-door-lock-industry-40-adoption-trends-syt6e/" target="_blank">Contactless Door Lock Industry 4.0 Adoption Trends</a></p>

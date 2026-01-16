@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monitoring-mains-distribution-units-mdu-vatdf/" target="_blank">Monitoring Mains Distribution Units (monitoring Mdu) Industry 4.0 Adoption Outlook</a></p>

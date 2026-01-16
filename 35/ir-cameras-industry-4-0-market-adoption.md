@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ir-cameras-industry-40-market-adoption-exclusive-market-brief-jnsge/" target="_blank">Ir Cameras Industry 4.0 Market Adoption</a></p>

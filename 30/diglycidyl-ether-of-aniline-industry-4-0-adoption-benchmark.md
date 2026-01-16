@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diglycidyl-ether-aniline-industry-40-adoption-benchmark-cdakf/" target="_blank">Diglycidyl Ether Of Aniline Industry 4.0 Adoption Benchmark</a></p>

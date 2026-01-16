@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-velcade-market-structure-jrmje/" target="_blank">Latin America Velcade Market Structure Evolution</a></p>

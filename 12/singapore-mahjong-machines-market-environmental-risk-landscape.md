@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mahjong-machines-market-environmental-risk-landscape-ntf2f/" target="_blank">Singapore Mahjong Machines Market Environmental Risk Landscape</a></p>

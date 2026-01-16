@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-patient-warming-devices-market-outlook-6viuf/" target="_blank">Singapore Patient Warming Devices Market Outlook for Decision Makers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-outboards-market-automation-led-jpa5f/" target="_blank">Latin America Electric Outboards Market Automation-Led Efficiency</a></p>

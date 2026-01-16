@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-gps-re-radiator-industry-40-adoption-landscape-fjbue/" target="_blank">Indoor Gps Re-radiator Industry 4.0 Adoption Landscape</a></p>

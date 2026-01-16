@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-convertible-vehicle-market-sustainability-sze3f/" target="_blank">Japan Convertible Vehicle Market Sustainability Readiness</a></p>

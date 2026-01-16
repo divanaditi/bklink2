@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-purity-behenyl-alcohol-market-outlook-decision-epysf/" target="_blank">Singapore High Purity Behenyl Alcohol Market Outlook for Decision Makers</a></p>

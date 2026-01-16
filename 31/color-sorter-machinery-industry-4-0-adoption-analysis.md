@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/color-sorter-machinery-industry-40-adoption-analysis-vs3re/" target="_blank">Color Sorter Machinery Industry 4.0 Adoption Analysis</a></p>

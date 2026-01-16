@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-coal-industry-40-adoption-status-bi7de/" target="_blank">Hard Coal Industry 4.0 Adoption Status</a></p>

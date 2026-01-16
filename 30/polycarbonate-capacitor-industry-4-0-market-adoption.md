@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polycarbonate-capacitor-industry-40-market-adoption-trendclysm-hx44f/" target="_blank">Polycarbonate Capacitor Industry 4.0 Market Adoption</a></p>

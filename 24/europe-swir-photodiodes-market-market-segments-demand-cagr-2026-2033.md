@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-swir-photodiodes-market-segments-demand-cagr-9iuhf/" target="_blank">Europe Swir Photodiodes Market Market Segments, Demand & CAGR 2026-2033</a></p>

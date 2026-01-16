@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biological-heart-valves-industry-40-adoption-status-ogdyf/" target="_blank">Biological Heart Valves Industry 4.0 Adoption Status</a></p>

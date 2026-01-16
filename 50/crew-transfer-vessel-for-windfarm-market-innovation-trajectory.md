@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crew-transfer-vessel-windfarm-market-innovation-trajectory-bacwe/" target="_blank">Crew Transfer Vessel For Windfarm Market Innovation Trajectory</a></p>

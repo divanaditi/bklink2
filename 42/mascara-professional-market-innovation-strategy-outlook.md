@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mascara-professional-market-innovation-strategy-rahwf/" target="_blank">Mascara Professional Market Innovation Strategy Outlook</a></p>

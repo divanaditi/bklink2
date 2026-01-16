@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-handheld-computer-sales-market-scqgf/" target="_blank">Latin America Healthcare Handheld Computer Sales Market Industry Overview and Insights</a></p>

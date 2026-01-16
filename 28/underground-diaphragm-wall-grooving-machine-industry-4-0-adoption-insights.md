@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/underground-diaphragm-wall-grooving-machine-industry-frtnf/" target="_blank">Underground Diaphragm Wall Grooving Machine Industry 4.0 Adoption Insights</a></p>

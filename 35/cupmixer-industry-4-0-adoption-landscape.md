@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cupmixer-industry-40-adoption-landscape-consumercart-research-uciee/" target="_blank">Cupmixer Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drayage-transportation-services-management-industry-40-ysqkf/" target="_blank">Drayage Transportation Services And Management Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sealants-solar-pv-modules-industry-40-adoption-qwm8f/" target="_blank">Sealants For Solar Pv Modules Industry 4.0 Adoption Insights</a></p>

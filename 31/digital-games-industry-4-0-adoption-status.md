@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-games-industry-40-adoption-status-executive-market-trends-2jare/" target="_blank">Digital Games Industry 4.0 Adoption Status</a></p>

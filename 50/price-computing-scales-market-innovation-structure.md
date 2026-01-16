@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/price-computing-scales-market-innovation-structure-atyie/" target="_blank">Price Computing Scales Market Innovation Structure</a></p>

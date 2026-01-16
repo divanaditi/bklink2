@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strategy-rpgs-market-innovation-dynamics-itghf/" target="_blank">Strategy Rpgs Market Innovation Dynamics</a></p>

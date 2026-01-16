@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aeronautical-titanium-industry-40-adoption-nw9he/" target="_blank">Aeronautical Titanium Industry 4.0 Adoption Status</a></p>

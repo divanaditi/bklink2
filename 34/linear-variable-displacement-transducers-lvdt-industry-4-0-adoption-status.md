@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-variable-displacement-transducers-lvdt-industry-t3vxe/" target="_blank">Linear Variable Displacement Transducers (lvdt) Industry 4.0 Adoption Status</a></p>

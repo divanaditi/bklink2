@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/center-pins-industry-40-adoption-landscape-v1qde/" target="_blank">Center Pins Industry 4.0 Adoption Landscape</a></p>

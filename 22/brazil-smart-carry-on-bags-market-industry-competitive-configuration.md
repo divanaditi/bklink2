@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-carry-bags-market-industry-competitive-ds47f/" target="_blank">Brazil Smart Carry on Bags Market Industry Competitive Configuration</a></p>

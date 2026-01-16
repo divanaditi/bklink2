@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-insulation-pet-film-industry-lygxe/" target="_blank">Electrical Insulation Pet Film Industry 4.0 Adoption Landscape</a></p>

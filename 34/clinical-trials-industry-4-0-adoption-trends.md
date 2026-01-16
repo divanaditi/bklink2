@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-trials-industry-40-adoption-trends-lexexs-systems-bwoce/" target="_blank">Clinical Trials Industry 4.0 Adoption Trends</a></p>

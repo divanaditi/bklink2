@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-label-printer-market-innovation-maturity-outlook-phg4f/" target="_blank">Portable Label Printer Market Innovation Maturity Outlook</a></p>

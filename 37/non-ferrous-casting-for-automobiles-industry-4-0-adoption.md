@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-ferrous-casting-automobiles-industry-nnvzf/" target="_blank">Non-ferrous Casting For Automobiles Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compression-wear-shapewear-industry-40-adoption-landscape-oxfhe/" target="_blank">Compression Wear And Shapewear Industry 4.0 Adoption Landscape</a></p>

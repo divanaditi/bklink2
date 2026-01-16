@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-group-typing-market-size-2026-brands-leaders-regions-05vif/" target="_blank">Blood Group Typing Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

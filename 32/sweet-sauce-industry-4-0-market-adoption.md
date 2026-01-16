@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sweet-sauce-industry-40-market-adoption-clarityanalytics-market-ullqf/" target="_blank">Sweet Sauce Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whiten-porcelain-veneer-industry-40-adoption-status-gcjnf/" target="_blank">Whiten Porcelain Veneer Industry 4.0 Adoption Status</a></p>

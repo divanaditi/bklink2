@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-handheld-salinity-meters-market-6mapf/" target="_blank">Brazil Handheld Salinity Meters Market Structure Insights</a></p>

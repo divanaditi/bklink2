@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/assist-control-ventilatior-industry-40-market-d8qtf/" target="_blank">Assist Control Ventilatior Industry 4.0 Market Adoption</a></p>

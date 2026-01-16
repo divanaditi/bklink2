@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tennis-shock-bumper-vibrator-market-dhydf/" target="_blank">Tennis Shock Bumper And Vibrator Market Innovation Capability Assessment</a></p>

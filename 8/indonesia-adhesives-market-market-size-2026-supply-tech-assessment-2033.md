@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indonesia-adhesives-market-size-2026-supply-qyexe/" target="_blank">Indonesia Adhesives Market Market Size 2026 | Supply, Tech & Assessment 2033</a></p>

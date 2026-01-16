@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexahydroisonicotinamide-cas-39546-32-2-industry-hnwtf/" target="_blank">Hexahydroisonicotinamide Cas 39546-32-2 Industry 4.0 Adoption Outlook</a></p>

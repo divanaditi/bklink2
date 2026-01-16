@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-pressure-molding-machine-industry-40-fhjjf/" target="_blank">Low Pressure Molding Machine Industry 4.0 Adoption Snapshot</a></p>

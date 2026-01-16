@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cross-arm-composite-insulators-industry-40-adoption-research-hub-x-pow0f/" target="_blank">Cross Arm Composite Insulators Industry 4.0 Adoption</a></p>

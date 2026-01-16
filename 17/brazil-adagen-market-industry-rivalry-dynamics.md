@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adagen-market-industry-rivalry-dynamics-consumer-trendline-mlfje/" target="_blank">Brazil Adagen Market Industry Rivalry Dynamics</a></p>

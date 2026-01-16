@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-kite-surfing-market-environmental-strategy-a3yee/" target="_blank">France Kite Surfing Market Environmental Strategy Mapping</a></p>

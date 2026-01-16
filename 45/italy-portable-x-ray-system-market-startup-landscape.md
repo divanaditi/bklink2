@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-portable-x-ray-system-market-startup-landscape-79g4f/" target="_blank">Italy Portable X-ray System Market Startup Landscape</a></p>

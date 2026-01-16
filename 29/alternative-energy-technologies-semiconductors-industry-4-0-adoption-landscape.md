@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternative-energy-technologies-semiconductors-industry-u3jxf/" target="_blank">Alternative Energy Technologies Semiconductors Industry 4.0 Adoption Landscape</a></p>

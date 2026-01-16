@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-cleaning-equipment-industry-40-adoption-kfqrf/" target="_blank">Acoustic Cleaning Equipment Industry 4.0 Adoption Status</a></p>

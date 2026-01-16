@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compound-semiconductor-market-size-2026-0on7e/" target="_blank">Compound Semiconductor Market Market Size 2026 | Regions, Demand & Leaders 2033</a></p>

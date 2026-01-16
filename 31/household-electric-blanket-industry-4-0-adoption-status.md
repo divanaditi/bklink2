@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-electric-blanket-industry-40-adoption-2dxde/" target="_blank">Household Electric Blanket Industry 4.0 Adoption Status</a></p>

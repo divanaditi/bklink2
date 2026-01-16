@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-heat-treated-wooden-pallets-market-pzfvf/" target="_blank">Australia Heat Treated Wooden Pallets Market Direction Summary</a></p>

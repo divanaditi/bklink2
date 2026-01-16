@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tablet-charging-station-industry-40-adoption-outlook-sykxf/" target="_blank">Tablet Charging Station Industry 4.0 Adoption Outlook</a></p>

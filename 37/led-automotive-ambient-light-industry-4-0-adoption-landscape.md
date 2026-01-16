@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-automotive-ambient-light-industry-40-adoption-landscape-ff7qc/" target="_blank">Led Automotive Ambient Light Industry 4.0 Adoption Landscape</a></p>

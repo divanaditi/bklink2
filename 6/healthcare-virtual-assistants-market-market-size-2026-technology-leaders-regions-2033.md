@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-virtual-assistants-market-size-2026-technology-rcj7f/" target="_blank">Healthcare Virtual Assistants Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-litter-solutions-industry-40-adoption-8uqkc/" target="_blank">Marine Litter Solutions Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-situ-cold-trap-industry-40-market-adoption-pulsecheck-research-hjcgf/" target="_blank">In-situ Cold Trap Industry 4.0 Market Adoption</a></p>

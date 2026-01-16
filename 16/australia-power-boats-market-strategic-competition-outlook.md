@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-power-boats-market-strategic-competition-outlook-gfief/" target="_blank">Australia Power Boats Market Strategic Competition Outlook</a></p>

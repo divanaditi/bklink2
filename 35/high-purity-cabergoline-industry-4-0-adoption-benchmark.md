@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-purity-cabergoline-industry-40-adoption-benchmark-9fxye/" target="_blank">High Purity Cabergoline Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-graphics-card-video-market-structure-snapshot-8roif/" target="_blank">Singapore Graphics Card (Video Card) Market Structure Snapshot</a></p>

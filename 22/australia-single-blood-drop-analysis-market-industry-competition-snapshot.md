@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-single-blood-drop-analysis-market-industry-sgwve/" target="_blank">Australia Single Blood Drop Analysis Market Industry Competition Snapshot</a></p>

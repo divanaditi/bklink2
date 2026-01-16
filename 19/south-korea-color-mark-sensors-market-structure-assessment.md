@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-color-mark-sensors-market-structure-assessment-xldpf/" target="_blank">South Korea Color Mark Sensors Market Structure Assessment</a></p>

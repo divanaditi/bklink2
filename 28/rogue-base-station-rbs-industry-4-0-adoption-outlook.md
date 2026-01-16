@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rogue-base-station-rbs-industry-40-adoption-outlook-jlpif/" target="_blank">Rogue Base Station (rbs) Industry 4.0 Adoption Outlook</a></p>

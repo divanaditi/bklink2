@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poland-data-center-power-market-size-2026-cg7we/" target="_blank">Poland Data Center Power Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

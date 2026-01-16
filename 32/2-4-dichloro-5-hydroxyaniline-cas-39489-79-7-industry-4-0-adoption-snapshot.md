@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/24-dichloro-5-hydroxyaniline-cas-39489-79-7-industry-40-hsj6f/" target="_blank">2,4-dichloro-5-hydroxyaniline Cas 39489-79-7 Industry 4.0 Adoption Snapshot</a></p>

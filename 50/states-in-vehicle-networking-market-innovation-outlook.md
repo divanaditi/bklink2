@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/states-in-vehicle-networking-market-innovation-outlook-x2hne/" target="_blank">States In-vehicle Networking Market Innovation Outlook</a></p>

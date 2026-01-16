@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/noise-monitoring-devices-industry-40-adoption-gpgef/" target="_blank">Noise Monitoring Devices Industry 4.0 Adoption Outlook</a></p>

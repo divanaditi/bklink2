@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hvof-spray-powder-operational-bottlenecks-brands-burst-lqcqf/" target="_blank">Brazil Hvof Spray Powder Operational Bottlenecks</a></p>

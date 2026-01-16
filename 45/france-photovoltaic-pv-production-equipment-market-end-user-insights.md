@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-photovoltaic-pv-production-equipment-uvacf/" target="_blank">France Photovoltaic (pv) Production Equipment Market End-User Insights</a></p>

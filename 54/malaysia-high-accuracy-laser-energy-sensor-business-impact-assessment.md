@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-accuracy-laser-energy-sensor-business-5sgoc/" target="_blank">Malaysia High Accuracy Laser Energy Sensor Business Impact Assessment</a></p>

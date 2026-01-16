@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-finance-accounting-software-market-ai-transformation-ydnoe/" target="_blank">Singapore Finance & Accounting Software Market AI Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/superconducting-ceramics-industry-40-market-adoption-1pxpf/" target="_blank">Superconducting Ceramics Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-aerogel-industry-40-adoption-trends-story-spreader-media-e04xf/" target="_blank">Organic Aerogel Industry 4.0 Adoption Trends</a></p>

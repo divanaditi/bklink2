@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brows-mircoblading-lash-extensions-industry-40-adoption-yxnaf/" target="_blank">Brows & Mircoblading & Lash Extensions Industry 4.0 Adoption Snapshot</a></p>

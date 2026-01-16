@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-sulfur-dioxide-so2-industry-40-adoption-insights-ob39e/" target="_blank">Food Grade Sulfur Dioxide (so2) Industry 4.0 Adoption Insights</a></p>

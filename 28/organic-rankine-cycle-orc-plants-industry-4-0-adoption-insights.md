@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-rankine-cycle-orc-plants-industry-40-osiof/" target="_blank">Organic Rankine Cycle (orc) Plants Industry 4.0 Adoption Insights</a></p>

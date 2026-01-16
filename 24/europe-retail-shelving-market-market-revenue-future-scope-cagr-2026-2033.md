@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-retail-shelving-market-revenue-future-scope-cagr-ie5sf/" target="_blank">Europe Retail Shelving Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

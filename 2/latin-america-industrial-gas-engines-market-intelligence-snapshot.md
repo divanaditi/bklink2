@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-gas-engines-market-intelligence-eopnf/" target="_blank">Latin America Industrial Gas Engines Market Intelligence Snapshot</a></p>

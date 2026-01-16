@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grain-silos-industry-40-market-adoption-lexexq-holdings-loqhe/" target="_blank">Grain Silos Industry 4.0 Market Adoption</a></p>

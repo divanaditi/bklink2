@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-bottom-examiner-industry-40-adoption-trends-frk2f/" target="_blank">Vehicle Bottom Examiner Industry 4.0 Adoption Trends</a></p>

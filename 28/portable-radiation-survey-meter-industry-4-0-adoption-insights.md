@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-radiation-survey-meter-industry-40-adoption-8bx3f/" target="_blank">Portable Radiation Survey Meter Industry 4.0 Adoption Insights</a></p>

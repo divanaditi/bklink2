@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-macro-lenses-market-executive-industry-jkh2f/" target="_blank">Middle East and Africa Macro Lenses Market Executive Industry Perspective</a></p>

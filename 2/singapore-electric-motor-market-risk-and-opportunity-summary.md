@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-motor-market-risk-opportunity-qpcff/" target="_blank">Singapore Electric Motor Market Risk and Opportunity Summary</a></p>

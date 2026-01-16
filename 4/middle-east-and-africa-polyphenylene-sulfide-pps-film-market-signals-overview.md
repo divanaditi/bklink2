@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-polyphenylene-sulfide-pps-t7djf/" target="_blank">Middle East and Africa Polyphenylene Sulfide (PPS) Film Market Signals Overview</a></p>

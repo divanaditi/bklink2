@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-tetradecanethiol-cas-2079-95-0-industry-40-adoption-ymtmf/" target="_blank">1-tetradecanethiol Cas 2079-95-0 Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grease-container-industry-40-adoption-benchmark-nqkme/" target="_blank">Grease Container Industry 4.0 Adoption Benchmark</a></p>

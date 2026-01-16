@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/satellite-ais-automatic-identification-system-gbaif/" target="_blank">Satellite Ais (automatic Identification System) Industry 4.0 Adoption</a></p>

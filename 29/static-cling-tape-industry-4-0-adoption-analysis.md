@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/static-cling-tape-industry-40-adoption-analysis-quantyns-dynamics-kdiaf/" target="_blank">Static Cling Tape Industry 4.0 Adoption Analysis</a></p>

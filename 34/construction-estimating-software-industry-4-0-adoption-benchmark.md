@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/construction-estimating-software-industry-40-adoption-benchmark-zfnse/" target="_blank">Construction Estimating Software Industry 4.0 Adoption Benchmark</a></p>

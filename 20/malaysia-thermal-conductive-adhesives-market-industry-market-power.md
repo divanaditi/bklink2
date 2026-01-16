@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-thermal-conductive-adhesives-market-industry-power-cwwkf/" target="_blank">Malaysia Thermal Conductive Adhesives Market Industry Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-galectin-1-industry-40-adoption-zkndf/" target="_blank">Anti- Galectin-1 Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-environment-health-safety-market-esg-4weve/" target="_blank">Germany Environment Health & Safety Market ESG Maturity Trends</a></p>

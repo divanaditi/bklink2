@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multispectral-image-sensors-market-technology-zelhf/" target="_blank">Multispectral Image Sensors Market Technology Advancement Outlook</a></p>

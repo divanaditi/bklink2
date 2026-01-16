@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-embedded-real-time-operating-systems-iot-stakeholder-etbwe/" target="_blank">Italy Embedded Real-time Operating Systems For The Iot Stakeholder Perspectives</a></p>

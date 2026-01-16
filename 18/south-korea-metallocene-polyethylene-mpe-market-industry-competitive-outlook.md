@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-metallocene-polyethylene-mpe-market-5tdpf/" target="_blank">South Korea Metallocene Polyethylene (mPE) Market Industry Competitive Outlook</a></p>

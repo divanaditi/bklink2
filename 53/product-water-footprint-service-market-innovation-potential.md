@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/product-water-footprint-service-market-innovation-bztle/" target="_blank">Product Water Footprint Service Market Innovation Potential</a></p>

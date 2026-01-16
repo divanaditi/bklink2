@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nail-buffers-industry-40-adoption-insightiq-research-market-gnnif/" target="_blank">Nail Buffers Industry 4.0 Adoption</a></p>

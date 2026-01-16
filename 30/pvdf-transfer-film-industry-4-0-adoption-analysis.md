@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvdf-transfer-film-industry-40-adoption-analysis-modern-catchy-swx9f/" target="_blank">Pvdf Transfer Film Industry 4.0 Adoption Analysis</a></p>

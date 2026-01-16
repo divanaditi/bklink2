@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-automitive-transmission-shift-f5r3f/" target="_blank">Middle East and Africa Automitive Transmission Shift Assemblies Market Environmental Operating Efficiency</a></p>

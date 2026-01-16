@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exosome-detection-service-industry-40-adoption-uhpjf/" target="_blank">Exosome Detection Service Industry 4.0 Adoption Snapshot</a></p>

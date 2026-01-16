@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-carboxyethyl-phenyl-phosphinic-acidceppa-industry-c4g1f/" target="_blank">2-carboxyethyl Phenyl Phosphinic Acid(ceppa) Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-phone-soft-shell-market-innovation-maturity-rwj2f/" target="_blank">Mobile Phone Soft Shell Market Innovation Maturity Outlook</a></p>

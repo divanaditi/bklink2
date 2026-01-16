@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electric-kettle-market-risk-opportunity-40b6f/" target="_blank">Australia Electric Kettle Market Risk and Opportunity Summary</a></p>

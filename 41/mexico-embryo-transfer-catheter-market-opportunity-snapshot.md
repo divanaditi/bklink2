@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-embryo-transfer-catheter-market-opportunity-aiy5f/" target="_blank">Mexico Embryo Transfer Catheter Market Opportunity Snapshot</a></p>

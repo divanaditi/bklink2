@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/security-guard-tour-software-industry-40-qzrxf/" target="_blank">Security Guard Tour Software Industry 4.0 Adoption Outlook</a></p>

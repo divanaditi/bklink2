@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-baby-romper-industry-40-adoption-benchmark-transfer-ideas-cueef/" target="_blank">World Baby Romper Industry 4.0 Adoption Benchmark</a></p>

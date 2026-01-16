@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-non-contact-temperature-sensor-market-ai-idljf/" target="_blank">Malaysia Non-Contact Temperature Sensor Market AI Operational Impact</a></p>

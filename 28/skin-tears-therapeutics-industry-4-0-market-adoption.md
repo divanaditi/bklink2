@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-tears-therapeutics-industry-40-market-adoption-70dpf/" target="_blank">Skin Tears Therapeutics Industry 4.0 Market Adoption</a></p>

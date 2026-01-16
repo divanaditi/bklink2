@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-agriculture-drone-inspection-procurement-t9bqf/" target="_blank">Brazil Agriculture Drone Inspection Procurement Decision Trends</a></p>

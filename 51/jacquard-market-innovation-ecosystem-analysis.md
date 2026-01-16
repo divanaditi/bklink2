@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jacquard-market-innovation-ecosystem-analysis-yjspf/" target="_blank">Jacquard Market Innovation Ecosystem Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mascot-market-innovation-opportunities-axush-axiq-labs-fjbvf/" target="_blank">Mascot Market Innovation Opportunities</a></p>

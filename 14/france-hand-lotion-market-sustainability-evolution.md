@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hand-lotion-market-sustainability-evolution-researchgrove-wy9he/" target="_blank">France Hand Lotion Market Sustainability Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-dialysis-medical-packaging-base-paper-industry-40-einrf/" target="_blank">Non-dialysis Medical Packaging Base Paper Industry 4.0 Adoption Trends</a></p>

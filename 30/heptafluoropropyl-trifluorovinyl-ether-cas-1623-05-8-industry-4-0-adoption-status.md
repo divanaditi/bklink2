@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heptafluoropropyl-trifluorovinyl-ether-cas-1623-05-8-bopif/" target="_blank">Heptafluoropropyl Trifluorovinyl Ether Cas 1623-05-8 Industry 4.0 Adoption Status</a></p>

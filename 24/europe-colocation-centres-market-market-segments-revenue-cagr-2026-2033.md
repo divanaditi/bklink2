@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-colocation-centres-market-segments-revenue-cagr-pib7f/" target="_blank">Europe Colocation Centres Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adhesive-tape-products-industry-40-market-adoption-vkuzf/" target="_blank">Adhesive Tape Products Industry 4.0 Market Adoption</a></p>

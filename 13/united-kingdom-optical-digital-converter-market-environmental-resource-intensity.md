@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-optical-digital-converter-market-0erpe/" target="_blank">United Kingdom Optical Digital Converter Market Environmental Resource Intensity</a></p>

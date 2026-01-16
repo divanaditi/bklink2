@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-life-insurance-professional-market-environmental-0lxef/" target="_blank">Brazil Life Insurance Professional Market Environmental Exposure Dynamics</a></p>

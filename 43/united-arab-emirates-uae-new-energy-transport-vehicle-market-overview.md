@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-new-energy-transport-vehicle-kurkf/" target="_blank">United Arab Emirates (UAE) New Energy Transport Vehicle Market Overview</a></p>

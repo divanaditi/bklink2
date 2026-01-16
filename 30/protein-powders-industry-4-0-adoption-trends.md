@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/protein-powders-industry-40-adoption-trends-datafocusmarketreports-zfvsf/" target="_blank">Protein Powders Industry 4.0 Adoption Trends</a></p>

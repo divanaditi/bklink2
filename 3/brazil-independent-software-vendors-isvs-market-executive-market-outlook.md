@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-independent-software-vendors-isvs-qhjwf/" target="_blank">Brazil Independent Software Vendors (ISVs) Market Executive Market Outlook</a></p>

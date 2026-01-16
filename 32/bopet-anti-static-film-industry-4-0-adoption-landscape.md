@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bopet-anti-static-film-industry-40-adoption-landscape-eiu5f/" target="_blank">Bopet Anti Static Film Industry 4.0 Adoption Landscape</a></p>

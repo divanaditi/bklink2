@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paper-preservative-biocide-industry-40-adoption-outlook-mqxxf/" target="_blank">Paper Preservative And Biocide Industry 4.0 Adoption Outlook</a></p>

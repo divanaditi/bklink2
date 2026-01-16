@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-energy-market-size-2026-assessment-brands-evtgf/" target="_blank">Digital Energy Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

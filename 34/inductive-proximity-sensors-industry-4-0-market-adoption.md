@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inductive-proximity-sensors-industry-40-market-debwe/" target="_blank">Inductive Proximity Sensors Industry 4.0 Market Adoption</a></p>

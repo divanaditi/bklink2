@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cancer-spit-test-device-industry-40-adoption-o4gbe/" target="_blank">Cancer Spit Test Device Industry 4.0 Adoption Status</a></p>

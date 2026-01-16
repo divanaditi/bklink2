@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-coating-power-supply-industry-40-adoption-qqaaf/" target="_blank">Vacuum Coating Power Supply Industry 4.0 Adoption Outlook</a></p>

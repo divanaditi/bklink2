@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-temperature-controlled-packaging-solutions-sjc2f/" target="_blank">Japan Temperature-controlled Packaging Solutions In Healthcare Market Sustainability Risk Exposure</a></p>

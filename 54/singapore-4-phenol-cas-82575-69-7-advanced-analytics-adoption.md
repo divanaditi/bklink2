@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-4-phenol-cas-82575-69-7-boovc/" target="_blank">Singapore 4- Phenol Cas 82575-69-7 Advanced Analytics Adoption</a></p>

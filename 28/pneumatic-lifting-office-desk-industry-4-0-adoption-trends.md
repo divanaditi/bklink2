@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-lifting-office-desk-industry-40-adoption-trends-8gmef/" target="_blank">Pneumatic Lifting Office Desk Industry 4.0 Adoption Trends</a></p>

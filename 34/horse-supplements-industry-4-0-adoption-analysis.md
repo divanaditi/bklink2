@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horse-supplements-industry-40-adoption-analysis-82owf/" target="_blank">Horse Supplements Industry 4.0 Adoption Analysis</a></p>

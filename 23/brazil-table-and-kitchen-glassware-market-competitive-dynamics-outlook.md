@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-table-kitchen-glassware-market-competitive-ligqf/" target="_blank">Brazil Table and Kitchen Glassware Market Competitive Dynamics Outlook</a></p>

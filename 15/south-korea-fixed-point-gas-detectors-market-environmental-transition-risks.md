@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fixed-point-gas-detectors-market-environmental-y3dff/" target="_blank">South Korea Fixed Point Gas Detectors Market Environmental Transition Risks</a></p>

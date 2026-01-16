@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-carbon-concrete-market-size-2026-leaders-tech-risk-vnmuf/" target="_blank">Low Carbon Concrete Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

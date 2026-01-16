@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tooth-extraction-forceps-industry-40-chbcf/" target="_blank">Tooth Extraction Forceps Industry 4.0 Adoption Landscape</a></p>

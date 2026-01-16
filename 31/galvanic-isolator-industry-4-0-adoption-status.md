@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/galvanic-isolator-industry-40-adoption-status-ytmme/" target="_blank">Galvanic Isolator Industry 4.0 Adoption Status</a></p>

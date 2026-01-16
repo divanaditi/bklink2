@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-thermoformers-industry-40-adoption-snapshot-ppn6f/" target="_blank">Dental Thermoformers Industry 4.0 Adoption Snapshot</a></p>

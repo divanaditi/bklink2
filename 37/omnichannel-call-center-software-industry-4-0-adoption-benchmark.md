@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/omnichannel-call-center-software-industry-40-adoption-wuejf/" target="_blank">Omnichannel Call Center Software Industry 4.0 Adoption Benchmark</a></p>

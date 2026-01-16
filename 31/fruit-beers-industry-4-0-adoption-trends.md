@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-beers-industry-40-adoption-trends-executive-market-trends-5yqle/" target="_blank">Fruit Beers Industry 4.0 Adoption Trends</a></p>

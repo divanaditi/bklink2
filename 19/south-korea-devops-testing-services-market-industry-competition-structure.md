@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-devops-testing-services-market-industry-90w4f/" target="_blank">South Korea DevOps Testing Services Market Industry Competition Structure</a></p>

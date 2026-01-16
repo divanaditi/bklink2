@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-printer-market-innovation-competitive-ombxf/" target="_blank">Laboratory Printer Market Innovation Competitive Pressure</a></p>

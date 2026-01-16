@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bariatric-surgery-industry-40-adoption-snapshot-clevergauge-oucjf/" target="_blank">Bariatric Surgery Industry 4.0 Adoption Snapshot</a></p>

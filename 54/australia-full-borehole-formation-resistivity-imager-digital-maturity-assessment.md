@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-full-borehole-formation-resistivity-imager-dz6yf/" target="_blank">Australia Full Borehole Formation Resistivity Imager Digital Maturity Assessment</a></p>

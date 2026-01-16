@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-test-equipment-testing-market-innovation-6qwjf/" target="_blank">Automotive Test Equipment [automotive Testing Equipment] Market Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-asparaginase-industry-40-adoption-wvwnf/" target="_blank">https://www.linkedin.com/pulse/medical-asparaginase-industry-40-adoption-wvwnf/</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/focused-shock-wave-therapy-device-industry-40-adoption-a0loe/" target="_blank">Focused Shock Wave Therapy Device Industry 4.0 Adoption Landscape</a></p>

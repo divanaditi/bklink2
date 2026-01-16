@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-legal-calendaring-docketing-software-7b4we/" target="_blank">Latin America Legal Calendaring & Docketing Software Market Share Environment</a></p>

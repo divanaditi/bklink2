@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-shirt-fabric-market-executive-highlights-q3fwf/" target="_blank">Singapore Shirt Fabric Market Executive Market Highlights</a></p>

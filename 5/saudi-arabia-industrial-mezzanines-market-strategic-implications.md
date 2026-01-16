@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-industrial-mezzanines-market-strategic-kisff/" target="_blank">Saudi Arabia Industrial Mezzanines Market Strategic Implications</a></p>

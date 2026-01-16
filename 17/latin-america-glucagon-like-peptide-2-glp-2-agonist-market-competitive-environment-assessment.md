@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-glucagon-like-peptide-2-glp-2-agonist-cb7we/" target="_blank">Latin America Glucagon-like Peptide-2 (GLP-2) Agonist Market Competitive Environment Assessment</a></p>

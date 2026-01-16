@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-full-size-c-arm-market-environmental-compliance-8hmsf/" target="_blank">Japan Full Size C-arm Market Environmental Compliance Landscape</a></p>

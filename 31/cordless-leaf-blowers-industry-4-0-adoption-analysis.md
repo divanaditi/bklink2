@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cordless-leaf-blowers-industry-40-adoption-gucme/" target="_blank">Cordless Leaf Blowers Industry 4.0 Adoption Analysis</a></p>

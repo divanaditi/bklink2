@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vanadium-inhibitor-industry-40-market-adoption-dnwpf/" target="_blank">Vanadium Inhibitor Industry 4.0 Market Adoption</a></p>

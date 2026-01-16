@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/osteoporosis-prescribed-drug-industry-40-adoption-ascendloom-market-gx8af/" target="_blank">Osteoporosis Prescribed Drug Industry 4.0 Adoption</a></p>

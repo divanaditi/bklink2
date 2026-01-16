@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/knowledge-management-systems-professional-y93qf/" target="_blank">Knowledge Management Systems Professional Industry 4.0 Adoption Insights</a></p>

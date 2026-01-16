@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-outline-dimmso-dimm-industry-40-adoption-trends-yqfuf/" target="_blank">Small Outline Dimm(so-dimm) Industry 4.0 Adoption Trends</a></p>

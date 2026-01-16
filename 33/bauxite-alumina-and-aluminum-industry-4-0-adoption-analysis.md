@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bauxite-alumina-aluminum-industry-40-adoption-iicyf/" target="_blank">Bauxite, Alumina And Aluminum Industry 4.0 Adoption Analysis</a></p>

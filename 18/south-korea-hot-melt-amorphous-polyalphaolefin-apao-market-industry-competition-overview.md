@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hot-melt-amorphous-polyalphaolefin-apao-lqptf/" target="_blank">South Korea Hot Melt Amorphous Polyalphaolefin (APAO) Market Industry Competition Overview</a></p>

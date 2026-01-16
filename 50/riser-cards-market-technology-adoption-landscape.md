@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/riser-cards-market-technology-adoption-landscape-researchgrove-kbcue/" target="_blank">Riser Cards Market Technology Adoption Landscape</a></p>

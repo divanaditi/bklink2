@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiberglass-mannequin-industry-40-adoption-outlook-lexert-group-u7uif/" target="_blank">Fiberglass Mannequin Industry 4.0 Adoption Outlook</a></p>

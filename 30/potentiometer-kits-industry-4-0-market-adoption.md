@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potentiometer-kits-industry-40-market-adoption-synapse-metrics-jueof/" target="_blank">Potentiometer Kits Industry 4.0 Market Adoption</a></p>

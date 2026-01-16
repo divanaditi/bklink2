@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-electric-drive-axle-industry-40-market-adoption-lihie/" target="_blank">Automotive Electric Drive Axle Industry 4.0 Market Adoption</a></p>

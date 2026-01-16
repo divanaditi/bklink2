@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-metal-bearing-alloys-industry-40-adoption-zgwlf/" target="_blank">Plastic Metal Bearing Alloys Industry 4.0 Adoption Snapshot</a></p>

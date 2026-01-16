@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multifunction-reading-instrument-industry-40-adoption-status-fl0uf/" target="_blank">Multifunction Reading Instrument Industry 4.0 Adoption Status</a></p>

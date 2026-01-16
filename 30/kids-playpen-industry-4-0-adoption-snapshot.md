@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kids-playpen-industry-40-adoption-snapshot-hx0de/" target="_blank">Kids' Playpen Industry 4.0 Adoption Snapshot</a></p>

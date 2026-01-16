@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mice-model-technologies-industry-40-market-adoption-ugxgc/" target="_blank">Mice Model Technologies Industry 4.0 Market Adoption</a></p>

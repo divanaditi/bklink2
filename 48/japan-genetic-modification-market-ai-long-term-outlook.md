@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-genetic-modification-market-ai-long-term-outlook-khy1f/" target="_blank">Japan Genetic Modification Market AI Long-Term Outlook</a></p>

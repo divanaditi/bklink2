@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tile-abrasion-tester-market-opportunity-ka4pf/" target="_blank">Middle East and Africa Tile Abrasion Tester Market Opportunity and Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-physical-chemical-performance-8ljyf/" target="_blank">Latin America Physical And Chemical Performance Testing Of Medical Devices Industry Forecast</a></p>

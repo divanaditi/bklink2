@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-inkjet-printer-industry-40-adoption-benchmark-appse/" target="_blank">Commercial Inkjet Printer Industry 4.0 Adoption Benchmark</a></p>

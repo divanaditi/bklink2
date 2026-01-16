@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-aircraft-electric-motor-industry-40-adoption-oahjf/" target="_blank">Light Aircraft Electric Motor Industry 4.0 Adoption</a></p>

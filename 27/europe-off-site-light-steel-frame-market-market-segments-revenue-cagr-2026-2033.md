@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-off-site-light-steel-frame-market-segments-revenue-grh6f/" target="_blank">Europe Off-Site Light Steel Frame Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-methacrylate-mma-monomer-industry-40-adoption-5lx8e/" target="_blank">Methyl Methacrylate Mma Monomer Industry 4.0 Adoption Outlook</a></p>

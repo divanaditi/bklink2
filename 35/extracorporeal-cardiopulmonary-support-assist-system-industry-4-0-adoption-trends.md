@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extracorporeal-cardiopulmonary-support-assist-system-duphe/" target="_blank">Extracorporeal Cardiopulmonary Support Assist System Industry 4.0 Adoption Trends</a></p>

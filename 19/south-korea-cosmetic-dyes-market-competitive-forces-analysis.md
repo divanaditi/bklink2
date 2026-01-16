@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cosmetic-dyes-market-competitive-forces-plp6f/" target="_blank">South Korea Cosmetic Dyes Market Competitive Forces Analysis</a></p>

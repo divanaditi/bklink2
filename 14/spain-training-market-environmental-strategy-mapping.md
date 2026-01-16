@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-training-market-environmental-strategy-mapping-thc0f/" target="_blank">Spain Training Market Environmental Strategy Mapping</a></p>

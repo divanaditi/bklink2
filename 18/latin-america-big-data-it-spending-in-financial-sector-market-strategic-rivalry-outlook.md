@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-big-data-spending-financial-sector-wt29e/" target="_blank">Latin America Big Data IT Spending in Financial Sector Market Strategic Rivalry Outlook</a></p>

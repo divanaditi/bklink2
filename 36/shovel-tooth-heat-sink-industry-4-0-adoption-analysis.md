@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shovel-tooth-heat-sink-industry-40-adoption-xkboe/" target="_blank">Shovel Tooth Heat Sink Industry 4.0 Adoption Analysis</a></p>

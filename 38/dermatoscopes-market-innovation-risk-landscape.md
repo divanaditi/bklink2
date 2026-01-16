@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermatoscopes-market-innovation-risk-landscape-yanif/" target="_blank">Dermatoscopes Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bike-sharing-market-industry-power-0besf/" target="_blank">South Korea Bike Sharing Market Industry Power Balance</a></p>

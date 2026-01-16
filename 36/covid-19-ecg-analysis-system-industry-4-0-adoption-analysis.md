@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-ecg-analysis-system-industry-40-adoption-favie/" target="_blank">Covid-19 Ecg Analysis System Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-integrated-ev-fast-charging-piles-validation-vjhsf/" target="_blank">Australia Integrated Ev Fast Charging Piles Validation and Accuracy Controls</a></p>

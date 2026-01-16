@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supply-chain-strategy-operations-consulting-market-73wuf/" target="_blank">Supply Chain Strategy & Operations Consulting Market Innovation Technology Outlook</a></p>

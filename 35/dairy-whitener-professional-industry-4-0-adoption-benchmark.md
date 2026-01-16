@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dairy-whitener-professional-industry-40-adoption-benchmark-ly3uf/" target="_blank">Dairy Whitener Professional Industry 4.0 Adoption Benchmark</a></p>

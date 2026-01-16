@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-software-bill-materials-sbom-market-demand-ivm8f/" target="_blank">Europe Software Bill Of Materials (SBOM) Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

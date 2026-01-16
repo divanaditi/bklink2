@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bamboo-leaf-extract-industry-40-adoption-vistaquesttrendivision-joxbe/" target="_blank">Bamboo Leaf Extract Industry 4.0 Adoption</a></p>

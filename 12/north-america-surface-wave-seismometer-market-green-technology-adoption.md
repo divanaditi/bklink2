@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-surface-wave-seismometer-market-kudqf/" target="_blank">North America Surface Wave Seismometer Market Green Technology Adoption</a></p>

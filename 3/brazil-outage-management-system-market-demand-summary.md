@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-outage-management-system-market-demand-summary-leltf/" target="_blank">Brazil Outage Management System Market Demand Summary</a></p>

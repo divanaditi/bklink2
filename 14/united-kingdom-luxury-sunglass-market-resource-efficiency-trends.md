@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-luxury-sunglass-market-resource-ramhe/" target="_blank">United Kingdom Luxury Sunglass Market Resource Efficiency Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyvinylidene-chloride-pvdc-films-market-innovation-62sgf/" target="_blank">Polyvinylidene Chloride (pvdc) Films Market Innovation Performance Outlook</a></p>

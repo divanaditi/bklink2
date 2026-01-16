@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emerald-necklace-professional-industry-aiuyf/" target="_blank">Emerald Necklace Professional Industry 4.0 Market Adoption</a></p>

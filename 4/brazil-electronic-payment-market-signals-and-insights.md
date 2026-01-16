@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electronic-payment-market-signals-insights-pfujf/" target="_blank">Brazil Electronic Payment Market Signals and Insights</a></p>

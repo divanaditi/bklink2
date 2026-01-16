@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-transdermal-skin-patch-market-competitive-dpxoe/" target="_blank">Latin America Transdermal Skin Patch Market Competitive Structure Outlook</a></p>

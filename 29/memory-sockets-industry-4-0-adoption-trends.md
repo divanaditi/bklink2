@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/memory-sockets-industry-40-adoption-trends-blog-brilliance-market-medkf/" target="_blank">Memory Sockets Industry 4.0 Adoption Trends</a></p>

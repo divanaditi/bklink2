@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-tracking-fleet-market-innovation-evolution-commerce-metrics-6mmqf/" target="_blank">Vehicle Tracking Or Fleet Tracking Market Innovation Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biopharmaceutical-third-party-logistics-czibf/" target="_blank">Biopharmaceutical Third Party Logistics (3pl) Market Innovation Landscape Analysis</a></p>

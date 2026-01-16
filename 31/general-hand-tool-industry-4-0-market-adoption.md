@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/general-hand-tool-industry-40-market-adoption-7seke/" target="_blank">General Hand Tool Industry 4.0 Market Adoption</a></p>

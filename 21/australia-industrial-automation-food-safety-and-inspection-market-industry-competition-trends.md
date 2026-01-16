@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-automation-food-safety-o2hie/" target="_blank">Australia Industrial Automation Food Safety and Inspection Market Industry Competition Trends</a></p>

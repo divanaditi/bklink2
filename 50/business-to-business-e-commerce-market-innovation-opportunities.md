@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-to-business-e-commerce-market-xafle/" target="_blank">Business-to-business E-commerce Market Innovation Opportunities</a></p>

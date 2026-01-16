@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tumor-diagnosis-solutions-industry-40-adoption-analysis-z5lxf/" target="_blank">Tumor Diagnosis Solutions Industry 4.0 Adoption Analysis</a></p>

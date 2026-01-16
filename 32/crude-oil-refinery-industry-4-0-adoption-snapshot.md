@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crude-oil-refinery-industry-40-adoption-snapshot-1vtff/" target="_blank">Crude Oil Refinery Industry 4.0 Adoption Snapshot</a></p>

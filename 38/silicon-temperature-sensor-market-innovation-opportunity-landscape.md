@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-temperature-sensor-market-innovation-pn1df/" target="_blank">Silicon Temperature Sensor Market Innovation Opportunity Landscape</a></p>

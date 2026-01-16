@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-aerospace-industry-assembly-machines-decision-support-sdxif/" target="_blank">Spain Aerospace Industry Assembly Machines Decision Support Value</a></p>

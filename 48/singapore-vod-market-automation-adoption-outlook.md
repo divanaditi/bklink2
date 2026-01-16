@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vod-market-automation-adoption-outlook-the-analysis-zone-t8x9e/" target="_blank">Singapore VOD Market Automation Adoption Outlook</a></p>

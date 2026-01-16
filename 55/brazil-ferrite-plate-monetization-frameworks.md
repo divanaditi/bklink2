@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ferrite-plate-monetization-frameworks-nexlens-analytics-9a3gf/" target="_blank">Brazil Ferrite Plate Monetization Frameworks</a></p>

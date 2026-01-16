@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-location-service-industry-40-adoption-benchmark-c7ucf/" target="_blank">Real-time Location Service Industry 4.0 Adoption Benchmark</a></p>

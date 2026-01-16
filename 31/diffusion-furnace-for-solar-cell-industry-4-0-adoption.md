@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diffusion-furnace-solar-cell-industry-40-adoption-lexexy-partners-ywjte/" target="_blank">Diffusion Furnace For Solar Cell Industry 4.0 Adoption</a></p>

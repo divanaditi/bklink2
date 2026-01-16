@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-camping-portable-air-conditioner-market-environmental-doice/" target="_blank">Europe Camping Portable Air Conditioner Market Environmental Efficiency Outlook</a></p>

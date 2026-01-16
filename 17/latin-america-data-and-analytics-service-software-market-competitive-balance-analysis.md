@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-data-analytics-service-software-market-onnve/" target="_blank">Latin America Data and Analytics Service Software Market Competitive Balance Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-transport-monitor-industry-40-adoption-outlook-3mphe/" target="_blank">Emergency Transport Monitor Industry 4.0 Adoption Outlook</a></p>

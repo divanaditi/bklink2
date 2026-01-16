@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-2-stroke-air-cooled-engine-uav-market-segments-ndnne/" target="_blank">Europe 2 Stroke Air Cooled Engine for UAV Market Market Segments, Revenue & CAGR 2026-2033</a></p>

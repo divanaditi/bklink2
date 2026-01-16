@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/linear-arrays-professional-market-innovation-adoption-outlook-snete/" target="_blank">Linear Arrays Professional Market Innovation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/individual-rocket-market-innovation-adoption-barriers-icruf/" target="_blank">Individual Rocket Market Innovation Adoption Barriers</a></p>

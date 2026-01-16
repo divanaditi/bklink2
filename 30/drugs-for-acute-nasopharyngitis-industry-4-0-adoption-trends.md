@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drugs-acute-nasopharyngitis-industry-fenff/" target="_blank">Drugs For Acute Nasopharyngitis Industry 4.0 Adoption Trends</a></p>

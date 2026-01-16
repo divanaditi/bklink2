@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-batteries-fr-energy-storage-industry-40-market-knvyc/" target="_blank">Lithium Batteries For Fr Energy Storage Industry 4.0 Market Adoption</a></p>

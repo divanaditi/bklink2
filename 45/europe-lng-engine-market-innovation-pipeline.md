@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-lng-engine-market-innovation-pipeline-trendshift-labs-mhhxf/" target="_blank">Europe Lng Engine Market Innovation Pipeline</a></p>

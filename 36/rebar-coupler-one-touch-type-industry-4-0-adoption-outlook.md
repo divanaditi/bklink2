@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rebar-coupler-one-touch-type-industry-40-adoption-outlook-sygef/" target="_blank">Rebar Coupler-one Touch Type Industry 4.0 Adoption Outlook</a></p>

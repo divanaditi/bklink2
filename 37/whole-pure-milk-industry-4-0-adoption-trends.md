@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whole-pure-milk-industry-40-adoption-trends-sachin-chavan-5uwof/" target="_blank">Whole Pure Milk Industry 4.0 Adoption Trends</a></p>

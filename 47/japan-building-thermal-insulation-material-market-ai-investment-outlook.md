@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-building-thermal-insulation-material-market-ai-abslf/" target="_blank">Japan Building Thermal Insulation Material Market AI Investment Outlook</a></p>

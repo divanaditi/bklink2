@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grooming-bathtub-industry-40-market-adoption-14j0f/" target="_blank">Grooming Bathtub Industry 4.0 Market Adoption</a></p>

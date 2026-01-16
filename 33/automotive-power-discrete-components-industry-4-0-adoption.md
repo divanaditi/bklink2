@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-power-discrete-components-industry-40-adoption-vxfhf/" target="_blank">Automotive Power Discrete Components Industry 4.0 Adoption</a></p>

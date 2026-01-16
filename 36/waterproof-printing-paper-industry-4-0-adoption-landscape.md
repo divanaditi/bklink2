@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waterproof-printing-paper-industry-40-adoption-landscape-g6nxf/" target="_blank">Waterproof Printing Paper Industry 4.0 Adoption Landscape</a></p>

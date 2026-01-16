@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-shipyard-market-segments-revenue-x4xsf/" target="_blank">Europe Digital Shipyard Market Market Segments, Revenue & CAGR 2026-2033</a></p>

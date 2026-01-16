@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mineral-insulated-copper-clad-cable-market-d4kpe/" target="_blank">Singapore Mineral Insulated Copper Clad Cable Market Structure & Competition</a></p>

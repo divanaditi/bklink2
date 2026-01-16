@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-security-awareness-computer-based-training-market-jkmye/" target="_blank">Japan Security Awareness Computer-Based Training Market AI Risk Landscape</a></p>

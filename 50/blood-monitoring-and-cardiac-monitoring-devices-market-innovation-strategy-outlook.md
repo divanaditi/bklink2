@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-monitoring-cardiac-devices-market-innovation-gdlpe/" target="_blank">Blood Monitoring And Cardiac Monitoring Devices Market Innovation Strategy Outlook</a></p>

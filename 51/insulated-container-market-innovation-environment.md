@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulated-container-market-innovation-environment-2nogf/" target="_blank">Insulated Container Market Innovation Environment</a></p>

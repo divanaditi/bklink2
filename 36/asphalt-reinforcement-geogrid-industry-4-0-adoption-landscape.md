@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asphalt-reinforcement-geogrid-industry-40-adoption-a0fhf/" target="_blank">Asphalt Reinforcement Geogrid Industry 4.0 Adoption Landscape</a></p>

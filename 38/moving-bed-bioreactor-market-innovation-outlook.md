@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moving-bed-bioreactor-market-innovation-outlook-npehf/" target="_blank">Moving Bed Bioreactor Market Innovation Outlook</a></p>

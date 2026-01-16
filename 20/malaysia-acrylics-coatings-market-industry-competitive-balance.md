@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-acrylics-coatings-market-industry-competitive-zdauf/" target="_blank">Malaysia Acrylics Coatings Market Industry Competitive Balance</a></p>

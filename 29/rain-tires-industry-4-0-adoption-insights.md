@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rain-tires-industry-40-adoption-insights-frost-ember-network-oqfxf/" target="_blank">Rain Tires Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plug-in-air-flow-meters-industry-40-adoption-status-esote/" target="_blank">Plug-in Air Flow Meters Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atmospheric-transmittance-meter-industry-40-adoption-cgbhf/" target="_blank">Atmospheric Transmittance Meter Industry 4.0 Adoption Outlook</a></p>

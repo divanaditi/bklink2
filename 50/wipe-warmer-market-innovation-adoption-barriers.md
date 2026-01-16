@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wipe-warmer-market-innovation-adoption-barriers-o6dqe/" target="_blank">Wipe Warmer Market Innovation Adoption Barriers</a></p>

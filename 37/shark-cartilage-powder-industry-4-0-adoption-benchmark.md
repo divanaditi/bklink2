@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shark-cartilage-powder-industry-40-adoption-benchmark-onsif/" target="_blank">Shark Cartilage Powder Industry 4.0 Adoption Benchmark</a></p>

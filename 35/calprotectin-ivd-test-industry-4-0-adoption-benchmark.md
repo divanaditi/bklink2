@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calprotectin-ivd-test-industry-40-adoption-rmwce/" target="_blank">Calprotectin Ivd Test Industry 4.0 Adoption Benchmark</a></p>

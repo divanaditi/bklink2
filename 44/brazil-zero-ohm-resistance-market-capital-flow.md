@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-zero-ohm-resistance-market-capital-flow-uk73f/" target="_blank">Brazil Zero Ohm Resistance Market Capital Flow</a></p>

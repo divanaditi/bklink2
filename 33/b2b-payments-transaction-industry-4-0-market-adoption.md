@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b2b-payments-transaction-industry-40-market-adoption-ryhgf/" target="_blank">B2b Payments Transaction Industry 4.0 Market Adoption</a></p>

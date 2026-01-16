@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-isodecyl-alcohol-market-evolution-outlook-ywsvf/" target="_blank">Latin America Isodecyl Alcohol Market Evolution and Outlook</a></p>

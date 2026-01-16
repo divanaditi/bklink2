@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photo-darkroom-chemicals-industry-40-market-adoption-trade-forecast-vzfwf/" target="_blank">Photo Darkroom Chemicals Industry 4.0 Market Adoption</a></p>

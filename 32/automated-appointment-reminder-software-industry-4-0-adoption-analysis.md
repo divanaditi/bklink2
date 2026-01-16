@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-appointment-reminder-software-industry-pw37f/" target="_blank">Automated Appointment Reminder Software Industry 4.0 Adoption Analysis</a></p>

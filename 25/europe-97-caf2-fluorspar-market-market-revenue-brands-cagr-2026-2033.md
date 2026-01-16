@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-97-caf2-fluorspar-market-revenue-brands-cagr-13myf/" target="_blank">Europe 97% CaF2 Fluorspar Market Market Revenue, Brands & CAGR 2026-2033</a></p>

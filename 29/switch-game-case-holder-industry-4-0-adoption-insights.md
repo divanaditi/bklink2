@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/switch-game-case-holder-industry-40-adoption-insights-dyoyf/" target="_blank">Switch Game Case Holder Industry 4.0 Adoption Insights</a></p>

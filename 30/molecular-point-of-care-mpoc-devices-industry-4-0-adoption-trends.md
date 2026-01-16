@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecular-point-care-mpoc-devices-industry-40-adoption-02q7f/" target="_blank">Molecular Point Of Care (mpoc) Devices Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-elastomeric-closure-components-vials-cartridges-s9rle/" target="_blank">Latin America Elastomeric Closure Components For Vials, Cartridges and Syringes Market Industry Market Competition</a></p>

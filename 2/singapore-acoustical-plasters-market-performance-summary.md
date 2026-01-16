@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-acoustical-plasters-market-performance-26s5f/" target="_blank">Singapore Acoustical Plasters Market Performance Summary</a></p>

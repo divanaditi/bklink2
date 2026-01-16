@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inverter-magnetic-particle-flaw-detector-industry-a4kje/" target="_blank">Inverter Magnetic Particle Flaw Detector Industry 4.0 Adoption Trends</a></p>

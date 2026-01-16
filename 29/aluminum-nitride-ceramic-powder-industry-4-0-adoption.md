@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-nitride-ceramic-powder-industry-40-adoption-nc3jf/" target="_blank">Aluminum Nitride Ceramic Powder Industry 4.0 Adoption</a></p>

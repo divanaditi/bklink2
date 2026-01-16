@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gate-drive-transformer-industry-40-adoption-outlook-trend-ai-lab-lqvte/" target="_blank">Gate Drive Transformer Industry 4.0 Adoption Outlook</a></p>

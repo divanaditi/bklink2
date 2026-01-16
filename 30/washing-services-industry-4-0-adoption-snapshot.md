@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/washing-services-industry-40-adoption-snapshot-qr8rf/" target="_blank">Washing Services Industry 4.0 Adoption Snapshot</a></p>

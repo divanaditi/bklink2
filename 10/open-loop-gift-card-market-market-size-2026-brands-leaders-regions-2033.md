@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-loop-gift-card-market-size-2026-brands-leaders-bzvaf/" target="_blank">Open Loop Gift Card Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

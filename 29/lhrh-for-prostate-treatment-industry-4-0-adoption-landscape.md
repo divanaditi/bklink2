@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lhrh-prostate-treatment-industry-40-adoption-31w4f/" target="_blank">Lhrh For Prostate Treatment Industry 4.0 Adoption Landscape</a></p>

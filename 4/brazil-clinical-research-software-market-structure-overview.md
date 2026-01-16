@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-clinical-research-software-market-structure-znrsf/" target="_blank">Brazil Clinical Research Software Market Structure Overview</a></p>

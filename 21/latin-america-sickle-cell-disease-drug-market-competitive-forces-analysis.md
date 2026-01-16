@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sickle-cell-disease-drug-market-yfiue/" target="_blank">Latin America Sickle Cell Disease Drug Market Competitive Forces Analysis</a></p>

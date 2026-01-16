@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liposuction-medical-suction-pump-jar-industry-40-adoption-ubgff/" target="_blank">Liposuction Medical Suction Pump Jar Industry 4.0 Adoption Benchmark</a></p>

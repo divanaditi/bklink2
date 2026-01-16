@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-cryptocurrency-mining-machine-ethical-governance-kbxff/" target="_blank">Spain Cryptocurrency Mining Machine Ethical Governance Standards</a></p>

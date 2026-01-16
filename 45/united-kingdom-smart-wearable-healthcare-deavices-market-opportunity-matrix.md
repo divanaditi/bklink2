@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smart-wearable-healthcare-deavices-ayyyf/" target="_blank">United Kingdom Smart Wearable Healthcare Deavices Market Opportunity Matrix</a></p>

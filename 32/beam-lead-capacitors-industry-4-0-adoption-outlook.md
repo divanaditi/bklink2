@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beam-lead-capacitors-industry-40-adoption-cawqf/" target="_blank">Beam Lead Capacitors Industry 4.0 Adoption Outlook</a></p>

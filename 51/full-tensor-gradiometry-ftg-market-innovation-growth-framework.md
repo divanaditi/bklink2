@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-tensor-gradiometry-ftg-market-innovation-oc6mf/" target="_blank">Full Tensor Gradiometry (ftg) Market Innovation Growth Framework</a></p>

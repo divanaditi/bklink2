@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/o-phthalic-anhydride-pa-industry-40-adoption-snapshot-9ou3f/" target="_blank">O-phthalic Anhydride (pa) Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-lethal-non-lethal-directed-energy-weapons-maiwf/" target="_blank">South Korea Lethal and Non-Lethal Directed Energy Weapons Market Strategic Rivalry Mapping</a></p>

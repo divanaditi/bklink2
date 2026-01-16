@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/key-opinion-leader-kol-e-commerce-market-size-2026-oyd2f/" target="_blank">Key Opinion Leader (KOL) E-Commerce Market Market Size 2026 | Investment, Risk & Brands 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-liquid-applied-membranes-market-regulatory-9n5ef/" target="_blank">Japan Liquid Applied Membranes Market Regulatory Framework</a></p>

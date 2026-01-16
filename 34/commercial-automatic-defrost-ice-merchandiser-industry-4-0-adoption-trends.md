@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-automatic-defrost-ice-merchandiser-industry-rmmce/" target="_blank">Commercial Automatic Defrost Ice Merchandiser Industry 4.0 Adoption Trends</a></p>

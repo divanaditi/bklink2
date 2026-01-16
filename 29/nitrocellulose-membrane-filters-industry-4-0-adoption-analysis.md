@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrocellulose-membrane-filters-industry-40-adoption-pnj1f/" target="_blank">Nitrocellulose Membrane Filters Industry 4.0 Adoption Analysis</a></p>

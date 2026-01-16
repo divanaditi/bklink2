@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-magnetic-resonance-imaging-system-industry-40-uerbf/" target="_blank">Medical Magnetic Resonance Imaging System Industry 4.0 Adoption Insights</a></p>

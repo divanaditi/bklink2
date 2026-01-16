@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-veterinary-ecg-monitor-market-environmental-innovation-2rfdf/" target="_blank">Spain Veterinary Ecg Monitor Market Environmental Innovation Outlook</a></p>

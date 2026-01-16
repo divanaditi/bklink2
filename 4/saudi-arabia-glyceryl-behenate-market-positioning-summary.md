@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-glyceryl-behenate-market-positioning-gewjf/" target="_blank">Saudi Arabia Glyceryl Behenate Market Positioning Summary</a></p>

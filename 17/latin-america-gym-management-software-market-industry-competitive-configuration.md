@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gym-management-software-market-industry-idh5e/" target="_blank">Latin America Gym Management Software Market Industry Competitive Configuration</a></p>

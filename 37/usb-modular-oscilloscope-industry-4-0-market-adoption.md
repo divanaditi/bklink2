@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/usb-modular-oscilloscope-industry-40-market-ebpnf/" target="_blank">Usb Modular Oscilloscope Industry 4.0 Market Adoption</a></p>

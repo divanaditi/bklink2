@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-x-ray-luggage-scanner-6begf/" target="_blank">Middle East and Africa Portable X-Ray Luggage Scanner Market Strategic Market Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-vegetable-extracts-industry-40-adoption-landscape-nm1hc/" target="_blank">Fruit And Vegetable Extracts Industry 4.0 Adoption Landscape</a></p>

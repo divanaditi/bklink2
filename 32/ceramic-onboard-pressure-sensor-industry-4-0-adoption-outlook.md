@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-onboard-pressure-sensor-industry-40-adoption-outlook-v12cf/" target="_blank">Ceramic Onboard Pressure Sensor Industry 4.0 Adoption Outlook</a></p>

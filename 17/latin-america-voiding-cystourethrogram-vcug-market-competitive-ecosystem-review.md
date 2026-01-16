@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-voiding-cystourethrogram-x9dje/" target="_blank">Latin America Voiding Cystourethrogram (VCUG) Market Competitive Ecosystem Review</a></p>

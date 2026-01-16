@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/converting-paper-machinery-industry-40-adoption-landscape-tyzmf/" target="_blank">Converting Paper Machinery Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-pcr-detection-systems-industry-40-adoption-yaiqf/" target="_blank">Real-time Pcr Detection Systems Industry 4.0 Adoption Status</a></p>

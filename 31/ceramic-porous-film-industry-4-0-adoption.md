@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-porous-film-industry-40-adoption-exclusive-market-brief-tfyje/" target="_blank">Ceramic Porous Film Industry 4.0 Adoption</a></p>

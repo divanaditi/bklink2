@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-grade-disinfectants-industry-6p7ie/" target="_blank">Hospital Grade Disinfectants Industry 4.0 Adoption Benchmark</a></p>

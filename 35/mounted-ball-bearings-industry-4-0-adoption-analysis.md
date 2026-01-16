@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mounted-ball-bearings-industry-40-adoption-analysis-q1daf/" target="_blank">Mounted Ball Bearings Industry 4.0 Adoption Analysis</a></p>

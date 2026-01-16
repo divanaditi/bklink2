@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-design-software-market-innovation-ngrke/" target="_blank">Battery Design Software Market Innovation Adoption Outlook</a></p>

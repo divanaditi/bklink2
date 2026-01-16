@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-magnetoresistive-sensors-market-dkokf/" target="_blank">Australia Magnetoresistive Sensors Market Strategic Summary</a></p>

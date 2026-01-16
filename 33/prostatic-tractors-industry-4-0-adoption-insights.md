@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prostatic-tractors-industry-40-adoption-insights-7wogf/" target="_blank">Prostatic Tractors Industry 4.0 Adoption Insights</a></p>

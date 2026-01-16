@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/banks-payments-market-innovation-differentiation-trends-wo2vf/" target="_blank">Banks And Payments Market Innovation Differentiation Trends</a></p>

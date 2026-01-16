@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/immunoassay-instruments-analyzers-industry-40-d6h4f/" target="_blank">Immunoassay Instruments Or Analyzers Industry 4.0 Adoption Snapshot</a></p>

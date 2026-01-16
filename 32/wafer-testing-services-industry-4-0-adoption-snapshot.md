@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-testing-services-industry-40-adoption-snapshot-n9w8f/" target="_blank">Wafer Testing Services Industry 4.0 Adoption Snapshot</a></p>

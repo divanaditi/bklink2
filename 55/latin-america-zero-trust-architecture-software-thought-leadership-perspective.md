@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-zero-trust-architecture-software-thought-pi1zf/" target="_blank">Latin America Zero Trust Architecture Software Thought Leadership Perspective</a></p>

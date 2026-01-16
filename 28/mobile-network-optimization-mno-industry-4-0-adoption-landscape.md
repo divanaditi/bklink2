@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-network-optimization-mno-industry-40-adoption-landscape-g6txf/" target="_blank">Mobile Network Optimization (mno) Industry 4.0 Adoption Landscape</a></p>

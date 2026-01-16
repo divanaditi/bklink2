@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-dosimeter-industry-40-adoption-trends-8x2af/" target="_blank">Liquid Dosimeter Industry 4.0 Adoption Trends</a></p>

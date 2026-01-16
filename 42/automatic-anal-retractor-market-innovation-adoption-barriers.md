@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-anal-retractor-market-innovation-adoption-hcrqf/" target="_blank">Automatic Anal Retractor Market Innovation Adoption Barriers</a></p>

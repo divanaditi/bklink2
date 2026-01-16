@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engineered-quartz-e-quartz-countertop-industry-59gyf/" target="_blank">Engineered Quartz (e-quartz) Countertop Industry 4.0 Market Adoption</a></p>

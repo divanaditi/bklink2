@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-big-data-analytics-defense-aerospace-market-oeiqe/" target="_blank">Latin America Big Data Analytics In Defense and Aerospace Market Competitive Dynamics Outlook</a></p>

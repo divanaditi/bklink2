@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/varicose-vein-treatment-devices-market-innovation-competitive-ktvlf/" target="_blank">Varicose Vein Treatment Devices Market Innovation Competitive Pressure</a></p>

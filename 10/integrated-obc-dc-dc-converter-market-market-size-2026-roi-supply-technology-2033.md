@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-obc-dc-dc-converter-market-size-2026-yu5hf/" target="_blank">Integrated OBC DC-DC Converter Market Market Size 2026 | ROI, Supply & Technology 2033</a></p>

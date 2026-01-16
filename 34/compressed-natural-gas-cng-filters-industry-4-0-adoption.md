@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compressed-natural-gas-cng-filters-industry-40-adoption-lexers-labs-rqr2e/" target="_blank">Compressed Natural Gas (cng) Filters Industry 4.0 Adoption</a></p>

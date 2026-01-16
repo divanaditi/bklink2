@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garden-beds-industry-40-adoption-benchmark-gz5ie/" target="_blank">Garden Beds Industry 4.0 Adoption Benchmark</a></p>

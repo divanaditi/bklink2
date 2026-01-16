@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-heavy-lift-vessel-market-demand-future-qkdkf/" target="_blank">Europe Heavy Lift Vessel Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

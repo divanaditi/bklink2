@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/limited-space-threaded-thermowell-industry-yebrf/" target="_blank">Limited Space Threaded Thermowell Industry 4.0 Adoption Trends</a></p>

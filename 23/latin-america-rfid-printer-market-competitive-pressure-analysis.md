@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rfid-printer-market-competitive-pressure-cpohf/" target="_blank">Latin America RFID Printer Market Competitive Pressure Analysis</a></p>

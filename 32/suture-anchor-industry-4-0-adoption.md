@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/suture-anchor-industry-40-adoption-5irwf/" target="_blank">Suture Anchor Industry 4.0 Adoption</a></p>

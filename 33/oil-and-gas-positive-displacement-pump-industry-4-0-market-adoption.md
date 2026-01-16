@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-positive-displacement-pump-industry-3eaxc/" target="_blank">Oil And Gas Positive Displacement Pump Industry 4.0 Market Adoption</a></p>

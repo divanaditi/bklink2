@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silane-coupling-agent-kh-164-industry-40-adoption-benchmark-y7nvf/" target="_blank">Silane Coupling Agent Kh-164 Industry 4.0 Adoption Benchmark</a></p>

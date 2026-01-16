@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-flux-cored-arc-welding-machinery-market-sustainability-2ly8f/" target="_blank">Japan Flux-cored Arc Welding Machinery Market Sustainability Strategy Trends</a></p>

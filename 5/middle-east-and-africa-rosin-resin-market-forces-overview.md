@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-rosin-resin-market-jwvff/" target="_blank">Middle East and Africa Rosin Resin Market Forces Overview</a></p>

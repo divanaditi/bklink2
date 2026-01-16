@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-levitation-bearingless-extracorporeal-fqdkf/" target="_blank">Magnetic Levitation Bearingless Extracorporeal Life-support (ecls) Blood Pump Industry 4.0 Adoption Snapshot</a></p>

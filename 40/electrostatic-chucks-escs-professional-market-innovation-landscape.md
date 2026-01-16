@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrostatic-chucks-escs-professional-market-innovation-p4lae/" target="_blank">Electrostatic Chucks (escs) Professional Market Innovation Landscape</a></p>

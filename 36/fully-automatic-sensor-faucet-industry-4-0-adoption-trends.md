@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-sensor-faucet-industry-40-adoption-trends-t779f/" target="_blank">Fully Automatic Sensor Faucet Industry 4.0 Adoption Trends</a></p>

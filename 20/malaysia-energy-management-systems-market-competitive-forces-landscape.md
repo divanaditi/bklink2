@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-energy-management-systems-market-competitive-lgamf/" target="_blank">Malaysia Energy Management Systems Market Competitive Forces Landscape</a></p>

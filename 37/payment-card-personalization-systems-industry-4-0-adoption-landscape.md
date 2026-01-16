@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/payment-card-personalization-systems-industry-40-6l1lf/" target="_blank">Payment Card Personalization Systems Industry 4.0 Adoption Landscape</a></p>

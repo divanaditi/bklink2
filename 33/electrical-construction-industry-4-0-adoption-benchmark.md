@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-construction-industry-40-adoption-benchmark-86ysf/" target="_blank">Electrical Construction Industry 4.0 Adoption Benchmark</a></p>

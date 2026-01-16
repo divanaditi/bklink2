@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-acute-care-hospital-beds-stretchers-market-dv4af/" target="_blank">Singapore Acute Care Hospital Beds and Stretchers Market Opportunity Landscape</a></p>

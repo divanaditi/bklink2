@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-system-package-sip-market-esg-impact-dynamics-42rqf/" target="_blank">Spain System In Package (sip) Market ESG Impact Dynamics</a></p>

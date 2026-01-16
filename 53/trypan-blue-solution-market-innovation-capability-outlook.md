@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trypan-blue-solution-market-innovation-capability-m1grf/" target="_blank">Trypan Blue Solution Market Innovation Capability Outlook</a></p>

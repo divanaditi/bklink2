@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-electrical-vehicle-industry-40-adoption-status-lexexd-systems-06qlf/" target="_blank">Light Electrical Vehicle Industry 4.0 Adoption Status</a></p>

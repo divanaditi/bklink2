@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-fluorescence-microarray-scanner-industry-os3ie/" target="_blank">High Performance Fluorescence Microarray Scanner Industry 4.0 Adoption Benchmark</a></p>

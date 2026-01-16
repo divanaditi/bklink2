@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mens-cotton-underwear-industry-40-adoption-snapshot-8mqhf/" target="_blank">Men's Cotton Underwear Industry 4.0 Adoption Snapshot</a></p>

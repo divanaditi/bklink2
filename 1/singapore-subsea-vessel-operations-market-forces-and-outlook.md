@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-subsea-vessel-operations-market-s2uof/" target="_blank">Singapore Subsea Vessel Operations Market Forces and Outlook</a></p>

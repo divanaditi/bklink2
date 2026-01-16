@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/helium-neon-lasers-market-innovation-c2mle/" target="_blank">Helium Neon Lasers Market Innovation Industry Outlook</a></p>

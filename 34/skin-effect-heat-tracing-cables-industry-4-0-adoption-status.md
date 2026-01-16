@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/skin-effect-heat-tracing-cables-industry-w2nte/" target="_blank">Skin-effect Heat-tracing Cables Industry 4.0 Adoption Status</a></p>

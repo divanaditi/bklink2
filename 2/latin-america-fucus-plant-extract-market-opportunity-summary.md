@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fucus-plant-extract-market-opportunity-0ippf/" target="_blank">Latin America Fucus Plant Extract Market Opportunity Summary</a></p>

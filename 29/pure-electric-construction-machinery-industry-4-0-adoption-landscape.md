@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pure-electric-construction-machinery-industry-40-adoption-rw6if/" target="_blank">Pure Electric Construction Machinery Industry 4.0 Adoption Landscape</a></p>

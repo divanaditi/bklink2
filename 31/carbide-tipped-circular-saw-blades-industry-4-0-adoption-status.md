@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbide-tipped-circular-saw-blades-industry-40-adoption-w6wre/" target="_blank">Carbide-tipped Circular Saw Blades Industry 4.0 Adoption Status</a></p>

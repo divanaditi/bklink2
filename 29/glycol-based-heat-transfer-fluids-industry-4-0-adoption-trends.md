@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycol-based-heat-transfer-fluids-industry-40-eo5if/" target="_blank">Glycol-based Heat Transfer Fluids Industry 4.0 Adoption Trends</a></p>

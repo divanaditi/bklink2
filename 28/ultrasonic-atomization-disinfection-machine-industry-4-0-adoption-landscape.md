@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-atomization-disinfection-machine-industry-jkbzf/" target="_blank">Ultrasonic Atomization Disinfection Machine Industry 4.0 Adoption Landscape</a></p>

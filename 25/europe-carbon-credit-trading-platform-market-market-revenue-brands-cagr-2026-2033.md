@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-carbon-credit-trading-platform-market-revenue-brands-v4mcf/" target="_blank">Europe Carbon Credit Trading Platform Market Market Revenue, Brands & CAGR 2026-2033</a></p>

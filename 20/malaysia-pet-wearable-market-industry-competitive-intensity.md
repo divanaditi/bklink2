@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-pet-wearable-market-industry-competitive-intensity-3ihdf/" target="_blank">Malaysia Pet Wearable Market Industry Competitive Intensity</a></p>

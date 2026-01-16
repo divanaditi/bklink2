@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ai-interactive-display-talent-skill-gaps-percepta-labs-k8ylf/" target="_blank">Australia Ai Interactive Display Talent and Skill Gaps</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bus-radial-tire-industry-40-adoption-landscape-ukejf/" target="_blank">Bus Radial Tire Industry 4.0 Adoption Landscape</a></p>

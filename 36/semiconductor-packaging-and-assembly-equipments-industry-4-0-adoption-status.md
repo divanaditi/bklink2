@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-packaging-assembly-equipments-industry-tlmof/" target="_blank">Semiconductor Packaging And Assembly Equipments Industry 4.0 Adoption Status</a></p>

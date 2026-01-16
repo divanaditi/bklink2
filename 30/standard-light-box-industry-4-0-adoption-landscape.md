@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/standard-light-box-industry-40-adoption-landscape-xzudf/" target="_blank">Standard Light Box Industry 4.0 Adoption Landscape</a></p>

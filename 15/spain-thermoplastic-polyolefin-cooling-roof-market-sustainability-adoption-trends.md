@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-thermoplastic-polyolefin-cooling-roof-market-blxnf/" target="_blank">Spain Thermoplastic Polyolefin Cooling Roof Market Sustainability Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-door-lock-system-industry-40-adoption-status-3ze1f/" target="_blank">Electrical Door-lock System Industry 4.0 Adoption Status</a></p>

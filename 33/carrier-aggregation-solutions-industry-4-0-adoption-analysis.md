@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carrier-aggregation-solutions-industry-40-adoption-illpf/" target="_blank">Carrier Aggregation Solutions Industry 4.0 Adoption Analysis</a></p>

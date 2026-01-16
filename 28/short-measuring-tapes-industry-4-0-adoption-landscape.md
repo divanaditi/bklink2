@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/short-measuring-tapes-industry-40-adoption-landscape-fsmpf/" target="_blank">Short Measuring Tapes Industry 4.0 Adoption Landscape</a></p>

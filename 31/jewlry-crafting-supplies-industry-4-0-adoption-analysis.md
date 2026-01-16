@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jewlry-crafting-supplies-industry-40-adoption-analysis-fn89e/" target="_blank">Jewlry Crafting Supplies Industry 4.0 Adoption Analysis</a></p>

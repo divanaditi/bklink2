@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-sol-gel-coatings-market-industry-power-4sanf/" target="_blank">South Korea Sol-Gel Coatings Market Industry Market Power</a></p>

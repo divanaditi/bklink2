@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ptz-cameras-market-industry-competition-adc7f/" target="_blank">Brazil PTZ Cameras Market Industry Competition Trends</a></p>

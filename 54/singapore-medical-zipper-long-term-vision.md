@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-medical-zipper-long-term-vision-ll1ec/" target="_blank">Singapore Medical Zipper Long-Term Vision</a></p>

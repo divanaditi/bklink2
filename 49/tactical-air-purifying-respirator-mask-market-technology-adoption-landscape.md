@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tactical-air-purifying-respirator-mask-market-technology-gwx8f/" target="_blank">Tactical Air-purifying Respirator Mask Market Technology Adoption Landscape</a></p>

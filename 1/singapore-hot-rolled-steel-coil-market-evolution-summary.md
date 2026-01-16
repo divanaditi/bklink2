@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hot-rolled-steel-coil-market-evolution-summary-v0o0f/" target="_blank">Singapore Hot Rolled Steel Coil Market Evolution Summary</a></p>

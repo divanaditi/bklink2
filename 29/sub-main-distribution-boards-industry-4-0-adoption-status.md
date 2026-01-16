@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sub-main-distribution-boards-industry-40-adoption-status-gcyaf/" target="_blank">Sub Main Distribution Boards Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/facial-mask-sensitive-skin-industry-40-adoption-z0o2e/" target="_blank">Facial Mask For Sensitive Skin Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-brazed-plate-heat-exchangers-market-strategic-b5ltf/" target="_blank">Singapore Brazed Plate Heat Exchangers Market Strategic Rivalry Mapping</a></p>

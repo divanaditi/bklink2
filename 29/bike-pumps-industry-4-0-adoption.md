@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bike-pumps-industry-40-adoption-dynamic-insight-network-f2srf/" target="_blank">Bike Pumps Industry 4.0 Adoption</a></p>

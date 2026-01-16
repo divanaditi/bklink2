@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ship-sonar-systems-yzzaf/" target="_blank">Middle East and Africa Ship Sonar Systems Market Landscape Overview</a></p>

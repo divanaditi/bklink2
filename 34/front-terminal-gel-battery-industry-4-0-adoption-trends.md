@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/front-terminal-gel-battery-industry-40-adoption-trends-nmz9e/" target="_blank">Front Terminal Gel Battery Industry 4.0 Adoption Trends</a></p>

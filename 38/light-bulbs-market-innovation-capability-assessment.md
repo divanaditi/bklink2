@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-bulbs-market-innovation-capability-assessment-chbqf/" target="_blank">Light Bulbs Market Innovation Capability Assessment</a></p>

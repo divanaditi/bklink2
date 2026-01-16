@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyglucose-injection-industry-40-adoption-outlook-o3rhf/" target="_blank">Polyglucose Injection Industry 4.0 Adoption Outlook</a></p>

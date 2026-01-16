@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-channel-management-market-innovation-re7cf/" target="_blank">Hotel Channel Management Market Innovation Industry Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-personal-safety-equipment-industry-40-adoption-3w8kf/" target="_blank">Mining Personal Safety Equipment Industry 4.0 Adoption Status</a></p>

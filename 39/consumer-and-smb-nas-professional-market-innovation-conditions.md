@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-smb-nas-professional-market-innovation-ceo2e/" target="_blank">Consumer And Smb Nas Professional Market Innovation Conditions</a></p>

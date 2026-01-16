@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-positron-emission-tomography-pet-market-segments-nvgpe/" target="_blank">Europe Positron Emission Tomography (PET) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

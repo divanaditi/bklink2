@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-adhesives-sealants-industry-40-adoption-trends-datanestle-vtv8f/" target="_blank">Packaging Adhesives And Sealants Industry 4.0 Adoption Trends</a></p>

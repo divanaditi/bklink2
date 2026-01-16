@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooling-weighted-blanket-tree-napper-industry-40-5lf1e/" target="_blank">Cooling Weighted Blanket (tree Napper) Industry 4.0 Adoption Benchmark</a></p>

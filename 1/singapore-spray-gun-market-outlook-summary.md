@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-spray-gun-market-outlook-summary-vn0yf/" target="_blank">Singapore Spray Gun Market Outlook Summary</a></p>

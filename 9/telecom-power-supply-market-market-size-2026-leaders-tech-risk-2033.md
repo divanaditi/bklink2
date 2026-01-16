@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telecom-power-supply-market-size-2026-leaders-tech-risk-c3c7f/" target="_blank">Telecom Power Supply Market Market Size 2026 | Leaders, Tech & Risk 2033</a></p>

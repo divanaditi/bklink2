@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-corona-resistant-grade-pi-films-thought-leadership-vlphf/" target="_blank">Brazil Corona Resistant Grade Pi Films Thought Leadership Perspective</a></p>

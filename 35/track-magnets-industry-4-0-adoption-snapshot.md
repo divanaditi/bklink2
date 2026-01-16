@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/track-magnets-industry-40-adoption-snapshot-yyrwe/" target="_blank">Track Magnets Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/signal-processing-equipment-industry-40-adoption-3bzpf/" target="_blank">Signal Processing Equipment Industry 4.0 Adoption Insights</a></p>

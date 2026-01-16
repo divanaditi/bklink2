@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-algae-oil-gel-candy-market-innovation-technology-uhwne/" target="_blank">Functional Algae Oil Gel Candy Market Innovation Technology Impact</a></p>

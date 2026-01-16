@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-diabetic-neuropathy-treatment-drug-funding-actlf/" target="_blank">Brazil Diabetic Neuropathy Treatment Drug Funding and Capital Trends</a></p>

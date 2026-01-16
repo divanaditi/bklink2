@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-glass-fiber-industry-40-adoption-jtdmf/" target="_blank">High-performance Glass Fiber Industry 4.0 Adoption Status</a></p>

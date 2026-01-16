@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trunking-system-industry-40-adoption-analysis-pulselogic-research-0gcse/" target="_blank">Trunking System Industry 4.0 Adoption Analysis</a></p>

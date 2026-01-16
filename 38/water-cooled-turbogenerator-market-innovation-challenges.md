@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-cooled-turbogenerator-market-innovation-challenges-o0e8f/" target="_blank">Water Cooled Turbogenerator Market Innovation Challenges</a></p>

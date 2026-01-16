@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-health-insurance-platforms-market-strategic-ltnhf/" target="_blank">Brazil Health Insurance Platforms Market Strategic Implications</a></p>

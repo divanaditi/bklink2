@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mine-cooling-system-market-segments-demand-tms6e/" target="_blank">Europe Mine Cooling System Market Market Segments, Demand & CAGR 2026-2033</a></p>

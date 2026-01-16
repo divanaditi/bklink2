@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-alpha-testing-solution-market-competitive-d2v2e/" target="_blank">Latin America Alpha Testing Solution Market Competitive Ecosystem Mapping</a></p>

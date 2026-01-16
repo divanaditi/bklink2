@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-meta-universe-analysis-platform-rnmpf/" target="_blank">Canada Meta Universe Analysis Platform Market Sustainability Dynamics</a></p>

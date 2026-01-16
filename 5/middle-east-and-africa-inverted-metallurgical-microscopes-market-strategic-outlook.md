@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-inverted-metallurgical-microscopes-qgmxf/" target="_blank">Middle East and Africa Inverted Metallurgical Microscopes Market Strategic Outlook</a></p>

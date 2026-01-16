@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-detection-monitoring-equipment-industry-hvnvf/" target="_blank">Radiation Detection And Monitoring Equipment Industry 4.0 Adoption</a></p>

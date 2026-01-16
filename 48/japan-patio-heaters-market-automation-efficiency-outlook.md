@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-patio-heaters-market-automation-efficiency-ihf8e/" target="_blank">Japan Patio Heaters Market Automation Efficiency Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-dynamic-application-security-fu3qe/" target="_blank">Latin America Dynamic Application Security Testing DAST Market Industry Competitive Dynamics</a></p>

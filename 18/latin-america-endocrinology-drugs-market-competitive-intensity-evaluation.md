@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-endocrinology-drugs-market-competitive-intensity-gudbe/" target="_blank">Latin America Endocrinology Drugs Market Competitive Intensity Evaluation</a></p>

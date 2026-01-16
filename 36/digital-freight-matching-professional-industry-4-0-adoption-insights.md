@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-freight-matching-professional-gvzdf/" target="_blank">Digital Freight Matching Professional Industry 4.0 Adoption Insights</a></p>

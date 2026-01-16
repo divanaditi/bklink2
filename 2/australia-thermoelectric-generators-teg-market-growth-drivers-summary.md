@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-thermoelectric-generatorsteg-market-growth-ivkzf/" target="_blank">Australia Thermoelectric Generators(TEG) Market Growth Drivers Summary</a></p>

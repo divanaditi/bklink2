@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chloro-6-4-fluorophenylnicotinonitrile-cas-31776-83-7-4viie/" target="_blank">2-chloro-6-(4-fluorophenyl)nicotinonitrile Cas 31776-83-7 Market Innovation Growth</a></p>

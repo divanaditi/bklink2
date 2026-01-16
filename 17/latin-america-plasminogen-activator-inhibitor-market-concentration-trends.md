@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plasminogen-activator-inhibitor-market-iwise/" target="_blank">Latin America Plasminogen Activator Inhibitor Market Concentration Trends</a></p>

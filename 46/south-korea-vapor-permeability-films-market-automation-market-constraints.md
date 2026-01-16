@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vapor-permeability-films-market-automation-owcee/" target="_blank">South Korea Vapor Permeability Films Market Automation Market Constraints</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leather-drivers-gloves-industry-40-adoption-status-quantynz-network-rumqf/" target="_blank">Leather Driver's Gloves Industry 4.0 Adoption Status</a></p>

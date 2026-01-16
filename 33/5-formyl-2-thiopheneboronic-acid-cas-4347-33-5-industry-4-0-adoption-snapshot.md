@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-formyl-2-thiopheneboronic-acid-cas-4347-33-5-edw7f/" target="_blank">5-formyl-2-thiopheneboronic Acid Cas 4347-33-5 Industry 4.0 Adoption Snapshot</a></p>

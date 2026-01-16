@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bangladesh-construction-market-size-2026-2fwue/" target="_blank">Bangladesh Construction Market Market Size 2026 | Demand, Brands & Investment 2033</a></p>

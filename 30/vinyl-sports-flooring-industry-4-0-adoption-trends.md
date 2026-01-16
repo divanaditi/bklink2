@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vinyl-sports-flooring-industry-40-adoption-j1dpe/" target="_blank">Vinyl Sports Flooring Industry 4.0 Adoption Trends</a></p>

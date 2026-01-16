@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-skiing-clothes-market-outlook-8lhqf/" target="_blank">Latin America Skiing Clothes Market Outlook and Implications</a></p>

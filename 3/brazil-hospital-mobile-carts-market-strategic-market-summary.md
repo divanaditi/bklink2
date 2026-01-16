@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hospital-mobile-carts-market-strategic-summary-ipt1f/" target="_blank">Brazil Hospital Mobile Carts Market Strategic Market Summary</a></p>

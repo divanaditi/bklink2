@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/password-management-tools-software-industry-40-adoption-l4lsf/" target="_blank">Password Management Tools And Software Industry 4.0 Adoption Landscape</a></p>

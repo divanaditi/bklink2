@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canned-yellow-peach-fruit-industry-40-market-adoption-m15qe/" target="_blank">Canned Yellow Peach Fruit Industry 4.0 Market Adoption</a></p>

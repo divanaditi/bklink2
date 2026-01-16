@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-calorimeter-industry-40-adoption-insights-cptff/" target="_blank">Automatic Calorimeter Industry 4.0 Adoption Insights</a></p>

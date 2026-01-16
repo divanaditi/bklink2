@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wedding-jewelry-market-competitive-dynamics-snapshot-ta4if/" target="_blank">Brazil Wedding Jewelry Market Competitive Dynamics Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-booster-industry-40-adoption-status-nettrend-analytics-ftk2e/" target="_blank">Hydraulic Booster Industry 4.0 Adoption Status</a></p>

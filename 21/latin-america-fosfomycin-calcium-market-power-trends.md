@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fosfomycin-calcium-market-power-ntnqe/" target="_blank">Latin America Fosfomycin Calcium Market Power Trends</a></p>

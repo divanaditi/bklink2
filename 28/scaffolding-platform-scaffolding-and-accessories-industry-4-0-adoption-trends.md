@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scaffolding-platform-accessories-industry-40-adoption-nsodf/" target="_blank">Scaffolding Platform (scaffolding And Accessories) Industry 4.0 Adoption Trends</a></p>

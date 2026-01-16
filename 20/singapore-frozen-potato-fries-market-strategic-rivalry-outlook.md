@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-frozen-potato-fries-market-strategic-rivalry-hb51f/" target="_blank">Singapore Frozen Potato Fries Market Strategic Rivalry Outlook</a></p>

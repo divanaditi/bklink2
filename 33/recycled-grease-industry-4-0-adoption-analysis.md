@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recycled-grease-industry-40-adoption-analysis-axexa-lexiq-solutions-qtb3f/" target="_blank">Recycled Grease Industry 4.0 Adoption Analysis</a></p>

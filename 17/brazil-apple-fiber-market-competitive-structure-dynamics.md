@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-apple-fiber-market-competitive-structure-dynamics-bpdde/" target="_blank">Brazil Apple Fiber Market Competitive Structure Dynamics</a></p>

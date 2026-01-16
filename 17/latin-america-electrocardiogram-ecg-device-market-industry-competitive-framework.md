@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electrocardiogram-ecg-device-market-aojxe/" target="_blank">Latin America Electrocardiogram ECG Device Market Industry Competitive Framework</a></p>

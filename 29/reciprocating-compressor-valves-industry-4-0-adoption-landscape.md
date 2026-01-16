@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reciprocating-compressor-valves-industry-40-adoption-9rmjf/" target="_blank">Reciprocating Compressor Valves Industry 4.0 Adoption Landscape</a></p>

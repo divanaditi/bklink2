@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nb-emergency-button-industry-40-adoption-status-nexyni-group-nqs9f/" target="_blank">Nb Emergency Button Industry 4.0 Adoption Status</a></p>

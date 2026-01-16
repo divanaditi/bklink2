@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/din-rail-accessories-industry-40-adoption-insights-vahye/" target="_blank">Din Rail Accessories Industry 4.0 Adoption Insights</a></p>

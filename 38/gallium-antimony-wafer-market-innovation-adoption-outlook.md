@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gallium-antimony-wafer-market-innovation-adoption-41iqf/" target="_blank">Gallium Antimony Wafer Market Innovation Adoption Outlook</a></p>

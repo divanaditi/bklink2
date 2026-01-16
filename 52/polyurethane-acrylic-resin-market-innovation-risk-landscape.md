@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyurethane-acrylic-resin-market-innovation-risk-dwgqe/" target="_blank">Polyurethane Acrylic Resin Market Innovation Risk Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/omnichannel-solutions-professional-industry-40-adoption-zvizf/" target="_blank">Omnichannel Solutions Professional Industry 4.0 Adoption Benchmark</a></p>

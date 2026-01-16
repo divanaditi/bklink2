@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-imaging-instrument-market-growth-summary-kmbqf/" target="_blank">Brazil Medical Imaging Instrument Market Growth Summary</a></p>

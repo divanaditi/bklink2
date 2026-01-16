@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-reactor-mechanical-market-8ommf/" target="_blank">United Arab Emirates (UAE) Reactor Mechanical Market Decarbonization Pathways</a></p>

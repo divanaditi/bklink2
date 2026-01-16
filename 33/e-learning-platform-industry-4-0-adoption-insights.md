@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-learning-platform-industry-40-adoption-insights-jp5pf/" target="_blank">E-learning Platform Industry 4.0 Adoption Insights</a></p>

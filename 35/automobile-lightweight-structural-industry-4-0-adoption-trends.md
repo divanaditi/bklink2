@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automobile-lightweight-structural-industry-40-adoption-trends-tpebe/" target="_blank">Automobile Lightweight Structural Industry 4.0 Adoption Trends</a></p>

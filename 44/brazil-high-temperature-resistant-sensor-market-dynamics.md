@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-temperature-resistant-sensor-market-6s08f/" target="_blank">Brazil High Temperature Resistant Sensor Market Dynamics</a></p>

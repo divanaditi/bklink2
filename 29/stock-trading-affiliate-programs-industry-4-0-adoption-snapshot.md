@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stock-trading-affiliate-programs-industry-40-adoption-2bwff/" target="_blank">Stock Trading Affiliate Programs Industry 4.0 Adoption Snapshot</a></p>

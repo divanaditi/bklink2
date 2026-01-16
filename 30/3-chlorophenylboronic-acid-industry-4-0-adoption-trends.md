@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-chlorophenylboronic-acid-industry-40-adoption-bonzf/" target="_blank">3-chlorophenylboronic Acid Industry 4.0 Adoption Trends</a></p>

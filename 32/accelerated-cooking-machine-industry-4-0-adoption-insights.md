@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/accelerated-cooking-machine-industry-40-7ml1f/" target="_blank">Accelerated Cooking Machine Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-electric-detonator-market-growth-implications-1fgzf/" target="_blank">Singapore Industrial Electric Detonator Market Growth and Implications</a></p>

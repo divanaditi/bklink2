@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-forklift-trucks-market-ai-driven-competitive-advantage-nap6e/" target="_blank">Japan Forklift Trucks Market AI-Driven Competitive Advantage</a></p>

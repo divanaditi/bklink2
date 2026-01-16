@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-investigation-report-chinese-apixaban-market-lgwpf/" target="_blank">Europe Investigation Report On Chinese Apixaban Market Supply</a></p>

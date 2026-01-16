@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-geothermal-energy-market-segments-revenue-uri2e/" target="_blank">Europe Geothermal Energy Market Market Segments, Revenue & CAGR 2026-2033</a></p>

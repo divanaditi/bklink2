@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/20um-single-frequency-fiber-laser-industry-40-adoption-nx8df/" target="_blank">2.0um Single Frequency Fiber Laser Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chest-upright-freezer-industry-40-adoption-insights-tm8ne/" target="_blank">Chest And Upright Freezer Industry 4.0 Adoption Insights</a></p>

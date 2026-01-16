@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-boards-misc-market-innovation-fruhf/" target="_blank">Embedded Boards Misc Market Innovation Acceleration</a></p>

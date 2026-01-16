@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-maritime-satellite-communication-market-size-yombf/" target="_blank">Asia-Pacific Maritime Satellite Communication Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

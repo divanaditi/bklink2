@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-narrowband-iot-nb-iot-chipset-market-segments-9hoye/" target="_blank">Europe Narrowband IoT (NB-IoT) Chipset Market Market Segments, Revenue & CAGR 2026-2033</a></p>

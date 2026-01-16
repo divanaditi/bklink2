@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-travel-wholesaler-market-innovation-readiness-miypf/" target="_blank">Business Travel For Travel Wholesaler Market Innovation Readiness</a></p>

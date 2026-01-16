@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-conductor-electronic-cable-industry-40-adoption-hfmnf/" target="_blank">Multi-conductor Electronic Cable Industry 4.0 Adoption Trends</a></p>

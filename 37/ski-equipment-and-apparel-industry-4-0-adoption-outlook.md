@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ski-equipment-apparel-industry-40-adoption-outlook-6tnhf/" target="_blank">Ski Equipment And Apparel Industry 4.0 Adoption Outlook</a></p>

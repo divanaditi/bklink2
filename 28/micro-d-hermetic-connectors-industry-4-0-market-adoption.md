@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-d-hermetic-connectors-industry-40-market-adoption-wr46f/" target="_blank">Micro-d Hermetic Connectors Industry 4.0 Market Adoption</a></p>

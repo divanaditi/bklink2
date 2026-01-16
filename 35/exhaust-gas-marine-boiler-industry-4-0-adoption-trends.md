@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exhaust-gas-marine-boiler-industry-40-adoption-pjcne/" target="_blank">Exhaust Gas Marine Boiler Industry 4.0 Adoption Trends</a></p>

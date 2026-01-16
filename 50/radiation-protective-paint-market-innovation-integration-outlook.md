@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-protective-paint-market-innovation-integration-ic41e/" target="_blank">Radiation Protective Paint Market Innovation Integration Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oral-mucositis-industry-40-adoption-landscape-buyermind-research-gncxf/" target="_blank">Oral Mucositis Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-software-market-size-2026-assessment-supply-investment-1si3f/" target="_blank">Solar Software Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

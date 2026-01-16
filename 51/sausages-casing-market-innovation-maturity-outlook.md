@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sausages-casing-market-innovation-maturity-outlook-rnghf/" target="_blank">Sausages Casing Market Innovation Maturity Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ipad-pos-systems-market-bqvjf/" target="_blank">Middle East and Africa iPad POS Systems Market Evolution and Outlook</a></p>

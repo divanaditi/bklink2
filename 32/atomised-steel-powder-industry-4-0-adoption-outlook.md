@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atomised-steel-powder-industry-40-adoption-outlook-pxcif/" target="_blank">Atomised Steel Powder Industry 4.0 Adoption Outlook</a></p>

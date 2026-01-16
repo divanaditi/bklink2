@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-metadata-management-services-market-fajbe/" target="_blank">Latin America Metadata Management Services Market Structure Snapshot</a></p>

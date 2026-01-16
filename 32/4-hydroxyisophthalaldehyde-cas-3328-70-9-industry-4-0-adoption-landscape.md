@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-hydroxyisophthalaldehyde-cas-3328-70-9-industry-rmayf/" target="_blank">4-hydroxyisophthalaldehyde Cas 3328-70-9 Industry 4.0 Adoption Landscape</a></p>

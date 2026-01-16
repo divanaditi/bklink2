@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrological-monitoring-equipment-market-innovation-loihf/" target="_blank">Hydrological Monitoring Equipment Market Innovation Intensity Analysis</a></p>

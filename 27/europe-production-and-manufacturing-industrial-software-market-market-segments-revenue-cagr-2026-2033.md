@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-production-manufacturing-industrial-jf42f/" target="_blank">Europe Production and Manufacturing Industrial Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

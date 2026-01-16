@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-ic-temperature-sensor-industry-40-adoption-mqu4e/" target="_blank">Digital Ic Temperature Sensor Industry 4.0 Adoption Analysis</a></p>

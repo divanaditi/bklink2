@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-transceivers-market-environmental-ww0bf/" target="_blank">South Korea Mobile Transceivers Market Environmental Pressure Analysis</a></p>

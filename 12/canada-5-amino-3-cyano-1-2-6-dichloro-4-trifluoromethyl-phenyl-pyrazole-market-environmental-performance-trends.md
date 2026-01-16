@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-5-amino-3-cyano-1-26-dichloro-4-trifluoromethyl-phenyl-5rnvf/" target="_blank">Canada 5-amino-3-cyano-1- (2,6-dichloro-4-trifluoromethyl-phenyl) Pyrazole Market Environmental Performance Trends</a></p>

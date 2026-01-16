@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butyl-cellosolvebcs-industry-40-adoption-analysis-pixel-peaks-kl0of/" target="_blank">Butyl Cellosolve(bcs) Industry 4.0 Adoption Analysis</a></p>

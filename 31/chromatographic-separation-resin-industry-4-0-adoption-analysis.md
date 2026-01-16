@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chromatographic-separation-resin-industry-40-adoption-voy2e/" target="_blank">Chromatographic Separation Resin Industry 4.0 Adoption Analysis</a></p>

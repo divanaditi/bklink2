@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coating-use-polyisocyanate-industry-40-adoption-status-aggye/" target="_blank">Coating Use Polyisocyanate Industry 4.0 Adoption Status</a></p>

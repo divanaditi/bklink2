@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-data-governance-platform-market-valuation-kdlpf/" target="_blank">North America Data Governance Platform Market Valuation Trends</a></p>

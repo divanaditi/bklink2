@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vanilla-seed-market-competitive-framework-k8x3f/" target="_blank">Singapore Vanilla Seed Market Competitive Framework Overview</a></p>

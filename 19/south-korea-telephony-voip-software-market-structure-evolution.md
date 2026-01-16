@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-telephonyvoip-software-market-structure-evolution-asamf/" target="_blank">South Korea Telephony/VOIP Software Market Structure Evolution</a></p>

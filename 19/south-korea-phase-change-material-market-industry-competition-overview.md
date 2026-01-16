@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-phase-change-material-market-industry-0eqnf/" target="_blank">South Korea Phase Change Material Market Industry Competition Overview</a></p>

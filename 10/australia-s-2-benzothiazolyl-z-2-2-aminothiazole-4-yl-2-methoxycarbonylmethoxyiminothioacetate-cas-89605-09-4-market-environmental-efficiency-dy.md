@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-s-2-benzothiazolyl-z-2-2-aminothiazole-4-yl-2-methoxycarbonylmethoxyiminothioacetate-po9mf/" target="_blank">Australia (s)-2-benzothiazolyl (z)-2-(2-aminothiazole-4-yl)-2-methoxycarbonylmethoxyiminothioacetate Cas 89605-09-4 Market Environmental Efficiency Dy</a></p>

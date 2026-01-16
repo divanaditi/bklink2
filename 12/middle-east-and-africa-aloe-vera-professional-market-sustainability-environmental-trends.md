@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-aloe-vera-professional-market-sustainability-i4cof/" target="_blank">Middle East and Africa Aloe Vera Professional Market Sustainability & Environmental Trends</a></p>

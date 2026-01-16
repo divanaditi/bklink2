@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wearable-medical-market-leadership-dynamics-l7x5f/" target="_blank">Malaysia Wearable Medical Market Leadership Dynamics</a></p>

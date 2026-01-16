@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crew-transfer-vessel-windfarm-professional-industry-viyyf/" target="_blank">Crew Transfer Vessel For Windfarm Professional Industry 4.0 Adoption Benchmark</a></p>

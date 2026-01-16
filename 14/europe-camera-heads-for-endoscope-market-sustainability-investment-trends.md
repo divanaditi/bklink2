@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-camera-heads-endoscope-market-sustainability-dhfze/" target="_blank">Europe Camera Heads For Endoscope Market Sustainability Investment Trends</a></p>

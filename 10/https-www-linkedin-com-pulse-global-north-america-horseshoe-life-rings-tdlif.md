@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/global-north-america-horseshoe-life-rings-tdlif/" target="_blank">https://www.linkedin.com/pulse/global-north-america-horseshoe-life-rings-tdlif/</a></p>

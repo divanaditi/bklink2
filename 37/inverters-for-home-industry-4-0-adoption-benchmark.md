@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inverters-home-industry-40-adoption-benchmark-bright-sky-market-fncvf/" target="_blank">Inverters For Home Industry 4.0 Adoption Benchmark</a></p>

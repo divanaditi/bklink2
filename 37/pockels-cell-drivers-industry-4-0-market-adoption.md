@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pockels-cell-drivers-industry-40-market-adoption-esg-market-impact-to8sf/" target="_blank">Pockels Cell Drivers Industry 4.0 Market Adoption</a></p>

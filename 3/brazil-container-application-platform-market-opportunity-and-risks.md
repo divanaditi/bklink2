@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-container-application-platform-market-opportunity-p8b8f/" target="_blank">Brazil Container Application Platform Market Opportunity and Risks</a></p>

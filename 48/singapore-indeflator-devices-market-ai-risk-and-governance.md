@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indeflator-devices-market-ai-risk-aar5f/" target="_blank">Singapore Indeflator Devices Market AI Risk and Governance</a></p>

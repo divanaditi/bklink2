@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-interactive-textiles-market-fragmentation-7tzzf/" target="_blank">Brazil Interactive Textiles Market Fragmentation Analysis</a></p>

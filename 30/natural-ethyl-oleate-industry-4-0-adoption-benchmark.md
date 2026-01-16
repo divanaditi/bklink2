@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-ethyl-oleate-industry-40-adoption-eka5f/" target="_blank">Natural Ethyl Oleate Industry 4.0 Adoption Benchmark</a></p>

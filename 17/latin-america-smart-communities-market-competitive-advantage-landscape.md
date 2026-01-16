@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-communities-market-competitive-advantage-yadie/" target="_blank">Latin America Smart Communities Market Competitive Advantage Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-calorie-popsicles-industry-40-adoption-nfc0f/" target="_blank">Low Calorie Popsicles Industry 4.0 Adoption Outlook</a></p>

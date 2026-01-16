@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touch-probes-industry-market-innovation-acceleration-t1pgf/" target="_blank">Touch Probes Industry Market Innovation Acceleration</a></p>

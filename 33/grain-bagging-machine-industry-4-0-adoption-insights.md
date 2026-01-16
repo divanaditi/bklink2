@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grain-bagging-machine-industry-40-adoption-insights-bbovf/" target="_blank">Grain Bagging Machine Industry 4.0 Adoption Insights</a></p>

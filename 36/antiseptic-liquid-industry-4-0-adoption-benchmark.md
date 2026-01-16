@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antiseptic-liquid-industry-40-adoption-benchmark-axusd-axon-group-nwiif/" target="_blank">Antiseptic Liquid Industry 4.0 Adoption Benchmark</a></p>

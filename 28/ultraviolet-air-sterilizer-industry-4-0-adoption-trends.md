@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultraviolet-air-sterilizer-industry-40-adoption-2337f/" target="_blank">Ultraviolet Air Sterilizer Industry 4.0 Adoption Trends</a></p>

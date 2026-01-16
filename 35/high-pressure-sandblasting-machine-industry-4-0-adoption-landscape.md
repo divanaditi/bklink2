@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-sandblasting-machine-industry-40-adoption-fmjke/" target="_blank">High Pressure Sandblasting Machine Industry 4.0 Adoption Landscape</a></p>

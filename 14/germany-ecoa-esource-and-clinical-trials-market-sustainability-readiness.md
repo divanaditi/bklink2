@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ecoa-esource-clinical-trials-market-sustainability-7ncbe/" target="_blank">Germany Ecoa, Esource And Clinical Trials Market Sustainability Readiness</a></p>

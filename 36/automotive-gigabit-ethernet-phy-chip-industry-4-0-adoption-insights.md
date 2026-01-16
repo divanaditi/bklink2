@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-gigabit-ethernet-phy-chip-industry-rgcof/" target="_blank">Automotive Gigabit Ethernet Phy Chip Industry 4.0 Adoption Insights</a></p>

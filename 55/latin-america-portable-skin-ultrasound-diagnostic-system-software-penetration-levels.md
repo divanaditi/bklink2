@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-skin-ultrasound-diagnostic-jq8pf/" target="_blank">Latin America Portable Skin Ultrasound Diagnostic System Software Penetration Levels</a></p>

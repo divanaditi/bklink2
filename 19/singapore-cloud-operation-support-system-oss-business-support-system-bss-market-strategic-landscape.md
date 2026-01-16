@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cloud-operation-support-system-oss-business-0hljf/" target="_blank">Singapore cloud Operation Support System OSS Business Support System BSS Market Strategic Landscape</a></p>

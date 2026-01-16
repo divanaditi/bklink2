@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1471013-pentaazatridecane-cas-112-57-2-industry-40-adoption-9emtf/" target="_blank">1,4,7,10,13-pentaazatridecane Cas 112-57-2 Industry 4.0 Adoption Status</a></p>

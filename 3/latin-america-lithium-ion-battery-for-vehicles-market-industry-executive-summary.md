@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lithium-ion-battery-vehicles-market-pk0if/" target="_blank">Latin America Lithium ion Battery for Vehicles Market Industry Executive Summary</a></p>

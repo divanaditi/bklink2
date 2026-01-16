@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-locator-radio-beacon-industry-boklf/" target="_blank">Personal Locator Radio Beacon Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tricyclazole-industry-40-adoption-benchmark-ddyre/" target="_blank">Tricyclazole Industry 4.0 Adoption Benchmark</a></p>

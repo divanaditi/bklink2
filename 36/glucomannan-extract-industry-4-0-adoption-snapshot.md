@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glucomannan-extract-industry-40-adoption-snapshot-5g5rf/" target="_blank">Glucomannan Extract Industry 4.0 Adoption Snapshot</a></p>

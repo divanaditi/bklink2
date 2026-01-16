@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-instrument-panel-industry-40-adoption-koq3f/" target="_blank">Automotive Instrument Panel Industry 4.0 Adoption Landscape</a></p>

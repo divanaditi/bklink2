@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mosquito-killer-zapper-market-environmental-o9rpf/" target="_blank">South Korea Mosquito Killer Zapper Market Environmental Resource Intensity</a></p>

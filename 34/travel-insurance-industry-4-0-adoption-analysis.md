@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/travel-insurance-industry-40-adoption-analysis-pwxqf/" target="_blank">Travel Insurance Industry 4.0 Adoption Analysis</a></p>

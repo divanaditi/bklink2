@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chain-deoxidizer-industry-40-adoption-landscape-researchgrove-xmtwe/" target="_blank">Chain Deoxidizer Industry 4.0 Adoption Landscape</a></p>

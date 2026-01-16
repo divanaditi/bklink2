@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-explosion-speaker-phone-market-environmental-0lf6e/" target="_blank">Germany Explosion Speaker Phone Market Environmental Benchmarking</a></p>

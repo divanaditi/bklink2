@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rose-hip-oil-cas-84603-93-0-professional-market-dp5me/" target="_blank">Rose Hip Oil (cas 84603-93-0) Professional Market Innovation Adoption Trends</a></p>

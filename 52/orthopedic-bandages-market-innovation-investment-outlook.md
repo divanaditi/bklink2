@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-bandages-market-innovation-investment-outlook-vjyke/" target="_blank">Orthopedic Bandages Market Innovation Investment Outlook</a></p>

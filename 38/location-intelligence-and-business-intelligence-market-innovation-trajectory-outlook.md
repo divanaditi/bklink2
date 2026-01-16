@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/location-intelligence-business-market-innovation-qapff/" target="_blank">Location Intelligence And Business Intelligence Market Innovation Trajectory Outlook</a></p>

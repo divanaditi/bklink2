@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maritime-information-industry-40-adoption-status-don4f/" target="_blank">Maritime Information Industry 4.0 Adoption Status</a></p>

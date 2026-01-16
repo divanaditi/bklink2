@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-end-kvm-over-ip-professional-industry-l55vf/" target="_blank">Low-end Kvm Over Ip Professional Industry 4.0 Adoption Status</a></p>

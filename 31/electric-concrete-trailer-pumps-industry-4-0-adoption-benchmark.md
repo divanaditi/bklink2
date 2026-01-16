@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-concrete-trailer-pumps-industry-40-adoption-benchmark-ywtne/" target="_blank">Electric Concrete Trailer Pumps Industry 4.0 Adoption Benchmark</a></p>

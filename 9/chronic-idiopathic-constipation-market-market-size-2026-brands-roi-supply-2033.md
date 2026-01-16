@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chronic-idiopathic-constipation-market-size-2026-ylm8e/" target="_blank">Chronic Idiopathic Constipation Market Market Size 2026 | Brands, ROI & Supply 2033</a></p>

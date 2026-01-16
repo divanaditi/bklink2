@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scroll-dry-pump-industry-40-adoption-outlook-growthprismmindsethub-5rbcf/" target="_blank">Scroll Dry Pump Industry 4.0 Adoption Outlook</a></p>

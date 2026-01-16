@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mini-elliptical-trainer-industry-40-adoption-benchmark-b5lxf/" target="_blank">Mini Elliptical Trainer Industry 4.0 Adoption Benchmark</a></p>

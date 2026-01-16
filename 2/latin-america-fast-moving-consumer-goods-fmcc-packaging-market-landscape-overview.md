@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fast-moving-consumer-goods-fmcc-packaging-w1dkf/" target="_blank">Latin America Fast Moving Consumer Goods (FMCC) Packaging Market Landscape Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-refractometer-industry-40-adoption-outlook-llxjf/" target="_blank">Integrated Refractometer Industry 4.0 Adoption Outlook</a></p>

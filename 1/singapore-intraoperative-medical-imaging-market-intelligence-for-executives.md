@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-intraoperative-medical-imaging-market-zcnmf/" target="_blank">Singapore Intraoperative Medical Imaging Market Intelligence for Executives</a></p>

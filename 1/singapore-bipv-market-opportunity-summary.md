@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bipv-market-opportunity-summary-4cepf/" target="_blank">Singapore BIPV Market Opportunity Summary</a></p>

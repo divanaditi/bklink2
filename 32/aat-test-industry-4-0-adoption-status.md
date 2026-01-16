@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aat-test-industry-40-adoption-status-cultureshiftgraphiq-k9cmf/" target="_blank">Aat Test Industry 4.0 Adoption Status</a></p>

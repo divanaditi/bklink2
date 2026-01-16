@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-composite-current-collectors-tutxf/" target="_blank">United States Composite Current Collectors For Battery Market Environmental Footprint Outlook</a></p>

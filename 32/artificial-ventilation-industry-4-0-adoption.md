@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-ventilation-industry-40-adoption-growthtrack-insights-fz1xf/" target="_blank">Artificial Ventilation Industry 4.0 Adoption</a></p>

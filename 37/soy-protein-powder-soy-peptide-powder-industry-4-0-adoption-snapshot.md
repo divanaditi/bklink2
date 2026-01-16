@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soy-protein-powdersoy-peptide-powder-industry-40-adoption-fsikf/" target="_blank">Soy Protein Powder(soy Peptide Powder) Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surface-mounted-door-closer-industry-40-adoption-wrt7f/" target="_blank">Surface Mounted Door Closer Industry 4.0 Adoption Insights</a></p>

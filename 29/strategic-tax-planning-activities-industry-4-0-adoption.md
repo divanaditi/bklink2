@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strategic-tax-planning-activities-industry-40-adoption-egm8f/" target="_blank">Strategic Tax Planning Activities Industry 4.0 Adoption</a></p>

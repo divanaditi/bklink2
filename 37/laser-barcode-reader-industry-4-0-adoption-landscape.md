@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-barcode-reader-industry-40-adoption-landscape-v8snc/" target="_blank">Laser Barcode Reader Industry 4.0 Adoption Landscape</a></p>

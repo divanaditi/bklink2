@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mercury-removal-industry-40-adoption-insights-ytnaf/" target="_blank">Mercury Removal Industry 4.0 Adoption Insights</a></p>

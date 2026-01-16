@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-ethylcarbazole-cas-86-28-2-industry-40-adoption-landscape-6c1nf/" target="_blank">N-ethylcarbazole Cas 86-28-2 Industry 4.0 Adoption Landscape</a></p>

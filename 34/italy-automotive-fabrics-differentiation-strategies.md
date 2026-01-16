@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-automotive-fabrics-differentiation-strategies-lexers-global-g36ce/" target="_blank">Italy Automotive Fabrics Differentiation Strategies</a></p>

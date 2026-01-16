@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dry-feed-supplement-industry-40-adoption-landscape-o1o0f/" target="_blank">Dry Feed Supplement Industry 4.0 Adoption Landscape</a></p>

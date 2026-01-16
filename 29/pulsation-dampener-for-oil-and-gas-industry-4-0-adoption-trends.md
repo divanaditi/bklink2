@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulsation-dampener-oil-gas-industry-40-adoption-trends-dcctf/" target="_blank">Pulsation Dampener For Oil And Gas Industry 4.0 Adoption Trends</a></p>

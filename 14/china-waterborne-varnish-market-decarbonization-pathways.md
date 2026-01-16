@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-waterborne-varnish-market-decarbonization-e9jlf/" target="_blank">China Waterborne Varnish Market Decarbonization Pathways</a></p>

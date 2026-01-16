@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-elevators-industry-40-adoption-trendscape-analytics-vv1rf/" target="_blank">Marine Elevators Industry 4.0 Adoption</a></p>

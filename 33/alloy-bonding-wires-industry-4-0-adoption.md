@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alloy-bonding-wires-industry-40-adoption-marketmind-reports-lab-5locf/" target="_blank">Alloy Bonding Wires Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crazy-lace-agate-industry-40-adoption-boz6e/" target="_blank">Crazy Lace Agate Industry 4.0 Adoption Analysis</a></p>

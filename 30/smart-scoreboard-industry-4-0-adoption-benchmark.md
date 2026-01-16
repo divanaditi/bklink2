@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-scoreboard-industry-40-adoption-benchmark-optialj-group-w700f/" target="_blank">Smart Scoreboard Industry 4.0 Adoption Benchmark</a></p>

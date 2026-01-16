@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mahjong-machines-market-innovation-challenges-rydte/" target="_blank">Mahjong Machines Market Innovation Challenges</a></p>

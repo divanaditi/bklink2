@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-sternum-fixation-system-industry-40-adoption-status-b08kf/" target="_blank">Titanium Sternum Fixation System Industry 4.0 Adoption Status</a></p>

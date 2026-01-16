@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-fixed-lubrication-pump-sme-adoption-a9i1f/" target="_blank">Australia Fixed Lubrication Pump SME Adoption Landscape</a></p>

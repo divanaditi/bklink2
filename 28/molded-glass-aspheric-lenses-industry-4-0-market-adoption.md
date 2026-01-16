@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molded-glass-aspheric-lenses-industry-40-market-50tff/" target="_blank">Molded Glass Aspheric Lenses Industry 4.0 Market Adoption</a></p>

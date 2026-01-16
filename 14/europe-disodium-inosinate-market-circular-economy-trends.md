@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-disodium-inosinate-market-circular-e3yce/" target="_blank">Europe Disodium Inosinate Market Circular Economy Trends</a></p>

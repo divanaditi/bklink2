@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-fine-mist-sprayers-industry-40-adoption-insights-eddhe/" target="_blank">Cosmetic Fine Mist Sprayers Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-outdoor-electric-travel-trailer-2geff/" target="_blank">Latin America Outdoor Electric Travel Trailer Partnership Ecosystem</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-on-demand-services-industry-40-adoption-r93nf/" target="_blank">Online On-demand Services Industry 4.0 Adoption Landscape</a></p>

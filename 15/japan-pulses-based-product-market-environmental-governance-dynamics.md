@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-pulses-based-product-market-environmental-governance-7syhf/" target="_blank">Japan Pulses Based Product Market Environmental Governance Dynamics</a></p>

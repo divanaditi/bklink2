@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-center-managed-services-industry-40-adoption-xhp1e/" target="_blank">Data Center Managed Services Industry 4.0 Adoption Analysis</a></p>

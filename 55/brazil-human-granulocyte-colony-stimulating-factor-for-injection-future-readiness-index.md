@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-human-granulocyte-colony-stimulating-factor-injection-20hcf/" target="_blank">Brazil Human Granulocyte Colony-stimulating Factor For Injection Future Readiness Index</a></p>

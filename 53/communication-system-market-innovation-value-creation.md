@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/communication-system-market-innovation-value-creation-75dye/" target="_blank">Communication System Market Innovation Value Creation</a></p>

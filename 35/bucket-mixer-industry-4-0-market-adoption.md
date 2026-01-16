@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bucket-mixer-industry-40-market-adoption-retailsight-analytics-ewiee/" target="_blank">Bucket Mixer Industry 4.0 Market Adoption</a></p>

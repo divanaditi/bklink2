@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermatological-phototherapy-lamp-industry-40-adoption-outlook-wsxqe/" target="_blank">Dermatological Phototherapy Lamp Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-superfast-charging-battery-cells-cloud-uz3ac/" target="_blank">Malaysia Superfast Charging Battery Cells Cloud Infrastructure Adoption</a></p>

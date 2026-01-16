@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-financial-management-tools-market-automation-aab0e/" target="_blank">Singapore IT Financial Management Tools Market Automation Market Evolution</a></p>

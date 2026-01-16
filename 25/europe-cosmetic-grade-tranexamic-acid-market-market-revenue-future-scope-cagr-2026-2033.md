@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cosmetic-grade-tranexamic-acid-market-revenue-future-zws3f/" target="_blank">Europe Cosmetic Grade Tranexamic Acid Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hot-stamping-foils-market-performance-summary-kz9ff/" target="_blank">Singapore Hot Stamping Foils Market Performance Summary</a></p>

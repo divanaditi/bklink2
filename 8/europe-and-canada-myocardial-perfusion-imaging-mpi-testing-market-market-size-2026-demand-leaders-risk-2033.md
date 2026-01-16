@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-canada-myocardial-perfusion-imaging-egb7e/" target="_blank">Europe And Canada Myocardial Perfusion Imaging (MPI) Testing Market Market Size 2026 | Demand, Leaders & Risk 2033</a></p>

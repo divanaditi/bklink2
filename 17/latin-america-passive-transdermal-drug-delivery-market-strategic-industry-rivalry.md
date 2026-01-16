@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-passive-transdermal-drug-delivery-market-akjke/" target="_blank">Latin America Passive Transdermal Drug Delivery Market Strategic Industry Rivalry</a></p>

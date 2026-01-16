@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-stand-alone-power-emergency-tatif/" target="_blank">Middle East and Africa Stand-alone Power Emergency Lighting Market Competition</a></p>

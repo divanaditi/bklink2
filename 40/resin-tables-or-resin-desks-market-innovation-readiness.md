@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-tables-desks-market-innovation-readiness-futurefocus-market-np5cf/" target="_blank">Resin Tables Or Resin Desks Market Innovation Readiness</a></p>

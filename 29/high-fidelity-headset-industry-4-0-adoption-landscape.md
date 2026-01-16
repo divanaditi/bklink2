@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-fidelity-headset-industry-40-adoption-landscape-oifif/" target="_blank">High-fidelity Headset Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-integrated-circuit-tester-ict-ufhof/" target="_blank">Europe Integrated Circuit Tester (ICT) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

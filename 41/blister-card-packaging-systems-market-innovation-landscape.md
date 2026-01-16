@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blister-card-packaging-systems-market-innovation-fp3xf/" target="_blank">Blister Card Packaging Systems Market Innovation Landscape</a></p>

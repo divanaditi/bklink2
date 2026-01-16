@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ozonizers-module-industry-40-adoption-status-przyf/" target="_blank">Ozonizers Module Industry 4.0 Adoption Status</a></p>

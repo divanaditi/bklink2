@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/abrasive-cut-off-wheel-industry-40-adoption-outlook-d5p7f/" target="_blank">Abrasive Cut Off Wheel Industry 4.0 Adoption Outlook</a></p>

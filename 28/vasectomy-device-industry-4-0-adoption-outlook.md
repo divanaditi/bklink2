@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vasectomy-device-industry-40-adoption-outlook-stratedge-insights-2kfuf/" target="_blank">Vasectomy Device Industry 4.0 Adoption Outlook</a></p>

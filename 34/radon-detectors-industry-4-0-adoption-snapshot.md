@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radon-detectors-industry-40-adoption-snapshot-nextlevel-clicks-x-pi2mf/" target="_blank">Radon Detectors Industry 4.0 Adoption Snapshot</a></p>

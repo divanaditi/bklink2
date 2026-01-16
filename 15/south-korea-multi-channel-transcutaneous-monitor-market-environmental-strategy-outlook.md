@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-multi-channel-transcutaneous-nkx0f/" target="_blank">South Korea Multi-channel Transcutaneous Monitor Market Environmental Strategy Outlook</a></p>

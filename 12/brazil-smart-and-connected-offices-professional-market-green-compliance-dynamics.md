@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-connected-offices-professional-market-idqof/" target="_blank">Brazil Smart And Connected Offices Professional Market Green Compliance Dynamics</a></p>

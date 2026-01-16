@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absorbing-dyes-industry-40-adoption-outlook-insightzenith-edwvf/" target="_blank">Absorbing Dyes Industry 4.0 Adoption Outlook</a></p>

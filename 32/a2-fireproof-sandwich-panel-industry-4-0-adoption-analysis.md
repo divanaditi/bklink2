@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/a2-fireproof-sandwich-panel-industry-40-adoption-analysis-uxu5f/" target="_blank">A2 Fireproof Sandwich Panel Industry 4.0 Adoption Analysis</a></p>

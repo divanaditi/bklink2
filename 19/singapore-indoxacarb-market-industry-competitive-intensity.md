@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-indoxacarb-market-industry-competitive-intensity-h0onf/" target="_blank">Singapore Indoxacarb Market Industry Competitive Intensity</a></p>

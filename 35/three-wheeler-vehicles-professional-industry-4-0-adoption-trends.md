@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-wheeler-vehicles-professional-industry-40-adoption-ogwaf/" target="_blank">Three-wheeler Vehicles Professional Industry 4.0 Adoption Trends</a></p>

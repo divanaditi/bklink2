@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/benzylpenicillin-sodium-industry-40-adoption-trevalytix-npf9f/" target="_blank">Benzylpenicillin Sodium Industry 4.0 Adoption</a></p>

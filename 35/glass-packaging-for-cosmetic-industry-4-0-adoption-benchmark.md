@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-packaging-cosmetic-industry-40-adoption-xjfve/" target="_blank">Glass Packaging For Cosmetic Industry 4.0 Adoption Benchmark</a></p>

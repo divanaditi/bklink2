@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hot-rolled-steel-market-performance-squcf/" target="_blank">Latin America Hot Rolled Steel Market Performance Perspective</a></p>

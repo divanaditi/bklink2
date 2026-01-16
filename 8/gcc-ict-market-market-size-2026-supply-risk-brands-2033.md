@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gcc-ict-market-size-2026-supply-risk-brands-hsxle/" target="_blank">GCC ICT Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

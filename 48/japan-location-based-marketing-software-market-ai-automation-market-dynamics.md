@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-location-based-marketing-software-market-2c4fe/" target="_blank">Japan Location Based Marketing Software Market AI & Automation Market Dynamics</a></p>

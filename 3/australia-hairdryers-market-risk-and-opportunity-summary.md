@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hairdryers-market-risk-opportunity-summary-quantalx-group-s6sif/" target="_blank">Australia Hairdryers Market Risk and Opportunity Summary</a></p>

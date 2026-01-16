@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydromassage-bed-industry-40-adoption-trends-statix-solutions-tiwwf/" target="_blank">Hydromassage Bed Industry 4.0 Adoption Trends</a></p>

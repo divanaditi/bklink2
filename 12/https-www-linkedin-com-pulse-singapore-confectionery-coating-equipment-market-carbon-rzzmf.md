@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-confectionery-coating-equipment-market-carbon-rzzmf/" target="_blank">https://www.linkedin.com/pulse/singapore-confectionery-coating-equipment-market-carbon-rzzmf/</a></p>

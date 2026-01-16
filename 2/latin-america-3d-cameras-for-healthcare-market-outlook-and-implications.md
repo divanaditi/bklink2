@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3d-cameras-healthcare-market-outlook-implications-havhf/" target="_blank">Latin America 3D Cameras for Healthcare Market Outlook and Implications</a></p>

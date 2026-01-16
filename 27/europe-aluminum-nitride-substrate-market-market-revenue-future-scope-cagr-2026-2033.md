@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aluminum-nitride-substrate-market-revenue-kkbkf/" target="_blank">Europe Aluminum Nitride Substrate Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

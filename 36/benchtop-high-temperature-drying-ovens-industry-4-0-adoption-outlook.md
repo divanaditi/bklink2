@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/benchtop-high-temperature-drying-ovens-industry-40-0czjf/" target="_blank">Benchtop High Temperature Drying Ovens Industry 4.0 Adoption Outlook</a></p>

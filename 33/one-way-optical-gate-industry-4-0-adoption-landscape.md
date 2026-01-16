@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/one-way-optical-gate-industry-40-adoption-landscape-i8vvf/" target="_blank">One-way Optical Gate Industry 4.0 Adoption Landscape</a></p>

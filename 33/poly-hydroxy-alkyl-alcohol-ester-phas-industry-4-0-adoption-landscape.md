@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poly-hydroxy-alkyl-alcohol-esterphas-industry-40-adoption-ernyf/" target="_blank">Poly Hydroxy Alkyl Alcohol Ester(phas) Industry 4.0 Adoption Landscape</a></p>

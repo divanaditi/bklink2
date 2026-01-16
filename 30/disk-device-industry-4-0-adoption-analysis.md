@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disk-device-industry-40-adoption-analysis-optiiql-axon-global-kqsyf/" target="_blank">Disk Device Industry 4.0 Adoption Analysis</a></p>

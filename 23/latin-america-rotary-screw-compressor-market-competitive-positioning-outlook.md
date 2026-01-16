@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rotary-screw-compressor-market-competitive-wyjbf/" target="_blank">Latin America Rotary-screw Compressor Market Competitive Positioning Outlook</a></p>

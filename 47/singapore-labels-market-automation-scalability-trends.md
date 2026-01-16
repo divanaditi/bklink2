@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-labels-market-automation-scalability-trends-psvce/" target="_blank">Singapore Labels Market Automation Scalability Trends</a></p>

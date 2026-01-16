@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-436nm-g-line-photoresists-market-tn5sf/" target="_blank">Middle East and Africa 436nm G-line Photoresists Market Evolution</a></p>

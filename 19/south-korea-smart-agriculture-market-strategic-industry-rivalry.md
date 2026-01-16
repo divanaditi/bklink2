@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-smart-agriculture-market-strategic-industry-wp4pf/" target="_blank">South Korea Smart Agriculture Market Strategic Industry Rivalry</a></p>

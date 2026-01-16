@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-data-acquisition-systems-market-industry-competition-yrnle/" target="_blank">Australia Data Acquisition Systems Market Industry Competition Trends</a></p>

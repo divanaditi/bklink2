@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concrete-truck-mixer-pump-market-innovation-outlook-lexiqg-systems-okf0e/" target="_blank">Concrete Truck-mixer Concrete Pump Market Innovation Outlook</a></p>

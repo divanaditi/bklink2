@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/variable-reluctance-market-innovation-adoption-outlook-e6ntf/" target="_blank">Variable Reluctance Market Innovation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbial-incubator-industry-40-adoption-status-sentient-metrics-mvluf/" target="_blank">Microbial Incubator Industry 4.0 Adoption Status</a></p>

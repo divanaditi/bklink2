@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/o-tert-butyl-phenol-otbp-industry-40-adoption-snapshot-o6dif/" target="_blank">O-tert-butyl Phenol (otbp) Industry 4.0 Adoption Snapshot</a></p>

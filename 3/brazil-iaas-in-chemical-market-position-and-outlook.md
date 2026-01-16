@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-iaas-chemical-market-position-outlook-lexexo-analytics-xm6rf/" target="_blank">Brazil IaaS in Chemical Market Position and Outlook</a></p>

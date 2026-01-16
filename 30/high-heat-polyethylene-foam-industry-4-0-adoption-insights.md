@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-heat-polyethylene-foam-industry-vffhf/" target="_blank">High Heat Polyethylene Foam Industry 4.0 Adoption Insights</a></p>

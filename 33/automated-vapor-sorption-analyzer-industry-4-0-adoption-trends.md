@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automated-vapor-sorption-analyzer-industry-40-adoption-mastf/" target="_blank">Automated Vapor Sorption Analyzer Industry 4.0 Adoption Trends</a></p>

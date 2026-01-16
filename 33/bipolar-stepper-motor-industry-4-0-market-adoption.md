@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bipolar-stepper-motor-industry-40-market-adoption-buvbf/" target="_blank">Bipolar Stepper Motor Industry 4.0 Market Adoption</a></p>

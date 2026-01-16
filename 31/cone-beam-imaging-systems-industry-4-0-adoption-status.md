@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cone-beam-imaging-systems-industry-40-adoption-status-juzxe/" target="_blank">Cone Beam Imaging Systems Industry 4.0 Adoption Status</a></p>

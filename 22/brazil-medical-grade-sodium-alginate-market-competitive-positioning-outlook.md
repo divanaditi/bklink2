@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-grade-sodium-alginate-market-xzqyf/" target="_blank">Brazil Medical Grade Sodium Alginate Market Competitive Positioning Outlook</a></p>

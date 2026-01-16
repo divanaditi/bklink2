@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-laboratory-label-industry-40-adoption-ljy6f/" target="_blank">Healthcare And Laboratory Label Industry 4.0 Adoption Status</a></p>

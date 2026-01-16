@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/folding-hatch-covers-industry-40-market-adoption-ohfxf/" target="_blank">Folding Hatch Covers Industry 4.0 Market Adoption</a></p>

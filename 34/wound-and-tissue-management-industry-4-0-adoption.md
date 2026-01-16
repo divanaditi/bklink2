@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wound-tissue-management-industry-40-adoption-ryuif/" target="_blank">Wound And Tissue Management Industry 4.0 Adoption</a></p>

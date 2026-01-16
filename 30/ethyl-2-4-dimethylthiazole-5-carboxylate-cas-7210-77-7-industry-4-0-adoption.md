@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-24-dimethylthiazole-5-carboxylate-cas-7210-77-7-industry-w6aaf/" target="_blank">Ethyl 2,4-dimethylthiazole-5-carboxylate Cas 7210-77-7 Industry 4.0 Adoption</a></p>

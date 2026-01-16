@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-unmanned-aircraft-systems-market-competitive-gqvsf/" target="_blank">South Korea Unmanned Aircraft Systems Market Competitive Maturity Outlook</a></p>

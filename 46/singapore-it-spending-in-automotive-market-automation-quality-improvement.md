@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-spending-automotive-market-automation-quality-vbwne/" target="_blank">Singapore IT Spending in Automotive Market Automation Quality Improvement</a></p>

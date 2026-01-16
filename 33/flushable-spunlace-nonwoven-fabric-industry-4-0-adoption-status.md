@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flushable-spunlace-nonwoven-fabric-industry-40-ywhhf/" target="_blank">Flushable Spunlace Nonwoven Fabric Industry 4.0 Adoption Status</a></p>

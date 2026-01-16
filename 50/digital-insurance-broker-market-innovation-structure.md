@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-insurance-broker-market-innovation-yd3he/" target="_blank">Digital Insurance Broker Market Innovation Structure</a></p>

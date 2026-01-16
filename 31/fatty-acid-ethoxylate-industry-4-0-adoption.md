@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fatty-acid-ethoxylate-industry-40-adoption-lexiqh-network-fet8e/" target="_blank">Fatty Acid Ethoxylate Industry 4.0 Adoption</a></p>

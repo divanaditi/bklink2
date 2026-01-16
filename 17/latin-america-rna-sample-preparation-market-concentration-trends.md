@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rna-sample-preparation-market-concentration-vqrze/" target="_blank">Latin America RNA Sample Preparation Market Concentration Trends</a></p>

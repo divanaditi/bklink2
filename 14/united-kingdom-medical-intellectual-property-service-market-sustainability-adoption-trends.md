@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-medical-intellectual-property-6pawe/" target="_blank">United Kingdom Medical Intellectual Property Service Market Sustainability Adoption Trends</a></p>

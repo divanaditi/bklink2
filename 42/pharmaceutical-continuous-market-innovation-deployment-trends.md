@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-continuous-market-innovation-deployment-ezpmf/" target="_blank">Pharmaceutical Continuous Market Innovation Deployment Trends</a></p>

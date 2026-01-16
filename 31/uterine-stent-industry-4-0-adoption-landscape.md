@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uterine-stent-industry-40-adoption-landscape-lexexc-holdings-bnzpe/" target="_blank">Uterine Stent Industry 4.0 Adoption Landscape</a></p>

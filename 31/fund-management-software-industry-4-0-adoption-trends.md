@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fund-management-software-industry-40-adoption-3h4fe/" target="_blank">Fund Management Software Industry 4.0 Adoption Trends</a></p>

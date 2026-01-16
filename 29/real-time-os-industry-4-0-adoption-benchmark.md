@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-os-industry-40-adoption-benchmark-optionu-analytics-ltpjf/" target="_blank">Real-time Os Industry 4.0 Adoption Benchmark</a></p>

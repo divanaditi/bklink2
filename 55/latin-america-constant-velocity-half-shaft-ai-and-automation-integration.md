@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-constant-velocity-half-shaft-ai-automation-djfaf/" target="_blank">Latin America Constant Velocity Half Shaft AI and Automation Integration</a></p>

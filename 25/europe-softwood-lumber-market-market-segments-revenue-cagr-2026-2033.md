@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-softwood-lumber-market-segments-revenue-cagr-hobqf/" target="_blank">Europe Softwood Lumber Market Market Segments, Revenue & CAGR 2026-2033</a></p>

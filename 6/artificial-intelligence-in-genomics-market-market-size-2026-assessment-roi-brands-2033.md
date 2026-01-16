@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-intelligence-genomics-market-size-2026-ljasf/" target="_blank">Artificial Intelligence In Genomics Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

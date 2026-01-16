@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-blockchain-decentralized-identity-market-environmental-cnaff/" target="_blank">United States Blockchain Decentralized Identity Market Environmental Impact Intelligence</a></p>

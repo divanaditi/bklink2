@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-character-motion-capture-market-intelligent-8hume/" target="_blank">Singapore Character Motion Capture Market Intelligent Automation Trends</a></p>

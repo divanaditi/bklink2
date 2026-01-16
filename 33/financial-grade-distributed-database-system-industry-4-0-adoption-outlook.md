@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/financial-grade-distributed-database-system-industry-dvh0f/" target="_blank">Financial Grade Distributed Database System Industry 4.0 Adoption Outlook</a></p>

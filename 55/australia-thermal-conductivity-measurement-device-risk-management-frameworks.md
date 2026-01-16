@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-thermal-conductivity-measurement-device-87lef/" target="_blank">Australia Thermal Conductivity Measurement Device Risk Management Frameworks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/men-clothing-subscription-boxes-service-industry-autmf/" target="_blank">Men Clothing Subscription Boxes Service Industry 4.0 Adoption Trends</a></p>

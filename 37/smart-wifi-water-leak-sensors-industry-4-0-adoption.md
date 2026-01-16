@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-wifi-water-leak-sensors-industry-40-adoption-knq5f/" target="_blank">Smart Wifi Water Leak Sensors Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garden-forks-industry-40-adoption-snapshot-research-reactor-avtbe/" target="_blank">Garden Forks Industry 4.0 Adoption Snapshot</a></p>

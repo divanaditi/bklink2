@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensitive-data-discovery-software-professional-industry-zuymf/" target="_blank">Sensitive Data Discovery Software Professional Industry 4.0 Adoption Snapshot</a></p>

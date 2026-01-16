@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-telecom-operations-managements-ai-automation-lq72e/" target="_blank">Italy Telecom Operations Managements AI and Automation Integration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermatological-laser-industry-40-adoption-snapshot-percepta-labs-eigwf/" target="_blank">Dermatological Laser Industry 4.0 Adoption Snapshot</a></p>

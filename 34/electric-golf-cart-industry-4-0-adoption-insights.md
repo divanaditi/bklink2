@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-golf-cart-industry-40-adoption-insights-bnnie/" target="_blank">Electric Golf Cart Industry 4.0 Adoption Insights</a></p>

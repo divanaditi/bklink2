@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearable-blood-glucose-monitoring-systems-industry-40-mqaaf/" target="_blank">Wearable Blood Glucose Monitoring Systems Industry 4.0 Adoption Analysis</a></p>

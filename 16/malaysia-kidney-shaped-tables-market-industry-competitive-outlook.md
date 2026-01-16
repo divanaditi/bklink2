@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-kidney-shaped-tables-market-industry-competitive-nwrjf/" target="_blank">Malaysia Kidney Shaped Tables Market Industry Competitive Outlook</a></p>

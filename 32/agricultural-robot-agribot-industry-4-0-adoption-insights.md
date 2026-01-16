@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-robot-agribot-industry-40-adoption-9r83f/" target="_blank">Agricultural Robot (agribot) Industry 4.0 Adoption Insights</a></p>

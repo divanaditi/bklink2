@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oral-glucose-powder-industry-40-adoption-6fxsf/" target="_blank">Oral Glucose Powder Industry 4.0 Adoption Benchmark</a></p>

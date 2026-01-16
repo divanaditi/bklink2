@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/functional-safety-automotive-industry-40-adoption-akwyf/" target="_blank">Functional Safety In Automotive Industry 4.0 Adoption Snapshot</a></p>

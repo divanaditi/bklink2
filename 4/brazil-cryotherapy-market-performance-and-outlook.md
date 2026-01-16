@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cryotherapy-market-performance-outlook-aqtvf/" target="_blank">Brazil Cryotherapy Market Performance and Outlook</a></p>

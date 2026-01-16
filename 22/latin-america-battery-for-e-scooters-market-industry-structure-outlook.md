@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-battery-e-scooters-market-industry-structure-oo5ve/" target="_blank">Latin America Battery for E-scooters Market Industry Structure Outlook</a></p>

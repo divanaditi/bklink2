@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hand-trucks-market-industry-power-dynamics-dxbxf/" target="_blank">Brazil Hand Trucks Market Industry Power Dynamics</a></p>

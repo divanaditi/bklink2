@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyridine-3-boronic-acid-industry-40-adoption-snapshot-iy9xf/" target="_blank">Pyridine-3-boronic Acid Industry 4.0 Adoption Snapshot</a></p>

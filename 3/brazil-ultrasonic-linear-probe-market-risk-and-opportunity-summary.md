@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ultrasonic-linear-probe-market-risk-opportunity-2yuuf/" target="_blank">Brazil Ultrasonic Linear Probe Market Risk and Opportunity Summary</a></p>

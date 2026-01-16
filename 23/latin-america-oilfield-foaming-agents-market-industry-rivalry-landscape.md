@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oilfield-foaming-agents-market-industry-svjkf/" target="_blank">Latin America Oilfield Foaming Agents Market Industry Rivalry Landscape</a></p>

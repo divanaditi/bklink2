@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-top-drive-systems-market-qvbue/" target="_blank">Latin America Electric Top Drive Systems Market Competitive Advantage Mapping</a></p>

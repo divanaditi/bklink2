@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-pv-tracker-market-3kn6f/" target="_blank">Latin America Solar PV Tracker Market Competitive Maturity Assessment</a></p>

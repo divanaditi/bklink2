@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-vibration-sensor-industry-40-adoption-wsbof/" target="_blank">Smart Vibration Sensor Industry 4.0 Adoption Snapshot</a></p>

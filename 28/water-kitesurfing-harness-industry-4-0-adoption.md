@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-kitesurfing-harness-industry-40-adoption-icyif/" target="_blank">Water Kitesurfing Harness Industry 4.0 Adoption</a></p>

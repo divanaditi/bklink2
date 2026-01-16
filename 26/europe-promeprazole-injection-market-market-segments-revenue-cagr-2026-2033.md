@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-promeprazole-injection-market-segments-revenue-vkhae/" target="_blank">Europe Promeprazole Injection Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-acne-medication-market-competitive-structure-6v66e/" target="_blank">Latin America Acne Medication Market Competitive Structure Outlook</a></p>

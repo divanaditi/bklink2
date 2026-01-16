@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-3-3-4-fluorophenyl-1-1-methylethyl-1h-indol-sct5f/" target="_blank">(e)-3-[3'-(4"-fluorophenyl)-1'-(1"-methylethyl)-1h-indol-2"-yl]-2-propnal Cas 93957-50-7 Industry 4.0 Adoption Landscape</a></p>

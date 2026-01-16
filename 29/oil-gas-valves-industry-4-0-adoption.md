@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-valves-industry-40-adoption-apex-catalyst-market-tutlf/" target="_blank">Oil & Gas Valves Industry 4.0 Adoption</a></p>

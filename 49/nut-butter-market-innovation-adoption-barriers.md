@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nut-butter-market-innovation-adoption-barriers-synthmarket-analysis-67suf/" target="_blank">Nut Butter Market Innovation Adoption Barriers</a></p>

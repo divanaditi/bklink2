@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-embedded-vision-cameras-market-competitive-zng5f/" target="_blank">Brazil Embedded Vision Cameras Market Competitive Structure Dynamics</a></p>

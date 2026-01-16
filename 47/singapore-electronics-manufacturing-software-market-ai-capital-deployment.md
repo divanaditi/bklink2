@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electronics-manufacturing-software-market-ai-rxrde/" target="_blank">Singapore Electronics Manufacturing Software Market AI Capital Deployment</a></p>

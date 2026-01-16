@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermo-shaker-incubators-industry-40-adoption-nk0tf/" target="_blank">Thermo Shaker Incubators Industry 4.0 Adoption Outlook</a></p>

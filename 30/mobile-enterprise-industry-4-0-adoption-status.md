@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-enterprise-industry-40-adoption-status-webwizards-solutions-pe49f/" target="_blank">Mobile Enterprise Industry 4.0 Adoption Status</a></p>

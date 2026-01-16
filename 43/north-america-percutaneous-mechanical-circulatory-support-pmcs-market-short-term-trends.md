@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-percutaneous-mechanical-circulatory-support-ckxxf/" target="_blank">North America Percutaneous Mechanical Circulatory Support (pmcs) Market Short-Term Trends</a></p>

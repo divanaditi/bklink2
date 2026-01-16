@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-texture-industry-40-adoption-analysis-erjtf/" target="_blank">Food Texture Industry 4.0 Adoption Analysis</a></p>

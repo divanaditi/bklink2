@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushless-cordless-drills-industry-40-adoption-ueumf/" target="_blank">Brushless Cordless Drills Industry 4.0 Adoption Insights</a></p>

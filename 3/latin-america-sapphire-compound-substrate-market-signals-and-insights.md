@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sapphire-compound-substrate-market-signals-ptfvf/" target="_blank">Latin America Sapphire Compound Substrate Market Signals and Insights</a></p>

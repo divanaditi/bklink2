@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bunnchinn-market-innovation-forces-marketpulsex-market-analysis-kuyof/" target="_blank">Bunnchinn Market Innovation Forces</a></p>

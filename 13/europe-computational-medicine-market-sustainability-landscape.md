@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-computational-medicine-market-sustainability-mn2se/" target="_blank">Europe Computational Medicine Market Sustainability Landscape</a></p>

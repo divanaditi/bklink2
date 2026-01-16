@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cinema-market-innovation-strategy-outlook-nxfhf/" target="_blank">Cinema Market Innovation Strategy Outlook</a></p>

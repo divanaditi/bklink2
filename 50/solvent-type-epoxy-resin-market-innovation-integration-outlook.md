@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solvent-type-epoxy-resin-market-innovation-integration-hcl5e/" target="_blank">Solvent Type Epoxy Resin Market Innovation Integration Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cell-culture-market-segments-revenue-cagr-ex3ef/" target="_blank">Europe Cell Culture Market Market Segments, Revenue & CAGR 2026-2033</a></p>

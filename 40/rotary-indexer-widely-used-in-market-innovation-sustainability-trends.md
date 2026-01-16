@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-indexer-widely-used-market-innovation-sustainability-45nxf/" target="_blank">Rotary Indexer Widely Used In Market Innovation Sustainability Trends</a></p>

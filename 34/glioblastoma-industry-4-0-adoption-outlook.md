@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glioblastoma-industry-40-adoption-outlook-optiiqx-axex-solutions-alprf/" target="_blank">Glioblastoma Industry 4.0 Adoption Outlook</a></p>

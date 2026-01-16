@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-dust-collector-industry-40-adoption-benchmark-1asnc/" target="_blank">Laser Dust Collector Industry 4.0 Adoption Benchmark</a></p>

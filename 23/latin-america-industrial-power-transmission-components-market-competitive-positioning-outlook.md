@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-power-transmission-components-u8s0f/" target="_blank">Latin America Industrial Power Transmission Components Market Competitive Positioning Outlook</a></p>

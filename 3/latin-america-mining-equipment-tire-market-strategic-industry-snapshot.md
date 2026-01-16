@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mining-equipment-tire-market-strategic-zx3lf/" target="_blank">Latin America Mining Equipment Tire Market Strategic Industry Snapshot</a></p>

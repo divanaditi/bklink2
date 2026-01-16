@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maritime-surveillance-professional-market-innovation-unx4f/" target="_blank">Maritime Surveillance Professional Market Innovation Efficiency Impact</a></p>

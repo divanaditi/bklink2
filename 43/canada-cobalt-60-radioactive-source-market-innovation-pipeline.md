@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-cobalt-60-radioactive-source-market-innovation-hlcif/" target="_blank">Canada Cobalt 60 Radioactive Source Market Innovation Pipeline</a></p>

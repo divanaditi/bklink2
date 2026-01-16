@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-specialty-polyamides-strategic-imperatives-dbi1e/" target="_blank">Italy Specialty Polyamides Strategic Imperatives</a></p>

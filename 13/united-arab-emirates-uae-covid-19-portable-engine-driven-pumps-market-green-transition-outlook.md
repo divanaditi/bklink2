@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-portable-engine-pkyqf/" target="_blank">United Arab Emirates (UAE) Covid-19 Portable Engine Driven Pumps Market Green Transition Outlook</a></p>

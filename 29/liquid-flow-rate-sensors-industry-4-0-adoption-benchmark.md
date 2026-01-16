@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-flow-rate-sensors-industry-40-adoption-ckbhf/" target="_blank">Liquid Flow Rate Sensors Industry 4.0 Adoption Benchmark</a></p>

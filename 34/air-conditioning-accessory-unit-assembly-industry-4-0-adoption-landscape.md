@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-conditioning-accessory-unit-assembly-ndg5f/" target="_blank">Air Conditioning Accessory Unit Assembly Industry 4.0 Adoption Landscape</a></p>

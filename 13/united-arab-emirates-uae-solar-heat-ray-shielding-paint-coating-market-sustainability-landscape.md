@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-solar-heat-ray-v8etf/" target="_blank">United Arab Emirates (UAE) Solar Heat-ray Shielding Paint/coating Market Sustainability Landscape</a></p>

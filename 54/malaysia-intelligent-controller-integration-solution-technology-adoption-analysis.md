@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-intelligent-controller-integration-solution-ugfrc/" target="_blank">Malaysia Intelligent Controller Integration Solution Technology Adoption Analysis</a></p>

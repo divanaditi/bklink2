@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deferasirox-industry-40-market-adoption-dataspherescope-sji5f/" target="_blank">Deferasirox Industry 4.0 Market Adoption</a></p>

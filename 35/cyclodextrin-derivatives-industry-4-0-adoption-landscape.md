@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyclodextrin-derivatives-industry-40-fneie/" target="_blank">Cyclodextrin Derivatives Industry 4.0 Adoption Landscape</a></p>

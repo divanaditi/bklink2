@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibody-recombinant-protein-cdmo-industry-40-adoption-prg5f/" target="_blank">Antibody And Recombinant Protein Cdmo Industry 4.0 Adoption Status</a></p>

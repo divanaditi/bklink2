@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lean-nox-catalysts-lnc-industry-40-adoption-trends-rbfhf/" target="_blank">Lean Nox Catalysts (lnc) Industry 4.0 Adoption Trends</a></p>

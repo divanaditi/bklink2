@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-transformation-microfinance-xnw0f/" target="_blank">Brazil Digital Transformation In The Microfinance Sector Professional Market Environmental Impact Assessment</a></p>

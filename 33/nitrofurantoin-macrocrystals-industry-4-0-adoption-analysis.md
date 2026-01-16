@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrofurantoin-macrocrystals-industry-40-adoption-11qyf/" target="_blank">Nitrofurantoin Macrocrystals Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-femoral-components-market-ag17e/" target="_blank">Latin America Femoral Components Market Competitive Environment Snapshot</a></p>

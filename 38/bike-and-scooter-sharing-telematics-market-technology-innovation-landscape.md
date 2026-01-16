@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bike-scooter-sharing-telematics-market-technology-nelnf/" target="_blank">Bike And Scooter Sharing Telematics Market Technology Innovation Landscape</a></p>

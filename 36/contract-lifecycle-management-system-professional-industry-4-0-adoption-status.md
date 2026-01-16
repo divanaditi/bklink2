@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contract-lifecycle-management-system-professional-qabmf/" target="_blank">Contract Lifecycle Management System Professional Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/extracorporeal-circulation-blood-circuit-industry-5mcgf/" target="_blank">Extracorporeal Circulation Blood Circuit Industry 4.0 Market Adoption</a></p>

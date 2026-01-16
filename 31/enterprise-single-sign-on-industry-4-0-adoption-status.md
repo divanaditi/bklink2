@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-single-sign-on-industry-40-adoption-iq32f/" target="_blank">Enterprise Single Sign-on Industry 4.0 Adoption Status</a></p>

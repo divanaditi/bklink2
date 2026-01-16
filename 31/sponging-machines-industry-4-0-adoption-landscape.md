@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sponging-machines-industry-40-adoption-landscape-jl2ff/" target="_blank">Sponging Machines Industry 4.0 Adoption Landscape</a></p>

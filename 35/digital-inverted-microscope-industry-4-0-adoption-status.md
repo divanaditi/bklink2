@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-inverted-microscope-industry-40-adoption-status-trmze/" target="_blank">Digital Inverted Microscope Industry 4.0 Adoption Status</a></p>

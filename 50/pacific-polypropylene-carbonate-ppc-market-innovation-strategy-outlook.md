@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pacific-polypropylene-carbonate-ppc-market-innovation-nirve/" target="_blank">Pacific Polypropylene Carbonate (ppc) Market Innovation Strategy Outlook</a></p>

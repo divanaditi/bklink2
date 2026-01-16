@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooling-vest-industry-40-market-adoption-aurora-vertex-solutions-6eabf/" target="_blank">Or Cooling Vest Industry 4.0 Market Adoption</a></p>

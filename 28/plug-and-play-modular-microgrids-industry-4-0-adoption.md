@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plug-and-play-modular-microgrids-industry-40-adoption-t2s6f/" target="_blank">Plug-and-play Modular Microgrids Industry 4.0 Adoption</a></p>

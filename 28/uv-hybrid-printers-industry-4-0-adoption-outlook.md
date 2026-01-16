@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uv-hybrid-printers-industry-40-adoption-outlook-6nfyf/" target="_blank">Uv Hybrid Printers Industry 4.0 Adoption Outlook</a></p>

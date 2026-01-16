@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-telephone-market-climate-accountability-trends-yz00f/" target="_blank">Spain Telephone Market Climate Accountability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-components-market-innovation-industry-outlook-lexert-group-xu3ee/" target="_blank">Passive Components Market Innovation Industry Outlook</a></p>

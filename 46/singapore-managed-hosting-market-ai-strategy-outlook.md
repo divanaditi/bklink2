@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-managed-hosting-market-ai-strategy-outlook-z23xe/" target="_blank">Singapore Managed Hosting Market AI Strategy Outlook</a></p>

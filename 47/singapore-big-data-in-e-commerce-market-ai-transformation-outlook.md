@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-big-data-e-commerce-market-ai-transformation-outlook-6yjhe/" target="_blank">Singapore Big Data in E commerce Market AI Transformation Outlook</a></p>

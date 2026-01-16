@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polyurethane-adhesives-sealants-market-wngqf/" target="_blank">Latin America Polyurethane Adhesives and Sealants Market Industry Structure Outlook</a></p>

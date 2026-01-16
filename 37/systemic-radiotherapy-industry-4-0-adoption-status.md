@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/systemic-radiotherapy-industry-40-adoption-trtff/" target="_blank">Systemic Radiotherapy Industry 4.0 Adoption Status</a></p>

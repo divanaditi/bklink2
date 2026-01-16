@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-used-refurbished-medical-imaging-equipment-market-trjsf/" target="_blank">Singapore Used and Refurbished Medical Imaging Equipment Market AI Innovation Impact</a></p>

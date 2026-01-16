@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-black-white-market-strategic-review-8bahf/" target="_blank">United States Black And White Market Strategic Review</a></p>

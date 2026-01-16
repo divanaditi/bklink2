@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scanning-motors-market-innovation-adoption-barriers-3ig0f/" target="_blank">Scanning Motors Market Innovation Adoption Barriers</a></p>

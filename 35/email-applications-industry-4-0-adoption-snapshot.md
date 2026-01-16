@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/email-applications-industry-40-adoption-snapshot-pj5bf/" target="_blank">Email Applications Industry 4.0 Adoption Snapshot</a></p>

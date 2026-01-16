@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cmp-pad-market-industry-competitive-framework-tzoef/" target="_blank">South Korea CMP Pad Market Industry Competitive Framework</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-lancets-industry-40-adoption-insights-yvl8f/" target="_blank">Disposable Lancets Industry 4.0 Adoption Insights</a></p>

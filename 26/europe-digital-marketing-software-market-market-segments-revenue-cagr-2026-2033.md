@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-marketing-software-market-segments-wtb8e/" target="_blank">Europe Digital Marketing Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

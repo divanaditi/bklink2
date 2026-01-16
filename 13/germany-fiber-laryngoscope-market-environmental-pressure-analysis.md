@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fiber-laryngoscope-market-environmental-pressure-80v8e/" target="_blank">Germany Fiber Laryngoscope Market Environmental Pressure Analysis</a></p>

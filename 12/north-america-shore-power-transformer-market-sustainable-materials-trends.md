@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-shore-power-transformer-market-sustainable-ahw0f/" target="_blank">North America Shore Power Transformer Market Sustainable Materials Trends</a></p>

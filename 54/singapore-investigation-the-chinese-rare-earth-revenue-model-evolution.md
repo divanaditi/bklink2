@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-investigation-chinese-rare-earth-goluc/" target="_blank">Singapore Investigation The Chinese Rare Earth Revenue Model Evolution</a></p>

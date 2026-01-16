@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-polyester-resin-industry-40-adoption-lexerw-straton-partners-v9hre/" target="_blank">Hybrid Polyester Resin Industry 4.0 Adoption</a></p>

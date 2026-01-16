@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/professional-360-degree-camera-industry-40-adoption-2jwhf/" target="_blank">Professional 360-degree Camera Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-spinach-seed-industry-40-adoption-retail-vista-research-76bdf/" target="_blank">Organic Spinach Seed Industry 4.0 Adoption</a></p>

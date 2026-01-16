@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ratchet-bit-set-market-innovation-competitive-impact-dp0ff/" target="_blank">Ratchet Bit Set Market Innovation Competitive Impact</a></p>

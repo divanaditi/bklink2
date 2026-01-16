@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/haul-truck-market-innovation-assessment-overview-sentient-metrics-ajomf/" target="_blank">Haul Truck Market Innovation Assessment Overview</a></p>

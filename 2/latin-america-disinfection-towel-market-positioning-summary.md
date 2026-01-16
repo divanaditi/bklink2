@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-disinfection-towel-market-positioning-rgpif/" target="_blank">Latin America Disinfection Towel Market Positioning Summary</a></p>

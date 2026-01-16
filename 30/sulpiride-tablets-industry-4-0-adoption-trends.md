@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sulpiride-tablets-industry-40-adoption-trends-quantexr-solutions-7jkkf/" target="_blank">Sulpiride Tablets Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-holters-industry-40-adoption-benchmark-qovaf/" target="_blank">Veterinary Holters Industry 4.0 Adoption Benchmark</a></p>

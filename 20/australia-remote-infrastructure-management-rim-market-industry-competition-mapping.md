@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-remote-infrastructure-management-rim-market-so4oe/" target="_blank">Australia Remote Infrastructure Management (RIM) Market Industry Competition Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-ingestible-electronic-capsules-market-pqd7e/" target="_blank">Australia Ingestible Electronic Capsules Market Competitive Landscape Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-mcv-lighting-market-strategic-lrmpf/" target="_blank">Australia MCV Lighting Market Strategic Market Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epto-technology-industry-40-adoption-outlook-quanterz-holdings-ca5pf/" target="_blank">Epto Technology Industry 4.0 Adoption Outlook</a></p>

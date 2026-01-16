@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-embalming-trolleys-industry-mwkse/" target="_blank">Hydraulic Embalming Trolleys Industry 4.0 Adoption Snapshot</a></p>

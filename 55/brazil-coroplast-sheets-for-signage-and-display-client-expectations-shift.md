@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-coroplast-sheets-signage-display-client-f4ewf/" target="_blank">Brazil Coroplast Sheets For Signage And Display Client Expectations Shift</a></p>

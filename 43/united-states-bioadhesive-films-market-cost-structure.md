@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-bioadhesive-films-market-cost-h5rhf/" target="_blank">United States Bioadhesive Films Market Cost Structure</a></p>

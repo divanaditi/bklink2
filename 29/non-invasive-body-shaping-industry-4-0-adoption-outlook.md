@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-invasive-body-shaping-industry-40-adoption-outlook-dnbvf/" target="_blank">Non-invasive Body Shaping Industry 4.0 Adoption Outlook</a></p>

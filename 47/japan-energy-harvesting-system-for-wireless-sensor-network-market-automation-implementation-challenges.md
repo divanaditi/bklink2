@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-energy-harvesting-system-wireless-sensor-blu6f/" target="_blank">Japan Energy Harvesting System for Wireless Sensor Network Market Automation Implementation Challenges</a></p>

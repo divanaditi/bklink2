@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-bus-industry-40-adoption-trends-mariner-quartz-collective-0p23f/" target="_blank">Water Bus Industry 4.0 Adoption Trends</a></p>

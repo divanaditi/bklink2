@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-grooming-device-industry-40-adoption-enerlytics-research-a7uwf/" target="_blank">Pet Grooming Device Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-equipment-brake-system-industry-40-market-cs1pf/" target="_blank">Agricultural Equipment Brake System Industry 4.0 Market Adoption</a></p>

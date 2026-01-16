@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tracked-mini-cranes-industry-40-adoption-outlook-waotf/" target="_blank">Tracked Mini Cranes Industry 4.0 Adoption Outlook</a></p>

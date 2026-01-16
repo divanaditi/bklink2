@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-refrigeration-gauges-industry-40-adoption-zjahf/" target="_blank">Digital Refrigeration Gauges Industry 4.0 Adoption Benchmark</a></p>

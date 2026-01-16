@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-zero-energy-buildings-market-concentration-trends-hvoue/" target="_blank">Brazil Zero-energy Buildings Market Concentration Trends</a></p>

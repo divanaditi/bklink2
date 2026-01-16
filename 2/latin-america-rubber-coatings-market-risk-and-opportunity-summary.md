@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-rubber-coatings-market-risk-opportunity-summary-9tdpf/" target="_blank">Latin America Rubber Coatings Market Risk and Opportunity Summary</a></p>

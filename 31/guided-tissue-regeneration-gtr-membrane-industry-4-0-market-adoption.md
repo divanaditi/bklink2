@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/guided-tissue-regeneration-gtr-membrane-industry-40-market-nkv9e/" target="_blank">Guided Tissue Regeneration (gtr) Membrane Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-subsea-hardwares-market-industry-ysmqf/" target="_blank">Latin America Subsea Hardwares Market Industry Competition Snapshot</a></p>

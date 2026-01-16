@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cash-flow-market-rd-innovation-landscape-axerv-quanton-holdings-j64pf/" target="_blank">Cash Flow Market R&D Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chloroacetyl-dl-alanine-cas-1190-32-5-industry-cidaf/" target="_blank">Chloroacetyl-dl-alanine Cas 1190-32-5 Industry 4.0 Adoption Trends</a></p>

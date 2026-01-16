@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/field-effect-transistor-market-innovation-investment-ift4f/" target="_blank">Field Effect Transistor Market Innovation Investment Outlook</a></p>

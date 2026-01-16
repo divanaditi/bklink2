@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-anesthesia-carts-market-ai-adoption-outlook-ulfvf/" target="_blank">Singapore Anesthesia Carts Market AI Adoption Outlook</a></p>

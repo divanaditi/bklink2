@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halal-foods-beverages-market-innovation-intensity-analysis-pmx7f/" target="_blank">Halal Foods And Beverages Market Innovation Intensity Analysis</a></p>

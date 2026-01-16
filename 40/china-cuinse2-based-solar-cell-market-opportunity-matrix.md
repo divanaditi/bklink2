@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-cuinse2-based-solar-cell-market-opportunity-8foie/" target="_blank">China Cuinse2-based Solar Cell Market Opportunity Matrix</a></p>

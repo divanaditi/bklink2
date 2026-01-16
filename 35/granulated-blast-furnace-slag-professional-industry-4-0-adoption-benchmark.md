@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/granulated-blast-furnace-slag-professional-industry-plqhe/" target="_blank">Granulated Blast-furnace Slag Professional Industry 4.0 Adoption Benchmark</a></p>

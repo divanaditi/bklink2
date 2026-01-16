@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-pattern-exposure-system-market-vosyf/" target="_blank">North America Pattern Exposure System Market ESG Performance Trends</a></p>

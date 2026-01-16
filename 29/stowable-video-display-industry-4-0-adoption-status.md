@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stowable-video-display-industry-40-adoption-5ipwf/" target="_blank">Stowable Video Display Industry 4.0 Adoption Status</a></p>

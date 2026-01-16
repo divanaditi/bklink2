@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-asset-insurance-oil-gas-professional-who3f/" target="_blank">Australia Asset Insurance For Oil And Gas Professional Market C-Suite Brief</a></p>

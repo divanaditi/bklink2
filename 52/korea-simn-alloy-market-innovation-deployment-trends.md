@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-simn-alloy-market-innovation-deployment-trends-q0ocf/" target="_blank">Korea Simn Alloy Market Innovation Deployment Trends</a></p>

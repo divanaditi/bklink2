@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acoustic-foam-insulation-materials-industry-40-adoption-tkcee/" target="_blank">Acoustic Foam Insulation Materials Industry 4.0 Adoption Trends</a></p>

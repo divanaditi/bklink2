@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-base-station-printed-circuit-board-industry-40-jedwf/" target="_blank">5g Base Station Printed Circuit Board Industry 4.0 Adoption Trends</a></p>

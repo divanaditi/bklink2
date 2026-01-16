@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vme-power-supplies-market-competitive-okhaf/" target="_blank">South Korea VME Power Supplies Market Competitive Dynamics Outlook</a></p>

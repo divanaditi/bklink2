@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/classroom-furnitures-industry-40-adoption-landscape-9xqve/" target="_blank">Classroom Furnitures Industry 4.0 Adoption Landscape</a></p>

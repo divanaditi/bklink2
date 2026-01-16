@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-smart-classroom-market-automation-structure-65hle/" target="_blank">Singapore Smart Classroom Market Automation Market Structure</a></p>

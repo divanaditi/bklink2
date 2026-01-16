@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vibration-data-acquisition-systems-industry-ukr3f/" target="_blank">Vibration Data Acquisition Systems Industry 4.0 Adoption Landscape</a></p>

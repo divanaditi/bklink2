@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-water-resistant-work-shoes-market-tulrf/" target="_blank">Latin America Water Resistant Work Shoes Market Partnership Trends</a></p>

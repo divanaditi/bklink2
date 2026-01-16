@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-computer-based-training-it7ge/" target="_blank">Latin America Computer Based Training Software Market Strategic Market Competition</a></p>

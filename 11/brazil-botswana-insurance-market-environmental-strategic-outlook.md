@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-botswana-insurance-market-environmental-aj9ef/" target="_blank">Brazil Botswana Insurance Market Environmental Strategic Outlook</a></p>

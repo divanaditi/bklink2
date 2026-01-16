@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-bulk-transportation-industry-40-adoption-iljmc/" target="_blank">Liquid Bulk Transportation Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-droneuav-insurance-market-ai-innovation-impact-txwvf/" target="_blank">Singapore Drone(UAV) Insurance Market AI Innovation Impact</a></p>

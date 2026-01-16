@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-building-information-modelling-market-size-by8fe/" target="_blank">Europe Building Information Modelling Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

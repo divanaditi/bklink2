@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-nootkatone-enterprise-wide-license-market-zilxe/" target="_blank">United Kingdom Nootkatone Enterprise Wide License Market Climate Impact Dynamics</a></p>

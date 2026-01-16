@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-optometry-app-industry-overview-silver-oak-nexus-h9eif/" target="_blank">Latin America Optometry App Industry Overview</a></p>

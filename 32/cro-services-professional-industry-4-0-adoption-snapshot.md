@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cro-services-professional-industry-40-adoption-rrv1f/" target="_blank">Cro Services Professional Industry 4.0 Adoption Snapshot</a></p>

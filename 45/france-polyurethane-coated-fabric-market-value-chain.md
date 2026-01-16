@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-polyurethane-coated-fabric-market-value-chain-optiynh-global-yjqvf/" target="_blank">France Polyurethane Coated Fabric Market Value Chain</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gelatin-sodium-carboxymethyl-cellulose-market-innovation-4ovtf/" target="_blank">Gelatin-sodium Carboxymethyl Cellulose Market Innovation Operational Impact</a></p>

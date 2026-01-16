@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-procurement-contract-management-professional-7resf/" target="_blank">Australia Procurement Contract Management Professional Market Demand</a></p>

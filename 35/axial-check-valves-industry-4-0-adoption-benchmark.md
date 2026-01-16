@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/axial-check-valves-industry-40-adoption-benchmark-fflof/" target="_blank">Axial Check Valves Industry 4.0 Adoption Benchmark</a></p>

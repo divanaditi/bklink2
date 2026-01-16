@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bare-metal-cloud-services-market-ai-8xhgf/" target="_blank">Singapore Bare Metal Cloud Services Market AI Investment Outlook</a></p>

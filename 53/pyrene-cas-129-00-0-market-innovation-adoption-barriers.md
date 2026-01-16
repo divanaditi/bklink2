@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyrene-cas-129-00-0-market-innovation-adoption-2mulf/" target="_blank">Pyrene Cas 129-00-0 Market Innovation Adoption Barriers</a></p>

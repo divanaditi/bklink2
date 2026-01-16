@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-door-sensors-wuaff/" target="_blank">Middle East and Africa Industrial Door Sensors Market Opportunity and Risks</a></p>

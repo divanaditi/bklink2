@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/porcelain-household-products-professional-industry-40-1ljif/" target="_blank">Porcelain Household Products Professional Industry 4.0 Adoption Analysis</a></p>

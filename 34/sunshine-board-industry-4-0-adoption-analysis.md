@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sunshine-board-industry-40-adoption-analysis-quantale-analytics-gqa9f/" target="_blank">Sunshine Board Industry 4.0 Adoption Analysis</a></p>

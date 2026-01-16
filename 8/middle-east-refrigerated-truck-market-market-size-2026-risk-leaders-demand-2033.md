@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-refrigerated-truck-market-size-2026-risk-nydce/" target="_blank">Middle East Refrigerated Truck Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

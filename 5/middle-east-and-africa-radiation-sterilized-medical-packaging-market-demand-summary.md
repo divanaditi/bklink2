@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-radiation-sterilized-medical-packaging-k1atf/" target="_blank">Middle East and Africa Radiation Sterilized Medical Packaging Market Demand Summary</a></p>

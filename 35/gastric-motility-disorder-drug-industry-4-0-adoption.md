@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gastric-motility-disorder-drug-industry-okaqf/" target="_blank">Gastric Motility Disorder Drug Industry 4.0 Adoption</a></p>

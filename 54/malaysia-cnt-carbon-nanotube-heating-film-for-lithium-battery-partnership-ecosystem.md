@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-cnt-carbon-nanotube-heating-film-lithium-kt3mc/" target="_blank">Malaysia Cnt (carbon Nanotube) Heating Film For Lithium Battery Partnership Ecosystem</a></p>

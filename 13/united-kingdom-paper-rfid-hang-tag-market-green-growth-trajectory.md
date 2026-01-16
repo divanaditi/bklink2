@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-paper-rfid-hang-tag-market-green-growth-bfg1e/" target="_blank">United Kingdom Paper Rfid Hang Tag Market Green Growth Trajectory</a></p>

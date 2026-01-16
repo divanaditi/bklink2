@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multimedia-ics-industry-40-adoption-visionstat-tech-analysis-jfp7f/" target="_blank">Multimedia Ics Industry 4.0 Adoption</a></p>

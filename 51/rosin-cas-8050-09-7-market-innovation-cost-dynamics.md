@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rosin-cas-8050-09-7-market-innovation-cost-qmeuf/" target="_blank">Rosin (cas 8050-09-7) Market Innovation Cost Dynamics</a></p>

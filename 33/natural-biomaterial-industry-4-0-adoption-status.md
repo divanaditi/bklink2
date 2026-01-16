@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-biomaterial-industry-40-adoption-status-evjrf/" target="_blank">Natural Biomaterial Industry 4.0 Adoption Status</a></p>

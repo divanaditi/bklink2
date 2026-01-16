@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polyamide-11-pa11-market-automation-3phue/" target="_blank">Australia Polyamide 11 (PA11) Market Automation Barriers to Entry</a></p>

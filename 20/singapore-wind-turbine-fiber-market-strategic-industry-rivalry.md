@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-turbine-fiber-market-strategic-industry-hxxif/" target="_blank">Singapore Wind Turbine Fiber Market Strategic Industry Rivalry</a></p>

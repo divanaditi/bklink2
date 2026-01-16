@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cigarette-receptacles-industry-40-adoption-lexiqh-holdings-1huce/" target="_blank">Cigarette Receptacles Industry 4.0 Adoption</a></p>

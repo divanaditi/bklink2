@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/withdrawal-straightening-machine-industry-klk0f/" target="_blank">Withdrawal Straightening Machine Industry 4.0 Adoption Snapshot</a></p>

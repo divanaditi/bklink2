@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermosensitive-cover-tape-market-innovation-conditions-ofxhf/" target="_blank">Thermosensitive Cover Tape Market Innovation Conditions</a></p>

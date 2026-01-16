@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/norovirus-test-kit-industry-40-adoption-benchmark-2uy2f/" target="_blank">Norovirus Test Kit Industry 4.0 Adoption Benchmark</a></p>

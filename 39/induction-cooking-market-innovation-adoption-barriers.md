@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/induction-cooking-market-innovation-adoption-xbvof/" target="_blank">Induction Cooking Market Innovation Adoption Barriers</a></p>

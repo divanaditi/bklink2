@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pressure-sensitive-tape-market-intelligence-tv2xf/" target="_blank">Latin America Pressure Sensitive Tape Market Intelligence Summary</a></p>

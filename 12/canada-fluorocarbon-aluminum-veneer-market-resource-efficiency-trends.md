@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-fluorocarbon-aluminum-veneer-pt8uf/" target="_blank">Canada Fluorocarbon Aluminum Veneer Market Resource Efficiency Trends</a></p>

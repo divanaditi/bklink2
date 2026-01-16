@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-refractory-binders-market-segments-demand-fo72f/" target="_blank">Europe Refractory Binders Market Market Segments, Demand & CAGR 2026-2033</a></p>

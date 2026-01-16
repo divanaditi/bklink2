@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-offshore-mooring-market-competitive-yjvbf/" target="_blank">Latin America Offshore Mooring Market Competitive Dynamics Snapshot</a></p>

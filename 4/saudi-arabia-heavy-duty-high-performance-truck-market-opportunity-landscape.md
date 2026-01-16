@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-heavy-duty-high-performance-truck-isk3f/" target="_blank">Saudi Arabia Heavy Duty High Performance Truck Market Opportunity Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fermented-beverages-industry-40-adoption-benchmark-lexerx-partners-fyqlf/" target="_blank">Fermented Beverages Industry 4.0 Adoption Benchmark</a></p>

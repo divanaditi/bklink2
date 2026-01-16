@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-battery-glue-gun-industry-40-adoption-landscape-gfnof/" target="_blank">Lithium Battery Glue Gun Industry 4.0 Adoption Landscape</a></p>

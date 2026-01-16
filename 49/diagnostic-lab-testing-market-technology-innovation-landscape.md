@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diagnostic-lab-testing-market-technology-innovation-wfytf/" target="_blank">Diagnostic Lab Testing Market Technology Innovation Landscape</a></p>

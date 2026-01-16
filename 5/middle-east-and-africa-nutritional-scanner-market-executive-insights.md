@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-nutritional-scanner-market-nwk8f/" target="_blank">Middle East and Africa Nutritional Scanner Market Executive Insights</a></p>

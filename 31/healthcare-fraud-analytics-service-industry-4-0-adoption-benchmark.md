@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-fraud-analytics-service-industry-40-adoption-kn3je/" target="_blank">Healthcare Fraud Analytics Service Industry 4.0 Adoption Benchmark</a></p>

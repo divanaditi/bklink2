@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vci-masterbatch-industry-40-adoption-snapshot-brand-echo-research-8svef/" target="_blank">Vci Masterbatch Industry 4.0 Adoption Snapshot</a></p>

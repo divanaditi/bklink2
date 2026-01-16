@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-inflatable-accumulator-market-concentration-hfxgf/" target="_blank">Latin America Inflatable Accumulator Market Concentration Trends</a></p>

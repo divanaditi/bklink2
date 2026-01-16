@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-5g-iot-market-power-landscape-marketvantage-analytics-ndtpf/" target="_blank">South Korea 5G IoT Market Power Landscape</a></p>

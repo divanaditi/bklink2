@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-bariatric-patient-room-market-poerf/" target="_blank">United States Bariatric Patient Room Market SWOT Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-autonomous-surface-vehicles-asv-market-lb3se/" target="_blank">Europe Autonomous Surface Vehicles ASV Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

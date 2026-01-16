@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-medical-tricorder-market-ai-strategy-outlook-apire/" target="_blank">South Korea Medical Tricorder Market AI Strategy Outlook</a></p>

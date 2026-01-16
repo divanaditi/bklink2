@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-non-animal-type-hard-capsules-market-environmental-7jkzf/" target="_blank">South Korea Non-animal Type Hard Capsules Market Environmental Footprint Analysis</a></p>

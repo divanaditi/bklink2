@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oem-shoe-manufacturer-service-industry-40-market-sivff/" target="_blank">Oem Shoe Manufacturer Service Industry 4.0 Market Adoption</a></p>

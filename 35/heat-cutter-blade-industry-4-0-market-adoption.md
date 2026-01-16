@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-cutter-blade-industry-40-market-adoption-9btfe/" target="_blank">Heat Cutter Blade Industry 4.0 Market Adoption</a></p>

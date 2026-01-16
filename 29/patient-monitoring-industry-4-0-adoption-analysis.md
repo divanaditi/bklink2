@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patient-monitoring-industry-40-adoption-analysis-cytef/" target="_blank">Patient Monitoring Industry 4.0 Adoption Analysis</a></p>

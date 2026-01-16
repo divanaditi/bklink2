@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-vacuum-insulation-panels-industry-40-adoption-5yeyf/" target="_blank">Plastic Vacuum Insulation Panels Industry 4.0 Adoption Insights</a></p>

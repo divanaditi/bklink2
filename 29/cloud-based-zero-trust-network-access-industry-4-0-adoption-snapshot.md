@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-zero-trust-network-access-industry-40-aoz7f/" target="_blank">Cloud-based Zero Trust Network Access Industry 4.0 Adoption Snapshot</a></p>

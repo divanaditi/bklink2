@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-deferoxamine-market-segments-demand-cagr-yvfmf/" target="_blank">Europe Deferoxamine Market Market Segments, Demand & CAGR 2026-2033</a></p>

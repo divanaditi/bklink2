@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electricspindle-woodworking-market-innovation-h4gtf/" target="_blank">Electricspindle For Woodworking Market Innovation Challenges</a></p>

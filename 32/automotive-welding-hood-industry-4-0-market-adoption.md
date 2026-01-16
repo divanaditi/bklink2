@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-welding-hood-industry-40-market-adoption-okpgf/" target="_blank">Automotive Welding Hood Industry 4.0 Market Adoption</a></p>

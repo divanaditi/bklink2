@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bmt-static-tool-holder-industry-40-adoption-insights-2owyf/" target="_blank">Bmt Static Tool Holder Industry 4.0 Adoption Insights</a></p>

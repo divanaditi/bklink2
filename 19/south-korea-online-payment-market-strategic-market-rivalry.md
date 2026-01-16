@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-online-payment-market-strategic-rivalry-um3hf/" target="_blank">South Korea Online Payment Market Strategic Market Rivalry</a></p>

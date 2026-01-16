@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-voltage-motor-temperature-sensor-qknwf/" target="_blank">Brazil High Voltage Motor Temperature Sensor Market Structure Insights</a></p>

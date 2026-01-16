@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-emergency-mobile-substation-market-development-qrnwf/" target="_blank">Singapore Emergency Mobile Substation Market Development Overview</a></p>

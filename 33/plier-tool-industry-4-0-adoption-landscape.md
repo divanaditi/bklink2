@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plier-tool-industry-40-adoption-landscape-quantusj-global-mp30f/" target="_blank">Plier Tool Industry 4.0 Adoption Landscape</a></p>

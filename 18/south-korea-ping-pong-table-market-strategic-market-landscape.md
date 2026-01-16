@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ping-pong-table-market-strategic-landscape-5gmrf/" target="_blank">South Korea Ping Pong Table Market Strategic Market Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-4-acetoxyazetidin-2-one-cas-76855-69-1-market-ytclf/" target="_blank">South Korea 4-Acetoxyazetidin-2-One (CAS 76855-69-1) Market Competitive Evolution</a></p>

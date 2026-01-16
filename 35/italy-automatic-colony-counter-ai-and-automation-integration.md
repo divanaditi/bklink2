@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-automatic-colony-counter-ai-automation-integration-vbzwe/" target="_blank">Italy Automatic Colony Counter AI and Automation Integration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-battery-cooling-plate-industry-bdp9e/" target="_blank">Electric Vehicle Battery Cooling Plate Industry 4.0 Adoption Snapshot</a></p>

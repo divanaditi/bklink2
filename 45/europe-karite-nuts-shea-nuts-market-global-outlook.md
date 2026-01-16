@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-karite-nuts-shea-market-global-outlook-qiddf/" target="_blank">Europe Karite Nuts (shea Nuts) Market Global Outlook</a></p>

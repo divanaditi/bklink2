@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blood-collection-syringe-industry-40-adoption-b9hef/" target="_blank">Blood Collection Syringe Industry 4.0 Adoption Benchmark</a></p>

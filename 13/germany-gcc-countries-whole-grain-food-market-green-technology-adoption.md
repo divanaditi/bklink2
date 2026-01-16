@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gcc-countries-whole-grain-food-market-green-technology-qc8ke/" target="_blank">Germany Gcc Countries Whole Grain Food Market Green Technology Adoption</a></p>

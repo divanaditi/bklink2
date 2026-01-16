@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ball-transfer-table-industry-40-adoption-sqhbf/" target="_blank">Ball Transfer Table Industry 4.0 Adoption Trends</a></p>

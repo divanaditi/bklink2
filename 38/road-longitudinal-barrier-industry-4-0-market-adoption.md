@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/road-longitudinal-barrier-industry-40-market-adoption-qcdkf/" target="_blank">Road Longitudinal Barrier Industry 4.0 Market Adoption</a></p>

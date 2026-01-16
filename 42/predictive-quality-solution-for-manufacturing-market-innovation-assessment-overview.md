@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/predictive-quality-solution-manufacturing-market-c1nrf/" target="_blank">Predictive Quality Solution For Manufacturing Market Innovation Assessment Overview</a></p>

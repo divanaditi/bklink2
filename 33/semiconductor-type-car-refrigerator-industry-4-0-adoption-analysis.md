@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-type-car-refrigerator-industry-8aq7c/" target="_blank">Semiconductor Type Car Refrigerator Industry 4.0 Adoption Analysis</a></p>

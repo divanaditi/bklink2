@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetes-poc-analyzer-industry-40-adoption-3yerf/" target="_blank">Diabetes Poc Analyzer Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-drive-turntable-market-technology-innovation-tz5cf/" target="_blank">Direct-drive Turntable Market Technology Innovation Landscape</a></p>

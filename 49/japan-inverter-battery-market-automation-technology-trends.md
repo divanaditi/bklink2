@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-inverter-battery-market-automation-technology-trends-e7afe/" target="_blank">Japan Inverter Battery Market Automation Technology Trends</a></p>

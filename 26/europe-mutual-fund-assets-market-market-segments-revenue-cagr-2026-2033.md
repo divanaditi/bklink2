@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mutual-fund-assets-market-segments-revenue-k6nfe/" target="_blank">Europe Mutual Fund Assets Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ngs-based-liquid-biopsy-market-innovation-competitive-wi50f/" target="_blank">Ngs-based Liquid Biopsy Market Innovation Competitive Pressure</a></p>

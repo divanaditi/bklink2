@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-coffee-industry-40-adoption-outlook-echo-harbor-ventures-5bi6f/" target="_blank">Aircraft Coffee Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-food-heavy-metal-rapid-analyzer-industry-hvhff/" target="_blank">Portable Food Heavy Metal Rapid Analyzer Industry 4.0 Adoption Analysis</a></p>

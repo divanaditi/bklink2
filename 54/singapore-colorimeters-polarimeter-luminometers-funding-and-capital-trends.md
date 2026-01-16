@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-colorimeters-polarimeter-luminometers-funding-jl95c/" target="_blank">Singapore Colorimeters Polarimeter Luminometers Funding and Capital Trends</a></p>

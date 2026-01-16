@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-rotary-telehandler-market-hou2f/" target="_blank">Middle East and Africa Rotary Telehandler Market Outlook and Strategy</a></p>

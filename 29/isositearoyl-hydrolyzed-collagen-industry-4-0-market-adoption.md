@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isositearoyl-hydrolyzed-collagen-industry-40-market-ac1vf/" target="_blank">Isositearoyl Hydrolyzed Collagen Industry 4.0 Market Adoption</a></p>

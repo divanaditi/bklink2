@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-large-tow-carbon-fiber-precursor-crjgf/" target="_blank">North America Large Tow Carbon Fiber Precursor Market Funding Trends</a></p>

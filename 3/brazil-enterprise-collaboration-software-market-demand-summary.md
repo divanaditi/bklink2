@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-enterprise-collaboration-software-market-demand-emw9f/" target="_blank">Brazil Enterprise Collaboration Software Market Demand Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-turret-connectors-market-environmental-transition-pkdof/" target="_blank">Spain Turret Connectors Market Environmental Transition Risks</a></p>

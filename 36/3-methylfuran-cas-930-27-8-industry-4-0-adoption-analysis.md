@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-methylfuran-cas-930-27-8-industry-40-adoption-analysis-ygjjf/" target="_blank">3-methylfuran Cas 930-27-8 Industry 4.0 Adoption Analysis</a></p>

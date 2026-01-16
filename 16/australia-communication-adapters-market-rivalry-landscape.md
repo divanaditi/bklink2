@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-communication-adapters-market-rivalry-landscape-1a6cf/" target="_blank">Australia Communication Adapters Market Rivalry Landscape</a></p>

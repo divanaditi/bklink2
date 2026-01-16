@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-foils-market-innovation-industry-fundamentals-fpq8e/" target="_blank">Auto Foils Market Innovation Industry Fundamentals</a></p>

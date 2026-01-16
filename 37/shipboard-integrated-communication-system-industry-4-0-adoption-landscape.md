@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shipboard-integrated-communication-system-industry-xkstf/" target="_blank">Shipboard Integrated Communication System Industry 4.0 Adoption Landscape</a></p>

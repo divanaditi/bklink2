@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cast-steel-shot-grit-industry-40-adoption-benchmark-kpxce/" target="_blank">Cast Steel Shot & Grit Industry 4.0 Adoption Benchmark</a></p>

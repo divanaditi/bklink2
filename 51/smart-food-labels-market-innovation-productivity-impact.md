@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-food-labels-market-innovation-productivity-impact-xwief/" target="_blank">Smart Food Labels Market Innovation Productivity Impact</a></p>

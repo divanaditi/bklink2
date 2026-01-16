@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-temporary-power-market-segments-revenue-cagr-2026-2033-s9pwf/" target="_blank">Europe Temporary Power Market Market Segments, Revenue & CAGR 2026-2033</a></p>

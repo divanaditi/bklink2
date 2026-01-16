@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uae-private-k12-education-market-size-wpcde/" target="_blank">UAE Private K12 Education Market Market Size 2026 | Tech, Risk & ROI 2033</a></p>

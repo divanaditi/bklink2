@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-genetic-viral-vector-digital-maturity-assessment-5i0gf/" target="_blank">Singapore Genetic Viral Vector Digital Maturity Assessment</a></p>

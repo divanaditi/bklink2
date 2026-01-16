@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-bar-fridge-industry-40-adoption-landscape-m4kde/" target="_blank">Commercial Bar Fridge Industry 4.0 Adoption Landscape</a></p>

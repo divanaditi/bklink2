@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/w-beam-crash-barrier-industry-40-adoption-trh2f/" target="_blank">W Beam Crash Barrier Industry 4.0 Adoption Trends</a></p>

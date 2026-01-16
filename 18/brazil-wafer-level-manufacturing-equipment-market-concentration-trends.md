@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wafer-level-manufacturing-equipment-market-concentration-vtowe/" target="_blank">Brazil Wafer level Manufacturing Equipment Market Concentration Trends</a></p>

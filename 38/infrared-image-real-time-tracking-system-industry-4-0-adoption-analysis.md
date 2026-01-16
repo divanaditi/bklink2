@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-image-real-time-tracking-system-industry-wmvmf/" target="_blank">Infrared Image Real-time Tracking System Industry 4.0 Adoption Analysis</a></p>

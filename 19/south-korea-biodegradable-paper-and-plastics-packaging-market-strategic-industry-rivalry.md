@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-biodegradable-paper-plastics-packaging-market-ocvzf/" target="_blank">South Korea Biodegradable Paper And Plastics Packaging Market Strategic Industry Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-personal-accessories-professional-risk-management-iakcc/" target="_blank">Malaysia Personal Accessories Professional Risk Management Frameworks</a></p>

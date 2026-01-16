@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/de-icing-spreader-industry-40-adoption-benchmark-1k0xf/" target="_blank">De Icing Spreader Industry 4.0 Adoption Benchmark</a></p>

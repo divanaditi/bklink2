@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/release-film-semiconductors-industry-40-adoption-analysis-bncaf/" target="_blank">Release Film For Semiconductors Industry 4.0 Adoption Analysis</a></p>

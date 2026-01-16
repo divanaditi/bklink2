@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-resistance-welded-erw-pipes-pzzwe/" target="_blank">Singapore Electric Resistance Welded (ERW) Pipes and Tubes Market Industry Competitive Behavior</a></p>

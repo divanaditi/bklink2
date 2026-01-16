@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-on-body-delivery-systems-advanced-analytics-ggznf/" target="_blank">Singapore On-body Delivery Systems Advanced Analytics Adoption</a></p>

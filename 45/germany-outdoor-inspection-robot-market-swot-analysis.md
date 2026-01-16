@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-outdoor-inspection-robot-market-swot-analysis-80itf/" target="_blank">Germany Outdoor Inspection Robot Market SWOT Analysis</a></p>

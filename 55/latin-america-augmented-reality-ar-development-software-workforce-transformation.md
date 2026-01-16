@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-augmented-reality-ar-development-software-tcm3f/" target="_blank">Latin America Augmented Reality (ar) Development Software Workforce Transformation</a></p>

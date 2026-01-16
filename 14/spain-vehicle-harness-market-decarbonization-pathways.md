@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-vehicle-harness-market-decarbonization-pathways-nqmhf/" target="_blank">Spain Vehicle Harness Market Decarbonization Pathways</a></p>

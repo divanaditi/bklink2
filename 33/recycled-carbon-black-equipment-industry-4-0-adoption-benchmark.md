@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/recycled-carbon-black-equipment-industry-40-adoption-mevif/" target="_blank">Recycled Carbon Black Equipment Industry 4.0 Adoption Benchmark</a></p>

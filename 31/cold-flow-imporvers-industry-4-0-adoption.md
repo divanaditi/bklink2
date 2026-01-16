@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cold-flow-imporvers-industry-40-adoption-lexexd-solutions-o2q3e/" target="_blank">Cold Flow Imporvers Industry 4.0 Adoption</a></p>

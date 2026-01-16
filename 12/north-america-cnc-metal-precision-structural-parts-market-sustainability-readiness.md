@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-cnc-metal-precision-structural-parts-sqe4f/" target="_blank">North America Cnc Metal Precision Structural Parts Market Sustainability Readiness</a></p>

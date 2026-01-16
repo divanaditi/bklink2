@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-sulphate-alum-industry-40-market-adoption-whccf/" target="_blank">Aluminum Sulphate (alum) Industry 4.0 Market Adoption</a></p>

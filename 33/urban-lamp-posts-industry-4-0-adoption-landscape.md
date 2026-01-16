@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urban-lamp-posts-industry-40-adoption-tmsvc/" target="_blank">Urban Lamp Posts Industry 4.0 Adoption Landscape</a></p>

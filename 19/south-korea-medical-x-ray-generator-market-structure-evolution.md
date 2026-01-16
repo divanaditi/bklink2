@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-medical-x-ray-generator-market-structure-4c2sf/" target="_blank">South Korea Medical X-Ray Generator Market Structure Evolution</a></p>

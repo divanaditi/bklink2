@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-facility-property-management-service-kevif/" target="_blank">Latin America Facility Property Management Service And Software Strategic Alignment Factors</a></p>

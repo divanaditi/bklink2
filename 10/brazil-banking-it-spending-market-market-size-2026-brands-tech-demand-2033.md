@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-banking-spending-market-size-2026-brands-jbovf/" target="_blank">Brazil Banking IT Spending Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

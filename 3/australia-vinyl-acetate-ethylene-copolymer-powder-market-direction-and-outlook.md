@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vinyl-acetate-ethylene-copolymer-powder-ybewf/" target="_blank">Australia Vinyl Acetate Ethylene Copolymer Powder Market Direction and Outlook</a></p>

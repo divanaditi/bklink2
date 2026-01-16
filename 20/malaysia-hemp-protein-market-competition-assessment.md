@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-hemp-protein-market-competition-xllhf/" target="_blank">Malaysia Hemp Protein Market Competition Assessment</a></p>

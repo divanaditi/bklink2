@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-artificial-intelligence-platform-market-rlume/" target="_blank">South Korea Artificial Intelligence Platform Market Automation Quality Improvement</a></p>

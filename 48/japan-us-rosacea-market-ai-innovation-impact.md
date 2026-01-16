@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-us-rosacea-market-ai-innovation-impact-fm35f/" target="_blank">Japan US Rosacea Market AI Innovation Impact</a></p>

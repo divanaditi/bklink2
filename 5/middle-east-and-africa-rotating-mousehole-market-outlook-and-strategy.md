@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-rotating-mousehole-tir3f/" target="_blank">Middle East and Africa Rotating Mousehole Market Outlook and Strategy</a></p>

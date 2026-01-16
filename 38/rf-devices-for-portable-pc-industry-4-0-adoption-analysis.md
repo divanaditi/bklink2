@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-devices-portable-pc-industry-40-adoption-analysis-cej0f/" target="_blank">Rf Devices For Portable Pc Industry 4.0 Adoption Analysis</a></p>

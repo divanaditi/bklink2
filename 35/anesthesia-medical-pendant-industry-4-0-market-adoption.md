@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anesthesia-medical-pendant-industry-40-market-flnpf/" target="_blank">Anesthesia Medical Pendant Industry 4.0 Market Adoption</a></p>

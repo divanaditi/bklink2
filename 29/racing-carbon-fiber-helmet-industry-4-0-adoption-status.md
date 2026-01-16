@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/racing-carbon-fiber-helmet-industry-40-adoption-status-bh5xf/" target="_blank">Racing Carbon Fiber Helmet Industry 4.0 Adoption Status</a></p>

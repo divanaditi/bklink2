@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-iron-powder-industry-40-adoption-data-analytics-admin-dprsf/" target="_blank">Nano Iron Powder Industry 4.0 Adoption</a></p>

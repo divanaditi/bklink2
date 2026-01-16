@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydroxocobalamin-sulphate-industry-40-adoption-status-4cxke/" target="_blank">Hydroxocobalamin Sulphate Industry 4.0 Adoption Status</a></p>

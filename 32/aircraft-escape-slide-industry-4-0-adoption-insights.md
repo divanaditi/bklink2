@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-escape-slide-industry-40-adoption-9gilf/" target="_blank">Aircraft Escape Slide Industry 4.0 Adoption Insights</a></p>

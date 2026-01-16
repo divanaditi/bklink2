@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-hair-beauty-products-industry-40-qb7mf/" target="_blank">Pet Hair Beauty Products Industry 4.0 Adoption</a></p>

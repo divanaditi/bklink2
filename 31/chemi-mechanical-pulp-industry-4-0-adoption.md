@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemi-mechanical-pulp-industry-40-adoption-axixl-global-reports-4zkee/" target="_blank">Chemi-mechanical Pulp Industry 4.0 Adoption</a></p>

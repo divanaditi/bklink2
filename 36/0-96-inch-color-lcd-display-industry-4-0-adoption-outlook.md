@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/096-inch-color-lcd-display-industry-40-adoption-opkqe/" target="_blank">0.96-inch Color Lcd Display Industry 4.0 Adoption Outlook</a></p>

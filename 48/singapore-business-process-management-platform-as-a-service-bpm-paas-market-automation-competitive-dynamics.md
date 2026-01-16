@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-business-process-management-platform-as-a-service-7ybfe/" target="_blank">Singapore Business Process Management Platform-as-a-Service (BPM PaaS) Market Automation Competitive Dynamics</a></p>

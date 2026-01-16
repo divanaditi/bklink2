@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-0bb-photovoltaic-ribbon-market-environmental-a7lmf/" target="_blank">United States 0bb Photovoltaic Ribbon Market Environmental Operating Risks</a></p>

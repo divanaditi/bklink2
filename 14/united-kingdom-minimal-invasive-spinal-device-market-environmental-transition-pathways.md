@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-minimal-invasive-spinal-device-tv3xe/" target="_blank">United Kingdom Minimal Invasive Spinal Device Market Environmental Transition Pathways</a></p>

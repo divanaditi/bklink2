@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/threonine-industry-40-adoption-outlook-marketvertexdeepdivehub-p63yf/" target="_blank">Threonine Industry 4.0 Adoption Outlook</a></p>

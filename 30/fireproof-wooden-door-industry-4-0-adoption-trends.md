@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fireproof-wooden-door-industry-40-adoption-y4bkf/" target="_blank">Fireproof Wooden Door Industry 4.0 Adoption Trends</a></p>

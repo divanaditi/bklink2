@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ba-bpo-market-executive-intelligence-lexexk-nexix-analytics-jroef/" target="_blank">Brazil BA BPO Market Executive Market Intelligence</a></p>

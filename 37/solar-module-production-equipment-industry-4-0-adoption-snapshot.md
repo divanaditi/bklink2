@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-module-production-equipment-industry-40-adoption-wdeff/" target="_blank">Solar Module Production Equipment Industry 4.0 Adoption Snapshot</a></p>

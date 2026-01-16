@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-return-valve-market-fblxf/" target="_blank">Middle East and Africa Non-return Valve Market Strategic Market Snapshot</a></p>

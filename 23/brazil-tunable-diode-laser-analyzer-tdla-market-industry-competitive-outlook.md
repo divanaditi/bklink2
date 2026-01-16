@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tunable-diode-laser-analyzer-tdla-market-cb3hf/" target="_blank">Brazil Tunable Diode Laser Analyzer (TDLA) Market Industry Competitive Outlook</a></p>

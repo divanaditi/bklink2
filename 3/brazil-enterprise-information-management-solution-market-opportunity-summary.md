@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-enterprise-information-management-solution-market-yii0f/" target="_blank">Brazil Enterprise Information Management Solution Market Opportunity Summary</a></p>

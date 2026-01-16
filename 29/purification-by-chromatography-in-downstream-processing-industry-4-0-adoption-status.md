@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/purification-chromatography-downstream-processing-industry-0o0ef/" target="_blank">Purification By Chromatography In Downstream Processing Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-invoice-software-industry-40-market-adoption-pillar-insights-z8wlf/" target="_blank">Online Invoice Software Industry 4.0 Market Adoption</a></p>

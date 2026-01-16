@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-nanoparticles-less-than-1000nm-industry-40-ffjlf/" target="_blank">Silicon Nanoparticles (less Than 1000nm) Industry 4.0 Adoption</a></p>

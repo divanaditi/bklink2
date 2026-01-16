@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pocket-salinity-testers-market-fa7qf/" target="_blank">Middle East and Africa Pocket Salinity Testers Market Landscape Summary</a></p>

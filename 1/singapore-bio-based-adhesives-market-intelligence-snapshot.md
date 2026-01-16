@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bio-based-adhesives-market-intelligence-qb79f/" target="_blank">Singapore Bio-Based Adhesives Market Intelligence Snapshot</a></p>

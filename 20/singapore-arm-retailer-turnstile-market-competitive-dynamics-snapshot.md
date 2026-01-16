@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-arm-retailer-turnstile-market-competitive-voitf/" target="_blank">Singapore Arm Retailer Turnstile Market Competitive Dynamics Snapshot</a></p>

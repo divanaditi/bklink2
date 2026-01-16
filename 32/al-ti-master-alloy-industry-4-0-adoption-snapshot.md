@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/al-ti-master-alloy-industry-40-adoption-snapshot-7yinf/" target="_blank">Al-ti Master Alloy Industry 4.0 Adoption Snapshot</a></p>

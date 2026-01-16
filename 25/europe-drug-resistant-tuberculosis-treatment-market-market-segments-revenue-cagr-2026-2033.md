@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-drug-resistant-tuberculosis-treatment-6wjpf/" target="_blank">Europe Drug Resistant Tuberculosis Treatment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gcc-diabetes-care-products-market-esg-impact-azh6e/" target="_blank">Germany Gcc Diabetes Care Products Market ESG Impact Overview</a></p>

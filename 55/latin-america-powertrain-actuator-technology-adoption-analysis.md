@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-powertrain-actuator-technology-adoption-5dl1f/" target="_blank">Latin America Powertrain Actuator Technology Adoption Analysis</a></p>

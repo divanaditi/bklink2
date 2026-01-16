@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-advanced-functional-material-market-industry-hfsre/" target="_blank">Singapore Advanced Functional Material Market Industry Rivalry Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-infectious-disease-drug-industry-40-adoption-vjoif/" target="_blank">Anti-infectious Disease Drug Industry 4.0 Adoption Outlook</a></p>

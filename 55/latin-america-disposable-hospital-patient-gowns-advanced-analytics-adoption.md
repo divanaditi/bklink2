@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-disposable-hospital-patient-gowns-advanced-ta8tf/" target="_blank">Latin America Disposable Hospital Patient Gowns Advanced Analytics Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-pergolas-industry-40-adoption-insights-3izif/" target="_blank">Residential Pergolas Industry 4.0 Adoption Insights</a></p>

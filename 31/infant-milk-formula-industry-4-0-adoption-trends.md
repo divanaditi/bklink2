@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infant-milk-formula-industry-40-adoption-trends-jp4oe/" target="_blank">Infant Milk Formula Industry 4.0 Adoption Trends</a></p>

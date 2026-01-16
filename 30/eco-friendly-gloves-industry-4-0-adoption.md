@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eco-friendly-gloves-industry-40-adoption-focusforesight-n4jde/" target="_blank">Eco-friendly Gloves Industry 4.0 Adoption</a></p>

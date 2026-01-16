@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shock-mat-industry-40-adoption-outlook-quantalo-axex-global-1voqf/" target="_blank">Shock Mat Industry 4.0 Adoption Outlook</a></p>

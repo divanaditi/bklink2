@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-coal-fired-power-generation-market-ai-adoption-mwcme/" target="_blank">South Korea Coal Fired Power Generation Market AI Adoption Barriers</a></p>

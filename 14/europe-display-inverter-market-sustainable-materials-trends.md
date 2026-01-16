@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-display-inverter-market-sustainable-qkowe/" target="_blank">Europe Display Inverter Market Sustainable Materials Trends</a></p>

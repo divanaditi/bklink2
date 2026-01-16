@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-small-cell-satellite-backhaul-market-segments-revenue-uuuqe/" target="_blank">Europe Small Cell Satellite Backhaul Market Market Segments, Revenue & CAGR 2026-2033</a></p>

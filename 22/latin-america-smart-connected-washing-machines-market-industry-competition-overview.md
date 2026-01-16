@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-connected-washing-yarzf/" target="_blank">Latin America Smart Connected Washing Machines Market Industry Competition Overview</a></p>

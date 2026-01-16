@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ar-game-engine-software-industry-40-adoption-trends-qr9sf/" target="_blank">Ar Game Engine Software Industry 4.0 Adoption Trends</a></p>

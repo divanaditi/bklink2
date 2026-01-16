@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-yacht-sales-charter-industry-ecosystem-pg51f/" target="_blank">Spain Yacht Sales And Charter Industry Ecosystem Analysis</a></p>

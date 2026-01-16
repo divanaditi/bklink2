@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hormones-test-service-industry-40-adoption-outlook-stratalens-rrjef/" target="_blank">Hormones Test Service Industry 4.0 Adoption Outlook</a></p>

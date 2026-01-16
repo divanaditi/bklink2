@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ablation-catheters-devices-industry-40-market-adoption-ghl6f/" target="_blank">Ablation Catheters Devices Industry 4.0 Market Adoption</a></p>

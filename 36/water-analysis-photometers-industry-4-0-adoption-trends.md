@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-analysis-photometers-industry-40-adoption-umcye/" target="_blank">Water Analysis Photometers Industry 4.0 Adoption Trends</a></p>

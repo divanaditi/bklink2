@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flotation-regulators-industry-40-adoption-insights-q0edf/" target="_blank">Flotation Regulators Industry 4.0 Adoption Insights</a></p>

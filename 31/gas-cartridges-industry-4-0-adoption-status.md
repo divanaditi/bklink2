@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-cartridges-industry-40-adoption-status-smartinsight-labs-hhice/" target="_blank">Gas Cartridges Industry 4.0 Adoption Status</a></p>

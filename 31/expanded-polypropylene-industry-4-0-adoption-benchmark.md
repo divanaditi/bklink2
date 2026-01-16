@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expanded-polypropylene-industry-40-adoption-benchmark-lexexh-labs-b0tfe/" target="_blank">Expanded Polypropylene Industry 4.0 Adoption Benchmark</a></p>

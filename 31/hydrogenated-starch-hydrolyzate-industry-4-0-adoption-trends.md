@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogenated-starch-hydrolyzate-industry-40-adoption-oa8de/" target="_blank">Hydrogenated Starch Hydrolyzate Industry 4.0 Adoption Trends</a></p>

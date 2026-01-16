@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-amorphous-core-transformer-market-environmental-by6xe/" target="_blank">Mexico Amorphous Core Transformer Market Environmental Footprint Outlook</a></p>

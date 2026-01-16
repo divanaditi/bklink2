@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uhf-rfid-antennas-industry-40-adoption-benchmark-media-rise-trends-boapf/" target="_blank">Uhf Rfid Antennas Industry 4.0 Adoption Benchmark</a></p>

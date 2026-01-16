@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-roofing-adhesives-industry-40-market-adoption-oss5c/" target="_blank">Acrylic Roofing Adhesives Industry 4.0 Market Adoption</a></p>

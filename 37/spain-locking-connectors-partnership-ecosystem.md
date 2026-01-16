@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-locking-connectors-partnership-ecosystem-zijof/" target="_blank">Spain Locking Connectors Partnership Ecosystem</a></p>

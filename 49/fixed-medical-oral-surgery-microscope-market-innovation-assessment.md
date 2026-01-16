@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-medical-oral-surgery-microscope-market-innovation-f9hvf/" target="_blank">Fixed Medical Oral Surgery Microscope Market Innovation Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stephania-tetrandra-root-extract-industry-40-adoption-frzhf/" target="_blank">Stephania Tetrandra Root Extract Industry 4.0 Adoption Insights</a></p>

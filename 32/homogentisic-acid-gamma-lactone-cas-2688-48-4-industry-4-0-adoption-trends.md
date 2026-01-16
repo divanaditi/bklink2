@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/homogentisic-acid-gamma-lactone-cas-2688-48-4-industry-vy98f/" target="_blank">Homogentisic Acid Gamma-lactone Cas 2688-48-4 Industry 4.0 Adoption Trends</a></p>

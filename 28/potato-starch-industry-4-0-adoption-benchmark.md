@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potato-starch-industry-40-adoption-benchmark-qai7f/" target="_blank">Potato Starch Industry 4.0 Adoption Benchmark</a></p>

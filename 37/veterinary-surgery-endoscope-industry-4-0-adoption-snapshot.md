@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-surgery-endoscope-industry-40-adoption-ugpef/" target="_blank">Veterinary Surgery Endoscope Industry 4.0 Adoption Snapshot</a></p>

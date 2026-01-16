@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sporting-gun-market-innovation-growth-outlook-marketing-minds-unite-thnjf/" target="_blank">Sporting Gun Market Innovation Growth Outlook</a></p>

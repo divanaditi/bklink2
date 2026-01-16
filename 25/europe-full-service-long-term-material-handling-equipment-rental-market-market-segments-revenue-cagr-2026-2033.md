@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-full-service-long-term-material-handling-equipment-fyjqf/" target="_blank">Europe Full Service Long Term Material Handling Equipment Rental Market Market Segments, Revenue & CAGR 2026-2033</a></p>

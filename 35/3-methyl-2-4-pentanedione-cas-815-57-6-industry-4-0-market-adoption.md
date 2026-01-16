@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-methyl-24-pentanedione-cas-815-57-6-industry-40-market-6jqrf/" target="_blank">3-methyl-2,4-pentanedione Cas 815-57-6 Industry 4.0 Market Adoption</a></p>

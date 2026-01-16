@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-card-interface-market-consumption-pxpjf/" target="_blank">Canada Card Interface Market Consumption</a></p>

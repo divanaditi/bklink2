@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-thermal-manikin-system-market-capital-flow-xnflf/" target="_blank">United Kingdom Thermal Manikin System Market Capital Flow</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-glass-curtain-wall-commercial-market-environmental-08z8e/" target="_blank">Germany Glass Curtain Wall For Commercial Market Environmental Impact Assessment</a></p>

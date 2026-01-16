@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wheelchair-lift-exclude-automotive-lifts-market-wgsyf/" target="_blank">Wheelchair Lift (exclude Automotive Lifts) Market Innovation Strategy Outlook</a></p>

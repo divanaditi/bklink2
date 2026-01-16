@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-dispensing-spouts-market-climate-rs0ze/" target="_blank">Europe Dispensing Spouts Market Climate Risk Landscape</a></p>

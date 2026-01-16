@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-potassium-trifluoroacetate-cas-xtyff/" target="_blank">Latin America Potassium Trifluoroacetate Cas 2923-16-2 Market Environmental Value Chain Impact</a></p>

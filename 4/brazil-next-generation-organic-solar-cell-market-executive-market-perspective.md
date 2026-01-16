@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-next-generation-organic-solar-cell-market-executive-1ecff/" target="_blank">Brazil Next-generation Organic Solar Cell Market Executive Market Perspective</a></p>

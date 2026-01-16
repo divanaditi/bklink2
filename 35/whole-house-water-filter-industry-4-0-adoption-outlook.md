@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whole-house-water-filter-industry-40-adoption-nxqnf/" target="_blank">Whole House Water Filter Industry 4.0 Adoption Outlook</a></p>

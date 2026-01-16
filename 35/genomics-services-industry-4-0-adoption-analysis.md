@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/genomics-services-industry-40-adoption-analysis-csfee/" target="_blank">Genomics Services Industry 4.0 Adoption Analysis</a></p>

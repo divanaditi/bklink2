@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-plugs-sockets-market-wjf4f/" target="_blank">Middle East and Africa Industrial Plugs & Sockets Market Growth Perspective</a></p>

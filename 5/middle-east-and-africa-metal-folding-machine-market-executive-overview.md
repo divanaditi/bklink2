@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-metal-folding-machine-market-executive-dyxif/" target="_blank">Middle East and Africa Metal Folding Machine Market Executive Overview</a></p>

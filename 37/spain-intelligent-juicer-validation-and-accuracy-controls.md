@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-intelligent-juicer-validation-accuracy-controls-wth1f/" target="_blank">Spain Intelligent Juicer Validation and Accuracy Controls</a></p>

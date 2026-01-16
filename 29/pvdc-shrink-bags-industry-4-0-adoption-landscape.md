@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvdc-shrink-bags-industry-40-adoption-landscape-pulsecheck-research-3qwnf/" target="_blank">Pvdc Shrink Bags Industry 4.0 Adoption Landscape</a></p>

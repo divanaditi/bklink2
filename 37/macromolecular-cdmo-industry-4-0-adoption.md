@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/macromolecular-cdmo-industry-40-adoption-dataperceptivepulsehub-gyodc/" target="_blank">Macromolecular Cdmo Industry 4.0 Adoption</a></p>

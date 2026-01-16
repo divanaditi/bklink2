@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-cable-distribution-box-industry-40-adoption-dmohf/" target="_blank">Optical Cable Distribution Box Industry 4.0 Adoption Landscape</a></p>

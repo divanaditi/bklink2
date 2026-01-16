@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wireless-barcode-scanner-zegbf/" target="_blank">Middle East and Africa Wireless Barcode Scanner Market Intelligence and Outlook</a></p>

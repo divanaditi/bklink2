@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ship-reduction-gearboxes-market-bxwhf/" target="_blank">Middle East and Africa Ship Reduction Gearboxes Market Intelligence Snapshot</a></p>

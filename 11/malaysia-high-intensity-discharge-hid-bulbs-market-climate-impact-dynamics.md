@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-intensity-discharge-hid-bulbs-market-bcgcf/" target="_blank">Malaysia High Intensity Discharge (hid) Bulbs Market Climate Impact Dynamics</a></p>

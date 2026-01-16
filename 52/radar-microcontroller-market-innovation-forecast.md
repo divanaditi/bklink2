@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radar-microcontroller-market-innovation-forecast-lexiql-network-pw3ye/" target="_blank">Radar Microcontroller Market Innovation Forecast</a></p>

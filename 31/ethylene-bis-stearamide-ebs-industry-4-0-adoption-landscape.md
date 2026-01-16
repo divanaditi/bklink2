@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethylene-bis-stearamide-ebs-industry-40-adoption-landscape-rwxuf/" target="_blank">Ethylene Bis Stearamide (ebs) Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/compactor-market-innovation-forecast-verometrics-pro-rmfkf/" target="_blank">Compactor Market Innovation Forecast</a></p>

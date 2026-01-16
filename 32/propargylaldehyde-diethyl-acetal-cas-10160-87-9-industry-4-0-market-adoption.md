@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/propargylaldehyde-diethyl-acetal-cas-10160-87-9-industry-dhlif/" target="_blank">Propargylaldehyde Diethyl Acetal Cas 10160-87-9 Industry 4.0 Market Adoption</a></p>

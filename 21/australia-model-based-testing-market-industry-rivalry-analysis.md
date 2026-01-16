@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-model-based-testing-market-industry-ywqpe/" target="_blank">Australia Model Based Testing Market Industry Rivalry Analysis</a></p>

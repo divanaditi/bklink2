@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/l-citrulline-cas-372-75-8-industry-40-adoption-nwirf/" target="_blank">L(+)-citrulline Cas 372-75-8 Industry 4.0 Adoption Landscape</a></p>

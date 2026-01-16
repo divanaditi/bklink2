@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-air-conditioning-electronic-expansion-3igtf/" target="_blank">Electric Vehicle Air Conditioning Electronic Expansion Valve (exv) Industry 4.0 Adoption Trends</a></p>

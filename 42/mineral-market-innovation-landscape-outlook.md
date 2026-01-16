@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-market-innovation-landscape-outlook-5c90f/" target="_blank">Mineral Market Innovation Landscape Outlook</a></p>

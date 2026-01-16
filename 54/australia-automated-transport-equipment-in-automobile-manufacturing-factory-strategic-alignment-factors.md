@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automated-transport-equipment-automobile-jjvrf/" target="_blank">Australia Automated Transport Equipment In Automobile Manufacturing Factory Strategic Alignment Factors</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nitro-cellulose-market-competitive-kqpvf/" target="_blank">Latin America Nitro Cellulose Market Competitive Positioning Review</a></p>

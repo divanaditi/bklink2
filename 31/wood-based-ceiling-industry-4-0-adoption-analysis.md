@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-based-ceiling-industry-40-adoption-analysis-gcpuf/" target="_blank">Wood Based Ceiling Industry 4.0 Adoption Analysis</a></p>

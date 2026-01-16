@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-stretchers-emergency-market-industry-deizf/" target="_blank">South Korea Stretchers for Emergency Market Industry Competitive Strategy</a></p>

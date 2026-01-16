@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-automotive-body-stampings-market-demand-w6qwf/" target="_blank">Brazil Automotive Body Stampings Market Demand and Outlook</a></p>

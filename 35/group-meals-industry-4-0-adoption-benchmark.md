@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/group-meals-industry-40-adoption-benchmark-apiae/" target="_blank">Group Meals Industry 4.0 Adoption Benchmark</a></p>

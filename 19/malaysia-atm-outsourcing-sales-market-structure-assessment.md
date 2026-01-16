@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-atm-outsourcing-sales-market-structure-assessment-q1nvf/" target="_blank">Malaysia ATM Outsourcing Sales Market Structure Assessment</a></p>

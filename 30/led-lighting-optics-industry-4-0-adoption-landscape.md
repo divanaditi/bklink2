@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-lighting-optics-industry-40-adoption-landscape-x6kxe/" target="_blank">Led Lighting Optics Industry 4.0 Adoption Landscape</a></p>

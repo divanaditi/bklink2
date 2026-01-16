@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emoji-shaped-packaged-food-snacks-professional-industry-frj4f/" target="_blank">Emoji-shaped Packaged Food (snacks) Professional Industry 4.0 Adoption Benchmark</a></p>

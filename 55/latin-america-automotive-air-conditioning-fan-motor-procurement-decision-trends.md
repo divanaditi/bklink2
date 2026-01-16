@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-air-conditioning-fan-p2k6f/" target="_blank">Latin America Automotive Air Conditioning Fan Motor Procurement Decision Trends</a></p>

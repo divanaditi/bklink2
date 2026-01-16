@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ferrite-core-power-inductors-industry-40-adoption-landscape-cfxtf/" target="_blank">Ferrite Core Power Inductors Industry 4.0 Adoption Landscape</a></p>

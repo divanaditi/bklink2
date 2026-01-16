@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vertical-external-cavity-surface-emitting-laser-vekkf/" target="_blank">Vertical External Cavity Surface Emitting Laser (vecsel) Industry 4.0 Adoption Benchmark</a></p>

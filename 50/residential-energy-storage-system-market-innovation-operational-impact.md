@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-energy-storage-system-market-innovation-operational-5diie/" target="_blank">Residential Energy Storage System Market Innovation Operational Impact</a></p>

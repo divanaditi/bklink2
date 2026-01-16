@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-banking-platform-industry-40-adoption-benchmark-hfa0f/" target="_blank">Digital Banking Platform Industry 4.0 Adoption Benchmark</a></p>

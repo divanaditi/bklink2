@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-trans-retinoic-acid-industry-40-adoption-trendshift-research-sjcgf/" target="_blank">All Trans Retinoic Acid Industry 4.0 Adoption</a></p>

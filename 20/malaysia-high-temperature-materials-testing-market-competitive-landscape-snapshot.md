@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-temperature-materials-testing-market-jzn0f/" target="_blank">Malaysia High-Temperature Materials Testing Market Competitive Landscape Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ai-fintech-market-industry-competitive-landscape-rekef/" target="_blank">Singapore AI in Fintech Market Industry Competitive Landscape</a></p>

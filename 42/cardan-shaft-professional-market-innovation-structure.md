@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cardan-shaft-professional-market-innovation-structure-tfiaf/" target="_blank">Cardan Shaft Professional Market Innovation Structure</a></p>

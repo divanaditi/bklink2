@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/niti-memory-alloy-stent-industry-40-adoption-optiiqn-group-eunpf/" target="_blank">Niti Memory Alloy Stent Industry 4.0 Adoption</a></p>

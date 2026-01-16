@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thyristors-ics-modules-market-innovation-regulatory-6qeif/" target="_blank">Thyristors Ics And Modules Market Innovation Regulatory Impact</a></p>

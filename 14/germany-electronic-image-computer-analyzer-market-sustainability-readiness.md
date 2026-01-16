@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electronic-image-computer-analyzer-market-6mjye/" target="_blank">Germany Electronic Image Computer Analyzer Market Sustainability Readiness</a></p>

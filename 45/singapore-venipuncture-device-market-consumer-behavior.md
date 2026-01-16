@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-venipuncture-device-market-consumer-behavior-jdllf/" target="_blank">Singapore Venipuncture Device Market Consumer Behavior</a></p>

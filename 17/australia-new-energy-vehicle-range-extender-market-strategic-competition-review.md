@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-new-energy-vehicle-range-extender-market-ujytf/" target="_blank">Australia New Energy Vehicle Range Extender Market Strategic Competition Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-automatic-transmissions-market-innovation-hlqdf/" target="_blank">Car Automatic Transmissions Market Innovation Readiness Assessment</a></p>

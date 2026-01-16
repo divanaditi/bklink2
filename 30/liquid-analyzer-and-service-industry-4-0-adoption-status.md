@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-analyzer-service-industry-40-adoption-status-wlr6f/" target="_blank">Liquid Analyzer And Service Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-truck-carnet-market-ai-industry-transformation-u2jff/" target="_blank">South Korea Truck Carnet Market AI Industry Transformation</a></p>

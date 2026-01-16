@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-storage-booster-integrated-device-industry-8nlof/" target="_blank">Energy Storage Booster Integrated Device Industry 4.0 Market Adoption</a></p>

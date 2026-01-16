@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laboratory-air-sampling-instruments-industry-40-5oudf/" target="_blank">Laboratory Air Sampling Instruments Industry 4.0 Adoption Outlook</a></p>

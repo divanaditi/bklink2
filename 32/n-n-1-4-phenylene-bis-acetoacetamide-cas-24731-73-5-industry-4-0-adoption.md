@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-14-phenylenebisacetoacetamide-cas-24731-73-5-yworf/" target="_blank">N,n'-(1,4-phenylene)bis(acetoacetamide) Cas 24731-73-5 Industry 4.0 Adoption</a></p>

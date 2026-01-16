@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-r23-refrigerant-market-competitive-landscape-lwblf/" target="_blank">Latin America R23 Refrigerant Market Competitive Landscape Snapshot</a></p>

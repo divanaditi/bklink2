@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/piston-corer-industry-40-adoption-insights-insightvista-market-agsxf/" target="_blank">Piston Corer Industry 4.0 Adoption Insights</a></p>

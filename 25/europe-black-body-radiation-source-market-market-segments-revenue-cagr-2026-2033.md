@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-black-body-radiation-source-market-segments-revenue-jiwle/" target="_blank">Europe Black Body Radiation Source Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-automated-test-equipment-26kde/" target="_blank">Semiconductor Automated Test Equipment (ate) Industry 4.0 Adoption Benchmark</a></p>

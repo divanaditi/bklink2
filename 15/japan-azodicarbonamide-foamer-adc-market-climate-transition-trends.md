@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-azodicarbonamidefoamer-adc-market-dkuff/" target="_blank">Japan Azodicarbonamide(foamer Adc) Market Climate Transition Trends</a></p>

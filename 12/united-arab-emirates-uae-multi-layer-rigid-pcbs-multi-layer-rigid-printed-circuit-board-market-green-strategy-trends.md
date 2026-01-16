@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-multi-layer-rigid-pcbs-rigid-printed-4cnvf/" target="_blank">United Arab Emirates (UAE) Multi Layer Rigid-pcbs (multi Layer Rigid Printed Circuit Board) Market Green Strategy Trends</a></p>

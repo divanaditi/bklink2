@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-drill-pipe-boots-buyer-behavior-transformation-fo6hf/" target="_blank">Australia Drill Pipe Boots Buyer Behavior Transformation</a></p>

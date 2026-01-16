@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iso-phthalaldehyde-industry-40-adoption-status-elevate-echoes-z5uxf/" target="_blank">Iso-phthalaldehyde Industry 4.0 Adoption Status</a></p>

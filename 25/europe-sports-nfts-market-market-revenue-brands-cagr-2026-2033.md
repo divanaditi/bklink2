@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-sports-nfts-market-revenue-brands-cagr-2026-2033-7hfzf/" target="_blank">Europe Sports NFTS Market Market Revenue, Brands & CAGR 2026-2033</a></p>

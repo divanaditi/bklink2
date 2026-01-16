@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epilepsy-monitoring-unit-emu-industry-40-adoption-cpeef/" target="_blank">Epilepsy Monitoring Unit (emu) Industry 4.0 Adoption Trends</a></p>

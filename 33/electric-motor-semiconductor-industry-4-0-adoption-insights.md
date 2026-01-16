@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-motor-semiconductor-industry-40-adoption-18b4f/" target="_blank">Electric Motor Semiconductor Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/universal-motion-control-industry-40-adoption-ev5rf/" target="_blank">Universal Motion Control Industry 4.0 Adoption Outlook</a></p>

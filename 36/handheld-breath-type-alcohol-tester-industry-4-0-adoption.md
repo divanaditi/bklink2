@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-breath-type-alcohol-tester-industry-40-adoption-zp2jf/" target="_blank">Handheld Breath Type Alcohol Tester Industry 4.0 Adoption</a></p>

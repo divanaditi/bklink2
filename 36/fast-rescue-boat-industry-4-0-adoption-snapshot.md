@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fast-rescue-boat-industry-40-adoption-souhf/" target="_blank">Fast Rescue Boat Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-surfboard-business-validation-accuracy-controls-vhwfc/" target="_blank">Singapore Surfboard For Business Validation and Accuracy Controls</a></p>

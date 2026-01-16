@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ac-centrifugal-blower-industry-40-adoption-landscape-researchpivot-54lhf/" target="_blank">Ac Centrifugal Blower Industry 4.0 Adoption Landscape</a></p>

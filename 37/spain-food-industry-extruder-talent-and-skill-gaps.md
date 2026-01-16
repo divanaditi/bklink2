@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-food-industry-extruder-talent-skill-gaps-nexiqi-trual-network-cctyf/" target="_blank">Spain Food Industry Extruder Talent and Skill Gaps</a></p>

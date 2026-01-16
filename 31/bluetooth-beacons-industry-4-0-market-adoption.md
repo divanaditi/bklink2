@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-beacons-industry-40-market-adoption-c5gqe/" target="_blank">Bluetooth Beacons Industry 4.0 Market Adoption</a></p>

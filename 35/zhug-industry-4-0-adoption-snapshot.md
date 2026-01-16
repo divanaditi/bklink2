@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zhug-industry-40-adoption-snapshot-consumer-behavior-analysis-0zo3e/" target="_blank">Zhug Industry 4.0 Adoption Snapshot</a></p>

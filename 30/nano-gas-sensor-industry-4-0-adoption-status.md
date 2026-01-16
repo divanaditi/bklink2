@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nano-gas-sensor-industry-40-adoption-status-vision-data-analytics-4cnjf/" target="_blank">Nano Gas Sensor Industry 4.0 Adoption Status</a></p>

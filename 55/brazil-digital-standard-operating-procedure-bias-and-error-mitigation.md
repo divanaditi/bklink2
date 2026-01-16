@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-standard-operating-procedure-bias-error-inrof/" target="_blank">Brazil Digital Standard Operating Procedure Bias and Error Mitigation</a></p>

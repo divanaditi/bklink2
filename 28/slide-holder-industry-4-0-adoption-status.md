@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slide-holder-industry-40-adoption-status-cultureshifmind-eo07f/" target="_blank">Slide Holder Industry 4.0 Adoption Status</a></p>

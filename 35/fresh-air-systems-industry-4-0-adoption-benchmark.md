@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fresh-air-systems-industry-40-adoption-benchmark-ocruf/" target="_blank">Fresh Air Systems Industry 4.0 Adoption Benchmark</a></p>

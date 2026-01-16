@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specimen-validity-testing-industry-40-adoption-analysis-4sppf/" target="_blank">Specimen Validity Testing Industry 4.0 Adoption Analysis</a></p>

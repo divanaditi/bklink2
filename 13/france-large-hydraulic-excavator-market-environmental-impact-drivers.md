@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-large-hydraulic-excavator-market-environmental-9g7ve/" target="_blank">France Large Hydraulic Excavator Market Environmental Impact Drivers</a></p>

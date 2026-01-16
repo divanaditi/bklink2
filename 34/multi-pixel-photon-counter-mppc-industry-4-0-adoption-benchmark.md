@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multi-pixel-photon-counter-mppc-industry-40-adoption-benchmark-cpdbe/" target="_blank">Multi-pixel Photon Counter (mppc) Industry 4.0 Adoption Benchmark</a></p>

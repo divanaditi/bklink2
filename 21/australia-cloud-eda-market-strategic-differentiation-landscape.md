@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cloud-eda-market-strategic-differentiation-8ye7e/" target="_blank">Australia Cloud EDA Market Strategic Differentiation Landscape</a></p>

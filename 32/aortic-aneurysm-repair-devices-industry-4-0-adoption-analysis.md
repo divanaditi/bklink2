@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aortic-aneurysm-repair-devices-industry-40-adoption-9ywqf/" target="_blank">Aortic Aneurysm Repair Devices Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-training-diaper-industry-40-adoption-insights-idkif/" target="_blank">Baby Training Diaper Industry 4.0 Adoption Insights</a></p>

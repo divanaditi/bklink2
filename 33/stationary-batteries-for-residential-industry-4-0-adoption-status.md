@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-batteries-residential-industry-40-adoption-xtcrf/" target="_blank">Stationary Batteries For Residential Industry 4.0 Adoption Status</a></p>

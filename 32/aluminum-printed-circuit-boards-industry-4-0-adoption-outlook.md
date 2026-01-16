@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-printed-circuit-boards-industry-40-adoption-qtanf/" target="_blank">Aluminum Printed Circuit Boards Industry 4.0 Adoption Outlook</a></p>

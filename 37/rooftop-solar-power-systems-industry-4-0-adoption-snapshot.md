@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rooftop-solar-power-systems-industry-40-adoption-ycwjf/" target="_blank">Rooftop Solar Power Systems Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/candies-industry-40-adoption-status-nettrend-analytics-oeoqe/" target="_blank">Candies Industry 4.0 Adoption Status</a></p>

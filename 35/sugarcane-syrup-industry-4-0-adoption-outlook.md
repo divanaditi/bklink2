@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sugarcane-syrup-industry-40-adoption-outlook-consumer-trend-watch-g4pue/" target="_blank">Sugarcane Syrup Industry 4.0 Adoption Outlook</a></p>

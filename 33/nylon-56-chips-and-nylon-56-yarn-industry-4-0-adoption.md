@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nylon-56-chips-yarn-industry-40-adoption-pixel-peaks-f0g9f/" target="_blank">Nylon 56 Chips And Nylon 56 Yarn Industry 4.0 Adoption</a></p>

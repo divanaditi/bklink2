@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-virtual-personal-assistants-market-intelligence-p90ff/" target="_blank">Brazil Smart Virtual Personal Assistants Market Intelligence Highlights</a></p>

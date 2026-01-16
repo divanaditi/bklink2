@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drone-identification-systems-industry-40-adoption-outlook-0i2we/" target="_blank">Drone Identification Systems Industry 4.0 Adoption Outlook</a></p>

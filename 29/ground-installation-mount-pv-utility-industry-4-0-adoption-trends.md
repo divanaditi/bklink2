@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ground-installation-mount-pv-utility-industry-40-adoption-6atqf/" target="_blank">Ground Installation Mount Pv Utility Industry 4.0 Adoption Trends</a></p>

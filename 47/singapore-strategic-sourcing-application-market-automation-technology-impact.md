@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-strategic-sourcing-application-market-j146e/" target="_blank">Singapore Strategic Sourcing Application Market Automation Technology Impact</a></p>

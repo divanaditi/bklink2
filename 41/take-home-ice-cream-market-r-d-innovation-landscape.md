@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/take-home-ice-cream-market-rd-innovation-landscape-nxokf/" target="_blank">Take-home Ice Cream Market R&D Innovation Landscape</a></p>

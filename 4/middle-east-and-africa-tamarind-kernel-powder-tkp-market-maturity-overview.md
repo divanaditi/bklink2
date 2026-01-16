@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tamarind-kernel-powder-tkp-market-coraf/" target="_blank">Middle East and Africa Tamarind Kernel Powder (TKP) Market Maturity Overview</a></p>

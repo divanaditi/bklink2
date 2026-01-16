@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/through-hole-thermopile-infrared-sensor-industry-40-adoption-chavan-j5omf/" target="_blank">Through-hole Thermopile Infrared Sensor Industry 4.0 Adoption Insights</a></p>

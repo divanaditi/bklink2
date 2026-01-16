@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-metal-cutting-fluids-market-performance-ydzef/" target="_blank">Singapore Metal Cutting Fluids Market Performance Insights</a></p>

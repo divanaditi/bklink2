@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/engineering-materials-industry-40-market-adoption-hflyf/" target="_blank">Engineering Materials Industry 4.0 Market Adoption</a></p>

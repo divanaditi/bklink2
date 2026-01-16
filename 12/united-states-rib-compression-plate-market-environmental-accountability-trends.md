@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-rib-compression-plate-market-environmental-mslmf/" target="_blank">United States Rib Compression Plate Market Environmental Accountability Trends</a></p>

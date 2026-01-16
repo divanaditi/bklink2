@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portugal-disposable-tableware-market-innovation-adoption-l6pmf/" target="_blank">Portugal Disposable Tableware Market Innovation Adoption Outlook</a></p>

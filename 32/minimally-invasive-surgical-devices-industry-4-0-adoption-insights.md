@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minimally-invasive-surgical-devices-industry-40-adoption-infcf/" target="_blank">Minimally Invasive Surgical Devices Industry 4.0 Adoption Insights</a></p>

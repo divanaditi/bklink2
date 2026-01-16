@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hand-held-vehicle-entertainment-land-mobile-radio-systems-nqqqf/" target="_blank">Hand Held And In Vehicle Entertainment Land Mobile Radio Systems Market Innovation Dynamics</a></p>

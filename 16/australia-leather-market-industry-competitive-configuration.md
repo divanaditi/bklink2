@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-leather-market-industry-competitive-configuration-v524f/" target="_blank">Australia Leather Market Industry Competitive Configuration</a></p>

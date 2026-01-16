@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvc-mixer-industry-40-adoption-landscape-buyermind-research-4g4ef/" target="_blank">Pvc Mixer Industry 4.0 Adoption Landscape</a></p>

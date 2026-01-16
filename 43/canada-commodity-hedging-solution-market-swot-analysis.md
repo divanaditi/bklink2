@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-commodity-hedging-solution-market-mzhff/" target="_blank">Canada Commodity Hedging Solution Market SWOT Analysis</a></p>

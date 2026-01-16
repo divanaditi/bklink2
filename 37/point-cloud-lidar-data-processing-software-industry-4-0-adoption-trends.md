@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/point-cloud-lidar-data-processing-software-industry-zjgjf/" target="_blank">Point Cloud Lidar Data Processing Software Industry 4.0 Adoption Trends</a></p>

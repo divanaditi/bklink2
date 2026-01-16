@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-beverage-grade-carbon-dioxide-market-ht7ef/" target="_blank">South Korea Beverage Grade Carbon Dioxide Market Power Landscape</a></p>

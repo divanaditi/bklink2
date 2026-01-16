@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-rigid-foams-market-environmental-zjddf/" target="_blank">United Arab Emirates (UAE) Rigid Foams Market Environmental Operating Risks</a></p>

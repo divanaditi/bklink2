@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-wireless-charger-market-carbon-footprint-9j57f/" target="_blank">China Wireless Charger Market Carbon Footprint Outlook</a></p>

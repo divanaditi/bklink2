@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lending-loan-origination-systems-professional-fwzje/" target="_blank">Lending And Loan Origination Systems Professional Market Innovation Operational Impact</a></p>

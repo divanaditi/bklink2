@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pharmaceutical-products-cmo-market-performance-0tvtf/" target="_blank">Singapore Pharmaceutical Products and CMO Market Performance Signals</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multiport-fiber-optic-circulator-industry-40-g7b2f/" target="_blank">Multiport Fiber Optic Circulator Industry 4.0 Adoption Outlook</a></p>

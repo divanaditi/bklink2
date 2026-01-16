@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tattoo-cosmetics-market-green-value-chain-ddr9f/" target="_blank">Spain Tattoo Cosmetics Market Green Value Chain Trends</a></p>

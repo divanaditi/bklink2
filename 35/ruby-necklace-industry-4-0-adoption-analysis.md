@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ruby-necklace-industry-40-adoption-analysis-b3sde/" target="_blank">Ruby Necklace Industry 4.0 Adoption Analysis</a></p>

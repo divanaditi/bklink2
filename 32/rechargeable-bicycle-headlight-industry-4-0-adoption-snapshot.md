@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rechargeable-bicycle-headlight-industry-40-j7qof/" target="_blank">Rechargeable Bicycle Headlight Industry 4.0 Adoption Snapshot</a></p>

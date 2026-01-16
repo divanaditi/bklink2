@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-sanitizer-filling-machine-industry-40-adoption-aou7f/" target="_blank">Automatic Sanitizer Filling Machine Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pcie-market-technology-adoption-landscape-axale-partners-y6i3f/" target="_blank">Pcie Market Technology Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metal-mineral-market-executive-brief-lexers-partners-annyf/" target="_blank">Brazil Metal and Mineral Market Executive Market Brief</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-dichloroacetate-industry-40-adoption-9dsgf/" target="_blank">Methyl Dichloroacetate Industry 4.0 Adoption Benchmark</a></p>

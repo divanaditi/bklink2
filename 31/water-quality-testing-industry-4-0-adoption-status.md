@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-quality-testing-industry-40-adoption-status-mcezf/" target="_blank">Water Quality Testing Industry 4.0 Adoption Status</a></p>

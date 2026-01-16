@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/machine-learning-service-mlaas-industry-40-market-adoption-zi6ec/" target="_blank">Machine Learning As A Service (mlaas) Industry 4.0 Market Adoption</a></p>

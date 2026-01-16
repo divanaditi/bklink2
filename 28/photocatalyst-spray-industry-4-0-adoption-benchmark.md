@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photocatalyst-spray-industry-40-adoption-benchmark-98vif/" target="_blank">Photocatalyst Spray Industry 4.0 Adoption Benchmark</a></p>

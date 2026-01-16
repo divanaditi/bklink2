@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-virtual-reality-medical-training-rczof/" target="_blank">United Arab Emirates (UAE) Virtual Reality Medical Training Platform Market Positioning</a></p>

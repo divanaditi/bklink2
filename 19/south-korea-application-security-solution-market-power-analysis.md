@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-application-security-solution-market-power-hbvif/" target="_blank">South Korea Application Security Solution Market Power Analysis</a></p>

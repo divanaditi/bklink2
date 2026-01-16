@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-small-wind-power-market-scope-summary-pbpuf/" target="_blank">Singapore Small Wind Power Market Scope and Summary</a></p>

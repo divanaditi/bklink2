@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermal-camera-market-outlook-highlights-qt4df/" target="_blank">Middle East and Africa Thermal Camera Market Outlook Highlights</a></p>

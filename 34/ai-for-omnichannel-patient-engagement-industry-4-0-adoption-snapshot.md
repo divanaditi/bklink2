@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-omnichannel-patient-engagement-industry-40-adoption-re8xf/" target="_blank">Ai For Omnichannel Patient Engagement Industry 4.0 Adoption Snapshot</a></p>

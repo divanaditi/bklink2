@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mother-monitor-market-innovation-deployment-trends-knowledge-ideas-a4ftf/" target="_blank">Mother Monitor Market Innovation Deployment Trends</a></p>

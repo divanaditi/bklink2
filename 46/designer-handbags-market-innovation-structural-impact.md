@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/designer-handbags-market-innovation-structural-pmqnf/" target="_blank">Designer Handbags Market Innovation Structural Impact</a></p>

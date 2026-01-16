@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-wafer-transfer-robot-industry-40-adoption-vuszf/" target="_blank">Semiconductor Wafer Transfer Robot Industry 4.0 Adoption Insights</a></p>

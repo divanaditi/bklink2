@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gan-mosfet-industry-40-adoption-insights-txyje/" target="_blank">Gan Mosfet Industry 4.0 Adoption Insights</a></p>

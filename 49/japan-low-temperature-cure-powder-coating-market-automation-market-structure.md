@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-low-temperature-cure-powder-coating-market-automation-nxd5e/" target="_blank">Japan Low Temperature Cure Powder Coating Market Automation Market Structure</a></p>

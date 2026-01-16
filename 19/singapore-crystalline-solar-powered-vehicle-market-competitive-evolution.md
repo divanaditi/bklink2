@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-crystalline-solar-powered-vehicle-market-whe7f/" target="_blank">Singapore Crystalline Solar Powered Vehicle Market Competitive Evolution</a></p>

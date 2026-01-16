@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resellers-luxury-industry-40-adoption-status-thinkspan-analytics-4s8sf/" target="_blank">Resellers Luxury Industry 4.0 Adoption Status</a></p>

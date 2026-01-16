@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/platform-safety-door-system-market-innovation-ec0ff/" target="_blank">Platform Safety Door System Market Innovation Strategy Outlook</a></p>

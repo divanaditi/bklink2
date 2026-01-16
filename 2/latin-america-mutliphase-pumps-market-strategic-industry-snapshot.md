@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-mutliphase-pumps-market-strategic-les6f/" target="_blank">Latin America Mutliphase Pumps Market Strategic Industry Snapshot</a></p>

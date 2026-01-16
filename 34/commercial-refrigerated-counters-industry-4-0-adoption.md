@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-refrigerated-counters-industry-vxbse/" target="_blank">Commercial Refrigerated Counters Industry 4.0 Adoption</a></p>

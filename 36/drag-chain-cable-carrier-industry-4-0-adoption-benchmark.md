@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drag-chain-cable-carrier-industry-40-adoption-benchmark-cmtef/" target="_blank">Drag Chain Cable Carrier Industry 4.0 Adoption Benchmark</a></p>

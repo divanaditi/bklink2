@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-freight-transport-brokerage-market-growth-signals-pmbff/" target="_blank">Brazil Freight Transport Brokerage Market Growth Signals</a></p>

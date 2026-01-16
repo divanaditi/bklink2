@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turquoise-jewelry-industry-40-adoption-snapshot-neuravista-research-pl2af/" target="_blank">Turquoise Jewelry Industry 4.0 Adoption Snapshot</a></p>

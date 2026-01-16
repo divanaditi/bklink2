@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-stretch-ceilings-market-scope-overview-intellicadataminds-eho6f/" target="_blank">Singapore Stretch Ceilings Market Scope Overview</a></p>

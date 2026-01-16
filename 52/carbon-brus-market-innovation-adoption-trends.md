@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-brus-market-innovation-adoption-trends-oreee/" target="_blank">Carbon Brus Market Innovation Adoption Trends</a></p>

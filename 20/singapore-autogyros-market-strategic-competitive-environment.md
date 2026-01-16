@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-autogyros-market-strategic-competitive-environment-vqqif/" target="_blank">Singapore Autogyros Market Strategic Competitive Environment</a></p>

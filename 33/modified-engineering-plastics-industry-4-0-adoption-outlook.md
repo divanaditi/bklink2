@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modified-engineering-plastics-industry-40-adoption-outlook-1swxf/" target="_blank">Modified Engineering Plastics Industry 4.0 Adoption Outlook</a></p>

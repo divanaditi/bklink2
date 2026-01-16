@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-indoor-thermometer-humidity-meter-advanced-3cnmf/" target="_blank">Australia Indoor Thermometer And Humidity Meter Advanced Analytics Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-silicone-coated-fabrics-xn5pf/" target="_blank">Middle East and Africa Silicone Coated Fabrics Market Outlook Highlights</a></p>

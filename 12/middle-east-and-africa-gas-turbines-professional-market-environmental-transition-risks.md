@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-gas-turbines-professional-8m19f/" target="_blank">Middle East and Africa Gas Turbines Professional Market Environmental Transition Risks</a></p>

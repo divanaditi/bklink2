@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/generative-ai-solution-industry-40-market-adoption-g8jsf/" target="_blank">Generative Ai Solution Industry 4.0 Market Adoption</a></p>

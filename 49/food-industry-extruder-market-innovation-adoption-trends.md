@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-industry-extruder-market-innovation-adoption-we2zf/" target="_blank">Food Industry Extruder Market Innovation Adoption Trends</a></p>

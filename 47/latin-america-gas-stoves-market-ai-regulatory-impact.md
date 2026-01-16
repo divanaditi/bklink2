@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gas-stoves-market-ai-regulatory-impact-obgoe/" target="_blank">Latin America Gas Stoves Market AI Regulatory Impact</a></p>

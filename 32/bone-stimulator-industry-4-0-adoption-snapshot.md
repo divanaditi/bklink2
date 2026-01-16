@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bone-stimulator-industry-40-adoption-snapshot-vcbkf/" target="_blank">Bone Stimulator Industry 4.0 Adoption Snapshot</a></p>

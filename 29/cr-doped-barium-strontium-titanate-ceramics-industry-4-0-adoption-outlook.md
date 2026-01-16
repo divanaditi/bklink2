@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cr-doped-barium-strontium-titanate-ceramics-industry-40-r0atf/" target="_blank">Cr-doped Barium Strontium Titanate Ceramics Industry 4.0 Adoption Outlook</a></p>

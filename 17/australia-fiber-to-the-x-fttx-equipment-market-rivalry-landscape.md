@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-fiber-x-fttx-equipment-market-wvzcf/" target="_blank">Australia Fiber To The x (FTTx) Equipment Market Rivalry Landscape</a></p>

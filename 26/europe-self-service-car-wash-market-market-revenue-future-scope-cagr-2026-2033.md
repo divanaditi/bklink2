@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-self-service-car-wash-market-revenue-future-oe8ve/" target="_blank">Europe Self-Service Car Wash Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

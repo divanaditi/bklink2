@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-precision-farming-professional-market-9yrjf/" target="_blank">Latin America Precision Farming Professional Market Investor Insights</a></p>

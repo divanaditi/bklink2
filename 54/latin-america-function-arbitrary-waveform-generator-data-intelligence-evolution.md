@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-function-arbitrary-waveform-generator-ofanf/" target="_blank">Latin America Function - Arbitrary Waveform Generator Data Intelligence Evolution</a></p>

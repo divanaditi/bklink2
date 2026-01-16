@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-interlocking-motor-cores-industry-40-adoption-zigaf/" target="_blank">Automotive Interlocking Motor Cores Industry 4.0 Adoption Insights</a></p>

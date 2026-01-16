@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmacovigilance-software-market-size-2026-technology-sk8re/" target="_blank">Pharmacovigilance Software Market Market Size 2026 | Technology, Demand & Brands 2033</a></p>

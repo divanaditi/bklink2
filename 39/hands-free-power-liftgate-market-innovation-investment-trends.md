@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hands-free-power-liftgate-market-innovation-investment-8kyzf/" target="_blank">Hands-free Power Liftgate Market Innovation Investment Trends</a></p>

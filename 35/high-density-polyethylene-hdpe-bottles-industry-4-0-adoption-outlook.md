@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-density-polyethylene-hdpe-bottles-industry-40-adoption-rjahe/" target="_blank">High Density Polyethylene (hdpe) Bottles Industry 4.0 Adoption Outlook</a></p>

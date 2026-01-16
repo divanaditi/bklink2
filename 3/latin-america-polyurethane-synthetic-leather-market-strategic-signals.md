@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-polyurethane-synthetic-leather-market-hupqf/" target="_blank">Latin America Polyurethane Synthetic Leather Market Strategic Signals</a></p>

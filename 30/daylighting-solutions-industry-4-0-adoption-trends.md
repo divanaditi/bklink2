@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/daylighting-solutions-industry-40-adoption-xyzaf/" target="_blank">Daylighting Solutions Industry 4.0 Adoption Trends</a></p>

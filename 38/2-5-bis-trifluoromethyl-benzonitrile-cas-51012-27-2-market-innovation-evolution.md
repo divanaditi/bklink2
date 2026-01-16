@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/25-bistrifluoromethylbenzonitrile-cas-51012-27-2-ormmf/" target="_blank">2,5-bis(trifluoromethyl)benzonitrile Cas 51012-27-2 Market Innovation Evolution</a></p>

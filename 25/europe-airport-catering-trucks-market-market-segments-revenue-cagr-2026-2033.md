@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-airport-catering-trucks-market-segments-revenue-0pkif/" target="_blank">Europe Airport Catering Trucks Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-coated-paper-market-innovation-scalability-outlook-81qqf/" target="_blank">Silicone Coated Paper Market Innovation Scalability Outlook</a></p>

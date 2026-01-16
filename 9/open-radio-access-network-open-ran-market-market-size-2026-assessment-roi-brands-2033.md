@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-radio-access-network-ran-market-size-sli3e/" target="_blank">Open Radio Access Network (Open RAN) Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

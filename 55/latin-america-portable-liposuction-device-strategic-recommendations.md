@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-liposuction-device-strategic-hriaf/" target="_blank">Latin America Portable Liposuction Device Strategic Recommendations</a></p>

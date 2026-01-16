@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-longwall-shearers-market-revenue-brands-cagr-2026-2033-3jznf/" target="_blank">Europe Longwall Shearers Market Market Revenue, Brands & CAGR 2026-2033</a></p>

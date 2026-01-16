@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lightning-protection-testing-market-innovation-potential-tzvye/" target="_blank">Lightning Protection Testing Market Innovation Potential</a></p>

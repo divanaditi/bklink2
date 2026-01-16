@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-pharmacogenomics-technology-theranostics-companion-u40pf/" target="_blank">France Pharmacogenomics Technology Or Theranostics Or Companion Diagnostics (cdx) Market Cost Structure</a></p>

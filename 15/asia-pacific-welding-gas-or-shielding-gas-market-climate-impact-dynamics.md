@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-welding-gas-shielding-market-climate-2r2cf/" target="_blank">Asia Pacific Welding Gas Or Shielding Gas Market Climate Impact Dynamics</a></p>

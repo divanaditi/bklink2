@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-telephony-equipment-market-innovation-adoption-zhd3f/" target="_blank">Cloud Telephony Equipment Market Innovation Adoption Barriers</a></p>

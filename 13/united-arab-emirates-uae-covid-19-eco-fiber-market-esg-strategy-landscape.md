@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-covid-19-eco-fiber-market-esg-whaff/" target="_blank">United Arab Emirates (UAE) Covid-19 Eco Fiber Market ESG Strategy Landscape</a></p>

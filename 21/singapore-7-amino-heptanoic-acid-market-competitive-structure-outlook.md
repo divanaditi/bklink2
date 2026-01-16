@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-7-amino-heptanoic-acid-market-competitive-on84e/" target="_blank">Singapore 7 Amino Heptanoic Acid Market Competitive Structure Outlook</a></p>

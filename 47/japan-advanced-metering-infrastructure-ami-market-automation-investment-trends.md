@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-advanced-metering-infrastructure-ami-market-automation-qj21f/" target="_blank">Japan Advanced Metering Infrastructure (AMI) Market Automation Investment Trends</a></p>

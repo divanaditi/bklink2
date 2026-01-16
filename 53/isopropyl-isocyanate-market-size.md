@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isopropyl-isocyanate-market-size-surveyconnect-market-dob2f/" target="_blank">Isopropyl Isocyanate Market Size</a></p>

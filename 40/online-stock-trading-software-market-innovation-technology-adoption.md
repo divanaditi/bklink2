@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-stock-trading-software-market-innovation-vecie/" target="_blank">Online Stock Trading Software Market Innovation Technology Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cactus-water-industry-40-adoption-trends-solarscope-analytics-vkuze/" target="_blank">Cactus Water Industry 4.0 Adoption Trends</a></p>

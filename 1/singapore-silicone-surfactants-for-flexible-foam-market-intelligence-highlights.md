@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-silicone-surfactants-flexible-qqwqf/" target="_blank">Singapore Silicone Surfactants For Flexible Foam Market Intelligence Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-financial-software-market-automation-scalability-qwjre/" target="_blank">Singapore Financial Software Market Automation Scalability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-geospatial-analytics-market-size-2026-oq32e/" target="_blank">South Korea Geospatial Analytics Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

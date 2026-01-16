@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-new-energy-vehicle-tyre-market-demand-yugrf/" target="_blank">Latin America New Energy Vehicle Tyre Market Demand and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/perfluoro2-methyl-3-pentanone-industry-40-h7ddf/" target="_blank">Perfluoro(2-methyl-3-pentanone) Industry 4.0 Adoption</a></p>

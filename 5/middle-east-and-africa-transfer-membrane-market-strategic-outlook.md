@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-transfer-membrane-market-strategic-g8jxf/" target="_blank">Middle East and Africa Transfer Membrane Market Strategic Outlook</a></p>

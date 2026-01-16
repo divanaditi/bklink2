@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-casino-gaming-equipment-market-ai-transformation-tbmvf/" target="_blank">Japan Casino Gaming Equipment Market AI Transformation Outlook</a></p>

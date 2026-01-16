@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-thermoplastic-elastomers-tpes-92pgf/" target="_blank">Saudi Arabia Thermoplastic Elastomers (tpes) Professional Market Environmental Transition Pathways</a></p>

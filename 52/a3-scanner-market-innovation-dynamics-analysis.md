@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/a3-scanner-market-innovation-dynamics-17dje/" target="_blank">A3 Scanner Market Innovation Dynamics Analysis</a></p>

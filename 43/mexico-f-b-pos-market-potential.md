@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-fb-pos-market-potential-pulviq-analytics-fkwvf/" target="_blank">Mexico F&b Pos Market Potential</a></p>

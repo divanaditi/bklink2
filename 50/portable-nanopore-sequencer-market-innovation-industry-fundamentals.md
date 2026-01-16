@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-nanopore-sequencer-market-innovation-industry-twb0e/" target="_blank">Portable Nanopore Sequencer Market Innovation Industry Fundamentals</a></p>

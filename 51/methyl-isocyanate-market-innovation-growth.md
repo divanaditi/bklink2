@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-isocyanate-market-innovation-growth-newwave-research-0h78f/" target="_blank">Methyl Isocyanate Market Innovation Growth</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-infrastructure-mobile-substation-market-qsedf/" target="_blank">Malaysia Infrastructure Mobile Substation Market Automation Adoption Outlook</a></p>

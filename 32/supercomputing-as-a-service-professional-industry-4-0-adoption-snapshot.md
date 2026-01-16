@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supercomputing-service-professional-industry-40-adoption-nt8jf/" target="_blank">Supercomputing As A Service Professional Industry 4.0 Adoption Snapshot</a></p>

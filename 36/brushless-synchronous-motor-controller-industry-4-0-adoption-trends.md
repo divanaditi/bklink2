@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushless-synchronous-motor-controller-industry-40-zznqf/" target="_blank">Brushless Synchronous Motor Controller Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-incident-management-software-market-opportunity-qpisf/" target="_blank">Brazil Incident Management Software Market Opportunity Summary</a></p>

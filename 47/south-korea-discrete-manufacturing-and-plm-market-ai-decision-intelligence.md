@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-discrete-manufacturing-plm-xgdke/" target="_blank">South Korea Discrete Manufacturing and PLM Market AI Decision Intelligence</a></p>

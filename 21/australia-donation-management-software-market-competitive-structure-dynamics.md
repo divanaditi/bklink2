@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-donation-management-software-market-yggle/" target="_blank">Australia Donation Management Software Market Competitive Structure Dynamics</a></p>

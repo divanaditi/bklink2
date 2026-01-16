@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-treatment-swimming-pools-industry-40-adoption-wokqf/" target="_blank">Water Treatment For Swimming Pools Industry 4.0 Adoption Trends</a></p>

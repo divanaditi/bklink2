@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fyrol-fr-2-cas-13674-87-8-industry-40-adoption-status-hyepf/" target="_blank">Fyrol Fr 2 Cas 13674-87-8 Industry 4.0 Adoption Status</a></p>

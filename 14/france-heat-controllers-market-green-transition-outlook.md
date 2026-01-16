@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-heat-controllers-market-green-transition-1qu7e/" target="_blank">France Heat Controllers Market Green Transition Outlook</a></p>

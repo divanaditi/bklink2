@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-dehumidity-unit-market-direction-summary-8gjef/" target="_blank">Singapore Dehumidity Unit Market Direction Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerobic-culturing-bottle-industry-40-adoption-benchmark-jsvqf/" target="_blank">Aerobic Culturing Bottle Industry 4.0 Adoption Benchmark</a></p>

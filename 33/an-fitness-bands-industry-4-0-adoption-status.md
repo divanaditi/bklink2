@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fitness-bands-industry-40-adoption-status-reports-library-5hr5f/" target="_blank">An Fitness Bands Industry 4.0 Adoption Status</a></p>

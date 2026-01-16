@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-parenteral-nutrition-hpn-market-size-2026-oqxyf/" target="_blank">Home Parenteral Nutrition (HPN) Market Market Size 2026 | Assessment, Supply & Investment 2033</a></p>

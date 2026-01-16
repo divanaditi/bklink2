@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/regular-e-passports-industry-40-adoption-infinitimarket-research-zznzf/" target="_blank">Regular E-passports Industry 4.0 Adoption</a></p>

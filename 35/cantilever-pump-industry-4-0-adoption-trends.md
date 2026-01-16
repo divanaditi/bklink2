@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cantilever-pump-industry-40-adoption-trends-vc46e/" target="_blank">Cantilever Pump Industry 4.0 Adoption Trends</a></p>

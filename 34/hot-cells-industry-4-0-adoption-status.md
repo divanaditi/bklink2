@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-cells-industry-40-adoption-status-lexexf-dynamics-kfrke/" target="_blank">Hot Cells Industry 4.0 Adoption Status</a></p>

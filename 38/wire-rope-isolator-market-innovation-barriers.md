@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wire-rope-isolator-market-innovation-barriers-quanterr-dynamics-e8jrf/" target="_blank">Wire-rope Isolator Market Innovation Barriers</a></p>

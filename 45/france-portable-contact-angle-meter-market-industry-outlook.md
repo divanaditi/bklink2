@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-portable-contact-angle-meter-market-industry-outlook-yzcqf/" target="_blank">France Portable Contact Angle Meter Market Industry Outlook</a></p>

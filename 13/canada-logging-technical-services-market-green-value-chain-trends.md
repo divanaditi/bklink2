@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-logging-technical-services-market-green-value-7qrhf/" target="_blank">Canada Logging Technical Services Market Green Value Chain Trends</a></p>

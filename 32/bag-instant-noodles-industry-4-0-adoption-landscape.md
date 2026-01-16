@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bag-instant-noodles-industry-40-adoption-p4byf/" target="_blank">Bag Instant Noodles Industry 4.0 Adoption Landscape</a></p>

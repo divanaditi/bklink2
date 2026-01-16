@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pta-dilation-catheters-industry-40-adoption-3odef/" target="_blank">Pta Dilation Catheters Industry 4.0 Adoption Snapshot</a></p>

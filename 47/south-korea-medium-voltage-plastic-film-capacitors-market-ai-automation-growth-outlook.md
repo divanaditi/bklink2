@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-medium-voltage-plastic-film-nhame/" target="_blank">South Korea Medium Voltage Plastic Film Capacitors Market AI & Automation Growth Outlook</a></p>

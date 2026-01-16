@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-fuel-grade-alcohol-industry-40-adoption-trends-0auyf/" target="_blank">Non-fuel Grade Alcohol Industry 4.0 Adoption Trends</a></p>

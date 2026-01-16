@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solution-styrene-butadiene-rubber-industry-40-qa7we/" target="_blank">Solution Styrene Butadiene Rubber Industry 4.0 Adoption Outlook</a></p>

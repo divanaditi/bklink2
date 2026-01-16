@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resistance-tube-kit-industry-40-adoption-trends-viscora-research-ljxcf/" target="_blank">Resistance Tube Kit Industry 4.0 Adoption Trends</a></p>

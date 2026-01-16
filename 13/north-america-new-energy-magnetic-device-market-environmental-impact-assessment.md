@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-new-energy-magnetic-device-market-4zcbf/" target="_blank">North America New Energy Magnetic Device Market Environmental Impact Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-type-a2-biosafety-cabinets-market-competitive-cy4bf/" target="_blank">Latin America Type A2 Biosafety Cabinets Market Competitive Evolution</a></p>

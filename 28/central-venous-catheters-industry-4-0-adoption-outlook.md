@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/central-venous-catheters-industry-40-adoption-outlook-8qdlf/" target="_blank">Central Venous Catheters Industry 4.0 Adoption Outlook</a></p>

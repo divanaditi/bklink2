@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-invasive-lipolysis-equipment-strategic-dfzjf/" target="_blank">Latin America Non-invasive Lipolysis Equipment Strategic Alignment Factors</a></p>

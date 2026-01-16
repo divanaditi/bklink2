@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corporate-finance-transformation-consulting-market-ktmyf/" target="_blank">Corporate Finance Transformation Consulting Market Market Size 2026 | Brands, Supply & Tech 2033</a></p>

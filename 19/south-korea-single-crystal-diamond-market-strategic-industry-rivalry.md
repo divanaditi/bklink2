@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-single-crystal-diamond-market-strategic-cshtf/" target="_blank">South Korea Single Crystal Diamond Market Strategic Industry Rivalry</a></p>

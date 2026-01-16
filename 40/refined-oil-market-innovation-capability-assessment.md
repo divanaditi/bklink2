@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refined-oil-market-innovation-capability-e5iaf/" target="_blank">Refined Oil Market Innovation Capability Assessment</a></p>

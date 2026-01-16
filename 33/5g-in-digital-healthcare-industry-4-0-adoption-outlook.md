@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-digital-healthcare-industry-40-adoption-outlook-optiiqc-dynamics-myh4f/" target="_blank">5g In Digital Healthcare Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-ultrasonic-leak-detector-industry-40-adoption-outlook-byxye/" target="_blank">Handheld Ultrasonic Leak Detector Industry 4.0 Adoption Outlook</a></p>

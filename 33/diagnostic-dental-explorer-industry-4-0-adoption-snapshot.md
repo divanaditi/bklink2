@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diagnostic-dental-explorer-industry-40-adoption-fnoaf/" target="_blank">Diagnostic Dental Explorer Industry 4.0 Adoption Snapshot</a></p>

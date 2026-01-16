@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-healthcare-crm-contact-centre-g1qif/" target="_blank">Latin America Healthcare CRM and Contact Centre Systems Market Direction Insights</a></p>

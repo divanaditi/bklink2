@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gel-transilluminator-market-innovation-deployment-xjxuf/" target="_blank">Gel Transilluminator Market Innovation Deployment Trends</a></p>

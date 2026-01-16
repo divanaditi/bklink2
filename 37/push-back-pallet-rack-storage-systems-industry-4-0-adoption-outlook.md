@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/push-back-pallet-rack-storage-systems-industry-40-adoption-qg9lf/" target="_blank">Push-back Pallet Rack Storage Systems Industry 4.0 Adoption Outlook</a></p>

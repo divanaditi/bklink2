@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-nitro-3-phenyl-l-alanine-cas-949-99-5-industry-40-pecif/" target="_blank">4-nitro-3-phenyl-l-alanine Cas 949-99-5 Industry 4.0 Adoption Snapshot</a></p>

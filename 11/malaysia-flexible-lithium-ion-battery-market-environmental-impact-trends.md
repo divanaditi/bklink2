@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-flexible-lithium-ion-battery-market-environmental-km6tf/" target="_blank">Malaysia Flexible Lithium-ion Battery Market Environmental Impact Trends</a></p>

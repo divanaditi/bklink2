@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-single-point-laser-vibrometer-market-9wy1f/" target="_blank">North America Single-point Laser Vibrometer Market Sustainable Value Creation</a></p>

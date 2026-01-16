@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-screenwash-products-industry-40-adoption-benchmark-efeee/" target="_blank">Automotive Screenwash Products Industry 4.0 Adoption Benchmark</a></p>

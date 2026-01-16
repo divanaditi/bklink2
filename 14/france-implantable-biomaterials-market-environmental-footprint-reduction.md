@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-implantable-biomaterials-market-environmental-madhe/" target="_blank">France Implantable Biomaterials Market Environmental Footprint Reduction</a></p>

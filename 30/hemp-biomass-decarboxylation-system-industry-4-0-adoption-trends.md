@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemp-biomass-decarboxylation-system-industry-q67je/" target="_blank">Hemp Biomass Decarboxylation System Industry 4.0 Adoption Trends</a></p>

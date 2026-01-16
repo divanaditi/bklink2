@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/above-neck-protective-equipment-market-innovation-hglhf/" target="_blank">Above The Neck Protective Equipment Market Innovation Operational Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multichannel-inventory-management-software-professional-vdhze/" target="_blank">Multichannel Inventory Management Software Professional Market Technology Advancement Outlook</a></p>

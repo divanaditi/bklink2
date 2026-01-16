@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customized-beauty-products-professional-industry-40-m4g2f/" target="_blank">Customized Beauty Products Professional Industry 4.0 Adoption</a></p>

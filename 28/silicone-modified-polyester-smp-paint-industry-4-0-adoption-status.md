@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-modified-polyester-smp-paint-industry-w1b1f/" target="_blank">Silicone Modified Polyester (smp) Paint Industry 4.0 Adoption Status</a></p>

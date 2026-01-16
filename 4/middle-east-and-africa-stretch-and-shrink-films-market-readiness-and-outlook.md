@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-stretch-shrink-films-market-readiness-szbvf/" target="_blank">Middle East and Africa Stretch and Shrink Films Market Readiness and Outlook</a></p>

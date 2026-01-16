@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rock-climbing-mountain-gear-market-innovation-competitive-ipr1e/" target="_blank">Rock Climbing And Mountain Gear Market Innovation Competitive Landscape</a></p>

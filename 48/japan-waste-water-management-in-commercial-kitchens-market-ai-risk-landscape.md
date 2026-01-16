@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-waste-water-management-commercial-kitchens-market-ai-si4he/" target="_blank">Japan Waste Water Management in Commercial Kitchens Market AI Risk Landscape</a></p>

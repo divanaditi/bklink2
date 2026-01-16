@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-fruits-vegetables-slicing-machine-advanced-gaxsf/" target="_blank">Italy Fruits And Vegetables Slicing Machine Advanced Analytics Adoption</a></p>

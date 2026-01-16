@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4d-millimeter-wave-radarmmwr-industry-40-market-guvvf/" target="_blank">4d Millimeter Wave Radar(mmwr) Industry 4.0 Market Adoption</a></p>

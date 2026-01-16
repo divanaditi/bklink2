@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fuel-gasoline-technology-adoption-analysis-x8whf/" target="_blank">Brazil Fuel Gasoline Technology Adoption Analysis</a></p>

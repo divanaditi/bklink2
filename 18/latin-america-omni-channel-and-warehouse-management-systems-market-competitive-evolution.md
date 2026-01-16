@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-omni-channel-warehouse-management-85jpe/" target="_blank">Latin America Omni-channel and Warehouse Management Systems Market Competitive Evolution</a></p>

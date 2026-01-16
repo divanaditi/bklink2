@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solid-state-lasers-market-structure-snapshot-gdbnf/" target="_blank">Singapore Solid – state Lasers Market Structure Snapshot</a></p>

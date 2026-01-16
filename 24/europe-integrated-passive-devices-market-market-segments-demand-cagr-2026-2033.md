@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-integrated-passive-devices-market-segments-u8ijf/" target="_blank">Europe Integrated Passive Devices Market Market Segments, Demand & CAGR 2026-2033</a></p>

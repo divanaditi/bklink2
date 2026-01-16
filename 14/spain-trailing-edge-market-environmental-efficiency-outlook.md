@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-trailing-edge-market-environmental-efficiency-suekf/" target="_blank">Spain Trailing Edge Market Environmental Efficiency Outlook</a></p>

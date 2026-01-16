@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fully-automatic-waste-tire-recycling-line-partnership-joy6f/" target="_blank">Latin America Fully Automatic Waste Tire Recycling Line Partnership Ecosystem</a></p>

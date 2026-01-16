@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-brand-protection-software-industry-40-adoption-ghiof/" target="_blank">Online Brand Protection Software Industry 4.0 Adoption Snapshot</a></p>

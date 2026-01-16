@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electronic-bill-presentment-payment-ebpp-market-1qype/" target="_blank">Latin America Electronic Bill Presentment and Payment (EBPP) Market Leadership Landscape</a></p>

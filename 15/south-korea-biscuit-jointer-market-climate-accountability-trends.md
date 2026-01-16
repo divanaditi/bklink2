@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-biscuit-jointer-market-climate-accountability-dox2f/" target="_blank">South Korea Biscuit Jointer Market Climate Accountability Trends</a></p>

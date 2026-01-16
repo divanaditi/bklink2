@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-local-independent-design-house-idh-market-competitive-bkf6e/" target="_blank">Australia Local Independent Design House (IDH) Market Competitive Configuration</a></p>

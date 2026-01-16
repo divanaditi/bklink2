@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-telescope-filters-industry-40-adoption-pdgme/" target="_blank">Solar Telescope Filters Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transparent-cache-industry-40-adoption-insights-r7xhf/" target="_blank">Transparent Cache Industry 4.0 Adoption Insights</a></p>

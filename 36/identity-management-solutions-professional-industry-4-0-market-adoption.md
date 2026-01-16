@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/identity-management-solutions-professional-industry-hz0uf/" target="_blank">Identity Management Solutions Professional Industry 4.0 Market Adoption</a></p>

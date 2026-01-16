@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvc-door-strips-industry-40-adoption-outlook-boakf/" target="_blank">Pvc Door Strips Industry 4.0 Adoption Outlook</a></p>

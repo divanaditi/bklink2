@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-fishing-hunting-trapping-market-automation-s4c0e/" target="_blank">South Korea Fishing, Hunting And Trapping Market Automation Strategy Analysis</a></p>

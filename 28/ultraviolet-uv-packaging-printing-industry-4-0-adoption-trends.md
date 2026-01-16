@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultraviolet-uv-packaging-printing-industry-40-adoption-mgpwf/" target="_blank">Ultraviolet (uv) Packaging Printing Industry 4.0 Adoption Trends</a></p>

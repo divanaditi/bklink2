@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ir-spectroscopy-equipment-mj52f/" target="_blank">Middle East and Africa IR Spectroscopy Equipment Market Signals Overview</a></p>

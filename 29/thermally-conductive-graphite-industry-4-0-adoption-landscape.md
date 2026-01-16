@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermally-conductive-graphite-industry-40-adoption-vusdf/" target="_blank">Thermally Conductive Graphite Industry 4.0 Adoption Landscape</a></p>

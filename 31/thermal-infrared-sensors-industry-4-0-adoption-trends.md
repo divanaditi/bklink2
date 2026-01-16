@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-infrared-sensors-industry-40-adoption-trends-iaile/" target="_blank">Thermal Infrared Sensors Industry 4.0 Adoption Trends</a></p>

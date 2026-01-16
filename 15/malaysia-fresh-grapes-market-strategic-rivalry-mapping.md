@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-fresh-grapes-market-strategic-rivalry-pqo7f/" target="_blank">Malaysia Fresh Grapes Market Strategic Rivalry Mapping</a></p>

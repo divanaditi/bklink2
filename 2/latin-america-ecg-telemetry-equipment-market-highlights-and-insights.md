@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ecg-telemetry-equipment-nwptf/" target="_blank">Latin America ECG Telemetry Equipment Market Highlights and Insights</a></p>

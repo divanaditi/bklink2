@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-14-butanediol-bdo-market-industry-competition-trends-3mvze/" target="_blank">Brazil 1,4 Butanediol (BDO) Market Industry Competition Trends</a></p>

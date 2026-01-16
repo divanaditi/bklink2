@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-evaporator-market-environmental-qasff/" target="_blank">Malaysia Industrial Evaporator Market Environmental Strategic Outlook</a></p>

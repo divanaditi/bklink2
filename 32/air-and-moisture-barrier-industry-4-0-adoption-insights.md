@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-moisture-barrier-industry-40-adoption-insights-jfyif/" target="_blank">Air And Moisture Barrier Industry 4.0 Adoption Insights</a></p>

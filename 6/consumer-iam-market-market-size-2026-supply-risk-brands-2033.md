@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-iam-market-size-2026-supply-risk-brands-2033-aarcf/" target="_blank">Consumer IAM Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

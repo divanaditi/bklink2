@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/p38-mapks-activity-assay-kit-industry-40-adoption-axusq-synix-group-gqwhf/" target="_blank">P38 Mapks Activity Assay Kit Industry 4.0 Adoption</a></p>

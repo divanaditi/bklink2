@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-flat-iron-hair-straightener-sme-adoption-landscape-4uv4e/" target="_blank">Italy Flat Iron Hair Straightener SME Adoption Landscape</a></p>

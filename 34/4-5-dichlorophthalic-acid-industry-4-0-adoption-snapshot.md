@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/45-dichlorophthalic-acid-industry-40-adoption-snapshot-axx0f/" target="_blank">4,5-dichlorophthalic Acid Industry 4.0 Adoption Snapshot</a></p>

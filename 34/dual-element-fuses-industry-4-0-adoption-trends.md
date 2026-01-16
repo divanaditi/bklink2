@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dual-element-fuses-industry-40-adoption-trends-lexexd-global-fzeje/" target="_blank">Dual-element Fuses Industry 4.0 Adoption Trends</a></p>

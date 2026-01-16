@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-color-aluminum-alloy-plate-market-environmental-iy6ze/" target="_blank">Europe Color Aluminum Alloy Plate Market Environmental Benchmarking</a></p>

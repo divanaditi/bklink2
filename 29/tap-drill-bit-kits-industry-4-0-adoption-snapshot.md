@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tap-drill-bit-kits-industry-40-adoption-snapshot-3huhf/" target="_blank">Tap Drill Bit Kits Industry 4.0 Adoption Snapshot</a></p>

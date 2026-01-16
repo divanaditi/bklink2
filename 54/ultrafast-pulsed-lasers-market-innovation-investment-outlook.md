@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrafast-pulsed-lasers-market-innovation-4rngf/" target="_blank">Ultrafast Pulsed Lasers Market Innovation Investment Outlook</a></p>

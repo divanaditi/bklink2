@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-data-center-water-leak-detector-scenario-planning-kr1of/" target="_blank">Latin America Data Center Water Leak Detector Scenario Planning Analysis</a></p>

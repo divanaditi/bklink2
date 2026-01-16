@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-off-road-tires-otr-market-ai-adoption-barriers-ultee/" target="_blank">Malaysia Off the Road Tires (OTR) Market AI Adoption Barriers</a></p>

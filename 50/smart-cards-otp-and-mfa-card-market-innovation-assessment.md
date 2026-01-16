@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-cards-otp-mfa-card-market-innovation-fujse/" target="_blank">Smart Cards (otp And Mfa Card) Market Innovation Assessment</a></p>

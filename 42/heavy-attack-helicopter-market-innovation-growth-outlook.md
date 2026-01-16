@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-attack-helicopter-market-innovation-growth-y5iif/" target="_blank">Heavy Attack Helicopter Market Innovation Growth Outlook</a></p>

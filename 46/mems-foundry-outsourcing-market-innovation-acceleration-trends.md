@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mems-foundry-outsourcing-market-innovation-acceleration-5ualf/" target="_blank">Mems Foundry Outsourcing Market Innovation Acceleration Trends</a></p>

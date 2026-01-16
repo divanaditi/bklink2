@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-textile-machinery-market-outlook-key-insights-qb4xf/" target="_blank">Singapore Textile Machinery Market Outlook and Key Insights</a></p>

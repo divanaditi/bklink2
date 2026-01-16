@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dl-xylose-industry-40-adoption-intellicadataminds-7xkdf/" target="_blank">Dl-xylose Industry 4.0 Adoption</a></p>

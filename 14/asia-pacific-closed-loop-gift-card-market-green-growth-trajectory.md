@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-closed-loop-gift-card-market-green-growth-tht7f/" target="_blank">Asia Pacific Closed-loop Gift Card Market Green Growth Trajectory</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-bottle-beverage-industry-40-market-adoption-t23gf/" target="_blank">Pet Bottle Beverage Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/russia-geospatial-analytics-market-size-2026-risk-kxoae/" target="_blank">Russia Geospatial Analytics Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

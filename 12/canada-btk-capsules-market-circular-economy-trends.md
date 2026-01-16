@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-btk-capsules-market-circular-4l6bf/" target="_blank">Canada Btk Capsules Market Circular Economy Trends</a></p>

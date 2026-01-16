@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-pipette-tips-industry-40-adoption-outlook-5mpnf/" target="_blank">Micro Pipette Tips Industry 4.0 Adoption Outlook</a></p>

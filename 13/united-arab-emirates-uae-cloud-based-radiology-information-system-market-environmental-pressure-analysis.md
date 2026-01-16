@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-cloud-based-radiology-information-v7mff/" target="_blank">United Arab Emirates (UAE) Cloud-based Radiology Information System Market Environmental Pressure Analysis</a></p>

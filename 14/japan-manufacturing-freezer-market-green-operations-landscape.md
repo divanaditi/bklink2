@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-manufacturing-freezer-market-green-operations-landscape-l1xmf/" target="_blank">Japan Manufacturing Freezer Market Green Operations Landscape</a></p>

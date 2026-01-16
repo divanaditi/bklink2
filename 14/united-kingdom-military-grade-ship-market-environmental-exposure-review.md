@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-military-grade-ship-market-environmental-ebx8e/" target="_blank">United Kingdom Military Grade Ship Market Environmental Exposure Review</a></p>

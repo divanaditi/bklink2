@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-bromo-22-diphenylbutyronitrile-cas-39186-58-8-h0thf/" target="_blank">4-bromo-2,2-diphenylbutyronitrile Cas 39186-58-8 Industry 4.0 Adoption Outlook</a></p>

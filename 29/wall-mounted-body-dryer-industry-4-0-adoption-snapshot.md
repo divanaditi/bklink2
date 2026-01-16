@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wall-mounted-body-dryer-industry-40-adoption-snapshot-pixel-peaks-bebyf/" target="_blank">Wall-mounted Body Dryer Industry 4.0 Adoption Snapshot</a></p>

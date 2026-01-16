@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-video-lottery-terminals-vlt-market-strategic-industry-bqdne/" target="_blank">Brazil Video Lottery Terminals (VLT) Market Strategic Industry Competition</a></p>

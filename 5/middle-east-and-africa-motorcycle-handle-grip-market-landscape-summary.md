@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-motorcycle-handle-grip-market-xy9of/" target="_blank">Middle East and Africa Motorcycle Handle Grip Market Landscape Summary</a></p>

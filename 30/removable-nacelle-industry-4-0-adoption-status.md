@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/removable-nacelle-industry-40-adoption-status-optiiqc-dynamics-s6ulf/" target="_blank">Removable Nacelle Industry 4.0 Adoption Status</a></p>

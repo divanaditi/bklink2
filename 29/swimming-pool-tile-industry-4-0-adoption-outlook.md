@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/swimming-pool-tile-industry-40-adoption-outlook-quantynr-global-gso7f/" target="_blank">Swimming Pool Tile Industry 4.0 Adoption Outlook</a></p>

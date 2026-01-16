@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-ingot-reflector-solar-compliance-readiness-gsibc/" target="_blank">Malaysia Ingot Reflector For Solar Compliance Readiness Assessment</a></p>

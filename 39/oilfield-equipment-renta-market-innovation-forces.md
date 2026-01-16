@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oilfield-equipment-renta-market-innovation-forces-quantiqt-dynamics-qcj5f/" target="_blank">Oilfield Equipment Renta Market Innovation Forces</a></p>

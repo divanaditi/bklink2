@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-paste-pvc-ppvc-market-growth-pwfuf/" target="_blank">Middle East and Africa Paste PVC (PPVC) Market Growth Perspective</a></p>

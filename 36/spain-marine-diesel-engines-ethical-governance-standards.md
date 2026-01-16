@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-marine-diesel-engines-ethical-lkaif/" target="_blank">Spain Marine Diesel Engines Ethical Governance Standards</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cellulose-acetate-propionate-cap-industry-40-adoption-qyoyf/" target="_blank">Cellulose Acetate Propionate (cap) Industry 4.0 Adoption Insights</a></p>

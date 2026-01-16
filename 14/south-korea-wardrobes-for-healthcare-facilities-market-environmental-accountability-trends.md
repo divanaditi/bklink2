@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wardrobes-healthcare-facilities-d7ewf/" target="_blank">South Korea Wardrobes For Healthcare Facilities Market Environmental Accountability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-pipe-joints-market-landscape-summary-y0aff/" target="_blank">Singapore Pipe Joints Market Landscape Summary</a></p>

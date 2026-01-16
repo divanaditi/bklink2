@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sterilization-equipment-industry-40-adoption-trends-tdauf/" target="_blank">Sterilization Equipment Industry 4.0 Adoption Trends</a></p>

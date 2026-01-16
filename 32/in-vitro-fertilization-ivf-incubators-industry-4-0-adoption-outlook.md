@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-vitro-fertilization-ivf-incubators-wzhef/" target="_blank">In-vitro Fertilization (ivf) Incubators Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/protein-inhibitors-industry-40-adoption-trends-trendlytichub-gjo1f/" target="_blank">Protein Inhibitors Industry 4.0 Adoption Trends</a></p>

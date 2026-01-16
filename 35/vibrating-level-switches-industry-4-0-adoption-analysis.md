@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vibrating-level-switches-industry-40-adoption-analysis-pgllf/" target="_blank">Vibrating Level Switches Industry 4.0 Adoption Analysis</a></p>

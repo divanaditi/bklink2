@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biometric-fingerprint-digital-door-locks-industry-yylee/" target="_blank">Biometric Fingerprint Digital Door Locks Industry 4.0 Adoption Landscape</a></p>

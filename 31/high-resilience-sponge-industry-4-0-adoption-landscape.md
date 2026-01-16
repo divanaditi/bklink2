@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-resilience-sponge-industry-40-adoption-landscape-njoge/" target="_blank">High Resilience Sponge Industry 4.0 Adoption Landscape</a></p>

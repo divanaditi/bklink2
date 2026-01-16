@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baby-food-pediatric-nutrition-industry-40-adoption-vvz2f/" target="_blank">Baby Food And Pediatric Nutrition Industry 4.0 Adoption Outlook</a></p>

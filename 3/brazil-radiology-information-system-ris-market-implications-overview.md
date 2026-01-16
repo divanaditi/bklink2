@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-radiology-information-system-9y89f/" target="_blank">Brazil Radiology Information System (RIS) Market Implications Overview</a></p>

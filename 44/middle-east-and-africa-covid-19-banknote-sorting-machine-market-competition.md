@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-covid-19-banknote-sorting-flayf/" target="_blank">Middle East and Africa Covid-19 Banknote Sorting Machine Market Competition</a></p>

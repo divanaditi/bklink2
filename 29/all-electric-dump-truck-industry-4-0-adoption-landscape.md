@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-electric-dump-truck-industry-40-adoption-landscape-o1tff/" target="_blank">All-electric Dump Truck Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/il-4-antibody-industry-40-adoption-outlook-lexiqg-systems-65fce/" target="_blank">Il-4 Antibody Industry 4.0 Adoption Outlook</a></p>

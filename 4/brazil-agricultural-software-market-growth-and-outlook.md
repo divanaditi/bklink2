@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-agricultural-software-market-growth-outlook-wi7of/" target="_blank">Brazil Agricultural Software Market Growth and Outlook</a></p>

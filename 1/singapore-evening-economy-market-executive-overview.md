@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-evening-economy-market-executive-overview-udbcf/" target="_blank">Singapore Evening Economy Market Executive Overview</a></p>

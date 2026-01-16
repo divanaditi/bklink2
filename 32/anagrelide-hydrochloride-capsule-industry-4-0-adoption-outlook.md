@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anagrelide-hydrochloride-capsule-industry-xb1qf/" target="_blank">Anagrelide Hydrochloride Capsule Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-vci-shrink-film-market-strategic-nogef/" target="_blank">Middle East and Africa VCI Shrink Film Market Strategic Takeaways</a></p>

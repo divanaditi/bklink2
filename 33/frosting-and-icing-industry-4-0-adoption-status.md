@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/frosting-icing-industry-40-adoption-status-cleanamp-analytics-rlyyf/" target="_blank">Frosting And Icing Industry 4.0 Adoption Status</a></p>

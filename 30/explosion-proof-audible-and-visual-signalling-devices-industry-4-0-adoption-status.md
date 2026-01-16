@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-audible-visual-signalling-devices-industry-6jm2f/" target="_blank">Explosion-proof Audible And Visual Signalling Devices Industry 4.0 Adoption Status</a></p>

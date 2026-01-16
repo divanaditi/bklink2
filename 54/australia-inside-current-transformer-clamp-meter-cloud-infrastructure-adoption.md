@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-inside-current-transformer-clamp-meter-2smcf/" target="_blank">Australia Inside Current Transformer Clamp Meter Cloud Infrastructure Adoption</a></p>

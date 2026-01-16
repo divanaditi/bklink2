@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/yoga-industry-40-market-adoption-edge-future-services-dqthf/" target="_blank">Yoga Industry 4.0 Market Adoption</a></p>

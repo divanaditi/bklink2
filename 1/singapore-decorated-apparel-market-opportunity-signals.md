@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-decorated-apparel-market-opportunity-z3o6f/" target="_blank">Singapore Decorated Apparel Market Opportunity Signals</a></p>

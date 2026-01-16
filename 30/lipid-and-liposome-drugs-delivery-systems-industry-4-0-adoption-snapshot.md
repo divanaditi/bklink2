@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lipid-liposome-drugs-delivery-systems-industry-dy52f/" target="_blank">Lipid And Liposome Drugs Delivery Systems Industry 4.0 Adoption Snapshot</a></p>

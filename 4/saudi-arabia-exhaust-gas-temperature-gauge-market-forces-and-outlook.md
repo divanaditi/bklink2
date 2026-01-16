@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-exhaust-gas-temperature-gauge-market-ph1zf/" target="_blank">Saudi Arabia Exhaust Gas Temperature Gauge Market Forces and Outlook</a></p>

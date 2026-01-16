@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/battery-cooling-plate-industry-40-adoption-wlpdf/" target="_blank">Battery Cooling Plate Industry 4.0 Adoption Benchmark</a></p>

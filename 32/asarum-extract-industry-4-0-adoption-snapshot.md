@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asarum-extract-industry-40-adoption-snapshot-fshof/" target="_blank">Asarum Extract Industry 4.0 Adoption Snapshot</a></p>

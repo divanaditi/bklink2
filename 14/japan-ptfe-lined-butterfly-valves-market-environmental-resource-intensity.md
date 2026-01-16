@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ptfe-lined-butterfly-valves-market-environmental-kpdqf/" target="_blank">Japan Ptfe-lined Butterfly Valves Market Environmental Resource Intensity</a></p>

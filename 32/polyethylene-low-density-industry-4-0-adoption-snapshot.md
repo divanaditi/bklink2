@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-low-density-industry-40-adoption-snapshot-hssmf/" target="_blank">Polyethylene Low Density Industry 4.0 Adoption Snapshot</a></p>

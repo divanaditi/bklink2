@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oilfield-subsea-services-compliance-4fi4f/" target="_blank">Latin America Oilfield Subsea Services Compliance Readiness Assessment</a></p>

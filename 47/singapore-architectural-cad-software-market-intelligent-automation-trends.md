@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-architectural-cad-software-market-intelligent-jbeee/" target="_blank">Singapore Architectural CAD Software Market Intelligent Automation Trends</a></p>

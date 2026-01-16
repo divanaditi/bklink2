@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stormwater-detention-solutions-industry-40-bnwwf/" target="_blank">Stormwater Detention Solutions Industry 4.0 Adoption Landscape</a></p>

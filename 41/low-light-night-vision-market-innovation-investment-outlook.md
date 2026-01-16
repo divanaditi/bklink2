@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-light-night-vision-market-innovation-investment-smypf/" target="_blank">Low Light Night Vision Market Innovation Investment Outlook</a></p>

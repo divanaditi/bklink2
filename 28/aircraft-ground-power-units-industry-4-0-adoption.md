@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-ground-power-units-industry-40-adoption-xhwkf/" target="_blank">Aircraft Ground Power Units Industry 4.0 Adoption</a></p>

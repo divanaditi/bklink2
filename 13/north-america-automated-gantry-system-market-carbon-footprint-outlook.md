@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-automated-gantry-system-market-0g32f/" target="_blank">North America Automated Gantry System Market Carbon Footprint Outlook</a></p>

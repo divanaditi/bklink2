@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-outcome-driven-enterprise-architecture-consulting-unfuf/" target="_blank">Business-outcome-driven Enterprise Architecture Consulting Software Industry 4.0 Adoption Analysis</a></p>

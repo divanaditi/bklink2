@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-photochromic-lenses-market-opportunity-iclzf/" target="_blank">Latin America Photochromic Lenses Market Opportunity Landscape</a></p>

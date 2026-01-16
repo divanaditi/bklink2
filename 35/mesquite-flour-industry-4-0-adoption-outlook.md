@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mesquite-flour-industry-40-adoption-outlook-insightworx-research-hxh5e/" target="_blank">Mesquite Flour Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-metal-ceiling-market-sustainability-f0v3e/" target="_blank">United Kingdom Metal Ceiling Market Sustainability Investment Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-medical-x-ray-intensifying-pxj7f/" target="_blank">United Arab Emirates (UAE) Medical X-ray Intensifying Screen Market Growth</a></p>

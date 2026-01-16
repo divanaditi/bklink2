@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/physical-toughened-glass-industry-40-adoption-status-nolef/" target="_blank">Physical Toughened Glass Industry 4.0 Adoption Status</a></p>

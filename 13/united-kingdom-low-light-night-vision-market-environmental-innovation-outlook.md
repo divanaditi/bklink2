@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-low-light-night-vision-market-environmental-mjpbe/" target="_blank">United Kingdom Low Light Night Vision Market Environmental Innovation Outlook</a></p>

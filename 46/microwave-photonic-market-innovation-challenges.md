@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-photonic-market-innovation-challenges-mg3xf/" target="_blank">Microwave Photonic Market Innovation Challenges</a></p>

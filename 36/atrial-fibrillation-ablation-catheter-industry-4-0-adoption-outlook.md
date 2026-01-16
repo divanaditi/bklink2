@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atrial-fibrillation-ablation-catheter-industry-nguof/" target="_blank">Atrial Fibrillation Ablation Catheter Industry 4.0 Adoption Outlook</a></p>

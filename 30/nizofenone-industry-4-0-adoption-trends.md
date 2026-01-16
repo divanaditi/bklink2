@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nizofenone-industry-40-adoption-trends-velvet-canyon-works-mjpxf/" target="_blank">Nizofenone Industry 4.0 Adoption Trends</a></p>

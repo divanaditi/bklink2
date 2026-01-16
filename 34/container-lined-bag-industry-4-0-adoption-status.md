@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/container-lined-bag-industry-40-adoption-status-p7nbe/" target="_blank">Container Lined Bag Industry 4.0 Adoption Status</a></p>

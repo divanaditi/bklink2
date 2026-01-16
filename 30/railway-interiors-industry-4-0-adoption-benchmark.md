@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/railway-interiors-industry-40-adoption-benchmark-quantusd-group-ro6bf/" target="_blank">Railway Interiors Industry 4.0 Adoption Benchmark</a></p>

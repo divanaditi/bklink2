@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ai-enabled-imaging-modality-market-competitive-itaie/" target="_blank">Latin America AI enabled Imaging Modality Market Competitive Forces Analysis</a></p>

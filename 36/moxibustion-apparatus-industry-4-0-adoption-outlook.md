@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moxibustion-apparatus-industry-40-adoption-outlook-nh0he/" target="_blank">Moxibustion Apparatus Industry 4.0 Adoption Outlook</a></p>

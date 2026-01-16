@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cold-chain-transportation-market-ba6nf/" target="_blank">Brazil Cold Chain Transportation Market Executive Market Highlights</a></p>

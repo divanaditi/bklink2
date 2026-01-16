@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-thermal-conductive-double-sided-tape-industry-4rn4f/" target="_blank">Electronic Thermal Conductive Double-sided Tape Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-left-ventricular-assist-systems-lvas-market-climate-z7rwe/" target="_blank">France Left Ventricular Assist Systems (lvas) Market Climate Risk Landscape</a></p>

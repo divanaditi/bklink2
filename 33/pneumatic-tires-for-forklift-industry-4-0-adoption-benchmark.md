@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-tires-forklift-industry-40-adoption-benchmark-oidtf/" target="_blank">Pneumatic Tires For Forklift Industry 4.0 Adoption Benchmark</a></p>

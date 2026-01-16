@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iot-security-services-industry-40-adoption-mxe2f/" target="_blank">Iot Security Services Industry 4.0 Adoption Landscape</a></p>

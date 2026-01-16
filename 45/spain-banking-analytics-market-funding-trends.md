@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-banking-analytics-market-funding-trends-echo-strand-solutions-5i5ef/" target="_blank">Spain Banking Analytics Market Funding Trends</a></p>

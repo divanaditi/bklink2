@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-lens-professional-industry-40-adoption-w96vf/" target="_blank">Car Lens Professional Industry 4.0 Adoption</a></p>

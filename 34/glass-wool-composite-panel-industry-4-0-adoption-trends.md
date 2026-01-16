@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-wool-composite-panel-industry-40-adoption-trends-nybpe/" target="_blank">Glass Wool Composite Panel Industry 4.0 Adoption Trends</a></p>

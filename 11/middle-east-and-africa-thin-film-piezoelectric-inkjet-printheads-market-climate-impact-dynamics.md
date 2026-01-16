@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thin-film-piezoelectric-mqcjf/" target="_blank">Middle East and Africa Thin Film Piezoelectric Inkjet Printheads Market Climate Impact Dynamics</a></p>

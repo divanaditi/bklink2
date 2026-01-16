@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-risk-management-solution-market-veu5f/" target="_blank">Brazil IT Risk Management Solution Market Strategic Takeaways</a></p>

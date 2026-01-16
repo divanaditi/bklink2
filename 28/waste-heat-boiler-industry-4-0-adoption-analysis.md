@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waste-heat-boiler-industry-40-adoption-analysis-kuodf/" target="_blank">Waste Heat Boiler Industry 4.0 Adoption Analysis</a></p>

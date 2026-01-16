@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-trolley-washer-disinfector-market-industry-xjp5f/" target="_blank">Latin America Trolley Washer-disinfector Market Industry Competitive Intensity</a></p>

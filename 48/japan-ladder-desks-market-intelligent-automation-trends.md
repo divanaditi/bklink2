@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ladder-desks-market-intelligent-automation-trends-b3kbf/" target="_blank">Japan Ladder Desks Market Intelligent Automation Trends</a></p>

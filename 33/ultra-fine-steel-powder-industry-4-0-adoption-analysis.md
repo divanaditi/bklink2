@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-fine-steel-powder-industry-40-nzitf/" target="_blank">Ultra Fine Steel Powder Industry 4.0 Adoption Analysis</a></p>

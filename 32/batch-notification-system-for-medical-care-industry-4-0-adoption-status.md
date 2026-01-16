@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/batch-notification-system-medical-care-industry-40-odmgf/" target="_blank">Batch Notification System For Medical Care Industry 4.0 Adoption Status</a></p>

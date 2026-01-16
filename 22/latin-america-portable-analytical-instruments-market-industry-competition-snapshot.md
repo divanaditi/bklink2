@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-analytical-instruments-market-htrof/" target="_blank">Latin America Portable Analytical Instruments Market Industry Competition Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-separator-industry-40-adoption-landscape-lduff/" target="_blank">Magnetic Separator Industry 4.0 Adoption Landscape</a></p>

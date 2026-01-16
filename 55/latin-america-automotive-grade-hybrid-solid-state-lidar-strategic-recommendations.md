@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-grade-hybrid-solid-state-86w7f/" target="_blank">Latin America Automotive-grade Hybrid Solid-state Lidar Strategic Recommendations</a></p>

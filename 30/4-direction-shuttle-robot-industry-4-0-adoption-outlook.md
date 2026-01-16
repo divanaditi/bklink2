@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-direction-shuttle-robot-industry-40-adoption-outlook-hzdif/" target="_blank">4-direction Shuttle Robot Industry 4.0 Adoption Outlook</a></p>

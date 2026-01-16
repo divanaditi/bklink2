@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/application-infrastructure-middleware-industry-5uc9f/" target="_blank">Application Infrastructure And Middleware Industry 4.0 Adoption Status</a></p>

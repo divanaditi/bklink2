@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enclosed-passenger-boarding-bridge-market-innovation-tvlme/" target="_blank">Enclosed Passenger Boarding Bridge Market Innovation Competitive Landscape</a></p>

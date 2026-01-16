@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electromagnetic-diaphragm-metering-pump-industry-40-jkmof/" target="_blank">Electromagnetic Diaphragm Metering Pump Industry 4.0 Adoption Analysis</a></p>

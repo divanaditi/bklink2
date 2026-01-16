@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industry-40-market-strategic-differentiation-dfole/" target="_blank">Latin America Industry 4.0 Market Strategic Differentiation Landscape</a></p>

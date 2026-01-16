@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-sla-3d-printing-talent-skill-gaps-lexerx-partners-0ejze/" target="_blank">Italy Sla 3d Printing Talent and Skill Gaps</a></p>

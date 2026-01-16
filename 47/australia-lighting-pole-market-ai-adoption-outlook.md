@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-lighting-pole-market-ai-adoption-9reke/" target="_blank">Australia Lighting Pole Market AI Adoption Outlook</a></p>

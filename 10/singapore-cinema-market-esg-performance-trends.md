@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cinema-market-esg-performance-trends-gsh2f/" target="_blank">Singapore Cinema Market ESG Performance Trends</a></p>

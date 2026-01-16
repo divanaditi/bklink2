@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-vitro-diagnostics-ivd-quality-control-market-segments-tkvmf/" target="_blank">Europe In Vitro Diagnostics (IVD) Quality Control Market Market Segments, Revenue & CAGR 2026-2033</a></p>

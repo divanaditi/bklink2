@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-nesting-box-industry-40-adoption-trends-zctyf/" target="_blank">Automatic Nesting Box Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floating-type-disc-brakes-industry-40-adoption-ag0uf/" target="_blank">Floating Type Disc Brakes Industry 4.0 Adoption Landscape</a></p>

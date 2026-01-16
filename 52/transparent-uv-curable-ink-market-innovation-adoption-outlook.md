@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transparent-uv-curable-ink-market-innovation-adoption-fsz8e/" target="_blank">Transparent Uv-curable Ink Market Innovation Adoption Outlook</a></p>

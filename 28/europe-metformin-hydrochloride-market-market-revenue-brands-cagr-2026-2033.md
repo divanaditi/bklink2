@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-metformin-hydrochloride-market-revenue-brands-kqxgf/" target="_blank">Europe Metformin Hydrochloride Market Market Revenue, Brands & CAGR 2026-2033</a></p>

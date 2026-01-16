@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-energy-meter-market-strategic-competitive-pbtdf/" target="_blank">Brazil Energy Meter Market Strategic Competitive Environment</a></p>

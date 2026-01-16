@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-pharmaceuticals-logistics-pneumatic-gripper-9oolf/" target="_blank">Australia Pharmaceuticals And Logistics Pneumatic Gripper Revenue Model Evolution</a></p>

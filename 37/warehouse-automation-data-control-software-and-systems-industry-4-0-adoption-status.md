@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/warehouse-automation-data-control-software-systems-id8jf/" target="_blank">Warehouse Automation Data Control Software And Systems Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foundry-equipments-industry-40-market-vvste/" target="_blank">Foundry Equipments Industry 4.0 Market Adoption</a></p>

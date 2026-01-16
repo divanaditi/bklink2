@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/restaurants-market-innovation-value-creation-researchhive-market-06wmf/" target="_blank">Restaurants Market Innovation Value Creation</a></p>

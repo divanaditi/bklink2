@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-inkjet-printers-industry-40-adoption-snapshot-9vvgf/" target="_blank">Continuous Inkjet Printers Industry 4.0 Adoption Snapshot</a></p>

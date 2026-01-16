@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/injectable-inhaled-pain-drug-market-innovation-landscape-rl8xe/" target="_blank">Injectable Or Inhaled Pain Drug Market Innovation Landscape Outlook</a></p>

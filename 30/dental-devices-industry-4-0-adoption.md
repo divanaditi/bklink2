@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-devices-industry-40-adoption-6crie/" target="_blank">Dental Devices Industry 4.0 Adoption</a></p>

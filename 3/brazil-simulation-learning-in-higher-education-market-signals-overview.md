@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-simulation-learning-higher-education-market-7jqcf/" target="_blank">Brazil Simulation Learning in Higher Education Market Signals Overview</a></p>

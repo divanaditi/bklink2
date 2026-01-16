@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bionic-ear-market-innovation-structure-truetrends-analytics-vyrbf/" target="_blank">Bionic Ear Market Innovation Structure</a></p>

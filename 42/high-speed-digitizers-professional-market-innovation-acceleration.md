@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-speed-digitizers-professional-market-innovation-d7djf/" target="_blank">High Speed Digitizers Professional Market Innovation Acceleration</a></p>

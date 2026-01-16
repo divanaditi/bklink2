@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-america-automotive-high-performance-electric-vehicle-rggwf/" target="_blank">South America Automotive High Performance Electric Vehicle Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

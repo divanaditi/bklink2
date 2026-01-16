@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/visual-ai-inspection-system-industry-40-adoption-trends-m58bf/" target="_blank">Visual Ai Inspection System Industry 4.0 Adoption Trends</a></p>

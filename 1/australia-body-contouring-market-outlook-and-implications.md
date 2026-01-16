@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-body-contouring-market-outlook-implications-kyiyf/" target="_blank">Australia Body Contouring Market Outlook and Implications</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-payment-management-software-market-strategic-rivalry-z5kke/" target="_blank">Australia Payment Management Software Market Strategic Rivalry Landscape</a></p>

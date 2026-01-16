@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-proximity-sensor-market-trajectory-gbyhf/" target="_blank">Singapore Automotive Proximity Sensor Market Trajectory and Insights</a></p>

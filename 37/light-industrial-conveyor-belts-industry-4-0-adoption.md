@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-industrial-conveyor-belts-industry-40-adoption-tnzec/" target="_blank">Light Industrial Conveyor Belts Industry 4.0 Adoption</a></p>

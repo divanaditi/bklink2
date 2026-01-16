@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-self-healing-coatings-industry-40-ztd4f/" target="_blank">Automotive Self-healing Coatings Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-knee-coil-market-ai-adoption-barriers-lexiqf-truex-labs-eihme/" target="_blank">South Korea Knee Coil Market AI Adoption Barriers</a></p>

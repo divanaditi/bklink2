@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/calcium-lactate-cas-814-80-2-industry-40-adoption-trends-yioyf/" target="_blank">Calcium Lactate (cas 814-80-2) Industry 4.0 Adoption Trends</a></p>

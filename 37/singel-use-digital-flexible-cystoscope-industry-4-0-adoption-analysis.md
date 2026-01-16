@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singel-use-digital-flexible-cystoscope-industry-j5hif/" target="_blank">Singel-use Digital Flexible Cystoscope Industry 4.0 Adoption Analysis</a></p>

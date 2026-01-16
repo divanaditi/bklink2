@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/three-phase-gas-insulated-switchgear-industry-yakwf/" target="_blank">Three-phase Gas-insulated Switchgear Industry 4.0 Adoption Trends</a></p>

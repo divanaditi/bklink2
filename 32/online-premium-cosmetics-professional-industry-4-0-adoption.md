@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-premium-cosmetics-professional-industry-40-adoption-owxbf/" target="_blank">Online Premium Cosmetics Professional Industry 4.0 Adoption</a></p>

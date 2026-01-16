@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monostable-relays-industry-40-adoption-insights-quantentp-partners-qy4gc/" target="_blank">https://www.linkedin.com/pulse/monostable-relays-industry-40-adoption-insights-quantentp-partners-qy4gc/</a></p>

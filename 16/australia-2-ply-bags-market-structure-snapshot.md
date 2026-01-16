@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-2-ply-bags-market-structure-uvwkf/" target="_blank">Australia 2 ply Bags Market Structure Snapshot</a></p>

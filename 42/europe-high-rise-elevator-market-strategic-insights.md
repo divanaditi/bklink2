@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-rise-elevator-market-strategic-fhv5f/" target="_blank">Europe High-rise Elevator Market Strategic Insights</a></p>

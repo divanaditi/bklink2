@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-greenhouse-ventilation-fan-4ukaf/" target="_blank">North America Greenhouse Ventilation Fan Market Resource Efficiency Trends</a></p>

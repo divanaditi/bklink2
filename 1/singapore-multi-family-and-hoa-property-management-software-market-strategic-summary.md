@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-multi-family-hoa-property-management-tmxlf/" target="_blank">Singapore Multi-family and HOA Property Management Software Market Strategic Summary</a></p>

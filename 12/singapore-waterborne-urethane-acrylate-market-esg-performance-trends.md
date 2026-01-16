@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-waterborne-urethane-acrylate-market-8offf/" target="_blank">Singapore Waterborne Urethane Acrylate Market ESG Performance Trends</a></p>

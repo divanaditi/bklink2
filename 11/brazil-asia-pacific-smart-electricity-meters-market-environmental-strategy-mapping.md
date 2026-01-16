@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-asia-pacific-smart-electricity-meters-market-slfqf/" target="_blank">Brazil Asia Pacific Smart Electricity Meters Market Environmental Strategy Mapping</a></p>

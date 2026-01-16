@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-view-systems-industry-40-adoption-lkcof/" target="_blank">Smart View Systems Industry 4.0 Adoption Benchmark</a></p>

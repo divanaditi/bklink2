@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-spectrum-recording-playback-system-industry-cs4df/" target="_blank">Rf Spectrum Recording And Playback System Industry 4.0 Adoption Analysis</a></p>

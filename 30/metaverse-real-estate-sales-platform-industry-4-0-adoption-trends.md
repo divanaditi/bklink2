@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metaverse-real-estate-sales-platform-industry-ernif/" target="_blank">Metaverse Real Estate Sales Platform Industry 4.0 Adoption Trends</a></p>

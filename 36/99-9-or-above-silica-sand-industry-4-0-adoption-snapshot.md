@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/999-above-silica-sand-industry-40-adoption-snapshot-qsb5f/" target="_blank">99.9% Or Above Silica Sand Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-proof-plate-industry-40-adoption-analysis-1nahc/" target="_blank">Fire-proof Plate Industry 4.0 Adoption Analysis</a></p>

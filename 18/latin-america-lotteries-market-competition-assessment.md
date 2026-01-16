@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lotteries-market-competition-assessment-syqxe/" target="_blank">Latin America Lotteries Market Competition Assessment</a></p>

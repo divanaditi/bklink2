@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-power-over-ethernet-poe-powered-devices-dm0yf/" target="_blank">Latin America Power Over Ethernet PoE Powered Devices Market Industry Competitive Maturity</a></p>

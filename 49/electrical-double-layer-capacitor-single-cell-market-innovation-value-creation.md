@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-double-layer-capacitor-single-cell-ciiaf/" target="_blank">Electrical Double Layer Capacitor Single Cell Market Innovation Value Creation</a></p>

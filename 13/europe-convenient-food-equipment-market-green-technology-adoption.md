@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-convenient-food-equipment-market-green-technology-jcfge/" target="_blank">Europe Convenient Food Equipment Market Green Technology Adoption</a></p>

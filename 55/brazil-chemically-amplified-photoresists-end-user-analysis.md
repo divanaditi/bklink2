@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-chemically-amplified-photoresists-0j0kf/" target="_blank">Brazil Chemically Amplified Photoresists End-User Analysis</a></p>

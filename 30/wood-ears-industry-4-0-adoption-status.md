@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-ears-industry-40-adoption-status-pacific-ember-holdings-d3vnf/" target="_blank">Wood Ears Industry 4.0 Adoption Status</a></p>

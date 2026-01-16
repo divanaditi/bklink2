@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/attapulgite-industry-40-adoption-insights-lexexa-solutions-urlwe/" target="_blank">Attapulgite Industry 4.0 Adoption Insights</a></p>

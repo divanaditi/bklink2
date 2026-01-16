@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-soda-water-machine-industry-gbenf/" target="_blank">Automatic Soda Water Machine Industry 4.0 Adoption Benchmark</a></p>

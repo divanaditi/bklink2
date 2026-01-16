@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-ggbfs-gbfs-market-sustainable-supply-chain-evolution-glqie/" target="_blank">Germany Ggbfs-gbfs Market Sustainable Supply Chain Evolution</a></p>

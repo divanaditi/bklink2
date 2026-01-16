@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-in-one-modular-data-center-professional-industry-ckpvf/" target="_blank">All-in-one Modular Data Center Professional Industry 4.0 Adoption Insights</a></p>

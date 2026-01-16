@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-hang-tag-market-innovation-outlook-lexiqn-truer-labs-eksye/" target="_blank">Rfid Hang Tag Market Innovation Outlook</a></p>

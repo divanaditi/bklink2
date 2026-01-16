@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-carbide-abrasive-adhesive-discs-58uof/" target="_blank">Silicone Carbide Abrasive Adhesive Discs Industry 4.0 Adoption Trends</a></p>

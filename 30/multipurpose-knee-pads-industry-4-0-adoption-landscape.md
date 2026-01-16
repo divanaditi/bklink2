@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multipurpose-knee-pads-industry-40-adoption-landscape-7unaf/" target="_blank">Multipurpose Knee Pads Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sheets-pets-industry-40-adoption-urban-tech-research-fbxhf/" target="_blank">Sheets For Pets Industry 4.0 Adoption</a></p>

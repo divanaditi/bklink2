@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-resolution-large-character-inkjet-printer-tuale/" target="_blank">High Resolution Large Character Inkjet Printer Industry 4.0 Adoption Analysis</a></p>

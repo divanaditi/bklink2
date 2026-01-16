@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-testing-inspection-certification-uvkaf/" target="_blank">Japan Testing, Inspection, And Certification Tic For Apparel Market ESG Strategy Landscape</a></p>

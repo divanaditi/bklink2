@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cockpit-module-industry-40-adoption-status-solarscope-analytics-dt4pe/" target="_blank">Cockpit Module Industry 4.0 Adoption Status</a></p>

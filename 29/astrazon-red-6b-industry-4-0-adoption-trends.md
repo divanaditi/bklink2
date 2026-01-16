@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/astrazon-red-6b-industry-40-adoption-trends-neuravista-research-ox19f/" target="_blank">Astrazon Red 6b Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retractable-roof-system-industry-40-adoption-analysis-mgaaf/" target="_blank">Retractable Roof System Industry 4.0 Adoption Analysis</a></p>

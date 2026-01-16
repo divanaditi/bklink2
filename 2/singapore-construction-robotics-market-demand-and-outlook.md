@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-construction-robotics-market-demand-outlook-dxlhf/" target="_blank">Singapore Construction Robotics Market Demand and Outlook</a></p>

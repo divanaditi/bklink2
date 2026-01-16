@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-drug-industry-40-adoption-snapshot-mhnsf/" target="_blank">Pharmaceutical Drug Industry 4.0 Adoption Snapshot</a></p>

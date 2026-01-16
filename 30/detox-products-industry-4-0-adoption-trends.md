@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/detox-products-industry-40-adoption-trends-innovation-orbits-aawdf/" target="_blank">Detox Products Industry 4.0 Adoption Trends</a></p>

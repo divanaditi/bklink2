@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wooden-ceiling-fans-professional-market-environmental-pkfgf/" target="_blank">Brazil Wooden Ceiling Fans Professional Market Environmental Value Chain Impact</a></p>

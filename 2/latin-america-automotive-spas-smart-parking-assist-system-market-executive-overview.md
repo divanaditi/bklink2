@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-spas-smart-parking-assist-bybkf/" target="_blank">Latin America Automotive SPAS (Smart Parking Assist System) Market Executive Overview</a></p>

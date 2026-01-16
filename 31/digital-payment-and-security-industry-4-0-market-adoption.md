@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-payment-security-industry-40-market-adoption-lexexp-systems-1xvve/" target="_blank">Digital Payment And Security Industry 4.0 Market Adoption</a></p>

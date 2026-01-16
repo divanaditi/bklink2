@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pine-resin-industry-40-adoption-insights-f614f/" target="_blank">Pine Resin Industry 4.0 Adoption Insights</a></p>

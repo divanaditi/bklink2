@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blackbody-furnace-industry-40-adoption-snapshot-trevalytix-gtd8f/" target="_blank">Blackbody Furnace Industry 4.0 Adoption Snapshot</a></p>

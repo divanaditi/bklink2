@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agricultural-parametric-insurance-industry-40-adoption-u89wf/" target="_blank">Agricultural Parametric Insurance Industry 4.0 Adoption Analysis</a></p>

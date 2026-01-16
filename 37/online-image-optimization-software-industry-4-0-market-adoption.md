@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-image-optimization-software-industry-40-market-aniaf/" target="_blank">Online Image Optimization Software Industry 4.0 Market Adoption</a></p>

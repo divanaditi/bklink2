@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-jh-amino-resin-water-repellent-market-investment-m7t2f/" target="_blank">Europe Jh-amino Resin Water Repellent Market Investment Outlook</a></p>

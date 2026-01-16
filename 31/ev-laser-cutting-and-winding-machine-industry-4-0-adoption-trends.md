@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ev-laser-cutting-winding-machine-industry-40-adoption-trends-vil8f/" target="_blank">Ev Laser Cutting And Winding Machine Industry 4.0 Adoption Trends</a></p>

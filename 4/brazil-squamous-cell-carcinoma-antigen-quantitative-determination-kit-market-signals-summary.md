@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-squamous-cell-carcinoma-antigen-quantitative-2wvif/" target="_blank">Brazil Squamous Cell Carcinoma Antigen Quantitative Determination Kit Market Signals Summary</a></p>

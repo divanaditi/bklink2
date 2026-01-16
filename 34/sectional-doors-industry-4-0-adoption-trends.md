@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sectional-doors-industry-40-adoption-trends-3nk0f/" target="_blank">Sectional Doors Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capsule-filler-machine-industry-40-adoption-trends-fycqf/" target="_blank">Capsule Filler Machine Industry 4.0 Adoption Trends</a></p>

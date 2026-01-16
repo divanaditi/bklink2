@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-aluminum-frame-market-overview-implications-6hyzf/" target="_blank">Singapore Aluminum Frame Market Overview and Implications</a></p>

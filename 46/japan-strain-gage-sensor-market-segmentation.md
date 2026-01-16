@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-strain-gage-sensor-market-segmentation-the-data-discovery-llnhf/" target="_blank">Japan Strain Gage Sensor Market Segmentation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-through-the-wall-air-conditioner-market-segments-mrtrf/" target="_blank">Europe Through-The-Wall Air Conditioner Market Market Segments, Revenue & CAGR 2026-2033</a></p>

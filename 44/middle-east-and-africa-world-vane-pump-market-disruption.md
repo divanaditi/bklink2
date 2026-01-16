@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-world-vane-pump-market-disruption-taoif/" target="_blank">Middle East and Africa World Vane Pump Market Disruption</a></p>

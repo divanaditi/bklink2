@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-carbide-paper-industry-40-adoption-landscape-axtkf/" target="_blank">Silicon Carbide Paper Industry 4.0 Adoption Landscape</a></p>

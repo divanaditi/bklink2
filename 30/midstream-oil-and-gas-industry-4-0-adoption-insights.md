@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/midstream-oil-gas-industry-40-adoption-insights-verometrics-pro-myy7f/" target="_blank">Midstream Oil And Gas Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inkjet-printer-head-industry-40-adoption-newwave-research-uhqsf/" target="_blank">Inkjet Printer Head Industry 4.0 Adoption</a></p>

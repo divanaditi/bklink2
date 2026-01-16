@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-qr-code-recognition-market-signals-insights-k72tf/" target="_blank">Brazil QR Code Recognition Market Signals and Insights</a></p>

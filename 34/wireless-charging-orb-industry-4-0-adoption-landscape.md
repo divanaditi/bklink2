@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-charging-orb-industry-40-adoption-landscape-optiiqn-group-kwixf/" target="_blank">Wireless Charging Orb Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/washer-dryer-accessories-industry-40-adoption-uvrmf/" target="_blank">Washer And Dryer Accessories Industry 4.0 Adoption Benchmark</a></p>

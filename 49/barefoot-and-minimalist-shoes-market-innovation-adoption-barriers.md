@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barefoot-minimalist-shoes-market-innovation-adoption-xvavf/" target="_blank">Barefoot And Minimalist Shoes Market Innovation Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ring-spun-combed-yarn-industry-40-adoption-benchmark-roxcf/" target="_blank">Ring Spun Combed Yarn Industry 4.0 Adoption Benchmark</a></p>

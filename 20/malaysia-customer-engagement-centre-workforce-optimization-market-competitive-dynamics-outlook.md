@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-customer-engagement-centre-workforce-optimization-sf3hf/" target="_blank">Malaysia Customer Engagement Centre Workforce Optimization Market Competitive Dynamics Outlook</a></p>

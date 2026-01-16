@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-telematics-market-ai-automation-impact-bljze/" target="_blank">South Korea Telematics Market AI & Automation Market Impact</a></p>

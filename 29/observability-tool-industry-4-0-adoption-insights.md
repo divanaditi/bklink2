@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/observability-tool-industry-40-adoption-insights-nexalt-solutions-nnypf/" target="_blank">Observability Tool Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/type-1-diabetes-drugs-industry-40-adoption-boyxf/" target="_blank">Type 1 Diabetes Drugs Industry 4.0 Adoption Trends</a></p>

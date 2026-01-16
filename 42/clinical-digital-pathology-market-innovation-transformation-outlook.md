@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clinical-digital-pathology-market-innovation-nfcyf/" target="_blank">Clinical Digital Pathology Market Innovation Transformation Outlook</a></p>

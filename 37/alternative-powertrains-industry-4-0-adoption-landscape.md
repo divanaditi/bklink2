@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alternative-powertrains-industry-40-adoption-landscape-66wqf/" target="_blank">Alternative Powertrains Industry 4.0 Adoption Landscape</a></p>

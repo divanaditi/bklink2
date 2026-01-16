@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-actuator%C3%A2-industry-40-adoption-benchmark-flcgc/" target="_blank">Aircraft Actuatorâ Industry 4.0 Adoption Benchmark</a></p>

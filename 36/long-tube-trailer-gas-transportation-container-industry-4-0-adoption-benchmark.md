@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-tube-trailer-gas-transportation-container-industry-jryjf/" target="_blank">Long Tube Trailer Gas Transportation Container Industry 4.0 Adoption Benchmark</a></p>

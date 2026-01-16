@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internet-things-iot-based-general-insurance-jlw9e/" target="_blank">Internet Of Things (iot) Based General Insurance Market Innovation Trajectory</a></p>

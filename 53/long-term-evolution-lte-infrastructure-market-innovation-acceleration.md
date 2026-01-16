@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-term-evolution-lte-infrastructure-market-innovation-oyguf/" target="_blank">Long Term Evolution (lte) Infrastructure Market Innovation Acceleration</a></p>

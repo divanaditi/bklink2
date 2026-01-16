@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-powered-vehicle-market-uapmf/" target="_blank">Latin America Solar Powered Vehicle Market Signals and Insights</a></p>

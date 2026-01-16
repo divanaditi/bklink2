@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-steam-ovens-industry-40-adoption-trends-w59vf/" target="_blank">Commercial Steam Ovens Industry 4.0 Adoption Trends</a></p>

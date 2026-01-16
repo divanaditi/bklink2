@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-pentaerythritol-hydrogenated-rosinate-market-growth-sj9rf/" target="_blank">Australia Pentaerythritol Hydrogenated Rosinate Market Growth Summary</a></p>

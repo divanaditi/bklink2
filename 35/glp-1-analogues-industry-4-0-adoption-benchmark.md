@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glp-1-analogues-industry-40-adoption-benchmark-growths-genius-px79e/" target="_blank">Glp-1 Analogues Industry 4.0 Adoption Benchmark</a></p>

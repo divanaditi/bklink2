@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-detector-industry-40-adoption-snapshot-yobcf/" target="_blank">Air Detector Industry 4.0 Adoption Snapshot</a></p>

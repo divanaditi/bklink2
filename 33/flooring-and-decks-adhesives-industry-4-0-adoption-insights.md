@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flooring-decks-adhesives-industry-40-byvkf/" target="_blank">Flooring And Decks Adhesives Industry 4.0 Adoption Insights</a></p>

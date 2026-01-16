@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microcredit-professional-industry-40-adoption-snapshot-9yvlf/" target="_blank">Microcredit Professional Industry 4.0 Adoption Snapshot</a></p>

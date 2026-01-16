@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-acceleration-sensors-market-innovation-hmghf/" target="_blank">Korea Acceleration Sensors Market Innovation Industry Fundamentals</a></p>

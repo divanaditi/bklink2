@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aquaculture-water-treatment-systems-recirculating-ydxwf/" target="_blank">Aquaculture Water Treatment Systems And Recirculating Aquaculture Systems (ras) Professional Industry 4.0 Adoption Snapshot</a></p>

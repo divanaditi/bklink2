@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-helmet-system-industry-40-adoption-outlook-rdrcf/" target="_blank">Surgical Helmet System Industry 4.0 Adoption Outlook</a></p>

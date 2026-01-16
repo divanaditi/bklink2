@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-operating-systems-rtos-market-innovation-t7w6f/" target="_blank">Real-time Operating Systems (rtos) Market Innovation Adoption Barriers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-handicraft-market-dynamics-verdant-pixel-foundry-68crf/" target="_blank">Italy Handicraft Market Dynamics</a></p>

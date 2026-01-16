@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoelectric-relay-industry-40-adoption-benchmark-tulif/" target="_blank">Photoelectric Relay Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-automotive-around-view-monitoring-avm-market-zvf8f/" target="_blank">Australia Automotive Around View Monitoring (AVM) Market Competition Assessment</a></p>

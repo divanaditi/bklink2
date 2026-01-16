@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/styrene-acrylic-resins-industry-40-adoption-snapshot-owg8e/" target="_blank">Styrene Acrylic Resins Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-foot-ulcer-therapeutic-market-boardroom-insights-bgpyf/" target="_blank">Mexico Foot Ulcer Therapeutic Market Boardroom Insights</a></p>

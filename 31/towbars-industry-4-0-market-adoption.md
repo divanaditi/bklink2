@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/towbars-industry-40-market-adoption-urban-air-mobility-uam-trends-v28se/" target="_blank">Towbars Industry 4.0 Market Adoption</a></p>

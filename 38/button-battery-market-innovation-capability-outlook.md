@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/button-battery-market-innovation-capability-outlook-2lz1f/" target="_blank">Button Battery Market Innovation Capability Outlook</a></p>

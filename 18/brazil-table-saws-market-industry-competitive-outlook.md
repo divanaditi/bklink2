@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-table-saws-market-industry-competitive-emlue/" target="_blank">Brazil Table Saws Market Industry Competitive Outlook</a></p>

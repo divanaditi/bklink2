@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ppsu-aerospace-industry-40-adoption-status-marketvantage-analytics-opxaf/" target="_blank">Ppsu For Aerospace Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-multimodal-transportation-chemical-petroleum-qeqfe/" target="_blank">Singapore Multimodal Transportation for Chemical and Petroleum Market AI Operational Excellence</a></p>

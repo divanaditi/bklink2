@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-web-application-firewall-waf-professional-f37jf/" target="_blank">Brazil Web Application Firewall (waf) Professional Market Sustainability Evolution</a></p>

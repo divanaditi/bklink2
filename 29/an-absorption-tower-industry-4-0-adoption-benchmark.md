@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/absorption-tower-industry-40-adoption-benchmark-wzt7f/" target="_blank">An Absorption Tower Industry 4.0 Adoption Benchmark</a></p>

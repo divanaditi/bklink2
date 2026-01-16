@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weighing-boat-industry-40-adoption-landscape-quantynk-stratiq-group-wdtff/" target="_blank">Weighing Boat Industry 4.0 Adoption Landscape</a></p>

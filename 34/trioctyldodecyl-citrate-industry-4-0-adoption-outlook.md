@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trioctyldodecyl-citrate-industry-40-adoption-outlook-optqe/" target="_blank">Trioctyldodecyl Citrate Industry 4.0 Adoption Outlook</a></p>

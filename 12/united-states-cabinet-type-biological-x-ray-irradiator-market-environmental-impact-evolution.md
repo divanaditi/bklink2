@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-cabinet-type-biological-x-ray-irradiator-5g6mf/" target="_blank">United States Cabinet Type Biological X-ray Irradiator Market Environmental Impact Evolution</a></p>

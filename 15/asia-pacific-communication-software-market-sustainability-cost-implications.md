@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-communication-software-market-sustainability-czkpf/" target="_blank">Asia Pacific Communication Software Market Sustainability Cost Implications</a></p>

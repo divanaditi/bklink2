@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pediatric-healthcare-sales-industry-40-adoption-h9azf/" target="_blank">Pediatric Healthcare Sales Industry 4.0 Adoption Landscape</a></p>

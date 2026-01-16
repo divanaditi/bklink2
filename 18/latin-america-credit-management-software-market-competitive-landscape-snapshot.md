@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-credit-management-software-market-nsnde/" target="_blank">Latin America Credit Management Software Market Competitive Landscape Snapshot</a></p>

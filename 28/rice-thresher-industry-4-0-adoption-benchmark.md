@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rice-thresher-industry-40-adoption-benchmark-insight-bot-market-glytf/" target="_blank">Rice Thresher Industry 4.0 Adoption Benchmark</a></p>

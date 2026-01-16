@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearable-heart-rate-sensors-industry-40-adoption-landscape-huo5f/" target="_blank">Wearable Heart Rate Sensors Industry 4.0 Adoption Landscape</a></p>

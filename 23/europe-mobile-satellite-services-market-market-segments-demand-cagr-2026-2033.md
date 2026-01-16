@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-mobile-satellite-services-market-segments-demand-wezyf/" target="_blank">Europe Mobile Satellite Services Market Market Segments, Demand & CAGR 2026-2033</a></p>

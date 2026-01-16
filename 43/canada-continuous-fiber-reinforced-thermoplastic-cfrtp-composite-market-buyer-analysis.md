@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-continuous-fiber-reinforced-thermoplastic-cfrtp-composite-fhkqf/" target="_blank">Canada Continuous Fiber-reinforced Thermoplastic (cfrtp) Composite Market Buyer Analysis</a></p>

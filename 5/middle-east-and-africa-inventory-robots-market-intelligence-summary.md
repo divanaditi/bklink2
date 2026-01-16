@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-inventory-robots-market-onxif/" target="_blank">Middle East and Africa Inventory Robots Market Intelligence Summary</a></p>

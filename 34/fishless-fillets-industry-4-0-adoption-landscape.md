@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fishless-fillets-industry-40-adoption-landscape-lexiqf-truex-labs-pqpwe/" target="_blank">Fishless Fillets Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/casting-funnel-industry-40-adoption-oivfe/" target="_blank">Casting Funnel Industry 4.0 Adoption Status</a></p>

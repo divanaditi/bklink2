@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-aluminum-composite-panel-industry-q6byf/" target="_blank">Korea Aluminum Composite Panel Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-coronary-artery-disease-medical-devices-8k1de/" target="_blank">Latin America Coronary Artery Disease Medical Devices Market Structure Insights</a></p>

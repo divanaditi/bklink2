@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-acetylene-compressed-carbon-black-operational-rlwdf/" target="_blank">Brazil Acetylene Compressed Carbon Black Operational Bottlenecks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-dimethyl-succinate-market-industry-competition-ndt4f/" target="_blank">South Korea Dimethyl Succinate Market Industry Competition Overview</a></p>

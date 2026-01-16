@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wearable-ring-type-device-market-revenue-dmxsf/" target="_blank">Latin America Wearable Ring-type Device Market Revenue Analysis</a></p>

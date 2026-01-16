@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-heterogeneous-flooring-market-competitive-1ta3f/" target="_blank">Brazil Heterogeneous Flooring Market Competitive Dynamics Snapshot</a></p>

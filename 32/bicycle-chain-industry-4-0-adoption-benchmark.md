@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bicycle-chain-industry-40-adoption-benchmark-ub7pf/" target="_blank">Bicycle Chain Industry 4.0 Adoption Benchmark</a></p>

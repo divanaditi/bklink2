@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automatic-identification-rqvuf/" target="_blank">Latin America Automatic Identification System Market Outlook and Implications</a></p>

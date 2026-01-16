@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tactical-systems-market-industry-competitive-qzrjf/" target="_blank">Singapore Tactical Systems Market Industry Competitive Intensity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electrode-gel-market-strategic-competition-k0kyf/" target="_blank">Singapore Electrode Gel Market Strategic Competition Review</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-matte-industry-40-adoption-trends-lexexj-lexent-solutions-ijppe/" target="_blank">Nickel Matte Industry 4.0 Adoption Trends</a></p>

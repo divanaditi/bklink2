@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ct-imaging-equine-veterinary-market-innovation-barriers-jvbcf/" target="_blank">Ct Imaging For The Equine Veterinary Market Innovation Barriers</a></p>

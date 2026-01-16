@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-anoscope-endoscope-market-demand-summary-consumer-trendline-eo6qf/" target="_blank">Brazil Anoscope Endoscope Market Demand Summary</a></p>

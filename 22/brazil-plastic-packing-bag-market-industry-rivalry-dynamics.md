@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-plastic-packing-bag-market-industry-rivalry-6htvf/" target="_blank">Brazil Plastic Packing Bag Market Industry Rivalry Dynamics</a></p>

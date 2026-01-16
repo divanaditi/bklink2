@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sterilization-wastewater-cooling-industry-40-adoption-nl7pc/" target="_blank">Sterilization Wastewater Cooling Industry 4.0 Adoption</a></p>

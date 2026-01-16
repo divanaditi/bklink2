@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biodegradable-gastrointestinal-stents-industry-ghh9f/" target="_blank">Biodegradable Gastrointestinal Stents Industry 4.0 Adoption Landscape</a></p>

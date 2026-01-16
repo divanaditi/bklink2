@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iron-silicate-slag-industry-40-adoption-benchmark-cynqf/" target="_blank">Iron Silicate Slag Industry 4.0 Adoption Benchmark</a></p>

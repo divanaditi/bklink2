@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-tag-paper-market-power-analysis-quantumtrend-insights-cwpnf/" target="_blank">South Korea Tag paper Market Power Analysis</a></p>

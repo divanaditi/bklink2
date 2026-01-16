@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-waste-market-structure-insights-lexiqg-systems-zqdqe/" target="_blank">Latin America Smart Waste Market Structure Insights</a></p>

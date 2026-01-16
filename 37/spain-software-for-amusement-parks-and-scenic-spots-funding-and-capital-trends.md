@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-software-amusement-parks-scenic-spots-funding-btiaf/" target="_blank">Spain Software For Amusement Parks And Scenic Spots Funding and Capital Trends</a></p>

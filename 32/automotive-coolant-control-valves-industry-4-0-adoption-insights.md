@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-coolant-control-valves-industry-d1bdf/" target="_blank">Automotive Coolant Control Valves Industry 4.0 Adoption Insights</a></p>

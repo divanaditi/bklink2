@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-cleaning-appliances-industry-40-adoption-landscape-qmlqf/" target="_blank">Personal Cleaning Appliances Industry 4.0 Adoption Landscape</a></p>

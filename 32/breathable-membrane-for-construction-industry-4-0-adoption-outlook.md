@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/breathable-membrane-construction-industry-40-adoption-uv8rf/" target="_blank">Breathable Membrane For Construction Industry 4.0 Adoption Outlook</a></p>

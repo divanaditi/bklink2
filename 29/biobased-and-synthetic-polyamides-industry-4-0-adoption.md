@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biobased-synthetic-polyamides-industry-40-adoption-peakintel-pro-irdqf/" target="_blank">Biobased And Synthetic Polyamides Industry 4.0 Adoption</a></p>

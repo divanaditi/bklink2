@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-document-management-software-industry-40-mtege/" target="_blank">Cloud Document Management Software Industry 4.0 Market Adoption</a></p>

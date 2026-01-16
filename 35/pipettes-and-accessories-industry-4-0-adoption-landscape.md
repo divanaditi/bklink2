@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pipettes-accessories-industry-40-adoption-iduye/" target="_blank">Pipettes And Accessories Industry 4.0 Adoption Landscape</a></p>

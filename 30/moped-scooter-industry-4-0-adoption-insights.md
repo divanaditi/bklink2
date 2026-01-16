@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/moped-scooter-industry-40-adoption-insights-market-scope-solutions-aoupf/" target="_blank">Moped Scooter Industry 4.0 Adoption Insights</a></p>

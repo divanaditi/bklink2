@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hub-motor-electric-vehicles-evs-market-p9b3f/" target="_blank">Singapore Hub Motor for Electric Vehicles (EVs) Market Strategic Market Structure</a></p>

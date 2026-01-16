@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pipeline-process-services-market-intelligence-flkzf/" target="_blank">Middle East and Africa Pipeline and Process Services Market Intelligence Summary</a></p>

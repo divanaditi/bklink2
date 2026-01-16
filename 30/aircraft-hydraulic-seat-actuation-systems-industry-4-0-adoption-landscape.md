@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-hydraulic-seat-actuation-systems-dgtzf/" target="_blank">Aircraft Hydraulic Seat Actuation Systems Industry 4.0 Adoption Landscape</a></p>

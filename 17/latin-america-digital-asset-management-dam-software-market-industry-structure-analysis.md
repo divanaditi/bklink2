@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-asset-management-dam-software-market-qtjxe/" target="_blank">Latin America Digital Asset Management (DAM) Software Market Industry Structure Analysis</a></p>

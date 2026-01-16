@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-synthetic-turf-professional-market-executive-xo8of/" target="_blank">Brazil Synthetic Turf Professional Market Executive Summary</a></p>

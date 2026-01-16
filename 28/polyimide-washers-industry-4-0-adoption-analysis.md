@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyimide-washers-industry-40-adoption-pjc3f/" target="_blank">Polyimide Washers Industry 4.0 Adoption Analysis</a></p>

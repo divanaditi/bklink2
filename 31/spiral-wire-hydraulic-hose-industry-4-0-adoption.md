@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spiral-wire-hydraulic-hose-industry-40-adoption-lexiqp-axix-group-agyde/" target="_blank">Spiral Wire Hydraulic Hose Industry 4.0 Adoption</a></p>

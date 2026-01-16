@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-shippers-carriers-industry-40-adoption-njhpf/" target="_blank">Wafer Shippers And Wafer Carriers Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-operating-room-furniture-nlisf/" target="_blank">Middle East and Africa Operating Room (OR) Furniture Market Intelligence Summary</a></p>

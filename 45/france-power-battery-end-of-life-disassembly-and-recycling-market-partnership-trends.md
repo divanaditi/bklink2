@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-power-battery-end-of-life-disassembly-recycling-34nxf/" target="_blank">France Power Battery End-of-life Disassembly And Recycling Market Partnership Trends</a></p>

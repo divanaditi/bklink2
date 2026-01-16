@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/localization-software-professional-industry-zddmf/" target="_blank">Localization Software Professional Industry 4.0 Adoption Insights</a></p>

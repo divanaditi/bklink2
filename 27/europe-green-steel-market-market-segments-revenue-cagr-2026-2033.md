@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-green-steel-market-segments-revenue-cagr-2026-2033-cahmf/" target="_blank">Europe Green Steel Market Market Segments, Revenue & CAGR 2026-2033</a></p>

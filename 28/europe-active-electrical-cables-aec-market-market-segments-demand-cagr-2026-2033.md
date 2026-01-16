@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-active-electrical-cables-aec-market-wtbyf/" target="_blank">Europe Active Electrical Cables (AEC) Market Market Segments, Demand & CAGR 2026-2033</a></p>

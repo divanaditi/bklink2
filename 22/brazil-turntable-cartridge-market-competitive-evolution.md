@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-turntable-cartridge-market-competitive-tztpf/" target="_blank">Brazil Turntable Cartridge Market Competitive Evolution</a></p>

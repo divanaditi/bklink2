@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-heating-cooling-industry-40-adoption-analysis-gk7ve/" target="_blank">Indoor Heating And Cooling Industry 4.0 Adoption Analysis</a></p>

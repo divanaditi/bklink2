@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-polyn-vinylcaprolactampnvcl-market-environmental-yt4xe/" target="_blank">Italy Poly(n-vinylcaprolactam)((pnvcl) Market Environmental Value Chain Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/foie-gras-cans-industry-40-adoption-insights-lexexn-nexal-network-zpnue/" target="_blank">Foie Gras Cans Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-garland-industry-40-adoption-analysis-5zk9f/" target="_blank">Artificial Garland Industry 4.0 Adoption Analysis</a></p>

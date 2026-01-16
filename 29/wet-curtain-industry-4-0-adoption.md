@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wet-curtain-industry-40-adoption-focus-metric-research-l5kcf/" target="_blank">Wet Curtain Industry 4.0 Adoption</a></p>

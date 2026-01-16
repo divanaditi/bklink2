@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-power-steering-system-industry-lzozf/" target="_blank">Automotive Power Steering System Industry 4.0 Adoption Analysis</a></p>

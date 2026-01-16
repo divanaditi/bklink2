@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-gas-alarm-system-industry-40-adoption-outlook-hfbhf/" target="_blank">Medical Gas Alarm System Industry 4.0 Adoption Outlook</a></p>

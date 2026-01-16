@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-barcode-laser-scanner-market-supply-brw1f/" target="_blank">United States Barcode Laser Scanner Market Supply</a></p>

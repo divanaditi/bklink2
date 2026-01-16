@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slugde-separator-industry-40-adoption-outlook-neuromarketsagehub-cvdif/" target="_blank">Slugde Separator Industry 4.0 Adoption Outlook</a></p>

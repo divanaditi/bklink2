@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-smoke-detectors-industry-40-adoption-benchmark-pr8ve/" target="_blank">Commercial Smoke Detectors Industry 4.0 Adoption Benchmark</a></p>

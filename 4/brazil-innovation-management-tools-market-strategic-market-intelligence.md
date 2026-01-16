@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-innovation-management-tools-market-strategic-pfubf/" target="_blank">Brazil Innovation Management Tools Market Strategic Market Intelligence</a></p>

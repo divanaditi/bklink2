@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-recreation-thermal-cameras-market-9wvje/" target="_blank">Outdoor Recreation Thermal Cameras Market Innovation Strategy Outlook</a></p>

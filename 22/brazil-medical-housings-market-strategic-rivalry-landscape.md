@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-housings-market-strategic-rivalry-765af/" target="_blank">Brazil Medical Housings Market Strategic Rivalry Landscape</a></p>

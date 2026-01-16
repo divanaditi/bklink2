@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-3-aminopropylimidazole-industry-40-adoption-status-cweef/" target="_blank">1-(3-aminopropyl)imidazole Industry 4.0 Adoption Status</a></p>

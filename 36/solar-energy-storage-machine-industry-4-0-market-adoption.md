@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-energy-storage-machine-industry-40-market-adoption-xknpf/" target="_blank">Solar Energy Storage Machine Industry 4.0 Market Adoption</a></p>

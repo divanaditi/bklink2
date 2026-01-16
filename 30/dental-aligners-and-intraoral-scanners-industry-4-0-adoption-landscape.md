@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-aligners-intraoral-scanners-industry-40-adoption-bjt7f/" target="_blank">Dental Aligners And Intraoral Scanners Industry 4.0 Adoption Landscape</a></p>

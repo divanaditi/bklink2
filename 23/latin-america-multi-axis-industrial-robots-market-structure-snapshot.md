@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-multi-axis-industrial-robots-market-h3etf/" target="_blank">Latin America Multi-Axis Industrial Robots Market Structure Snapshot</a></p>

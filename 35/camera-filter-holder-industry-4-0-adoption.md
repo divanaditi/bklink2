@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/camera-filter-holder-industry-40-adoption-bpaoe/" target="_blank">Camera Filter Holder Industry 4.0 Adoption</a></p>

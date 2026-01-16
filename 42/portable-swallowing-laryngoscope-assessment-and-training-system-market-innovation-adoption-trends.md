@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-swallowing-laryngoscope-assessment-training-j8def/" target="_blank">Portable Swallowing Laryngoscope Assessment And Training System Market Innovation Adoption Trends</a></p>

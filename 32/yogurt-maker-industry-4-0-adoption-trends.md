@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/yogurt-maker-industry-40-adoption-trends-kee1f/" target="_blank">Yogurt Maker Industry 4.0 Adoption Trends</a></p>

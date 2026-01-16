@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-grinders-industry-40-adoption-nexa-pulse-media-h2f4f/" target="_blank">Pneumatic Grinders Industry 4.0 Adoption</a></p>

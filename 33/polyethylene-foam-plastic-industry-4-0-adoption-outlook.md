@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-foam-plastic-industry-40-adoption-outlook-stratalens-hwqvf/" target="_blank">Polyethylene Foam Plastic Industry 4.0 Adoption Outlook</a></p>

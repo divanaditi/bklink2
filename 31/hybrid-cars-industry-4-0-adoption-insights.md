@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-cars-industry-40-adoption-insights-emerging-markets-insight-v85ye/" target="_blank">Hybrid Cars Industry 4.0 Adoption Insights</a></p>

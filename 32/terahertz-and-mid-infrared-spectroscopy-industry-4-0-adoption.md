@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terahertz-mid-infrared-spectroscopy-industry-40-adoption-0kkwf/" target="_blank">Terahertz And Mid Infrared Spectroscopy Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-infrared-flame-detectors-market-competitive-5n1af/" target="_blank">Latin America Infrared Flame Detectors Market Competitive Structure Outlook</a></p>

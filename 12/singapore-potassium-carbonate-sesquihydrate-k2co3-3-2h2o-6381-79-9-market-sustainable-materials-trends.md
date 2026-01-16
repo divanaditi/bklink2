@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-potassium-carbonate-sesquihydrate-k2co332h2o-fq8nf/" target="_blank">Singapore Potassium Carbonate Sesquihydrate K2co3?3/2h2o (6381-79-9) Market Sustainable Materials Trends</a></p>

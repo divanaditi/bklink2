@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/storage-area-network-san-hardware-industry-40-adoption-tuotf/" target="_blank">Storage Area Network (san) Hardware Industry 4.0 Adoption Landscape</a></p>

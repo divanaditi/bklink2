@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexographic-press-industry-40-adoption-benchmark-1tiqf/" target="_blank">Flexographic Press Industry 4.0 Adoption Benchmark</a></p>

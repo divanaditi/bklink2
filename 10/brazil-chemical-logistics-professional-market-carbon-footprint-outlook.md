@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-chemical-logistics-professional-market-weosf/" target="_blank">Brazil Chemical Logistics Professional Market Carbon Footprint Outlook</a></p>

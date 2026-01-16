@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-polylactic-acid-industry-40-adoption-benchmark-bluemap-insights-sidxf/" target="_blank">Bio-polylactic Acid Industry 4.0 Adoption Benchmark</a></p>

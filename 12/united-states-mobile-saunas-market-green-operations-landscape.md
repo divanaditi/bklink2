@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-mobile-saunas-market-green-operations-landscape-7cupf/" target="_blank">United States Mobile Saunas Market Green Operations Landscape</a></p>

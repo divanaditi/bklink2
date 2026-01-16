@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/camera-zoom-modules-market-innovation-ncvwf/" target="_blank">Camera Zoom Modules Market Innovation Readiness Assessment</a></p>

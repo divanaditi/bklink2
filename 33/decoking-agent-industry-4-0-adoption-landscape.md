@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/decoking-agent-industry-40-adoption-landscape-elevate-echoes-yklsc/" target="_blank">Decoking Agent Industry 4.0 Adoption Landscape</a></p>

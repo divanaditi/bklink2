@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-surgical-equipments-industry-40-ti8tf/" target="_blank">Veterinary Surgical Equipments Industry 4.0 Market Adoption</a></p>

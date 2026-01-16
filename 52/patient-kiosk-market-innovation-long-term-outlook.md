@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/patient-kiosk-market-innovation-long-term-outlook-zw53e/" target="_blank">Patient Kiosk Market Innovation Long-Term Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blockchain-technology-aerospace-industry-40-xelpf/" target="_blank">Blockchain Technology In Aerospace Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-finance-accounting-apps-industry-40-e0vcf/" target="_blank">Personal Finance And Accounting Apps Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-cheese-powder-industry-40-adoption-snapshot-phxde/" target="_blank">Organic Cheese Powder Industry 4.0 Adoption Snapshot</a></p>

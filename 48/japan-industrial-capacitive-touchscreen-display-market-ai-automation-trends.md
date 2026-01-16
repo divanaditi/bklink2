@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-industrial-capacitive-touchscreen-display-rngte/" target="_blank">Japan Industrial Capacitive Touchscreen Display Market AI & Automation Trends</a></p>

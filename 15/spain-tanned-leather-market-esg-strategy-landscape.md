@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tanned-leather-market-esg-strategy-landscape-axale-global-pknhf/" target="_blank">Spain Tanned Leather Market ESG Strategy Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-home-weather-stations-5dduf/" target="_blank">Latin America Smart Home Weather Stations and Rain Gauge Market Industry Competitive Framework</a></p>

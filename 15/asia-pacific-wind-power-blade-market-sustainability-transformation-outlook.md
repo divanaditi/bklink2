@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-wind-power-blade-market-sustainability-utycf/" target="_blank">Asia Pacific Wind Power Blade Market Sustainability Transformation Outlook</a></p>

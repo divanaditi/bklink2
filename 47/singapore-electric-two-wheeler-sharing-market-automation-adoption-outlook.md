@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-two-wheeler-sharing-market-qq6oe/" target="_blank">Singapore Electric Two Wheeler Sharing Market Automation Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ipl-machine-industry-40-adoption-insights-retail-radar-research-rgf3f/" target="_blank">Ipl Machine Industry 4.0 Adoption Insights</a></p>

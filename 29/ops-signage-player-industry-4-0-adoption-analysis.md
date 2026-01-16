@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ops-signage-player-industry-40-adoption-analysis-5nrof/" target="_blank">Ops Signage Player Industry 4.0 Adoption Analysis</a></p>

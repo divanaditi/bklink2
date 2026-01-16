@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-caramel-color-industry-40-adoption-outlook-kz97f/" target="_blank">Organic Caramel Color Industry 4.0 Adoption Outlook</a></p>

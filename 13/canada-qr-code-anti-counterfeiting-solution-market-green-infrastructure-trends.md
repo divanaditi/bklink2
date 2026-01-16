@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-qr-code-anti-counterfeiting-solution-market-green-qfwmf/" target="_blank">Canada Qr Code Anti-counterfeiting Solution Market Green Infrastructure Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-crimping-presses-market-sustainability-evolution-jj6be/" target="_blank">Europe Crimping Presses Market Sustainability Evolution</a></p>

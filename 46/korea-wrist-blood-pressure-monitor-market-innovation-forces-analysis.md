@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-wrist-blood-pressure-monitor-market-innovation-nytcf/" target="_blank">Korea Wrist Blood Pressure Monitor Market Innovation Forces Analysis</a></p>

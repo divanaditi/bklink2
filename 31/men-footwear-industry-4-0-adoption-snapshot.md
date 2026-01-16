@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/men-footwear-industry-40-adoption-snapshot-ergve/" target="_blank">Men Footwear Industry 4.0 Adoption Snapshot</a></p>

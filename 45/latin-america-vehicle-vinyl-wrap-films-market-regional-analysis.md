@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vehicle-vinyl-wrap-films-market-regional-r3vhf/" target="_blank">Latin America Vehicle Vinyl Wrap Films Market Regional Analysis</a></p>

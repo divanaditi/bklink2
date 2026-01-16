@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customised-post-it-sticky-note-industry-u5ije/" target="_blank">Customised Post-it Sticky Note Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neuromuscular-blockade-drugs-industry-40-adoption-analysis-4ttvf/" target="_blank">Neuromuscular Blockade Drugs Industry 4.0 Adoption Analysis</a></p>

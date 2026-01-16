@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-animal-rescue-shelter-management-software-guzme/" target="_blank">Latin America Animal Rescue & Shelter Management Software Market Strategic Landscape</a></p>

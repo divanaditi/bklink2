@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaged-sweet-potato-fries-industry-40-adoption-8yuaf/" target="_blank">Packaged Sweet Potato Fries Industry 4.0 Adoption Benchmark</a></p>

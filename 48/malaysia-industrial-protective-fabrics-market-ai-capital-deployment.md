@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-protective-fabrics-market-ai-3f6ce/" target="_blank">Malaysia Industrial Protective Fabrics Market AI Capital Deployment</a></p>

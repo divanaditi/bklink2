@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-automated-border-control-market-segments-demand-iy1we/" target="_blank">Europe Automated Border Control Market Market Segments, Demand & CAGR 2026-2033</a></p>

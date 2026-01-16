@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-vision-spectacle-lenses-industry-40-market-adoption-5ev6f/" target="_blank">Single Vision Spectacle Lenses Industry 4.0 Market Adoption</a></p>

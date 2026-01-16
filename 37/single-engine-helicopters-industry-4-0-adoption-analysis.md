@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-engine-helicopters-industry-40-adoption-analysis-upkcf/" target="_blank">Single Engine Helicopters Industry 4.0 Adoption Analysis</a></p>

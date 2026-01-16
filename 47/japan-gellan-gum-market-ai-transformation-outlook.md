@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-gellan-gum-market-ai-transformation-aabqf/" target="_blank">Japan Gellan Gum Market AI Transformation Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-suture-grasper-closure-device-market-2pqtf/" target="_blank">Disposable Suture Grasper Closure Device Market Innovation Readiness</a></p>

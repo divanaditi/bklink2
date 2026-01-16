@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-drill-press-buyer-behavior-transformation-62btc/" target="_blank">Singapore Drill Press Buyer Behavior Transformation</a></p>

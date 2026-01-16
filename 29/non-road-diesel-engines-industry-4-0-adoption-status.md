@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-road-diesel-engines-industry-40-adoption-status-roehf/" target="_blank">Non-road Diesel Engines Industry 4.0 Adoption Status</a></p>

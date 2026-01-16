@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-isolation-extraction-cell-free-dna-advanced-kozrf/" target="_blank">Spain Isolation And Extraction Of Cell Free Dna Advanced Analytics Adoption</a></p>

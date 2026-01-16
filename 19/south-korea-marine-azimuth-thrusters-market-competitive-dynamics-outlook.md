@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-marine-azimuth-thrusters-market-tqxif/" target="_blank">South Korea Marine Azimuth Thrusters Market Competitive Dynamics Outlook</a></p>

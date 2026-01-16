@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sound-isolating-shock-resistant-paint-industry-40-adoption-ic2te/" target="_blank">Sound-isolating And Shock-resistant Paint Industry 4.0 Adoption Benchmark</a></p>

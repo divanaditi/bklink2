@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-heavy-duty-plastic-sack-machine-market-rdmwe/" target="_blank">France Heavy-duty Plastic Sack Machine Market Green Growth Trajectory</a></p>

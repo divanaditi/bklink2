@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wearable-e-textiles-industry-40-adoption-insights-axusq-synix-group-vdeuf/" target="_blank">Wearable E-textiles Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-actinic-solar-keratosis-treatment-9yiwe/" target="_blank">Latin America Actinic (Solar) Keratosis Treatment Market Industry Power Balance</a></p>

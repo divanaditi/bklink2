@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-secure-digital-cards-market-environmental-umv7f/" target="_blank">Malaysia Secure Digital Cards Market Environmental Strategy Mapping</a></p>

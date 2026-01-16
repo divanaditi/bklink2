@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liver-anatomical-model-market-innovation-development-9mpyf/" target="_blank">Liver Anatomical Model Market Innovation Development Outlook</a></p>

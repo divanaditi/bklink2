@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/down-the-hole-bit-industry-40-adoption-outlook-brands-burst-d3ahf/" target="_blank">Down-the-hole Bit Industry 4.0 Adoption Outlook</a></p>

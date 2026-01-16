@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-2-hexyloxyethanol-cas-112-25-4-ul0gf/" target="_blank">South Korea 2-(hexyloxy)ethanol Cas 112-25-4 Market Restraints</a></p>

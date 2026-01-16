@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iv-therapy-vein-access-devices-industry-40-adoption-oe5zf/" target="_blank">Iv Therapy And Vein Access Devices Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zinc-sulfide-raw-material-industry-40-adoption-trends-0x5wf/" target="_blank">Zinc Sulfide Raw Material Industry 4.0 Adoption Trends</a></p>

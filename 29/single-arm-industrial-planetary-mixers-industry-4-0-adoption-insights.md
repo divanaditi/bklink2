@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-arm-industrial-planetary-mixers-industry-40-adoption-6t4lf/" target="_blank">Single Arm Industrial Planetary Mixers Industry 4.0 Adoption Insights</a></p>

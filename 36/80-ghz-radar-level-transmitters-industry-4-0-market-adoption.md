@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/80-ghz-radar-level-transmitters-industry-40-8mzcf/" target="_blank">80 Ghz Radar Level Transmitters Industry 4.0 Market Adoption</a></p>

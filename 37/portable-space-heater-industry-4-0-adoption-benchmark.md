@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-space-heater-industry-40-adoption-0qncf/" target="_blank">Portable Space Heater Industry 4.0 Adoption Benchmark</a></p>

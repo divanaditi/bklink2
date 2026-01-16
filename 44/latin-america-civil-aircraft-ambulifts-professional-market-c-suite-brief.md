@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-civil-aircraft-ambulifts-professional-market-xm6of/" target="_blank">Latin America Civil Aircraft Ambulifts Professional Market C-Suite Brief</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/34-dimethoxyphenyl-isothiocyanate-cas-33904-04-0-wtode/" target="_blank">3,4-dimethoxyphenyl Isothiocyanate Cas 33904-04-0 Market Innovation Readiness Assessment</a></p>

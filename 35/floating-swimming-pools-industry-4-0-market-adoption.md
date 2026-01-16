@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floating-swimming-pools-industry-40-market-adoption-7o3pf/" target="_blank">Floating Swimming Pools Industry 4.0 Market Adoption</a></p>

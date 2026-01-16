@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/xrf-sample-cups-industry-40-adoption-xixef/" target="_blank">Xrf Sample Cups Industry 4.0 Adoption Analysis</a></p>

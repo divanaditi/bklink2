@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-soybean-isoflavones-industry-competitive-qecqe/" target="_blank">Italy Soybean Isoflavones Industry Competitive Landscape</a></p>

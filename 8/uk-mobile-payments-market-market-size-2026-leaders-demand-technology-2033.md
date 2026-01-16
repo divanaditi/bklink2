@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uk-mobile-payments-market-size-2026-leaders-demand-technology-fkgve/" target="_blank">UK Mobile Payments Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

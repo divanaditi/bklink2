@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/psychotropic-drug-industry-40-adoption-landscape-trend-watchtower-hxfff/" target="_blank">Psychotropic Drug Industry 4.0 Adoption Landscape</a></p>

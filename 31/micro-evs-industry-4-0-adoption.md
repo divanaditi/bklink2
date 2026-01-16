@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-evs-industry-40-adoption-lexiqc-labs-gpcrf/" target="_blank">Micro Evs Industry 4.0 Adoption</a></p>

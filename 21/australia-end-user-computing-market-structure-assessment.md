@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-end-user-computing-market-structure-assessment-op7re/" target="_blank">Australia End User Computing Market Structure Assessment</a></p>

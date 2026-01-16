@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-audio-system-professional-market-innovation-hupff/" target="_blank">Automotive Audio System Professional Market Innovation Dynamics Overview</a></p>

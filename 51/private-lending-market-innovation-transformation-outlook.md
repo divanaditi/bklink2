@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/private-lending-market-innovation-transformation-outlook-ggh6f/" target="_blank">Private Lending Market Innovation Transformation Outlook</a></p>

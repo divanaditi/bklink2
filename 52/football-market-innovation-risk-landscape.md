@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/football-market-innovation-risk-landscape-global-innovation-radar-dbe6f/" target="_blank">Football Market Innovation Risk Landscape</a></p>

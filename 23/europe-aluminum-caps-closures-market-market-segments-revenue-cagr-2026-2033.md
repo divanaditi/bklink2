@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aluminum-caps-closures-market-segments-revenue-i7ryf/" target="_blank">Europe Aluminum Caps & Closures Market Market Segments, Revenue & CAGR 2026-2033</a></p>

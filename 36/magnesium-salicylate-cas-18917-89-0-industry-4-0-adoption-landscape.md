@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnesium-salicylate-cas-18917-89-0-industry-s2saf/" target="_blank">Magnesium Salicylate Cas 18917-89-0 Industry 4.0 Adoption Landscape</a></p>

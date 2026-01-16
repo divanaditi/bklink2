@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-c-arm-industry-40-adoption-benchmark-zzgmf/" target="_blank">Portable C-arm Industry 4.0 Adoption Benchmark</a></p>

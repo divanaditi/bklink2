@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/curing-oven-industry-40-adoption-landscape-x0xpe/" target="_blank">Curing Oven Industry 4.0 Adoption Landscape</a></p>

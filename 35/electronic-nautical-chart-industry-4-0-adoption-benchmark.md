@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-nautical-chart-industry-40-adoption-benchmark-qn9te/" target="_blank">Electronic Nautical Chart Industry 4.0 Adoption Benchmark</a></p>

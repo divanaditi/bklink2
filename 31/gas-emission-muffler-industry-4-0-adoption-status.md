@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-emission-muffler-industry-40-adoption-status-insightqube-bze2e/" target="_blank">Gas Emission Muffler Industry 4.0 Adoption Status</a></p>

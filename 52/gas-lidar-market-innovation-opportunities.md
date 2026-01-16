@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-lidar-market-innovation-opportunities-lexexk-nexix-analytics-qjq3e/" target="_blank">Gas Lidar Market Innovation Opportunities</a></p>

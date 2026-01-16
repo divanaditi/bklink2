@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-full-service-carrier-professional-market-climate-0hz7f/" target="_blank">Brazil Full-service Carrier Professional Market Climate Impact Dynamics</a></p>

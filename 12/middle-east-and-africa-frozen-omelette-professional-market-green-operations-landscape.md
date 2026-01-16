@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-frozen-omelette-professional-jpzof/" target="_blank">Middle East and Africa Frozen Omelette Professional Market Green Operations Landscape</a></p>

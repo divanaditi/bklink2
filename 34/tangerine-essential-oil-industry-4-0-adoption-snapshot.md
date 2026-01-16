@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tangerine-essential-oil-industry-40-adoption-omiae/" target="_blank">Tangerine Essential Oil Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-connector-professional-industry-40-adoption-status-tnjqf/" target="_blank">Power Connector Professional Industry 4.0 Adoption Status</a></p>

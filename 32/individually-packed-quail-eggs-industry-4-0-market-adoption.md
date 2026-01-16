@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/individually-packed-quail-eggs-industry-opybf/" target="_blank">Individually Packed Quail Eggs Industry 4.0 Market Adoption</a></p>

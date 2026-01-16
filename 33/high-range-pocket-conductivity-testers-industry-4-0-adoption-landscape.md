@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-range-pocket-conductivity-testers-industry-40-jxnoc/" target="_blank">High-range Pocket Conductivity Testers Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-handheld-3d-scanner-market-structure-bjfkf/" target="_blank">Brazil Handheld 3D Scanner Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-cockpit-chip-industry-40-adoption-analysis-9aprf/" target="_blank">Intelligent Cockpit Chip Industry 4.0 Adoption Analysis</a></p>

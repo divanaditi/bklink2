@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-hydromassage-bathtub-industry-40-adoption-insights-lsmef/" target="_blank">Fixed Hydromassage Bathtub Industry 4.0 Adoption Insights</a></p>

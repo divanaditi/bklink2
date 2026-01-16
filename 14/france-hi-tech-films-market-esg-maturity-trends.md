@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-hi-tech-films-market-esg-maturity-plg5e/" target="_blank">France Hi-tech Films Market ESG Maturity Trends</a></p>

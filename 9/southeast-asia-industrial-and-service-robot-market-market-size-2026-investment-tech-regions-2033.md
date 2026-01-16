@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/southeast-asia-industrial-service-robot-market-size-e96fe/" target="_blank">Southeast Asia Industrial and Service Robot Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

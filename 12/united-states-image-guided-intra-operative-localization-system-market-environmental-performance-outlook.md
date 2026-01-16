@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-image-guided-intra-operative-localization-system-derkf/" target="_blank">United States Image-guided Intra-operative Localization System Market Environmental Performance Outlook</a></p>

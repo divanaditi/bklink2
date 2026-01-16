@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-home-lightings-market-innovation-skdyf/" target="_blank">Solar Home Lightings Market Innovation Outlook</a></p>

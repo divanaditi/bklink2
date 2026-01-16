@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-methanesulfonylbenzyl-bromide-industry-40-adoption-furvf/" target="_blank">4-(methanesulfonyl)benzyl Bromide Industry 4.0 Adoption Snapshot</a></p>

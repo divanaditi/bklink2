@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gear-molding-resins-industry-40-adoption-status-mnqze/" target="_blank">Gear Molding Resins Industry 4.0 Adoption Status</a></p>

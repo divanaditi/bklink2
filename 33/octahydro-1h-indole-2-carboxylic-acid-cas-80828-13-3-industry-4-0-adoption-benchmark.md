@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/octahydro-1h-indole-2-carboxylic-acid-cas-80828-13-3-xitkc/" target="_blank">Octahydro-1h-indole-2-carboxylic Acid Cas 80828-13-3 Industry 4.0 Adoption Benchmark</a></p>

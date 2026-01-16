@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-sscd-drawing-dies-client-expectations-plxff/" target="_blank">Australia Sscd Drawing Dies Client Expectations Shift</a></p>

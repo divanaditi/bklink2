@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-acetaminophen-retail-market-sustainability-roadmap-owsje/" target="_blank">Mexico Acetaminophen Retail Market Sustainability Roadmap</a></p>

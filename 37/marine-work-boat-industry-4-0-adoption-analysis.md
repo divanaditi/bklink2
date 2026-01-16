@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-work-boat-industry-40-adoption-analysis-dataharborbit-prybc/" target="_blank">Marine Work Boat Industry 4.0 Adoption Analysis</a></p>

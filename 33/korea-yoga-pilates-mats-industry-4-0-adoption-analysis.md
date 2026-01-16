@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-yoga-pilates-mats-industry-40-adoption-analysis-1wlcf/" target="_blank">Korea Yoga & Pilates Mats Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-3c-odm-market-sustainability-environmental-elvrf/" target="_blank">United Arab Emirates (UAE) 3c Odm Market Sustainability & Environmental Trends</a></p>

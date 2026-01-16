@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-employee-training-software-market-strategic-wv07e/" target="_blank">Latin America Employee Training Software Market Strategic Rivalry Mapping</a></p>

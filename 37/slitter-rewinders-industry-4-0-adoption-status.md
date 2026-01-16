@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slitter-rewinders-industry-40-adoption-status-evolvedgecraft-doycf/" target="_blank">Slitter Rewinders Industry 4.0 Adoption Status</a></p>

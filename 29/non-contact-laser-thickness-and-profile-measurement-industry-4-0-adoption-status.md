@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-contact-laser-thickness-profile-measurement-giruf/" target="_blank">Non-contact Laser Thickness And Profile Measurement Industry 4.0 Adoption Status</a></p>

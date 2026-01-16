@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-appliances-industry-40-adoption-insights-transfer-ideas-bb1yf/" target="_blank">Smart Appliances Industry 4.0 Adoption Insights</a></p>

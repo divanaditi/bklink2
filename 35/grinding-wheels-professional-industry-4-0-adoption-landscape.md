@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/grinding-wheels-professional-industry-40-adoption-bp9he/" target="_blank">Grinding Wheels Professional Industry 4.0 Adoption Landscape</a></p>

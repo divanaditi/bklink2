@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-cargo-insurance-industry-40-adoption-outlook-lm2cf/" target="_blank">Air Cargo Insurance Industry 4.0 Adoption Outlook</a></p>

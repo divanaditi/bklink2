@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cpg-software-professional-market-innovation-landscape-r2tuf/" target="_blank">Cpg Software Professional Market Innovation Landscape</a></p>

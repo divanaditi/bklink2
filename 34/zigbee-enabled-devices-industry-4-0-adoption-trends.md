@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zigbee-enabled-devices-industry-40-adoption-trends-lexers-labs-druve/" target="_blank">Zigbee Enabled Devices Industry 4.0 Adoption Trends</a></p>

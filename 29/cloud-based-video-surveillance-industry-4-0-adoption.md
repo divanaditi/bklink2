@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-based-video-surveillance-industry-40-adoption-7gawf/" target="_blank">Cloud-based Video Surveillance Industry 4.0 Adoption</a></p>

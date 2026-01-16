@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wood-fired-pizza-ovens-market-industry-competitive-nbeye/" target="_blank">Brazil Wood-fired Pizza Ovens Market Industry Competitive Configuration</a></p>

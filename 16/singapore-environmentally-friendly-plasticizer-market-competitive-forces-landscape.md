@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-environmentally-friendly-plasticizer-61qxf/" target="_blank">Singapore Environmentally Friendly Plasticizer Market Competitive Forces Landscape</a></p>

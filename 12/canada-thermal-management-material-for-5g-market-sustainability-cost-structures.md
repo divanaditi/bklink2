@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-thermal-management-material-5g-market-sustainability-zrqaf/" target="_blank">Canada Thermal Management Material For 5g Market Sustainability Cost Structures</a></p>

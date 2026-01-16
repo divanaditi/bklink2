@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-ladder-professional-industry-40-adoption-wepee/" target="_blank">Metal Ladder Professional Industry 4.0 Adoption Outlook</a></p>

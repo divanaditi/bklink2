@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cng-powered-vehicles-industry-40-adoption-insights-lexexm-solutions-flcce/" target="_blank">Cng Powered Vehicles Industry 4.0 Adoption Insights</a></p>

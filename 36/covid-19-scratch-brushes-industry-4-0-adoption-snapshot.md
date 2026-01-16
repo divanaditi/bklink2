@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-scratch-brushes-industry-40-q9i0e/" target="_blank">Covid-19 Scratch Brushes Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-healthcare-analytics-market-size-2026-technology-xii5e/" target="_blank">Europe Healthcare Analytics Market Market Size 2026 | Technology, Leaders & Regions 2033</a></p>

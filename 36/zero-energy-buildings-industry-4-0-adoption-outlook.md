@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zero-energy-buildings-industry-40-adoption-outlook-statstreamview-96uuf/" target="_blank">Zero-energy Buildings Industry 4.0 Adoption Outlook</a></p>

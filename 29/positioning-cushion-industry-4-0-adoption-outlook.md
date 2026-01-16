@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/positioning-cushion-industry-40-adoption-kgu9f/" target="_blank">Positioning Cushion Industry 4.0 Adoption Outlook</a></p>

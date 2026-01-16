@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-handheld-power-equipment-market-innovation-outlook-p208e/" target="_blank">Electric Handheld Power Equipment Market Innovation Outlook</a></p>

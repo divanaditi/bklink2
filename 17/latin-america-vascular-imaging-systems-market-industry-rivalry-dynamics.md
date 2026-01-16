@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vascular-imaging-systems-market-industry-j77ae/" target="_blank">Latin America Vascular Imaging Systems Market Industry Rivalry Dynamics</a></p>

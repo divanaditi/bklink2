@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-18o-stable-isotope-market-tyddf/" target="_blank">Middle East and Africa 18o Stable Isotope Market Growth Projections</a></p>

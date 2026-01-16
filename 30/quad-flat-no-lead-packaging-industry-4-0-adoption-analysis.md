@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/quad-flat-no-lead-packaging-industry-40-adoption-analysis-5ipjf/" target="_blank">Quad-flat-no-lead Packaging Industry 4.0 Adoption Analysis</a></p>

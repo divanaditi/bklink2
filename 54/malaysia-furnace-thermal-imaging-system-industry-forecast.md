@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-furnace-thermal-imaging-system-industry-forecast-xqesc/" target="_blank">Malaysia Furnace Thermal Imaging System Industry Forecast</a></p>

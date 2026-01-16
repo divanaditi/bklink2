@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-cabin-power-data-ports-market-environmental-rvcuf/" target="_blank">Saudi Arabia Cabin Power And Data Ports Market Environmental Value Chain Impact</a></p>

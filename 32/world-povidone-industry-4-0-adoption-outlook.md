@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-povidone-industry-40-adoption-outlook-horizon-insights-market-p5bgf/" target="_blank">World Povidone Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-flat-pack-furniture-industry-40-y9u4f/" target="_blank">Modular And Flat Pack Furniture Industry 4.0 Adoption Benchmark</a></p>

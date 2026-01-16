@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-skin-imaging-systems-market-penetration-trends-4a1pe/" target="_blank">Italy Skin Imaging Systems Market Penetration Trends</a></p>

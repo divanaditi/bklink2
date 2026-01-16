@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/field-tillage-machine-industry-40-adoption-rlujf/" target="_blank">Field Tillage Machine Industry 4.0 Adoption Status</a></p>

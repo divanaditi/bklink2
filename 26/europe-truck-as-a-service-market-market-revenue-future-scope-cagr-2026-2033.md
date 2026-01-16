@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-truck-as-a-service-market-revenue-future-xrkwe/" target="_blank">Europe Truck-as-a-Service Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

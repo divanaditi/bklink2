@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-ankle-strap-industry-40-adoption-snapshot-ahzzc/" target="_blank">Medical Ankle Strap Industry 4.0 Adoption Snapshot</a></p>

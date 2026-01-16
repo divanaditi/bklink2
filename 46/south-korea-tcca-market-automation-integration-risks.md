@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-tcca-market-automation-integration-fn7le/" target="_blank">South Korea TCCA Market Automation Integration Risks</a></p>

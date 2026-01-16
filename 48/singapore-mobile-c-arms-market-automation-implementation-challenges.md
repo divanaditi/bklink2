@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-mobile-c-arms-market-automation-implementation-px04f/" target="_blank">Singapore Mobile C-arms Market Automation Implementation Challenges</a></p>

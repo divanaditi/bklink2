@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-hotels-industry-40-adoption-landscape-marketnest-analytics-5mqmf/" target="_blank">Modular Hotels Industry 4.0 Adoption Landscape</a></p>

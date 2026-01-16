@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-product-lifecycle-management-consumer-packaged-jctjf/" target="_blank">https://www.linkedin.com/pulse/europe-product-lifecycle-management-consumer-packaged-jctjf/</a></p>

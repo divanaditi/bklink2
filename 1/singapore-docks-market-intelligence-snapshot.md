@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-docks-market-intelligence-snapshot-ikilf/" target="_blank">Singapore Docks Market Intelligence Snapshot</a></p>

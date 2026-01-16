@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/advertising-billboard-lights-industry-40-adoption-axale-global-tjqmf/" target="_blank">Advertising Billboard Lights Industry 4.0 Adoption</a></p>

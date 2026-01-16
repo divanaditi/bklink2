@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-varactor-tuning-diodes-market-competitive-zq2mf/" target="_blank">Brazil Varactor Tuning Diodes Market Competitive Maturity Assessment</a></p>

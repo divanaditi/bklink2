@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronics-manufacturing-services-industry-u3khf/" target="_blank">Electronics Manufacturing Services Industry 4.0 Adoption Status</a></p>

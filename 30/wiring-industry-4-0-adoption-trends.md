@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wiring-industry-40-adoption-trends-deepsignal-insights-q4hxf/" target="_blank">Wiring Industry 4.0 Adoption Trends</a></p>

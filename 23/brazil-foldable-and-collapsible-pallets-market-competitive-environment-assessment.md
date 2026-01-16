@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-foldable-collapsible-pallets-market-competitive-ltcrf/" target="_blank">Brazil Foldable And Collapsible Pallets Market Competitive Environment Assessment</a></p>

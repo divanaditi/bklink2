@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vital-sign-monitors-industry-40-adoption-analysis-sx6xe/" target="_blank">Vital Sign Monitors Industry 4.0 Adoption Analysis</a></p>

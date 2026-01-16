@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sticker-printers-industry-40-adoption-trends-tdu8f/" target="_blank">Sticker Printers Industry 4.0 Adoption Trends</a></p>

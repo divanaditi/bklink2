@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-mobile-work-platform-construction-0mdif/" target="_blank">United Arab Emirates (UAE) Mobile Work Platform For Construction Market Environmental Operating Risks</a></p>

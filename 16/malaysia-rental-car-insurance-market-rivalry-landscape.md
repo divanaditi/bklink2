@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-rental-car-insurance-market-rivalry-landscape-jsatf/" target="_blank">Malaysia Rental Car Insurance Market Rivalry Landscape</a></p>

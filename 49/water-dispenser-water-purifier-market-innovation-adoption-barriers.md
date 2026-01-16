@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-dispenser-purifier-market-innovation-adoption-ic73f/" target="_blank">Water Dispenser Water Purifier Market Innovation Adoption Barriers</a></p>

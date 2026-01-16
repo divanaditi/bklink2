@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-jellies-gummies-market-revenue-brands-cagr-tbdsf/" target="_blank">Europe Jellies and Gummies Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-cabin-cup-industry-40-adoption-trends-echoresearch-market-qpsqf/" target="_blank">Aircraft Cabin Cup Industry 4.0 Adoption Trends</a></p>

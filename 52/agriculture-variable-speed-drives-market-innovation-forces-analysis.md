@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/agriculture-variable-speed-drives-market-innovation-j58je/" target="_blank">Agriculture Variable Speed Drives Market Innovation Forces Analysis</a></p>

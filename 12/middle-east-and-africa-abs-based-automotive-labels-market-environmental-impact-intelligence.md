@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-abs-based-automotive-labels-market-h4alf/" target="_blank">Middle East and Africa Abs-based Automotive Labels Market Environmental Impact Intelligence</a></p>

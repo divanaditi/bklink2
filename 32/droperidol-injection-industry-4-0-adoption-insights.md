@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/droperidol-injection-industry-40-adoption-2cpjf/" target="_blank">Droperidol Injection Industry 4.0 Adoption Insights</a></p>

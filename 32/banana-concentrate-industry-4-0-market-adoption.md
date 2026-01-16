@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/banana-concentrate-industry-40-market-adoption-gqovf/" target="_blank">Banana Concentrate Industry 4.0 Market Adoption</a></p>

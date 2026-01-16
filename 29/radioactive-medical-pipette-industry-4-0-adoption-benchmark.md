@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radioactive-medical-pipette-industry-40-adoption-7t28f/" target="_blank">Radioactive Medical Pipette Industry 4.0 Adoption Benchmark</a></p>

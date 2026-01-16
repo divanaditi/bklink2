@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hospital-based-emr-solutions-market-innovation-drivers-doctf/" target="_blank">Hospital-based Emr Solutions Market Innovation Drivers</a></p>

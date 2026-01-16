@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-phone-wireless-charger-industry-40-pgtxe/" target="_blank">Car Phone Wireless Charger Industry 4.0 Adoption Status</a></p>

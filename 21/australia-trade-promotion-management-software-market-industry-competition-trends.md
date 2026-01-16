@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-trade-promotion-management-dluge/" target="_blank">Australia Trade Promotion Management Software Market Industry Competition Trends</a></p>

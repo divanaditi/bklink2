@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diamond-core-drill-pipe-market-innovation-evolution-v6xve/" target="_blank">Diamond Core Drill Pipe Market Innovation Evolution</a></p>

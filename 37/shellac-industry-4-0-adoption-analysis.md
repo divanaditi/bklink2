@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shellac-industry-40-adoption-analysis-neuromarketsagehub-bjyif/" target="_blank">Shellac Industry 4.0 Adoption Analysis</a></p>

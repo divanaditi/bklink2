@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-affairs-outsourcing-industry-40-adoption-trends-e2kdc/" target="_blank">Medical Affairs Outsourcing Industry 4.0 Adoption Trends</a></p>

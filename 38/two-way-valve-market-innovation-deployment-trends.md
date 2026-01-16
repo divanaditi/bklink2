@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-way-valve-market-innovation-deployment-trends-quantente-systems-hz2df/" target="_blank">Two-way Valve Market Innovation Deployment Trends</a></p>

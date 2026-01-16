@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-short-term-mechanical-circulatory-market-revenue-n8a6e/" target="_blank">Europe Short Term Mechanical Circulatory Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shuttle-racking-industry-40-adoption-analysis-data-lens-consulting-6qxsf/" target="_blank">Shuttle Racking Industry 4.0 Adoption Analysis</a></p>

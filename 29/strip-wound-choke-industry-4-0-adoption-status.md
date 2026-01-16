@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strip-wound-choke-industry-40-adoption-bd5rf/" target="_blank">Strip Wound Choke Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emea-denture-industry-40-adoption-status-nexalo-group-g0nzf/" target="_blank">Emea Denture Industry 4.0 Adoption Status</a></p>

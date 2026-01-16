@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethyl-violet-industry-40-adoption-energyscope-research-sb8ve/" target="_blank">Ethyl Violet Industry 4.0 Adoption</a></p>

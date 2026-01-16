@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-linear-optical-nlo-materials-laser-industry-qtfaf/" target="_blank">Non-linear Optical (nlo) Materials For Laser Industry 4.0 Adoption Landscape</a></p>

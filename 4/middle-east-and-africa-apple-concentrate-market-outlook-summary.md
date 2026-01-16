@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-apple-concentrate-market-outlook-summary-prh6f/" target="_blank">Middle East and Africa Apple Concentrate Market Outlook Summary</a></p>

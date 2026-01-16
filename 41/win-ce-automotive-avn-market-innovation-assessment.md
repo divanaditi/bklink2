@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/win-ce-automotive-avn-market-innovation-assessment-lfhbf/" target="_blank">Win Ce Automotive Avn Market Innovation Assessment</a></p>

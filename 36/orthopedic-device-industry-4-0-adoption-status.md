@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-device-industry-40-adoption-status-diyrf/" target="_blank">Orthopedic Device Industry 4.0 Adoption Status</a></p>

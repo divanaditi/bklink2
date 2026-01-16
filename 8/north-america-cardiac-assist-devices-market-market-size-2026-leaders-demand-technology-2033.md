@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-cardiac-assist-devices-market-size-2026-log6e/" target="_blank">North America Cardiac Assist Devices Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

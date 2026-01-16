@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-nanotechnology-nanomaterials-gnwse/" target="_blank">South Korea Nanotechnology and Nanomaterials Market AI Adoption Barriers</a></p>

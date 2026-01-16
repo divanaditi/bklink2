@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mixing-equipment-market-innovation-capability-7u5ff/" target="_blank">Mixing Equipment Market Innovation Capability Assessment</a></p>

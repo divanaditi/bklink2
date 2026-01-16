@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-ultrasound-scanner-industry-40-market-adoption-lcmjf/" target="_blank">Wireless Ultrasound Scanner Industry 4.0 Market Adoption</a></p>

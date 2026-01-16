@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-modeling-software-professional-industry-40-market-adoption-puxxf/" target="_blank">3d Modeling Software Professional Industry 4.0 Market Adoption</a></p>

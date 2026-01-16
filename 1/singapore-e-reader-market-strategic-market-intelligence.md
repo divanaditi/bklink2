@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-e-reader-market-strategic-intelligence-insightexplorers-ggzgf/" target="_blank">Singapore E reader Market Strategic Market Intelligence</a></p>

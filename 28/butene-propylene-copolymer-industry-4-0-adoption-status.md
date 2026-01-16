@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/butene-propylene-copolymer-industry-40-adoption-btlpf/" target="_blank">Butene Propylene Copolymer Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/casual-dining-restaurant-chains-market-innovation-r0zzf/" target="_blank">Casual Dining Restaurant Chains Market Innovation Intensity Analysis</a></p>

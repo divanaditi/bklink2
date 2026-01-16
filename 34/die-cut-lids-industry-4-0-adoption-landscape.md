@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/die-cut-lids-industry-40-adoption-landscape-lexexk-nexix-analytics-cpuce/" target="_blank">Die-cut Lids Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-high-mount-stop-light-industry-yfecf/" target="_blank">Automotive High Mount Stop Light Industry 4.0 Adoption Status</a></p>

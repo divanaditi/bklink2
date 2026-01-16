@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/professional-service-automation-psa-market-innovation-oil0f/" target="_blank">Professional Service Automation (psa) Market Innovation Conditions</a></p>

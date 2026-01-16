@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-gloves-industry-40-adoption-analysis-8bkdf/" target="_blank">Dental Gloves Industry 4.0 Adoption Analysis</a></p>

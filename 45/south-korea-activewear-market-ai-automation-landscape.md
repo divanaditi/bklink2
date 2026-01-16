@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-activewear-market-ai-automation-landscape-zb4kf/" target="_blank">South Korea Activewear Market AI & Automation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-product-lifecycle-management-plm-cocxe/" target="_blank">Latin America Product Lifecycle Management (PLM) Software Market Industry Competition Mapping</a></p>

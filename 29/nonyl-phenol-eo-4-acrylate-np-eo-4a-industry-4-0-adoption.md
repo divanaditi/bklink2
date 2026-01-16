@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nonyl-phenol-eo4-acrylate-npeo4a-industry-40-adoption-eulof/" target="_blank">Nonyl Phenol (eo)4 Acrylate - Np(eo)4a Industry 4.0 Adoption</a></p>

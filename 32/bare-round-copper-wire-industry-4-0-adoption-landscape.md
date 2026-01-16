@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bare-round-copper-wire-industry-40-adoption-tcjdf/" target="_blank">Bare Round Copper Wire Industry 4.0 Adoption Landscape</a></p>

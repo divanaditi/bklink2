@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-contact-center-operations-software-market-mxpqe/" target="_blank">Latin America Contact Center Operations Software Market Structure Mapping</a></p>

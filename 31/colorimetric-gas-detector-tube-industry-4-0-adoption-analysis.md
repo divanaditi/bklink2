@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/colorimetric-gas-detector-tube-industry-40-adoption-analysis-fv3ge/" target="_blank">Colorimetric Gas Detector Tube Industry 4.0 Adoption Analysis</a></p>

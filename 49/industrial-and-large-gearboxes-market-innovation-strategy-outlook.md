@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-large-gearboxes-market-innovation-strategy-hmkwf/" target="_blank">Industrial And Large Gearboxes Market Innovation Strategy Outlook</a></p>

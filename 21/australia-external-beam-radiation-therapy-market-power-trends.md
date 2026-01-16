@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-external-beam-radiation-therapy-o115e/" target="_blank">Australia External beam Radiation Therapy Market Power Trends</a></p>

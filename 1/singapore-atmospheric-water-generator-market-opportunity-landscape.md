@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-atmospheric-water-generator-market-opportunity-rf2vf/" target="_blank">Singapore Atmospheric Water Generator Market Opportunity Landscape</a></p>

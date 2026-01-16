@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-photovoltaic-cell-market-innovation-maturity-dwytf/" target="_blank">Polymer Photovoltaic Cell Market Innovation Maturity Outlook</a></p>

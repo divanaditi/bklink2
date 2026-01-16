@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-food-grade-sodium-alginate-market-industry-59o0e/" target="_blank">Singapore Food Grade Sodium Alginate Market Industry Rivalry Landscape</a></p>

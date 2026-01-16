@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-speaker-home-sound-system-industry-tg5jf/" target="_blank">Wireless Speaker And Home Sound System Industry 4.0 Adoption Trends</a></p>

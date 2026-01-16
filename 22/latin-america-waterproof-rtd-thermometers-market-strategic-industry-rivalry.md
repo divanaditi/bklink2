@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-waterproof-rtd-thermometers-market-strategic-fcoxf/" target="_blank">Latin America Waterproof RTD Thermometers Market Strategic Industry Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/array-comparative-genomic-hybridization-acgh-industry-z32kf/" target="_blank">Array-comparative Genomic Hybridization (acgh) Industry 4.0 Adoption</a></p>

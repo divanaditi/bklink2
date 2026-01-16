@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turn-signal-electronic-flasher-industry-40-adoption-uawwf/" target="_blank">Turn Signal Electronic Flasher Industry 4.0 Adoption</a></p>

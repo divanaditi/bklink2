@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-architecture-tools-market-size-2026-leaders-kyotf/" target="_blank">Enterprise Architecture Tools Market Market Size 2026 | Leaders, Tech & Supply 2033</a></p>

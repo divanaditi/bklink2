@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-polyether-polyols-polyurethane-market-competitive-0zp2f/" target="_blank">Australia Polyether Polyols for Polyurethane Market Competitive Framework Overview</a></p>

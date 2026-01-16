@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-absolute-capacitance-manometer-sme-adoption-landscape-bhptf/" target="_blank">Australia Absolute Capacitance Manometer SME Adoption Landscape</a></p>

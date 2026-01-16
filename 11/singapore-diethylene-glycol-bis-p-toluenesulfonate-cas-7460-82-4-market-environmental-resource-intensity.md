@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-diethylene-glycol-bisp-toluenesulfonate-ndqof/" target="_blank">Singapore Diethylene Glycol Bis(p-toluenesulfonate) Cas 7460-82-4 Market Environmental Resource Intensity</a></p>

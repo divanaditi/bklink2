@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multilayer-piezoelectric-device-market-innovation-s9ldf/" target="_blank">Multilayer Piezoelectric Device Market Innovation Readiness Assessment</a></p>

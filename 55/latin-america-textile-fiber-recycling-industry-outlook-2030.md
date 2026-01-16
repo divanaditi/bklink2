@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-textile-fiber-recycling-industry-outlook-zr5pf/" target="_blank">Latin America Textile Fiber Recycling Industry Outlook 2030+</a></p>

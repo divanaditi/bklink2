@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-gearbox-market-size-2026-regions-assessment-ullyf/" target="_blank">Marine Gearbox Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

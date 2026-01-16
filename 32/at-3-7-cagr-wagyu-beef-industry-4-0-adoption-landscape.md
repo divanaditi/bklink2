@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/37-cagr-wagyu-beef-industry-40-adoption-landscape-ke97f/" target="_blank">At 3.7% Cagr, Wagyu Beef Industry 4.0 Adoption Landscape</a></p>

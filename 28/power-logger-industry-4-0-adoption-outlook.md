@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/power-logger-industry-40-adoption-outlook-hdvnf/" target="_blank">Power Logger Industry 4.0 Adoption Outlook</a></p>

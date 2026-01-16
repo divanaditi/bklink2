@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrogen-filling-machine-industry-40-adoption-g7rjf/" target="_blank">Nitrogen Filling Machine Industry 4.0 Adoption</a></p>

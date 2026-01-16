@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-crystal-material-market-innovation-scalability-outlook-dfrve/" target="_blank">Single Crystal Material Market Innovation Scalability Outlook</a></p>

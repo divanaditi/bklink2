@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-impressed-current-cathodic-protection-iccp-systems-m21pf/" target="_blank">Malaysia Impressed Current Cathodic Protection (ICCP) Systems Market Strategic Competition Landscape</a></p>

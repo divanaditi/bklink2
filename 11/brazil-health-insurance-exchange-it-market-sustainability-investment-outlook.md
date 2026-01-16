@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-health-insurance-exchange-market-sustainability-qxpqf/" target="_blank">Brazil Health Insurance Exchange It Market Sustainability Investment Outlook</a></p>

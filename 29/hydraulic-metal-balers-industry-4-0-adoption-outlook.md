@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-metal-balers-industry-40-adoption-outlook-thvzf/" target="_blank">Hydraulic Metal Balers Industry 4.0 Adoption Outlook</a></p>

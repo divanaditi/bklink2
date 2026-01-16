@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pmma-renewable-materials-industry-40-adoption-analysis-qpwpf/" target="_blank">Pmma Renewable Materials Industry 4.0 Adoption Analysis</a></p>

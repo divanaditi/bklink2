@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-deformed-aluminum-bias-error-mitigation-osfjf/" target="_blank">Brazil Deformed Aluminum Bias and Error Mitigation</a></p>

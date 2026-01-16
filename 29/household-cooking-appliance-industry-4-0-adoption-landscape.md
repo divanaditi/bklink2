@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-cooking-appliance-industry-40-adoption-v8urf/" target="_blank">Household Cooking Appliance Industry 4.0 Adoption Landscape</a></p>

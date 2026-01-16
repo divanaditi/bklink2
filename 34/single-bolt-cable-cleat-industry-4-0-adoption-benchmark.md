@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-bolt-cable-cleat-industry-40-adoption-benchmark-hzmef/" target="_blank">Single Bolt Cable Cleat Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-dimmable-window-market-policy-impact-winning-movesstories-d2pmf/" target="_blank">Canada Dimmable Window Market Policy Impact</a></p>

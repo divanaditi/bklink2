@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-flexible-barrier-films-market-ai-aib3e/" target="_blank">South Korea Flexible Barrier Films Market AI & Automation</a></p>

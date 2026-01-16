@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paint-plastic-pail-industry-40-adoption-f07ye/" target="_blank">Paint Plastic Pail Industry 4.0 Adoption Benchmark</a></p>

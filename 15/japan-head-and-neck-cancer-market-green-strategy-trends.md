@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-head-neck-cancer-market-green-strategy-pm0of/" target="_blank">Japan Head And Neck Cancer Market Green Strategy Trends</a></p>

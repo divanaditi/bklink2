@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cis-2-24-dichlorophenyl-2-1h-imidazol-1-ylmethyl-1-mxxlf/" target="_blank">Cis-[2-(2,4-dichlorophenyl)-2-(1h-imidazol-1-ylmethyl)-1,3-dioxolan-4-yl]methyl-4-methylbenzenesulphonate Cas 134071-44-6 Market Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pharmaceutical-pellets-market-industry-competitive-dpxce/" target="_blank">Latin America Pharmaceutical Pellets Market Industry Competitive Dynamics</a></p>

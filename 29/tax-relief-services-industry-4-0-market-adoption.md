@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tax-relief-services-industry-40-market-adoption-analomiq-2adzf/" target="_blank">Tax Relief Services Industry 4.0 Market Adoption</a></p>

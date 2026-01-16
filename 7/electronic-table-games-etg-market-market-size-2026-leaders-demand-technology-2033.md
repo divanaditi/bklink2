@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-table-games-etg-market-size-2026-fryff/" target="_blank">Electronic Table Games (ETG) Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

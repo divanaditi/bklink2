@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-wireless-communication-chipsets-executive-cp1sf/" target="_blank">Italy Wireless Communication Chipsets Executive Takeaways</a></p>

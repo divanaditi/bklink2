@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-lending-market-innovation-efficiency-impact-nauxf/" target="_blank">Business Lending Market Innovation Efficiency Impact</a></p>

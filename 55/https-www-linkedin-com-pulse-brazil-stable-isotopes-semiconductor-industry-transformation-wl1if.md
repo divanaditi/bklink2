@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stable-isotopes-semiconductor-industry-transformation-wl1if/" target="_blank">https://www.linkedin.com/pulse/brazil-stable-isotopes-semiconductor-industry-transformation-wl1if/</a></p>

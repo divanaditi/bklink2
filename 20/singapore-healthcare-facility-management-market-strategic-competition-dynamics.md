@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-healthcare-facility-management-3ce8f/" target="_blank">Singapore Healthcare Facility Management Market Strategic Competition Dynamics</a></p>

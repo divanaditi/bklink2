@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/conventional-ct-scanner-market-innovation-capability-q1gvf/" target="_blank">Conventional Ct Scanner Market Innovation Capability Assessment</a></p>

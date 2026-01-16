@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/neuromorphic-computing-sensing-industry-40-market-adoption-zfnsf/" target="_blank">Neuromorphic Computing And Sensing Industry 4.0 Market Adoption</a></p>

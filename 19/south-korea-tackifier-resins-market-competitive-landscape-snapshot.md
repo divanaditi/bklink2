@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-tackifier-resins-market-competitive-se6if/" target="_blank">South Korea Tackifier Resins Market Competitive Landscape Snapshot</a></p>

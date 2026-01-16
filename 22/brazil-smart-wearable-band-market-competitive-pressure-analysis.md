@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-wearable-band-market-competitive-pressure-z1cif/" target="_blank">Brazil Smart Wearable Band Market Competitive Pressure Analysis</a></p>

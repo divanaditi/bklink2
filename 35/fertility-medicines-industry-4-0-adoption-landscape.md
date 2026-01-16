@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fertility-medicines-industry-40-adoption-landscape-sgf9f/" target="_blank">Fertility Medicines Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-off-grid-microgrid-industry-40-adoption-snapshot-0be6f/" target="_blank">Remote Off-grid Microgrid Industry 4.0 Adoption Snapshot</a></p>

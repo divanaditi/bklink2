@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lens-cap-industry-40-adoption-analysis-the-growth-hack-hub-media-oo8uf/" target="_blank">Lens Cap Industry 4.0 Adoption Analysis</a></p>

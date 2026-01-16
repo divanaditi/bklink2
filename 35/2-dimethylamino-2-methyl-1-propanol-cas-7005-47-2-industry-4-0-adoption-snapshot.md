@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-dimethylamino-2-methyl-1-propanol-cas-foktf/" target="_blank">2-dimethylamino-2-methyl-1-propanol Cas 7005-47-2 Industry 4.0 Adoption Snapshot</a></p>

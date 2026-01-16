@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hexamethylenediamine-market-bav7f/" target="_blank">Brazil Hexamethylenediamine Market Industry Competition Overview</a></p>

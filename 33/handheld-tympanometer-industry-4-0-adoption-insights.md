@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-tympanometer-industry-40-adoption-insights-x8oaf/" target="_blank">Handheld Tympanometer Industry 4.0 Adoption Insights</a></p>

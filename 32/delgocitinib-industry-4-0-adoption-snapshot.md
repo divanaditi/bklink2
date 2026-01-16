@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/delgocitinib-industry-40-adoption-snapshot-zqjnf/" target="_blank">Delgocitinib Industry 4.0 Adoption Snapshot</a></p>

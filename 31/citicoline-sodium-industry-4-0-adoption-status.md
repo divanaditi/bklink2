@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/citicoline-sodium-industry-40-adoption-status-lexiqf-truex-labs-cee5e/" target="_blank">Citicoline Sodium Industry 4.0 Adoption Status</a></p>

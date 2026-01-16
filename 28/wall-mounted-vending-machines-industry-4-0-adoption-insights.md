@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wall-mounted-vending-machines-industry-40-adoption-zvwvf/" target="_blank">Wall Mounted Vending Machines Industry 4.0 Adoption Insights</a></p>

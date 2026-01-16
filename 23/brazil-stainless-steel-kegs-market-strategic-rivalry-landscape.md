@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stainless-steel-kegs-market-strategic-rivalry-landscape-vfb9f/" target="_blank">Brazil Stainless Steel Kegs Market Strategic Rivalry Landscape</a></p>

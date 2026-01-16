@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reverse-osmosis-membrane-industry-40-adoption-znabf/" target="_blank">Reverse Osmosis Membrane Industry 4.0 Adoption Status</a></p>

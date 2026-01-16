@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/p-hydroxybenzaldehyde-industry-40-adoption-lexiqo-viroiq-global-bjqae/" target="_blank">P-hydroxybenzaldehyde Industry 4.0 Adoption</a></p>

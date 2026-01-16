@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touring-canvas-industry-40-adoption-landscape-sgvkf/" target="_blank">Touring Canvas Industry 4.0 Adoption Landscape</a></p>

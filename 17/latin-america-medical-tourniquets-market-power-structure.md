@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-tourniquets-market-gc8se/" target="_blank">Latin America Medical Tourniquets Market Power Structure</a></p>

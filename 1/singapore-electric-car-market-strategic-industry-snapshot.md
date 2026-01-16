@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-car-market-strategic-lurof/" target="_blank">Singapore Electric Car Market Strategic Industry Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ultrasound-market-readiness-outlook-lexiqi-systems-3b0ef/" target="_blank">Brazil Ultrasound Market Readiness and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-natural-diamond-cutters-gnbuf/" target="_blank">Middle East and Africa Natural Diamond Cutters Market Executive Market Brief</a></p>

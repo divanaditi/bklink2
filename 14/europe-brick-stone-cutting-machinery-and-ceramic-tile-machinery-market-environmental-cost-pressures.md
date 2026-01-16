@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-brick-stone-cutting-machinery-ceramic-tile-market-jsoze/" target="_blank">Europe Brick & Stone Cutting Machinery And Ceramic (tile) Machinery Market Environmental Cost Pressures</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-soybean-market-segments-revenue-cagr-2026-2033-afipf/" target="_blank">Europe Soybean Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-capsule-filling-machines-industry-40-adoption-pzywf/" target="_blank">Liquid Capsule Filling Machines Industry 4.0 Adoption Landscape</a></p>

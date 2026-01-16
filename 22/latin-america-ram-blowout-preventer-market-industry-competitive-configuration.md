@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ram-blowout-preventer-market-ourff/" target="_blank">Latin America Ram Blowout Preventer Market Industry Competitive Configuration</a></p>

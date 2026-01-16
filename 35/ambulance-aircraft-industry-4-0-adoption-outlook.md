@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ambulance-aircraft-industry-40-adoption-outlook-hw0yf/" target="_blank">Ambulance Aircraft Industry 4.0 Adoption Outlook</a></p>

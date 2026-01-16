@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-executive-suite-market-readiness-summary-lexerz-group-ekd1f/" target="_blank">Brazil Executive Suite Market Readiness Summary</a></p>

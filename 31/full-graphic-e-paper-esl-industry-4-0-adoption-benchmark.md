@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-graphic-e-paper-esl-industry-40-adoption-2awue/" target="_blank">Full Graphic E Paper Esl Industry 4.0 Adoption Benchmark</a></p>

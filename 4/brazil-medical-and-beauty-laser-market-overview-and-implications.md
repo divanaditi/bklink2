@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-medical-beauty-laser-market-overview-implications-rslnf/" target="_blank">Brazil Medical and Beauty Laser Market Overview and Implications</a></p>

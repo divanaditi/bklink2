@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diisopropyl-adipate-dipa-cas-94-9-industry-40-yws0f/" target="_blank">Diisopropyl Adipate Dipa Cas 94 9 Industry 4.0 Adoption Analysis</a></p>

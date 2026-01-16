@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-demonstration-device-industry-40-orahf/" target="_blank">Wireless Demonstration Device Industry 4.0 Adoption</a></p>

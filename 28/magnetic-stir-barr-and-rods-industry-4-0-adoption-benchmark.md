@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-stir-barr-rods-industry-40-adoption-biskf/" target="_blank">Magnetic Stir Barr And Rods Industry 4.0 Adoption Benchmark</a></p>

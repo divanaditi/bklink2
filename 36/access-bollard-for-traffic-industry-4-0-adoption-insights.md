@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/access-bollard-traffic-industry-40-0cwdf/" target="_blank">Access Bollard For Traffic Industry 4.0 Adoption Insights</a></p>

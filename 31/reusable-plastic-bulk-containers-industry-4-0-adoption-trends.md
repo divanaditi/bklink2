@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reusable-plastic-bulk-containers-industry-40-adoption-nlywe/" target="_blank">Reusable Plastic Bulk Containers Industry 4.0 Adoption Trends</a></p>

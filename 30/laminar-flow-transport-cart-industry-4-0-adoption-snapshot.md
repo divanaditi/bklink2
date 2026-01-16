@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laminar-flow-transport-cart-industry-40-adoption-tzydf/" target="_blank">Laminar Flow Transport Cart Industry 4.0 Adoption Snapshot</a></p>

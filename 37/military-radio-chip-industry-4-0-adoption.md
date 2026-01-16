@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-radio-chip-industry-40-adoption-cultureshifmind-4l2dc/" target="_blank">Military Radio Chip Industry 4.0 Adoption</a></p>

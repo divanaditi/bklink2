@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-e-paper-liquid-crystal-materials-mnu4f/" target="_blank">Brazil E-paper Liquid Crystal Materials Digital Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-portable-blender-market-structure-q2dqf/" target="_blank">Brazil Portable Blender Market Structure Evolution</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-laser-measuring-tool-market-positioning-4smjf/" target="_blank">Middle East and Africa Laser Measuring Tool Market Positioning Summary</a></p>

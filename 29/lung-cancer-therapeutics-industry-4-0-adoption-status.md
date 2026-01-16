@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lung-cancer-therapeutics-industry-40-adoption-status-5ejkf/" target="_blank">Lung Cancer Therapeutics Industry 4.0 Adoption Status</a></p>

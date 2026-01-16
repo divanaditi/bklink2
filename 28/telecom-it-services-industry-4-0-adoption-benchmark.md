@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telecom-services-industry-40-adoption-benchmark-fhzaf/" target="_blank">Telecom It Services Industry 4.0 Adoption Benchmark</a></p>

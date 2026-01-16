@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-us-rental-equipment-market-competitive-ecosystem-ktdif/" target="_blank">Malaysia US Rental Equipment Market Competitive Ecosystem Review</a></p>

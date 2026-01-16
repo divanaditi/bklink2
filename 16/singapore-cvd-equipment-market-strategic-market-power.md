@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cvd-equipment-market-strategic-power-neolearn-systems-5jpmf/" target="_blank">Singapore CVD Equipment Market Strategic Market Power</a></p>

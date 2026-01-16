@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/petitgrain-bigarade-oil-industry-40-adoption-kvvnf/" target="_blank">Petitgrain Bigarade Oil Industry 4.0 Adoption Analysis</a></p>

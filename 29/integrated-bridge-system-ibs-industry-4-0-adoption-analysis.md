@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-bridge-system-ibs-industry-40-adoption-64ccf/" target="_blank">Integrated Bridge System (ibs) Industry 4.0 Adoption Analysis</a></p>

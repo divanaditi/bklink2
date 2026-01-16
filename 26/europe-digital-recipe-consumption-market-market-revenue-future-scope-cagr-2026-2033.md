@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-recipe-consumption-market-revenue-future-axgxe/" target="_blank">Europe Digital Recipe Consumption Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

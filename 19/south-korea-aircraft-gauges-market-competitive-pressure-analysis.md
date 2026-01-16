@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aircraft-gauges-market-competitive-pressure-vfy3f/" target="_blank">South Korea Aircraft Gauges Market Competitive Pressure Analysis</a></p>

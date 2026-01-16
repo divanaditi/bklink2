@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oncology-emr-software-market-competitive-wjoke/" target="_blank">Latin America Oncology EMR Software Market Competitive Dynamics Outlook</a></p>

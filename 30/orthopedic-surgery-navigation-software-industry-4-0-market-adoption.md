@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/orthopedic-surgery-navigation-software-industry-40-market-bvcpf/" target="_blank">Orthopedic Surgery Navigation Software Industry 4.0 Market Adoption</a></p>

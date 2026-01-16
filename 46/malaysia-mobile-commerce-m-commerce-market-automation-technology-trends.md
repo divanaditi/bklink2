@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-mobile-commercem-commerce-market-automation-ne1mf/" target="_blank">Malaysia Mobile Commerce(M-Commerce) Market Automation Technology Trends</a></p>

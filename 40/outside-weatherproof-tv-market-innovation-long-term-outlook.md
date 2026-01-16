@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outside-weatherproof-tv-market-innovation-long-term-r4loe/" target="_blank">Outside Weatherproof Tv Market Innovation Long-Term Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-energy-consulting-professional-market-0mzpf/" target="_blank">Brazil Energy Consulting Professional Market Climate Impact Overview</a></p>

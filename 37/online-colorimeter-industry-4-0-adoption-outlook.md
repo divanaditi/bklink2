@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-colorimeter-industry-40-adoption-outlook-optiexe-solutions-bdief/" target="_blank">Online Colorimeter Industry 4.0 Adoption Outlook</a></p>

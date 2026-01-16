@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-absorbable-vascular-sealing-medical-i88bf/" target="_blank">Latin America Absorbable Vascular Sealing Medical Glue Industry Value Chain</a></p>

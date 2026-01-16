@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-foundry-equipment-market-ai-risk-witrf/" target="_blank">Japan Foundry Equipment Market AI Risk Landscape</a></p>

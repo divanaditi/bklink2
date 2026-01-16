@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-allergen-specific-igg-antibody-test-kits-data-61xsf/" target="_blank">Latin America Allergen Specific Igg Antibody Test Kits Data Reliability Challenges</a></p>

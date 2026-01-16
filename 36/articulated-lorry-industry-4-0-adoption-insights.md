@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/articulated-lorry-industry-40-adoption-jmg4f/" target="_blank">Articulated Lorry Industry 4.0 Adoption Insights</a></p>

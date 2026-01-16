@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-industrial-gate-door-opener-market-strategic-g8xqf/" target="_blank">Singapore Industrial Gate and Door Opener Market Strategic Market Structure</a></p>

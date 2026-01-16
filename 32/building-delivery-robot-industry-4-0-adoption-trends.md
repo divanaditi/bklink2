@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-delivery-robot-industry-40-adoption-trends-pfuxf/" target="_blank">Building Delivery Robot Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pistonr-industry-40-adoption-benchmark-rise-nova-innovations-mtb7f/" target="_blank">Pistonr Industry 4.0 Adoption Benchmark</a></p>

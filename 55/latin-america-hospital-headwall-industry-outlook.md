@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hospital-headwall-industry-outlook-quantentp-partners-ztfdf/" target="_blank">Latin America Hospital Headwall Industry Outlook</a></p>

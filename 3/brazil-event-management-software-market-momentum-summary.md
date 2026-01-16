@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-event-management-software-market-momentum-j7csf/" target="_blank">Brazil Event Management Software Market Momentum Summary</a></p>

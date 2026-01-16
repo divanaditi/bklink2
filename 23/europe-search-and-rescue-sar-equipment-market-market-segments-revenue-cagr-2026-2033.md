@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-search-rescue-sar-equipment-market-segments-78kaf/" target="_blank">Europe Search And Rescue (SAR) Equipment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

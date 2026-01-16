@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eyelash-card-market-innovation-technology-outlook-4we6f/" target="_blank">Eyelash Card Market Innovation Technology Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-3d-solder-paste-inspection-industry-40-8wwgf/" target="_blank">Automatic 3d Solder Paste Inspection Industry 4.0 Adoption</a></p>

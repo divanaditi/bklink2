@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gps-gnss-receivers-aviation-market-revenue-ekgmf/" target="_blank">Europe GPS And GNSS Receivers In Aviation Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nastatia-industry-40-adoption-landscape-trevalytix-fdgdf/" target="_blank">Nastatia Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-x-ray-fluorescene-coating-thichness-gauges-eherf/" target="_blank">Spain X-ray Fluorescene Coating Thichness Gauges Data Privacy Compliance</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/articulated-trolleies-industry-40-adoption-analysis-nddkf/" target="_blank">Articulated Trolleies Industry 4.0 Adoption Analysis</a></p>

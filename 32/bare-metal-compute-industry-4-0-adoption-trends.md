@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bare-metal-compute-industry-40-adoption-0bg8f/" target="_blank">Bare Metal Compute Industry 4.0 Adoption Trends</a></p>

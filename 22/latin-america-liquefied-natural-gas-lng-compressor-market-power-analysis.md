@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-liquefied-natural-gas-lng-compressor-egu9f/" target="_blank">Latin America Liquefied Natural Gas (LNG) Compressor Market Power Analysis</a></p>

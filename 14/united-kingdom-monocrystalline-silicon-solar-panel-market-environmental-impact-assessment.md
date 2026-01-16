@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-monocrystalline-silicon-solar-panel-simoe/" target="_blank">United Kingdom Monocrystalline Silicon Solar Panel Market Environmental Impact Assessment</a></p>

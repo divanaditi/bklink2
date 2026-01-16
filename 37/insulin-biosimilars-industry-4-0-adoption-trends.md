@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulin-biosimilars-industry-40-adoption-trends-xzm0f/" target="_blank">Insulin Biosimilars Industry 4.0 Adoption Trends</a></p>

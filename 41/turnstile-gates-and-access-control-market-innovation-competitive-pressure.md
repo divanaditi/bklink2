@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turnstile-gates-access-control-market-innovation-vqswf/" target="_blank">Turnstile Gates And Access Control Market Innovation Competitive Pressure</a></p>

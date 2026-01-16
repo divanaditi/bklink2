@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-product-lifecycle-management-consumer-wh83f/" target="_blank">Australia Product Lifecycle Management In Consumer Goods Market Cost Structure</a></p>

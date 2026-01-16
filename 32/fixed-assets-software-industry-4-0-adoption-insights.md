@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-assets-software-industry-40-adoption-insights-z7cof/" target="_blank">Fixed Assets Software Industry 4.0 Adoption Insights</a></p>

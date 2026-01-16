@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-capsule-endoscopy-market-innovation-long-term-v7rzf/" target="_blank">Covid-19 Capsule Endoscopy Market Innovation Long-Term Outlook</a></p>

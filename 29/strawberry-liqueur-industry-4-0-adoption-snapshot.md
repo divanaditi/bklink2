@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strawberry-liqueur-industry-40-adoption-snapshot-lexoral-network-lizsf/" target="_blank">Strawberry Liqueur Industry 4.0 Adoption Snapshot</a></p>

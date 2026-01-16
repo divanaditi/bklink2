@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-protein-binding-assay-market-automation-uqs2e/" target="_blank">South Korea Protein Binding Assay Market Automation Adoption Outlook</a></p>

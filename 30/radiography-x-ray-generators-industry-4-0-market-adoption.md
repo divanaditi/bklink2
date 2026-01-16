@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiography-x-ray-generators-industry-40-market-adoption-4xwsf/" target="_blank">Radiography X-ray Generators Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrician-cutting-tools-industry-40-adoption-wsl7f/" target="_blank">Electrician Cutting Tools Industry 4.0 Adoption Landscape</a></p>

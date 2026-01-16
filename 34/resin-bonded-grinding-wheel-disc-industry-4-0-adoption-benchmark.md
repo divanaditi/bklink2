@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resin-bonded-grinding-wheel-disc-industry-40-adoption-owgzf/" target="_blank">Resin Bonded Grinding Wheel Disc Industry 4.0 Adoption Benchmark</a></p>

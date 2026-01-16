@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/d-amino-industry-40-adoption-status-4vepf/" target="_blank">D-amino Industry 4.0 Adoption Status</a></p>

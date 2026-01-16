@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bromine-derivatives-flame-retardants-industry-40-adoption-bbryf/" target="_blank">Bromine Derivatives For Flame Retardants Industry 4.0 Adoption Trends</a></p>

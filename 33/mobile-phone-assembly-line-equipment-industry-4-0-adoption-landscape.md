@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mobile-phone-assembly-line-equipment-industry-40-gb4kf/" target="_blank">Mobile Phone Assembly Line Equipment Industry 4.0 Adoption Landscape</a></p>

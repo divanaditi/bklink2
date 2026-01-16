@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bend-test-fixtures-accessorie-industry-40-market-adoption-rjlff/" target="_blank">Bend Test Fixtures And Accessorie Industry 4.0 Market Adoption</a></p>

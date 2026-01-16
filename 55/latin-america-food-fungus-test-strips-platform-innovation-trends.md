@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-food-fungus-test-strips-platform-innovation-7rfvf/" target="_blank">Latin America Food Fungus Test Strips Platform Innovation Trends</a></p>

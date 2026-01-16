@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-lab-synthetic-diamonds-industry-40-market-k53ae/" target="_blank">Industrial Lab Synthetic Diamonds Industry 4.0 Market Adoption</a></p>

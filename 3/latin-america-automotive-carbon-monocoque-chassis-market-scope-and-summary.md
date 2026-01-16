@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-carbon-monocoque-chassis-qq1zf/" target="_blank">Latin America Automotive Carbon Monocoque Chassis Market Scope and Summary</a></p>

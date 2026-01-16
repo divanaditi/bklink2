@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sweet-vermouth-industry-40-adoption-outlook-luminous-grove-services-65wmf/" target="_blank">Sweet Vermouth Industry 4.0 Adoption Outlook</a></p>

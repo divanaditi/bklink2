@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/paint-heaters-industry-40-adoption-benchmark-z6dkf/" target="_blank">Paint Heaters Industry 4.0 Adoption Benchmark</a></p>

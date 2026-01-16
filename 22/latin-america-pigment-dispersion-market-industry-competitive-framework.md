@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pigment-dispersion-market-ejvef/" target="_blank">Latin America Pigment Dispersion Market Industry Competitive Framework</a></p>

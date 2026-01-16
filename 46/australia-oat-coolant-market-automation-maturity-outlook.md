@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-oat-coolant-market-automation-6v1ye/" target="_blank">Australia OAT Coolant Market Automation Maturity Outlook</a></p>

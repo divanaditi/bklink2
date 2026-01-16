@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rugged-industrial-computer-industry-40-adoption-avi1f/" target="_blank">Rugged Industrial Computer Industry 4.0 Adoption Status</a></p>

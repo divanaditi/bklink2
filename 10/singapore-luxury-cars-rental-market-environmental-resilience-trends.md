@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-luxury-cars-rental-market-environmental-nowwf/" target="_blank">Singapore Luxury Cars Rental Market Environmental Resilience Trends</a></p>

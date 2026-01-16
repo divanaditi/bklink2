@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-rtd-alcoholic-beverage-market-revenue-brands-cagr-fve1f/" target="_blank">Europe RTD Alcoholic Beverage Market Market Revenue, Brands & CAGR 2026-2033</a></p>

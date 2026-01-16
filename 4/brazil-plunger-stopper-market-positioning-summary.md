@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-plunger-stopper-market-positioning-tb6vf/" target="_blank">Brazil Plunger Stopper Market Positioning Summary</a></p>

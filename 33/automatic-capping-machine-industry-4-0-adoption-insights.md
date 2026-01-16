@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-capping-machine-industry-40-adoption-insights-r1tyf/" target="_blank">Automatic Capping Machine Industry 4.0 Adoption Insights</a></p>

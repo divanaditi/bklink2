@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steel-sheet-piling-industry-40-adoption-trends-z4nke/" target="_blank">Steel Sheet Piling Industry 4.0 Adoption Trends</a></p>

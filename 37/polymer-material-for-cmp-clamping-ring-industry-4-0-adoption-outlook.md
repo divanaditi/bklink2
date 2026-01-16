@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polymer-material-cmp-clamping-ring-industry-40-adoption-nh2if/" target="_blank">Polymer Material For Cmp Clamping Ring Industry 4.0 Adoption Outlook</a></p>

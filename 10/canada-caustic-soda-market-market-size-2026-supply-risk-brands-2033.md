@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-caustic-soda-market-size-2026-supply-wb44f/" target="_blank">Canada Caustic Soda Market Market Size 2026 | Supply, Risk & Brands 2033</a></p>

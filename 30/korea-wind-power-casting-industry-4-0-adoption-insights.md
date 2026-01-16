@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-wind-power-casting-industry-40-adoption-insights-kvvif/" target="_blank">Korea Wind Power Casting Industry 4.0 Adoption Insights</a></p>

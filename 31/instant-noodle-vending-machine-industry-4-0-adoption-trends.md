@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/instant-noodle-vending-machine-industry-40-adoption-trends-h1i5e/" target="_blank">Instant Noodle Vending Machine Industry 4.0 Adoption Trends</a></p>

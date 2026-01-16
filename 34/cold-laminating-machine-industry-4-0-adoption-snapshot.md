@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cold-laminating-machine-industry-40-adoption-snapshot-lexexd-global-9mrme/" target="_blank">Cold Laminating Machine Industry 4.0 Adoption Snapshot</a></p>

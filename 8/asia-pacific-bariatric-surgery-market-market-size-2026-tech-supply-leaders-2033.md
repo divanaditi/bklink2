@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-bariatric-surgery-market-size-2026-tech-gjhcf/" target="_blank">Asia-Pacific Bariatric Surgery Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

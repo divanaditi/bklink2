@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-hot-dog-equipment-market-industry-rivalry-dynamics-41axf/" target="_blank">Singapore Hot Dog Equipment Market Industry Rivalry Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vacuum-coaters-wood-industry-40-adoption-analysis-nexixe-solutions-kp1if/" target="_blank">Vacuum Coaters For Wood Industry 4.0 Adoption Analysis</a></p>

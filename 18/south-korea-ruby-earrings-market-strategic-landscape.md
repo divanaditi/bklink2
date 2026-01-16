@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ruby-earrings-market-strategic-landscape-tlypf/" target="_blank">South Korea Ruby Earrings Market Strategic Landscape</a></p>

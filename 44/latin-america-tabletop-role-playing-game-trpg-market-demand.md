@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-tabletop-role-playing-game-trpg-market-ni7mf/" target="_blank">Latin America Tabletop Role-playing Game (trpg) Market Demand</a></p>

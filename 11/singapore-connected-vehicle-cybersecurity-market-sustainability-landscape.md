@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-connected-vehicle-cybersecurity-market-sustainability-xcxxf/" target="_blank">Singapore Connected Vehicle Cybersecurity Market Sustainability Landscape</a></p>

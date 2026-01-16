@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-spot-cooler-industry-40-adoption-snapshot-gtltf/" target="_blank">Portable Spot Cooler Industry 4.0 Adoption Snapshot</a></p>

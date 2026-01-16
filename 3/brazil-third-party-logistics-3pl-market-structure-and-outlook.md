@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-third-party-logistics-3pl-market-structure-outlook-i8qdf/" target="_blank">Brazil Third Party Logistics (3PL) Market Structure and Outlook</a></p>

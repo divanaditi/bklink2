@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-coworking-space-professional-market-climate-transition-kd5xf/" target="_blank">Brazil Coworking Space Professional Market Climate Transition Trends</a></p>

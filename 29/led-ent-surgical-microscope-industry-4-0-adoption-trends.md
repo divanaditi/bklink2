@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/led-ent-surgical-microscope-industry-40-adoption-tt7gf/" target="_blank">Led Ent Surgical Microscope Industry 4.0 Adoption Trends</a></p>

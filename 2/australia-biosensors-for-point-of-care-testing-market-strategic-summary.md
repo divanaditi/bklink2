@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-biosensors-point-of-care-testing-market-strategic-sanrf/" target="_blank">Australia Biosensors for Point-of-Care Testing Market Strategic Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fast-casual-restaurants-market-development-vtcdf/" target="_blank">Brazil Fast Casual Restaurants Market Development Overview</a></p>

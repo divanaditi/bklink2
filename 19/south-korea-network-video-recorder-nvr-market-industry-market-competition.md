@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-network-video-recorder-nvr-market-industry-83xdf/" target="_blank">South Korea Network Video Recorder (NVR) Market Industry Market Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supply-chain-cost-to-serve-analytics-technology-izarf/" target="_blank">Supply Chain Cost-to-serve Analytics Technology Industry 4.0 Adoption Snapshot</a></p>

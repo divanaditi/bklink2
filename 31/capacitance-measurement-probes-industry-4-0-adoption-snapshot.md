@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capacitance-measurement-probes-industry-40-adoption-1qcie/" target="_blank">Capacitance Measurement Probes Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/basketball-frame-industry-40-adoption-snapshot-mysyf/" target="_blank">Basketball Frame Industry 4.0 Adoption Snapshot</a></p>

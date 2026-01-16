@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/traumatic-wound-irrigation-system-industry-40-adoption-landscape-i7jsf/" target="_blank">Traumatic Wound Irrigation System Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-single-point-laser-vibrometer-innovation-q2xrf/" target="_blank">Australia Single-point Laser Vibrometer Innovation Potential Analysis</a></p>

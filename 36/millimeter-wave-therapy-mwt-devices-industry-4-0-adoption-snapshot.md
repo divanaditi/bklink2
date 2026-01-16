@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/millimeter-wave-therapy-mwt-devices-industry-40-adoption-hnd0f/" target="_blank">Millimeter Wave Therapy Mwt Devices Industry 4.0 Adoption Snapshot</a></p>

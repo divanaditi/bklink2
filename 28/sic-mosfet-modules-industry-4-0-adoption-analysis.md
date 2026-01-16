@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sic-mosfet-modules-industry-40-adoption-analysis-data-breakthroughs-mmibf/" target="_blank">Sic Mosfet Modules Industry 4.0 Adoption Analysis</a></p>

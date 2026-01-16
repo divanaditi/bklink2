@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-gaskets-industry-40-adoption-btide/" target="_blank">High Temperature Gaskets Industry 4.0 Adoption Trends</a></p>

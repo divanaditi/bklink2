@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-absence-management-software-market-automation-i4swe/" target="_blank">Singapore Absence Management Software Market Automation Maturity Outlook</a></p>

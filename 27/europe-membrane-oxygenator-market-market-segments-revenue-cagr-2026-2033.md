@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-membrane-oxygenator-market-segments-revenue-cagr-zn31f/" target="_blank">Europe Membrane Oxygenator Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photonic-chips-industry-40-adoption-trends-jontf/" target="_blank">Photonic Chips Industry 4.0 Adoption Trends</a></p>

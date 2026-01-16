@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maca-extract-industry-40-adoption-benchmark-urban-tech-research-6frof/" target="_blank">Maca Extract Industry 4.0 Adoption Benchmark</a></p>

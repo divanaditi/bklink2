@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-excavator-attachments-equipment-market-sustainability-kdrpf/" target="_blank">Brazil Excavator Attachments And Equipment Market Sustainability Strategy Trends</a></p>

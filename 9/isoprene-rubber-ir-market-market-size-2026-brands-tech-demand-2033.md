@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isoprene-rubber-ir-market-size-2026-brands-tech-demand-59b2f/" target="_blank">Isoprene Rubber (IR) Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

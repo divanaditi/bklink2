@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-cylinder-external-rotor-axial-flow-fan-industry-kjrze/" target="_blank">High-cylinder External Rotor Axial Flow Fan Industry 4.0 Adoption Outlook</a></p>

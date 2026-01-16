@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-inertial-measurement-xixle/" target="_blank">High-performance Inertial Measurement Unit (imu) Market Innovation Outlook</a></p>

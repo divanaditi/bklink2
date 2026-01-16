@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-subsea-blowout-preventer-bop-8qicf/" target="_blank">Latin America Subsea Blowout Preventer (BOP) Market Strategic Rivalry Outlook</a></p>

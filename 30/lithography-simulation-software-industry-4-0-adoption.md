@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithography-simulation-software-industry-40-adoption-pzbuf/" target="_blank">Lithography Simulation Software Industry 4.0 Adoption</a></p>

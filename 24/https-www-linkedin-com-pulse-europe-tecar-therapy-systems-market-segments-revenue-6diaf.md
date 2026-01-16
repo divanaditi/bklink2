@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-tecar-therapy-systems-market-segments-revenue-6diaf/" target="_blank">https://www.linkedin.com/pulse/europe-tecar-therapy-systems-market-segments-revenue-6diaf/</a></p>

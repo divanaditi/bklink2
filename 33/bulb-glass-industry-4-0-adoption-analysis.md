@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bulb-glass-industry-40-adoption-analysis-influencer-iq-kqllf/" target="_blank">Bulb Glass Industry 4.0 Adoption Analysis</a></p>

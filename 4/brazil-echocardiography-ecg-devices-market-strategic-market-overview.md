@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-echocardiography-ecg-devices-market-strategic-l6prf/" target="_blank">Brazil Echocardiography (ECG) Devices Market Strategic Market Overview</a></p>

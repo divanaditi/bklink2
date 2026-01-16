@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-waterborne-coatings-industry-40-adoption-nw7yf/" target="_blank">Brazil Waterborne Coatings Industry 4.0 Adoption Analysis</a></p>

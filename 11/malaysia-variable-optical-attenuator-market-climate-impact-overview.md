@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-variable-optical-attenuator-market-climate-impact-pmmuf/" target="_blank">Malaysia Variable Optical Attenuator Market Climate Impact Overview</a></p>

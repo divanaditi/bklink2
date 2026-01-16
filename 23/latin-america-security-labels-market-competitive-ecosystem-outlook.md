@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-security-labels-market-competitive-ecosystem-zvbqf/" target="_blank">Latin America Security Labels Market Competitive Ecosystem Outlook</a></p>

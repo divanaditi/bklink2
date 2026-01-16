@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-usb-handheld-portable-fans-market-industry-n9swf/" target="_blank">Brazil USB Handheld Portable Fans Market Industry Competition Mapping</a></p>

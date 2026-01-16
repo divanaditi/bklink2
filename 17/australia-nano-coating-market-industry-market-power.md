@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-nano-coating-market-industry-power-perceptra-insights-38mnf/" target="_blank">Australia Nano Coating Market Industry Market Power</a></p>

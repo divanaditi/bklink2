@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-organ-printing-industry-40-adoption-analysis-quantusd-group-5h2zf/" target="_blank">3d Organ Printing Industry 4.0 Adoption Analysis</a></p>

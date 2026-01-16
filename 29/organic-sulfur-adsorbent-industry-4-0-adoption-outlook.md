@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-sulfur-adsorbent-industry-40-adoption-outlook-masterybridge-hveif/" target="_blank">Organic Sulfur Adsorbent Industry 4.0 Adoption Outlook</a></p>

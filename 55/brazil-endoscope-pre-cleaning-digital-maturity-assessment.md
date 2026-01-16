@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-endoscope-pre-cleaning-digital-maturity-assessment-cmgqf/" target="_blank">Brazil Endoscope Pre-cleaning Digital Maturity Assessment</a></p>

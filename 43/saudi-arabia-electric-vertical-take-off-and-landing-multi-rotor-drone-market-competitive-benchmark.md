@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-electric-vertical-take-off-landing-multi-rotor-ixpwf/" target="_blank">Saudi Arabia Electric Vertical Take-off And Landing Multi-rotor Drone Market Competitive Benchmark</a></p>

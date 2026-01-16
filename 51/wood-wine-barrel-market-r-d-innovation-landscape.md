@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-wine-barrel-market-rd-innovation-landscape-e7bdf/" target="_blank">Wood Wine Barrel Market R&D Innovation Landscape</a></p>

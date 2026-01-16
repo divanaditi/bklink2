@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethoxylated-sorbitan-hexaoleate-industry-40-adoption-uwpaf/" target="_blank">Ethoxylated Sorbitan Hexaoleate Industry 4.0 Adoption Benchmark</a></p>

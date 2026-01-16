@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-speed-precision-cutter-industry-40-adoption-ffqpc/" target="_blank">Low Speed Precision Cutter Industry 4.0 Adoption</a></p>

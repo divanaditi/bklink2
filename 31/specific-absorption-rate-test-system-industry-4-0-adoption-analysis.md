@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specific-absorption-rate-test-system-industry-40-adoption-tbshe/" target="_blank">Specific Absorption Rate Test System Industry 4.0 Adoption Analysis</a></p>

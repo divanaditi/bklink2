@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-fish-protein-powder-fpp-market-segments-revenue-ezfof/" target="_blank">Europe Fish Protein Powder (FPP) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

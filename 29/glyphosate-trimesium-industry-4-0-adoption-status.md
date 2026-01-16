@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glyphosate-trimesium-industry-40-adoption-status-ebqdf/" target="_blank">Glyphosate-trimesium Industry 4.0 Adoption Status</a></p>

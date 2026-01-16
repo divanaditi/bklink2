@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-camphene-market-vision-outlook-datatrend-analytics-market-ax4gf/" target="_blank">Singapore Camphene Market Vision and Outlook</a></p>

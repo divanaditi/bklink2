@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-infection-control-products-industry-40-fanhf/" target="_blank">Surgical Infection Control Products Industry 4.0 Adoption Outlook</a></p>

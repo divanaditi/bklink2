@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-surround-view-camera-system-industry-40-adoption-lvzwf/" target="_blank">Vehicle Surround View Camera System Industry 4.0 Adoption Status</a></p>

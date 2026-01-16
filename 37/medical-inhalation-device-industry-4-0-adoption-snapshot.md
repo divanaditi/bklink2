@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-inhalation-device-industry-40-adoption-o4w9c/" target="_blank">Medical Inhalation Device Industry 4.0 Adoption Snapshot</a></p>

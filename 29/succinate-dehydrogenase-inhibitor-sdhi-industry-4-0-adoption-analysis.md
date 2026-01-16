@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/succinate-dehydrogenase-inhibitor-sdhi-industry-40-adoption-lpldf/" target="_blank">Succinate Dehydrogenase Inhibitor (sdhi) Industry 4.0 Adoption Analysis</a></p>

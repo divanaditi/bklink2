@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-stent-grafts-industry-2017-market-opportunity-hndof/" target="_blank">United Kingdom Stent Grafts Industry 2017 Market Opportunity Snapshot</a></p>

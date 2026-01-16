@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-ballistic-shield-industry-40-adoption-sikje/" target="_blank">Handheld Ballistic Shield Industry 4.0 Adoption Analysis</a></p>

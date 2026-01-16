@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-visual-intelligent-detection-solution-market-pkibf/" target="_blank">Canada Visual Intelligent Detection Solution Market Environmental Strategy Mapping</a></p>

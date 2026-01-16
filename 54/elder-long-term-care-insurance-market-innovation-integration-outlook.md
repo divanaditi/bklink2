@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/elder-long-term-care-insurance-market-innovation-a92ef/" target="_blank">Elder Long-term Care Insurance Market Innovation Integration Outlook</a></p>

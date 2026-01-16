@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-glutenfree-alcoholic-drinks-market-revenue-brands-he2uf/" target="_blank">Europe Gluten‑Free Alcoholic Drinks Market Market Revenue, Brands & CAGR 2026-2033</a></p>

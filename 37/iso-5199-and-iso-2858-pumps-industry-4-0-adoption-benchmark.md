@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iso-5199-2858-pumps-industry-40-adoption-benchmark-qzvvf/" target="_blank">Iso 5199 And Iso 2858 Pumps Industry 4.0 Adoption Benchmark</a></p>

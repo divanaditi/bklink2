@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-vehicle-telematics-market-landscape-e67yf/" target="_blank">Latin America Electric Vehicle Telematics Market Landscape Overview</a></p>

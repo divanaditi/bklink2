@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pineapple-pulp-industry-40-adoption-benchmark-lexiqp-axix-group-cz9ze/" target="_blank">Pineapple Pulp Industry 4.0 Adoption Benchmark</a></p>

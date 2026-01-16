@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electronic-skin-patches-market-structure-mapping-zjjhe/" target="_blank">Australia Electronic Skin Patches Market Structure Mapping</a></p>

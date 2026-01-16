@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/maritime-fuel-cell-system-industry-40-adoption-snapshot-7ro4f/" target="_blank">Maritime Fuel Cell System Industry 4.0 Adoption Snapshot</a></p>

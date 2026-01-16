@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-opthalmic-laser-device-market-ai-readiness-oop7f/" target="_blank">Singapore Opthalmic Laser Device Market AI Market Readiness</a></p>

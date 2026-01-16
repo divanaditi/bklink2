@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tower-fans-residential-industry-40-adoption-benchmark-qi2ef/" target="_blank">Tower Fans For Residential Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/airborne-digital-battlefield-industry-40-adoption-voxaf/" target="_blank">Airborne Digital Battlefield Industry 4.0 Adoption Outlook</a></p>

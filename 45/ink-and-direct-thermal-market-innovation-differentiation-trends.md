@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ink-direct-thermal-market-innovation-differentiation-6iv2f/" target="_blank">Ink And Direct Thermal Market Innovation Differentiation Trends</a></p>

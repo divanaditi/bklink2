@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lens-arrays-industry-40-adoption-outlook-brands-burst-u2g2f/" target="_blank">Lens Arrays Industry 4.0 Adoption Outlook</a></p>

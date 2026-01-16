@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-bins-industry-40-adoption-landscape-lexeru-synal-analytics-6etme/" target="_blank">Medical Bins Industry 4.0 Adoption Landscape</a></p>

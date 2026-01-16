@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-diary-software-market-competitive-vax9f/" target="_blank">South Korea Diary Software Market Competitive Framework Overview</a></p>

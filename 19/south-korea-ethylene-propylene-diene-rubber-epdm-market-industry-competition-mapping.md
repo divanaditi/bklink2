@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ethylene-propylene-diene-rubber-epdm-market-4xabf/" target="_blank">South Korea Ethylene Propylene Diene Rubber (EPDM) Market Industry Competition Mapping</a></p>

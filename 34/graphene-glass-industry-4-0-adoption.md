@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphene-glass-industry-40-adoption-quantiqt-dynamics-nisif/" target="_blank">Graphene Glass Industry 4.0 Adoption</a></p>

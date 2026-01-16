@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/balance-board-market-innovation-forces-insighthorizonpulse-todtf/" target="_blank">Balance Board Market Innovation Forces</a></p>

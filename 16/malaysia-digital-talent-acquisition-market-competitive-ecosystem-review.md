@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-digital-talent-acquisition-market-competitive-4tmjf/" target="_blank">Malaysia Digital Talent Acquisition Market Competitive Ecosystem Review</a></p>

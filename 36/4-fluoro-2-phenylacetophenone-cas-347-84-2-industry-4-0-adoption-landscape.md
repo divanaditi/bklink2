@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-fluoro-2-phenylacetophenone-cas-347-84-2-industry-6syff/" target="_blank">4'-fluoro-2-phenylacetophenone Cas 347-84-2 Industry 4.0 Adoption Landscape</a></p>

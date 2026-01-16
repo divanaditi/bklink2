@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kidney-dialysis-machines-market-competitive-r8xre/" target="_blank">Latin America Kidney Dialysis Machines Market Competitive Dynamics Snapshot</a></p>

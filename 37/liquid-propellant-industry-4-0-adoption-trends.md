@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/liquid-propellant-industry-40-adoption-trends-2u3gc/" target="_blank">Liquid Propellant Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-sampling-transceivers-industry-40-adoption-rlw0e/" target="_blank">Rf-sampling Transceivers Industry 4.0 Adoption Status</a></p>

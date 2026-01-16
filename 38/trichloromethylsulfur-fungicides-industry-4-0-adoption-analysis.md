@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trichloromethylsulfur-fungicides-industry-40-adoption-analysis-9h1lf/" target="_blank">Trichloromethylsulfur Fungicides Industry 4.0 Adoption Analysis</a></p>

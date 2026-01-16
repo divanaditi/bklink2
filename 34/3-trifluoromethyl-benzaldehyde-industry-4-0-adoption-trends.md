@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-trifluoromethylbenzaldehyde-industry-40-adoption-igf6f/" target="_blank">3-(trifluoromethyl)benzaldehyde Industry 4.0 Adoption Trends</a></p>

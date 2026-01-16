@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-optical-biometry-devices-market-revenue-2hvjf/" target="_blank">Europe Optical Biometry Devices Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

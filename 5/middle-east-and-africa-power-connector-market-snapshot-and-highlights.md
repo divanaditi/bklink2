@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-power-connector-market-snapshot-fpmlf/" target="_blank">Middle East and Africa Power Connector Market Snapshot and Highlights</a></p>

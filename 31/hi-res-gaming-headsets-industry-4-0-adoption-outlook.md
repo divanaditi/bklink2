@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hi-res-gaming-headsets-industry-40-adoption-outlook-mcu2e/" target="_blank">Hi-res Gaming Headsets Industry 4.0 Adoption Outlook</a></p>

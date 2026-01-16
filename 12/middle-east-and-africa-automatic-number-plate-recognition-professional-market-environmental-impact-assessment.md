@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-automatic-number-plate-recognition-co9ff/" target="_blank">Middle East and Africa Automatic Number Plate Recognition Professional Market Environmental Impact Assessment</a></p>

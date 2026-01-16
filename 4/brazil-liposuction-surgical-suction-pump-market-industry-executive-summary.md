@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-liposuction-surgical-suction-vufgf/" target="_blank">Brazil Liposuction Surgical Suction Pump Market Industry Executive Summary</a></p>

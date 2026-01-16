@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-plastic-doctor-blade-market-competitive-ebeff/" target="_blank">South Korea Plastic Doctor Blade Market Competitive Pressure Analysis</a></p>

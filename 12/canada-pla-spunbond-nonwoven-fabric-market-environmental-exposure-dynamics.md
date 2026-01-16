@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-pla-spunbond-nonwoven-fabric-market-environmental-ty4rf/" target="_blank">Canada Pla Spunbond Nonwoven Fabric Market Environmental Exposure Dynamics</a></p>

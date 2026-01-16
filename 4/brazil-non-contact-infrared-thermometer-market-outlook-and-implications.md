@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-non-contact-infrared-thermometer-market-mtsaf/" target="_blank">Brazil Non contact Infrared Thermometer Market Outlook and Implications</a></p>

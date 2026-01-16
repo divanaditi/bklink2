@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-submerged-arc-welding-pipe-market-environmental-spejf/" target="_blank">Spain Submerged Arc Welding Pipe Market Environmental Cost Structure</a></p>

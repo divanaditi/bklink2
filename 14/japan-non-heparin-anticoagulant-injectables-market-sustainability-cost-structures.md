@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-non-heparin-anticoagulant-injectables-market-copof/" target="_blank">Japan Non-heparin Anticoagulant Injectables Market Sustainability Cost Structures</a></p>

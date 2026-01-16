@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-blockchain-fashion-retail-market-nqfof/" target="_blank">Australia Blockchain In Fashion Retail Market End-User Insights</a></p>

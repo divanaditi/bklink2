@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-cylinder-industry-40-adoption-status-4a1je/" target="_blank">Hydraulic Cylinder Industry 4.0 Adoption Status</a></p>

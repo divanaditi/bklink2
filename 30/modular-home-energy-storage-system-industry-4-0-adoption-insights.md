@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-home-energy-storage-system-industry-40-adoption-rbesf/" target="_blank">Modular Home Energy Storage System Industry 4.0 Adoption Insights</a></p>

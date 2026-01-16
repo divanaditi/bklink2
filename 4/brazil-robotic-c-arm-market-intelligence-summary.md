@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-robotic-c-arm-market-intelligence-summary-eurwf/" target="_blank">Brazil Robotic C arm Market Intelligence Summary</a></p>

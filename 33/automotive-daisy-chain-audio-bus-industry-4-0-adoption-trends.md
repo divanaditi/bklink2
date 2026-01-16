@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-daisy-chain-audio-bus-industry-c3obf/" target="_blank">Automotive Daisy Chain Audio Bus Industry 4.0 Adoption Trends</a></p>

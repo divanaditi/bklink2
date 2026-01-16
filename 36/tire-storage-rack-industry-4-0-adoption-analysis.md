@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tire-storage-rack-industry-40-adoption-analysis-lexerk-viroyn-labs-tzqmf/" target="_blank">Tire Storage Rack Industry 4.0 Adoption Analysis</a></p>

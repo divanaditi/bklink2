@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrical-power-multi-pole-connector-industry-40-qyute/" target="_blank">Electrical Power Multi Pole Connector Industry 4.0 Adoption Snapshot</a></p>

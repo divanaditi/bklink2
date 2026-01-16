@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garden-machinery-market-innovation-kusle/" target="_blank">https://www.linkedin.com/pulse/garden-machinery-market-innovation-kusle/</a></p>

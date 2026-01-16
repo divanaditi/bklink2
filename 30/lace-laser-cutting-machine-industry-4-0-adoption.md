@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lace-laser-cutting-machine-industry-40-adoption-datascape-reasearch-pxhle/" target="_blank">Lace Laser Cutting Machine Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-jam-jelly-preserves-market-environmental-iatae/" target="_blank">France Jam, Jelly & Preserves Market Environmental Operating Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-soar-software-market-environmental-risk-fz3of/" target="_blank">United States Soar Software Market Environmental Risk Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rechargeable-golf-rangefinder-industry-40-adoption-ct4pf/" target="_blank">Rechargeable Golf Rangefinder Industry 4.0 Adoption Insights</a></p>

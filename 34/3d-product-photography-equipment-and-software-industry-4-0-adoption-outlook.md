@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-product-photography-equipment-software-industry-pyhvf/" target="_blank">3d Product Photography Equipment And Software Industry 4.0 Adoption Outlook</a></p>

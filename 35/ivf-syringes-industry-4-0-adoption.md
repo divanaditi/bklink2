@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ivf-syringes-industry-40-adoption-evolvedgestrategicsphere-prekf/" target="_blank">Ivf Syringes Industry 4.0 Adoption</a></p>

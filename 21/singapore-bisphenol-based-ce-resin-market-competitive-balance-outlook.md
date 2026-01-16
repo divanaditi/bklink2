@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bisphenol-based-ce-resin-market-competitive-67xje/" target="_blank">Singapore Bisphenol based CE Resin Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lidocaine-transdermal-patc-market-wxtxf/" target="_blank">Brazil Lidocaine Transdermal Patc Market Executive Market Perspective</a></p>

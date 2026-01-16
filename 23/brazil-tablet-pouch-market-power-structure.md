@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-tablet-pouch-market-power-structure-t0gnf/" target="_blank">Brazil Tablet Pouch Market Power Structure</a></p>

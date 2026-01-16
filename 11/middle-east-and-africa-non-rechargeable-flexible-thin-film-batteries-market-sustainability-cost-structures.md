@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-non-rechargeable-flexible-thin-film-jwymf/" target="_blank">Middle East and Africa Non-rechargeable Flexible Thin-film Batteries Market Sustainability Cost Structures</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-soft-serve-premix-market-green-lrrff/" target="_blank">Middle East and Africa Soft Serve Premix Market Green Operations Landscape</a></p>

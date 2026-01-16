@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-material-wireless-charging-industry-40-adoption-ewbuf/" target="_blank">Magnetic Material For Wireless Charging Industry 4.0 Adoption Outlook</a></p>

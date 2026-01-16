@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-synthetic-cannabinoids-market-sustainability-adcjf/" target="_blank">Spain Synthetic Cannabinoids Market Sustainability Transformation Outlook</a></p>

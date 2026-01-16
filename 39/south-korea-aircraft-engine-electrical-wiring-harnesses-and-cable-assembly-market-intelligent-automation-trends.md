@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-aircraft-engine-electrical-wiring-harnesses-cable-a2wae/" target="_blank">South Korea Aircraft Engine Electrical Wiring Harnesses and Cable Assembly Market Intelligent Automation Trends</a></p>

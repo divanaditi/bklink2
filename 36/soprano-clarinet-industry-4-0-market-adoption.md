@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soprano-clarinet-industry-40-market-adoption-statsense-solutions-hoddf/" target="_blank">Soprano Clarinet Industry 4.0 Market Adoption</a></p>

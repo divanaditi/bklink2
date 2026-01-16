@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-sensing-satellite-industry-40-adoption-8f6kf/" target="_blank">Remote Sensing Satellite Industry 4.0 Adoption Status</a></p>

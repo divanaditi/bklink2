@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-analytics-banking-market-innovation-challenges-orwpf/" target="_blank">Data Analytics In Banking Market Innovation Challenges</a></p>

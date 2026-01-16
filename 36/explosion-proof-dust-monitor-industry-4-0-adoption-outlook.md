@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-dust-monitor-industry-40-adoption-fvesf/" target="_blank">Explosion-proof Dust Monitor Industry 4.0 Adoption Outlook</a></p>

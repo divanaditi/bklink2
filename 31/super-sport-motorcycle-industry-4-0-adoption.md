@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/super-sport-motorcycle-industry-40-adoption-lexexq-holdings-dl48f/" target="_blank">Super-sport Motorcycle Industry 4.0 Adoption</a></p>

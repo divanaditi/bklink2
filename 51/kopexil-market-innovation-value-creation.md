@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kopexil-market-innovation-value-creation-visionstat-tech-analysis-1ybkf/" target="_blank">Kopexil Market Innovation Value Creation</a></p>

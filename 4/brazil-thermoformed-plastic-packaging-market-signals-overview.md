@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thermoformed-plastic-packaging-market-signals-jxblf/" target="_blank">Brazil Thermoformed Plastic Packaging Market Signals Overview</a></p>

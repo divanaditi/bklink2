@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-office-paper-market-segments-revenue-cagr-89ivf/" target="_blank">Europe Office Paper Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyurethane-potting-compounds-industry-40-adoption-yaflf/" target="_blank">Polyurethane Potting Compounds Industry 4.0 Adoption</a></p>

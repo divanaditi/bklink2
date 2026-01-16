@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-vehicle-passive-safety-device-market-aa8kf/" target="_blank">Spain Vehicle Passive Safety Device Market Environmental Risk Landscape</a></p>

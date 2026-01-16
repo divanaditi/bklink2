@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/furniture-bolts-industry-40-adoption-bhuuf/" target="_blank">Furniture Bolts Industry 4.0 Adoption Trends</a></p>

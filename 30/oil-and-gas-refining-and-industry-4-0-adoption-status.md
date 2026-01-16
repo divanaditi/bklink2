@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-refining-industry-40-adoption-status-r2sef/" target="_blank">Oil And Gas Refining And Industry 4.0 Adoption Status</a></p>

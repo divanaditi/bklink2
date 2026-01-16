@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-cardiovascular-training-equipment-pz9qc/" target="_blank">Singapore Covid-19 Cardiovascular Training Equipment Industry Competitive Landscape</a></p>

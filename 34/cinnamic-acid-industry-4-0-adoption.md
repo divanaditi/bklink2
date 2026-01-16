@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cinnamic-acid-industry-40-adoption-lexexn-nexal-network-j63se/" target="_blank">Cinnamic Acid Industry 4.0 Adoption</a></p>

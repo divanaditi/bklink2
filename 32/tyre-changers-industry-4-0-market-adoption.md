@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tyre-changers-industry-40-market-adoption-nexa-pulse-media-y3nmf/" target="_blank">Tyre Changers Industry 4.0 Market Adoption</a></p>

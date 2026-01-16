@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-acetyl-l-glutamine-cas-35305-74-9-industry-40-adoption-ai5vf/" target="_blank">N-acetyl-l-glutamine Cas 35305-74-9 Industry 4.0 Adoption Outlook</a></p>

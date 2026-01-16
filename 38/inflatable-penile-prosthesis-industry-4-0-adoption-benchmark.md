@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflatable-penile-prosthesis-industry-40-adoption-gurnf/" target="_blank">Inflatable Penile Prosthesis Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-oxygen-pressure-regulator-industry-40-adoption-oqzgf/" target="_blank">Medical Oxygen Pressure Regulator Industry 4.0 Adoption Outlook</a></p>

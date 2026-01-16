@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-thermocouple-thermometer-market-automation-rcirf/" target="_blank">Australia Thermocouple Thermometer Market Automation Barriers to Entry</a></p>

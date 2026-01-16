@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-lft-g-automobile-market-intelligence-evolvedgecraft-bwfcf/" target="_blank">North America Lft-g For Automobile Market Intelligence</a></p>

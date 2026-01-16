@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/600-million-nuclear-magnetic-resonance-spectrometer-nkibf/" target="_blank">600 Million Nuclear Magnetic Resonance Spectrometer Industry 4.0 Market Adoption</a></p>

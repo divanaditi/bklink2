@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-abdominal-closure-system-market-industry-executive-thvbf/" target="_blank">Brazil Abdominal Closure System Market Industry Executive Summary</a></p>

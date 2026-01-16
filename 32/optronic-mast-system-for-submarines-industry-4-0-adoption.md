@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optronic-mast-system-submarines-industry-40-adoption-zxlwf/" target="_blank">Optronic Mast System For Submarines Industry 4.0 Adoption</a></p>

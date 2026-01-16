@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cereal-moisture-meter-industry-40-adoption-outlook-1bnfe/" target="_blank">Cereal Moisture Meter Industry 4.0 Adoption Outlook</a></p>

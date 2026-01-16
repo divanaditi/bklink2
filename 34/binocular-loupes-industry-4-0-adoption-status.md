@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/binocular-loupes-industry-40-adoption-status-93ije/" target="_blank">Binocular Loupes Industry 4.0 Adoption Status</a></p>

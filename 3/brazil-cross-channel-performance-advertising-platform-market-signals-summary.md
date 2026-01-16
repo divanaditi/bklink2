@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cross-channel-performance-advertising-platform-market-hehzf/" target="_blank">Brazil Cross-Channel Performance Advertising Platform Market Signals Summary</a></p>

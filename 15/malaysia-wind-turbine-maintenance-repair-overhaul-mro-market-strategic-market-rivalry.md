@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-wind-turbine-maintenance-repair-overhaul-fpo4f/" target="_blank">Malaysia Wind Turbine Maintenance, Repair & Overhaul (MRO) Market Strategic Market Rivalry</a></p>

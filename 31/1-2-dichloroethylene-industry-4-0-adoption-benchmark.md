@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-2-dichloroethylene-industry-40-adoption-puj1e/" target="_blank">1 2 Dichloroethylene Industry 4.0 Adoption Benchmark</a></p>

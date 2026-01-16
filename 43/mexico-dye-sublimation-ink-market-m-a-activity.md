@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-dye-sublimation-ink-market-ma-activity-q2fxf/" target="_blank">Mexico Dye Sublimation Ink Market M&A Activity</a></p>

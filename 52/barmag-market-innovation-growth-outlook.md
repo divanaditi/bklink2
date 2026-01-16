@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/barmag-market-innovation-growth-outlook-lexiqh-solutions-9rx2e/" target="_blank">Barmag Market Innovation Growth Outlook</a></p>

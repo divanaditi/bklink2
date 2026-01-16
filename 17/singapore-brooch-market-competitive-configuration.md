@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-brooch-market-competitive-configuration-aixuf/" target="_blank">Singapore Brooch Market Competitive Configuration</a></p>

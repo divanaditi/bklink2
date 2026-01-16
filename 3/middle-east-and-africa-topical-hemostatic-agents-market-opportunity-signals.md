@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-topical-hemostatic-agents-market-opportunity-iemqf/" target="_blank">Middle East and Africa Topical Hemostatic Agents Market Opportunity Signals</a></p>

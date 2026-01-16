@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intrusion-detection-system-prevention-ids-ips-industry-dsqlf/" target="_blank">Intrusion Detection System And Intrusion Prevention System (ids And Ips) Industry 4.0 Adoption Status</a></p>

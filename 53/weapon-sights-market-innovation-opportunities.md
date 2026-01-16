@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/weapon-sights-market-innovation-opportunities-00ssf/" target="_blank">Weapon Sights Market Innovation Opportunities</a></p>

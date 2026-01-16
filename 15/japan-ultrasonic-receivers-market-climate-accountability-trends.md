@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ultrasonic-receivers-market-climate-zzzaf/" target="_blank">Japan Ultrasonic Receivers Market Climate Accountability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultraviolet-disinfection-industry-40-adoption-outlook-xvydf/" target="_blank">Ultraviolet Disinfection Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sun-tube-industry-40-adoption-snapshot-trendgeniusresearch-qwpdf/" target="_blank">Sun Tube Industry 4.0 Adoption Snapshot</a></p>

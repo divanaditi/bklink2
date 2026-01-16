@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-research-whole-slide-h7n3f/" target="_blank">Middle East and Africa Research Whole Slide Scanner Market Momentum Summary</a></p>

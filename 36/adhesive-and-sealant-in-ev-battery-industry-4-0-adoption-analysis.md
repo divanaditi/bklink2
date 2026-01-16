@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/adhesive-sealant-ev-battery-industry-40-adoption-ebthf/" target="_blank">Adhesive And Sealant In Ev Battery Industry 4.0 Adoption Analysis</a></p>

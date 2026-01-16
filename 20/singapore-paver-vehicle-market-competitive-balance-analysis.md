@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-paver-vehicle-market-competitive-balance-verof/" target="_blank">Singapore Paver (Vehicle) Market Competitive Balance Analysis</a></p>

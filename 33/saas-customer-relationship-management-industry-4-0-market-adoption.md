@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saas-customer-relationship-management-industry-40-market-0uvlf/" target="_blank">Saas Customer Relationship Management Industry 4.0 Market Adoption</a></p>

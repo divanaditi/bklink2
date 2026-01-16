@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-natural-language-processing-nlp-healthcare-life-4iv5e/" target="_blank">Australia Natural Language Processing NLP in Healthcare and Life Sciences Market Industry Rivalry Analysis</a></p>

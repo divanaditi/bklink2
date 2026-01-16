@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-metal-roof-rails-industry-40-adoption-dehxf/" target="_blank">Automotive Metal Roof Rails Industry 4.0 Adoption</a></p>

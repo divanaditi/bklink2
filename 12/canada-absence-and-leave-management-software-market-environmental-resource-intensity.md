@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-absence-leave-management-software-market-environmental-nqtrf/" target="_blank">Canada Absence And Leave Management Software Market Environmental Resource Intensity</a></p>

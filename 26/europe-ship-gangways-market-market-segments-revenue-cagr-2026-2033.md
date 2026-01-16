@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ship-gangways-market-segments-revenue-cagr-2026-2033-4oa5e/" target="_blank">Europe Ship Gangways Market Market Segments, Revenue & CAGR 2026-2033</a></p>

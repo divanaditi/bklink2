@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-password-electronic-safe-market-use-case-wqugf/" target="_blank">Latin America Password Electronic Safe Market Use-Case Analysis</a></p>

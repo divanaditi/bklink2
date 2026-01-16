@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-app-design-software-market-green-transition-zpgwf/" target="_blank">Brazil App Design Software Market Green Transition Outlook</a></p>

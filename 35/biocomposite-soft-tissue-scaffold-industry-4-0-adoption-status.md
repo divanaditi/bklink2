@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biocomposite-soft-tissue-scaffold-industry-40-adoption-qv5qf/" target="_blank">Biocomposite Soft Tissue Scaffold Industry 4.0 Adoption Status</a></p>

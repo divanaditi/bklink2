@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-solar-technology-market-competitive-hoere/" target="_blank">Latin America Smart Solar Technology Market Competitive Maturity Assessment</a></p>

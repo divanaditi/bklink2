@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-inflatable-boats-market-automation-y9jaf/" target="_blank">Latin America Electric Inflatable Boats Market Automation Adoption Outlook</a></p>

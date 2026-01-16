@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/floor-belt-grinder-industry-40-adoption-snapshot-truesight-data-y8ypf/" target="_blank">Floor Belt Grinder Industry 4.0 Adoption Snapshot</a></p>

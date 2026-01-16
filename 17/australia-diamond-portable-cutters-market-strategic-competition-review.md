@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-diamond-portable-cutters-market-strategic-j5szf/" target="_blank">Australia Diamond Portable Cutters Market Strategic Competition Review</a></p>

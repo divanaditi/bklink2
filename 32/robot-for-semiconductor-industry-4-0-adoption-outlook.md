@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robot-semiconductor-industry-40-adoption-outlook-isguf/" target="_blank">Robot For Semiconductor Industry 4.0 Adoption Outlook</a></p>

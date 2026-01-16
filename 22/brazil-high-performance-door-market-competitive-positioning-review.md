@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-performance-door-market-competitive-jvkff/" target="_blank">Brazil High Performance Door Market Competitive Positioning Review</a></p>

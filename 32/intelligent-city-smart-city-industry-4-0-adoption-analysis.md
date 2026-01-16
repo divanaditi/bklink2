@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-city-smart-industry-40-adoption-analysis-c0fpf/" target="_blank">Intelligent City (smart City) Industry 4.0 Adoption Analysis</a></p>

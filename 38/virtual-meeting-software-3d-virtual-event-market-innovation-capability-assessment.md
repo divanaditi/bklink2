@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-meeting-software-3d-event-market-innovation-ltsof/" target="_blank">Virtual Meeting Software (3d Virtual Event) Market Innovation Capability Assessment</a></p>

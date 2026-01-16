@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/muscarinic-acetylcholine-receptor-m4-industry-ryu2f/" target="_blank">Muscarinic Acetylcholine Receptor M4 Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pocket-measuring-tape-market-wxfff/" target="_blank">Middle East and Africa Pocket Measuring Tape Market Landscape Summary</a></p>

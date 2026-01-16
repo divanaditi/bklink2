@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-plug-work-lights-market-ai-operational-impact-swtxe/" target="_blank">South Korea Plug in Work Lights Market AI Operational Impact</a></p>

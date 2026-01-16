@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-manual-chain-hoist-market-climate-impact-ld0ye/" target="_blank">United Kingdom Manual Chain Hoist Market Climate Impact Overview</a></p>

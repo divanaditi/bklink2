@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ship-indicators-market-ai-adoption-analysis-xgnvf/" target="_blank">South Korea Ship Indicators Market AI Adoption Analysis</a></p>

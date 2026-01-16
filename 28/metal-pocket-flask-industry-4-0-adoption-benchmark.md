@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-pocket-flask-industry-40-adoption-benchmark-insightexplorers-71hff/" target="_blank">Metal Pocket Flask Industry 4.0 Adoption Benchmark</a></p>

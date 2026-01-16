@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-scooter-sharing-service-market-qddpe/" target="_blank">Latin America Electric Scooter Sharing Service Market Competitive Dynamics Outlook</a></p>

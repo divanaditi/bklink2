@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-split-case-pump-industry-40-adoption-mtc5e/" target="_blank">Covid-19 Split Case Pump Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/46-diaminoresorcinol-cas-15791-87-4-industry-40-adoption-8awef/" target="_blank">4,6-diaminoresorcinol Cas 15791-87-4 Industry 4.0 Adoption Trends</a></p>

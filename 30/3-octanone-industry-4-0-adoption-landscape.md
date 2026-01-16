@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-octanone-industry-40-adoption-landscape-emerging-markets-lab-echaf/" target="_blank">3-octanone Industry 4.0 Adoption Landscape</a></p>

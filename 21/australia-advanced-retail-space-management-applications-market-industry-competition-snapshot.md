@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-advanced-retail-space-management-applications-ontbe/" target="_blank">Australia Advanced Retail Space Management Applications Market Industry Competition Snapshot</a></p>

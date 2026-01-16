@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-jewelry-retail-industry-40-adoption-ctmpf/" target="_blank">Online Jewelry Retail Industry 4.0 Adoption Landscape</a></p>

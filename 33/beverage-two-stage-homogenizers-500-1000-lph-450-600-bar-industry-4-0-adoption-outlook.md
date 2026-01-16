@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beverage-two-stage-homogenizers-500-1000-lph-450-600-lbj7f/" target="_blank">Beverage Two-stage Homogenizers (500-1000 Lph, 450-600 Bar) Industry 4.0 Adoption Outlook</a></p>

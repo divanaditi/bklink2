@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-applicant-tracking-ats-software-professional-market-yfohf/" target="_blank">Brazil Applicant Tracking (ats) Software Professional Market Environmental Resilience Trends</a></p>

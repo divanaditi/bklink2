@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-home-pesticides-market-pricing-analysis-46dbf/" target="_blank">Europe Home Pesticides Market Pricing Analysis</a></p>

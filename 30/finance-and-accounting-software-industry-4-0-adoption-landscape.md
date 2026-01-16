@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/finance-accounting-software-industry-40-wknrf/" target="_blank">Finance And Accounting Software Industry 4.0 Adoption Landscape</a></p>

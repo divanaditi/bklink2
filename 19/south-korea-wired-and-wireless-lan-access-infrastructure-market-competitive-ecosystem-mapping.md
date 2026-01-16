@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wired-wireless-lan-access-infrastructure-xgcef/" target="_blank">South Korea Wired and Wireless LAN Access Infrastructure Market Competitive Ecosystem Mapping</a></p>

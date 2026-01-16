@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/testing-inspection-certification-tic-service-iqvcf/" target="_blank">Testing Inspection And Certification (tic) Service For Industrial And Construction Inspection Professional Industry 4.0 Adoption Snapshot</a></p>

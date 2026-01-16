@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-music-streaming-industry-40-adoption-trends-trend-watchtower-hetdf/" target="_blank">Cloud Music Streaming Industry 4.0 Adoption Trends</a></p>

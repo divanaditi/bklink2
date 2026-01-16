@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trachea-stent-industry-40-adoption-benchmark-bpjme/" target="_blank">Trachea Stent Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-sales-pipeline-software-market-strategic-etbgf/" target="_blank">South Korea Sales Pipeline Software Market Strategic Industry Competition</a></p>

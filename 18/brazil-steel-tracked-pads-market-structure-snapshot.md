@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-steel-tracked-pads-market-structure-snapshot-h2sqe/" target="_blank">Brazil Steel Tracked Pads Market Structure Snapshot</a></p>

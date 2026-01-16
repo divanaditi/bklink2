@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrogen-gas-sensor-industry-40-adoption-outlook-lexexf-dynamics-yunje/" target="_blank">Hydrogen Gas Sensor Industry 4.0 Adoption Outlook</a></p>

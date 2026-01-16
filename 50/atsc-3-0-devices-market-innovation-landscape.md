@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/atsc-30-devices-market-innovation-landscape-ufb4e/" target="_blank">Atsc 3.0 Devices Market Innovation Landscape</a></p>

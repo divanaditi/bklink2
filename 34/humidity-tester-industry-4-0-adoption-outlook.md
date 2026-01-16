@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/humidity-tester-industry-40-adoption-outlook-lexerx-zentix-holdings-svafe/" target="_blank">Humidity Tester Industry 4.0 Adoption Outlook</a></p>

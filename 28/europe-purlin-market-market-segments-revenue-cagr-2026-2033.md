@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-purlin-market-segments-revenue-cagr-dpq2f/" target="_blank">Europe Purlin Market Market Segments, Revenue & CAGR 2026-2033</a></p>

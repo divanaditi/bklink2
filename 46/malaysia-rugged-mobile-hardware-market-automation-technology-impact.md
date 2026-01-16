@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-rugged-mobile-hardware-market-automation-mfivf/" target="_blank">Malaysia Rugged Mobile Hardware Market Automation Technology Impact</a></p>

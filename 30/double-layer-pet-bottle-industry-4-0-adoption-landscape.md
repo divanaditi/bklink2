@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/double-layer-pet-bottle-industry-40-adoption-landscape-lexers-labs-ijzxe/" target="_blank">Double Layer Pet Bottle Industry 4.0 Adoption Landscape</a></p>

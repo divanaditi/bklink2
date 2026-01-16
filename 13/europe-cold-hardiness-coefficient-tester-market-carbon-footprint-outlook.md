@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cold-hardiness-coefficient-tester-market-carbon-j126e/" target="_blank">Europe Cold Hardiness Coefficient Tester Market Carbon Footprint Outlook</a></p>

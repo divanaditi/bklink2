@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-protection-clothing-industry-40-adoption-status-xmogc/" target="_blank">Fire Protection Clothing Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-architectural-fa%C3%A7ade-market-kmi7f/" target="_blank">United States Architectural Façade Market Future Intelligence</a></p>

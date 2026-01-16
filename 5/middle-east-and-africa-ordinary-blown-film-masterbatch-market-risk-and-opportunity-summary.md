@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ordinary-blown-film-masterbatch-uosif/" target="_blank">Middle East and Africa Ordinary Blown Film Masterbatch Market Risk and Opportunity Summary</a></p>

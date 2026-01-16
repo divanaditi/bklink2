@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-fountains-industry-40-adoption-status-neolearn-systems-7tnvf/" target="_blank">Outdoor Fountains Industry 4.0 Adoption Status</a></p>

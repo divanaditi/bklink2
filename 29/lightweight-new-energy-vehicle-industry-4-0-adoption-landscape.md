@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lightweight-new-energy-vehicle-industry-40-adoption-bkuaf/" target="_blank">Lightweight New Energy Vehicle Industry 4.0 Adoption Landscape</a></p>

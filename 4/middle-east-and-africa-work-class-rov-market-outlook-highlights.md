@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-work-class-rov-market-outlook-xnnkf/" target="_blank">Middle East and Africa Work Class ROV Market Outlook Highlights</a></p>

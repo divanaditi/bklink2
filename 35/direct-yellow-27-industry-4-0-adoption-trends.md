@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-yellow-27-industry-40-adoption-trends-lexiqk-quantyn-network-jkafe/" target="_blank">Direct Yellow 27 Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-solar-radiation-data-loggers-m-market-xxw2f/" target="_blank">Spain Solar Radiation Data Loggers M Market Sustainability Maturity Assessment</a></p>

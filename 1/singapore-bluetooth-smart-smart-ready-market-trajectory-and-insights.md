@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bluetooth-smart-ready-market-m4i8f/" target="_blank">Singapore Bluetooth Smart Smart Ready Market Trajectory and Insights</a></p>

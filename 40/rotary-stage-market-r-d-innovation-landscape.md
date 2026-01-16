@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-stage-market-rd-innovation-landscape-intelsolutions-market-u7vgf/" target="_blank">Rotary Stage Market R&D Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-naturally-occurring-radioactive-material-nb6be/" target="_blank">Europe Naturally Occurring Radioactive Material (NORM) Disposal And Waste Management Market Segments, Revenue & CAGR 2026-2033</a></p>

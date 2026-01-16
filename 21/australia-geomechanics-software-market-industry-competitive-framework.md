@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-geomechanics-software-market-industry-competitive-hwuse/" target="_blank">Australia Geomechanics Software Market Industry Competitive Framework</a></p>

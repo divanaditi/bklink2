@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/refined-iodized-salt-industry-40-adoption-status-gfgwf/" target="_blank">Refined Iodized Salt Industry 4.0 Adoption Status</a></p>

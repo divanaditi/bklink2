@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyethylene-insulation-materials-industry-lujre/" target="_blank">Polyethylene Insulation Materials Industry 4.0 Adoption Snapshot</a></p>

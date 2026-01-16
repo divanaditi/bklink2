@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photorelays-market-size-2026-risk-tech-regions-2033-pillar-insights-flaef/" target="_blank">Photorelays Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

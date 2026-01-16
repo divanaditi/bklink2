@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cluster-tools-industry-40-adoption-lexexp-network-qg3ne/" target="_blank">Cluster Tools Industry 4.0 Adoption</a></p>

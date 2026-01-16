@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thick-molding-compounds-tmc-market-strategic-bkgpf/" target="_blank">Singapore Thick Molding Compounds (TMC) Market Strategic Industry Competition</a></p>

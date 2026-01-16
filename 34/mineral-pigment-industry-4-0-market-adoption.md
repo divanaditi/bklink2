@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-pigment-industry-40-market-adoption-lexexk-nexix-analytics-xnbfe/" target="_blank">Mineral Pigment Industry 4.0 Market Adoption</a></p>

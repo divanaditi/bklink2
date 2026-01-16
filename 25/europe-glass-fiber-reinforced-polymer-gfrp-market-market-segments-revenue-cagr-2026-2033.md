@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-glass-fiber-reinforced-polymer-gfrp-market-segments-7quwf/" target="_blank">Europe Glass Fiber Reinforced Polymer (GFRP) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-healthcare-scales-market-executive-ufgif/" target="_blank">Latin America Medical or Healthcare Scales Market Executive Market Perspective</a></p>

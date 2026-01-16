@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-system-transfer-devices-cstd-industry-40-adoption-vbs8f/" target="_blank">Closed-system Transfer Devices (cstd) Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tattoo-removal-instrumentr-market-innovation-2hwqf/" target="_blank">Tattoo Removal Instrumentr Market Innovation Environment</a></p>

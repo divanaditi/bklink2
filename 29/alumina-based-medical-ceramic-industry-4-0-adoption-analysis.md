@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alumina-based-medical-ceramic-industry-40-adoption-4rlnf/" target="_blank">Alumina-based Medical Ceramic Industry 4.0 Adoption Analysis</a></p>

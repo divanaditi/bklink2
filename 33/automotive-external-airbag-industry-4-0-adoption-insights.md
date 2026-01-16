@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-external-airbag-industry-40-adoption-pzx5f/" target="_blank">Automotive External Airbag Industry 4.0 Adoption Insights</a></p>

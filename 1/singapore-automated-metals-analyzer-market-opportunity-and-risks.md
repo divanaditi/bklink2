@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automated-metals-analyzer-market-opportunity-gbuif/" target="_blank">Singapore Automated Metals Analyzer Market Opportunity and Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-haptic-technology-professional-jodxf/" target="_blank">Australia Haptic Technology Professional Market Cost Structure</a></p>

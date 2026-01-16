@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-enhancing-ai-tool-industry-40-rgpzf/" target="_blank">Video Enhancing Ai Tool Industry 4.0 Adoption</a></p>

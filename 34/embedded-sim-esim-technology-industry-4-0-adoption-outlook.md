@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-sim-esim-technology-industry-40-adoption-outlook-0ebpf/" target="_blank">Embedded Sim (esim) Technology Industry 4.0 Adoption Outlook</a></p>

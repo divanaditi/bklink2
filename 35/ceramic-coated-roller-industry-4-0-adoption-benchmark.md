@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-coated-roller-industry-40-adoption-benchmark-market-radars-6yzce/" target="_blank">Ceramic Coated Roller Industry 4.0 Adoption Benchmark</a></p>

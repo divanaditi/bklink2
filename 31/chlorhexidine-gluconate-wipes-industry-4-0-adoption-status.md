@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chlorhexidine-gluconate-wipes-industry-40-adoption-htgoe/" target="_blank">Chlorhexidine Gluconate Wipes Industry 4.0 Adoption Status</a></p>

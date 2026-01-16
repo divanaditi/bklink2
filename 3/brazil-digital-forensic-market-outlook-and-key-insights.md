@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-forensic-market-outlook-key-insights-b7lif/" target="_blank">Brazil Digital Forensic Market Outlook and Key Insights</a></p>

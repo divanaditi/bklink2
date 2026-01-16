@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposal-bag-dispenser-industry-40-adoption-status-n4ine/" target="_blank">Disposal Bag Dispenser Industry 4.0 Adoption Status</a></p>

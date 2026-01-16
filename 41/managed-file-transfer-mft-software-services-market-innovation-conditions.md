@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/managed-file-transfer-mft-software-services-market-scebf/" target="_blank">Managed File Transfer (mft) Software & Services Market Innovation Conditions</a></p>

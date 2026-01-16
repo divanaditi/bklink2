@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/arm-type-sphygmomanometer-market-innovation-adoption-aw6af/" target="_blank">Arm - Type Sphygmomanometer Market Innovation Adoption Trends</a></p>

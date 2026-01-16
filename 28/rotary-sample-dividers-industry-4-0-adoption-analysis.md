@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-sample-dividers-industry-40-adoption-analysis-rmanf/" target="_blank">Rotary Sample Dividers Industry 4.0 Adoption Analysis</a></p>

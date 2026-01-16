@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-landing-gear-industry-40-adoption-insights-hrvvf/" target="_blank">Aerospace Landing Gear Industry 4.0 Adoption Insights</a></p>

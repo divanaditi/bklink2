@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-client-onboarding-solutions-market-funding-trends-ovvvf/" target="_blank">Canada Client Onboarding Solutions Market Funding Trends</a></p>

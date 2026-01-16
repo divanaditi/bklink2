@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-content-strategy-platform-professional-dcsnf/" target="_blank">Brazil Content Strategy Platform Professional Market Environmental Resource Intensity</a></p>

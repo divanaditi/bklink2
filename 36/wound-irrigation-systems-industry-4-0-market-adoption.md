@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wound-irrigation-systems-industry-40-market-adoption-m1lve/" target="_blank">Wound Irrigation Systems Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hardcopy-wifi-industry-40-adoption-outlook-cleanamp-analytics-8ygzf/" target="_blank">Hardcopy Wifi Industry 4.0 Adoption Outlook</a></p>

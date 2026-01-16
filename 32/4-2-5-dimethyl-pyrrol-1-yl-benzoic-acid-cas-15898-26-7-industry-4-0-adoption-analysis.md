@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-25-dimethyl-pyrrol-1-yl-benzoic-acid-cas-15898-26-7-k8tzf/" target="_blank">4-(2,5-dimethyl-pyrrol-1-yl)-benzoic Acid Cas 15898-26-7 Industry 4.0 Adoption Analysis</a></p>

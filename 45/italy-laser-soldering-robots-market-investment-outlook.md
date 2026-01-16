@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-laser-soldering-robots-market-investment-ze8nf/" target="_blank">Italy Laser Soldering Robots Market Investment Outlook</a></p>

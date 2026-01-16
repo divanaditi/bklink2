@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-asset-management-software-market-innovation-acceleration-jymcf/" target="_blank">3d Asset Management Software Market Innovation Acceleration Trends</a></p>

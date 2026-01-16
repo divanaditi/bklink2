@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequencyrf-testing-services-industry-40-adoption-pmzjf/" target="_blank">Radio Frequency(rf) Testing Services Industry 4.0 Adoption Benchmark</a></p>

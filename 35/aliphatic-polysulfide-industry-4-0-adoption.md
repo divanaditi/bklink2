@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aliphatic-polysulfide-industry-40-adoption-surveyconnect-market-qhayf/" target="_blank">Aliphatic Polysulfide Industry 4.0 Adoption</a></p>

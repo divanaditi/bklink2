@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-flowerpot-market-innovation-opportunity-outlook-ktu8f/" target="_blank">Smart Flowerpot Market Innovation Opportunity Outlook</a></p>

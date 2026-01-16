@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-permit-management-software-market-strategic-buiof/" target="_blank">Brazil Permit Management Software Market Strategic Market Takeaways</a></p>

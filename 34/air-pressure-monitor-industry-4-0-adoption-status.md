@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-pressure-monitor-industry-40-adoption-status-aghff/" target="_blank">Air Pressure Monitor Industry 4.0 Adoption Status</a></p>

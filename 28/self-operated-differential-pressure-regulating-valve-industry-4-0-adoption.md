@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-operated-differential-pressure-regulating-valve-qkqmf/" target="_blank">Self-operated Differential Pressure Regulating Valve Industry 4.0 Adoption</a></p>

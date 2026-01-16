@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/voice-changer-software-industry-40-adoption-snapshot-hoy2f/" target="_blank">Voice Changer Software Industry 4.0 Adoption Snapshot</a></p>

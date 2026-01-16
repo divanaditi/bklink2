@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reciprocating-pd-pumps-industry-40-adoption-lexexq-holdings-xvhde/" target="_blank">Reciprocating Pd Pumps Industry 4.0 Adoption</a></p>

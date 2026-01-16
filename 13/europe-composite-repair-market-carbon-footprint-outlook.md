@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-composite-repair-market-carbon-footprint-outlook-aimse/" target="_blank">Europe Composite Repair Market Carbon Footprint Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/business-planning-software-market-size-2026-assessment-yqitf/" target="_blank">Business Planning Software Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

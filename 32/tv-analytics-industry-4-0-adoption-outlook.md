@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tv-analytics-industry-40-adoption-outlook-healthintel-research-q2s0f/" target="_blank">Tv Analytics Industry 4.0 Adoption Outlook</a></p>

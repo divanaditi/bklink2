@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electrophysiology-laboratory-devices-market-l6unf/" target="_blank">Brazil Electrophysiology Laboratory Devices Market Snapshot and Highlights</a></p>

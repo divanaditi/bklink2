@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-power-supply-laser-industry-40-adoption-snapshot-lexerp-network-bflqe/" target="_blank">Rf Power Supply For Laser Industry 4.0 Adoption Snapshot</a></p>

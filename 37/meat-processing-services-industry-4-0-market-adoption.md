@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/meat-processing-services-industry-40-market-adoption-ecbtc/" target="_blank">Meat Processing Services Industry 4.0 Market Adoption</a></p>

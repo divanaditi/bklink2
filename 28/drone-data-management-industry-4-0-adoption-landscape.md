@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drone-data-management-industry-40-adoption-landscape-zinxf/" target="_blank">Drone Data Management Industry 4.0 Adoption Landscape</a></p>

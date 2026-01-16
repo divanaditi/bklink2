@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blow-in-cellulose-insulation-industry-40-adoption-landscape-twr6f/" target="_blank">Blow-in Cellulose Insulation Industry 4.0 Adoption Landscape</a></p>

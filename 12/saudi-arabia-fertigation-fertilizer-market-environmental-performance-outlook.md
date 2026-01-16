@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-fertigation-fertilizer-market-environmental-ojb1f/" target="_blank">Saudi Arabia Fertigation Fertilizer Market Environmental Performance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-curable-coating-market-innovation-investment-f9azf/" target="_blank">Radiation Curable Coating Market Innovation Investment Trends</a></p>

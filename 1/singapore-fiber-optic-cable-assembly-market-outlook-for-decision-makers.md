@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-fiber-optic-cable-assembly-market-3oryf/" target="_blank">Singapore Fiber Optic Cable Assembly Market Outlook for Decision Makers</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/temephos-industry-40-adoption-analysis-quantumtrend-insights-ll3sf/" target="_blank">Temephos Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-excavator-production-supply-white-space-ddvic/" target="_blank">Singapore Excavator Production Supply White-Space Identification</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strontium-oxalate-industry-40-market-adoption-axixl-global-reports-tfawe/" target="_blank">Strontium Oxalate Industry 4.0 Market Adoption</a></p>

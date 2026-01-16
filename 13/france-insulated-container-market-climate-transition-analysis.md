@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-insulated-container-market-climate-scjxe/" target="_blank">France Insulated Container Market Climate Transition Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-cloud-based-demand-planning-solution-professional-no5af/" target="_blank">Brazil Cloud-based Demand Planning Solution Professional Market Environmental Innovation Outlook</a></p>

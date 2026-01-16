@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-civil-coal-market-climate-accountability-trends-lexert-labs-2rgme/" target="_blank">Europe Civil Coal Market Climate Accountability Trends</a></p>

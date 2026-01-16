@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/15-superconducting-magnet-industry-40-adoption-status-s2sqf/" target="_blank">1.5 T Superconducting Magnet Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gimbal-motors-market-environmental-cost-ecvje/" target="_blank">Germany Gimbal Motors Market Environmental Cost Pressures</a></p>

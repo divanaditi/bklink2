@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rapid-food-safety-test-kits-industry-40-evrff/" target="_blank">Rapid Food Safety Test Kits Industry 4.0 Market Adoption</a></p>

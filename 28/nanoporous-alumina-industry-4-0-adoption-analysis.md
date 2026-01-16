@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanoporous-alumina-industry-40-adoption-sdyuf/" target="_blank">Nanoporous Alumina Industry 4.0 Adoption Analysis</a></p>

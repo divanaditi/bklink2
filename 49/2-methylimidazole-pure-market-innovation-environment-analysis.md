@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-methylimidazole-pure-market-innovation-environment-irr3f/" target="_blank">2-methylimidazole Pure Market Innovation Environment Analysis</a></p>

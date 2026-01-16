@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hecd-lasers-industry-40-adoption-outlook-solar-ember-nexus-vxruf/" target="_blank">Hecd Lasers Industry 4.0 Adoption Outlook</a></p>

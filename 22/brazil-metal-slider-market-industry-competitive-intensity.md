@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-metal-slider-market-industry-competitive-intensity-8zwyf/" target="_blank">Brazil Metal Slider Market Industry Competitive Intensity</a></p>

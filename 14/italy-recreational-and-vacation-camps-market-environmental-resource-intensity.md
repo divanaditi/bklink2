@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-recreational-vacation-camps-market-environmental-vuy4f/" target="_blank">Italy Recreational And Vacation Camps Market Environmental Resource Intensity</a></p>

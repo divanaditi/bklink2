@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-human-resource-management-hrm-market-strategic-1nj3e/" target="_blank">Latin America Human Resource Management (HRM) Market Strategic Positioning Trends</a></p>

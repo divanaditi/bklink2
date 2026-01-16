@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resins-tgic-polyester-powder-coating-market-innovation-eogyf/" target="_blank">Resins For Tgic Polyester Powder Coating Market Innovation Efficiency Impact</a></p>

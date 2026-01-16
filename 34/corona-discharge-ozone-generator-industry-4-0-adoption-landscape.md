@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corona-discharge-ozone-generator-industry-40-adoption-6j2ie/" target="_blank">Corona Discharge Ozone Generator Industry 4.0 Adoption Landscape</a></p>

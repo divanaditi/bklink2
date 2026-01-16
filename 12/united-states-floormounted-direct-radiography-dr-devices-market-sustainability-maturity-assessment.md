@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-floormounted-direct-radiographydr-devices-btzdf/" target="_blank">United States Floormounted Direct Radiography(dr) Devices Market Sustainability Maturity Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-water-conservancy-industry-outlook-2030-42uzf/" target="_blank">Latin America Smart Water Conservancy Industry Outlook 2030+</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-drive-market-sustainability-readiness-znote/" target="_blank">Germany Drive Market Sustainability Readiness</a></p>

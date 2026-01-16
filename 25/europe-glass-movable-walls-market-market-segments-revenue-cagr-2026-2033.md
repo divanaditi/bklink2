@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-glass-movable-walls-market-segments-cke0f/" target="_blank">Europe Glass Movable Walls Market Market Segments, Revenue & CAGR 2026-2033</a></p>

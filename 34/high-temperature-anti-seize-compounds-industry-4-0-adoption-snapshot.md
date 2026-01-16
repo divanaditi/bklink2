@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-anti-seize-compounds-industry-40-adoption-8xbke/" target="_blank">High Temperature Anti-seize Compounds Industry 4.0 Adoption Snapshot</a></p>

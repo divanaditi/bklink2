@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-digital-ooh-dooh-professional-market-climate-accountability-epdpf/" target="_blank">Brazil Digital Ooh (dooh) Professional Market Climate Accountability Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/regulatory-technology-regtech-market-size-2026-leaders-2lvuf/" target="_blank">Regulatory Technology (RegTech) Market Market Size 2026 | Leaders, Demand & ROI 2033</a></p>

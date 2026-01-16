@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-gene-assay-kits-client-expectations-ff6lf/" target="_blank">Australia Gene Assay Kits Client Expectations Shift</a></p>

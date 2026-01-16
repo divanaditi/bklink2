@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-film-double-sided-tapes-industry-jb62f/" target="_blank">Medical Film Double Sided Tapes Industry 4.0 Adoption Snapshot</a></p>

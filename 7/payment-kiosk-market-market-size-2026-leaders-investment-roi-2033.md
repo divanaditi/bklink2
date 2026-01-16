@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/payment-kiosk-market-size-2026-leaders-investment-bhkrf/" target="_blank">Payment Kiosk Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

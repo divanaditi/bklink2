@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rechargeable-led-floodlight-industry-40-market-adoption-efg4f/" target="_blank">Rechargeable Led Floodlight Industry 4.0 Market Adoption</a></p>

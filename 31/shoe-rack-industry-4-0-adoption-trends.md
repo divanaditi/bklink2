@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shoe-rack-industry-40-adoption-trends-axixl-global-reports-d6y4e/" target="_blank">Shoe Rack Industry 4.0 Adoption Trends</a></p>

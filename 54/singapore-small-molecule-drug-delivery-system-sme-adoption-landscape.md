@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-small-molecule-drug-delivery-system-sme-pu0df/" target="_blank">Singapore Small Molecule Drug Delivery System SME Adoption Landscape</a></p>

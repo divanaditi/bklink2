@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rain-apparel-market-industry-competitive-3ammf/" target="_blank">Brazil Rain Apparel Market Industry Competitive Intensity</a></p>

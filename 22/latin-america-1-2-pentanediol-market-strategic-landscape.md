@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-12-pentanediol-market-strategic-landscape-zdppe/" target="_blank">Latin America 1,2-Pentanediol Market Strategic Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mining-vehicle-components-industry-40-adoption-status-c1j8f/" target="_blank">Mining Vehicle Components Industry 4.0 Adoption Status</a></p>

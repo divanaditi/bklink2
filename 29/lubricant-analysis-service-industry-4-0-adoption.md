@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lubricant-analysis-service-industry-40-adoption-gbxtf/" target="_blank">Lubricant Analysis Service Industry 4.0 Adoption</a></p>

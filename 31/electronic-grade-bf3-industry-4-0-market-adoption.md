@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-grade-bf3-industry-40-market-xkgne/" target="_blank">Electronic Grade Bf3 Industry 4.0 Market Adoption</a></p>

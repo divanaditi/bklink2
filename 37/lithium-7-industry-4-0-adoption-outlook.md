@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lithium-7-industry-40-adoption-outlook-story-spreader-media-aqvtc/" target="_blank">Lithium-7 Industry 4.0 Adoption Outlook</a></p>

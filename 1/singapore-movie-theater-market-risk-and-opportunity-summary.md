@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-movie-theater-market-risk-opportunity-byhwf/" target="_blank">Singapore Movie Theater Market Risk and Opportunity Summary</a></p>

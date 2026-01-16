@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-strategy-consulting-market-ai-automation-qufue/" target="_blank">South Korea Strategy Consulting Market AI & Automation Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-commercial-refrigeration-equipments-industry-eojae/" target="_blank">Industrial And Commercial Refrigeration Equipments Industry 4.0 Adoption</a></p>

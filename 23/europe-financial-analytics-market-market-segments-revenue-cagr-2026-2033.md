@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-financial-analytics-market-segments-sesef/" target="_blank">Europe Financial Analytics Market Market Segments, Revenue & CAGR 2026-2033</a></p>

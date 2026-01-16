@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-vitro-diagnostics-quality-control-market-vtj6e/" target="_blank">South Korea In Vitro Diagnostics Quality Control Market AI Technology Impact</a></p>

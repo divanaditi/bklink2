@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-chandeliers-industry-40-adoption-insights-trendclysm-tm0xf/" target="_blank">Korea Chandeliers Industry 4.0 Adoption Insights</a></p>

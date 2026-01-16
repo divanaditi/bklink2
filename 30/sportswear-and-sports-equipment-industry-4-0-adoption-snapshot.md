@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sportswear-sports-equipment-industry-40-adoption-snapshot-bjpwf/" target="_blank">Sportswear And Sports Equipment Industry 4.0 Adoption Snapshot</a></p>

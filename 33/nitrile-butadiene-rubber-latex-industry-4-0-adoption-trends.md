@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nitrile-butadiene-rubber-latex-industry-40-adoption-trends-uclzf/" target="_blank">Nitrile Butadiene Rubber Latex Industry 4.0 Adoption Trends</a></p>

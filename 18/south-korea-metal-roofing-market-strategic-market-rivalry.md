@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-metal-roofing-market-strategic-rivalry-plm9f/" target="_blank">South Korea Metal Roofing Market Strategic Market Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tryptophol-cas-526-55-6-industry-40-adoption-bbfrf/" target="_blank">Tryptophol Cas 526-55-6 Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asean-manufactured-homes-market-size-2026-djk0e/" target="_blank">ASEAN Manufactured Homes Market Market Size 2026 | Brands, Leaders & Regions 2033</a></p>

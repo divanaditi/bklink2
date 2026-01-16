@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iqf-strawberry-industry-40-adoption-analysis-market-tracker-pro-14ree/" target="_blank">Iqf Strawberry Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-saas-based-supply-chain-management-kqfme/" target="_blank">Australia SaaS-based Supply Chain Management Software Market Strategic Market Rivalry</a></p>

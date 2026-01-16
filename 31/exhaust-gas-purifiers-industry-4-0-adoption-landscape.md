@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/exhaust-gas-purifiers-industry-40-adoption-landscape-jgv9e/" target="_blank">Exhaust Gas Purifiers Industry 4.0 Adoption Landscape</a></p>

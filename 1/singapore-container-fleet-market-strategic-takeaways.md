@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-container-fleet-market-strategic-takeaways-qnkyf/" target="_blank">Singapore Container Fleet Market Strategic Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-microalgae-based-products-market-ai-capital-dnh5e/" target="_blank">South Korea Microalgae-based Products Market AI Capital Deployment</a></p>

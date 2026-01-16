@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-phase-microinverters-industry-40-adoption-426df/" target="_blank">Single Phase Microinverters Industry 4.0 Adoption Insights</a></p>

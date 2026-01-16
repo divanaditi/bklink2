@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/23-dichloro-14-naphthoquinone-cas-117-80-6-industry-rqhvf/" target="_blank">2,3-dichloro-1,4-naphthoquinone Cas 117-80-6 Industry 4.0 Adoption Snapshot</a></p>

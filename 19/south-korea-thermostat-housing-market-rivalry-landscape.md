@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-thermostat-housing-market-rivalry-rpl4f/" target="_blank">South Korea Thermostat Housing Market Rivalry Landscape</a></p>

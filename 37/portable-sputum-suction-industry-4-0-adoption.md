@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-sputum-suction-industry-40-adoption-insightvista-market-hdozf/" target="_blank">Portable Sputum Suction Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-civil-aircraft-ambulifts-professional-1qpcf/" target="_blank">Middle East and Africa Civil Aircraft Ambulifts Professional Market Sustainability Investment Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-water-cooled-grate-wqvnf/" target="_blank">Middle East and Africa Water Cooled Grate Market Readiness Summary</a></p>

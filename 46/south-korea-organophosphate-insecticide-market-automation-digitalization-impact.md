@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-organophosphate-insecticide-market-automation-ka7be/" target="_blank">South Korea Organophosphate Insecticide Market Automation Digitalization Impact</a></p>

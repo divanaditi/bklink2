@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-gas-water-management-services-industry-40-adoption-2bmjf/" target="_blank">Oil & Gas Water Management Services Industry 4.0 Adoption Landscape</a></p>

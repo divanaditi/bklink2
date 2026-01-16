@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/development-board-shell-industry-40-adoption-kclkf/" target="_blank">Development Board Shell Industry 4.0 Adoption</a></p>

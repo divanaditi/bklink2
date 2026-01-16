@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toasters-toaster-ovens-industry-40-market-adoption-vfhmf/" target="_blank">Toasters And Toaster Ovens Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-interconnect-industry-40-adoption-benchmark-p9ame/" target="_blank">Semiconductor Interconnect Industry 4.0 Adoption Benchmark</a></p>

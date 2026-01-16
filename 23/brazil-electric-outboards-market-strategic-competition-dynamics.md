@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electric-outboards-market-strategic-competition-co7ff/" target="_blank">Brazil Electric Outboards Market Strategic Competition Dynamics</a></p>

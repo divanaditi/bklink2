@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-cabin-compartment-lights-industry-xk4xf/" target="_blank">Aircraft Cabin And Compartment Lights Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-crocodile-skin-raw-materials-industry-rncvf/" target="_blank">Latin America Crocodile Skin Raw Materials Industry Key Trends</a></p>

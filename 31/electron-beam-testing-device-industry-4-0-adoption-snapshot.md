@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electron-beam-testing-device-industry-40-6kiqe/" target="_blank">Electron Beam Testing Device Industry 4.0 Adoption Snapshot</a></p>

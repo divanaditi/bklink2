@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cadcam-milling-burs-industry-40-adoption-outlook-ovkae/" target="_blank">Cad/cam Milling Burs Industry 4.0 Adoption Outlook</a></p>

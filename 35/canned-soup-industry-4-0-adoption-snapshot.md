@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canned-soup-industry-40-adoption-snapshot-qmnge/" target="_blank">Canned Soup Industry 4.0 Adoption Snapshot</a></p>

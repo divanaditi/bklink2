@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tax-audit-services-industry-40-adoption-insights-k1vif/" target="_blank">Tax Audit Services Industry 4.0 Adoption Insights</a></p>

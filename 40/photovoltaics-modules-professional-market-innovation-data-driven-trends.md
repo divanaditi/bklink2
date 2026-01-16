@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photovoltaics-modules-professional-market-innovation-data-driven-r3pve/" target="_blank">Photovoltaics Modules Professional Market Innovation Data-Driven Trends</a></p>

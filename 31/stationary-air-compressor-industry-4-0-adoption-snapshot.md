@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stationary-air-compressor-industry-40-adoption-snapshot-lf6fe/" target="_blank">Stationary Air Compressor Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-automotive-actuators-industry-40-adoption-benchmark-olvof/" target="_blank">World Automotive Actuators Industry 4.0 Adoption Benchmark</a></p>

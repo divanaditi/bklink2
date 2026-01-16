@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mead-beverages-market-ai-adoption-outlook-hjcue/" target="_blank">South Korea Mead Beverages Market AI Adoption Outlook</a></p>

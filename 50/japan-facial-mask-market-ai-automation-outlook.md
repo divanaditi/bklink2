@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-facial-mask-market-ai-automation-outlook-laede/" target="_blank">Japan Facial Mask Market AI & Automation Outlook</a></p>

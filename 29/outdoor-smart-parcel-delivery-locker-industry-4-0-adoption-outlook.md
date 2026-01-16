@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-smart-parcel-delivery-locker-industry-40-mequf/" target="_blank">Outdoor Smart Parcel Delivery Locker Industry 4.0 Adoption Outlook</a></p>

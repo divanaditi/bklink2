@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-improvement-software-cis-professional-3gvde/" target="_blank">Continuous Improvement Software (cis) Professional Market Innovation Long-Term Outlook</a></p>

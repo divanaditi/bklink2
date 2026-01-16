@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-truck-assembly-market-industry-a9qme/" target="_blank">Latin America Truck Assembly Market Industry Power Dynamics</a></p>

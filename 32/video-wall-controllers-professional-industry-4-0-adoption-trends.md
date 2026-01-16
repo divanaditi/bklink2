@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-wall-controllers-professional-industry-40-wkthf/" target="_blank">Video Wall Controllers Professional Industry 4.0 Adoption Trends</a></p>

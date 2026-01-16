@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-bare-metal-coronary-artery-stent-market-9jdvf/" target="_blank">South Korea Bare Metal Coronary Artery Stent Market Competitive Forces Analysis</a></p>

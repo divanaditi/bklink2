@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/playground-slide-industry-40-adoption-insights-tdv9f/" target="_blank">Playground Slide Industry 4.0 Adoption Insights</a></p>

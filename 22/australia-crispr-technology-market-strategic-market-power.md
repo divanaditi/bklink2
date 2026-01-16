@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-crispr-technology-market-strategic-power-sxzve/" target="_blank">Australia CRISPR Technology Market Strategic Market Power</a></p>

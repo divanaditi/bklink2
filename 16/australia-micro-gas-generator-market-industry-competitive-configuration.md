@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-micro-gas-generator-market-industry-xgb2f/" target="_blank">Australia Micro Gas Generator Market Industry Competitive Configuration</a></p>

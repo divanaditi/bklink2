@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-distribution-frame-industry-40-adoption-lexexz-labs-m2ave/" target="_blank">Optical Distribution Frame Industry 4.0 Adoption</a></p>

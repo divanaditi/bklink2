@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sucrose-polyester-industry-40-adoption-insights-full-funnel-experts-z7kqe/" target="_blank">Sucrose Polyester Industry 4.0 Adoption Insights</a></p>

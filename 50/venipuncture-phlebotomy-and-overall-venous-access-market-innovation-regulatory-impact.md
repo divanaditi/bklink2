@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/venipuncture-phlebotomy-overall-venous-access-market-innovation-y7ipe/" target="_blank">Venipuncture, Phlebotomy And Overall Venous Access Market Innovation Regulatory Impact</a></p>

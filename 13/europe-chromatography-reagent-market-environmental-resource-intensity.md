@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-chromatography-reagent-market-i5rze/" target="_blank">Europe Chromatography Reagent Market Environmental Resource Intensity</a></p>

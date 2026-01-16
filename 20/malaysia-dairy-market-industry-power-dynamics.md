@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-dairy-market-industry-power-dynamics-quantale-analytics-sy5nf/" target="_blank">Malaysia Dairy Market Industry Power Dynamics</a></p>

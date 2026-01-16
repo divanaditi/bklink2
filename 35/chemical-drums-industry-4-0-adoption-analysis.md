@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-drums-industry-40-adoption-analysis-ethical-market-data-0jlye/" target="_blank">Chemical Drums Industry 4.0 Adoption Analysis</a></p>

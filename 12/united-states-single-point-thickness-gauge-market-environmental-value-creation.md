@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-single-point-thickness-gauge-market-environmental-oteif/" target="_blank">United States Single Point Thickness Gauge Market Environmental Value Creation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-airborne-military-satcom-market-use-case-4297f/" target="_blank">United States Airborne Military Satcom Market Use-Case Analysis</a></p>

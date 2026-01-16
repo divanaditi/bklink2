@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-3-buten-2-one-cas-623-15-4-industry-40-adoption-nouje/" target="_blank">4- -3-buten-2-one Cas 623-15-4 Industry 4.0 Adoption Status</a></p>

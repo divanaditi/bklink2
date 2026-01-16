@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/decentralized-identity-management-system-industry-gr7vf/" target="_blank">Decentralized Identity Management System Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-procurement-consulting-rd-market-environmental-oyfke/" target="_blank">Italy Procurement Consulting And R&d Consulting Market Environmental Exposure Review</a></p>

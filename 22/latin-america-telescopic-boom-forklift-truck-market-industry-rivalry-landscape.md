@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-telescopic-boom-forklift-truck-gs2ff/" target="_blank">Latin America Telescopic Boom Forklift Truck Market Industry Rivalry Landscape</a></p>

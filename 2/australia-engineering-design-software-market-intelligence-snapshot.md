@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-engineering-design-software-market-intelligence-jgbmf/" target="_blank">Australia Engineering Design Software Market Intelligence Snapshot</a></p>

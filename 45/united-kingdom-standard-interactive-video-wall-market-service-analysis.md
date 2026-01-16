@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-standard-interactive-video-wall-market-gyy4f/" target="_blank">United Kingdom Standard Interactive Video Wall Market Service Analysis</a></p>

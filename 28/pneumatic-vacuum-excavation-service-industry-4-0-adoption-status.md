@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-vacuum-excavation-service-industry-40-adoption-jjtpf/" target="_blank">Pneumatic Vacuum Excavation Service Industry 4.0 Adoption Status</a></p>

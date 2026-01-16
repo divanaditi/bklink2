@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fpga-space-industry-40-adoption-snapshot-surveytrack-research-ivltf/" target="_blank">Fpga For Space Industry 4.0 Adoption Snapshot</a></p>

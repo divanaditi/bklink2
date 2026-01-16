@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minocycline-hydrochloride-tablets-industry-40-adoption-m01zf/" target="_blank">Minocycline Hydrochloride Tablets Industry 4.0 Adoption Benchmark</a></p>

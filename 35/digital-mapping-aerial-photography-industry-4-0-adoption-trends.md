@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-mapping-aerial-photography-industry-40-1a2ee/" target="_blank">Digital Mapping Aerial Photography Industry 4.0 Adoption Trends</a></p>

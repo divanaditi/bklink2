@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flare-gas-recovery-industry-40-adoption-trends-dataspectrum-market-ujhjf/" target="_blank">Flare Gas Recovery Industry 4.0 Adoption Trends</a></p>

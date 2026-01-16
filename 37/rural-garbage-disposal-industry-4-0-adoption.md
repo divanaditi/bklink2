@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rural-garbage-disposal-industry-40-adoption-bright-sky-market-m5y6f/" target="_blank">Rural Garbage Disposal Industry 4.0 Adoption</a></p>

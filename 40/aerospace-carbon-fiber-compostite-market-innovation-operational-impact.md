@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-carbon-fiber-compostite-market-innovation-5ezbf/" target="_blank">Aerospace Carbon Fiber Compostite Market Innovation Operational Impact</a></p>

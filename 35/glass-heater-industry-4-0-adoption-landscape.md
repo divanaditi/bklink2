@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-heater-industry-40-adoption-landscape-qwrne/" target="_blank">Glass Heater Industry 4.0 Adoption Landscape</a></p>

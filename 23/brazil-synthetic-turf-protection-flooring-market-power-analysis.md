@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-synthetic-turf-protection-flooring-w6taf/" target="_blank">Brazil Synthetic Turf Protection Flooring Market Power Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-weather-stations-market-innovation-technology-ahave/" target="_blank">Personal Weather Stations Market Innovation Technology Impact</a></p>

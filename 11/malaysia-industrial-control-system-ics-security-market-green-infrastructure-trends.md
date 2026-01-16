@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-control-system-ics-security-market-dolpf/" target="_blank">Malaysia Industrial Control System (ics) Security Market Green Infrastructure Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-dosimeter-industry-40-adoption-benchmark-hrndf/" target="_blank">Personal Dosimeter Industry 4.0 Adoption Benchmark</a></p>

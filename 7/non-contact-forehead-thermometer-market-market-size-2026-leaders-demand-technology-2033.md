@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-contact-forehead-thermometer-market-size-2026-ko4wf/" target="_blank">Non-Contact Forehead Thermometer Market Market Size 2026 | Leaders, Demand & Technology 2033</a></p>

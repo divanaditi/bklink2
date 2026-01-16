@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-polyglycolic-acid-pga-market-strategic-roadmap-fbulf/" target="_blank">France Polyglycolic Acid (pga) Market Strategic Roadmap</a></p>

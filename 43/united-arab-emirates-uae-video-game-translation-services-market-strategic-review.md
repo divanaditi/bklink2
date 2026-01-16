@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-video-game-translation-services-u0ayf/" target="_blank">United Arab Emirates (UAE) Video Game Translation Services Market Strategic Review</a></p>

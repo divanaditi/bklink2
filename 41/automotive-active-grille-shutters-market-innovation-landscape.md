@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-active-grille-shutters-market-kkwmf/" target="_blank">Automotive Active Grille Shutters Market Innovation Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/military-airborne-collision-avoidance-4jt6f/" target="_blank">https://www.linkedin.com/pulse/military-airborne-collision-avoidance-4jt6f/</a></p>

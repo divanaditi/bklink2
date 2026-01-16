@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-online-photofinishing-services-kg3he/" target="_blank">Australia Online Photofinishing Services Market Power Trends</a></p>

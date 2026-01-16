@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bovine-pregnancy-rapid-test-kit-industry-40-market-x7gof/" target="_blank">Bovine Pregnancy Rapid Test Kit Industry 4.0 Market Adoption</a></p>

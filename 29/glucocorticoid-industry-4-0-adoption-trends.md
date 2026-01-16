@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glucocorticoid-industry-40-adoption-trends-optiusf-group-b9pgf/" target="_blank">Glucocorticoid Industry 4.0 Adoption Trends</a></p>

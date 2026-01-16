@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-blood-transfusion-sales-market-ai-regulatory-o01ee/" target="_blank">South Korea Blood Transfusion Sales Market AI Regulatory Impact</a></p>

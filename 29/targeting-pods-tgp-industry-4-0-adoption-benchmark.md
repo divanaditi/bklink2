@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/targeting-pods-tgp-industry-40-adoption-benchmark-zz2wf/" target="_blank">Targeting Pods (tgp) Industry 4.0 Adoption Benchmark</a></p>

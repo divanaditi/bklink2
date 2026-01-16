@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-point-diamond-turning-spdt-market-innovation-gunlf/" target="_blank">Single Point Diamond Turning (spdt) Market Innovation Differentiation</a></p>

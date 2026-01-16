@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/touch-fingerprint-sensor-industry-40-adoption-qqawf/" target="_blank">Touch Fingerprint Sensor Industry 4.0 Adoption Landscape</a></p>

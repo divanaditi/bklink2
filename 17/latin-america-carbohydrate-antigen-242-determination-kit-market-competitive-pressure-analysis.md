@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-carbohydrate-antigen-242-determination-kit-00ihe/" target="_blank">Latin America Carbohydrate Antigen 242 Determination Kit Market Competitive Pressure Analysis</a></p>

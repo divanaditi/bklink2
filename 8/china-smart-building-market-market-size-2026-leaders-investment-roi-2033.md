@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-smart-building-market-size-2026-leaders-investment-alvlf/" target="_blank">China Smart Building Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

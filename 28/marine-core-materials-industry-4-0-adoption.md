@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-core-materials-industry-40-adoption-fx8gf/" target="_blank">Marine Core Materials Industry 4.0 Adoption</a></p>

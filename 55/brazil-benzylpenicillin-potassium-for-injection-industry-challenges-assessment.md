@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-benzylpenicillin-potassium-injection-industry-t8ccf/" target="_blank">Brazil Benzylpenicillin Potassium For Injection Industry Challenges Assessment</a></p>

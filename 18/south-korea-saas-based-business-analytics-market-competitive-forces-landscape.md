@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-saas-based-business-analytics-market-jozlf/" target="_blank">South Korea SaaS based Business Analytics Market Competitive Forces Landscape</a></p>

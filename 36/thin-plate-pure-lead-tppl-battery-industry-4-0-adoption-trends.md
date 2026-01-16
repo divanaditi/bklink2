@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thin-plate-pure-lead-tppl-battery-industry-pdjjf/" target="_blank">Thin Plate Pure Lead (tppl) Battery Industry 4.0 Adoption Trends</a></p>

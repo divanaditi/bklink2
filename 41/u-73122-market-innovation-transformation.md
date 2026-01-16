@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/u-73122-market-innovation-transformation-axush-axiq-labs-ieeaf/" target="_blank">U-73122 Market Innovation Transformation</a></p>

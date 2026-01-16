@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dual-cable-exercise-pulleys-industry-40-adoption-ofn7e/" target="_blank">Dual Cable Exercise Pulleys Industry 4.0 Adoption Status</a></p>

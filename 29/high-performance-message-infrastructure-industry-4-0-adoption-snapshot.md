@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-message-infrastructure-industry-40-ong7f/" target="_blank">High-performance Message Infrastructure Industry 4.0 Adoption Snapshot</a></p>

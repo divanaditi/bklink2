@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multifunctional-ventilators-industry-40-adoption-tirdf/" target="_blank">Multifunctional Ventilators Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-automotive-parking-cooler-market-yq0zf/" target="_blank">Latin America Automotive Parking Cooler Market Intelligence Snapshot</a></p>

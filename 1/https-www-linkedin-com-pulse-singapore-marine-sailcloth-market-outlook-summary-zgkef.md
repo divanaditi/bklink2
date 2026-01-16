@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-marine-sailcloth-market-outlook-summary-zgkef/" target="_blank">https://www.linkedin.com/pulse/singapore-marine-sailcloth-market-outlook-summary-zgkef/</a></p>

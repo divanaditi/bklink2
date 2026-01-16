@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-high-temperature-phase-change-materials-market-g9yye/" target="_blank">Malaysia High Temperature Phase Change Materials Market Automation Adoption Trends</a></p>

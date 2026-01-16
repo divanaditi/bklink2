@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-carbon-footprint-management-certification-tn6nf/" target="_blank">United States Carbon Footprint Management Certification Market Sustainability Cost Structures</a></p>

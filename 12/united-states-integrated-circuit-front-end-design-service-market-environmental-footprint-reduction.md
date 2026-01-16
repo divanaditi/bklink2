@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-integrated-circuit-front-end-design-service-hi3bf/" target="_blank">United States Integrated Circuit Front-end Design Service Market Environmental Footprint Reduction</a></p>

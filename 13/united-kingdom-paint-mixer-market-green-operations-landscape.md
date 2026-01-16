@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-paint-mixer-market-green-operations-landscape-dv0ae/" target="_blank">United Kingdom Paint Mixer Market Green Operations Landscape</a></p>

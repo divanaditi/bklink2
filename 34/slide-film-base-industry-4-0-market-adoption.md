@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slide-film-base-industry-40-market-adoption-vision-data-analytics-w6bgf/" target="_blank">Slide Film Base Industry 4.0 Market Adoption</a></p>

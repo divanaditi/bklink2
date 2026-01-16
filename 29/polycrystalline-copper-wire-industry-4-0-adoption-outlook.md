@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polycrystalline-copper-wire-industry-40-adoption-ovmcf/" target="_blank">Polycrystalline Copper Wire Industry 4.0 Adoption Outlook</a></p>

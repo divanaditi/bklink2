@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-ic-advanced-packaging-equipments-9ezuf/" target="_blank">Singapore Ic Advanced Packaging Equipments Market ESG Maturity Trends</a></p>

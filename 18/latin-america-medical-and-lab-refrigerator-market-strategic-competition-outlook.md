@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-lab-refrigerator-market-strategic-krzje/" target="_blank">Latin America Medical and Lab Refrigerator Market Strategic Competition Outlook</a></p>

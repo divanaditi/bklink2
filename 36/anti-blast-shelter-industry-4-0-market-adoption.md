@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-blast-shelter-industry-40-market-adoption-rhpwf/" target="_blank">Anti-blast Shelter Industry 4.0 Market Adoption</a></p>

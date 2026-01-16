@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aviation-battery-market-concentration-trends-lexexd-global-jbwqe/" target="_blank">Brazil Aviation Battery Market Concentration Trends</a></p>

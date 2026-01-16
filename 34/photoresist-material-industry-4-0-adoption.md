@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoresist-material-industry-40-adoption-peakevolvedgehub-xgbve/" target="_blank">Photoresist Material Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-chilled-soup-soups-market-environmental-krfje/" target="_blank">Europe Chilled Soup (soups) Market Environmental Footprint Analysis</a></p>

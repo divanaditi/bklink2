@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-industrial-demand-response-management-45bxf/" target="_blank">South Korea Industrial Demand Response Management Systems Market Strategic Competition Outlook</a></p>

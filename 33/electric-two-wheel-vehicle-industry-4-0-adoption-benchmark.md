@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-two-wheel-vehicle-industry-40-adoption-2xf9f/" target="_blank">Electric Two-wheel Vehicle Industry 4.0 Adoption Benchmark</a></p>

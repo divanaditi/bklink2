@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stair-lifts-market-competitive-ojkmf/" target="_blank">Latin America Stair Lifts Market Competitive Maturity Assessment</a></p>

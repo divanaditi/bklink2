@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/crushing-equipment-industry-40-adoption-benchmark-wx65e/" target="_blank">Crushing Equipment Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/finasteride-tablet-industry-40-adoption-b0gsf/" target="_blank">Finasteride Tablet Industry 4.0 Adoption Status</a></p>

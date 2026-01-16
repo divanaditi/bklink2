@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/congenital-heart-defect-devices-market-innovation-htqqf/" target="_blank">Congenital Heart Defect Devices Market Innovation Competitive Impact Analysis</a></p>

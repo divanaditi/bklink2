@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-classic-luxury-super-yachts-market-esg-impact-dynamics-ofg5e/" target="_blank">Europe Classic Luxury Super-yachts Market ESG Impact Dynamics</a></p>

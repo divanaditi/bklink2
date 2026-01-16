@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deer-placenta-industry-40-adoption-insights-evoinsights-vyele/" target="_blank">Deer Placenta Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-coal-coke-testing-professional-market-environmental-rvdsf/" target="_blank">Brazil Coal And Coke Testing Professional Market Environmental Resource Intensity</a></p>

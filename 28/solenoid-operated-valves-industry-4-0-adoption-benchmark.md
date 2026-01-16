@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solenoid-operated-valves-industry-40-adoption-benchmark-xc9xf/" target="_blank">Solenoid Operated Valves Industry 4.0 Adoption Benchmark</a></p>

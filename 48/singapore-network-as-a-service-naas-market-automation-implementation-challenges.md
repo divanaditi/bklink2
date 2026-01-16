@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-network-service-naas-market-automation-implementation-m7vbe/" target="_blank">Singapore Network as a Service NaaS Market Automation Implementation Challenges</a></p>

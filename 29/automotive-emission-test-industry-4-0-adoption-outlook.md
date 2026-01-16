@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-emission-test-industry-40-fxexf/" target="_blank">Automotive Emission Test Industry 4.0 Adoption Outlook</a></p>

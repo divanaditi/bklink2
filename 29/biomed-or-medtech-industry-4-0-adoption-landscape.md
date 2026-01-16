@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomed-medtech-industry-40-adoption-landscape-influencer-iq-1i0pf/" target="_blank">Biomed Or Medtech Industry 4.0 Adoption Landscape</a></p>

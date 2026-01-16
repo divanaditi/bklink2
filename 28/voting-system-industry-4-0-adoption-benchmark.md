@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/voting-system-industry-40-adoption-benchmark-4pulf/" target="_blank">Voting System Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biosafety-testing-industry-40-adoption-snapshot-tech-strategies-qri5f/" target="_blank">Biosafety Testing Industry 4.0 Adoption Snapshot</a></p>

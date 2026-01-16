@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-pressure-discharge-ozone-generation-systems-q1x3f/" target="_blank">High Pressure Discharge Ozone Generation Systems Market Innovation Capability Assessment</a></p>

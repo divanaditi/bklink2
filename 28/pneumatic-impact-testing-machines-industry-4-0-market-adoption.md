@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-impact-testing-machines-industry-v18rf/" target="_blank">Pneumatic Impact Testing Machines Industry 4.0 Market Adoption</a></p>

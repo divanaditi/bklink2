@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/classified-advertisement-industry-40-adoption-status-ketjf/" target="_blank">Classified Advertisement Industry 4.0 Adoption Status</a></p>

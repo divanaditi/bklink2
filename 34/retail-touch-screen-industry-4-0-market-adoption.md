@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-touch-screen-industry-40-market-adoption-optiiql-axon-global-qbsxf/" target="_blank">Retail Touch Screen Industry 4.0 Market Adoption</a></p>

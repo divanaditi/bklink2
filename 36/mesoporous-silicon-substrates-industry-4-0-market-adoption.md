@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mesoporous-silicon-substrates-industry-40-market-j3oce/" target="_blank">Mesoporous Silicon Substrates Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-class-7-truck-market-revenue-brands-cagr-2026-2033-og7ce/" target="_blank">Europe Class 7 Truck Market Market Revenue, Brands & CAGR 2026-2033</a></p>

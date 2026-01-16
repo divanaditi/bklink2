@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mountain-bike-shifter-industry-40-adoption-trends-ltamf/" target="_blank">Mountain Bike Shifter Industry 4.0 Adoption Trends</a></p>

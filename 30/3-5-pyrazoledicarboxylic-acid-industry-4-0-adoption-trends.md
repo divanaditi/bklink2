@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/35-pyrazoledicarboxylic-acid-industry-epiof/" target="_blank">3,5-pyrazoledicarboxylic Acid Industry 4.0 Adoption Trends</a></p>

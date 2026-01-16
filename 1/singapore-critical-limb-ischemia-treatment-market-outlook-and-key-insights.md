@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-critical-limb-ischemia-treatment-market-outlook-va7cf/" target="_blank">Singapore Critical Limb Ischemia Treatment Market Outlook and Key Insights</a></p>

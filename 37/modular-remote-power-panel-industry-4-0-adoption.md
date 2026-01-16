@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-remote-power-panel-industry-40-adoption-sz41f/" target="_blank">Modular Remote Power Panel Industry 4.0 Adoption</a></p>

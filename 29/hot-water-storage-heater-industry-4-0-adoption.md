@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-water-storage-heater-industry-40-adoption-h90vf/" target="_blank">Hot Water Storage Heater Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/technical-grade-glycine-industry-40-adoption-trends-lexiqp-labs-ycuwe/" target="_blank">Technical Grade Glycine Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-beds-industry-40-market-adoption-market-updates-strategies-azznf/" target="_blank">Air Beds Industry 4.0 Market Adoption</a></p>

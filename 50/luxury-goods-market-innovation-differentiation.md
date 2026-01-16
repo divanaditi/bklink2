@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/luxury-goods-market-innovation-differentiation-lexiqg-labs-j5tve/" target="_blank">Luxury Goods Market Innovation Differentiation</a></p>

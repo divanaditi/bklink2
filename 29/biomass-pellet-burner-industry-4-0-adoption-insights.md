@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomass-pellet-burner-industry-40-adoption-insights-a87af/" target="_blank">Biomass Pellet Burner Industry 4.0 Adoption Insights</a></p>

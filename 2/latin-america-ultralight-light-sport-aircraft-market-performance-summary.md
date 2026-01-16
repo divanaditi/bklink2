@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ultralight-light-sport-aircraft-7qdcf/" target="_blank">Latin America Ultralight & Light Sport Aircraft Market Performance Summary</a></p>

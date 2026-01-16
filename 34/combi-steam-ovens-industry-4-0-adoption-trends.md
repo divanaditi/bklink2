@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/combi-steam-ovens-industry-40-adoption-trends-pqlxe/" target="_blank">Combi Steam Ovens Industry 4.0 Adoption Trends</a></p>

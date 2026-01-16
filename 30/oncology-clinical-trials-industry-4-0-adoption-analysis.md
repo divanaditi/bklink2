@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oncology-clinical-trials-industry-40-adoption-analysis-szivf/" target="_blank">Oncology Clinical Trials Industry 4.0 Adoption Analysis</a></p>

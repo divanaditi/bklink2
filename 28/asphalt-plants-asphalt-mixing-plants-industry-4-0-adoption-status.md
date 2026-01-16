@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asphalt-plants-mixing-industry-40-adoption-status-xvajf/" target="_blank">Asphalt Plants (asphalt Mixing Plants) Industry 4.0 Adoption Status</a></p>

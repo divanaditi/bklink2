@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lining-fabric-market-innovation-structure-axale-global-6uwgf/" target="_blank">Lining Fabric Market Innovation Structure</a></p>

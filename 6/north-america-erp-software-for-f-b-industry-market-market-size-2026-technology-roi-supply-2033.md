@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-erp-software-fb-industry-market-size-covwf/" target="_blank">North America ERP Software For F&B Industry Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

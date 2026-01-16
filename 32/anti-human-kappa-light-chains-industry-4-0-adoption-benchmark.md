@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-human-kappa-light-chains-industry-40-adoption-benchmark-cladf/" target="_blank">Anti-human Kappa Light Chains Industry 4.0 Adoption Benchmark</a></p>

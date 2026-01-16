@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-fence-energizer-industry-40-adoption-q9k4e/" target="_blank">Electric Fence Energizer Industry 4.0 Adoption Trends</a></p>

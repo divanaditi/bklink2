@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sulphadiazine-bp-industry-40-adoption-insights-radiant-summit-labs-zrl5f/" target="_blank">Sulphadiazine Bp Industry 4.0 Adoption Insights</a></p>

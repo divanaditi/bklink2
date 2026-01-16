@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-rich-communication-services-rcs-market-ba6ge/" target="_blank">Singapore Rich Communication Services RCS Market AI Operational Impact</a></p>

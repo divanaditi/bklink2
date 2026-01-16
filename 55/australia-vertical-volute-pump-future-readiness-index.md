@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-vertical-volute-pump-future-readiness-dhz7f/" target="_blank">Australia Vertical Volute Pump Future Readiness Index</a></p>

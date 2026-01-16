@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-center-networks-professional-industry-40-adoption-cyjye/" target="_blank">Data Center Networks Professional Industry 4.0 Adoption Benchmark</a></p>

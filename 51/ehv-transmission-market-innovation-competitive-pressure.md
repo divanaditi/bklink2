@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ehv-transmission-market-innovation-competitive-pressure-0vkhf/" target="_blank">Ehv Transmission Market Innovation Competitive Pressure</a></p>

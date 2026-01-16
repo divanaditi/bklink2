@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/integrated-circuit-chip-market-innovation-t7nrf/" target="_blank">Integrated Circuit Chip Market Innovation Outlook</a></p>

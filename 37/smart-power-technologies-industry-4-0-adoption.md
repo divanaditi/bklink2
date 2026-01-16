@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-power-technologies-industry-40-adoption-dataharborbit-5jnrf/" target="_blank">Smart Power Technologies Industry 4.0 Adoption</a></p>

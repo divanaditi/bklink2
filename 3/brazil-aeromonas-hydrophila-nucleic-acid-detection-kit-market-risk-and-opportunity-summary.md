@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-aeromonas-hydrophila-nucleic-acid-detection-m1ekf/" target="_blank">Brazil Aeromonas Hydrophila Nucleic Acid Detection Kit Market Risk and Opportunity Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-air-conditioning-market-innovation-strategic-nja9e/" target="_blank">Home Air Conditioning Market Innovation Strategic Outlook</a></p>

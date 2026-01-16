@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-patient-weighing-scales-market-power-structure-2v4ne/" target="_blank">Australia Patient Weighing Scales Market Power Structure</a></p>

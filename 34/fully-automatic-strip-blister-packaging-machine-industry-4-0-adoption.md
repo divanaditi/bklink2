@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fully-automatic-strip-blister-packaging-machine-industry-gmo6e/" target="_blank">Fully Automatic Strip Blister Packaging Machine Industry 4.0 Adoption</a></p>

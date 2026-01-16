@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distributed-vacuum-generator-industry-40-adoption-landscape-izz0e/" target="_blank">Distributed Vacuum Generator Industry 4.0 Adoption Landscape</a></p>

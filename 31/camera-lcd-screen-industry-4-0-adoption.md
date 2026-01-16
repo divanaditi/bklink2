@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/camera-lcd-screen-industry-40-adoption-powerintel-research-oq1pe/" target="_blank">Camera Lcd Screen Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-travel-retail-market-size-2026-risk-demand-izlte/" target="_blank">Japan Travel Retail Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-oil-based-insulating-oil-industry-40-adoption-x941f/" target="_blank">Mineral Oil-based Insulating Oil Industry 4.0 Adoption Status</a></p>

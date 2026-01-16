@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-motion-conveyor-market-innovation-opportunity-cccsf/" target="_blank">Horizontal Motion Conveyor Market Innovation Opportunity Landscape</a></p>

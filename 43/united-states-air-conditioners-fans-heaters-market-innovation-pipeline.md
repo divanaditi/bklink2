@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-air-conditioners-fans-heaters-market-innovation-s9maf/" target="_blank">United States Air Conditioners, Fans & Heaters Market Innovation Pipeline</a></p>

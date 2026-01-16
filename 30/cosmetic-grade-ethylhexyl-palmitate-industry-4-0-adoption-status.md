@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-grade-ethylhexyl-palmitate-industry-40-aba0f/" target="_blank">Cosmetic Grade Ethylhexyl Palmitate Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/basil-industry-40-adoption-trends-strataintel-market-research-un9zf/" target="_blank">Basil Industry 4.0 Adoption Trends</a></p>

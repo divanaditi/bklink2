@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-vehicle-radiator-fan-market-innovation-uf40f/" target="_blank">Commercial Vehicle Radiator Fan Market Innovation Trajectory</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/retail-software-industry-40-market-adoption-dive-intelligence-05fgf/" target="_blank">Retail Software Industry 4.0 Market Adoption</a></p>

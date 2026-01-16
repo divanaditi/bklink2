@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-infective-drugs-industry-40-adoption-analysis-vm6kf/" target="_blank">Anti Infective Drugs Industry 4.0 Adoption Analysis</a></p>

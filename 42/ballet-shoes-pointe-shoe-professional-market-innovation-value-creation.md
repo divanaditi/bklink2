@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ballet-shoes-pointe-shoe-professional-market-innovation-cyi0f/" target="_blank">Ballet Shoes (pointe Shoe) Professional Market Innovation Value Creation</a></p>

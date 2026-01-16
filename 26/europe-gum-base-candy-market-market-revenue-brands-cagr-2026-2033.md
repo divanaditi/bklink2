@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-gum-base-candy-market-revenue-brands-cagr-4kcce/" target="_blank">Europe Gum Base Candy Market Market Revenue, Brands & CAGR 2026-2033</a></p>

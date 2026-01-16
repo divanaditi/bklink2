@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/screw-in-connector-industry-40-adoption-insights-optionu-analytics-9swef/" target="_blank">Screw-in Connector Industry 4.0 Adoption Insights</a></p>

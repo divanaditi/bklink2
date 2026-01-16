@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/robot-reducer-industry-40-adoption-trends-sachin-chavan-nos0f/" target="_blank">Robot Reducer Industry 4.0 Adoption Trends</a></p>

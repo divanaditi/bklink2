@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrophysiology-mapping-lab-system-industry-40-adoption-bnbuf/" target="_blank">Electrophysiology Mapping Lab System Industry 4.0 Adoption Analysis</a></p>

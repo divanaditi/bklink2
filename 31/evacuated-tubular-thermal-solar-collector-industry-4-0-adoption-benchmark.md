@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/evacuated-tubular-thermal-solar-collector-industry-40-hkvkf/" target="_blank">Evacuated Tubular Thermal Solar Collector Industry 4.0 Adoption Benchmark</a></p>

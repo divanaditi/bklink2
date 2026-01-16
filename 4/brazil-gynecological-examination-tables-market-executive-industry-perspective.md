@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gynecological-examination-tables-market-executive-8ytqf/" target="_blank">Brazil Gynecological Examination Tables Market Executive Industry Perspective</a></p>

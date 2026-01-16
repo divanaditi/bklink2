@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hydroponic-system-supplies-market-competitive-intensity-vjn2f/" target="_blank">Brazil Hydroponic System and Supplies Market Competitive Intensity Evaluation</a></p>

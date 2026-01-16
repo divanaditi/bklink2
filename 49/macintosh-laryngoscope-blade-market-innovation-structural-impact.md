@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/macintosh-laryngoscope-blade-market-innovation-structural-ack2f/" target="_blank">Macintosh Laryngoscope Blade Market Innovation Structural Impact</a></p>

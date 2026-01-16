@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tall-oil-rosins-market-executive-6iyff/" target="_blank">Middle East and Africa Tall Oil Rosins Market Executive Market Outlook</a></p>

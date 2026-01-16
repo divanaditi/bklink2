@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-belt-loaders-industry-40-adoption-landscape-rqkjf/" target="_blank">Aircraft Belt Loaders Industry 4.0 Adoption Landscape</a></p>

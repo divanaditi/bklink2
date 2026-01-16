@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-mechanical-parts-industry-40-adoption-jtsaf/" target="_blank">Precision Mechanical Parts Industry 4.0 Adoption Analysis</a></p>

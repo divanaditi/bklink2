@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-scholarship-management-software-market-environmental-0oflf/" target="_blank">Brazil Scholarship Management Software Market Environmental Strategic Outlook</a></p>

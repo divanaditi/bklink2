@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pulsed-electromagnetic-field-therapy-equipment-be6of/" target="_blank">Pulsed Electromagnetic Field Therapy Equipment Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-ride-on-scrubber-market-landscape-aidqf/" target="_blank">Middle East and Africa Ride-on Scrubber Market Landscape Summary</a></p>

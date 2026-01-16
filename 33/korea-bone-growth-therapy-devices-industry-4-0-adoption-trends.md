@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-bone-growth-therapy-devices-industry-40-3f3lf/" target="_blank">Korea Bone Growth Therapy Devices Industry 4.0 Adoption Trends</a></p>

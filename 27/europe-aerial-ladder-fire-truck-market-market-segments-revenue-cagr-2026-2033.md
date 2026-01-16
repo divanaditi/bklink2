@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aerial-ladder-fire-truck-market-segments-p2zwf/" target="_blank">Europe Aerial Ladder Fire Truck Market Market Segments, Revenue & CAGR 2026-2033</a></p>

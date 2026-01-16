@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-car-park-barrier-industry-40-adoption-crimson-tidal-labs-vzgff/" target="_blank">Automatic Car Park Barrier Industry 4.0 Adoption</a></p>

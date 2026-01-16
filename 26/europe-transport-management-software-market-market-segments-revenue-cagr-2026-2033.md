@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-transport-management-software-market-segments-6nane/" target="_blank">Europe Transport Management Software Market Market Segments, Revenue & CAGR 2026-2033</a></p>

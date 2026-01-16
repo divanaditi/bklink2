@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electric-ships-market-leadership-dynamics-elevate-echoes-ecnvf/" target="_blank">Singapore Electric Ships Market Leadership Dynamics</a></p>

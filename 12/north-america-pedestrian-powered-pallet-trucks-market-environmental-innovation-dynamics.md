@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-pedestrian-powered-pallet-trucks-kx3ff/" target="_blank">North America Pedestrian Powered Pallet Trucks Market Environmental Innovation Dynamics</a></p>

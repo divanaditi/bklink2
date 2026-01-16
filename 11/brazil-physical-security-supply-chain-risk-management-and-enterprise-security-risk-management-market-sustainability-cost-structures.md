@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-physical-security-supply-chain-risk-management-1fgpf/" target="_blank">Brazil Physical Security Supply Chain Risk Management And Enterprise Security Risk Management Market Sustainability Cost Structures</a></p>

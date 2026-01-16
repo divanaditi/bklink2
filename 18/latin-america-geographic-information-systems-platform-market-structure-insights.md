@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-geographic-information-systems-h7sje/" target="_blank">Latin America Geographic Information Systems Platform Market Structure Insights</a></p>

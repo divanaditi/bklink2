@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polycrystalline-zone-cleaned-germanium-industry-40-itjbf/" target="_blank">Polycrystalline Zone-cleaned Germanium Industry 4.0 Adoption Benchmark</a></p>

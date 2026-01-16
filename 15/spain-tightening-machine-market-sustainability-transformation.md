@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-tightening-machine-market-sustainability-transformation-dgy7f/" target="_blank">Spain Tightening Machine Market Sustainability Transformation</a></p>

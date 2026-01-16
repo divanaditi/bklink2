@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/magnetic-field-meters-industry-40-adoption-outlook-lexiql-network-bsgqe/" target="_blank">Magnetic Field Meters Industry 4.0 Adoption Outlook</a></p>

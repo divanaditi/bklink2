@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fishing-equipment-industry-40-adoption-insights-wrzbf/" target="_blank">Fishing Equipment Industry 4.0 Adoption Insights</a></p>

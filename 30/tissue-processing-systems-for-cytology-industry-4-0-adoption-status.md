@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tissue-processing-systems-cytology-industry-40-mypsf/" target="_blank">Tissue Processing Systems For Cytology Industry 4.0 Adoption Status</a></p>

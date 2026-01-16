@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wifi-smart-power-sockets-market-competitive-intensity-bmj5f/" target="_blank">Singapore Wifi Smart Power Sockets Market Competitive Intensity Evaluation</a></p>

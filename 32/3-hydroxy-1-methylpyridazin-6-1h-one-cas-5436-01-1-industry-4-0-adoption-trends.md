@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-hydroxy-1-methylpyridazin-61h-one-cas-5436-01-1-dphhf/" target="_blank">3-hydroxy-1-methylpyridazin-6(1h)-one Cas 5436-01-1 Industry 4.0 Adoption Trends</a></p>

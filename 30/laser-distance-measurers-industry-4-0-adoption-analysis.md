@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-distance-measurers-industry-40-adoption-analysis-bypze/" target="_blank">Laser Distance Measurers Industry 4.0 Adoption Analysis</a></p>

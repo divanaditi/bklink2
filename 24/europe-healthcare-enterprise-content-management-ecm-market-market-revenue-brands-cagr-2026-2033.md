@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-healthcare-enterprise-content-management-eq55f/" target="_blank">Europe Healthcare Enterprise Content Management (ECM) Market Market Revenue, Brands & CAGR 2026-2033</a></p>

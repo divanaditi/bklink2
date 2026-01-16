@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-natural-inorganic-pigment-market-environmental-bezge/" target="_blank">United Kingdom Natural Inorganic Pigment Market Environmental Performance Trends</a></p>

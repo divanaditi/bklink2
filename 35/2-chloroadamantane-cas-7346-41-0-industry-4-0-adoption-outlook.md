@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-chloroadamantane-cas-7346-41-0-industry-40-0vwaf/" target="_blank">2-chloroadamantane Cas 7346-41-0 Industry 4.0 Adoption Outlook</a></p>

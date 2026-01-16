@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/long-term-asthma-control-medication-industry-jsfof/" target="_blank">Long-term Asthma Control Medication Industry 4.0 Adoption Benchmark</a></p>

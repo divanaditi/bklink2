@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/marine-aluminium-extrusions-industry-40-market-adoption-7nfdf/" target="_blank">Marine Aluminium Extrusions Industry 4.0 Market Adoption</a></p>

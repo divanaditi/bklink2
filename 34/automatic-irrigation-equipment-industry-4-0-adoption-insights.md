@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-irrigation-equipment-industry-40-adoption-insights-8yjie/" target="_blank">Automatic Irrigation Equipment Industry 4.0 Adoption Insights</a></p>

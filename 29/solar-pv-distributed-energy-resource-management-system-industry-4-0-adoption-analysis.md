@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-pv-distributed-energy-resource-management-system-gnwof/" target="_blank">Solar Pv Distributed Energy Resource Management System Industry 4.0 Adoption Analysis</a></p>

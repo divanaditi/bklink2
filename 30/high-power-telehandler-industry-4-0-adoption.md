@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-power-telehandler-industry-40-adoption-alphawave-market-sqrqe/" target="_blank">High Power Telehandler Industry 4.0 Adoption</a></p>

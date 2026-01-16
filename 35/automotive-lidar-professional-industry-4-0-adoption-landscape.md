@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-lidar-professional-industry-40-adoption-qmakf/" target="_blank">Automotive Lidar Professional Industry 4.0 Adoption Landscape</a></p>

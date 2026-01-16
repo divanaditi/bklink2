@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cryopreservation-freezer-industry-40-ddw4f/" target="_blank">Cryopreservation Freezer Industry 4.0 Adoption</a></p>

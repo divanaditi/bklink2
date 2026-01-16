@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-high-thermal-conductivity-electronic-potting-n7dzf/" target="_blank">North America High Thermal Conductivity Electronic Potting Glue Market Innovation Pipeline</a></p>

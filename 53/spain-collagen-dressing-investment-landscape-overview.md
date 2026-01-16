@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-collagen-dressing-investment-landscape-camof/" target="_blank">Spain Collagen Dressing Investment Landscape Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-photomask-writer-industry-40-market-sujnf/" target="_blank">Semiconductor Photomask Writer Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electrothermal-alloy-electric-heating-element-subscription-2usef/" target="_blank">Brazil Electrothermal Alloy For Electric Heating Element Subscription Model Trends</a></p>

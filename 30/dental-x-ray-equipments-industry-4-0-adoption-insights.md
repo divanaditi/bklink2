@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-x-ray-equipments-industry-40-adoption-insights-rzkyf/" target="_blank">Dental X-ray Equipments Industry 4.0 Adoption Insights</a></p>

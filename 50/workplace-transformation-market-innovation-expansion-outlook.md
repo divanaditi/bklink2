@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/workplace-transformation-market-innovation-expansion-outlook-wsdme/" target="_blank">Workplace Transformation Market Innovation Expansion Outlook</a></p>

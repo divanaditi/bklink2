@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-based-epoxy-floor-paint-market-innovation-qxrce/" target="_blank">Water-based Epoxy Floor Paint Market Innovation Industry Fundamentals</a></p>

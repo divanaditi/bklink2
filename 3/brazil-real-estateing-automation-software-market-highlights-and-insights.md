@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-real-estateing-automation-software-market-highlights-bbpsf/" target="_blank">Brazil Real Estateing Automation Software Market Highlights and Insights</a></p>

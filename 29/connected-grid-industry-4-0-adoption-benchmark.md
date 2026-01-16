@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/connected-grid-industry-40-adoption-benchmark-brand-echo-research-a3igf/" target="_blank">Connected Grid Industry 4.0 Adoption Benchmark</a></p>

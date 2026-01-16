@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/operation-business-support-system-industry-40-djhsf/" target="_blank">Operation And Business Support System Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulated-cable-industry-40-adoption-outlook-daxze/" target="_blank">Insulated Cable Industry 4.0 Adoption Outlook</a></p>

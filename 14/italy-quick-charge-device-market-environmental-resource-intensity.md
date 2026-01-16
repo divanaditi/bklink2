@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-quick-charge-device-market-environmental-resource-zwoaf/" target="_blank">Italy Quick Charge Device Market Environmental Resource Intensity</a></p>

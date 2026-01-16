@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-vehicle-public-charger-industry-40-erg9e/" target="_blank">Electric Vehicle Public Charger Industry 4.0 Adoption Trends</a></p>

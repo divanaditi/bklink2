@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-motorcycle-controllers-market-innovation-adoption-urjpf/" target="_blank">Electric Motorcycle Controllers Market Innovation Adoption Barriers</a></p>

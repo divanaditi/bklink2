@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiberglass-entry-door-industry-40-adoption-trends-lexert-labs-0q9af/" target="_blank">Fiberglass Entry Door Industry 4.0 Adoption Trends</a></p>

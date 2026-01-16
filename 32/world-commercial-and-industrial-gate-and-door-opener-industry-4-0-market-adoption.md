@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/world-commercial-industrial-gate-door-opener-industry-1vwqf/" target="_blank">World Commercial And Industrial Gate And Door Opener Industry 4.0 Market Adoption</a></p>

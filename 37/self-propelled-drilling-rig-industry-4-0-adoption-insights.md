@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-propelled-drilling-rig-industry-40-adoption-insights-8sxcf/" target="_blank">Self-propelled Drilling Rig Industry 4.0 Adoption Insights</a></p>

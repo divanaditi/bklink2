@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spa-table-market-innovation-landscape-outlook-consumer-trend-watch-p5oce/" target="_blank">Spa Table Market Innovation Landscape Outlook</a></p>

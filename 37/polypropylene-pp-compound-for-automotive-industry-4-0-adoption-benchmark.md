@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polypropylene-pp-compound-automotive-industry-40-vdxgf/" target="_blank">Polypropylene (pp) Compound For Automotive Industry 4.0 Adoption Benchmark</a></p>

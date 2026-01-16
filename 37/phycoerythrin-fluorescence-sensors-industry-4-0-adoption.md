@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phycoerythrin-fluorescence-sensors-industry-40-rpuqf/" target="_blank">Phycoerythrin Fluorescence Sensors Industry 4.0 Adoption</a></p>

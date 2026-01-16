@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-internet-everything-ioe-professional-market-sustainability-k8hgf/" target="_blank">Brazil Internet Of Everything (ioe) Professional Market Sustainability Competitive Advantage</a></p>

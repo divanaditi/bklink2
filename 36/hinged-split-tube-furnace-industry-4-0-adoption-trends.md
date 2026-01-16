@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hinged-split-tube-furnace-industry-40-adoption-n95sf/" target="_blank">Hinged Split Tube Furnace Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coronavirus-test-kits-industry-40-adoption-trends-qsplc/" target="_blank">Coronavirus Test Kits Industry 4.0 Adoption Trends</a></p>

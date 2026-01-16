@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-sensors-industry-40-adoption-analysis-quantush-group-otebf/" target="_blank">Medical Sensors Industry 4.0 Adoption Analysis</a></p>

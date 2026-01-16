@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/post-acute-care-market-innovation-forces-analysis-lexexf-dynamics-hoyge/" target="_blank">Post-acute Care Market Innovation Forces Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/talent-acquisition-assessment-software-market-innovation-x52wf/" target="_blank">Talent Acquisition Assessment Software Market Innovation Forces Analysis</a></p>

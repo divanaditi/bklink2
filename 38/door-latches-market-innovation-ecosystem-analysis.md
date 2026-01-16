@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/door-latches-market-innovation-ecosystem-analysis-ermjf/" target="_blank">Door Latches Market Innovation Ecosystem Analysis</a></p>

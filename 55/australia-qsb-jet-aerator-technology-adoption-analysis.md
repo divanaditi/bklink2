@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-qsb-jet-aerator-technology-adoption-analysis-18hif/" target="_blank">Australia Qsb Jet Aerator Technology Adoption Analysis</a></p>

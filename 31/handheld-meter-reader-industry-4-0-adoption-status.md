@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-meter-reader-industry-40-adoption-status-lexexa-solutions-qblye/" target="_blank">Handheld Meter Reader Industry 4.0 Adoption Status</a></p>

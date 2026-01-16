@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-angle-glaucoma-industry-40-market-jw06f/" target="_blank">Open-angle Glaucoma Industry 4.0 Market Adoption</a></p>

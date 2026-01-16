@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micro-corrugated-industry-40-adoption-status-insightvista-market-fdbwf/" target="_blank">Micro Corrugated Industry 4.0 Adoption Status</a></p>

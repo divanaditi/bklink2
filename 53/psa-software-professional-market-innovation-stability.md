@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/psa-software-professional-market-innovation-uid1f/" target="_blank">Psa Software Professional Market Innovation Stability</a></p>

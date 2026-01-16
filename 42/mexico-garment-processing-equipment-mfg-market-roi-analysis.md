@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-garment-processing-equipment-mfg-market-roi-wjwif/" target="_blank">Mexico Garment Processing Equipment Mfg. Market ROI Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inverter-scroll-compressor-market-innovation-dhzuf/" target="_blank">Inverter Scroll Compressor Market Innovation Maturity Outlook</a></p>

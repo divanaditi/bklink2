@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-modified-novolac-epoxy-resin-market-9m6nf/" target="_blank">North America Modified Novolac Epoxy Resin Market Pricing Analysis</a></p>

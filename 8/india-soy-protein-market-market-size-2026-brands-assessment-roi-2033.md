@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/india-soy-protein-market-size-2026-brands-assessment-wic1e/" target="_blank">India Soy Protein Market Market Size 2026 | Brands, Assessment & ROI 2033</a></p>

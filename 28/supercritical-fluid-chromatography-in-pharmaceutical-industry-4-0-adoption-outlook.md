@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supercritical-fluid-chromatography-pharmaceutical-87xuf/" target="_blank">Supercritical Fluid Chromatography In Pharmaceutical Industry 4.0 Adoption Outlook</a></p>

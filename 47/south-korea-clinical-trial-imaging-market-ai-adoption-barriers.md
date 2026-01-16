@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-clinical-trial-imaging-market-ai-adoption-u7wne/" target="_blank">South Korea Clinical Trial Imaging Market AI Adoption Barriers</a></p>

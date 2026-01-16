@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-capillary-blood-collection-tubes-industry-knurf/" target="_blank">Plastic Capillary Blood Collection Tubes Industry 4.0 Adoption Analysis</a></p>

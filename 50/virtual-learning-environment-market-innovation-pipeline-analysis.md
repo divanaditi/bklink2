@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-learning-environment-market-innovation-pipeline-mkjue/" target="_blank">Virtual Learning Environment Market Innovation Pipeline Analysis</a></p>

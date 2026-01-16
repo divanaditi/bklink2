@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monocrystalline-photovoltaic-modules-industry-40-hqzmf/" target="_blank">Monocrystalline Photovoltaic Modules Industry 4.0 Adoption Analysis</a></p>

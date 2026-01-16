@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/toroidal-inductors-industry-40-adoption-obsje/" target="_blank">Toroidal Inductors Industry 4.0 Adoption Benchmark</a></p>

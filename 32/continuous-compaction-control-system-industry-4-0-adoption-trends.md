@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/continuous-compaction-control-system-industry-dr9df/" target="_blank">Continuous Compaction Control System Industry 4.0 Adoption Trends</a></p>

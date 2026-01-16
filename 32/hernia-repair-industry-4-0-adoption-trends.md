@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hernia-repair-industry-40-adoption-trends-knowledge-hub-insight-5007f/" target="_blank">Hernia Repair Industry 4.0 Adoption Trends</a></p>

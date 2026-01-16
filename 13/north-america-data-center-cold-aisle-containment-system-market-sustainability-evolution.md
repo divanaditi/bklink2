@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-data-center-cold-aisle-containment-system-t0qwf/" target="_blank">North America Data Center Cold Aisle Containment System Market Sustainability Evolution</a></p>

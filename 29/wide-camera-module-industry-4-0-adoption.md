@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wide-camera-module-industry-40-adoption-nexiqi-trual-network-419kf/" target="_blank">Wide Camera Module Industry 4.0 Adoption</a></p>

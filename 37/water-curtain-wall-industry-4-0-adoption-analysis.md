@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-curtain-wall-industry-40-adoption-analysis-w3qcf/" target="_blank">Water Curtain Wall Industry 4.0 Adoption Analysis</a></p>

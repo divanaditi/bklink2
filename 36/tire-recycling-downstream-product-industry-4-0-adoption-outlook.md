@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tire-recycling-downstream-product-industry-40-2yyyf/" target="_blank">Tire Recycling Downstream Product Industry 4.0 Adoption Outlook</a></p>

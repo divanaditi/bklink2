@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seasoning-spices-blends-industry-40-adoption-3usoe/" target="_blank">Seasoning Spices Blends Industry 4.0 Adoption Trends</a></p>

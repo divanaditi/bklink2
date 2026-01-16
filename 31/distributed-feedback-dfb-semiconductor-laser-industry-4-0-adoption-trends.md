@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distributed-feedback-dfb-semiconductor-laser-industry-1cwje/" target="_blank">Distributed Feedback (dfb) Semiconductor Laser Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-electrical-double-layer-capacitor-market-green-on7re/" target="_blank">Germany Electrical Double-layer Capacitor Market Green Infrastructure Trends</a></p>

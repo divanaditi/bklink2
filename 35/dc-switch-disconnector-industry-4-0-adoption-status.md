@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dc-switch-disconnector-industry-40-adoption-ueqse/" target="_blank">Dc Switch Disconnector Industry 4.0 Adoption Status</a></p>

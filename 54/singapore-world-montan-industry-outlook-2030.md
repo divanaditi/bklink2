@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-world-montan-industry-outlook-2030-quantum-maple-studios-5rpfc/" target="_blank">Singapore World Montan Industry Outlook 2030+</a></p>

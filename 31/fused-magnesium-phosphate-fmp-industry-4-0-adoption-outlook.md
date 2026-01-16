@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fused-magnesium-phosphate-fmp-industry-40-adoption-lszje/" target="_blank">Fused Magnesium Phosphate (fmp) Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-automotive-semiconductor-test-equipment-osg4f/" target="_blank">https://www.linkedin.com/pulse/europe-automotive-semiconductor-test-equipment-osg4f/</a></p>

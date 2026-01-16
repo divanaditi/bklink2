@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-styrene-butadiene-rubber-sbr-i3i5f/" target="_blank">Latin America Styrene-Butadiene Rubber (SBR) Based Adhesive Market Industry Competitive Landscape</a></p>

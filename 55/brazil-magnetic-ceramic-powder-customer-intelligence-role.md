@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-magnetic-ceramic-powder-customer-intelligence-role-23bgf/" target="_blank">Brazil Magnetic Ceramic Powder Customer Intelligence Role</a></p>

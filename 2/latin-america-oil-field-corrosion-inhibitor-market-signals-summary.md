@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-oil-field-corrosion-inhibitor-market-ywtrf/" target="_blank">Latin America Oil Field Corrosion Inhibitor Market Signals Summary</a></p>

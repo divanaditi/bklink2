@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ophthalmic-multidose-system-industry-40-adoption-pmeif/" target="_blank">Ophthalmic Multidose System Industry 4.0 Adoption Outlook</a></p>

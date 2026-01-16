@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brushless-endo-motor-industry-40-adoption-landscape-fgh8f/" target="_blank">Brushless Endo Motor Industry 4.0 Adoption Landscape</a></p>

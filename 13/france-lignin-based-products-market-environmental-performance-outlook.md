@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-lignin-based-products-market-environmental-performance-6ul7e/" target="_blank">France Lignin-based Products Market Environmental Performance Outlook</a></p>

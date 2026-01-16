@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-glucagon-like-peptide-1-glp-1-agonists-industry-ooq0f/" target="_blank">Korea Glucagon Like Peptide-1 (glp-1) Agonists Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-trailer-mounted-load-bank-market-green-dub3f/" target="_blank">Saudi Arabia Trailer-mounted Load Bank Market Green Technology Adoption</a></p>

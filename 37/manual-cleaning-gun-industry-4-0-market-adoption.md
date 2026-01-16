@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/manual-cleaning-gun-industry-40-market-adoption-3lnqc/" target="_blank">Manual Cleaning Gun Industry 4.0 Market Adoption</a></p>

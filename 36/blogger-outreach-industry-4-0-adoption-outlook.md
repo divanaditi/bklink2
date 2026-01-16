@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/blogger-outreach-industry-40-adoption-outlook-n1nnf/" target="_blank">Blogger Outreach Industry 4.0 Adoption Outlook</a></p>

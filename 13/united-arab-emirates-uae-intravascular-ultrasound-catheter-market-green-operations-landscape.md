@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-intravascular-ultrasound-zlk1f/" target="_blank">United Arab Emirates (UAE) Intravascular Ultrasound Catheter Market Green Operations Landscape</a></p>

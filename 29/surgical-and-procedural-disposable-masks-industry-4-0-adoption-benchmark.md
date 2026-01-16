@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surgical-procedural-disposable-masks-industry-40-adoption-jfpuf/" target="_blank">Surgical And Procedural Disposable Masks Industry 4.0 Adoption Benchmark</a></p>

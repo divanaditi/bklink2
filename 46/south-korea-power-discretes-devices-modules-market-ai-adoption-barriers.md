@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-power-discretes-devices-modules-market-ai-lrcaf/" target="_blank">South Korea Power Discretes Devices Modules Market AI Adoption Barriers</a></p>

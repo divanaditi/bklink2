@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-user-experience-management-platform-r5yef/" target="_blank">Latin America Smart User Experience Management Platform Talent and Skill Gaps</a></p>

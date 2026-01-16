@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/demand-response-management-systems-industry-40-adoption-qmdke/" target="_blank">Demand Response Management Systems Industry 4.0 Adoption Insights</a></p>

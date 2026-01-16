@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-plasma-surface-treating-equipment-2l2tf/" target="_blank">Latin America Plasma Surface Treating Equipment Market Competitive Dynamics Snapshot</a></p>

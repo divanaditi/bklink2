@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-front-loaders-market-competitive-ecosystem-lvbtf/" target="_blank">Brazil Front Loaders Market Competitive Ecosystem Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brake-friction-materials-industry-40-adoption-qyxrf/" target="_blank">Brake Friction Materials Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/embedded-business-intelligence-industry-s02be/" target="_blank">Embedded Business Intelligence Industry 4.0 Adoption Status</a></p>

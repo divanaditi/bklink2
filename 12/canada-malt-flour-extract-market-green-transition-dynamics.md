@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-malt-flour-extract-market-green-transition-wxbif/" target="_blank">Canada Malt Flour Extract Market Green Transition Dynamics</a></p>

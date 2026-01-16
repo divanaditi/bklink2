@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hypericum-perforatum-extract-industry-40-adoption-hbdoe/" target="_blank">Hypericum Perforatum Extract Industry 4.0 Adoption Trends</a></p>

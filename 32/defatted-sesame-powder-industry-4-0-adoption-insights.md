@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/defatted-sesame-powder-industry-40-adoption-insights-wtuqf/" target="_blank">Defatted Sesame Powder Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/melon-seed-industry-40-adoption-landscape-lexerw-zenton-holdings-7mc0f/" target="_blank">Melon Seed Industry 4.0 Adoption Landscape</a></p>

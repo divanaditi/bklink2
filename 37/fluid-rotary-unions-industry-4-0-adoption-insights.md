@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fluid-rotary-unions-industry-40-adoption-insights-fyenf/" target="_blank">Fluid Rotary Unions Industry 4.0 Adoption Insights</a></p>

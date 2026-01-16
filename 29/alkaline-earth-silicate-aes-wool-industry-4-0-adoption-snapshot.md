@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alkaline-earth-silicate-aes-wool-industry-40-adoption-8lc0f/" target="_blank">Alkaline Earth Silicate (aes) Wool Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-liraglutide-injection-market-competitive-positioning-g3mce/" target="_blank">Brazil Liraglutide Injection Market Competitive Positioning Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pea-fibre-market-xeglf/" target="_blank">Middle East and Africa Pea Fibre Market Signals Summary</a></p>

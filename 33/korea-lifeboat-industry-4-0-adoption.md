@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-lifeboat-industry-40-adoption-nebula-canyon-collective-egcef/" target="_blank">Korea Lifeboat Industry 4.0 Adoption</a></p>

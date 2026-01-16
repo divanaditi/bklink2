@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-home-security-camera-industry-40-adoption-analysis-hcjhf/" target="_blank">Smart Home Security Camera Industry 4.0 Adoption Analysis</a></p>

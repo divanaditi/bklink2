@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-bio-based-adipic-acids-industry-40-market-pgorf/" target="_blank">Synthetic And Bio-based Adipic Acids Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-patient-mechanical-lift-handling-equipment-u3p3e/" target="_blank">Australia Patient Mechanical Lift Handling Equipment Market Strategic Competition Dynamics</a></p>

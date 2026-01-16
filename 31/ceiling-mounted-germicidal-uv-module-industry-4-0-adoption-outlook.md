@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceiling-mounted-germicidal-uv-module-industry-40-3vbte/" target="_blank">Ceiling-mounted Germicidal Uv Module Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-side-switches-industry-40-adoption-benchmark-decision-dynamic-sbmze/" target="_blank">High Side Switches Industry 4.0 Adoption Benchmark</a></p>

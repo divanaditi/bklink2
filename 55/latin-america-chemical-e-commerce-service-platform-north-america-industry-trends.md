@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-chemical-e-commerce-service-t6kyf/" target="_blank">Latin America Chemical E-commerce Service Platform North America Industry Trends</a></p>

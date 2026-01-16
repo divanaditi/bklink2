@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-handheld-infrared-thermal-xe9ef/" target="_blank">Australia Handheld Infrared Thermal Imager Industry Forecast</a></p>

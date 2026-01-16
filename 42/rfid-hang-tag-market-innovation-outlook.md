@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-hang-tag-market-innovation-outlook-quantusv-partners-qkm5f/" target="_blank">Rfid Hang Tag Market Innovation Outlook</a></p>

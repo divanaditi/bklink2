@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-2-fluoro-6-iodobenzonitrile-cas-bso7f/" target="_blank">Asia Pacific 2-fluoro-6-iodobenzonitrile Cas 79544-29-9 Platform Integration Trends</a></p>

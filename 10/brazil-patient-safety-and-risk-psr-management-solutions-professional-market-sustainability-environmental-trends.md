@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-patient-safety-risk-psr-management-solutions-professional-l4azf/" target="_blank">Brazil Patient Safety And Risk (psr) Management Solutions Professional Market Sustainability & Environmental Trends</a></p>

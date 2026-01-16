@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-intelligence-voice-industry-40-adoption-benchmark-ellzf/" target="_blank">Artificial Intelligence Voice Industry 4.0 Adoption Benchmark</a></p>

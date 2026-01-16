@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/combined-heat-power-industry-40-market-adoption-primetrend-research-hbdue/" target="_blank">Combined Heat Power Industry 4.0 Market Adoption</a></p>

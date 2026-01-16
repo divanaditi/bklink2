@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ear-wax-removal-endoscope-industry-40-adoption-snapshot-bsqrf/" target="_blank">Ear Wax Removal Endoscope Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-rope-pulley-market-environmental-footprint-reduction-708uf/" target="_blank">Italy Rope Pulley Market Environmental Footprint Reduction</a></p>

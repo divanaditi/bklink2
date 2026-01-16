@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/animal-vital-signs-monitor-industry-40-adoption-insights-8uzlf/" target="_blank">Animal Vital Signs Monitor Industry 4.0 Adoption Insights</a></p>

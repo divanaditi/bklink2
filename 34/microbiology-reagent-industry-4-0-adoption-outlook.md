@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbiology-reagent-industry-40-adoption-outlook-ojgae/" target="_blank">Microbiology Reagent Industry 4.0 Adoption Outlook</a></p>

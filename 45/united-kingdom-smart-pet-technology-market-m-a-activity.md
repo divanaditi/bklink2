@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-smart-pet-technology-market-ma-activity-lxg2f/" target="_blank">United Kingdom Smart Pet Technology Market M&A Activity</a></p>

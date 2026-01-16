@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/strontium-sulfate-cas-7759-02-6-industry-40-adoption-cngaf/" target="_blank">Strontium Sulfate Cas 7759-02-6 Industry 4.0 Adoption Landscape</a></p>

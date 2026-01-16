@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semi-automatic-film-packing-machines-industry-jrhxf/" target="_blank">Semi-automatic Film Packing Machines Industry 4.0 Adoption Trends</a></p>

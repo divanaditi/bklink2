@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zirconium-nitrate-zirconyl-cas-12372-57-5-industry-65pnf/" target="_blank">Zirconium Nitrate (zirconyl) Cas 12372-57-5 Industry 4.0 Adoption Snapshot</a></p>

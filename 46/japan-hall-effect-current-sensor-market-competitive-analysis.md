@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-hall-effect-current-sensor-market-competitive-22rwf/" target="_blank">Japan Hall-effect Current Sensor Market Competitive Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-thermopile-infrared-detector-market-automation-313of/" target="_blank">Latin America Thermopile Infrared Detector Market Automation Quality Improvement</a></p>

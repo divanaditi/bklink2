@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-x-ray-container-vehicle-inspection-si1uf/" target="_blank">United States X-ray Container And Vehicle Inspection System Market Green Transition Dynamics</a></p>

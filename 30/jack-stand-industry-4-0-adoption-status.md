@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jack-stand-industry-40-adoption-status-marketscope360-mdtle/" target="_blank">Jack Stand Industry 4.0 Adoption Status</a></p>

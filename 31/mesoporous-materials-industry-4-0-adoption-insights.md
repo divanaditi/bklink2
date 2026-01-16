@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mesoporous-materials-industry-40-adoption-insights-kuzte/" target="_blank">Mesoporous Materials Industry 4.0 Adoption Insights</a></p>

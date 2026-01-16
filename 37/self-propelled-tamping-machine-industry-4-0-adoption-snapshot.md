@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-propelled-tamping-machine-industry-40-adoption-db5kf/" target="_blank">Self-propelled Tamping Machine Industry 4.0 Adoption Snapshot</a></p>

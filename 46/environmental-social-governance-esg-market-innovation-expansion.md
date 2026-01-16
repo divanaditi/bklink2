@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/environmental-social-governance-esg-market-innovation-expansion-885rf/" target="_blank">Environmental, Social & Governance (esg) Market Innovation Expansion</a></p>

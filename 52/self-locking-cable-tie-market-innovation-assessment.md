@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-locking-cable-tie-market-innovation-assessment-ww65e/" target="_blank">Self Locking Cable Tie Market Innovation Assessment</a></p>

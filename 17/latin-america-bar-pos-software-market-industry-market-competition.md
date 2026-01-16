@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-bar-pos-software-market-industry-ug9le/" target="_blank">Latin America Bar POS Software Market Industry Market Competition</a></p>

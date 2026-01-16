@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-semiconductors-military-aerospaces-market-7shlf/" target="_blank">Singapore Semiconductors In Military and Aerospaces Market Outlook and Implications</a></p>

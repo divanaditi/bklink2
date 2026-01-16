@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ct-colonography-industry-40-adoption-outlook-axusl-nexora-solutions-sgayf/" target="_blank">Ct Colonography Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-saas-based-crm-software-market-trajectory-bn8zf/" target="_blank">Brazil SaaS-based CRM Software Market Trajectory and Insights</a></p>

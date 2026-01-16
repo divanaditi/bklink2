@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lpg-freight-market-innovation-technology-adoption-ai-glow-capture-1r9ce/" target="_blank">Lpg Freight Market Innovation Technology Adoption</a></p>

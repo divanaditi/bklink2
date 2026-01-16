@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-bone-fixation-screws-industry-40-adoption-mwihf/" target="_blank">Titanium Bone Fixation Screws Industry 4.0 Adoption Outlook</a></p>

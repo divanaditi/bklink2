@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-lifting-beams-market-strategic-highlights-6szff/" target="_blank">Singapore Lifting Beams Market Strategic Market Highlights</a></p>

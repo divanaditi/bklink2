@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-call-center-ai-market-strategic-implications-krtrf/" target="_blank">Brazil Call Center AI Market Strategic Implications</a></p>

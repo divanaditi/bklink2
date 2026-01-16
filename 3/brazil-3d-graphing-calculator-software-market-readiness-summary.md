@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-3d-graphing-calculator-software-market-readiness-summary-kadif/" target="_blank">Brazil 3D Graphing Calculator Software Market Readiness Summary</a></p>

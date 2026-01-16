@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hfo-foam-blowing-agent-industry-40-adoption-puremarket-intelligence-bvvue/" target="_blank">Hfo Foam Blowing Agent Industry 4.0 Adoption</a></p>

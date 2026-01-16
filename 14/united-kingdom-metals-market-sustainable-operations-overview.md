@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-metals-market-sustainable-bnrje/" target="_blank">United Kingdom Metals Market Sustainable Operations Overview</a></p>

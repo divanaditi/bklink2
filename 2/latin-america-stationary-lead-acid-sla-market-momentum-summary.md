@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-stationary-lead-acid-sla-market-momentum-sn8pf/" target="_blank">Latin America Stationary Lead-Acid (SLA) Market Momentum Summary</a></p>

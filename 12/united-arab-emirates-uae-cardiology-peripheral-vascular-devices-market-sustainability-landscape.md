@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-cardiology-peripheral-xhv7f/" target="_blank">United Arab Emirates (UAE) Cardiology & Peripheral Vascular Devices Market Sustainability Landscape</a></p>

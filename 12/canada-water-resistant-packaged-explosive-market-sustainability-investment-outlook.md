@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-water-resistant-packaged-explosive-market-soanf/" target="_blank">Canada Water Resistant Packaged Explosive Market Sustainability Investment Outlook</a></p>

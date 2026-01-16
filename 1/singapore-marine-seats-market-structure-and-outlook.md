@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-marine-seats-market-structure-outlook-pa2ef/" target="_blank">Singapore Marine Seats Market Structure and Outlook</a></p>

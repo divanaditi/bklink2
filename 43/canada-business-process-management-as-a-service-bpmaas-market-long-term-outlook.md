@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-business-process-management-service-bpmaas-tcb2f/" target="_blank">Canada Business Process Management As A Service (bpmaas) Market Long-Term Outlook</a></p>

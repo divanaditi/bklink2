@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-special-acrylic-resin-market-environmental-cost-d0cef/" target="_blank">Japan Special Acrylic Resin Market Environmental Cost Structure</a></p>

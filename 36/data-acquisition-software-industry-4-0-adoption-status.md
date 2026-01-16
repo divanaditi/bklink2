@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-acquisition-software-industry-40-adoption-75xif/" target="_blank">Data Acquisition Software Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-low-temperature-cold-assembly-box-industry-0ts3f/" target="_blank">Ultra-low Temperature Cold Assembly Box Industry 4.0 Adoption Status</a></p>

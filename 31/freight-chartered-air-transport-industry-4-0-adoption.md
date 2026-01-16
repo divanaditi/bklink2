@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freight-chartered-air-transport-industry-40-adoption-ynqge/" target="_blank">Freight Chartered Air Transport Industry 4.0 Adoption</a></p>

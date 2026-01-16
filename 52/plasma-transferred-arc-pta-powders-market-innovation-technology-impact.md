@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plasma-transferred-arc-pta-powders-market-innovation-zbuje/" target="_blank">Plasma Transferred Arc (pta) Powders Market Innovation Technology Impact</a></p>

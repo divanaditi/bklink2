@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diode-pumped-thin-disc-laser-market-innovation-strategic-jbqyf/" target="_blank">Diode-pumped Thin-disc Laser Market Innovation Strategic Outlook</a></p>

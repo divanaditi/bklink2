@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-cryptocurrency-tax-software-market-opportunity-98xdf/" target="_blank">Canada Cryptocurrency Tax Software Market Opportunity Snapshot</a></p>

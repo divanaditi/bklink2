@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-table-tennis-robot-market-competitive-landscape-kaxoe/" target="_blank">Brazil Table Tennis Robot Market Competitive Landscape Snapshot</a></p>

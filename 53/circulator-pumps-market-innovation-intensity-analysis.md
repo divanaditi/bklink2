@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/circulator-pumps-market-innovation-intensity-analysis-rcbhf/" target="_blank">Circulator Pumps Market Innovation Intensity Analysis</a></p>

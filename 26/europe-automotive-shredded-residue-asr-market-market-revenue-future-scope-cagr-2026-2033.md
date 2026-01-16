@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-automotive-shredded-residue-asr-market-revenue-zwese/" target="_blank">Europe Automotive Shredded Residue (ASR) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

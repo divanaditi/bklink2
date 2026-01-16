@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-potency-active-pharmaceutical-ingredient-gizaf/" target="_blank">Europe High Potency Active Pharmaceutical Ingredient (HPAPI) Market Market Segments, Demand & CAGR 2026-2033</a></p>

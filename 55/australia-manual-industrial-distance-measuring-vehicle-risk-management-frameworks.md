@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-manual-industrial-distance-measuring-vehicle-risk-f93tf/" target="_blank">Australia Manual Industrial Distance Measuring Vehicle Risk Management Frameworks</a></p>

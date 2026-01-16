@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/healthcare-simulators-industry-40-market-adoption-2l5ne/" target="_blank">Healthcare Simulators Industry 4.0 Market Adoption</a></p>

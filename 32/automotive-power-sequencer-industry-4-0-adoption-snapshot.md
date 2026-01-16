@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-power-sequencer-industry-40-adoption-snapshot-nqsyf/" target="_blank">Automotive Power Sequencer Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-crop-micronutrient-market-strategic-klx2f/" target="_blank">Singapore Crop Micronutrient Market Strategic Market Rivalry</a></p>

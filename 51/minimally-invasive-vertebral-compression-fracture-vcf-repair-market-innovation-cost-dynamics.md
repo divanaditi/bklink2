@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/minimally-invasive-vertebral-compression-fracture-b2kxf/" target="_blank">Minimally Invasive Vertebral Compression Fracture (vcf) Repair Market Innovation Cost Dynamics</a></p>

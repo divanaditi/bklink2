@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-aftercare-service-industry-40-adoption-trends-bpvtf/" target="_blank">Pet Aftercare Service Industry 4.0 Adoption Trends</a></p>

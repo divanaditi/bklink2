@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-dinnerware-industry-40-adoption-snapshot-6uznf/" target="_blank">Plastic Dinnerware Industry 4.0 Adoption Snapshot</a></p>

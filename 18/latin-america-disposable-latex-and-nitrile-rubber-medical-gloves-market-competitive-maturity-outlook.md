@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-disposable-latex-nitrile-lride/" target="_blank">Latin America Disposable Latex and Nitrile Rubber Medical Gloves Market Competitive Maturity Outlook</a></p>

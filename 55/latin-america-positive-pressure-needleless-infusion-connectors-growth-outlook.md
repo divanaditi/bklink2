@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-positive-pressure-needleless-infusion-bk37f/" target="_blank">Latin America Positive-pressure Needleless Infusion Connectors Growth Outlook</a></p>

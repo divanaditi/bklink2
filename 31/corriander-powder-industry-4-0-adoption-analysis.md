@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/corriander-powder-industry-40-adoption-analysis-uqfwe/" target="_blank">Corriander Powder Industry 4.0 Adoption Analysis</a></p>

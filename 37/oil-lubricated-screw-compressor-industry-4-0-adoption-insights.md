@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oil-lubricated-screw-compressor-industry-40-adoption-ja5lf/" target="_blank">Oil Lubricated Screw Compressor Industry 4.0 Adoption Insights</a></p>

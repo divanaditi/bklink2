@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-bio-based-epoxy-resin-carbon-content-lectf/" target="_blank">Brazil Bio-based Epoxy Resin With Carbon Content Over 28% Industry Forecast</a></p>

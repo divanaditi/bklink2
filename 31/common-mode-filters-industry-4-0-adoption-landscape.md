@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/common-mode-filters-industry-40-adoption-landscape-lexexd-systems-hwu0e/" target="_blank">Common Mode Filters Industry 4.0 Adoption Landscape</a></p>

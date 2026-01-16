@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-sway-system-industry-40-adoption-outlook-mjc6f/" target="_blank">Anti-sway System Industry 4.0 Adoption Outlook</a></p>

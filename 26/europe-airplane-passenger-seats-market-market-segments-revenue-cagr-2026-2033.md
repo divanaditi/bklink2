@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-airplane-passenger-seats-market-segments-rlmle/" target="_blank">Europe Airplane Passenger Seats Market Market Segments, Revenue & CAGR 2026-2033</a></p>

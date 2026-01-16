@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-crypto-mining-platform-y0nwf/" target="_blank">Latin America Crypto Mining Platform Competitive Advantage Levers</a></p>

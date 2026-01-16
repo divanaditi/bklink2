@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solid-white-film-market-landscape-overview-vdywf/" target="_blank">Latin America Solid White Film Market Landscape Overview</a></p>

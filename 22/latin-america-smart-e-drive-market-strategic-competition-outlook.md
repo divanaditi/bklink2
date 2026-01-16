@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-e-drive-market-strategic-pynsf/" target="_blank">Latin America Smart e-Drive Market Strategic Competition Outlook</a></p>

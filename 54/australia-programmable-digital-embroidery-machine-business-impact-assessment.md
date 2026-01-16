@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-programmable-digital-embroidery-machine-whobf/" target="_blank">Australia Programmable Digital Embroidery Machine Business Impact Assessment</a></p>

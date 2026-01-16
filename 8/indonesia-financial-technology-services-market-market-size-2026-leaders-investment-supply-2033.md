@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indonesia-financial-technology-services-market-size-2026-leaders-hymye/" target="_blank">Indonesia Financial Technology Services Market Market Size 2026 | Leaders, Investment & Supply 2033</a></p>

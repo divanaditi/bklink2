@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/amino-sugar-professional-industry-40-adoption-s9kdf/" target="_blank">Amino Sugar Professional Industry 4.0 Adoption Analysis</a></p>

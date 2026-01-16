@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/logic-level-translator-industry-40-adoption-benchmark-gm8uc/" target="_blank">Logic Level Translator Industry 4.0 Adoption Benchmark</a></p>

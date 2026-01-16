@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hydroxypinacolone-retinoate-hpr-market-1f8wf/" target="_blank">Latin America Hydroxypinacolone Retinoate HPR Market Intelligence Overview</a></p>

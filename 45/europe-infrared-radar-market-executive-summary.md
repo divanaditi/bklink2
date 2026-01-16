@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-infrared-radar-market-executive-summary-etilf/" target="_blank">Europe Infrared Radar Market Executive Summary</a></p>

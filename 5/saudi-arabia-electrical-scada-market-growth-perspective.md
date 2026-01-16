@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-electrical-scada-market-growth-uecff/" target="_blank">Saudi Arabia Electrical SCADA Market Growth Perspective</a></p>

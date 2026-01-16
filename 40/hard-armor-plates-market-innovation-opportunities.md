@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hard-armor-plates-market-innovation-opportunities-kynoe/" target="_blank">Hard Armor Plates Market Innovation Opportunities</a></p>

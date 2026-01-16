@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harvester-transmissions-industry-40-adoption-a7yif/" target="_blank">Harvester Transmissions Industry 4.0 Adoption Snapshot</a></p>

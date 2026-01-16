@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sheet-metal-equipment-market-industry-3tp6f/" target="_blank">Latin America Sheet Metal Equipment Market Industry Competitive Configuration</a></p>

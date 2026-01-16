@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/workplace-safety-systems-industry-40-adoption-snapshot-aplvf/" target="_blank">Workplace Safety Systems Industry 4.0 Adoption Snapshot</a></p>

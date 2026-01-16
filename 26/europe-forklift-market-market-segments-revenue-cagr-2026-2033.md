@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-forklift-market-segments-revenue-wm2qe/" target="_blank">Europe Forklift Market Market Segments, Revenue & CAGR 2026-2033</a></p>

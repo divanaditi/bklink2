@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/contactless-ic-card-chip-industry-40-market-adoption-vmpke/" target="_blank">Contactless Ic Card Chip Industry 4.0 Market Adoption</a></p>

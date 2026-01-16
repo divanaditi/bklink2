@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-guanidine-nitrate-cas-506-93-4-market-4t6jf/" target="_blank">South Korea Guanidine Nitrate (CAS 506-93-4) Market Competitive Framework Overview</a></p>

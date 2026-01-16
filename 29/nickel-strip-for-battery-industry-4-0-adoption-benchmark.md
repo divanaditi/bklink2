@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nickel-strip-battery-industry-40-adoption-benchmark-wwlkf/" target="_blank">Nickel Strip For Battery Industry 4.0 Adoption Benchmark</a></p>

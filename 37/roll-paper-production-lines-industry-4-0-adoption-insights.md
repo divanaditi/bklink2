@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/roll-paper-production-lines-industry-40-adoption-insights-hmhof/" target="_blank">Roll Paper Production Lines Industry 4.0 Adoption Insights</a></p>

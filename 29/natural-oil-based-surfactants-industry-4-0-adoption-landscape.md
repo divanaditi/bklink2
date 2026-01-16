@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-oil-based-surfactants-industry-40-adoption-pkvsf/" target="_blank">Natural Oil Based Surfactants Industry 4.0 Adoption Landscape</a></p>

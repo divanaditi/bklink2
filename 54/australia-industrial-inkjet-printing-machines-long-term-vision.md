@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-inkjet-printing-machines-long-term-vision-kvh8f/" target="_blank">Australia Industrial Inkjet Printing Machines Long-Term Vision</a></p>

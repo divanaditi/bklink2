@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-aged-care-services-market-strategic-industry-a6ote/" target="_blank">Latin America Aged Care Services Market Strategic Industry Rivalry</a></p>

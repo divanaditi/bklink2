@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-patient-positioning-equipment-market-zvsme/" target="_blank">South Korea Patient Positioning Equipment Market AI Competitive Landscape</a></p>

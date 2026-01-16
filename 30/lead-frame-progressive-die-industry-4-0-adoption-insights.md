@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lead-frame-progressive-die-industry-40-adoption-2orzf/" target="_blank">Lead Frame Progressive Die Industry 4.0 Adoption Insights</a></p>

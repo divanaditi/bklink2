@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/personal-sound-amplification-product-psap-industry-n6wzf/" target="_blank">Personal Sound Amplification Product (psap) Industry 4.0 Adoption Trends</a></p>

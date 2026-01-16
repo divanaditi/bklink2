@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/norway-used-car-market-size-2026-risk-roi-brands-2033-jyd1e/" target="_blank">Norway Used Car Market Market Size 2026 | Risk, ROI & Brands 2033</a></p>

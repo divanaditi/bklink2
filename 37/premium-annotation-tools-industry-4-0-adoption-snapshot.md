@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/premium-annotation-tools-industry-40-adoption-snapshot-ythvf/" target="_blank">Premium Annotation Tools Industry 4.0 Adoption Snapshot</a></p>

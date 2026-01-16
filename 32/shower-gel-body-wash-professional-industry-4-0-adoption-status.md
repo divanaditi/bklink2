@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shower-gel-body-wash-professional-industry-40-ejtzf/" target="_blank">Shower Gel (body Wash) Professional Industry 4.0 Adoption Status</a></p>

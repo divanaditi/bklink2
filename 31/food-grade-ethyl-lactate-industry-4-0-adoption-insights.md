@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-ethyl-lactate-industry-40-adoption-eif6e/" target="_blank">Food Grade Ethyl Lactate Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-digital-supply-chain-dsc-market-competitive-ksffe/" target="_blank">Australia Digital Supply Chain (DSC) Market Competitive Environment Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-4-fluorobenzoylpiperidine-hydrochloride-cas-25519-78-2-vttbf/" target="_blank">4-(4-fluorobenzoyl)piperidine Hydrochloride Cas 25519-78-2 Industry 4.0 Adoption Status</a></p>

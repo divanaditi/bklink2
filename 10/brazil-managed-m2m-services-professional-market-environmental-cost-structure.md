@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-managed-m2m-services-professional-market-dpvlf/" target="_blank">Brazil Managed M2m Services Professional Market Environmental Cost Structure</a></p>

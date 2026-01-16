@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sterilization-equipment-supplies-ytdcf/" target="_blank">Latin America Sterilization Equipment and Supplies Market Industry Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-data-backup-recovery-market-outlook-sddaf/" target="_blank">Brazil Data Backup and Recovery Market Outlook and Strategy</a></p>

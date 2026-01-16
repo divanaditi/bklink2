@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-wire-rope-sling-market-structure-rngsf/" target="_blank">Latin America Wire Rope Sling Market Structure Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-thermal-imaging-cameras-drone-market-afz0f/" target="_blank">United Kingdom Thermal Imaging Cameras For Drone Market End-User Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spectrum-therapy-instrument-industry-40-adoption-qmyhf/" target="_blank">Spectrum Therapy Instrument Industry 4.0 Adoption Analysis</a></p>

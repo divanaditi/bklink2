@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-calibration-software-market-power-analysis-z6jpe/" target="_blank">Australia Calibration Software Market Power Analysis</a></p>

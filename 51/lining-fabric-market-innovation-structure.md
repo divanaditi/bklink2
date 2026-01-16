@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lining-fabric-market-innovation-structure-future-trends-research-bascf/" target="_blank">Lining Fabric Market Innovation Structure</a></p>

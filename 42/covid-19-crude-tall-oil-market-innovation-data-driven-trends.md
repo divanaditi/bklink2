@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-crude-tall-oil-market-innovation-data-driven-hjs4f/" target="_blank">Covid-19 Crude Tall Oil Market Innovation Data-Driven Trends</a></p>

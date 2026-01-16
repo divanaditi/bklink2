@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-pantograph-market-snapshot-highlights-jlyzf/" target="_blank">Middle East and Africa Pantograph Market Snapshot and Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cea-test-kits-industry-40-adoption-landscape-hztif/" target="_blank">Cea Test Kits Industry 4.0 Adoption Landscape</a></p>

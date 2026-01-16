@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/impact-printer-market-innovation-technology-trends-ny7rf/" target="_blank">Impact Printer Market Innovation Technology Trends</a></p>

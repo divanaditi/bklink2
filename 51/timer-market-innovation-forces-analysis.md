@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/timer-market-innovation-forces-analysis-marketvantage-analytics-xdxzf/" target="_blank">Timer Market Innovation Forces Analysis</a></p>

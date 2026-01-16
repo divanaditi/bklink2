@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-time-series-intelligence-software-market-ousuf/" target="_blank">Brazil Time Series Intelligence Software Market Executive Market Brief</a></p>

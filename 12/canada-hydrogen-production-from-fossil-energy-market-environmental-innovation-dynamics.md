@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-hydrogen-production-from-fossil-energy-market-zgr0f/" target="_blank">Canada Hydrogen Production From Fossil Energy Market Environmental Innovation Dynamics</a></p>

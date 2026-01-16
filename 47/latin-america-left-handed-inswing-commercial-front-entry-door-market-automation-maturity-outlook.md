@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-left-handed-inswing-commercial-ff7ve/" target="_blank">Latin America Left handed Inswing Commercial Front Entry Door Market Automation Maturity Outlook</a></p>

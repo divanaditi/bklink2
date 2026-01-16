@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-suction-units-industry-40-adoption-status-oeoff/" target="_blank">Medical Suction Units Industry 4.0 Adoption Status</a></p>

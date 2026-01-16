@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyester-capacitor-market-innovation-readiness-obo1e/" target="_blank">Polyester Capacitor Market Innovation Readiness</a></p>

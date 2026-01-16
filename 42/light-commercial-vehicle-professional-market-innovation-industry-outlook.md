@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/light-commercial-vehicle-professional-market-dar4f/" target="_blank">Light Commercial Vehicle Professional Market Innovation Industry Outlook</a></p>

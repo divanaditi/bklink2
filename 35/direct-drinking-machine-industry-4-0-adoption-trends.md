@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/direct-drinking-machine-industry-40-adoption-trends-knowledge-ideas-jlwgf/" target="_blank">Direct Drinking Machine Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/upright-cannulae-industry-40-market-adoption-datasense-ideas-z3arc/" target="_blank">Upright Cannulae Industry 4.0 Market Adoption</a></p>

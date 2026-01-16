@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-phenoxyaniline-industry-40-adoption-benchmark-8r7he/" target="_blank">4-phenoxyaniline Industry 4.0 Adoption Benchmark</a></p>

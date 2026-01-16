@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/truck-fridge-industry-40-adoption-xss7f/" target="_blank">Truck Fridge Industry 4.0 Adoption</a></p>

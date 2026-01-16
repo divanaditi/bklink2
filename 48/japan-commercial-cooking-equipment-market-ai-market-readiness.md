@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-commercial-cooking-equipment-market-ai-readiness-s9xzf/" target="_blank">Japan Commercial Cooking Equipment Market AI Market Readiness</a></p>

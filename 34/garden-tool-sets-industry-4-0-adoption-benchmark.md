@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/garden-tool-sets-industry-40-adoption-benchmark-64aye/" target="_blank">Garden Tool Sets Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-tubular-stranding-closing-undof/" target="_blank">Singapore Tubular Stranding and Closing Machine Market Executive Market Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemorrhoid-therapy-devices-industry-40-adoption-67bdf/" target="_blank">Hemorrhoid Therapy Devices Industry 4.0 Adoption Status</a></p>

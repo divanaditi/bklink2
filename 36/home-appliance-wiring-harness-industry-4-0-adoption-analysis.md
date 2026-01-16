@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/home-appliance-wiring-harness-industry-40-rqtne/" target="_blank">Home Appliance Wiring Harness Industry 4.0 Adoption Analysis</a></p>

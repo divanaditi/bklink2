@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spear-shaped-dissection-needles-industry-40-adoption-am8mf/" target="_blank">Spear Shaped Dissection Needles Industry 4.0 Adoption Insights</a></p>

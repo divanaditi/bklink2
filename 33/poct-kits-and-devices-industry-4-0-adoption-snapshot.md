@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/poct-kits-devices-industry-40-adoption-42zyf/" target="_blank">Poct Kits And Devices Industry 4.0 Adoption Snapshot</a></p>

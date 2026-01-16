@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/audio-industry-40-adoption-status-ivory-prism-ventures-hmjpf/" target="_blank">Audio Industry 4.0 Adoption Status</a></p>

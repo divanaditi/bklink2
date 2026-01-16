@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/precision-cancer-imaging-industry-40-adoption-qnelf/" target="_blank">Precision Cancer Imaging Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-2019-ncov-detection-kit-market-segments-demand-r1caf/" target="_blank">Europe 2019-nCov Detection Kit Market Market Segments, Demand & CAGR 2026-2033</a></p>

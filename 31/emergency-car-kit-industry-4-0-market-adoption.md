@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-car-kit-industry-40-market-adoption-ecezf/" target="_blank">Emergency Car Kit Industry 4.0 Market Adoption</a></p>

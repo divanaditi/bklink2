@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-rapid-diagnostic-tests-industry-40-adoption-oowxf/" target="_blank">Veterinary Rapid Diagnostic Tests Industry 4.0 Adoption Outlook</a></p>

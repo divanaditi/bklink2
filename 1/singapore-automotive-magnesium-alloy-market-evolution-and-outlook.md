@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-magnesium-alloy-market-oucif/" target="_blank">Singapore Automotive Magnesium Alloy Market Evolution and Outlook</a></p>

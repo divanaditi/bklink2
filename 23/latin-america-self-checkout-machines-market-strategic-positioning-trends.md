@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-self-checkout-machines-market-strategic-m8kqf/" target="_blank">Latin America Self checkout Machines Market Strategic Positioning Trends</a></p>

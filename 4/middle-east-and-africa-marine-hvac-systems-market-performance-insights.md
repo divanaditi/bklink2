@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-marine-hvac-systems-market-khuif/" target="_blank">Middle East and Africa Marine HVAC Systems Market Performance Insights</a></p>

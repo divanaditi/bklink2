@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-location-intelligence-business-market-momentum-g6dzf/" target="_blank">Brazil Location Intelligence & Business Intelligence Market Momentum Summary</a></p>

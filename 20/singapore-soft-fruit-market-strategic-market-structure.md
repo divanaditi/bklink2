@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-soft-fruit-market-strategic-structure-yx6cf/" target="_blank">Singapore Soft Fruit Market Strategic Market Structure</a></p>

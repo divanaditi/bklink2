@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-yoga-pilates-studio-software-market-automation-ooatf/" target="_blank">Singapore Yoga and Pilates Studio Software Market Automation Maturity Outlook</a></p>

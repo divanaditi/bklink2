@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-rice-protein-based-infant-formula-market-automation-pcoqf/" target="_blank">Japan Rice Protein Based Infant Formula Market Automation Technology Outlook</a></p>

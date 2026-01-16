@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulation-fireproof-materials-industry-40-adoption-insights-urhnf/" target="_blank">Insulation And Fireproof Materials Industry 4.0 Adoption Insights</a></p>

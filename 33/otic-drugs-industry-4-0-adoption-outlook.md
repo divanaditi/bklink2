@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/otic-drugs-industry-40-adoption-outlook-fmusf/" target="_blank">Otic Drugs Industry 4.0 Adoption Outlook</a></p>

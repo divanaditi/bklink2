@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fixed-oils-industry-40-adoption-coral-star-innovations-ljpkf/" target="_blank">Fixed Oils Industry 4.0 Adoption</a></p>

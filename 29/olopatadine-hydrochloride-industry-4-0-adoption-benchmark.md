@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/olopatadine-hydrochloride-industry-40-adoption-cjwcf/" target="_blank">Olopatadine Hydrochloride Industry 4.0 Adoption Benchmark</a></p>

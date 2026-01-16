@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/real-time-transformer-monitoring-system-industry-40-adoption-zcjxf/" target="_blank">Real-time Transformer Monitoring System Industry 4.0 Adoption</a></p>

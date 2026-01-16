@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-litigation-crowdfunding-platform-professional-pdlfe/" target="_blank">Commercial Litigation Crowdfunding Platform Professional Market Innovation Cost Dynamics</a></p>

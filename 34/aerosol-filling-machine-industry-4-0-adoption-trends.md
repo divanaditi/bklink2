@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerosol-filling-machine-industry-40-adoption-yjmaf/" target="_blank">Aerosol Filling Machine Industry 4.0 Adoption Trends</a></p>

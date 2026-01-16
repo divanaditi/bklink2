@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/clarified-rice-syrup-industry-40-adoption-snapshot-7jd0e/" target="_blank">Clarified Rice Syrup Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-direct-renin-inhibitors-dris-market-industry-wrbde/" target="_blank">Latin America Direct Renin Inhibitors DRIs Market Industry Competition Mapping</a></p>

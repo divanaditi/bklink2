@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-dual-fuel-forklift-truck-market-carbon-dblbe/" target="_blank">Germany Dual Fuel Forklift Truck Market Carbon Footprint Outlook</a></p>

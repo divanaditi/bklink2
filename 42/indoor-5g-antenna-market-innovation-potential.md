@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-5g-antenna-market-innovation-potential-pulsecheck-research-ntjdf/" target="_blank">Indoor 5g Antenna Market Innovation Potential</a></p>

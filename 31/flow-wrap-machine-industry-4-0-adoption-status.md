@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flow-wrap-machine-industry-40-adoption-status-peak-brand-growth-p8tve/" target="_blank">Flow Wrap Machine Industry 4.0 Adoption Status</a></p>

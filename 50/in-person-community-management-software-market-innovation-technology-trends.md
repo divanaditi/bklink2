@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/in-person-community-management-software-qm1ve/" target="_blank">In-person Community Management Software Market Innovation Technology Trends</a></p>

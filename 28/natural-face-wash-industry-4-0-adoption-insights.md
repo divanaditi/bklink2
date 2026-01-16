@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-face-wash-industry-40-adoption-insights-xurjf/" target="_blank">Natural Face Wash Industry 4.0 Adoption Insights</a></p>

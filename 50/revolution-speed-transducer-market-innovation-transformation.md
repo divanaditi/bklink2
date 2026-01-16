@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/revolution-speed-transducer-market-innovation-transformation-nhtne/" target="_blank">Revolution Speed Transducer Market Innovation Transformation</a></p>

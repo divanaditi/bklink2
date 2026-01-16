@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-powered-vehicles-market-innovation-operational-di50f/" target="_blank">Air Powered Vehicles Market Innovation Operational Impact</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-rapid-deployment-shelters-rds-market-revenue-drp9f/" target="_blank">Europe Rapid Deployment Shelters (RDS) Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

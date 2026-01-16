@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-computed-tomography-equipment-bjowf/" target="_blank">Latin America Industrial Computed Tomography Equipment Market Strategic Market Landscape</a></p>

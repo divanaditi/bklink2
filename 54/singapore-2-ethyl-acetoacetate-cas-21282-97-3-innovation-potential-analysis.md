@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-2-ethyl-acetoacetate-cas-21282-97-3-innovation-1twpc/" target="_blank">Singapore 2- Ethyl Acetoacetate Cas 21282-97-3 Innovation Potential Analysis</a></p>

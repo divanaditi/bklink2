@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ev-charging-technology-market-innovation-barriers-g7gzf/" target="_blank">Ev Charging Technology Market Innovation Barriers</a></p>

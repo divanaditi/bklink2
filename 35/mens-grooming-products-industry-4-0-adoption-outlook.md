@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mens-grooming-products-industry-40-adoption-outlook-aovue/" target="_blank">Mens Grooming Products Industry 4.0 Adoption Outlook</a></p>

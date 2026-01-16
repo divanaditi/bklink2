@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multifunctional-electric-electronically-controlled-9aoaf/" target="_blank">Multifunctional Electric Electronically Controlled Therapeutic Ventilator Market Innovation Regulatory Impact</a></p>

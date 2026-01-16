@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-electronic-sphygmomanometer-7yate/" target="_blank">Latin America Intelligent Electronic Sphygmomanometer Market Industry Competitive Landscape</a></p>

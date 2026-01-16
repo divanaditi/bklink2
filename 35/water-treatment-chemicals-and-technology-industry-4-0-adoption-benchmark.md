@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/water-treatment-chemicals-technology-industry-fufge/" target="_blank">Water Treatment Chemicals And Technology Industry 4.0 Adoption Benchmark</a></p>

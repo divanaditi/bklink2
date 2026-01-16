@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fresh-packaged-asparagus-industry-40-adoption-full-funnel-experts-uv2se/" target="_blank">Fresh And Packaged Asparagus Industry 4.0 Adoption</a></p>

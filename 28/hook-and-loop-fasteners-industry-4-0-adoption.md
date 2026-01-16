@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hook-and-loop-fasteners-industry-40-adoption-m3cif/" target="_blank">Hook-and-loop Fasteners Industry 4.0 Adoption</a></p>

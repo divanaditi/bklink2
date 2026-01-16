@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/law-firm-crm-software-industry-40-adoption-quantyns-dynamics-xqpmf/" target="_blank">Law Firm Crm Software Industry 4.0 Adoption</a></p>

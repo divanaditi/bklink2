@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-palm-bladder-scanner-pbs-market-strategic-a2lpe/" target="_blank">Latin America Palm Bladder Scanner (PBS) Market Strategic Rivalry Outlook</a></p>

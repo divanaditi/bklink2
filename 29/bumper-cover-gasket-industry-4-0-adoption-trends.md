@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bumper-cover-gasket-industry-40-adoption-trends-crimson-tidal-labs-qz0qf/" target="_blank">Bumper Cover Gasket Industry 4.0 Adoption Trends</a></p>

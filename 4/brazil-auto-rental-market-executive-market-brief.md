@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-auto-rental-market-executive-brief-insightful-analyst-market-1upkf/" target="_blank">Brazil Auto Rental Market Executive Market Brief</a></p>

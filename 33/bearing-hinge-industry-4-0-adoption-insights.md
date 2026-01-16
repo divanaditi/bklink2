@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bearing-hinge-industry-40-adoption-insights-rnlgf/" target="_blank">Bearing Hinge Industry 4.0 Adoption Insights</a></p>

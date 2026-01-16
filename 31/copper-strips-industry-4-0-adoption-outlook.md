@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/copper-strips-industry-40-adoption-outlook-nettrend-analytics-a5ste/" target="_blank">Copper Strips Industry 4.0 Adoption Outlook</a></p>

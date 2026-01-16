@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-radomes-industry-40-adoption-outlook-lexexk-network-stl6f/" target="_blank">Aerospace Radomes Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-residential-elevators-market-strategic-rivalry-v34cf/" target="_blank">Latin America Residential Elevators Market Strategic Market Rivalry</a></p>

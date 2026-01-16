@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mine-dispatching-communication-system-industry-40-adoption-f2sif/" target="_blank">Mine Dispatching Communication System Industry 4.0 Adoption Analysis</a></p>

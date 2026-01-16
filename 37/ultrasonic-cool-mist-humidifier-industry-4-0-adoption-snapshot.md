@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultrasonic-cool-mist-humidifier-industry-xzqtf/" target="_blank">Ultrasonic Cool Mist Humidifier Industry 4.0 Adoption Snapshot</a></p>

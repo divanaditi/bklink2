@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/independently-made-tabletop-role-playing-game-ttrpg-ntwof/" target="_blank">Independently Made Tabletop Role-playing Game (ttrpg) Industry 4.0 Adoption Analysis</a></p>

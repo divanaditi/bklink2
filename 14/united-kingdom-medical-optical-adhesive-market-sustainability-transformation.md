@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-medical-optical-adhesive-market-rr0se/" target="_blank">United Kingdom Medical Optical Adhesive Market Sustainability Transformation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graphic-films-market-innovation-integration-outlook-l7hxf/" target="_blank">Graphic Films Market Innovation Integration Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pneumatic-shock-damper-industry-40-adoption-status-gijnf/" target="_blank">Pneumatic Shock Damper Industry 4.0 Adoption Status</a></p>

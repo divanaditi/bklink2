@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-cleaning-wiper-industry-40-adoption-lpynf/" target="_blank">Semiconductor Cleaning Wiper Industry 4.0 Adoption Trends</a></p>

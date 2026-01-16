@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydrocarbon-tester-industry-40-adoption-analysis-knowledgetracks-2ghbf/" target="_blank">Hydrocarbon Tester Industry 4.0 Adoption Analysis</a></p>

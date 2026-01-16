@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-polycarboxylate-superplasticizer-market-7pzyf/" target="_blank">Singapore Polycarboxylate Superplasticizer Market Performance Insights</a></p>

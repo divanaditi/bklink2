@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/programmable-frequency-divider-industry-40-adoption-i8k3f/" target="_blank">Programmable Frequency Divider Industry 4.0 Adoption Analysis</a></p>

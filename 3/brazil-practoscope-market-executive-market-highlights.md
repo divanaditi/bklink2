@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-practoscope-market-executive-highlights-lexexn-nexal-network-owb3f/" target="_blank">Brazil Practoscope Market Executive Market Highlights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modular-motorcycle-helmets-industry-40-adoption-w2uye/" target="_blank">Modular Motorcycle Helmets Industry 4.0 Adoption Benchmark</a></p>

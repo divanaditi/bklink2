@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/two-wheeled-vehicle-tires-industry-40-market-adoption-r77cf/" target="_blank">Two-wheeled Vehicle Tires Industry 4.0 Market Adoption</a></p>

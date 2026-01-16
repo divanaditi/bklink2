@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/implantable-ventricular-assist-device-market-innovation-odfaf/" target="_blank">Implantable Ventricular Assist Device Market Innovation Outlook</a></p>

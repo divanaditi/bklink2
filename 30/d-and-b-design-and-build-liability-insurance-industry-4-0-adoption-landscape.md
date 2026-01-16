@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/d-b-design-build-liability-insurance-industry-v9zpf/" target="_blank">D And B (design And Build) Liability Insurance Industry 4.0 Adoption Landscape</a></p>

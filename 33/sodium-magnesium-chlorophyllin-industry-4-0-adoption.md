@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sodium-magnesium-chlorophyllin-industry-dc7ff/" target="_blank">Sodium Magnesium Chlorophyllin Industry 4.0 Adoption</a></p>

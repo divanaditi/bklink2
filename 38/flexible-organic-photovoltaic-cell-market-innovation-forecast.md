@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-organic-photovoltaic-cell-market-innovation-7bvuf/" target="_blank">Flexible Organic Photovoltaic Cell Market Innovation Forecast</a></p>

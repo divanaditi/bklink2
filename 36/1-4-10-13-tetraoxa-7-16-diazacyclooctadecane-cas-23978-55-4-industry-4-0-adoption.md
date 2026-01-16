@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/141013-tetraoxa-716-diazacyclooctadecane-cas-st6tf/" target="_blank">1,4,10,13-tetraoxa-7,16-diazacyclooctadecane Cas 23978-55-4 Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/talent-relationship-management-industry-40-market-bm1kf/" target="_blank">Talent Relationship Management Industry 4.0 Market Adoption</a></p>

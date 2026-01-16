@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hvdc-devices-industry-40-adoption-status-research-hub-x-mgjwe/" target="_blank">Hvdc Devices Industry 4.0 Adoption Status</a></p>

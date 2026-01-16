@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-enterprise-high-productivity-application-1v0ve/" target="_blank">Latin America Enterprise High-Productivity Application Platform Market Competitive Positioning</a></p>

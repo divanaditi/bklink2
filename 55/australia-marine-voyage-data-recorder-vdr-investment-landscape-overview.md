@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-marine-voyage-data-recorder-vdr-investment-np20f/" target="_blank">Australia Marine Voyage Data Recorder (vdr) Investment Landscape Overview</a></p>

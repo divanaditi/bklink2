@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emission-spectrometer-industry-40-adoption-landscape-9enzf/" target="_blank">Emission Spectrometer Industry 4.0 Adoption Landscape</a></p>

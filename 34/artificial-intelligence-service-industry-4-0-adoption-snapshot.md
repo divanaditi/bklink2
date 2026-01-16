@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/artificial-intelligence-service-industry-40-adoption-snapshot-8gw2e/" target="_blank">Artificial Intelligence Service Industry 4.0 Adoption Snapshot</a></p>

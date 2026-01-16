@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-vibration-welding-market-positioning-vfbsf/" target="_blank">Latin America Vibration Welding Market Positioning Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-cooled-turbine-generator-industry-40-adoption-lexext-network-kfg4e/" target="_blank">Air Cooled Turbine Generator Industry 4.0 Adoption</a></p>

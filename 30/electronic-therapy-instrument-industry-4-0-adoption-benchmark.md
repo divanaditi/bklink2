@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-therapy-instrument-industry-40-adoption-knzvf/" target="_blank">Electronic Therapy Instrument Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-transportation-predictive-analytics-simulation-u3jgf/" target="_blank">South Korea Transportation Predictive Analytics And Simulation Industry Market Green Growth Trajectory</a></p>

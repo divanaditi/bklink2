@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-terminal-automation-oil-gas-market-industry-kfnme/" target="_blank">Brazil Terminal Automation in Oil and Gas Market Industry Rivalry Analysis</a></p>

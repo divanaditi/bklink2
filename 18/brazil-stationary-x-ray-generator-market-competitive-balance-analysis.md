@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-stationary-x-ray-generator-market-2a5de/" target="_blank">Brazil Stationary X-ray Generator Market Competitive Balance Analysis</a></p>

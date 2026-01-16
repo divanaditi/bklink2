@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flying-car-battery-industry-40-adoption-outlook-a9lgf/" target="_blank">Flying Car Battery Industry 4.0 Adoption Outlook</a></p>

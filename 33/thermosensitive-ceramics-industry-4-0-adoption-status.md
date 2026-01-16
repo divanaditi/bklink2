@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermosensitive-ceramics-industry-40-adoption-1yi5c/" target="_blank">Thermosensitive Ceramics Industry 4.0 Adoption Status</a></p>

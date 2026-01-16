@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-orthodontic-tension-spring-industry-40-adoption-u1wjf/" target="_blank">Dental Orthodontic Tension Spring Industry 4.0 Adoption Benchmark</a></p>

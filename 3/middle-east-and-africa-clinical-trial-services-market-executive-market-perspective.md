@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-clinical-trial-services-market-executive-r7q7f/" target="_blank">Middle East and Africa Clinical Trial Services Market Executive Market Perspective</a></p>

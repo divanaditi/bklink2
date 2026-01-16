@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tank-inspection-service-industry-40-adoption-trends-0eu4f/" target="_blank">Tank Inspection Service Industry 4.0 Adoption Trends</a></p>

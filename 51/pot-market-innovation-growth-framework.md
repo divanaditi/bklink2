@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pot-market-innovation-growth-framework-marketinsights360-pyl4f/" target="_blank">Pot Market Innovation Growth Framework</a></p>

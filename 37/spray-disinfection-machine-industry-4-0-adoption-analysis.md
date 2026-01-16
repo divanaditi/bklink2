@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spray-disinfection-machine-industry-40-adoption-analysis-wvzgf/" target="_blank">Spray Disinfection Machine Industry 4.0 Adoption Analysis</a></p>

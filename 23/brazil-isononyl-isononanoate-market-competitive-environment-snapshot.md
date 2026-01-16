@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-isononyl-isononanoate-market-competitive-0bnyf/" target="_blank">Brazil Isononyl Isononanoate Market Competitive Environment Snapshot</a></p>

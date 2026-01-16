@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rebound-hammer-industry-40-adoption-trends-deep-data-insights-x8ytf/" target="_blank">Rebound Hammer Industry 4.0 Adoption Trends</a></p>

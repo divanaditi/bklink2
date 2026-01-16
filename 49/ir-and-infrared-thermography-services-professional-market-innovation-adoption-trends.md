@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ir-infrared-thermography-services-professional-market-vifxf/" target="_blank">Ir And Infrared Thermography Services Professional Market Innovation Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-geographic-information-systems-market-green-transition-ukcyf/" target="_blank">Malaysia Geographic Information Systems Market Green Transition Dynamics</a></p>

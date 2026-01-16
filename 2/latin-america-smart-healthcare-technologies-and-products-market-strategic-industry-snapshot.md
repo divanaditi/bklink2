@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-healthcare-technologies-products-u5h0f/" target="_blank">Latin America Smart Healthcare Technologies and Products Market Strategic Industry Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ip68-projector-industry-40-adoption-insights-modern-catchy-rnuuf/" target="_blank">Ip68 Projector Industry 4.0 Adoption Insights</a></p>

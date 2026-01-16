@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rugged-embedded-systems-oil-gas-market-industry-overview-qohgf/" target="_blank">Brazil Rugged Embedded Systems in Oil and Gas Market Industry Overview and Insights</a></p>

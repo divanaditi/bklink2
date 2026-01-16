@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mitiglinide-calcium-hydrate-cas-207844-01-7-vdupf/" target="_blank">Mitiglinide Calcium Hydrate (cas 207844-01-7) Industry 4.0 Adoption Analysis</a></p>

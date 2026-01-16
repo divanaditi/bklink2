@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-quality-lifecycle-management-software-market-aqepe/" target="_blank">Australia Quality Lifecycle Management Software Market Control Dynamics</a></p>

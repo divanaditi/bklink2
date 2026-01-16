@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hadoop-as-a-service-haas-market-innovation-technology-outlook-rf6ie/" target="_blank">Hadoop-as-a-service (haas) Market Innovation Technology Outlook</a></p>

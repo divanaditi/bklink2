@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gas-cabinet-industry-40-market-adoption-researchgrove-gjcwe/" target="_blank">Gas Cabinet Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rgn-259-market-innovation-barriers-lexexc-holdings-xx3ze/" target="_blank">Rgn-259 Market Innovation Barriers</a></p>

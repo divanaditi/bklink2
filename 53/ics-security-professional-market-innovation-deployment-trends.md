@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ics-security-professional-market-innovation-ur7if/" target="_blank">Ics Security Professional Market Innovation Deployment Trends</a></p>

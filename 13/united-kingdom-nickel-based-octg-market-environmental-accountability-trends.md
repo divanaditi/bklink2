@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-nickel-based-octg-market-5c9le/" target="_blank">United Kingdom Nickel Based Octg Market Environmental Accountability Trends</a></p>

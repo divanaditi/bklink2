@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-universal-upper-limb-solution-industry-qb5jf/" target="_blank">Latin America Universal Upper Limb Solution Industry Challenges Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-4k-ultra-high-definition-uhd-technologies-b3rpe/" target="_blank">Latin America 4k Ultra-High Definition (UHD) Technologies Market Industry Competitive Intensity</a></p>

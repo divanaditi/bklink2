@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-sealant-industry-40-adoption-benchmark-quantynd-group-ozi4f/" target="_blank">Silicone Sealant Industry 4.0 Adoption Benchmark</a></p>

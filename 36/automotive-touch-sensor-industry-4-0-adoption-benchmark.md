@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-touch-sensor-industry-40-adoption-hdq4f/" target="_blank">Automotive Touch Sensor Industry 4.0 Adoption Benchmark</a></p>

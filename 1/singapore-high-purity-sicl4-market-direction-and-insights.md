@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-purity-sicl4-market-direction-wig9f/" target="_blank">Singapore High Purity SiCl4 Market Direction and Insights</a></p>

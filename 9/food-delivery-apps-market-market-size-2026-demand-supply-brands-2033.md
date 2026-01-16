@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-delivery-apps-market-size-2026-demand-supply-brands-pemve/" target="_blank">Food Delivery Apps Market Market Size 2026 | Demand, Supply & Brands 2033</a></p>

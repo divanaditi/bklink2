@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automotive-magnet-switch-market-signals-piolf/" target="_blank">Singapore Automotive Magnet Switch Market Signals Summary</a></p>

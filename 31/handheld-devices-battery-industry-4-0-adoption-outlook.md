@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-devices-battery-industry-40-adoption-outlook-xwxee/" target="_blank">Handheld Devices Battery Industry 4.0 Adoption Outlook</a></p>

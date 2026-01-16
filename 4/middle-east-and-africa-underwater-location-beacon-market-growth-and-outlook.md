@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-underwater-location-beacon-market-growth-yxjsf/" target="_blank">Middle East and Africa Underwater Location Beacon Market Growth and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deep-penetration-probe-industry-40-adoption-e76se/" target="_blank">Deep Penetration Probe Industry 4.0 Adoption Benchmark</a></p>

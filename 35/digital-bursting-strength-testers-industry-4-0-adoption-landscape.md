@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-bursting-strength-testers-industry-40-adoption-landscape-dlore/" target="_blank">Digital Bursting Strength Testers Industry 4.0 Adoption Landscape</a></p>

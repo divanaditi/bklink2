@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-single-channel-reinforced-isolated-gate-qmxwc/" target="_blank">Malaysia Single-channel Reinforced Isolated Gate Driver Industry Growth Drivers</a></p>

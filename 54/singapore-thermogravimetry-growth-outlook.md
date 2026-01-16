@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-thermogravimetry-growth-outlook-gridwise-research-xdxdc/" target="_blank">Singapore Thermogravimetry Growth Outlook</a></p>

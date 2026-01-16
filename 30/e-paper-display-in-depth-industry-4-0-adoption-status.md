@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/e-paper-display-in-depth-industry-40-adoption-status-fmn9f/" target="_blank">E-paper Display In-depth Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-polyethylene-naphthalate-resin-localization-ygq5c/" target="_blank">Singapore Polyethylene Naphthalate Resin Localization and Customization</a></p>

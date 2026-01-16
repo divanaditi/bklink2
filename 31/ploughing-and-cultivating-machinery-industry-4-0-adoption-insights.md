@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ploughing-cultivating-machinery-industry-40-adoption-insights-xcx8e/" target="_blank">Ploughing And Cultivating Machinery Industry 4.0 Adoption Insights</a></p>

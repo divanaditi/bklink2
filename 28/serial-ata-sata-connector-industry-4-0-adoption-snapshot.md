@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/serial-ata-sata-connector-industry-40-adoption-0emgf/" target="_blank">Serial Ata (sata) Connector Industry 4.0 Adoption Snapshot</a></p>

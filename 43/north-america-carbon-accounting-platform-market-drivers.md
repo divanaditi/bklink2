@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-carbon-accounting-platform-market-qtdsf/" target="_blank">North America Carbon Accounting Platform Market Drivers</a></p>

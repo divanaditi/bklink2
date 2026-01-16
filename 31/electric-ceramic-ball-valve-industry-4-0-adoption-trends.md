@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-ceramic-ball-valve-industry-40-adoption-rt6ne/" target="_blank">Electric Ceramic Ball Valve Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hydrolyzed-keratin-powder-cloud-infrastructure-u0m4f/" target="_blank">Brazil Hydrolyzed Keratin Powder Cloud Infrastructure Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-data-center-power-market-size-2026-leaders-lvobe/" target="_blank">Middle East Data Center Power Market Market Size 2026 | Leaders, Investment & ROI 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-crowdfunding-services-industry-40-adoption-o4bfc/" target="_blank">Medical Crowdfunding Services Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-systems-management-software-professional-kso0f/" target="_blank">Cloud Systems Management Software Professional Industry 4.0 Adoption</a></p>

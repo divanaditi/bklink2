@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wine-label-printers-ke7if/" target="_blank">Middle East and Africa Wine Label Printers Market Intelligence Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminium-oxide-nanomaterial-industry-40-adoption-benchmark-w0lgf/" target="_blank">Aluminium Oxide Nanomaterial Industry 4.0 Adoption Benchmark</a></p>

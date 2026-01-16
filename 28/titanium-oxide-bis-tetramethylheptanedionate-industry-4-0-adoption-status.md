@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-oxide-bistetramethylheptanedionate-industry-0y80f/" target="_blank">Titanium Oxide Bis(tetramethylheptanedionate) Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nrf2-pathway-activators-industry-40-adoption-rmebf/" target="_blank">Nrf2 Pathway Activators Industry 4.0 Adoption Outlook</a></p>

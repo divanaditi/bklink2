@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/open-masterbatch-industry-40-adoption-benchmark-quantynn-dynamics-ubipf/" target="_blank">Open Masterbatch Industry 4.0 Adoption Benchmark</a></p>

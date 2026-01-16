@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snow-helmet-industry-40-adoption-crimson-atlas-syndicate-ju4kf/" target="_blank">An Snow Helmet Industry 4.0 Adoption</a></p>

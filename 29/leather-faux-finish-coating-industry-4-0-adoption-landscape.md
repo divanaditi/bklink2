@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leather-faux-finish-coating-industry-40-adoption-landscape-fxagf/" target="_blank">Leather Faux Finish Coating Industry 4.0 Adoption Landscape</a></p>

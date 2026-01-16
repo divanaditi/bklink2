@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metrology-market-innovation-technology-impact-qsktf/" target="_blank">Metrology Market Innovation Technology Impact</a></p>

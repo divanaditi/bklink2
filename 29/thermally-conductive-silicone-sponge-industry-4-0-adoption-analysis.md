@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermally-conductive-silicone-sponge-industry-40-tssvf/" target="_blank">Thermally Conductive Silicone Sponge Industry 4.0 Adoption Analysis</a></p>

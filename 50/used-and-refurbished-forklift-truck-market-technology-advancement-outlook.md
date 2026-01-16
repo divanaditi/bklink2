@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/used-refurbished-forklift-truck-market-technology-advancement-6lvue/" target="_blank">Used And Refurbished Forklift Truck Market Technology Advancement Outlook</a></p>

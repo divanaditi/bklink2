@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/renal-speculum-industry-40-adoption-analysis-nexyni-group-aazpf/" target="_blank">Renal Speculum Industry 4.0 Adoption Analysis</a></p>

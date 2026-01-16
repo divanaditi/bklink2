@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sialic-acid-sa-assay-kit-industry-40-adoption-outlook-wrotf/" target="_blank">Sialic Acid (sa) Assay Kit Industry 4.0 Adoption Outlook</a></p>

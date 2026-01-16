@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-drive-inverter-market-industry-competitive-qu7af/" target="_blank">Singapore Drive Inverter Market Industry Competitive Maturity</a></p>

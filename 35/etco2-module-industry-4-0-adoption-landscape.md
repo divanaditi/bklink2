@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/etco2-module-industry-40-adoption-landscape-miade/" target="_blank">Etco2 Module Industry 4.0 Adoption Landscape</a></p>

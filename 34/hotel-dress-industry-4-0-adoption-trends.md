@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-dress-industry-40-adoption-trends-lexexd-systems-twmde/" target="_blank">Hotel Dress Industry 4.0 Adoption Trends</a></p>

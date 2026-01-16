@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beauty-supplement-oils-industry-40-adoption-k1grf/" target="_blank">Beauty Supplement Oils Industry 4.0 Adoption Status</a></p>

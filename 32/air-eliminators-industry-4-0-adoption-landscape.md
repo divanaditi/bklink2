@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/air-eliminators-industry-40-adoption-51fuf/" target="_blank">Air Eliminators Industry 4.0 Adoption Landscape</a></p>

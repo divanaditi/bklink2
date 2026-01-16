@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jamon-bellota-market-innovation-acceleration-nt52f/" target="_blank">Jamon Bellota Market Innovation Acceleration</a></p>

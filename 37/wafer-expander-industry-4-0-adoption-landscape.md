@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-expander-industry-40-adoption-landscape-ppvpf/" target="_blank">Wafer Expander Industry 4.0 Adoption Landscape</a></p>

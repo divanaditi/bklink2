@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-entertainment-trading-cards-market-technology-3xree/" target="_blank">Sports And Entertainment Trading Cards Market Technology Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wireless-voc-meter-industry-40-adoption-landscape-macromicro-view-sxwzf/" target="_blank">Wireless Voc Meter Industry 4.0 Adoption Landscape</a></p>

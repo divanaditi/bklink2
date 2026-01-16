@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oxidation-reduction-potential-orp-electrodes-industry-40uxf/" target="_blank">Oxidation Reduction Potential (orp) Electrodes Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phenolic-resin-photoresist-industry-40-market-nltif/" target="_blank">Phenolic Resin For Photoresist Industry 4.0 Market Adoption</a></p>

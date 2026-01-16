@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/titanium-oxide-tio2-target-industry-40-adoption-ejx5f/" target="_blank">Titanium Oxide (tio2) Target Industry 4.0 Adoption Outlook</a></p>

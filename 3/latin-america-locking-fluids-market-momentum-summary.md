@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-locking-fluids-market-momentum-rgibf/" target="_blank">Latin America Locking Fluids Market Momentum Summary</a></p>

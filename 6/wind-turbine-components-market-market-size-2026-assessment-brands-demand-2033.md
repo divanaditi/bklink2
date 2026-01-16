@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wind-turbine-components-market-size-2026-assessment-2hnef/" target="_blank">Wind Turbine Components Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

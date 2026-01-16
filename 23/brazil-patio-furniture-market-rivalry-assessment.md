@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-patio-furniture-market-rivalry-assessment-f6t0f/" target="_blank">Brazil Patio Furniture Market Rivalry Assessment</a></p>

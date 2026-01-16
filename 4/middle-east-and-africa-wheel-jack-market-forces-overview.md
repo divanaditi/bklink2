@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wheel-jack-market-forces-ajkjf/" target="_blank">Middle East and Africa Wheel Jack Market Forces Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chuanbeipipalu-industry-40-adoption-outlook-lexexw-network-cmoze/" target="_blank">Chuanbeipipalu Industry 4.0 Adoption Outlook</a></p>

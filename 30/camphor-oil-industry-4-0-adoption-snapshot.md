@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/camphor-oil-industry-40-adoption-snapshot-primereach-marketing-gzwte/" target="_blank">Camphor Oil Industry 4.0 Adoption Snapshot</a></p>

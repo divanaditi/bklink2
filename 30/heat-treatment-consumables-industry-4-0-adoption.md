@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heat-treatment-consumables-industry-40-adoption-yv3te/" target="_blank">Heat Treatment Consumables Industry 4.0 Adoption</a></p>

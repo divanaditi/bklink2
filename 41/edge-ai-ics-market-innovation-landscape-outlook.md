@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/edge-ai-ics-market-innovation-landscape-ahlvf/" target="_blank">Edge Ai Ics Market Innovation Landscape Outlook</a></p>

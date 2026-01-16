@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emulsified-asphalt-slurry-seal-industry-40-adoption-quantynd-group-nqkif/" target="_blank">Emulsified Asphalt Slurry Seal Industry 4.0 Adoption</a></p>

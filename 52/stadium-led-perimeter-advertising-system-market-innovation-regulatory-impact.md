@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stadium-led-perimeter-advertising-system-market-innovation-w7nfe/" target="_blank">Stadium Led Perimeter Advertising System Market Innovation Regulatory Impact</a></p>

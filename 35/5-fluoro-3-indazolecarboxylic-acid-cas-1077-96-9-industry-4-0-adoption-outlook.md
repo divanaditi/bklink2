@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-fluoro-3-indazolecarboxylic-acid-cas-1077-96-9-br4yf/" target="_blank">5-fluoro-3-indazolecarboxylic Acid Cas 1077-96-9 Industry 4.0 Adoption Outlook</a></p>

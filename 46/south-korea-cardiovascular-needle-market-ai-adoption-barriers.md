@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-cardiovascular-needle-market-ai-adoption-barriers-etsqe/" target="_blank">South Korea Cardiovascular Needle Market AI Adoption Barriers</a></p>

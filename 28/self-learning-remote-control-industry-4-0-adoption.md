@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-learning-remote-control-industry-40-adoption-cdqqf/" target="_blank">Self-learning Remote Control Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-doppler-blood-flow-measurement-devices-industry-to3mc/" target="_blank">Laser Doppler Blood Flow Measurement Devices Industry 4.0 Adoption Insights</a></p>

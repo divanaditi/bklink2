@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alpine-slalom-snowboard-market-rd-innovation-landscape-hjtof/" target="_blank">Alpine Slalom Snowboard Market R&D Innovation Landscape</a></p>

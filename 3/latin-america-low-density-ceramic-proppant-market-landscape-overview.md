@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-low-density-ceramic-proppant-market-9plmf/" target="_blank">Latin America Low Density Ceramic Proppant Market Landscape Overview</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sanitary-cooling-tanks-industry-40-adoption-hgomf/" target="_blank">Sanitary Cooling Tanks Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-industrial-geared-motor-market-environmental-ng43f/" target="_blank">Malaysia Industrial Geared Motor Market Environmental Performance Outlook</a></p>

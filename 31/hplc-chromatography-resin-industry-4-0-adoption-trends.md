@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hplc-chromatography-resin-industry-40-adoption-trends-bs75e/" target="_blank">Hplc Chromatography Resin Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-advanced-boiling-water-reactors-abwr-market-segments-jn4be/" target="_blank">Europe Advanced Boiling Water Reactors (ABWR) Market Market Segments, Revenue & CAGR 2026-2033</a></p>

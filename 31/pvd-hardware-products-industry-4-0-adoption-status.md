@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvd-hardware-products-industry-40-adoption-glzae/" target="_blank">Pvd Hardware Products Industry 4.0 Adoption Status</a></p>

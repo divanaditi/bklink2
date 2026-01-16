@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oled-blue-light-material-industry-40-adoption-euohf/" target="_blank">Oled Blue Light Material Industry 4.0 Adoption Landscape</a></p>

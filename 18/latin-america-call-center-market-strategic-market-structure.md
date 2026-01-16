@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-call-center-market-strategic-structure-s8dwe/" target="_blank">Latin America Call Center Market Strategic Market Structure</a></p>

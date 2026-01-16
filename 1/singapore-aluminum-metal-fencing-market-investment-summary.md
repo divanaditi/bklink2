@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-aluminum-metal-fencing-market-investment-ysb7f/" target="_blank">Singapore Aluminum Metal Fencing Market Investment Summary</a></p>

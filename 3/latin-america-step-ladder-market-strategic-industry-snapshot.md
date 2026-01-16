@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-step-ladder-market-strategic-industry-2g89f/" target="_blank">Latin America Step Ladder Market Strategic Industry Snapshot</a></p>

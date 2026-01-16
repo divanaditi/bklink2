@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-business-process-as-a-service-market-strategic-alcke/" target="_blank">Australia Business Process-as-a-Service Market Strategic Rivalry Analysis</a></p>

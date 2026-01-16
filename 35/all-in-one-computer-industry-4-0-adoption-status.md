@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-in-one-computer-industry-40-adoption-4vprf/" target="_blank">All-in-one Computer Industry 4.0 Adoption Status</a></p>

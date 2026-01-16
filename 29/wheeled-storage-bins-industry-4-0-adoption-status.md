@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wheeled-storage-bins-industry-40-adoption-njgjf/" target="_blank">Wheeled Storage Bins Industry 4.0 Adoption Status</a></p>

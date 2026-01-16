@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-colostomy-bag-market-innovation-jnrte/" target="_blank">Disposable Colostomy Bag Market Innovation Opportunity Outlook</a></p>

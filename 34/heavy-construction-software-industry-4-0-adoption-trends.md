@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-construction-software-industry-40-adoption-trends-lrndf/" target="_blank">Heavy Construction Software Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-networking-blocks-industry-40-adoption-benchmark-qp3jf/" target="_blank">Industrial Networking Blocks Industry 4.0 Adoption Benchmark</a></p>

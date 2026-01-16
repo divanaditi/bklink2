@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/klebsiella-pneumoniae-infections-industry-40-adoption-aoaff/" target="_blank">Klebsiella Pneumoniae Infections Industry 4.0 Adoption Analysis</a></p>

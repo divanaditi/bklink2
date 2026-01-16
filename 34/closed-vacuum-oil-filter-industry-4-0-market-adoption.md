@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/closed-vacuum-oil-filter-industry-40-market-adoption-kouie/" target="_blank">Closed Vacuum Oil Filter Industry 4.0 Market Adoption</a></p>

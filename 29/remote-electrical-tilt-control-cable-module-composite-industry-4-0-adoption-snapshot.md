@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/remote-electrical-tilt-control-cable-module-composite-cn2nf/" target="_blank">Remote Electrical Tilt Control Cable Module Composite Industry 4.0 Adoption Snapshot</a></p>

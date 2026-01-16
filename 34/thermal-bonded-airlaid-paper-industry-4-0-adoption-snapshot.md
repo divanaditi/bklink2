@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-bonded-airlaid-paper-industry-40-adoption-snapshot-myxce/" target="_blank">Thermal-bonded Airlaid Paper Industry 4.0 Adoption Snapshot</a></p>

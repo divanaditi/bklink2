@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-inflatable-hot-tub-market-outlook-ulbzf/" target="_blank">Australia Inflatable Hot Tub Market Outlook for Decision Makers</a></p>

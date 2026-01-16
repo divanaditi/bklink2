@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-thermal-spray-coatings-market-structure-4dkdf/" target="_blank">Middle East and Africa Thermal Spray Coatings Market Structure Overview</a></p>

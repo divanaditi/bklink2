@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/enterprise-thin-clients-industry-40-adoption-insights-lexexg-group-zei9e/" target="_blank">Enterprise Thin Clients Industry 4.0 Adoption Insights</a></p>

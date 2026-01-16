@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-ic-substrate-packaging-market-power-analysis-uoa8f/" target="_blank">Brazil IC Substrate Packaging Market Power Analysis</a></p>

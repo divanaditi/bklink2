@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/natural-grass-hybrid-sports-turf-industry-40-adoption-yoedf/" target="_blank">Natural Grass And Hybrid Sports Turf Industry 4.0 Adoption Trends</a></p>

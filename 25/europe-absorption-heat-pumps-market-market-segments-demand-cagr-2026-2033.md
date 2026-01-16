@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-absorption-heat-pumps-market-segments-demand-xk5vf/" target="_blank">Europe Absorption Heat Pumps Market Market Segments, Demand & CAGR 2026-2033</a></p>

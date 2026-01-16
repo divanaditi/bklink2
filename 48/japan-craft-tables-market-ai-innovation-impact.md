@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-craft-tables-market-ai-innovation-impact-cqdlf/" target="_blank">Japan Craft Tables Market AI Innovation Impact</a></p>

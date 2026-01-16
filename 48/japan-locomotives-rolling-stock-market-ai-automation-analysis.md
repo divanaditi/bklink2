@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-locomotives-rolling-stock-market-ai-automation-p9ekf/" target="_blank">Japan Locomotives (Rolling Stock) Market AI & Automation Analysis</a></p>

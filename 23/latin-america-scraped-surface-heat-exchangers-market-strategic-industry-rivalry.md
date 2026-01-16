@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-scraped-surface-heat-exchangers-jhkcf/" target="_blank">Latin America Scraped Surface Heat Exchangers Market Strategic Industry Rivalry</a></p>

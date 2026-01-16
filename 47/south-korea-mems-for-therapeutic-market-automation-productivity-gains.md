@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mems-therapeutic-market-automation-productivity-kg4me/" target="_blank">South Korea MEMS for Therapeutic Market Automation Productivity Gains</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-block-paving-market-segments-demand-cagr-2026-2033-zu1rf/" target="_blank">Europe Block Paving Market Market Segments, Demand & CAGR 2026-2033</a></p>

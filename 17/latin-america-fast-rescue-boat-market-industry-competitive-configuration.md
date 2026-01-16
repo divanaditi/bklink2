@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fast-rescue-boat-market-industry-competitive-mknee/" target="_blank">Latin America Fast Rescue Boat Market Industry Competitive Configuration</a></p>

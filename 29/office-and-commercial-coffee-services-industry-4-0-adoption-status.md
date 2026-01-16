@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/office-commercial-coffee-services-industry-40-lhvif/" target="_blank">Office And Commercial Coffee Services Industry 4.0 Adoption Status</a></p>

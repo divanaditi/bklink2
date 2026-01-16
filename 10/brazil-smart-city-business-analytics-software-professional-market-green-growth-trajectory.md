@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-smart-city-business-analytics-software-professional-wdqaf/" target="_blank">Brazil Smart City Business Analytics Software Professional Market Green Growth Trajectory</a></p>

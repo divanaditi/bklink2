@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/oxygenated-solvents-industry-40-adoption-trends-audience-compass-svhbe/" target="_blank">Oxygenated Solvents Industry 4.0 Adoption Trends</a></p>

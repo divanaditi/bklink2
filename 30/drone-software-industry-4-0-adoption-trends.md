@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drone-software-industry-40-adoption-trends-b5zef/" target="_blank">Drone Software Industry 4.0 Adoption Trends</a></p>

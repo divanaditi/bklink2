@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microbial-protein-industry-40-adoption-snapshot-u3upf/" target="_blank">Microbial Protein Industry 4.0 Adoption Snapshot</a></p>

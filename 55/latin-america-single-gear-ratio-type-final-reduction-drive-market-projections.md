@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-single-gear-ratio-type-final-ifx1f/" target="_blank">Latin America Single Gear Ratio Type Final Reduction Drive Market Projections</a></p>

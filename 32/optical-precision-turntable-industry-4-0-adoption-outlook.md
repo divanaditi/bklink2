@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-precision-turntable-industry-40-adoption-gr3yf/" target="_blank">Optical Precision Turntable Industry 4.0 Adoption Outlook</a></p>

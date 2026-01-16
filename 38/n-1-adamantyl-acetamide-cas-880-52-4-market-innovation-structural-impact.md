@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-1-adamantylacetamide-cas-880-52-4-market-innovation-5jtdf/" target="_blank">N-(1-adamantyl)acetamide Cas 880-52-4 Market Innovation Structural Impact</a></p>

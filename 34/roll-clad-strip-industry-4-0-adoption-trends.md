@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/roll-clad-strip-industry-40-adoption-trends-trendspherestrategichub-mq2ie/" target="_blank">Roll Clad Strip Industry 4.0 Adoption Trends</a></p>

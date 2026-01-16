@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ot-spending-market-innovation-productivity-impact-insightqube-av2fe/" target="_blank">It And Ot Spending Market Innovation Productivity Impact</a></p>

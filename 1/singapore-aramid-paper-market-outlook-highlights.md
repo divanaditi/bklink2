@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-aramid-paper-market-outlook-highlights-mnhpf/" target="_blank">Singapore Aramid Paper Market Outlook Highlights</a></p>

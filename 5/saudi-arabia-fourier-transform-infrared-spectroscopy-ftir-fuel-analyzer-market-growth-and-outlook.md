@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-fourier-transform-infrared-spectroscopy-sw44f/" target="_blank">Saudi Arabia Fourier-transform Infrared Spectroscopy (FTIR) Fuel Analyzer Market Growth and Outlook</a></p>

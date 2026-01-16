@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-pt1000-temperature-transmitters-market-policy-impact-e76se/" target="_blank">China Pt1000 Temperature Transmitters Market Policy Impact</a></p>

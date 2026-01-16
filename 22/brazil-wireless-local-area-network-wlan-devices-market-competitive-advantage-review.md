@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wireless-local-area-network-b2pnf/" target="_blank">Brazil Wireless Local Area Network (WLAN) Devices Market Competitive Advantage Review</a></p>

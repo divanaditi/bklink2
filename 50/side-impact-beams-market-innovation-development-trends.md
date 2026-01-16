@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/side-impact-beams-market-innovation-development-ozgfe/" target="_blank">Side-impact Beams Market Innovation Development Trends</a></p>

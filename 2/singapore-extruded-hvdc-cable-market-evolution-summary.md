@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-extruded-hvdc-cable-market-evolution-summary-vmntf/" target="_blank">Singapore Extruded HVDC Cable Market Evolution Summary</a></p>

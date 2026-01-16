@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/behavioral-biometrics-professional-market-innovation-efficiency-pvoxe/" target="_blank">Behavioral Biometrics Professional Market Innovation Efficiency Impact</a></p>

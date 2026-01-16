@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desalination-industry-40-adoption-landscape-quantush-group-mn03f/" target="_blank">Desalination Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-at-home-use-intense-pulsed-ygg1e/" target="_blank">South Korea At-home Use Intense Pulsed Light Hair Removal Device and Equipment Market AI-Enabled Operations</a></p>

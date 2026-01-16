@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-hospital-ward-screens-market-competitive-nguse/" target="_blank">Latin America Hospital Ward Screens Market Competitive Dynamics Outlook</a></p>

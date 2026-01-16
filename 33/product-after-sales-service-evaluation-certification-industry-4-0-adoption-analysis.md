@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/product-after-sales-service-evaluation-certification-kr4qf/" target="_blank">Product After-sales Service Evaluation Certification Industry 4.0 Adoption Analysis</a></p>

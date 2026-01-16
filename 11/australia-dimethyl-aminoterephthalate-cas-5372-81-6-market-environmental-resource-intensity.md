@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-dimethyl-aminoterephthalate-cas-5372-81-6-vyiqf/" target="_blank">Australia Dimethyl Aminoterephthalate Cas 5372-81-6 Market Environmental Resource Intensity</a></p>

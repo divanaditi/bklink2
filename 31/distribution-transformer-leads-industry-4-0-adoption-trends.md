@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/distribution-transformer-leads-industry-40-adoption-ic0ce/" target="_blank">Distribution Transformer Leads Industry 4.0 Adoption Trends</a></p>

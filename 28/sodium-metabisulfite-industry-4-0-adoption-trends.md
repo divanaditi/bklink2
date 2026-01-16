@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sodium-metabisulfite-industry-40-adoption-aomvf/" target="_blank">Sodium Metabisulfite Industry 4.0 Adoption Trends</a></p>

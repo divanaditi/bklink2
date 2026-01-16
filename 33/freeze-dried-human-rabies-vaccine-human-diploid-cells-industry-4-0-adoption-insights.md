@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/freeze-dried-human-rabies-vaccine-diploid-cells-qzsmf/" target="_blank">Freeze-dried Human Rabies Vaccine (human Diploid Cells) Industry 4.0 Adoption Insights</a></p>

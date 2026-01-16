@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/self-service-professional-industry-40-adoption-u6khf/" target="_blank">Self Service Professional Industry 4.0 Adoption Snapshot</a></p>

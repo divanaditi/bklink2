@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-emergency-locator-transmitters-market-a0zdf/" target="_blank">Latin America Emergency Locator Transmitters Market Performance Overview</a></p>

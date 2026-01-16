@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/baghouse-dust-collectors-industry-40-adoption-securescene-vision-doete/" target="_blank">Baghouse Dust Collectors Industry 4.0 Adoption</a></p>

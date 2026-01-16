@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internet-things-iot-platform-industry-40-bmhhf/" target="_blank">Internet Of Things (iot) Platform Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diabetes-care-devices-drugs-industry-40-adoption-insights-0xpxf/" target="_blank">Diabetes Care Devices And Drugs Industry 4.0 Adoption Insights</a></p>

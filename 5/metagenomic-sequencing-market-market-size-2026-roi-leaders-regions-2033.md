@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metagenomic-sequencing-market-size-2026-roi-leaders-dov7f/" target="_blank">Metagenomic Sequencing Market Market Size 2026 | ROI, Leaders & Regions 2033</a></p>

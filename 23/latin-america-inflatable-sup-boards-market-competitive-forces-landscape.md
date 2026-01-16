@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-inflatable-sup-boards-market-competitive-sb94f/" target="_blank">Latin America Inflatable SUP Boards Market Competitive Forces Landscape</a></p>

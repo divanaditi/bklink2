@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antimicrobial-catheters-industry-40-adoption-cx-champions-insights-kywvc/" target="_blank">Antimicrobial Catheters Industry 4.0 Adoption</a></p>

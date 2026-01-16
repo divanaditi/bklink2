@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/full-conductive-foam-industry-40-adoption-analysis-peakevolvedgehub-tjxye/" target="_blank">Full-conductive Foam Industry 4.0 Adoption Analysis</a></p>

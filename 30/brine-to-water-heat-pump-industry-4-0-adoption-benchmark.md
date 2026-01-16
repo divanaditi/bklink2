@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brine-water-heat-pump-industry-40-adoption-benchmark-2we4f/" target="_blank">Brine To Water Heat Pump Industry 4.0 Adoption Benchmark</a></p>

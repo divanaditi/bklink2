@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-thermal-heating-market-size-2026-brands-3zuwf/" target="_blank">Solar Thermal Heating Market Market Size 2026 | Brands, Tech & Demand 2033</a></p>

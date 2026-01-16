@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-calcined-anthracite-market-investment-abokf/" target="_blank">Singapore Calcined Anthracite Market Investment Summary</a></p>

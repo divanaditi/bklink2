@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-shower-panels-industry-40-adoption-trends-kymqf/" target="_blank">Acrylic Shower Panels Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-cards-automated-fare-collection-system-20y4f/" target="_blank">Smart Cards Automated Fare Collection System Industry 4.0 Adoption Analysis</a></p>

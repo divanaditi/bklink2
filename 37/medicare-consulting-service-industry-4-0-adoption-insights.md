@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medicare-consulting-service-industry-40-adoption-insights-uhrgc/" target="_blank">Medicare Consulting Service Industry 4.0 Adoption Insights</a></p>

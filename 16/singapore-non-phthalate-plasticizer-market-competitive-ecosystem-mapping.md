@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-non-phthalate-plasticizer-market-competitive-sux3f/" target="_blank">Singapore Non-Phthalate Plasticizer Market Competitive Ecosystem Mapping</a></p>

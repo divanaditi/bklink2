@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-new-energy-vehicle-battery-aemgf/" target="_blank">Latin America New Energy Vehicle Battery ECU Market Direction Summary</a></p>

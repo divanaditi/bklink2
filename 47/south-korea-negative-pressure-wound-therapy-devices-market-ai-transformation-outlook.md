@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-negative-pressure-wound-therapy-devices-market-hsg1e/" target="_blank">South Korea Negative Pressure Wound Therapy Devices Market AI Transformation Outlook</a></p>

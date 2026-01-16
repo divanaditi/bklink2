@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/energy-sector-composite-market-innovation-qubcf/" target="_blank">https://www.linkedin.com/pulse/energy-sector-composite-market-innovation-qubcf/</a></p>

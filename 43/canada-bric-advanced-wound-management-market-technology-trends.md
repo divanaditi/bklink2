@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-bric-advanced-wound-management-market-technology-awlgf/" target="_blank">Canada Bric Advanced Wound Management Market Technology Trends</a></p>

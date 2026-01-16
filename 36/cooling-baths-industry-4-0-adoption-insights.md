@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooling-baths-industry-40-adoption-insights-wuuff/" target="_blank">Cooling Baths Industry 4.0 Adoption Insights</a></p>

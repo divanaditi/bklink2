@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-biometrics-spending-government-market-competitive-dfaee/" target="_blank">Australia Biometrics Spending in Government Market Competitive Advantage Review</a></p>

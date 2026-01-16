@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/iodized-salt-industry-40-adoption-lexexs-systems-jypbe/" target="_blank">Iodized Salt Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/resinoids-industry-40-adoption-outlook-growth-genius-insigit-irjgf/" target="_blank">Resinoids Industry 4.0 Adoption Outlook</a></p>

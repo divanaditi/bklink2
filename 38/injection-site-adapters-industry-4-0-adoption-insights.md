@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/injection-site-adapters-industry-40-adoption-insights-kzqrf/" target="_blank">Injection Site Adapters Industry 4.0 Adoption Insights</a></p>

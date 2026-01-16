@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/check-engine-light-industry-40-adoption-snapshot-u0cfe/" target="_blank">Check Engine Light Industry 4.0 Adoption Snapshot</a></p>

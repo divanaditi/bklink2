@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-supercapacitors-wearable-portable-electronics-e3eze/" target="_blank">Flexible Supercapacitors For Wearable And Portable Electronics Industry 4.0 Adoption Snapshot</a></p>

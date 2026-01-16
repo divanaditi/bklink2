@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ash-bark-prickly-market-innovation-risk-landscape-uqobf/" target="_blank">Ash Bark, Prickly Market Innovation Risk Landscape</a></p>

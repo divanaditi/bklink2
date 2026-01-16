@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-class-kvm-switch-system-market-industry-yhz8f/" target="_blank">Brazil High Class KVM Switch System Market Industry Competition Structure</a></p>

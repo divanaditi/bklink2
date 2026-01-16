@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-cycler-pcr-market-innovation-automation-trends-xqfdf/" target="_blank">Thermal Cycler For Pcr Market Innovation Automation Trends</a></p>

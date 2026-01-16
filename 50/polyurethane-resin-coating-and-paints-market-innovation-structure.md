@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyurethane-resin-coating-paints-market-ho3le/" target="_blank">Polyurethane Resin Coating And Paints Market Innovation Structure</a></p>

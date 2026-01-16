@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/8-bit-microcontroller-unitmcu-industry-40-hhggf/" target="_blank">8 Bit Microcontroller Unit(mcu) Industry 4.0 Adoption Status</a></p>

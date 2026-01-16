@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-luxury-residential-real-estate-market-size-v207e/" target="_blank">France Luxury Residential Real Estate Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

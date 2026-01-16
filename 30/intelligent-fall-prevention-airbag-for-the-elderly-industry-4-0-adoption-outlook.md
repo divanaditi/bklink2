@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/intelligent-fall-prevention-airbag-elderly-industry-whafe/" target="_blank">Intelligent Fall Prevention Airbag For The Elderly Industry 4.0 Adoption Outlook</a></p>

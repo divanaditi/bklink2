@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polyhydric-alcohol-phosphate-ester-market-kmndf/" target="_blank">Polyhydric Alcohol Phosphate Ester Market Technology Innovation Landscape</a></p>

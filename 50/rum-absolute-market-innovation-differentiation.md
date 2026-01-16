@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rum-absolute-market-innovation-differentiation-sectorlenshub-zxsqe/" target="_blank">Rum Absolute Market Innovation Differentiation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cleaning-robot-industry-40-adoption-analysis-the-trend-radar-lvkcf/" target="_blank">Cleaning Robot Industry 4.0 Adoption Analysis</a></p>

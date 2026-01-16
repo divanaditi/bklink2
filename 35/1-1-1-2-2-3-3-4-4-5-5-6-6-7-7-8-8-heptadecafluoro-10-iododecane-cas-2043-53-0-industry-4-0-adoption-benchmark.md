@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/11122334455667788-heptadecafluoro-10-iododec-a1vgf/" target="_blank">1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8-heptadecafluoro-10-iododecane Cas 2043-53-0 Industry 4.0 Adoption Benchmark</a></p>

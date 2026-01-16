@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-construction-equipment-cbkoe/" target="_blank">Latin America Construction Equipment Finance Market Strategic Market Rivalry</a></p>

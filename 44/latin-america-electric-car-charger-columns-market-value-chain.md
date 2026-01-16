@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-electric-car-charger-columns-market-cw6if/" target="_blank">Latin America Electric Car Charger Columns Market Value Chain</a></p>

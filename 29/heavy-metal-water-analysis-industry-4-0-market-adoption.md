@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-metal-water-analysis-industry-40-market-adoption-pndrf/" target="_blank">Heavy Metal Water Analysis Industry 4.0 Market Adoption</a></p>

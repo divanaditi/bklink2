@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hybrid-system-automotive-industry-40-adoption-gr9je/" target="_blank">Hybrid System In Automotive Industry 4.0 Adoption Insights</a></p>

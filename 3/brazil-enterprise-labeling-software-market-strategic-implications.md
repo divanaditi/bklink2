@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-enterprise-labeling-software-market-strategic-implications-d2txf/" target="_blank">Brazil Enterprise Labeling Software Market Strategic Implications</a></p>

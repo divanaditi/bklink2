@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-use-chromatography-systems-medical-industry-fixvf/" target="_blank">Single-use Chromatography Systems For Medical Industry 4.0 Adoption Snapshot</a></p>

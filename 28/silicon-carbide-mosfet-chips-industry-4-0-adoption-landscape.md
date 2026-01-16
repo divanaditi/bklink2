@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicon-carbide-mosfet-chips-industry-40-adoption-landscape-jfyzf/" target="_blank">Silicon Carbide Mosfet Chips Industry 4.0 Adoption Landscape</a></p>

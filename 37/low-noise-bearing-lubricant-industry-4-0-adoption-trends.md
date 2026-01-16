@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/low-noise-bearing-lubricant-industry-40-adoption-zj2sc/" target="_blank">Low Noise Bearing Lubricant Industry 4.0 Adoption Trends</a></p>

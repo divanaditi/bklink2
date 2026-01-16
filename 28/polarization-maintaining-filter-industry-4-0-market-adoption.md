@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/polarization-maintaining-filter-industry-wbaif/" target="_blank">Polarization Maintaining Filter Industry 4.0 Market Adoption</a></p>

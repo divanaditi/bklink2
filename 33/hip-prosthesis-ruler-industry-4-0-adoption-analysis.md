@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hip-prosthesis-ruler-industry-40-adoption-analysis-optiusf-group-e5vtf/" target="_blank">Hip Prosthesis Ruler Industry 4.0 Adoption Analysis</a></p>

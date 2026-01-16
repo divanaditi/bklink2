@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-automotive-connected-infotainment-e7cpf/" target="_blank">South Korea Automotive Connected Infotainment System Market Competitive Structure Outlook</a></p>

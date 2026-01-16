@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/household-burglar-alarm-industry-40-adoption-dtzjf/" target="_blank">Household Burglar Alarm Industry 4.0 Adoption</a></p>

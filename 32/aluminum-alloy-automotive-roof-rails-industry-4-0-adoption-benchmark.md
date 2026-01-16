@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-alloy-automotive-roof-rails-industry-rzxaf/" target="_blank">Aluminum Alloy Automotive Roof Rails Industry 4.0 Adoption Benchmark</a></p>

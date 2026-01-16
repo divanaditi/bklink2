@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-oil-gas-subsea-umbilicals-risers-flowlines-fb4lf/" target="_blank">United Arab Emirates (UAE) Oil Gas Subsea Umbilicals Risers And Flowlines Surf Market Environmental Compliance Outlook</a></p>

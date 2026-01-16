@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/edible-cooking-insects-market-innovation-strategic-assessment-mgwcf/" target="_blank">Edible Cooking Insects Market Innovation Strategic Assessment</a></p>

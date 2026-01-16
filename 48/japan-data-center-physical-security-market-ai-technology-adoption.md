@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-data-center-physical-security-market-ai-technology-hsvof/" target="_blank">Japan Data Center Physical Security Market AI Technology Adoption</a></p>

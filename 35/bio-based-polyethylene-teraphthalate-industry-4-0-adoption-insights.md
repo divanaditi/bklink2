@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-polyethylene-teraphthalate-industry-rnmrf/" target="_blank">Bio Based Polyethylene Teraphthalate Industry 4.0 Adoption Insights</a></p>

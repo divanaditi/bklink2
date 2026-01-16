@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-testing-ultrasonic-equipment-industry-40-adoption-wkxkf/" target="_blank">Medical Testing Ultrasonic Equipment Industry 4.0 Adoption Trends</a></p>

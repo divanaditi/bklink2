@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-construction-design-software-market-bryue/" target="_blank">Latin America Construction Design Software Market Competitive Ecosystem Review</a></p>

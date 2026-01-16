@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-weld-neck-flange-market-rivalry-assessment-wr0pf/" target="_blank">Latin America Weld Neck Flange Market Rivalry Assessment</a></p>

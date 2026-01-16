@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/desoldering-nozzle-industry-40-adoption-insights-modern-catchy-u6mhf/" target="_blank">Desoldering Nozzle Industry 4.0 Adoption Insights</a></p>

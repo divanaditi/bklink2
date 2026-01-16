@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fermented-skin-care-products-industry-40-adoption-4cakf/" target="_blank">Fermented Skin Care Products Industry 4.0 Adoption</a></p>

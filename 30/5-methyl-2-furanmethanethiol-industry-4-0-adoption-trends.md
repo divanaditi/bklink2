@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5-methyl-2-furanmethanethiol-industry-40-adoption-o1kbf/" target="_blank">5-methyl-2-furanmethanethiol Industry 4.0 Adoption Trends</a></p>

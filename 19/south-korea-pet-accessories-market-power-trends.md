@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-pet-accessories-market-power-trends-fqkuf/" target="_blank">South Korea Pet Accessories Market Power Trends</a></p>

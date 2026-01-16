@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-carbon-steel-double-edge-blade-professional-qml4c/" target="_blank">Malaysia Carbon Steel Double Edge Blade Professional Future Readiness Index</a></p>

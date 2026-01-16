@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fatty-secondary-amines-industry-40-adoption-snapshot-nc5mf/" target="_blank">Fatty Secondary Amines Industry 4.0 Adoption Snapshot</a></p>

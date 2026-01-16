@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-metallic-fluorocarbon-paint-market-green-innovation-ap51f/" target="_blank">Canada Metallic Fluorocarbon Paint Market Green Innovation Landscape</a></p>

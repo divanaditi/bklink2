@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cycloastrogenol-industry-40-adoption-landscape-lexiqp-labs-dzlbe/" target="_blank">Cycloastrogenol Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/handheld-gps-units-industry-40-adoption-trends-axuso-zenter-group-b5eff/" target="_blank">Handheld Gps Units Industry 4.0 Adoption Trends</a></p>

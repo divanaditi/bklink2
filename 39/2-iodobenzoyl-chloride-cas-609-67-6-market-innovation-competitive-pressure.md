@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-iodobenzoyl-chloride-cas-609-67-6-market-innovation-uwoee/" target="_blank">2-iodobenzoyl Chloride Cas 609-67-6 Market Innovation Competitive Pressure</a></p>

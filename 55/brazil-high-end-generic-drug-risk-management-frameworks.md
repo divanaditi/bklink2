@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-end-generic-drug-risk-management-frameworks-7rn4f/" target="_blank">Brazil High-end Generic Drug Risk Management Frameworks</a></p>

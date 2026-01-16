@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-ai-assistant-software-market-sustainability-ov2hf/" target="_blank">Japan Ai Assistant Software Market Sustainability Roadmap</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-equipment-rental-software-market-revenue-brands-yimnf/" target="_blank">Europe Equipment Rental Software Market Market Revenue, Brands & CAGR 2026-2033</a></p>

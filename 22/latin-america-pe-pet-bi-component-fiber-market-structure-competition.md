@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-pepet-bi-component-fiber-market-290ff/" target="_blank">Latin America PE/PET Bi-component Fiber Market Structure & Competition</a></p>

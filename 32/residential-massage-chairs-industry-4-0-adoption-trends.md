@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/residential-massage-chairs-industry-40-gfkkf/" target="_blank">Residential Massage Chairs Industry 4.0 Adoption Trends</a></p>

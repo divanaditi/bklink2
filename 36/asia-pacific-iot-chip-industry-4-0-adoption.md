@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-iot-chip-industry-40-adoption-udtif/" target="_blank">Asia Pacific Iot Chip Industry 4.0 Adoption</a></p>

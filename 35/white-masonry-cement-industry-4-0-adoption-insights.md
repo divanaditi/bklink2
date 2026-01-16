@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/white-masonry-cement-industry-40-adoption-insights-qwa0e/" target="_blank">White Masonry Cement Industry 4.0 Adoption Insights</a></p>

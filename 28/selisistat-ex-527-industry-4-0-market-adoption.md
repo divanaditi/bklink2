@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/selisistatex-527-industry-40-market-adoption-the-analyst-s-desk-otbuf/" target="_blank">Selisistat(ex-527) Industry 4.0 Market Adoption</a></p>

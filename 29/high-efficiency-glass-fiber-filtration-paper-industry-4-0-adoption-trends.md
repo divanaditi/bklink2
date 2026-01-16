@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-efficiency-glass-fiber-filtration-paper-industry-48lcf/" target="_blank">High Efficiency Glass Fiber Filtration Paper Industry 4.0 Adoption Trends</a></p>

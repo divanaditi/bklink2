@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/potassium-azeloyl-diglycinate-industry-40-market-q9fqf/" target="_blank">Potassium Azeloyl Diglycinate Industry 4.0 Market Adoption</a></p>

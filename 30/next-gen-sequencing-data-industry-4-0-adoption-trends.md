@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/next-gen-sequencing-data-industry-40-adoption-trends-tw5ef/" target="_blank">Next Gen Sequencing Data Industry 4.0 Adoption Trends</a></p>

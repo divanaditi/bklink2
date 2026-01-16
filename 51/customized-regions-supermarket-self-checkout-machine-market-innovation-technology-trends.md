@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customized-regions-supermarket-self-checkout-ixy0f/" target="_blank">Customized Regions Supermarket Self-checkout Machine Market Innovation Technology Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-tow-tugs-industry-40-adoption-benchmark-5ebef/" target="_blank">Aircraft Tow Tugs Industry 4.0 Adoption Benchmark</a></p>

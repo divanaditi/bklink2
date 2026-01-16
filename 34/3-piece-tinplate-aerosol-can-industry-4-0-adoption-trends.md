@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3-piece-tinplate-aerosol-can-industry-40-adoption-v7rrf/" target="_blank">3-piece Tinplate Aerosol Can Industry 4.0 Adoption Trends</a></p>

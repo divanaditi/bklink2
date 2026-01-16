@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pavement-defect-detection-systems-industry-40-adoption-mqedf/" target="_blank">Pavement Defect Detection Systems Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nanoscale-dental-filling-materials-industry-40-adoption-xm0bf/" target="_blank">Nanoscale Dental Filling Materials Industry 4.0 Adoption Landscape</a></p>

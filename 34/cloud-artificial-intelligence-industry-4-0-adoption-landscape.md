@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cloud-artificial-intelligence-industry-40-adoption-032sf/" target="_blank">Cloud Artificial Intelligence Industry 4.0 Adoption Landscape</a></p>

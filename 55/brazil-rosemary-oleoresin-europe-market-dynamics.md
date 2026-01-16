@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rosemary-oleoresin-europe-market-dynamics-stratalens-nh8uf/" target="_blank">Brazil Rosemary Oleoresin Europe Market Dynamics</a></p>

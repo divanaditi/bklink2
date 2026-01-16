@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alcohol-soluble-packaging-industry-40-adoption-m57nf/" target="_blank">Alcohol Soluble Packaging Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pet-waste-stations-industry-40-adoption-benchmark-ghnbf/" target="_blank">Pet Waste Stations Industry 4.0 Adoption Benchmark</a></p>

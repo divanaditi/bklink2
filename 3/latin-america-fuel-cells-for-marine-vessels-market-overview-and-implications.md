@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-fuel-cells-marine-vessels-laeuf/" target="_blank">Latin America Fuel Cells for Marine Vessels Market Overview and Implications</a></p>

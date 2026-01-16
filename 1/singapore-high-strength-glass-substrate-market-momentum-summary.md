@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-high-strength-glass-substrate-market-jza4f/" target="_blank">Singapore High Strength Glass Substrate Market Momentum Summary</a></p>

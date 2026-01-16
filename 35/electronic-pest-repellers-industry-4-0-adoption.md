@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-pest-repellers-industry-40-adoption-a9nze/" target="_blank">Electronic Pest Repellers Industry 4.0 Adoption</a></p>

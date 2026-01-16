@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-fire-fighting-trucks-market-sustainability-investment-gsupe/" target="_blank">Germany Fire Fighting Trucks Market Sustainability Investment Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-commercial-solar-carport-market-revenue-bbhif/" target="_blank">Europe Commercial Solar Carport Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

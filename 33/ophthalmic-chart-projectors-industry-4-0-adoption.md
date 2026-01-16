@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ophthalmic-chart-projectors-industry-40-adoption-quantexr-solutions-7lsvf/" target="_blank">Ophthalmic Chart Projectors Industry 4.0 Adoption</a></p>

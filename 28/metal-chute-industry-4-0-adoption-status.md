@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metal-chute-industry-40-adoption-status-visionstat-research-lab-w33mf/" target="_blank">Metal Chute Industry 4.0 Adoption Status</a></p>

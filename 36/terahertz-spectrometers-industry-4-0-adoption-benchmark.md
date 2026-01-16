@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/terahertz-spectrometers-industry-40-adoption-ijiyf/" target="_blank">Terahertz Spectrometers Industry 4.0 Adoption Benchmark</a></p>

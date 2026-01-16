@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-fiber-thermal-pad-market-size-2026-tech-supply-khcjf/" target="_blank">Carbon Fiber Thermal Pad Market Market Size 2026 | Tech, Supply & Leaders 2033</a></p>

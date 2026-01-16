@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-high-frequency-ventilator-market-concentration-cgoce/" target="_blank">Australia High Frequency Ventilator Market Concentration Trends</a></p>

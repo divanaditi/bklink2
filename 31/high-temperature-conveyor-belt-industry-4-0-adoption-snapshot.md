@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-temperature-conveyor-belt-industry-40-adoption-5liae/" target="_blank">High Temperature Conveyor Belt Industry 4.0 Adoption Snapshot</a></p>

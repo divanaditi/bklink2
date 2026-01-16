@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-polyvinyl-alcoholpva-film-market-direction-ncayf/" target="_blank">Middle East and Africa Polyvinyl Alcohol(PVA) Film Market Direction and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-integral-industry-40-adoption-snapshot-romfe/" target="_blank">Carbon Integral Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-intelligent-storage-mx63f/" target="_blank">Middle East and Africa Intelligent Storage Machine Market Forces Overview</a></p>

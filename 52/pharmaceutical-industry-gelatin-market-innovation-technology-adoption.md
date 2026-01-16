@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pharmaceutical-industry-gelatin-market-innovation-jg8wf/" target="_blank">Pharmaceutical Industry Gelatin Market Innovation Technology Adoption</a></p>

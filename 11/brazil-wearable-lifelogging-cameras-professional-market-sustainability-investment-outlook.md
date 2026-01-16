@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-wearable-lifelogging-cameras-professional-market-hztuf/" target="_blank">Brazil Wearable Lifelogging Cameras Professional Market Sustainability Investment Outlook</a></p>

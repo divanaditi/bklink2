@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-liquid-coating-market-innovation-ecosystem-analysis-xmepe/" target="_blank">https://www.linkedin.com/pulse/organic-liquid-coating-market-innovation-ecosystem-analysis-xmepe/</a></p>

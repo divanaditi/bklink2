@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-private-blockchain-technology-energy-market-evolution-bcltf/" target="_blank">Brazil Private Blockchain Technology in Energy Market Evolution Summary</a></p>

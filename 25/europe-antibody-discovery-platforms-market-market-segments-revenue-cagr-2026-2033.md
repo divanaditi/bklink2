@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-antibody-discovery-platforms-market-segments-revenue-kzthe/" target="_blank">Europe Antibody Discovery Platforms Market Market Segments, Revenue & CAGR 2026-2033</a></p>

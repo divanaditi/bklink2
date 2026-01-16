@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/phenolic-resins-friction-materials-industry-40-rbvcf/" target="_blank">Phenolic Resins For Friction Materials Industry 4.0 Market Adoption</a></p>

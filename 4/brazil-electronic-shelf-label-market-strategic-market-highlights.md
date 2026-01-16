@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-electronic-shelf-label-market-strategic-highlights-2buyf/" target="_blank">Brazil Electronic Shelf Label Market Strategic Market Highlights</a></p>

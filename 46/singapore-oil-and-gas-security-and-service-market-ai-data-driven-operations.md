@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-oil-gas-security-service-market-ai-data-driven-7xtre/" target="_blank">Singapore Oil and Gas Security and Service Market AI Data-Driven Operations</a></p>

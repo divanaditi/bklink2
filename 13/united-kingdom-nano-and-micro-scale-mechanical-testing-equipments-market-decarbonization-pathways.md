@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-nano-micro-scale-mechanical-testing-3ndse/" target="_blank">United Kingdom Nano And Micro Scale Mechanical Testing Equipments Market Decarbonization Pathways</a></p>

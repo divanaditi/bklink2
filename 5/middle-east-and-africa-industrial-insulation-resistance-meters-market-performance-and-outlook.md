@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-industrial-insulation-resistance-htu3f/" target="_blank">Middle East and Africa Industrial Insulation Resistance Meters Market Performance and Outlook</a></p>

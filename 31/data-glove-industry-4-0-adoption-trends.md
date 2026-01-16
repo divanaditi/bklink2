@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-glove-industry-40-adoption-trends-consumer-analytics-insights-snmke/" target="_blank">Data Glove Industry 4.0 Adoption Trends</a></p>

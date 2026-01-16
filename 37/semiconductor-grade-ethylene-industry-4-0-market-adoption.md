@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/semiconductor-grade-ethylene-industry-40-market-8vnif/" target="_blank">Semiconductor Grade Ethylene Industry 4.0 Market Adoption</a></p>

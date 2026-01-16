@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cup-drawing-instrument-industry-40-adoption-status-elevate-echoes-wyxcf/" target="_blank">Cup Drawing Instrument Industry 4.0 Adoption Status</a></p>

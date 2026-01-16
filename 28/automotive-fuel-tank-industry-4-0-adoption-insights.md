@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-fuel-tank-industry-40-adoption-insights-cqkaf/" target="_blank">Automotive Fuel Tank Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-micro-plcs-industry-40-adoption-outlook-intelleflashpoint-tnxyf/" target="_blank">Small And Micro Plcs Industry 4.0 Adoption Outlook</a></p>

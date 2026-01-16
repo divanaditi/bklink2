@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sleep-monitor-industry-40-adoption-insights-lexexv-viroora-systems-5in9e/" target="_blank">Sleep Monitor Industry 4.0 Adoption Insights</a></p>

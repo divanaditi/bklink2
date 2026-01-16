@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-fatigue-analysis-engineering-services-market-readiness-mc4vf/" target="_blank">Brazil Fatigue Analysis Engineering Services Market Readiness and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/immunization-syringe-industry-40-adoption-lexiqb-labs-akcre/" target="_blank">Immunization Syringe Industry 4.0 Adoption</a></p>

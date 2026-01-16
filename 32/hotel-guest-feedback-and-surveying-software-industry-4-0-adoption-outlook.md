@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hotel-guest-feedback-surveying-software-industry-5fjbf/" target="_blank">Hotel Guest Feedback And Surveying Software Industry 4.0 Adoption Outlook</a></p>

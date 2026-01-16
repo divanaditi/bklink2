@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-consumer-mobile-payments-market-strategic-vmh0f/" target="_blank">Malaysia Consumer Mobile Payments Market Strategic Competitive Environment</a></p>

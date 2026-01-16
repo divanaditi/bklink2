@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/periodontal-dental-services-industry-40-adoption-status-noghf/" target="_blank">Periodontal Dental Services Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-aviation-tooling-market-segments-demand-mcraf/" target="_blank">Europe Aviation Tooling Market Market Segments, Demand & CAGR 2026-2033</a></p>

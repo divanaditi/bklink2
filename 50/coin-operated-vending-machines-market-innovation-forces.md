@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coin-operated-vending-machines-market-innovation-forces-gai2e/" target="_blank">Coin-operated Vending Machines Market Innovation Forces</a></p>

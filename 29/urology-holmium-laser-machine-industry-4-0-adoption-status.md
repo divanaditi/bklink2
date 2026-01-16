@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urology-holmium-laser-machine-industry-40-adoption-status-xyqpf/" target="_blank">Urology Holmium Laser Machine Industry 4.0 Adoption Status</a></p>

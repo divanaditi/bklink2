@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-ac-regulated-power-market-outlook-highlights-7qlzf/" target="_blank">Latin America AC Regulated Power Market Outlook Highlights</a></p>

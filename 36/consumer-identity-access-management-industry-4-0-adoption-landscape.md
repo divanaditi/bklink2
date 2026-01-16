@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-identity-access-management-industry-wjsdf/" target="_blank">Consumer Identity & Access Management Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/methyl-5-bromonicotinate-cas-29681-44-5-industry-40-adoption-cjgof/" target="_blank">Methyl 5-bromonicotinate Cas 29681-44-5 Industry 4.0 Adoption Landscape</a></p>

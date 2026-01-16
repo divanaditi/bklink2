@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fmcg-logistics-industry-40-adoption-analysis-lexexp-systems-07qqe/" target="_blank">Fmcg Logistics Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kegerators-market-industry-competitive-ck9kf/" target="_blank">Latin America Kegerators Market Industry Competitive Strategy</a></p>

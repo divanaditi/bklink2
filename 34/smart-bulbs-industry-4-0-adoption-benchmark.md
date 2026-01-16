@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-bulbs-industry-40-adoption-benchmark-quantixz-systems-zs5vf/" target="_blank">Smart Bulbs Industry 4.0 Adoption Benchmark</a></p>

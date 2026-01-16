@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-resins-industry-40-adoption-landscape-qlomf/" target="_blank">Acrylic Resins Industry Industry 4.0 Adoption Landscape</a></p>

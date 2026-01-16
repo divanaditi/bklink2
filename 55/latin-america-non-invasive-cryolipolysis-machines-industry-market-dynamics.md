@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-non-invasive-cryolipolysis-machines-industry-wxb5f/" target="_blank">Latin America Non-invasive Cryolipolysis Machines Industry Market Dynamics</a></p>

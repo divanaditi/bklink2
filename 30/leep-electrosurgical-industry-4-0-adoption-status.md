@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/leep-electrosurgical-industry-40-adoption-status-12idf/" target="_blank">Leep Electrosurgical Industry 4.0 Adoption Status</a></p>

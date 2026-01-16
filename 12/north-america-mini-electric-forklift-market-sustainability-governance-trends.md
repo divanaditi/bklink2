@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-mini-electric-forklift-market-sustainability-rlknf/" target="_blank">North America Mini Electric Forklift Market Sustainability Governance Trends</a></p>

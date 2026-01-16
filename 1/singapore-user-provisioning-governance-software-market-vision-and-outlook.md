@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-user-provisioning-governance-software-market-aamlf/" target="_blank">Singapore User Provisioning Governance Software Market Vision and Outlook</a></p>

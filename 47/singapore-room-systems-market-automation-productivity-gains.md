@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-room-systems-market-automation-productivity-gains-v9lhe/" target="_blank">Singapore Room Systems Market Automation Productivity Gains</a></p>

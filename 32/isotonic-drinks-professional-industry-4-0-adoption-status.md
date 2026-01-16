@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isotonic-drinks-professional-industry-40-adoption-cc6cf/" target="_blank">Isotonic Drinks Professional Industry 4.0 Adoption Status</a></p>

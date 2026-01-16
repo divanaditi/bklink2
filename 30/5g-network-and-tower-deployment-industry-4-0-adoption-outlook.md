@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/5g-network-tower-deployment-industry-40-adoption-vqlbf/" target="_blank">5g Network And Tower Deployment Industry 4.0 Adoption Outlook</a></p>

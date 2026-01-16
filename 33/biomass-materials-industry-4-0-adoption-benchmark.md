@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/biomass-materials-industry-40-adoption-benchmark-trendvistae-ukzsf/" target="_blank">Biomass Materials Industry 4.0 Adoption Benchmark</a></p>

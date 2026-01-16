@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-testing-inspection-certification-life-sciences-b394e/" target="_blank">Latin America Testing, Inspection, and Certification for Life Sciences Market Leadership Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rf-embedded-passive-components-industry-40-adoption-oobgf/" target="_blank">Rf Embedded Passive Components Industry 4.0 Adoption Trends</a></p>

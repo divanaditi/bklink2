@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/defense-remote-electronic-unit-industry-40-adoption-4lxzf/" target="_blank">Defense Remote Electronic Unit Industry 4.0 Adoption Analysis</a></p>

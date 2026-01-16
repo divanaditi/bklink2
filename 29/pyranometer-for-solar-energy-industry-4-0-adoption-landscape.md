@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyranometer-solar-energy-industry-40-adoption-amlxf/" target="_blank">Pyranometer For Solar Energy Industry 4.0 Adoption Landscape</a></p>

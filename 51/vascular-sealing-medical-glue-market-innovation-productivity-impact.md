@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vascular-sealing-medical-glue-market-innovation-productivity-wq1kf/" target="_blank">Vascular Sealing Medical Glue Market Innovation Productivity Impact</a></p>

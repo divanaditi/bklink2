@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-component-intumescent-coating-industry-40-imccf/" target="_blank">Single Component Intumescent Coating Industry 4.0 Market Adoption</a></p>

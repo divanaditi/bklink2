@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-electrolyte-analyzer-industry-40-adoption-nkjwf/" target="_blank">Medical Electrolyte Analyzer Industry 4.0 Adoption Landscape</a></p>

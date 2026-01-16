@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lattice-camera-market-innovation-pipeline-analysis-4tuyf/" target="_blank">Lattice Camera Market Innovation Pipeline Analysis</a></p>

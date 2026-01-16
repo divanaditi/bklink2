@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-akt-inhibitor-market-environmental-value-xpx9f/" target="_blank">Canada Akt Inhibitor Market Environmental Value Creation</a></p>

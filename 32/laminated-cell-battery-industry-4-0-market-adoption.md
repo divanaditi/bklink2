@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laminated-cell-battery-industry-40-market-adoption-5yuvf/" target="_blank">Laminated Cell Battery Industry 4.0 Market Adoption</a></p>

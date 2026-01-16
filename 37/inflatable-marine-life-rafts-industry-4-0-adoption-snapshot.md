@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inflatable-marine-life-rafts-industry-40-wk9cf/" target="_blank">Inflatable Marine Life Rafts Industry 4.0 Adoption Snapshot</a></p>

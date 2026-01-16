@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-memory-dual-channel-market-sustainability-vofqe/" target="_blank">United Kingdom Memory Dual Channel Market Sustainability Governance Trends</a></p>

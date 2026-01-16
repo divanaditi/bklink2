@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/seat-comfort-systems-vehicle-industry-40-adoption-insights-lhw1f/" target="_blank">Seat Comfort Systems In Vehicle Industry 4.0 Adoption Insights</a></p>

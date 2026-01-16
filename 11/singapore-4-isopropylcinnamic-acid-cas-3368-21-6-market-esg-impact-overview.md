@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-4-isopropylcinnamic-acid-cas-3368-21-6-up3ef/" target="_blank">Singapore 4-isopropylcinnamic Acid Cas 3368-21-6 Market ESG Impact Overview</a></p>

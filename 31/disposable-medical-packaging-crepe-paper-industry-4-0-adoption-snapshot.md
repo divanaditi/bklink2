@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/disposable-medical-packaging-crepe-paper-industry-40-adoption-fkuge/" target="_blank">Disposable Medical Packaging Crepe Paper Industry 4.0 Adoption Snapshot</a></p>

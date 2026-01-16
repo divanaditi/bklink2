@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-magnetic-resonance-imaging-mri-apparatus-87jvf/" target="_blank">Singapore Magnetic Resonance Imaging MRI Apparatus Market Automation Competitive Dynamics</a></p>

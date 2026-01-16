@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-borders-market-business-models-s86zf/" target="_blank">United States Borders Market Business Models</a></p>

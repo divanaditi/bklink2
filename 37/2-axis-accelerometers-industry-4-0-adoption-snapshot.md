@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-axis-accelerometers-industry-40-adoption-snapshot-jogaf/" target="_blank">2-axis Accelerometers Industry 4.0 Adoption Snapshot</a></p>

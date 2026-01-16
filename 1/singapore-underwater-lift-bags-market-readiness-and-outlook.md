@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-underwater-lift-bags-market-readiness-outlook-bvcxf/" target="_blank">Singapore Underwater Lift Bags Market Readiness and Outlook</a></p>

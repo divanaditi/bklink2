@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/infrared-thermal-imaging-systems-market-wfilf/" target="_blank">Infrared Thermal Imaging Systems Market Market Size 2026 | Assessment, Brands & Demand 2033</a></p>

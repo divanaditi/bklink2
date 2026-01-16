@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/optical-satellite-market-innovation-intensity-analysis-crsrf/" target="_blank">Optical Satellite Market Innovation Intensity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radio-frequency-rf-testing-industry-40-adoption-bciff/" target="_blank">Radio Frequency (rf) Testing Industry 4.0 Adoption Status</a></p>

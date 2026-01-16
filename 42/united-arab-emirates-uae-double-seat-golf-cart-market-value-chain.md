@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-double-seat-golf-cart-buecf/" target="_blank">United Arab Emirates (UAE) Double-seat Golf Cart Market Value Chain</a></p>

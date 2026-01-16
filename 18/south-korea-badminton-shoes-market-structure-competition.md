@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-badminton-shoes-market-structure-competition-qs3vf/" target="_blank">South Korea Badminton Shoes Market Structure & Competition</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gym-backpack-market-innovation-challenges-deeptrack-analytics-8zutf/" target="_blank">Gym Backpack Market Innovation Challenges</a></p>

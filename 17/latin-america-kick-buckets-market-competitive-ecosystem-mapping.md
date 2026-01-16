@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-kick-buckets-market-competitive-ecosystem-mapping-ho5ve/" target="_blank">Latin America Kick Buckets Market Competitive Ecosystem Mapping</a></p>

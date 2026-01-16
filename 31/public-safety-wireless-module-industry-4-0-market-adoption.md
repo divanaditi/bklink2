@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/public-safety-wireless-module-industry-40-market-adoption-fucre/" target="_blank">Public Safety Wireless Module Industry 4.0 Market Adoption</a></p>

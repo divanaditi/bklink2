@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-private-lending-market-green-growth-gxove/" target="_blank">Italy Private Lending Market Green Growth Trajectory</a></p>

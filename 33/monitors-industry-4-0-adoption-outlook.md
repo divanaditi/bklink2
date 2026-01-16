@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/monitors-industry-40-adoption-outlook-elite-consulting-solution-h3m5f/" target="_blank">Monitors Industry 4.0 Adoption Outlook</a></p>

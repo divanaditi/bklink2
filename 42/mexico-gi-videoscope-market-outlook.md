@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-gi-videoscope-market-outlook-strategic-beaconspulse-pitzf/" target="_blank">Mexico Gi Videoscope Market Outlook</a></p>

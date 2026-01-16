@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/microwave-radiometer-industry-40-adoption-trends-c4rdf/" target="_blank">Microwave Radiometer Industry 4.0 Adoption Trends</a></p>

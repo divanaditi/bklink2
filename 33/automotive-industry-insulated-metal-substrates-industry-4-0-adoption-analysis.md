@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-industry-insulated-metal-substrates-40-adoption-j9jkf/" target="_blank">Automotive Industry Insulated Metal Substrates Industry 4.0 Adoption Analysis</a></p>

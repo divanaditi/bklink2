@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-granular-urea-industry-40-adoption-snapshot-lexiqg-labs-9olhe/" target="_blank">Large Granular Urea Industry 4.0 Adoption Snapshot</a></p>

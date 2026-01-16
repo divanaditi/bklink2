@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-gastrointestinal-drugs-market-competitive-2ap1e/" target="_blank">Latin America Gastrointestinal Drugs Market Competitive Landscape Snapshot</a></p>

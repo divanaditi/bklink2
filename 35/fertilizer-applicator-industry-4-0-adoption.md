@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fertilizer-applicator-industry-40-adoption-l6tke/" target="_blank">Fertilizer Applicator Industry 4.0 Adoption</a></p>

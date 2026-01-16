@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-sales-ops-planning-software-market-ai-driven-automation-rbbdf/" target="_blank">Japan Sales & Ops Planning Software Market AI-Driven Automation</a></p>

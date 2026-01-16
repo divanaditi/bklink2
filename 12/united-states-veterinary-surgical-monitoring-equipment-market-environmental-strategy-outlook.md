@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-veterinary-surgical-monitoring-cxtjf/" target="_blank">United States Veterinary Surgical Monitoring Equipment Market Environmental Strategy Outlook</a></p>

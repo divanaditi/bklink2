@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/partial-discharge-testing-equipment-industry-40-gvgcf/" target="_blank">Partial Discharge Testing Equipment Industry 4.0 Adoption Benchmark</a></p>

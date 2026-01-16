@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hot-air-dryers-industry-40-adoption-snapshot-lexert-global-rukxe/" target="_blank">Hot Air Dryers Industry 4.0 Adoption Snapshot</a></p>

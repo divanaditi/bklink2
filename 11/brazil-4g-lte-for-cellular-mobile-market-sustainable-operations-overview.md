@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-4g-lte-cellular-mobile-market-sustainable-operations-q2tqf/" target="_blank">Brazil 4g Lte For Cellular Mobile Market Sustainable Operations Overview</a></p>

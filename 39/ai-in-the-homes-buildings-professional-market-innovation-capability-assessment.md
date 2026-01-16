@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ai-homes-buildings-professional-market-innovation-vddbe/" target="_blank">Ai In The Homes & Buildings Professional Market Innovation Capability Assessment</a></p>

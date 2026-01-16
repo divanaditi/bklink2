@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-csgalnact-2-market-climate-transition-r6bjf/" target="_blank">Japan Csgalnact-2 Market Climate Transition Analysis</a></p>

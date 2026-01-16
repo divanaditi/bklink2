@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-processing-tool-industry-40-adoption-benchmark-hwjic/" target="_blank">Laser Processing Tool Industry 4.0 Adoption Benchmark</a></p>

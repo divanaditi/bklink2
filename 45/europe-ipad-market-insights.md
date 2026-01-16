@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ipad-market-insights-ivory-prism-ventures-zhuyf/" target="_blank">Europe Ipad Market Insights</a></p>

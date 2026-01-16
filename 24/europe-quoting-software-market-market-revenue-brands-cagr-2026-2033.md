@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-quoting-software-market-revenue-brands-cagr-2026-2033-sja6f/" target="_blank">Europe Quoting Software Market Market Revenue, Brands & CAGR 2026-2033</a></p>

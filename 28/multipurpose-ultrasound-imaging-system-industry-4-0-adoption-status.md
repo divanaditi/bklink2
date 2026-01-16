@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/multipurpose-ultrasound-imaging-system-industry-40-ckxzf/" target="_blank">Multipurpose Ultrasound Imaging System Industry 4.0 Adoption Status</a></p>

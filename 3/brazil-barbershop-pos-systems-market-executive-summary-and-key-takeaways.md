@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-barbershop-pos-systems-market-executive-summary-anarf/" target="_blank">Brazil Barbershop POS Systems Market Executive Summary and Key Takeaways</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvc-anime-figures-industry-40-adoption-snapshot-1b60f/" target="_blank">Pvc Anime Figures Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-damask-market-intelligence-insightxcel-research-blsvf/" target="_blank">Canada Damask Market Intelligence</a></p>

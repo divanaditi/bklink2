@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hair-restorer-industry-40-adoption-trends-lexexd-systems-f7eye/" target="_blank">Hair Restorer Industry 4.0 Adoption Trends</a></p>

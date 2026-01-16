@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/esd-safe-swab-industry-40-market-adoption-lexiql-network-hytof/" target="_blank">Esd-safe Swab Industry 4.0 Market Adoption</a></p>

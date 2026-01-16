@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-field-service-management-software-enb6f/" target="_blank">Singapore Field Service Management Software Market Scope and Summary</a></p>

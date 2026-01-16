@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/building-expansion-joints-industry-40-market-w73nf/" target="_blank">Building Expansion Joints Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/excavator-engine-market-innovation-operational-bavvf/" target="_blank">Excavator Engine Market Innovation Operational Impact</a></p>

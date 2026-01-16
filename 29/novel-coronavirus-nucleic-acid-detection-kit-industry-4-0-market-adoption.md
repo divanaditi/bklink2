@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/novel-coronavirus-nucleic-acid-detection-kit-c7vyf/" target="_blank">Novel Coronavirus Nucleic Acid Detection Kit Industry 4.0 Market Adoption</a></p>

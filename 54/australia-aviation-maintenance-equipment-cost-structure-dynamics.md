@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-aviation-maintenance-equipment-cost-uqamf/" target="_blank">Australia Aviation Maintenance Equipment Cost Structure Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/turntable-washers-industry-40-adoption-landscape-esg-market-impact-vm4vf/" target="_blank">Turntable Washers Industry 4.0 Adoption Landscape</a></p>

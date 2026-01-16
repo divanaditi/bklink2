@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wood-shredders-market-gfvyf/" target="_blank">Middle East and Africa Wood Shredders Market Risk and Opportunity Summary</a></p>

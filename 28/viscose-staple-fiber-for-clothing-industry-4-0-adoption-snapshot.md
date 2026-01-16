@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/viscose-staple-fiber-clothing-industry-mnc3f/" target="_blank">Viscose Staple Fiber For Clothing Industry 4.0 Adoption Snapshot</a></p>

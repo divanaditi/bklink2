@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-acrylic-electrocoating-market-performance-insights-wprhf/" target="_blank">Brazil Acrylic Electrocoating Market Performance Insights</a></p>

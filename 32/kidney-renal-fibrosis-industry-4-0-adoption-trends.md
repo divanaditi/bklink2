@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kidney-renal-fibrosis-industry-40-adoption-tqaef/" target="_blank">Kidney Renal Fibrosis Industry 4.0 Adoption Trends</a></p>

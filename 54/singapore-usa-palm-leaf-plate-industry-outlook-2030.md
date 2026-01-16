@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-usa-palm-leaf-plate-industry-outlook-2030-wfayc/" target="_blank">Singapore Usa Palm Leaf Plate Industry Outlook 2030+</a></p>

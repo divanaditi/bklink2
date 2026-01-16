@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-gamma-irradiator-market-industry-tmxkf/" target="_blank">Brazil Gamma Irradiator Market Industry Competitive Framework</a></p>

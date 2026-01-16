@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-lithium-battery-powered-outdoor-power-equipment-rpyre/" target="_blank">Commercial Lithium Battery-powered Outdoor Power Equipment Industry 4.0 Adoption Snapshot</a></p>

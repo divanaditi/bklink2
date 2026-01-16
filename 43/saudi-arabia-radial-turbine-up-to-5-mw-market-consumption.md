@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-radial-turbine-up-5-mw-market-consumption-86lnf/" target="_blank">Saudi Arabia Radial Turbine (up To 5 Mw) Market Consumption</a></p>

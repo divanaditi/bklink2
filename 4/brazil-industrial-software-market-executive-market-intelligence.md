@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-industrial-software-market-executive-intelligence-5pihf/" target="_blank">Brazil Industrial Software Market Executive Market Intelligence</a></p>

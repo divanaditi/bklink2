@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/space-grade-diodes-industry-40-adoption-outlook-affhf/" target="_blank">Space Grade Diodes Industry 4.0 Adoption Outlook</a></p>

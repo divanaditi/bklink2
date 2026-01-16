@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dental-adhesives-industry-40-adoption-dataperceptivepulsehub-4gdjf/" target="_blank">Dental Adhesives Industry 4.0 Adoption</a></p>

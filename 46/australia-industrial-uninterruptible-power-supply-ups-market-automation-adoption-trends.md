@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-uninterruptible-power-supply-0fkke/" target="_blank">Australia Industrial Uninterruptible Power Supply (UPS) Market Automation Adoption Trends</a></p>

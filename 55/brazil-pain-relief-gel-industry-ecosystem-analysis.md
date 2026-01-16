@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pain-relief-gel-industry-ecosystem-dn1tf/" target="_blank">Brazil Pain Relief Gel Industry Ecosystem Analysis</a></p>

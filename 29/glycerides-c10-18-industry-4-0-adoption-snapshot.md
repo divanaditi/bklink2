@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glycerides-c10-18-industry-40-adoption-snapshot-ioebf/" target="_blank">Glycerides, C10-18 Industry 4.0 Adoption Snapshot</a></p>

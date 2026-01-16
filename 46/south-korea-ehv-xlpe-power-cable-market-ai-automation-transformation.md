@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-ehv-xlpe-power-cable-market-ai-automation-xayif/" target="_blank">South Korea EHV XLPE Power Cable Market AI & Automation Transformation</a></p>

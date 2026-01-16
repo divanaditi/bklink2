@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-thin-film-solar-cells-market-segments-revenue-cagr-imajf/" target="_blank">Europe Thin Film Solar Cells Market Market Segments, Revenue & CAGR 2026-2033</a></p>

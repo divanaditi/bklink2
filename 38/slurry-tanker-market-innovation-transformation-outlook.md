@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slurry-tanker-market-innovation-transformation-outlook-zsnxf/" target="_blank">Slurry Tanker Market Innovation Transformation Outlook</a></p>

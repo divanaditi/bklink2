@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thymomodulin-industry-40-adoption-snapshot-jgcjf/" target="_blank">Thymomodulin Industry 4.0 Adoption Snapshot</a></p>

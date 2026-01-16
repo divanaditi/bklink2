@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/n-methyl-l-valine-methyl-ester-cas-137863-89-9-esn8f/" target="_blank">N-[ Methyl]-l-valine Methyl Ester Cas 137863-89-9 Industry 4.0 Adoption Benchmark</a></p>

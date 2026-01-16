@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bio-based-polycarbonate-pc-market-performance-guf1f/" target="_blank">Singapore Bio-Based Polycarbonate (PC) Market Performance Summary</a></p>

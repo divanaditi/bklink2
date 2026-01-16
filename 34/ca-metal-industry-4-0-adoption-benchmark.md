@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ca-metal-industry-40-adoption-benchmark-lexert-group-hfcie/" target="_blank">Ca Metal Industry 4.0 Adoption Benchmark</a></p>

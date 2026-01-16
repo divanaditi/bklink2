@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-shutter-image-sensor-market-climate-dzwtf/" target="_blank">Malaysia Shutter Image Sensor Market Climate Risk Landscape</a></p>

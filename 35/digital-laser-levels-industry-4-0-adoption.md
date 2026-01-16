@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/digital-laser-levels-industry-40-adoption-trend-ai-lab-yysce/" target="_blank">Digital Laser Levels Industry 4.0 Adoption</a></p>

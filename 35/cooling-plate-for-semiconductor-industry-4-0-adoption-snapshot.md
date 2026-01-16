@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cooling-plate-semiconductor-industry-40-adoption-rsp6e/" target="_blank">Cooling Plate For Semiconductor Industry 4.0 Adoption Snapshot</a></p>

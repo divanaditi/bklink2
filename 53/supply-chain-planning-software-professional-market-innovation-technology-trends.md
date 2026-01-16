@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/supply-chain-planning-software-professional-g9umf/" target="_blank">Supply Chain Planning Software Professional Market Innovation Technology Trends</a></p>

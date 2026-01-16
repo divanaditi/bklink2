@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicles-rear-combination-light-industry-40-adoption-iacne/" target="_blank">Vehicles Rear Combination Light Industry 4.0 Adoption Status</a></p>

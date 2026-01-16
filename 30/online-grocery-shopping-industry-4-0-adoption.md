@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-grocery-shopping-industry-40-adoption-etb1f/" target="_blank">Online Grocery Shopping Industry 4.0 Adoption</a></p>

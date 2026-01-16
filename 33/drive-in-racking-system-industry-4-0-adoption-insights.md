@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/drive-racking-system-industry-40-adoption-insights-fes9f/" target="_blank">Drive In Racking System Industry 4.0 Adoption Insights</a></p>

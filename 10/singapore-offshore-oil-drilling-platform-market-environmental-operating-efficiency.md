@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-offshore-oil-drilling-platform-mbylf/" target="_blank">Singapore Offshore Oil Drilling Platform Market Environmental Operating Efficiency</a></p>

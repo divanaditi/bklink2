@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-frequency-rf-switches-industry-40-market-adoption-uxvxe/" target="_blank">High Frequency Rf Switches Industry 4.0 Market Adoption</a></p>

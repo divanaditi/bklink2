@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-recycled-poy-yarn-platform-integration-ac5kf/" target="_blank">Brazil Recycled Poy Yarn Platform Integration Trends</a></p>

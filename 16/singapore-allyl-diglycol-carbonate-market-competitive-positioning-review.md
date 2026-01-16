@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-allyl-diglycol-carbonate-market-competitive-gwexf/" target="_blank">Singapore Allyl Diglycol Carbonate Market Competitive Positioning Review</a></p>

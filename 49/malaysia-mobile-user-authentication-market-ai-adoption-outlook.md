@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-mobile-user-authentication-market-ai-adoption-ierke/" target="_blank">Malaysia Mobile User Authentication Market AI Adoption Outlook</a></p>

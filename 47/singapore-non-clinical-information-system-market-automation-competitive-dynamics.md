@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-non-clinical-information-system-market-automation-6xvif/" target="_blank">Singapore Non Clinical Information System Market Automation Competitive Dynamics</a></p>

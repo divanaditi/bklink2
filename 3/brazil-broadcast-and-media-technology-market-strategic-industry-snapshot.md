@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-broadcast-media-technology-market-strategic-industry-s7yff/" target="_blank">Brazil Broadcast and Media Technology Market Strategic Industry Snapshot</a></p>

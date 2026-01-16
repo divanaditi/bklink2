@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-liner-board-professional-monetization-frameworks-b3hzc/" target="_blank">Malaysia Liner Board Professional Monetization Frameworks</a></p>

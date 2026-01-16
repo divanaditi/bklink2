@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-cadmium-telluride-powder-market-potential-jxgmf/" target="_blank">Canada Cadmium Telluride Powder Market Potential</a></p>

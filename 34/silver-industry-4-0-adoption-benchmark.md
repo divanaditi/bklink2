@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silver-industry-40-adoption-benchmark-global-datavista-reports-tsaof/" target="_blank">Silver Industry 4.0 Adoption Benchmark</a></p>

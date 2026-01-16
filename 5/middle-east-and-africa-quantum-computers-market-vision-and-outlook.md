@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-quantum-computers-market-vision-55kjf/" target="_blank">Middle East and Africa Quantum Computers Market Vision and Outlook</a></p>

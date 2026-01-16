@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/defence-application-ropes-industry-40-adoption-kp6tf/" target="_blank">Defence Application Ropes Industry 4.0 Adoption Landscape</a></p>

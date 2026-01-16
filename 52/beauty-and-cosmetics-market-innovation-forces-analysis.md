@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beauty-cosmetics-market-innovation-forces-analysis-amppe/" target="_blank">Beauty And Cosmetics Market Innovation Forces Analysis</a></p>

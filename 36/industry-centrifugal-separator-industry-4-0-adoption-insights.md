@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industry-centrifugal-separator-40-adoption-pxybf/" target="_blank">Industry Centrifugal Separator Industry 4.0 Adoption Insights</a></p>

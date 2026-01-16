@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mems-diagnostic-market-automation-evolution-ktgoe/" target="_blank">South Korea MEMS for Diagnostic Market Automation Market Evolution</a></p>

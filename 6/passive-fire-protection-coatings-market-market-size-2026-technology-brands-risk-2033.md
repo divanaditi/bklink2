@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/passive-fire-protection-coatings-market-size-2026-technology-6albf/" target="_blank">Passive Fire Protection Coatings Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-talent-advisory-services-market-climate-oxalf/" target="_blank">Brazil Talent Advisory Services Market Climate Impact Dynamics</a></p>

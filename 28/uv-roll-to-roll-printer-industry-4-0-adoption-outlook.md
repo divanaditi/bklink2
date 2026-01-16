@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/uv-roll-printer-industry-40-adoption-outlook-hrlif/" target="_blank">Uv Roll To Roll Printer Industry 4.0 Adoption Outlook</a></p>

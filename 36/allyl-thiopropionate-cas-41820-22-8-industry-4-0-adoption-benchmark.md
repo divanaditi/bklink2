@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/allyl-thiopropionate-cas-41820-22-8-industry-40-adoption-kqhdf/" target="_blank">Allyl Thiopropionate Cas 41820-22-8 Industry 4.0 Adoption Benchmark</a></p>

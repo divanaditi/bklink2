@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-wifi-tablet-pc-market-implications-rvscf/" target="_blank">Saudi Arabia WIFI Tablet PC Market Implications Overview</a></p>

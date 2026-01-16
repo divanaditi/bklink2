@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-seating-system-door-hinges-industry-40-adoption-5xdef/" target="_blank">Automotive Seating System And Automotive Door Hinges Industry 4.0 Adoption Trends</a></p>

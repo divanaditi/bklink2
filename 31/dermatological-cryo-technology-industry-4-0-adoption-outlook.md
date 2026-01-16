@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dermatological-cryo-technology-industry-40-adoption-outlook-8ouge/" target="_blank">Dermatological Cryo-technology Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-gcc-nylon-6-super-tough-market-environmental-value-sykhe/" target="_blank">Germany Gcc Nylon 6 Super Tough Nylon Market Environmental Value Chain Impact</a></p>

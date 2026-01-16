@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fragrance-fixatives-industry-40-adoption-furle/" target="_blank">Fragrance Fixatives Industry 4.0 Adoption Landscape</a></p>

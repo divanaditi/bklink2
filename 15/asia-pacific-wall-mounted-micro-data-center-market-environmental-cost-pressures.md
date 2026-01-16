@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-wall-mounted-micro-data-center-market-a62cf/" target="_blank">Asia Pacific Wall-mounted Micro Data Center Market Environmental Cost Pressures</a></p>

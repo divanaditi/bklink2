@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beef-hoof-pieces-industry-40-adoption-analysis-targeted-trends-bvuxf/" target="_blank">Beef Hoof Pieces Industry 4.0 Adoption Analysis</a></p>

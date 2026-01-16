@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-shower-eye-wash-station-industry-gs1vf/" target="_blank">Emergency Shower & Eye Wash Station Industry 4.0 Adoption Insights</a></p>

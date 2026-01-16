@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-industrial-transmitter-market-revenue-forecast-4xgrf/" target="_blank">Europe Industrial Transmitter Market Revenue Forecast</a></p>

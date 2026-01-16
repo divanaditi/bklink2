@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/matte-paint-industry-40-adoption-trade-forecast-aohpf/" target="_blank">Matte Paint Industry 4.0 Adoption</a></p>

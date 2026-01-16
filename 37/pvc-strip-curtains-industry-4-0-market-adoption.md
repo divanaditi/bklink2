@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pvc-strip-curtains-industry-40-market-adoption-trendhorizon-market-3ba9f/" target="_blank">Pvc Strip Curtains Industry 4.0 Market Adoption</a></p>

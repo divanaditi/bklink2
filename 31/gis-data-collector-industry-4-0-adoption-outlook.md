@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gis-data-collector-industry-40-adoption-outlook-lexiqh-network-fpkve/" target="_blank">Gis Data Collector Industry 4.0 Adoption Outlook</a></p>

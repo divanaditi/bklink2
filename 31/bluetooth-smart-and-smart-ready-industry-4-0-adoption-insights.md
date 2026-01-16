@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-smart-ready-industry-40-adoption-insights-u0vne/" target="_blank">Bluetooth Smart And Smart Ready Industry 4.0 Adoption Insights</a></p>

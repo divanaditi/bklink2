@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/urea-methanal-resin-industry-40-adoption-benchmark-vkrre/" target="_blank">Urea Methanal Resin Industry 4.0 Adoption Benchmark</a></p>

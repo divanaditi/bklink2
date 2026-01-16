@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/glass-fibre-yarn-market-innovation-readiness-assessment-np0jf/" target="_blank">Glass Fibre Yarn Market Innovation Readiness Assessment</a></p>

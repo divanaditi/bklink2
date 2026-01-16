@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-device-protective-casing-industry-40-baxsc/" target="_blank">Medical Device Protective Casing Industry 4.0 Adoption Status</a></p>

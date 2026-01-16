@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-electronic-locks-market-control-dynamics-ftdhf/" target="_blank">Singapore Electronic Locks Market Control Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-laparoscopic-retractors-market-strategic-if0cf/" target="_blank">Brazil Laparoscopic Retractors Market Strategic Summary and Insights</a></p>

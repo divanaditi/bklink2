@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-atm-service-talent-skill-gaps-marketiqminds-ejrqf/" target="_blank">Italy Atm As A Service Talent and Skill Gaps</a></p>

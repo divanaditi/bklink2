@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultra-thin-graphite-bipolar-plate-industry-40-adoption-rez9f/" target="_blank">Ultra-thin Graphite Bipolar Plate Industry 4.0 Adoption Insights</a></p>

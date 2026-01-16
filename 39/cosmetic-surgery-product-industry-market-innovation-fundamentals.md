@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cosmetic-surgery-product-industry-market-innovation-utx5f/" target="_blank">Cosmetic Surgery Product Industry Market Innovation Fundamentals</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cool-roof-coatings-market-size-2026-risk-demand-assessment-ypbdf/" target="_blank">Cool Roof Coatings Market Market Size 2026 | Risk, Demand & Assessment 2033</a></p>

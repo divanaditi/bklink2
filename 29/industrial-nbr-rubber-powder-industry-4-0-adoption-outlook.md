@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-nbr-rubber-powder-industry-40-adoption-nglsf/" target="_blank">Industrial Nbr Rubber Powder Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-sterile-hydrocolloid-wound-dressing-dkief/" target="_blank">Latin America Sterile Hydrocolloid Wound Dressing Data Reliability Challenges</a></p>

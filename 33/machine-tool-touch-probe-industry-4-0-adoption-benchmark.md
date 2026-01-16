@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/machine-tool-touch-probe-industry-40-adoption-benchmark-67vdf/" target="_blank">Machine Tool Touch Probe Industry 4.0 Adoption Benchmark</a></p>

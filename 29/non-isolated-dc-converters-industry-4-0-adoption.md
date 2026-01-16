@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-isolated-dc-converters-industry-40-j3ymf/" target="_blank">Non-isolated Dc Converters Industry 4.0 Adoption</a></p>

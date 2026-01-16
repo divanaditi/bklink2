@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/metered-dose-inhaler-devices-industry-40-adoption-r4nyf/" target="_blank">Metered Dose Inhaler Devices Industry 4.0 Adoption Analysis</a></p>

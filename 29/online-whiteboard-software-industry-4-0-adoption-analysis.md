@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/online-whiteboard-software-industry-40-adoption-analysis-datanestle-yyzcf/" target="_blank">Online Whiteboard Software Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-etching-industry-40-market-adoption-lexiqk-nexus-analytics-sre7e/" target="_blank">Chemical Etching Industry 4.0 Market Adoption</a></p>

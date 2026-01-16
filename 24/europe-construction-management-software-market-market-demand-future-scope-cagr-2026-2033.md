@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-construction-management-software-market-ka1yf/" target="_blank">Europe Construction Management Software Market Market Demand, Future Scope & CAGR 2026-2033</a></p>

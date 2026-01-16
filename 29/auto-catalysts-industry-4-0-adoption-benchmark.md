@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/auto-catalysts-industry-40-adoption-benchmark-h7yff/" target="_blank">Auto Catalysts Industry 4.0 Adoption Benchmark</a></p>

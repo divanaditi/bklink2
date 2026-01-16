@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/carbon-sealing-gasket-market-innovation-jrhde/" target="_blank">Carbon Sealing Gasket Market Innovation Readiness Assessment</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/tar-industry-40-adoption-analysis-premium-intelligence-hub-wmhee/" target="_blank">Tar Industry 4.0 Adoption Analysis</a></p>

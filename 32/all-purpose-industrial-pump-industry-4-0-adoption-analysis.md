@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/all-purpose-industrial-pump-industry-40-adoption-gi7ef/" target="_blank">All-purpose Industrial Pump Industry 4.0 Adoption Analysis</a></p>

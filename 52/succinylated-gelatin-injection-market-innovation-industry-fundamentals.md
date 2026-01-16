@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/succinylated-gelatin-injection-market-innovation-vgt4e/" target="_blank">Succinylated Gelatin Injection Market Innovation Industry Fundamentals</a></p>

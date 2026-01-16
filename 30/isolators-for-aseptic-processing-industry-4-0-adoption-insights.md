@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isolators-aseptic-processing-industry-40-adoption-i7hre/" target="_blank">Isolators For Aseptic Processing Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nc-automotive-market-industry-executive-86cif/" target="_blank">Latin America NC in Automotive Market Industry Executive Summary</a></p>

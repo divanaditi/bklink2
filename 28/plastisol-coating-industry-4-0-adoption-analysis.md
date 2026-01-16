@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastisol-coating-industry-40-adoption-analysis-cultureshifmind-jsnlf/" target="_blank">Plastisol Coating Industry 4.0 Adoption Analysis</a></p>

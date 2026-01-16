@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bluetooth-car-adapter-industry-40-adoption-executive-market-trends-mkade/" target="_blank">Bluetooth Car Adapter Industry 4.0 Adoption</a></p>

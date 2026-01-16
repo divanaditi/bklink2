@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-automatic-labeling-market-ai-automation-ehpnf/" target="_blank">Japan Automatic Labeling Market AI & Automation Industry Outlook</a></p>

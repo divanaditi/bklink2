@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-cold-air-guns-market-competitive-euy9f/" target="_blank">Australia Cold Air Guns Market Competitive Positioning</a></p>

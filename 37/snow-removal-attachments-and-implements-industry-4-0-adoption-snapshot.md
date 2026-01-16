@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/snow-removal-attachments-implements-industry-40-wvf6f/" target="_blank">Snow Removal Attachments And Implements Industry 4.0 Adoption Snapshot</a></p>

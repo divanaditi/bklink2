@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-crosslinked-polyethylene-pex-market-soxrf/" target="_blank">Latin America Crosslinked Polyethylene (PEX) Market Evolution Summary</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-adhesive-bandages-market-industry-competitive-8z0ie/" target="_blank">Brazil Adhesive Bandages Market Industry Competitive Landscape</a></p>

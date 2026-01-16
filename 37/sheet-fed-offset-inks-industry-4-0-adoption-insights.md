@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sheet-fed-offset-inks-industry-40-adoption-insights-6ruff/" target="_blank">Sheet-fed Offset Inks Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wafer-carrier-front-opening-unified-podfoup-pbjne/" target="_blank">Wafer Carrier Front Opening Unified Pod(foup) Industry 4.0 Adoption Trends</a></p>

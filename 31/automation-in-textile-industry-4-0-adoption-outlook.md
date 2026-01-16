@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automation-textile-industry-40-adoption-outlook-lexerz-group-fwm3f/" target="_blank">Automation In Textile Industry 4.0 Adoption Outlook</a></p>

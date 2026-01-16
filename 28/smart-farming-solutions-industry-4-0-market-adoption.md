@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-farming-solutions-industry-40-market-ybnef/" target="_blank">Smart Farming Solutions Industry 4.0 Market Adoption</a></p>

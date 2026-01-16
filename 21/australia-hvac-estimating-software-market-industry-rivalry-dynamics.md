@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-hvac-estimating-software-market-industry-rivalry-kq5de/" target="_blank">Australia HVAC Estimating Software Market Industry Rivalry Dynamics</a></p>

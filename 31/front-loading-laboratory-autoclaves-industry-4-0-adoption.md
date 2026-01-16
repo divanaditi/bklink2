@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/front-loading-laboratory-autoclaves-industry-4uhpe/" target="_blank">Front Loading Laboratory Autoclaves Industry 4.0 Adoption</a></p>

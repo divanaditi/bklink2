@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-lauryl-alcohol-cas-112-53-8-market-power-landscape-wknqf/" target="_blank">Brazil Lauryl Alcohol (Cas 112-53-8) Market Power Landscape</a></p>

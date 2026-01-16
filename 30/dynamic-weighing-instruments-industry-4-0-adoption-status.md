@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dynamic-weighing-instruments-industry-40-adoption-status-8agdf/" target="_blank">Dynamic Weighing Instruments Industry 4.0 Adoption Status</a></p>

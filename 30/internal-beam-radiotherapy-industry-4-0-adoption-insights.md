@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/internal-beam-radiotherapy-industry-40-adoption-insights-pglje/" target="_blank">Internal Beam Radiotherapy Industry 4.0 Adoption Insights</a></p>

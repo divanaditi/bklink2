@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-racks-industry-40-adoption-benchmark-metriclair-inorf/" target="_blank">Medical Racks Industry 4.0 Adoption Benchmark</a></p>

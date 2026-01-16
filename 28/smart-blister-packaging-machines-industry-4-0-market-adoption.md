@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-blister-packaging-machines-industry-40-market-adoption-l5kgf/" target="_blank">Smart Blister Packaging Machines Industry 4.0 Market Adoption</a></p>

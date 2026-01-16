@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/jewelry-diamond-market-innovation-structure-jvc6f/" target="_blank">Jewelry Diamond Market Innovation Structure</a></p>

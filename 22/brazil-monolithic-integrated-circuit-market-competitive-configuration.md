@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-monolithic-integrated-circuit-market-competitive-sq15f/" target="_blank">Brazil Monolithic Integrated Circuit Market Competitive Configuration</a></p>

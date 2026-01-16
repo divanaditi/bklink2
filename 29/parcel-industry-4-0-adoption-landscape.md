@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/parcel-industry-40-adoption-landscape-cleanamp-analytics-8n97f/" target="_blank">Parcel Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/beet-pulp-pellets-industry-40-adoption-landscape-fs82f/" target="_blank">Beet Pulp Pellets Industry 4.0 Adoption Landscape</a></p>

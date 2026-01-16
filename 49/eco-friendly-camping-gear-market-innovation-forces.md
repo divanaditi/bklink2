@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/eco-friendly-camping-gear-market-innovation-jjfof/" target="_blank">Eco-friendly Camping Gear Market Innovation Forces</a></p>

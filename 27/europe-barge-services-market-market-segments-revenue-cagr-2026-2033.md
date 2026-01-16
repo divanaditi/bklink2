@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-barge-services-market-segments-revenue-9dctf/" target="_blank">Europe Barge Services Market Market Segments, Revenue & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/working-capital-loan-market-size-2026-assessment-spfcf/" target="_blank">Working Capital Loan Market Market Size 2026 | Assessment, ROI & Brands 2033</a></p>

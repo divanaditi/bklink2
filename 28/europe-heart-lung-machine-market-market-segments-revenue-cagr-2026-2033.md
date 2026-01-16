@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-heart-lung-machine-market-segments-revenue-cagr-p2orf/" target="_blank">Europe Heart Lung Machine Market Market Segments, Revenue & CAGR 2026-2033</a></p>

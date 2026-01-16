@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-gastroscope-market-innovation-deployment-mhb1f/" target="_blank">Veterinary Gastroscope Market Innovation Deployment Trends</a></p>

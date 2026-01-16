@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/synthetic-ropes-cordages-market-innovation-c73uf/" target="_blank">Synthetic Ropes And Cordages Market Innovation Productivity Impact</a></p>

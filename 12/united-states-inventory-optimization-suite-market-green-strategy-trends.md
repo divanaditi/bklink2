@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-inventory-optimization-suite-v752f/" target="_blank">United States Inventory Optimization Suite Market Green Strategy Trends</a></p>

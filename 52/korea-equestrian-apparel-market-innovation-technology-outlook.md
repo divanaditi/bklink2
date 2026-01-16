@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-equestrian-apparel-market-innovation-technology-aabqf/" target="_blank">Korea Equestrian Apparel Market Innovation Technology Outlook</a></p>

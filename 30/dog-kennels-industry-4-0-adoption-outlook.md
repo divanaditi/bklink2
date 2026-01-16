@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/dog-kennels-industry-40-adoption-outlook-research-reactor-i6obe/" target="_blank">Dog Kennels Industry 4.0 Adoption Outlook</a></p>

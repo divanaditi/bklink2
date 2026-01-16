@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-surf-clothes-accessories-market-strategic-rivalry-ejuof/" target="_blank">Brazil Surf Clothes and Accessories Market Strategic Rivalry Outlook</a></p>

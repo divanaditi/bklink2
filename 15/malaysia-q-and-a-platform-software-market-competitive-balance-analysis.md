@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-q-platform-software-market-competitive-balance-axxvf/" target="_blank">Malaysia Q and A Platform Software Market Competitive Balance Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-football-shoes-market-structure-snapshot-dzfzf/" target="_blank">Singapore Football Shoes Market Structure Snapshot</a></p>

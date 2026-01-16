@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuel-nozzle-adapters-industry-40-adoption-haqoe/" target="_blank">Fuel Nozzle Adapters Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gaseous-hydrogen-transportation-equipment-industry-40-adoption-dkibe/" target="_blank">Gaseous Hydrogen Transportation Equipment Industry 4.0 Adoption Benchmark</a></p>

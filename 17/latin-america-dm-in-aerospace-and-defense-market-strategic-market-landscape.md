@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-dm-aerospace-defense-market-strategic-landscape-dbzhe/" target="_blank">Latin America DM in Aerospace and Defense Market Strategic Market Landscape</a></p>

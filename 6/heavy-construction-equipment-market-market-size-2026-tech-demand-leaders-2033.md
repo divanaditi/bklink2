@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-construction-equipment-market-size-2026-tech-demand-tgdpf/" target="_blank">Heavy Construction Equipment Market Market Size 2026 | Tech, Demand & Leaders 2033</a></p>

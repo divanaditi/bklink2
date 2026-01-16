@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/irons-golf-shaft-industry-40-adoption-benchmark-qxfze/" target="_blank">Irons Golf Shaft Industry 4.0 Adoption Benchmark</a></p>

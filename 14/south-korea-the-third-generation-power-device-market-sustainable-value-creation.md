@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-third-generation-power-device-market-sustainable-tzaqf/" target="_blank">South Korea The Third Generation Power Device Market Sustainable Value Creation</a></p>

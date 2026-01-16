@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-virtualized-evolved-packet-core-vepc-market-kslif/" target="_blank">Malaysia Virtualized Evolved Packet Core (vEPC) Market Industry Competitive Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solenoid-valve-medical-equipment-industry-ez2af/" target="_blank">Solenoid Valve For Medical Equipment Industry 4.0 Adoption Landscape</a></p>

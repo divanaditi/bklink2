@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-phase-asynchronous-motor-optimized-magnetism-u9yhf/" target="_blank">Single-phase Asynchronous Motor With Optimized Magnetism Industry 4.0 Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-sales-force-automation-sfa-market-strategic-hr1ue/" target="_blank">Australia Sales Force Automation (SFA) Market Strategic Industry Rivalry</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diving-support-vessel-market-size-2026-technology-brands-0k1ef/" target="_blank">Diving Support Vessel Market Market Size 2026 | Technology, Brands & Risk 2033</a></p>

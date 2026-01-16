@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermal-conductive-grease-gel-industry-40-adoption-nqomf/" target="_blank">Thermal Conductive Grease And Gel Industry 4.0 Adoption Insights</a></p>

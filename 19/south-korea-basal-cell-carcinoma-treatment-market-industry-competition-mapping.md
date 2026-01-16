@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-basal-cell-carcinoma-treatment-market-industry-yll3f/" target="_blank">South Korea Basal Cell Carcinoma Treatment Market Industry Competition Mapping</a></p>

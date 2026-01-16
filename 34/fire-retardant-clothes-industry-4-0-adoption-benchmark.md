@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fire-retardant-clothes-industry-40-adoption-benchmark-lexiqh-group-09oqe/" target="_blank">Fire Retardant Clothes Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-nylon-66-resin-market-industry-rivalry-vglnf/" target="_blank">Latin America Nylon 6,6 Resin Market Industry Rivalry Dynamics</a></p>

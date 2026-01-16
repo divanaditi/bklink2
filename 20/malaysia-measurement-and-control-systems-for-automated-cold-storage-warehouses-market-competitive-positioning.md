@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-measurement-control-systems-automated-cold-storage-mq60f/" target="_blank">Malaysia Measurement and Control Systems for Automated Cold Storage Warehouses Market Competitive Positioning</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/micr-check-scanners-cleaning-card-industry-40-jsfde/" target="_blank">Micr Or Check Scanners Cleaning Card Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/virtual-space-live-products-industry-40-adoption-snapshot-oszyf/" target="_blank">Virtual Space Live Products Industry 4.0 Adoption Snapshot</a></p>

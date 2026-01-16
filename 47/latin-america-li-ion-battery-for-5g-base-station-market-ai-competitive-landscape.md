@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-li-ion-battery-5g-base-station-egrue/" target="_blank">Latin America Li-Ion Battery for 5G Base Station Market AI Competitive Landscape</a></p>

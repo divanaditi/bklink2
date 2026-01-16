@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-layer-mine-cage-mining-industry-40-adoption-insights-akj3f/" target="_blank">Single Layer Mine Cage For Mining Industry 4.0 Adoption Insights</a></p>

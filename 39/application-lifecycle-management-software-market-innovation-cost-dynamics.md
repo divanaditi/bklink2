@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/application-lifecycle-management-software-market-7go2e/" target="_blank">Application Lifecycle Management Software Market Innovation Cost Dynamics</a></p>

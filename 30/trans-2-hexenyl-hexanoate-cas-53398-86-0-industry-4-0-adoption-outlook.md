@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/trans-2-hexenyl-hexanoate-cas-53398-86-0-me18f/" target="_blank">Trans-2-hexenyl Hexanoate Cas 53398-86-0 Industry 4.0 Adoption Outlook</a></p>

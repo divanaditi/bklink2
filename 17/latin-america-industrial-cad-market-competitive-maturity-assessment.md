@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-cad-market-competitive-maturity-mtqpe/" target="_blank">Latin America Industrial CAD Market Competitive Maturity Assessment</a></p>

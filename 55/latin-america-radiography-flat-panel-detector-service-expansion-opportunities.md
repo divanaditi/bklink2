@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-radiography-flat-panel-detector-y5fqf/" target="_blank">Latin America Radiography Flat Panel Detector Service Expansion Opportunities</a></p>

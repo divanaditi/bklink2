@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gq-watch-market-innovation-technology-impact-surveyconnect-market-u3jff/" target="_blank">Gq Watch Market Innovation Technology Impact</a></p>

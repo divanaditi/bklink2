@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-specialty-gas-industry-40-adoption-insights-tlkrf/" target="_blank">Industrial Specialty Gas Industry 4.0 Adoption Insights</a></p>

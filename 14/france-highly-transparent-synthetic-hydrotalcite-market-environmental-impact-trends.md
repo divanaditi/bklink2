@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-highly-transparent-synthetic-gsrpe/" target="_blank">France Highly Transparent Synthetic Hydrotalcite Market Environmental Impact Trends</a></p>

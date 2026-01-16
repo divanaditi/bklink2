@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/capsule-thyristor-market-innovation-ecosystem-ntlbf/" target="_blank">Capsule Thyristor Market Innovation Ecosystem Analysis</a></p>

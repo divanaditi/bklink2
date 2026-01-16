@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sterilizing-drying-tunnel-industry-40-adoption-landscape-ki1lf/" target="_blank">Sterilizing And Drying Tunnel Industry 4.0 Adoption Landscape</a></p>

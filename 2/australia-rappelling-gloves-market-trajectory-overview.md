@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-rappelling-gloves-market-trajectory-2zwrf/" target="_blank">Australia Rappelling Gloves Market Trajectory Overview</a></p>

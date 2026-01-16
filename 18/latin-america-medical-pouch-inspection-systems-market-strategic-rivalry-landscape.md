@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-pouch-inspection-systems-market-strategic-9kjae/" target="_blank">Latin America Medical Pouch Inspection Systems Market Strategic Rivalry Landscape</a></p>

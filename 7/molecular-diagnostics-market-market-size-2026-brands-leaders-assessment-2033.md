@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/molecular-diagnostics-market-size-2026-brands-leaders-5z0of/" target="_blank">Molecular Diagnostics Market Market Size 2026 | Brands, Leaders & Assessment 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-electrical-label-market-competitive-configuration-phwlf/" target="_blank">Australia Electrical Label Market Competitive Configuration</a></p>

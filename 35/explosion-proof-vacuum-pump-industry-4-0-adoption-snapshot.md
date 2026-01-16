@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/explosion-proof-vacuum-pump-industry-40-lwbse/" target="_blank">Explosion Proof Vacuum Pump Industry 4.0 Adoption Snapshot</a></p>

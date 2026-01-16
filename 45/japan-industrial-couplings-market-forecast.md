@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-industrial-couplings-market-forecast-marketing-minds-unite-v3e1f/" target="_blank">Japan Industrial Couplings Market Forecast</a></p>

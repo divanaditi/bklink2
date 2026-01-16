@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/3d-bioprinted-human-tissue-industry-40-adoption-urban-pulse-trends-lti3f/" target="_blank">3d Bioprinted Human Tissue Industry 4.0 Adoption</a></p>

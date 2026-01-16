@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/educational-audiovisual-system-industry-40-adoption-54bte/" target="_blank">Educational Audiovisual System Industry 4.0 Adoption Outlook</a></p>

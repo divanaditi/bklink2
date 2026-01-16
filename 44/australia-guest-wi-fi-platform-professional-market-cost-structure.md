@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-guest-wi-fi-platform-professional-market-vl4cf/" target="_blank">Australia Guest Wi-fi Platform Professional Market Cost Structure</a></p>

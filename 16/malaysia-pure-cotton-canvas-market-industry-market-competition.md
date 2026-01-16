@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-pure-cotton-canvas-market-industry-competition-1zoyf/" target="_blank">Malaysia Pure Cotton Canvas Market Industry Market Competition</a></p>

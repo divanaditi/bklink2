@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rotary-pneumatic-actuator-industry-40-adoption-landscape-6gsbf/" target="_blank">Rotary Pneumatic Actuator Industry 4.0 Adoption Landscape</a></p>

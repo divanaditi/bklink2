@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-muriate-potash-mop-market-outlook-implications-qxwuf/" target="_blank">Australia Muriate of Potash (MOP) Market Outlook and Implications</a></p>

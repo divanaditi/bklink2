@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/car-emergency-start-power-market-innovation-acceleration-h4qwf/" target="_blank">Car Emergency Start Power Market Innovation Acceleration</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-north-american-industry-vertical-penetration-2sibc/" target="_blank">Singapore North American Industry Vertical Penetration</a></p>

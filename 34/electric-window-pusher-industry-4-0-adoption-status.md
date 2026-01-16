@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electric-window-pusher-industry-40-adoption-status-research-reactor-7nx1e/" target="_blank">Electric Window Pusher Industry 4.0 Adoption Status</a></p>

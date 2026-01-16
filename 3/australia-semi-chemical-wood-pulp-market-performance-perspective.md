@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-semi-chemical-wood-pulp-market-performance-qnplf/" target="_blank">Australia Semi-Chemical Wood Pulp Market Performance Perspective</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pre-cast-construction-market-innovation-deployment-sdtif/" target="_blank">Pre-cast Construction Market Innovation Deployment Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/applicant-tracking-solutions-industry-40-market-lqbcf/" target="_blank">Applicant Tracking Solutions Industry 4.0 Market Adoption</a></p>

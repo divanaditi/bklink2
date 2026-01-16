@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-over-the-air-updates-smart-city-factory-a9etf/" target="_blank">https://www.linkedin.com/pulse/brazil-over-the-air-updates-smart-city-factory-a9etf/</a></p>

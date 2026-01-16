@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/waste-to-energy-system-industry-40-market-8u2pf/" target="_blank">Waste-to-energy System Industry 4.0 Market Adoption</a></p>

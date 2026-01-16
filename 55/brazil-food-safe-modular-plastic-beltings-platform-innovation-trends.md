@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-food-safe-modular-plastic-beltings-platform-innovation-2incf/" target="_blank">Brazil Food Safe Modular Plastic Beltings Platform Innovation Trends</a></p>

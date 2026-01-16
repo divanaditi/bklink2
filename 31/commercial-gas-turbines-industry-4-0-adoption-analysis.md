@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-gas-turbines-industry-40-adoption-analysis-pm5ve/" target="_blank">Commercial Gas Turbines Industry 4.0 Adoption Analysis</a></p>

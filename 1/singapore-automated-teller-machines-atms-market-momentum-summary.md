@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-automated-teller-machines-atms-market-momentum-gxkgf/" target="_blank">Singapore Automated Teller Machines (ATMs) Market Momentum Summary</a></p>

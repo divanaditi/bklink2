@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-1d-laser-barcode-scanner-market-direction-a63ff/" target="_blank">Middle East and Africa 1D Laser Barcode Scanner Market Direction and Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-lithium-iron-phosphate-new-energy-vehicle-battery-kckfe/" target="_blank">France Lithium Iron Phosphate For New Energy Vehicle Battery Market Sustainability Roadmap</a></p>

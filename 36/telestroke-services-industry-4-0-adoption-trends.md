@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/telestroke-services-industry-40-adoption-trends-vhtqf/" target="_blank">Telestroke Services Industry 4.0 Adoption Trends</a></p>

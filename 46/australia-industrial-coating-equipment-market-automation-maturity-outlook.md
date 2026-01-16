@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-industrial-coating-equipment-market-automation-u8wde/" target="_blank">Australia Industrial Coating Equipment Market Automation Maturity Outlook</a></p>

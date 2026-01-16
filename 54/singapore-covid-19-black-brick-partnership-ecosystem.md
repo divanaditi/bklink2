@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-black-brick-partnership-t0v7c/" target="_blank">Singapore Covid-19 Black Brick Partnership Ecosystem</a></p>

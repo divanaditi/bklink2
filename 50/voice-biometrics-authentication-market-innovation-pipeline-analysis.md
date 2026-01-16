@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/voice-biometrics-authentication-market-innovation-qfwve/" target="_blank">Voice Biometrics Authentication Market Innovation Pipeline Analysis</a></p>

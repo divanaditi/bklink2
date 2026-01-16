@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/betalactums-market-innovation-adoption-trends-d3inf/" target="_blank">Betalactums Market Innovation Adoption Trends</a></p>

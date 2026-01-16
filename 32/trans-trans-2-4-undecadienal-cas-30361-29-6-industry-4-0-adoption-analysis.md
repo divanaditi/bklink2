@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transtrans-24-undecadienal-cas-30361-29-6-industry-40-nngrf/" target="_blank">Trans,trans-2,4-undecadienal Cas 30361-29-6 Industry 4.0 Adoption Analysis</a></p>

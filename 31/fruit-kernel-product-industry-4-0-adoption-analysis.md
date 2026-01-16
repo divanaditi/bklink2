@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fruit-kernel-product-industry-40-adoption-wrwae/" target="_blank">Fruit Kernel Product Industry 4.0 Adoption Analysis</a></p>

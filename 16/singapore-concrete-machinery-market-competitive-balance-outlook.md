@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-concrete-machinery-market-competitive-vyluf/" target="_blank">Singapore Concrete Machinery Market Competitive Balance Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-trimethoprim-tmp-market-industry-rivalry-5mo3e/" target="_blank">Australia Trimethoprim (TMP) Market Industry Rivalry Landscape</a></p>

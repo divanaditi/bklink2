@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aspetic-sterile-connector-industry-40-adoption-landscape-rxgof/" target="_blank">Aspetic (sterile) Connector Industry 4.0 Adoption Landscape</a></p>

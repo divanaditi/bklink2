@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bio-based-polyurethane-pu-isocyanates-industry-hw2ef/" target="_blank">Bio-based Polyurethane (pu) And Isocyanates Industry 4.0 Adoption Status</a></p>

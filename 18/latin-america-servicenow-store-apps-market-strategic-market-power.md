@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-servicenow-store-apps-market-strategic-jplue/" target="_blank">Latin America ServiceNow Store Apps Market Strategic Market Power</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-smart-security-market-sustainability-cost-oil3f/" target="_blank">Spain Smart Security Market Sustainability Cost Implications</a></p>

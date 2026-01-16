@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoelectric-encoder-industry-40-adoption-insights-td0zf/" target="_blank">Photoelectric Encoder Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plant-enhancement-bio-controls-industry-40-adoption-k8ttf/" target="_blank">Plant Enhancement And Bio Controls Industry 4.0 Adoption Trends</a></p>

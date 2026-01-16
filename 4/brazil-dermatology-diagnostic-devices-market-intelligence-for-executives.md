@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-dermatology-diagnostic-devices-market-intelligence-wzqnf/" target="_blank">Brazil Dermatology Diagnostic Devices Market Intelligence for Executives</a></p>

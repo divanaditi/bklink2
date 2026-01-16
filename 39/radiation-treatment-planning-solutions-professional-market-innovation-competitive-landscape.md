@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/radiation-treatment-planning-solutions-professional-market-rllge/" target="_blank">Radiation Treatment Planning Solutions Professional Market Innovation Competitive Landscape</a></p>

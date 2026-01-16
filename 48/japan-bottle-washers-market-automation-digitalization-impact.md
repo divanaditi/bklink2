@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-bottle-washers-market-automation-digitalization-hjkxf/" target="_blank">Japan Bottle Washers Market Automation Digitalization Impact</a></p>

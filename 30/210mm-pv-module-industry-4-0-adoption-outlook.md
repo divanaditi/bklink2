@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/210mm-pv-module-industry-40-adoption-outlook-mibnf/" target="_blank">210mm Pv Module Industry 4.0 Adoption Outlook</a></p>

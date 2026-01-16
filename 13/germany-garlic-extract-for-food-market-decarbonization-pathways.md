@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-garlic-extract-food-market-decarbonization-pathways-i87je/" target="_blank">Germany Garlic Extract For Food Market Decarbonization Pathways</a></p>

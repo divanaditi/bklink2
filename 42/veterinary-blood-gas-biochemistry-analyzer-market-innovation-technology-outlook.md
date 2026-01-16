@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-blood-gas-biochemistry-analyzer-market-innovation-5qbcf/" target="_blank">Veterinary Blood Gas Biochemistry Analyzer Market Innovation Technology Outlook</a></p>

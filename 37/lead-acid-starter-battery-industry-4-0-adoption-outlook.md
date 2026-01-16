@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lead-acid-starter-battery-industry-40-adoption-weikc/" target="_blank">Lead Acid Starter Battery Industry 4.0 Adoption Outlook</a></p>

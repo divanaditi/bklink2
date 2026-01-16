@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/railway-fishplate-industry-40-adoption-insights-lexexp-dynamics-ff3mf/" target="_blank">Railway Fishplate Industry 4.0 Adoption Insights</a></p>

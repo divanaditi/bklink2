@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gasket-seal-industry-40-adoption-landscape-gdh6e/" target="_blank">Gasket & Seal Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-generator-rental-mining-market-outlook-summary-lexiqh-group-yellf/" target="_blank">Brazil Generator Rental for Mining Market Outlook Summary</a></p>

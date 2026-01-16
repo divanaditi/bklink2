@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hepatitis-c-testing-market-size-2026-risk-leaders-vwsaf/" target="_blank">Hepatitis C Testing Market Market Size 2026 | Risk, Leaders & Demand 2033</a></p>

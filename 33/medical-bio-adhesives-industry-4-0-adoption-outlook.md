@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-bio-adhesives-industry-40-adoption-outlook-f4utf/" target="_blank">Medical Bio-adhesives Industry 4.0 Adoption Outlook</a></p>

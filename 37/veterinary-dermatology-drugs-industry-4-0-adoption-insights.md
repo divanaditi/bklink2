@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/veterinary-dermatology-drugs-industry-40-adoption-rmpjf/" target="_blank">Veterinary Dermatology Drugs Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/party-costumes-industry-40-adoption-landscape-2w1ue/" target="_blank">Party Costumes Industry 4.0 Adoption Landscape</a></p>

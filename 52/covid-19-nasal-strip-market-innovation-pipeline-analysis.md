@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/covid-19-nasal-strip-market-innovation-pipeline-analysis-bruye/" target="_blank">Covid-19 Nasal Strip Market Innovation Pipeline Analysis</a></p>

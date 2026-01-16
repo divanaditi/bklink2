@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/machine-learning-software-industry-40-adoption-trends-p9lsf/" target="_blank">Machine Learning Software Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sensor-detector-interface-industry-40-adoption-nkdmf/" target="_blank">Sensor & Detector Interface Industry 4.0 Adoption Status</a></p>

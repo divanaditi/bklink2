@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/deflazacort-industry-40-adoption-analysis-pulsematrix-analytics-attne/" target="_blank">Deflazacort Industry 4.0 Adoption Analysis</a></p>

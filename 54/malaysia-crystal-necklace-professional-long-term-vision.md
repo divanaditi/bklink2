@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-crystal-necklace-professional-long-term-lpiyc/" target="_blank">Malaysia Crystal Necklace Professional Long-Term Vision</a></p>

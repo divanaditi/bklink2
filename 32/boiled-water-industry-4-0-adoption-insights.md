@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/boiled-water-industry-40-adoption-insights-intelsolutions-market-rq8uf/" target="_blank">Boiled Water Industry 4.0 Adoption Insights</a></p>

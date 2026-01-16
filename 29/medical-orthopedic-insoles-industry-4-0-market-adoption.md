@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-orthopedic-insoles-industry-40-market-adoption-q1xpf/" target="_blank">Medical Orthopedic Insoles Industry 4.0 Market Adoption</a></p>

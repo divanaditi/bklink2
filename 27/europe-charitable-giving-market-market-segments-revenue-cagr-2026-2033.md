@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-charitable-giving-market-segments-revenue-htyyf/" target="_blank">Europe Charitable Giving Market Market Segments, Revenue & CAGR 2026-2033</a></p>

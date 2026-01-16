@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-boat-lacquer-market-competitive-m1ovf/" target="_blank">South Korea Boat Lacquer Market Competitive Balance Outlook</a></p>

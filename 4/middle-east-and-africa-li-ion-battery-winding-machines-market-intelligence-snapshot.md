@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-li-ion-battery-winding-machines-zhenf/" target="_blank">Middle East and Africa Li-ion Battery Winding Machines Market Intelligence Snapshot</a></p>

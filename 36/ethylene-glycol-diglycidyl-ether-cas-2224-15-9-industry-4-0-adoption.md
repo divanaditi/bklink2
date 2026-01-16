@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ethylene-glycol-diglycidyl-ether-cas-2224-15-9-zcxtf/" target="_blank">Ethylene Glycol Diglycidyl Ether Cas 2224-15-9 Industry 4.0 Adoption</a></p>

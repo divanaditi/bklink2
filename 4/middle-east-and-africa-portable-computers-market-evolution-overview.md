@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-computers-market-evolution-3ealf/" target="_blank">Middle East and Africa Portable Computers Market Evolution Overview</a></p>

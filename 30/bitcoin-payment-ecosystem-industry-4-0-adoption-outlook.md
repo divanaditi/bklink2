@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bitcoin-payment-ecosystem-industry-40-adoption-xbw3f/" target="_blank">Bitcoin Payment Ecosystem Industry 4.0 Adoption Outlook</a></p>

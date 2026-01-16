@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/shotcrete-wet-mix-industry-40-adoption-landscape-athqe/" target="_blank">Shotcrete Wet Mix Industry 4.0 Adoption Landscape</a></p>

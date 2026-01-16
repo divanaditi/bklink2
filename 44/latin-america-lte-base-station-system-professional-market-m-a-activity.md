@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-lte-base-station-system-professional-jmaaf/" target="_blank">Latin America Lte Base Station System Professional Market M&A Activity</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/acrylic-aviation-tape-industry-40-adoption-outlook-8dgrf/" target="_blank">Acrylic Aviation Tape Industry 4.0 Adoption Outlook</a></p>

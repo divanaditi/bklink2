@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hyaluronic-acid-based-biomaterial-industry-40-adoption-afsxf/" target="_blank">Hyaluronic Acid Based Biomaterial Industry 4.0 Adoption Status</a></p>

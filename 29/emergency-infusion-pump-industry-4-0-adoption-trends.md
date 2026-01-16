@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/emergency-infusion-pump-industry-40-adoption-trends-kqe6f/" target="_blank">Emergency Infusion Pump Industry 4.0 Adoption Trends</a></p>

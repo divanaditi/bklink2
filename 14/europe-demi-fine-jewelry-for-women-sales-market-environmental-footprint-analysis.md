@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-demi-fine-jewelry-women-sales-market-environmental-xaepe/" target="_blank">Europe Demi-fine Jewelry For Women Sales Market Environmental Footprint Analysis</a></p>

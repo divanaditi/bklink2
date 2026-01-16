@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antibacterial-card-industry-40-adoption-status-cckif/" target="_blank">Antibacterial Card Industry 4.0 Adoption Status</a></p>

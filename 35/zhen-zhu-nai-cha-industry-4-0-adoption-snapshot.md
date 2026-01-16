@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/zhen-zhu-nai-cha-industry-40-adoption-msj8f/" target="_blank">Zhen Zhu Nai Cha Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-interior-illumination-industry-40-adoption-ze1of/" target="_blank">Automotive Interior Illumination Industry 4.0 Adoption Trends</a></p>

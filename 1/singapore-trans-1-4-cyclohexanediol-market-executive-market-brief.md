@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-trans-14-cyclohexanediol-market-executive-mrvdf/" target="_blank">Singapore trans-1,4-cyclohexanediol Market Executive Market Brief</a></p>

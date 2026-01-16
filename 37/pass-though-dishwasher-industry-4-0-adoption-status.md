@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pass-though-dishwasher-industry-40-adoption-status-mqlwf/" target="_blank">Pass Though Dishwasher Industry 4.0 Adoption Status</a></p>

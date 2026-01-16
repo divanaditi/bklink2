@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-mydriatic-fundus-cameras-industry-40-adoption-tljbf/" target="_blank">Non-mydriatic Fundus Cameras Industry 4.0 Adoption Outlook</a></p>

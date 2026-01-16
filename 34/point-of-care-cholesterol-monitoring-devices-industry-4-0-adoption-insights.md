@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/point-of-care-cholesterol-monitoring-devices-v5fvf/" target="_blank">Point-of-care Cholesterol Monitoring Devices Industry 4.0 Adoption Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-carton-sealers-industry-40-adoption-benchmark-hkzbf/" target="_blank">Automatic Carton Sealers Industry 4.0 Adoption Benchmark</a></p>

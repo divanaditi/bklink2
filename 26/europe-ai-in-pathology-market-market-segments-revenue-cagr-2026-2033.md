@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ai-pathology-market-segments-revenue-blqwe/" target="_blank">Europe AI in Pathology Market Market Segments, Revenue & CAGR 2026-2033</a></p>

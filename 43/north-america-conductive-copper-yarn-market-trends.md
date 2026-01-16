@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-conductive-copper-yarn-market-trends-urjgf/" target="_blank">North America Conductive Copper Yarn Market Trends</a></p>

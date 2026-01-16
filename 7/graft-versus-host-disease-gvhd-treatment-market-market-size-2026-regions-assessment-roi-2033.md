@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/graft-versus-host-disease-gvhd-treatment-market-size-2026-mt3ff/" target="_blank">Graft Versus Host Disease (GVHD) Treatment Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

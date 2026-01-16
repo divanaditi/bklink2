@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-inland-water-transportation-market-intelligence-r9otf/" target="_blank">Latin America Inland Water Transportation Market Intelligence for Executives</a></p>

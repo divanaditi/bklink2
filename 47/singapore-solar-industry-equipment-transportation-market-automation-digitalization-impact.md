@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-solar-industry-equipment-transportation-vd1be/" target="_blank">Singapore Solar Industry Equipment Transportation Market Automation Digitalization Impact</a></p>

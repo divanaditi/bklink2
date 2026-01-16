@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/substrates-magnetic-disks-industry-40-adoption-status-fevqf/" target="_blank">Substrates For Magnetic Disks Industry 4.0 Adoption Status</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/data-privacy-protection-consulting-services-industry-5rstf/" target="_blank">Data Privacy And Protection Consulting Services Industry 4.0 Adoption Benchmark</a></p>

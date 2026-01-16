@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/thermowood-market-size-2026-technology-roi-supply-2033-azjbf/" target="_blank">Thermowood Market Market Size 2026 | Technology, ROI & Supply 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/laser-business-check-market-innovation-challenges-iig0f/" target="_blank">Laser Business Check Market Innovation Challenges</a></p>

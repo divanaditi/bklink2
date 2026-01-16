@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fiber-laser-doppler-vibrometer-market-innovation-7yi0f/" target="_blank">Fiber Laser Doppler Vibrometer Market Innovation Environment</a></p>

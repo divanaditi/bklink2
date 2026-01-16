@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diethyl-cyclopropane-dicarboxylate-industry-40-adoption-outlook-jvx6f/" target="_blank">Diethyl Cyclopropane Dicarboxylate Industry 4.0 Adoption Outlook</a></p>

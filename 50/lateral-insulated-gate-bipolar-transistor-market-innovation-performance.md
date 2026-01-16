@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lateral-insulated-gate-bipolar-transistor-market-xusgf/" target="_blank">Lateral Insulated-gate Bipolar Transistor Market Innovation Performance</a></p>

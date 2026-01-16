@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-wind-gear-box-market-implications-6tuff/" target="_blank">Middle East and Africa Wind Gear Box Market Implications Overview</a></p>

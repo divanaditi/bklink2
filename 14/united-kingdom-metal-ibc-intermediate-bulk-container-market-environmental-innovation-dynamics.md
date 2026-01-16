@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-metal-ibc-intermediate-bulk-iohbe/" target="_blank">United Kingdom Metal Ibc (intermediate Bulk Container) Market Environmental Innovation Dynamics</a></p>

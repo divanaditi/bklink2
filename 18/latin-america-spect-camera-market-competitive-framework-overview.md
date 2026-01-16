@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-spect-camera-market-competitive-axg4e/" target="_blank">Latin America SPECT Camera Market Competitive Framework Overview</a></p>

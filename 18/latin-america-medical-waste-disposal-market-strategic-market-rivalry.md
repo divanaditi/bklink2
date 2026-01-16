@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-medical-waste-disposal-market-strategic-lubie/" target="_blank">Latin America Medical Waste Disposal Market Strategic Market Rivalry</a></p>

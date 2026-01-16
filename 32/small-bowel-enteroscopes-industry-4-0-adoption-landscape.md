@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/small-bowel-enteroscopes-industry-40-adoption-vgy1f/" target="_blank">Small Bowel Enteroscopes Industry 4.0 Adoption Landscape</a></p>

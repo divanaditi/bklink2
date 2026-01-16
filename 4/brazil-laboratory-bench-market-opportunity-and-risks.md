@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-laboratory-bench-market-opportunity-risks-evoinsights-nwnsf/" target="_blank">Brazil Laboratory Bench Market Opportunity and Risks</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/medical-disinfection-machine-industry-40-adoption-landscape-xxaqf/" target="_blank">Medical Disinfection Machine Industry 4.0 Adoption Landscape</a></p>

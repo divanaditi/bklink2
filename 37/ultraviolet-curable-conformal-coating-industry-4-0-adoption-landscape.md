@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ultraviolet-curable-conformal-coating-industry-40-adoption-3kb7f/" target="_blank">Ultraviolet Curable Conformal Coating Industry 4.0 Adoption Landscape</a></p>

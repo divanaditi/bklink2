@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-real-estate-loans-market-innovation-strategic-fk2cf/" target="_blank">Commercial Real Estate Loans Market Innovation Strategic Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-salon-shampoo-chairs-market-pe5of/" target="_blank">Middle East and Africa Salon Shampoo Chairs Market M&A Activity</a></p>

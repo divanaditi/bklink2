@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/reticle-defect-inspector-market-innovation-outlook-rghjf/" target="_blank">Reticle Defect Inspector Market Innovation Outlook</a></p>

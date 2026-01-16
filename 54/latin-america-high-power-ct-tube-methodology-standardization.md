@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-high-power-ct-tube-methodology-standardization-wtxgf/" target="_blank">Latin America High Power Ct Tube Methodology Standardization</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/concrete-pipe-making-machine-industry-40-adoption-tccke/" target="_blank">Concrete Pipe Making Machine Industry 4.0 Adoption</a></p>

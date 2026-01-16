@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-yaw-rate-market-innovation-competitive-yvezf/" target="_blank">Automotive Yaw Rate Market Innovation Competitive Pressure</a></p>

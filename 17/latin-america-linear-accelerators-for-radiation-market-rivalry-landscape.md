@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-linear-accelerators-radiation-market-aehxe/" target="_blank">Latin America Linear Accelerators for Radiation Market Rivalry Landscape</a></p>

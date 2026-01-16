@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slurry-ice-machines-industry-40-adoption-outlook-stratedge-insights-jzwif/" target="_blank">Slurry Ice Machines Industry 4.0 Adoption Outlook</a></p>

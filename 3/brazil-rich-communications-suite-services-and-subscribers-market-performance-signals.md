@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-rich-communications-suite-services-subscribers-zld6f/" target="_blank">Brazil Rich Communications Suite Services and Subscribers Market Performance Signals</a></p>

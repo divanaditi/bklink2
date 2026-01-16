@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/isothermal-nucleic-acid-industry-40-adoption-mfo5f/" target="_blank">Isothermal Nucleic Acid Industry 4.0 Adoption Snapshot</a></p>

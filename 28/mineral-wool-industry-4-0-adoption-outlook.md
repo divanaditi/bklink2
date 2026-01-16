@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mineral-wool-industry-40-adoption-outlook-neuromarketsagehub-ed2ef/" target="_blank">Mineral Wool Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hemocoagulase-market-innovation-drivers-brand-echo-research-s4m5f/" target="_blank">Hemocoagulase Market Innovation Drivers</a></p>

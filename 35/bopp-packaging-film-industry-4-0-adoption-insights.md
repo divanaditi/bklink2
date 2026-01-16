@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bopp-packaging-film-industry-40-adoption-insights-foidf/" target="_blank">Bopp Packaging Film Industry 4.0 Adoption Insights</a></p>

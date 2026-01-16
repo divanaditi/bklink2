@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-erp-software-garment-manufacturing-copoe/" target="_blank">Latin America ERP Software for Garment Manufacturing Market Strategic Market Power</a></p>

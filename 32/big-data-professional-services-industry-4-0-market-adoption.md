@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/big-data-professional-services-industry-40-market-taj0f/" target="_blank">Big Data Professional Services Industry 4.0 Market Adoption</a></p>

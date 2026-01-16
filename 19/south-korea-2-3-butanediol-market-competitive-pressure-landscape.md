@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-23-butanediol-market-competitive-pressure-hic2f/" target="_blank">South Korea 2,3 Butanediol Market Competitive Pressure Landscape</a></p>

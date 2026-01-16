@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-positron-emission-tomography-pet-spect-market-wx8if/" target="_blank">France Positron Emission Tomography (pet) And Spect Market Benchmarking</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hybrid-adhesive-sealant-market-trade-analysis-zveef/" target="_blank">Europe Hybrid Adhesive & Sealant Market Trade Analysis</a></p>

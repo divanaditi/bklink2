@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-hydrolytic-agent-polyester-industry-40-adoption-ld26f/" target="_blank">Anti-hydrolytic Agent For Polyester Industry 4.0 Adoption Landscape</a></p>

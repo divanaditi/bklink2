@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/harbor-craft-industry-40-adoption-analysis-zq67e/" target="_blank">Harbor Craft Industry 4.0 Adoption Analysis</a></p>

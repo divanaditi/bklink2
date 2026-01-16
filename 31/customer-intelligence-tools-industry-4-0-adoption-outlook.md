@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/customer-intelligence-tools-industry-z46oe/" target="_blank">Customer Intelligence Tools Industry 4.0 Adoption Outlook</a></p>

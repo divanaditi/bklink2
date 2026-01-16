@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/anti-skid-coating-paint-industry-40-adoption-flq9f/" target="_blank">Anti Skid Coating Paint Industry 4.0 Adoption Benchmark</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-application-specific-integrated-circuit-yrmmf/" target="_blank">Australia Application-specific Integrated Circuit (ASIC) Market Key Market Insights</a></p>

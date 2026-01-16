@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-commercial-air-conditioners-market-power-structure-majmf/" target="_blank">Singapore Commercial Air Conditioners Market Power Structure</a></p>

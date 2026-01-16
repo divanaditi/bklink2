@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/insulating-concrete-form-industry-40-adoption-nodnf/" target="_blank">Insulating Concrete Form Industry 4.0 Adoption</a></p>

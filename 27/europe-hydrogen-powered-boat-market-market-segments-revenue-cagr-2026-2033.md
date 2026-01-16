@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hydrogen-powered-boat-market-segments-revenue-fw4of/" target="_blank">Europe Hydrogen Powered Boat Market Market Segments, Revenue & CAGR 2026-2033</a></p>

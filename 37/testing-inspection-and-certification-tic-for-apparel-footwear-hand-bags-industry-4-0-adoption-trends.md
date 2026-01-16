@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/testing-inspection-certification-tic-apparel-footwear-ccw1f/" target="_blank">Testing, Inspection, And Certification Tic For Apparel Footwear Hand Bags Industry 4.0 Adoption Trends</a></p>

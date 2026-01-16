@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/video-system-industry-40-adoption-landscape-quantyna-truex-dynamics-jolnf/" target="_blank">Or Video System Industry 4.0 Adoption Landscape</a></p>

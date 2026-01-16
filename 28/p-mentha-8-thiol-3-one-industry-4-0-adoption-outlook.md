@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/p-mentha-8-thiol-3-one-industry-40-adoption-outlook-vmrjf/" target="_blank">P-mentha-8-thiol-3-one Industry 4.0 Adoption Outlook</a></p>

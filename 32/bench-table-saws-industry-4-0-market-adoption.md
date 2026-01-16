@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bench-table-saws-industry-40-market-adoption-nsjyf/" target="_blank">Bench Table Saws Industry 4.0 Market Adoption</a></p>

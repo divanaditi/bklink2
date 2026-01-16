@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-thick-film-printer-industry-33j9f/" target="_blank">Australia Thick Film Printer Industry Challenges Assessment</a></p>

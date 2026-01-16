@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-multichannel-inventory-management-software-daaqe/" target="_blank">Australia Multichannel Inventory Management Software Market Competitive Positioning Outlook</a></p>

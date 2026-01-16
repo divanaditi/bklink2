@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-wind-gearboxes-decision-support-value-nextstage-learning-84zvc/" target="_blank">Singapore Wind Gearboxes Decision Support Value</a></p>

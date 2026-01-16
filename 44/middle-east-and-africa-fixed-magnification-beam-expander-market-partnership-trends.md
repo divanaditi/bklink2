@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-fixed-magnification-beam-expander-xcphf/" target="_blank">Middle East and Africa Fixed Magnification Beam Expander Market Partnership Trends</a></p>

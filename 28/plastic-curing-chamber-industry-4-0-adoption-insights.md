@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/plastic-curing-chamber-industry-40-adoption-insights-ipdjf/" target="_blank">Plastic Curing Chamber Industry 4.0 Adoption Insights</a></p>

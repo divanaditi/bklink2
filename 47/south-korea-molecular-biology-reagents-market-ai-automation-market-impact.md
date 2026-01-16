@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-molecular-biology-reagents-market-ai-l1uce/" target="_blank">South Korea Molecular Biology Reagents Market AI & Automation Market Impact</a></p>

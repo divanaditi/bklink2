@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/autonomous-drilling-robots-industry-40-adoption-m118f/" target="_blank">Autonomous Drilling Robots Industry 4.0 Adoption Insights</a></p>

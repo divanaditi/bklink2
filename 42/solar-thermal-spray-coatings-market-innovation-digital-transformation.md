@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/solar-thermal-spray-coatings-market-innovation-iaekf/" target="_blank">Solar Thermal Spray Coatings Market Innovation Digital Transformation</a></p>

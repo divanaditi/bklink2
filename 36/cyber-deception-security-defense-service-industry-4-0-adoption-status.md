@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cyber-deception-security-defense-service-f8dff/" target="_blank">Cyber Deception Security Defense Service Industry 4.0 Adoption Status</a></p>

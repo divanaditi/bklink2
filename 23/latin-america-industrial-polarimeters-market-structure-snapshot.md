@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-industrial-polarimeters-market-structure-hhzrf/" target="_blank">Latin America Industrial Polarimeters Market Structure Snapshot</a></p>

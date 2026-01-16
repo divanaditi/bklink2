@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-bakelite-resin-digital-maturity-assessment-hrtef/" target="_blank">Spain Bakelite Resin Digital Maturity Assessment</a></p>

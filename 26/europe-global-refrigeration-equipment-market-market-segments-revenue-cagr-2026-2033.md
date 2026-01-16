@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-global-refrigeration-equipment-market-segments-revenue-zqwre/" target="_blank">Europe Global Refrigeration Equipment Market Market Segments, Revenue & CAGR 2026-2033</a></p>

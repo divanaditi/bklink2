@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bag1-antibody-industry-40-adoption-status-iuazf/" target="_blank">Bag1 Antibody Industry 4.0 Adoption Status</a></p>

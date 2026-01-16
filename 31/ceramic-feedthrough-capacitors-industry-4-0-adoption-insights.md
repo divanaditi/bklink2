@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ceramic-feedthrough-capacitors-industry-40-oc8te/" target="_blank">Ceramic Feedthrough Capacitors Industry 4.0 Adoption Insights</a></p>

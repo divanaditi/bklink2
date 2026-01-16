@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rfid-cold-chain-management-market-innovation-scalability-acrme/" target="_blank">Rfid Cold Chain Management Market Innovation Scalability Outlook</a></p>

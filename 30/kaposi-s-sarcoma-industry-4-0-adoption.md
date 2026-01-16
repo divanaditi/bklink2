@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/kaposis-sarcoma-industry-40-adoption-sg0tf/" target="_blank">Kaposi's Sarcoma Industry 4.0 Adoption</a></p>

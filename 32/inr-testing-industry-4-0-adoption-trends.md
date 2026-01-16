@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/inr-testing-industry-40-adoption-trends-s3khf/" target="_blank">Inr Testing Industry 4.0 Adoption Trends</a></p>

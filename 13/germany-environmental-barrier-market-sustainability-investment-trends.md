@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/germany-environmental-barrier-market-sustainability-wu8ne/" target="_blank">Germany Environmental Barrier Market Sustainability Investment Trends</a></p>

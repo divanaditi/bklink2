@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-solar-radiation-measurement-professional-t46kf/" target="_blank">Latin America Solar Radiation Measurement Professional Market Future Intelligence</a></p>

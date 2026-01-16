@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aerospace-manufacturing-software-professional-nyz7f/" target="_blank">Aerospace Manufacturing Software Professional Market Innovation Long-Term Outlook</a></p>

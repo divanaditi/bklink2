@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-conventional-non-organic-chia-market-nvrqf/" target="_blank">Canada Conventional (non-organic) Chia Market Buyer Analysis</a></p>

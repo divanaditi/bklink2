@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gynaecology-obstetric-electric-operating-tables-industry-jupbe/" target="_blank">Gynaecology And Obstetric Electric Operating Tables Industry 4.0 Market Adoption</a></p>

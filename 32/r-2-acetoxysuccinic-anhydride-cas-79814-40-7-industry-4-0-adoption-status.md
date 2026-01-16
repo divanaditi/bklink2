@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/r-2-acetoxysuccinic-anhydride-cas-79814-40-7-industry-ho0df/" target="_blank">(r)-(+)-2-acetoxysuccinic Anhydride Cas 79814-40-7 Industry 4.0 Adoption Status</a></p>

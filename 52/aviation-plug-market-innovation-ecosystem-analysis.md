@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aviation-plug-market-innovation-ecosystem-analysis-zcdce/" target="_blank">Aviation Plug Market Innovation Ecosystem Analysis</a></p>

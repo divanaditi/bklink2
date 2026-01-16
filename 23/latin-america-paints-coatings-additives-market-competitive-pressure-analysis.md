@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-paints-coatings-additives-market-cipcf/" target="_blank">Latin America Paints & Coatings Additives Market Competitive Pressure Analysis</a></p>

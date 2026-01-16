@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aircraft-weapons-industry-40-adoption-trends-deeptrend-labs-y3rcc/" target="_blank">Aircraft Weapons Industry 4.0 Adoption Trends</a></p>

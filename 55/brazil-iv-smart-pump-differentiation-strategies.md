@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-iv-smart-pump-differentiation-strategies-optiorag-holdings-fedbf/" target="_blank">Brazil Iv Smart Pump Differentiation Strategies</a></p>

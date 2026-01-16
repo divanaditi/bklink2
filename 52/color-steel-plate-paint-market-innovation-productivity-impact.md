@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/color-steel-plate-paint-market-innovation-productivity-v9gse/" target="_blank">Color Steel Plate Paint Market Innovation Productivity Impact</a></p>

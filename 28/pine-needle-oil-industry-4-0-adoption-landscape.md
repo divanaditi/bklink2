@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pine-needle-oil-industry-40-adoption-landscape-yexjf/" target="_blank">Pine Needle Oil Industry 4.0 Adoption Landscape</a></p>

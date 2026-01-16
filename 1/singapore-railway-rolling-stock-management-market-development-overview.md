@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-railway-rolling-stock-management-market-development-1k6qf/" target="_blank">Singapore Railway Rolling Stock Management Market Development Overview</a></p>

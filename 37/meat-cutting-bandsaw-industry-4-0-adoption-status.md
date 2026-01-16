@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/meat-cutting-bandsaw-industry-40-adoption-status-1nn1c/" target="_blank">Meat Cutting Bandsaw Industry 4.0 Adoption Status</a></p>

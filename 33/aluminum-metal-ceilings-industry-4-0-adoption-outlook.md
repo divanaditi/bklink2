@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/aluminum-metal-ceilings-industry-40-adoption-outlook-dgl7f/" target="_blank">Aluminum Metal Ceilings Industry 4.0 Adoption Outlook</a></p>

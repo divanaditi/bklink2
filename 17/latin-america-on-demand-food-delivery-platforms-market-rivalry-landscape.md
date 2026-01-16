@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-demand-food-delivery-platforms-market-rivalry-jk6oe/" target="_blank">Latin America On Demand Food Delivery Platforms Market Rivalry Landscape</a></p>

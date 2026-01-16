@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/26-diethylaniline-dea-industry-40-adoption-benchmark-1biqf/" target="_blank">2,6-diethylaniline (dea) Industry 4.0 Adoption Benchmark</a></p>

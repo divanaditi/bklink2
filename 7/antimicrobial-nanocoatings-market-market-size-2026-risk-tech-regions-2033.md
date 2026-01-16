@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/antimicrobial-nanocoatings-market-size-2026-risk-tech-6ew0f/" target="_blank">Antimicrobial Nanocoatings Market Market Size 2026 | Risk, Tech & Regions 2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/scanning-reading-software-market-innovation-technology-xeuzf/" target="_blank">Scanning And Reading Software Market Innovation Technology Adoption</a></p>

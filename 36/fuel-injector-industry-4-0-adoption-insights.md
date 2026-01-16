@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fuel-injector-industry-40-adoption-insights-pjvpf/" target="_blank">Fuel Injector Industry 4.0 Adoption Insights</a></p>

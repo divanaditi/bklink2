@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/communications-collaboration-industry-40-market-hs2rf/" target="_blank">Communications And Collaboration Industry 4.0 Market Adoption</a></p>

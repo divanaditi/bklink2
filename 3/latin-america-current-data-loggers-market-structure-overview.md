@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-current-data-loggers-ihsxf/" target="_blank">Latin America Current Data Loggers Market Structure Overview</a></p>

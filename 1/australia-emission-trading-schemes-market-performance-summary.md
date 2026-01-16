@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-emission-trading-schemes-market-performance-8hz8f/" target="_blank">Australia Emission Trading Schemes Market Performance Summary</a></p>

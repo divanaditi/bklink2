@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrophoresis-biotechnology-instrumentation-twmsf/" target="_blank">Electrophoresis Biotechnology Instrumentation Industry 4.0 Adoption Status</a></p>

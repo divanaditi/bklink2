@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-imaging-solutions-industry-40-adoption-fb1qf/" target="_blank">Portable Imaging Solutions Industry 4.0 Adoption Analysis</a></p>

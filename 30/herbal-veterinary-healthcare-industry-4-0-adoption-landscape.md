@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/herbal-veterinary-healthcare-industry-40-adoption-landscape-hehle/" target="_blank">Herbal Veterinary Healthcare Industry 4.0 Adoption Landscape</a></p>

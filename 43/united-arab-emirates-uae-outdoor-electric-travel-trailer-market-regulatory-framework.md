@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-outdoor-electric-5uzxf/" target="_blank">United Arab Emirates (UAE) Outdoor Electric Travel Trailer Market Regulatory Framework</a></p>

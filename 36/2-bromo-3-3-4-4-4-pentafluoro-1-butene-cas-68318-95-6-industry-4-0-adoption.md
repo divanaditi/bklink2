@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/2-bromo-33444-pentafluoro-1-butene-cas-68318-95-6-industry-lycvf/" target="_blank">2-bromo-3,3,4,4,4-pentafluoro-1-butene Cas 68318-95-6 Industry 4.0 Adoption</a></p>

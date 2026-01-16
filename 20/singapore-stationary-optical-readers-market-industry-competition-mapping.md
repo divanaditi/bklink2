@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-stationary-optical-readers-market-8qi8f/" target="_blank">Singapore Stationary Optical Readers Market Industry Competition Mapping</a></p>

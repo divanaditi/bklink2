@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-military-epoxy-coatings-funding-capital-trends-n5laf/" target="_blank">Brazil Military Epoxy Coatings Funding and Capital Trends</a></p>

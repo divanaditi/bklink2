@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-type-1-diabetes-t1d-market-growth-perspective-sjejf/" target="_blank">Brazil Type 1 Diabetes (T1D) Market Growth Perspective</a></p>

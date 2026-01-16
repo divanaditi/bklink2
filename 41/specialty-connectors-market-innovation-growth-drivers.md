@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/specialty-connectors-market-innovation-y8mqf/" target="_blank">Specialty Connectors Market Innovation Growth Drivers</a></p>

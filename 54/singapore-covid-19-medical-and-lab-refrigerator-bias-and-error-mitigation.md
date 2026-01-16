@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-covid-19-medical-lab-refrigerator-krm4f/" target="_blank">Singapore Covid-19 Medical And Lab Refrigerator Bias and Error Mitigation</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whole-wardrobe-market-innovation-efficiency-impact-2l4qe/" target="_blank">Whole Wardrobe Market Innovation Efficiency Impact</a></p>

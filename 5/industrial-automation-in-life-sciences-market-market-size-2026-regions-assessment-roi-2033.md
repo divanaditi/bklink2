@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-automation-life-sciences-market-size-1btsf/" target="_blank">Industrial Automation In Life Sciences Market Market Size 2026 | Regions, Assessment & ROI 2033</a></p>

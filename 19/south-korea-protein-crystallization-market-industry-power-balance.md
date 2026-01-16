@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-protein-crystallization-market-r3mef/" target="_blank">South Korea Protein Crystallization Market Industry Power Balance</a></p>

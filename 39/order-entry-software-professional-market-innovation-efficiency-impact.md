@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/order-entry-software-professional-market-innovation-efficiency-wzcme/" target="_blank">Order Entry Software Professional Market Innovation Efficiency Impact</a></p>

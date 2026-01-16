@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-quartz-tube-rod-market-imeef/" target="_blank">Middle East and Africa Quartz Tube and Rod Market Performance Summary</a></p>

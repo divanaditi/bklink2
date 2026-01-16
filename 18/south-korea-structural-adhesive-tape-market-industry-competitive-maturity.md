@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-structural-adhesive-tape-market-industry-vu3cf/" target="_blank">South Korea Structural Adhesive Tape Market Industry Competitive Maturity</a></p>

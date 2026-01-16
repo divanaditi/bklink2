@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-tourniquet-cuffs-market-wry6f/" target="_blank">United States Tourniquet Cuffs Market Green Operations Landscape</a></p>

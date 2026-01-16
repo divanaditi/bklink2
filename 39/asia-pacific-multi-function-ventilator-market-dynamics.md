@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-multi-function-ventilator-rg0pe/" target="_blank">Asia Pacific Multi-function Ventilator Market Dynamics</a></p>

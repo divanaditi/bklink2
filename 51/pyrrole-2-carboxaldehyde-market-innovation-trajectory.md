@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyrrole-2-carboxaldehyde-market-innovation-trajectory-xvj5f/" target="_blank">Pyrrole-2-carboxaldehyde Market Innovation Trajectory</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-diagnostic-medical-electrodes-market-strategic-nicef/" target="_blank">Brazil Diagnostic Medical Electrodes Market Strategic Market Snapshot</a></p>

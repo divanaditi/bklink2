@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/heavy-duty-dolly-industry-40-adoption-amxqe/" target="_blank">Heavy Duty Dolly Industry 4.0 Adoption</a></p>

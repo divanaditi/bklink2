@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-active-manual-wheelchairs-market-industry-c82he/" target="_blank">Latin America Active Manual Wheelchairs Market Industry Competitive Configuration</a></p>

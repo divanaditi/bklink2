@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electrogastrogram-machine-industry-40-adoption-status-56rwf/" target="_blank">Electrogastrogram Machine Industry 4.0 Adoption Status</a></p>

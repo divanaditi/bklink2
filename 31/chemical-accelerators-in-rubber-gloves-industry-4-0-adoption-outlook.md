@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-accelerators-rubber-gloves-industry-40-adoption-outlook-ejole/" target="_blank">Chemical Accelerators In Rubber Gloves Industry 4.0 Adoption Outlook</a></p>

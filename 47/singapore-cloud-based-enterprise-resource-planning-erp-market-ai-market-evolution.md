@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cloud-based-enterprise-resource-planning-irsde/" target="_blank">Singapore Cloud-based Enterprise Resource Planning (ERP) Market AI Market Evolution</a></p>

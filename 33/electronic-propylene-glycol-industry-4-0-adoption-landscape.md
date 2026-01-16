@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/electronic-propylene-glycol-industry-40-adoption-landscape-el5gf/" target="_blank">Electronic Propylene Glycol Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flexible-ndfeb-industry-40-adoption-status-market-tracker-pro-oglxf/" target="_blank">Flexible Ndfeb Industry 4.0 Adoption Status</a></p>

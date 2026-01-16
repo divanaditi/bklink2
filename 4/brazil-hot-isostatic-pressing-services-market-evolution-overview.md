@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hot-isostatic-pressing-services-dd73f/" target="_blank">Brazil Hot Isostatic Pressing Services Market Evolution Overview</a></p>

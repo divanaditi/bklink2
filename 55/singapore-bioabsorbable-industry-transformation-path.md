@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-bioabsorbable-industry-transformation-path-m24mf/" target="_blank">Singapore Bioabsorbable Industry Transformation Path</a></p>

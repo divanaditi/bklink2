@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-chiparvestor-market-industry-power-63okf/" target="_blank">South Korea Chiparvestor Market Industry Power Dynamics</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-cover-market-outlook-strategy-global-innovation-radar-ljapf/" target="_blank">Singapore Cover Market Outlook and Strategy</a></p>

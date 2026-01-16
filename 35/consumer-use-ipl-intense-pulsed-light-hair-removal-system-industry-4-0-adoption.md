@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/consumer-use-ipl-intense-pulsed-light-hair-removal-lttfe/" target="_blank">Consumer Use Ipl (intense Pulsed Light) Hair Removal System Industry 4.0 Adoption</a></p>

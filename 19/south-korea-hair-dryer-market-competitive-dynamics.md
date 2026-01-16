@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-hair-dryer-market-competitive-dynamics-pomef/" target="_blank">South Korea Hair Dryer Market Competitive Dynamics</a></p>

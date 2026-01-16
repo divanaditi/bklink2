@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/surge-protection-diode-industry-40-market-adoption-pwr9f/" target="_blank">Surge Protection Diode Industry 4.0 Market Adoption</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-tyre-professional-industry-40-adoption-gsdrf/" target="_blank">Automotive Tyre Professional Industry 4.0 Adoption Insights</a></p>

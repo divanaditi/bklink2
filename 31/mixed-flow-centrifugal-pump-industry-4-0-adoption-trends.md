@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mixed-flow-centrifugal-pump-industry-40-adoption-lqule/" target="_blank">Mixed Flow Centrifugal Pump Industry 4.0 Adoption Trends</a></p>

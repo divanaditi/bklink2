@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-polyethylene-eva-market-potential-finsight-market-analysis-cj27f/" target="_blank">France Polyethylene Eva Market Potential</a></p>

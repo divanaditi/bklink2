@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/cortisone-acetate-api-industry-40-market-adoption-b5ute/" target="_blank">Cortisone Acetate Api Industry 4.0 Market Adoption</a></p>

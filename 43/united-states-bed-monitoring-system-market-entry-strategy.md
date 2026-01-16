@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-bed-monitoring-system-market-entry-strategy-se2yf/" target="_blank">United States Bed Monitoring System Market Entry Strategy</a></p>

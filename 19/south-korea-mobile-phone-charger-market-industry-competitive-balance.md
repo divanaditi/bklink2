@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-mobile-phone-charger-market-industry-27utf/" target="_blank">South Korea Mobile Phone Charger Market Industry Competitive Balance</a></p>

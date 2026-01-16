@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-pharmaceutical-cold-chain-logistics-brddf/" target="_blank">Brazil Pharmaceutical Cold chain Logistics Market Strategic Signals</a></p>

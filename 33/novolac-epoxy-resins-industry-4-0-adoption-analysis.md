@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/novolac-epoxy-resins-industry-40-adoption-oeqcf/" target="_blank">Novolac Epoxy Resins Industry 4.0 Adoption Analysis</a></p>

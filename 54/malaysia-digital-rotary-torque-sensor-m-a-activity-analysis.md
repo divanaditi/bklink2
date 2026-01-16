@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-digital-rotary-torque-sensor-ma-activity-egb5c/" target="_blank">Malaysia Digital Rotary Torque Sensor M&A Activity Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-electronic-stethoscope-market-strategic-ef6pf/" target="_blank">South Korea Electronic Stethoscope Market Strategic Industry Competition</a></p>

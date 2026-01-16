@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-surgical-absorbent-e0v2f/" target="_blank">United Arab Emirates (UAE) Surgical Absorbent Pads Market C-Suite Brief</a></p>

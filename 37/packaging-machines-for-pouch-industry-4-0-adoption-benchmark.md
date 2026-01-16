@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/packaging-machines-pouch-industry-40-adoption-h5dbf/" target="_blank">Packaging Machines For Pouch Industry 4.0 Adoption Benchmark</a></p>

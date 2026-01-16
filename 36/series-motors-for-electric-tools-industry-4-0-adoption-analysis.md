@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/series-motors-electric-tools-industry-40-adoption-analysis-h5omf/" target="_blank">Series Motors For Electric Tools Industry 4.0 Adoption Analysis</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-portable-cardiac-ultrasound-system-j9hdf/" target="_blank">Latin America Portable Cardiac Ultrasound System Opportunity Mapping</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/myelofibrosis-therapeutics-industry-40-adoption-status-metriclair-fgj2f/" target="_blank">Myelofibrosis Therapeutics Industry 4.0 Adoption Status</a></p>

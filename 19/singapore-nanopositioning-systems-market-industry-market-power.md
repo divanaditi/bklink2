@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-nanopositioning-systems-market-industry-eu1vf/" target="_blank">Singapore Nanopositioning Systems Market Industry Market Power</a></p>

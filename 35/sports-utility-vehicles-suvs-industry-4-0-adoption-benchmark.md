@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/sports-utility-vehicles-suvs-industry-40-adoption-oux0e/" target="_blank">Sports Utility Vehicles (suvs) Industry 4.0 Adoption Benchmark</a></p>

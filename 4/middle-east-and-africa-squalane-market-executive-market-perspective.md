@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-squalane-market-executive-perspective-myepf/" target="_blank">Middle East and Africa Squalane Market Executive Market Perspective</a></p>

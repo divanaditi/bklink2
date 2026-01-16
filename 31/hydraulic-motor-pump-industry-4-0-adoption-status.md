@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-motor-pump-industry-40-adoption-status-3jjoe/" target="_blank">Hydraulic Motor Pump Industry 4.0 Adoption Status</a></p>

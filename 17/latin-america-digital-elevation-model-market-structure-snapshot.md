@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-digital-elevation-model-market-structure-snapshot-rz8se/" target="_blank">Latin America Digital Elevation Model Market Structure Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-8k-technology-market-competitive-nzrne/" target="_blank">Latin America 8K Technology Market Competitive Advantage Review</a></p>

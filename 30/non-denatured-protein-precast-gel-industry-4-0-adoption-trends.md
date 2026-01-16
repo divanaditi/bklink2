@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/non-denatured-protein-precast-gel-industry-40-5bpkf/" target="_blank">Non-denatured Protein Precast Gel Industry 4.0 Adoption Trends</a></p>

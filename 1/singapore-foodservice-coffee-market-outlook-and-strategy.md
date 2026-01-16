@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-foodservice-coffee-market-outlook-gp0af/" target="_blank">Singapore Foodservice Coffee Market Outlook and Strategy</a></p>

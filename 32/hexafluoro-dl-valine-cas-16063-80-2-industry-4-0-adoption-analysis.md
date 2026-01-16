@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexafluoro-dl-valine-cas-16063-80-2-industry-wklff/" target="_blank">Hexafluoro-dl-valine Cas 16063-80-2 Industry 4.0 Adoption Analysis</a></p>

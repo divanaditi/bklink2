@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-medium-voltage-equipment-market-revenue-brands-ievhf/" target="_blank">Europe Medium Voltage Equipment Market Market Revenue, Brands & CAGR 2026-2033</a></p>

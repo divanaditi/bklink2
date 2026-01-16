@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-ship-positioning-radar-detector-piltf/" target="_blank">North America Ship Positioning Radar Detector Market ESG Maturity Trends</a></p>

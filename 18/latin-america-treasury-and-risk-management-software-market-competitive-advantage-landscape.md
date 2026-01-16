@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-treasury-risk-management-software-market-day5e/" target="_blank">Latin America Treasury and Risk Management Software Market Competitive Advantage Landscape</a></p>

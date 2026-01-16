@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-vehicle-pos-machine-market-automation-mh6ve/" target="_blank">Malaysia Vehicle POS Machine Market Automation Market Structure</a></p>

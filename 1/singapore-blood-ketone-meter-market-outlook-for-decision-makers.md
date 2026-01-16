@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-blood-ketone-meter-market-outlook-decision-4djmf/" target="_blank">Singapore Blood Ketone Meter Market Outlook for Decision Makers</a></p>

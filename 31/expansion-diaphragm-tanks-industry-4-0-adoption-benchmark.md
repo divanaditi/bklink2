@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/expansion-diaphragm-tanks-industry-40-adoption-benchmark-tgk2f/" target="_blank">Expansion Diaphragm Tanks Industry 4.0 Adoption Benchmark</a></p>

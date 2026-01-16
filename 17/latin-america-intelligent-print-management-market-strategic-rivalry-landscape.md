@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-print-management-market-strategic-7tg6e/" target="_blank">Latin America Intelligent Print Management Market Strategic Rivalry Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mold-cleaner-semiconductor-industry-40-adoption-5jwef/" target="_blank">Mold Cleaner For Semiconductor Industry 4.0 Adoption Status</a></p>

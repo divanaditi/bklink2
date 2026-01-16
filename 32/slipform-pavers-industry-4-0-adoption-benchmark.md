@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/slipform-pavers-industry-40-adoption-benchmark-globaltrend-watch-kpf0f/" target="_blank">Slipform Pavers Industry 4.0 Adoption Benchmark</a></p>

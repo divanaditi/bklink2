@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-train-seat-market-readiness-seehf/" target="_blank">Middle East and Africa Train Seat Market Readiness Summary</a></p>

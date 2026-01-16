@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automotive-ecusoftware-industry-40-qg8bf/" target="_blank">Automotive Ecu(software) Industry 4.0 Market Adoption</a></p>

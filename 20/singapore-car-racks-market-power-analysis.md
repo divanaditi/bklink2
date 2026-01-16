@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-car-racks-market-power-analysis-researchwave-market-9fgvf/" target="_blank">Singapore Car Racks Market Power Analysis</a></p>

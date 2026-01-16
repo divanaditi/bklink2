@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pyrolytic-boron-nitride-ceramic-market-innovation-intensity-cxk6f/" target="_blank">Pyrolytic Boron Nitride Ceramic Market Innovation Intensity Analysis</a></p>

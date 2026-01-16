@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-public-safety-professional-market-sustainability-rkvjf/" target="_blank">Brazil Public Safety Professional Market Sustainability Dynamics</a></p>

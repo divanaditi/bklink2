@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-scientific-technical-publication-gxope/" target="_blank">Latin America Scientific and Technical Publication Market Power Structure</a></p>

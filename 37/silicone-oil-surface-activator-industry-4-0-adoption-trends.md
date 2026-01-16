@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/silicone-oil-surface-activator-industry-40-adoption-g76vf/" target="_blank">Silicone Oil Surface Activator Industry 4.0 Adoption Trends</a></p>

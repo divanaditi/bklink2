@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/italy-hvac-ducts-strategic-imperatives-lexiqk-nexus-analytics-4ei0e/" target="_blank">Italy Hvac Ducts Strategic Imperatives</a></p>

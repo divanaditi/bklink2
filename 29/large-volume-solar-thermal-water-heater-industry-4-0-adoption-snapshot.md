@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/large-volume-solar-thermal-water-heater-industry-jfhwf/" target="_blank">Large Volume Solar-thermal Water Heater Industry 4.0 Adoption Snapshot</a></p>

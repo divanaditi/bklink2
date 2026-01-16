@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/photoelectric-base-film-industry-40-adoption-2gibf/" target="_blank">Photoelectric Base Film Industry 4.0 Adoption Analysis</a></p>

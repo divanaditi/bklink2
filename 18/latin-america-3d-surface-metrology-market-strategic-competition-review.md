@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-3d-surface-metrology-market-strategic-fftae/" target="_blank">Latin America 3D Surface Metrology Market Strategic Competition Review</a></p>

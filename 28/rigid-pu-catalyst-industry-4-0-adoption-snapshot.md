@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rigid-pu-catalyst-industry-40-adoption-snapshot-q6yof/" target="_blank">Rigid Pu Catalyst Industry 4.0 Adoption Snapshot</a></p>

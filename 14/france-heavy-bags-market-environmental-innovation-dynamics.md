@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/france-heavy-bags-market-environmental-innovation-866be/" target="_blank">France Heavy Bags Market Environmental Innovation Dynamics</a></p>

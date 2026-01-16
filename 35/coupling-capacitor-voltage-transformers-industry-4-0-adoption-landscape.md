@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coupling-capacitor-voltage-transformers-industry-30ote/" target="_blank">Coupling Capacitor Voltage Transformers Industry 4.0 Adoption Landscape</a></p>

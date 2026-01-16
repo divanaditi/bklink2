@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-neo-challengers-bank-market-climate-chhhe/" target="_blank">United Kingdom Neo And Challengers Bank Market Climate Transition Analysis</a></p>

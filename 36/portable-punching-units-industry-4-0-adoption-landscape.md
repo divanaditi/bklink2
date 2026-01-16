@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/portable-punching-units-industry-40-adoption-landscape-k43df/" target="_blank">Portable Punching Units Industry 4.0 Adoption Landscape</a></p>

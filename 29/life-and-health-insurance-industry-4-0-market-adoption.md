@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/life-health-insurance-industry-40-market-adoption-vwh3f/" target="_blank">Life And Health Insurance Industry 4.0 Market Adoption</a></p>

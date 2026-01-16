@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/loss-of-resistance-syringe-industry-40-adoption-dv3cf/" target="_blank">Loss-of-resistance Syringe Industry 4.0 Adoption Trends</a></p>

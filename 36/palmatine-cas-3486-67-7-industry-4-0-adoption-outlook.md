@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/palmatine-cas-3486-67-7-industry-40-adoption-outlook-research-hub-x-71vjf/" target="_blank">Palmatine Cas 3486-67-7 Industry 4.0 Adoption Outlook</a></p>

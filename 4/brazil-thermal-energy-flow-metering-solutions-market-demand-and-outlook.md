@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-thermal-energy-flow-metering-solutions-market-demand-cow4f/" target="_blank">Brazil Thermal Energy Flow Metering Solutions Market Demand and Outlook</a></p>

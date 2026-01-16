@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-pole-camera-inspection-system-industry-40-adoption-gfonf/" target="_blank">Industrial Pole Camera Inspection System Industry 4.0 Adoption Outlook</a></p>

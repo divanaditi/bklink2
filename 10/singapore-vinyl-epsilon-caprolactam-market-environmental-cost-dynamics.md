@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-vinyl-epsilon-caprolactam-market-environmental-sdhtf/" target="_blank">Singapore Vinyl-epsilon-caprolactam Market Environmental Cost Dynamics</a></p>

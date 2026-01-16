@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-rock-shiled-machine-industry-40-adoption-tt28f/" target="_blank">Soft Rock Shiled Machine Industry 4.0 Adoption Insights</a></p>

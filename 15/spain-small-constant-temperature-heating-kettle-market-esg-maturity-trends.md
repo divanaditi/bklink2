@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/spain-small-constant-temperature-heating-kettle-0bypf/" target="_blank">Spain Small Constant Temperature Heating Kettle Market ESG Maturity Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-reinforcement-patch-market-industry-yodkf/" target="_blank">Latin America Reinforcement Patch Market Industry Competition Structure</a></p>

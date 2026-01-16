@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/vehicle-toll-collection-access-systems-industry-40-adoption-0dvwf/" target="_blank">Vehicle Toll Collection And Access Systems Industry 4.0 Adoption Benchmark</a></p>

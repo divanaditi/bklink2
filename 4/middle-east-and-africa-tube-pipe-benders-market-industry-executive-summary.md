@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tube-pipe-benders-market-industry-hnljf/" target="_blank">Middle East and Africa Tube & Pipe Benders Market Industry Executive Summary</a></p>

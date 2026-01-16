@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stack-lights-industry-40-adoption-analysis-audience-compass-zq4he/" target="_blank">Stack Lights Industry 4.0 Adoption Analysis</a></p>

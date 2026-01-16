@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-global-data-center-infrastructure-pavde/" target="_blank">Europe Global Data Center IT Infrastructure Market Market Revenue, Brands & CAGR 2026-2033</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/peanut-sheller-industry-40-adoption-horizon-innovations-verticle-ggdlf/" target="_blank">Peanut Sheller Industry 4.0 Adoption</a></p>

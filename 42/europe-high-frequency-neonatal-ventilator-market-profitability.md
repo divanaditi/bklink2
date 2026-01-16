@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-high-frequency-neonatal-ventilator-market-profitability-ar1rf/" target="_blank">Europe High Frequency Neonatal Ventilator Market Profitability</a></p>

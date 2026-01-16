@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-intelligent-building-management-dt9oe/" target="_blank">Latin America Intelligent Building Management Systems (IBMS) Market Leadership Landscape</a></p>

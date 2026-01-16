@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-smt-assembly-used-solder-paste-nvkpf/" target="_blank">Middle East and Africa SMT Assembly Used Solder Paste Market Trajectory and Insights</a></p>

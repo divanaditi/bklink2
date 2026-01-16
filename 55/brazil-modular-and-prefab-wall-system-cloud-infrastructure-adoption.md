@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-modular-prefab-wall-system-cloud-infrastructure-bierf/" target="_blank">Brazil Modular And Prefab Wall System Cloud Infrastructure Adoption</a></p>

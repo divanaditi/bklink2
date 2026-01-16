@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/steam-jet-thermocompressor-market-innovation-structural-1jgqf/" target="_blank">Steam Jet Thermocompressor Market Innovation Structural Impact</a></p>

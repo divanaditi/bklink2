@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hydraulic-fracturing-water-treatment-system-industry-oxs2e/" target="_blank">Hydraulic Fracturing Water Treatment System Industry 4.0 Adoption Status</a></p>

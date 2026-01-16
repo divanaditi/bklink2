@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/canada-carbon-capture-storage-power-generation-market-c7oxf/" target="_blank">Canada Carbon Capture And Storage In Power Generation Market Potential</a></p>

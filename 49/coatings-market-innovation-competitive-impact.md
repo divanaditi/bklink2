@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/coatings-market-innovation-competitive-impact-novaviewpulsehub-flckf/" target="_blank">Coatings Market Innovation Competitive Impact</a></p>

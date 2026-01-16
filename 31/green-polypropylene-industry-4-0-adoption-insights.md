@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/green-polypropylene-industry-40-adoption-insights-slpke/" target="_blank">Green Polypropylene Industry 4.0 Adoption Insights</a></p>

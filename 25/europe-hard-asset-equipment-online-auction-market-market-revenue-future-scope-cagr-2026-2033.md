@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-hard-asset-equipment-online-auction-market-hwapf/" target="_blank">Europe Hard Asset Equipment Online Auction Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>

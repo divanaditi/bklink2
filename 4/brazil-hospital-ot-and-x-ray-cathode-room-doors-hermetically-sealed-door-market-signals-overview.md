@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-hospital-ot-x-ray-cathode-room-doors-hermetically-ogtdf/" target="_blank">Brazil Hospital OT and X-Ray, Cathode Room Doors (Hermetically Sealed Door) Market Signals Overview</a></p>

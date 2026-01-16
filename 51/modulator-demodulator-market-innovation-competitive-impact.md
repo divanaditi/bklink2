@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/modulator-demodulator-market-innovation-8xhdf/" target="_blank">Modulator / Demodulator Market Innovation Competitive Impact</a></p>

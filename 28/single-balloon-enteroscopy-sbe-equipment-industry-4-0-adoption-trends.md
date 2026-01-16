@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-balloon-enteroscopy-sbe-equipment-industry-vhjuf/" target="_blank">Single-balloon Enteroscopy (sbe) Equipment Industry 4.0 Adoption Trends</a></p>

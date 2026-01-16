@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-states-molecular-diagnostic-laboratory-kit-tsalf/" target="_blank">United States Molecular Diagnostic Laboratory Kit Market Green Transition Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/stainless-steel-air-valve-industry-40-adoption-outlook-rug8f/" target="_blank">Stainless Steel Air Valve Industry 4.0 Adoption Outlook</a></p>

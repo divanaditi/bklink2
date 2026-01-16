@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-coal-inspection-testing-market-competitive-zakge/" target="_blank">Latin America Coal Inspection and Testing Market Competitive Forces Analysis</a></p>

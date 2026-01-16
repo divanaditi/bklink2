@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/whirling-machines-industry-40-market-adoption-smartpath-edtech-umntf/" target="_blank">Whirling Machines Industry 4.0 Market Adoption</a></p>

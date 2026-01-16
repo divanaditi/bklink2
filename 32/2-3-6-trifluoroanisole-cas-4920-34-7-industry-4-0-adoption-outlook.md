@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/236-trifluoroanisole-cas-4920-34-7-industry-40-rtolf/" target="_blank">2,3,6-trifluoroanisole Cas 4920-34-7 Industry 4.0 Adoption Outlook</a></p>

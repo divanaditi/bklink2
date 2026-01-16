@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/smart-bracelet-battery-industry-40-adoption-landscape-cvslf/" target="_blank">Smart Bracelet Battery Industry 4.0 Adoption Landscape</a></p>

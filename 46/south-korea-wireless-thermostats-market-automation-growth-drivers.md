@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-wireless-thermostats-market-automation-growth-drivers-8cqfe/" target="_blank">South Korea Wireless Thermostats Market Automation Growth Drivers</a></p>

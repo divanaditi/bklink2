@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fine-ceramic-ball-valves-industry-40-adoption-rkr3f/" target="_blank">Fine Ceramic Ball Valves Industry 4.0 Adoption Status</a></p>

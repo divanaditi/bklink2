@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/australia-wireless-ev-charging-wevc-market-industry-klctf/" target="_blank">Australia Wireless EV Charging (WEVC) Market Industry Rivalry Landscape</a></p>

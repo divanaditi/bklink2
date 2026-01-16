@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/organic-wheat-derivatives-industry-40-adoption-hk45f/" target="_blank">Organic Wheat Derivatives Industry 4.0 Adoption Benchmark</a></p>

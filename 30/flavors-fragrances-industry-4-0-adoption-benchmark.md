@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flavors-fragrances-industry-40-adoption-kbd7f/" target="_blank">Flavors & Fragrances Industry 4.0 Adoption Benchmark</a></p>

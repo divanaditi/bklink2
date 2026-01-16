@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/china-composition-resistor-market-intelligence-lexiqh-solutions-q86ie/" target="_blank">China Composition Resistor Market Intelligence</a></p>

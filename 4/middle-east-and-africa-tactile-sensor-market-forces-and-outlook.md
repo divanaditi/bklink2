@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-tactile-sensor-market-forces-outlook-pdkpf/" target="_blank">Middle East and Africa Tactile Sensor Market Forces and Outlook</a></p>

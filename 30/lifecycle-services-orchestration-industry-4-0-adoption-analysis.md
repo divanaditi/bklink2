@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/lifecycle-services-orchestration-industry-40-adoption-a98tf/" target="_blank">Lifecycle Services Orchestration Industry 4.0 Adoption Analysis</a></p>

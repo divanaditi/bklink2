@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/side-dump-semi-trailer-industry-40-adoption-benchmark-17rif/" target="_blank">Side Dump Semi-trailer Industry 4.0 Adoption Benchmark</a></p>

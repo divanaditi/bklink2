@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/halogen-moisture-analyzers-industry-40-adoption-greenwatt-research-ld2ve/" target="_blank">Halogen Moisture Analyzers Industry 4.0 Adoption</a></p>

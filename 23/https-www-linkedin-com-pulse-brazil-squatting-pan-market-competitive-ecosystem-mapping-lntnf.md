@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-squatting-pan-market-competitive-ecosystem-mapping-lntnf/" target="_blank">https://www.linkedin.com/pulse/brazil-squatting-pan-market-competitive-ecosystem-mapping-lntnf/</a></p>

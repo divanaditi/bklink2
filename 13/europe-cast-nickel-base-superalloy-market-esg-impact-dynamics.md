@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-cast-nickel-base-superalloy-market-hmk3e/" target="_blank">Europe Cast Nickel-base Superalloy Market ESG Impact Dynamics</a></p>

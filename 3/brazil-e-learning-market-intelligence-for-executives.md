@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-e-learning-market-intelligence-executives-lexexs-systems-bquyf/" target="_blank">Brazil E-learning Market Intelligence for Executives</a></p>

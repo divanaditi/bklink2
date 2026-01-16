@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hexavalent-hard-chrome-plating-industry-40-market-i0kef/" target="_blank">Hexavalent Hard Chrome Plating Industry 4.0 Market Adoption</a></p>

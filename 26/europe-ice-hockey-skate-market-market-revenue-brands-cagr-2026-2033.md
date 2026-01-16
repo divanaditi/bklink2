@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-ice-hockey-skate-market-revenue-8oste/" target="_blank">Europe Ice Hockey Skate Market Market Revenue, Brands & CAGR 2026-2033</a></p>

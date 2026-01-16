@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/industrial-mv-hv-inverter-industry-40-adoption-outlook-d1osf/" target="_blank">Industrial Mv And Hv Inverter Industry 4.0 Adoption Outlook</a></p>

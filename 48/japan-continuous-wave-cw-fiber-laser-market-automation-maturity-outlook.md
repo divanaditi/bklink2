@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-continuous-wave-cw-fiber-laser-market-automation-yd33f/" target="_blank">Japan Continuous Wave (CW) Fiber Laser Market Automation Maturity Outlook</a></p>

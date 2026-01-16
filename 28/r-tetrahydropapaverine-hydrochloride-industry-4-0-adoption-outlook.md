@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/r-tetrahydropapaverine-hydrochloride-industry-40-adoption-bmtzf/" target="_blank">R-tetrahydropapaverine Hydrochloride Industry 4.0 Adoption Outlook</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/food-grade-hydrolyzed-animal-protein-market-innovation-vqvcf/" target="_blank">Food Grade Hydrolyzed Animal Protein Market Innovation Productivity Impact</a></p>

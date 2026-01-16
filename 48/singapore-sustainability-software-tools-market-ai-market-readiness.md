@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-sustainability-software-tools-market-q6fhe/" target="_blank">Singapore Sustainability Software Tools Market AI Market Readiness</a></p>

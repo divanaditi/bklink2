@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/superconductors-industry-40-adoption-umsfe/" target="_blank">Superconductors Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/football-goals-industry-40-adoption-status-prime-business-analytics-tpfwe/" target="_blank">Football Goals Industry 4.0 Adoption Status</a></p>

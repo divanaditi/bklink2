@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/investment-banking-professional-industry-tcakf/" target="_blank">Investment Banking Professional Industry 4.0 Adoption Trends</a></p>

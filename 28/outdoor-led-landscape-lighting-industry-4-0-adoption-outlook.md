@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/outdoor-led-landscape-lighting-industry-40-adoption-hzqmf/" target="_blank">Outdoor Led Landscape Lighting Industry 4.0 Adoption Outlook</a></p>

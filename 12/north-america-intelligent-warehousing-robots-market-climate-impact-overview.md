@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-intelligent-warehousing-robots-seauf/" target="_blank">North America Intelligent Warehousing Robots Market Climate Impact Overview</a></p>

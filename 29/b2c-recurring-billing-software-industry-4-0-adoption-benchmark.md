@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/b2c-recurring-billing-software-industry-40-adoption-2idaf/" target="_blank">B2c Recurring Billing Software Industry 4.0 Adoption Benchmark</a></p>

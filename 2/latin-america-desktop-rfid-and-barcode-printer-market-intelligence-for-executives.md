@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-desktop-rfid-barcode-printer-market-ffisf/" target="_blank">Latin America Desktop RFID and Barcode Printer Market Intelligence for Executives</a></p>

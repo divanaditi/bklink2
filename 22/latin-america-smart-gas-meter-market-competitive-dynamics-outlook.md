@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/latin-america-smart-gas-meter-market-gxqmf/" target="_blank">Latin America Smart Gas Meter Market Competitive Dynamics Outlook</a></p>

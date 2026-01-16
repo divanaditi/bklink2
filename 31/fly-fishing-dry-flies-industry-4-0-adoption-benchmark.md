@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/fly-fishing-dry-flies-industry-40-adoption-benchmark-qqt0e/" target="_blank">Fly Fishing Dry Flies Industry 4.0 Adoption Benchmark</a></p>

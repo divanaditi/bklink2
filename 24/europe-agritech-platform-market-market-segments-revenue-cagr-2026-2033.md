@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-agritech-platform-market-segments-revenue-flcpf/" target="_blank">Europe Agritech Platform Market Market Segments, Revenue & CAGR 2026-2033</a></p>

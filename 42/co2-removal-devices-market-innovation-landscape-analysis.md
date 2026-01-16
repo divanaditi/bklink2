@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/co2-removal-devices-market-innovation-landscape-xblsf/" target="_blank">Co2 Removal Devices Market Innovation Landscape Analysis</a></p>

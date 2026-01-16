@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/source-to-pay-s2p-outsourcing-industry-40-adoption-analysis-hk8qf/" target="_blank">Source-to-pay (s2p) Outsourcing Industry 4.0 Adoption Analysis</a></p>

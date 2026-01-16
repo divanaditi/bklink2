@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-barcode-generator-software-market-executive-aczaf/" target="_blank">Brazil Barcode Generator Software Market Executive Market Perspective</a></p>

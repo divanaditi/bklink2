@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ginseng-tea-industry-40-adoption-outlook-intelsurvey-txple/" target="_blank">Ginseng Tea Industry 4.0 Adoption Outlook</a></p>

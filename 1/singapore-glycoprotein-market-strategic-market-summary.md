@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/singapore-glycoprotein-market-strategic-summary-lfx3f/" target="_blank">Singapore Glycoprotein Market Strategic Market Summary</a></p>

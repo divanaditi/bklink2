@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/soft-skills-management-market-innovation-development-ohucf/" target="_blank">Soft Skills Management Market Innovation Development Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wood-engraving-machines-industry-40-market-adoption-lexusi-group-pqsif/" target="_blank">Wood Engraving Machines Industry 4.0 Market Adoption</a></p>

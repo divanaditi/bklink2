@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/flash-storage-industry-40-adoption-landscape-krskf/" target="_blank">Flash Storage Industry 4.0 Adoption Landscape</a></p>

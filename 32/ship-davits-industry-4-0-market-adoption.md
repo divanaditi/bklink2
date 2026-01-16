@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/ship-davits-industry-40-market-adoption-competitive-markets-bwy5f/" target="_blank">Ship Davits Industry 4.0 Market Adoption</a></p>

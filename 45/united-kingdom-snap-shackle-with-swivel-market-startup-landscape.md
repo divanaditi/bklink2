@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-kingdom-snap-shackle-swivel-market-startup-myyef/" target="_blank">United Kingdom Snap Shackle With Swivel Market Startup Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/united-arab-emirates-uae-fetal-scalp-spiral-electrode-ghyxf/" target="_blank">https://www.linkedin.com/pulse/united-arab-emirates-uae-fetal-scalp-spiral-electrode-ghyxf/</a></p>

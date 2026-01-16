@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/apple-mango-market-innovation-technology-adoption-96owf/" target="_blank">Apple Mango Market Innovation Technology Adoption</a></p>

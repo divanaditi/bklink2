@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/1-2-furoylpiperazine-cas-40172-95-0-market-qzpmf/" target="_blank">1-(2-furoyl)piperazine Cas 40172-95-0 Market Innovation Trajectory</a></p>

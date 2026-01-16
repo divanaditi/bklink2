@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/alicyclic-pi-films-industry-40-adoption-insights-qwkmf/" target="_blank">Alicyclic Pi Films Industry 4.0 Adoption Insights</a></p>

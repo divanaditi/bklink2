@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/wet-electronic-chemicals-industry-40-adoption-analysis-uc7yf/" target="_blank">Wet Electronic Chemicals Industry 4.0 Adoption Analysis</a></p>

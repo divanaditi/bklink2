@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/articulated-arm-swing-gate-opener-industry-40-adoption-3yaif/" target="_blank">Articulated Arm Swing Gate Opener Industry 4.0 Adoption Status</a></p>

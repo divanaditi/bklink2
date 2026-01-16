@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/single-use-ureteroscopes-industry-40-adoption-1qdac/" target="_blank">Single-use Ureteroscopes Industry 4.0 Adoption</a></p>

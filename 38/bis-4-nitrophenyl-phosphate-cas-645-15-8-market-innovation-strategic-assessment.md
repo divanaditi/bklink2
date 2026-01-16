@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/bis4-nitrophenyl-phosphate-cas-645-15-8-market-innovation-e4wxf/" target="_blank">Bis(4-nitrophenyl) Phosphate Cas 645-15-8 Market Innovation Strategic Assessment</a></p>

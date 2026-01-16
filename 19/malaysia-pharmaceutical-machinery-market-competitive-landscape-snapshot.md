@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/malaysia-pharmaceutical-machinery-market-competitive-ax6gf/" target="_blank">Malaysia Pharmaceutical Machinery Market Competitive Landscape Snapshot</a></p>

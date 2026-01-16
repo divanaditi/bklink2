@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/automatic-sliding-table-saws-industry-40-adoption-snapshot-mxlxf/" target="_blank">Automatic Sliding Table Saws Industry 4.0 Adoption Snapshot</a></p>

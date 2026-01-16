@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/south-korea-biology-models-market-competitive-structure-bnv6f/" target="_blank">South Korea Biology Models Market Competitive Structure Dynamics</a></p>

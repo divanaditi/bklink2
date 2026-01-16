@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-high-voltage-household-energy-storage-system-cpuhf/" target="_blank">Brazil High Voltage Household Energy Storage System Market Intelligence</a></p>

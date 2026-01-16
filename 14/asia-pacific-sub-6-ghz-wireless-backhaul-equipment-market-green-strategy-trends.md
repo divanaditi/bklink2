@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/asia-pacific-sub-6-ghz-wireless-backhaul-equipment-slxaf/" target="_blank">Asia Pacific Sub-6 Ghz Wireless Backhaul Equipment Market Green Strategy Trends</a></p>

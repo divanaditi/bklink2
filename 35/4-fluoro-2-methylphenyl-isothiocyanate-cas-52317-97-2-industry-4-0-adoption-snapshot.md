@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/4-fluoro-2-methylphenyl-isothiocyanate-cas-52317-97-2-ztysf/" target="_blank">4-fluoro-2-methylphenyl Isothiocyanate Cas 52317-97-2 Industry 4.0 Adoption Snapshot</a></p>

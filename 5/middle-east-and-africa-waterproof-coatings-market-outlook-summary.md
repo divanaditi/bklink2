@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-waterproof-coatings-market-mxcnf/" target="_blank">Middle East and Africa Waterproof Coatings Market Outlook Summary</a></p>

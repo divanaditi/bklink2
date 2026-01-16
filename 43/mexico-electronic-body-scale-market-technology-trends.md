@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/mexico-electronic-body-scale-market-technology-nbi0f/" target="_blank">Mexico Electronic Body Scale Market Technology Trends</a></p>

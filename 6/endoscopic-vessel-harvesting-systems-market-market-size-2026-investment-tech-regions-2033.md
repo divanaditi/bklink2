@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/endoscopic-vessel-harvesting-systems-market-vqv0f/" target="_blank">Endoscopic Vessel Harvesting Systems Market Market Size 2026 | Investment, Tech & Regions 2033</a></p>

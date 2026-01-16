@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/box-conveyor-industry-40-adoption-prisminsightforge-kd2bf/" target="_blank">Box Conveyor Industry 4.0 Adoption</a></p>

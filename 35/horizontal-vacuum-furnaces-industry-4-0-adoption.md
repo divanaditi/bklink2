@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/horizontal-vacuum-furnaces-industry-40-adoption-trendshift-research-6hgyf/" target="_blank">Horizontal Vacuum Furnaces Industry 4.0 Adoption</a></p>

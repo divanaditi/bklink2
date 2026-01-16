@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/brazil-short-video-platforms-market-readiness-summary-ugibf/" target="_blank">Brazil Short Video Platforms Market Readiness Summary</a></p>

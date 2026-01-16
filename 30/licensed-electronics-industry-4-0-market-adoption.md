@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/licensed-electronics-industry-40-market-adoption-hvv3f/" target="_blank">Licensed Electronics Industry 4.0 Market Adoption</a></p>

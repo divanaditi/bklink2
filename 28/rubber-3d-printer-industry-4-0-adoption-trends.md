@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/rubber-3d-printer-industry-40-adoption-trends-novaviewstrategic-9yemf/" target="_blank">Rubber 3d Printer Industry 4.0 Adoption Trends</a></p>

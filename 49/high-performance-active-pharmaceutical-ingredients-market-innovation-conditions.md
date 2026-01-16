@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/high-performance-active-pharmaceutical-ingredients-market-ndocf/" target="_blank">High Performance Active Pharmaceutical Ingredients Market Innovation Conditions</a></p>

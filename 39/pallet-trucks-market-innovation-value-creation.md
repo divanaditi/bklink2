@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/pallet-trucks-market-innovation-value-creation-lnx0e/" target="_blank">Pallet Trucks Market Innovation Value Creation</a></p>

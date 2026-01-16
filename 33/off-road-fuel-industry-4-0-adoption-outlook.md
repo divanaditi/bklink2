@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/off-road-fuel-industry-40-adoption-outlook-retail-radar-research-ggfff/" target="_blank">Off-road Fuel Industry 4.0 Adoption Outlook</a></p>

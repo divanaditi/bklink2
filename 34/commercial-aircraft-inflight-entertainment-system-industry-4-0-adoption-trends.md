@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/commercial-aircraft-inflight-entertainment-system-industry-qsvae/" target="_blank">Commercial Aircraft Inflight Entertainment System Industry 4.0 Adoption Trends</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/korea-automatic-tank-cleaning-systems-industry-40-adoption-tdjif/" target="_blank">Korea Automatic Tank Cleaning Systems Industry 4.0 Adoption Snapshot</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-digital-logistics-market-segments-demand-cagr-snqvf/" target="_blank">Europe Digital Logistics Market Market Segments, Demand & CAGR 2026-2033</a></p>

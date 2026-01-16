@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/saudi-arabia-ndir-gas-sensor-elements-market-sustainability-ubzpf/" target="_blank">Saudi Arabia Ndir Gas Sensor Elements Market Sustainability Risk Exposure</a></p>

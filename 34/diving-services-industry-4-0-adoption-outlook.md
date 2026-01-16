@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/diving-services-industry-40-adoption-outlook-lexexv-partners-jtoae/" target="_blank">Diving Services Industry 4.0 Adoption Outlook</a></p>

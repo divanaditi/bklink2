@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/prestige-cuv%C3%A9e-champagne-industry-40-adoption-outlook-b2wsf/" target="_blank">Prestige Cuvée Champagne Industry 4.0 Adoption Outlook</a></p>

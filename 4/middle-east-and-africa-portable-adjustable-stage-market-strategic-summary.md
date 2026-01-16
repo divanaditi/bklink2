@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/middle-east-africa-portable-adjustable-stage-tymif/" target="_blank">Middle East and Africa Portable Adjustable Stage Market Strategic Summary</a></p>

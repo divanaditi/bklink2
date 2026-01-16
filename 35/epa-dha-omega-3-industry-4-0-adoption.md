@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/epadha-omega-3-industry-40-adoption-smart-market-forecasting-bnqzf/" target="_blank">Epa/dha Omega-3 Industry 4.0 Adoption</a></p>

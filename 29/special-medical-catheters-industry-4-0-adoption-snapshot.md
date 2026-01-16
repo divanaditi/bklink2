@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/special-medical-catheters-industry-40-adoption-pwjof/" target="_blank">Special Medical Catheters Industry 4.0 Adoption Snapshot</a></p>

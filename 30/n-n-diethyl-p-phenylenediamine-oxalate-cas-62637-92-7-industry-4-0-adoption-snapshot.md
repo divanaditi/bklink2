@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/nn-diethyl-p-phenylenediamine-oxalate-cas-62637-92-7-sjymf/" target="_blank">N,n-diethyl-p-phenylenediamine Oxalate Cas 62637-92-7 Industry 4.0 Adoption Snapshot</a></p>

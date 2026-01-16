@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/north-america-patient-health-record-analysis-market-ed0hf/" target="_blank">North America Patient Health Record Analysis Market Boardroom Insights</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/chemical-transport-seals-industry-40-adoption-trends-lexiqb-labs-8c8af/" target="_blank">Chemical Transport Seals Industry 4.0 Adoption Trends</a></p>

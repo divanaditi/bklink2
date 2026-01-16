@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/gynecology-surgical-forceps-industry-40-adoption-svcue/" target="_blank">Gynecology Surgical Forceps Industry 4.0 Adoption Landscape</a></p>

@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/indoor-smart-garden-system-market-innovation-growth-svadf/" target="_blank">Indoor Smart Garden System Market Innovation Growth</a></p>

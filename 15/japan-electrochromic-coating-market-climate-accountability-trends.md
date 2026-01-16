@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/japan-electrochromic-coating-market-climate-accountability-nhspf/" target="_blank">Japan Electrochromic Coating Market Climate Accountability Trends</a></p>

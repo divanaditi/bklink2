@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/hdroxytyrosol-industry-40-adoption-snapshot-silver-oak-nexus-cijxf/" target="_blank">Hdroxytyrosol Industry 4.0 Adoption Snapshot</a></p>

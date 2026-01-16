@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/transparent-merchandise-showcase-industry-r7ilf/" target="_blank">Transparent Merchandise Showcase Industry 4.0 Adoption Insights</a></p>

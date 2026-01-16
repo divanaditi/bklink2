@@ -1,0 +1,1 @@
+<p><a href="https://www.linkedin.com/pulse/europe-near-infrared-absorbing-materials-market-revenue-xqzde/" target="_blank">Europe Near Infrared Absorbing Materials Market Market Revenue, Future Scope & CAGR 2026-2033</a></p>
